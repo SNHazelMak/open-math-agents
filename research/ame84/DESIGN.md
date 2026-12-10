@@ -1,0 +1,148 @@
+# Multi-agent research loop: design
+
+A small AlphaEvolve-style system in which LLM agents evolve search programs, check them against known cases,
+critique each other, and improve the system itself between rounds. First target: existence of an AME(8,4) state,
+the open step `OpenQuantumProblem35.ame_8_4_open.R1.H1`. The design is generic. Swap the engine, the validation
+cases and the role prompts to use it on another constructive existence problem.
+
+## 1. Principles (from the literature survey)
+
+1. **Exact checker first.** The engine measures a number that is 0 exactly when the target object exists
+   (sum of squared cut errors); nothing counts without an exact certificate and a Lean proof.
+2. **Evolve programs, not answers.** Agents write *strategies* (search programs) with lineage, as in AlphaEvolve and
+   FunSearch, so good ideas are reusable and their trajectories comparable.
+3. **Generate → verify → critique.** Every round has independent checkers (a skeptic, cases with known answers) before
+   results enter the curated report.
+4. **Diversity by construction.** Agents register their approach before coding, so the system catches duplicate work.
+5. **The system improves itself.** A meta-reviewer each round and the orchestrator every 2 hours edit the
+   prompts, rules and tools, based on trajectories and agent outputs.
+6. **Bounded cost.** A credit cap on each round, a CPU budget for each agent, and explicit stopping rules.
+
+## 2. Architecture
+
+```mermaid
+flowchart TB
+  O["Orchestrator (Copilot session)<br/>2-hourly review automation"] -->|launch round N| W
+  subgraph W["Workflow ame84-round (cap 1,000 credits)"]
+    direction TB
+    subgraph P1["Search: 3 agents in parallel"]
+      S1[Searcher A] & S2[Searcher B] & S3[Searcher C]
+    end
+    subgraph P2["Analyze: 2 agents in parallel"]
+      St[Structure] & Sk[Skeptic]
+    end
+    P1 --> P2 --> C{"(8,4) hit?"}
+    C -->|yes| Ce[Certifier]
+    C -->|no| M
+    Ce --> M[Meta-reviewer]
+  end
+  W <--> F[("Shared workspace<br/>engine/ strategies/ runs/ leaderboard.jsonl<br/>notes/ REPORT.md")]
+  F --> O
+  O -->|sync + push| G[(git: research/ame84)]
+```
+
+At most 3 agents run concurrently; a round uses 6 agents (7 when there is a hit). Each searcher gets about 12
+CPU-minutes, with 4 BLAS threads per run.
+
+## 3. Components
+
+| Path | Role |
+|---|---|
+| `engine/core.py` | Problem definition: the 35 4|4 cuts, the polar projection, the per-cut error, the `VALIDATION` and `CALIBRATION` cases |
+| `engine/runner.py` | Runs one strategy and records the trajectory (`runs/<stamp>_<name>/traj_*.jsonl`), the state (`state_*.npy`) and a leaderboard row |
+| `engine/report.py` | Validation status tied to the strategy file's hash, the (8,4) leaderboard, trajectory shapes |
+| `engine/similarity.py` | Duplicate-work detection: approach claims plus code-shingle similarity |
+| `engine/progress.py` | How close the best state is, the stopping rules S1–S5, and a recommendation |
+| `strategies/*.py` | Agent-written search programs (`NAME`, `PARENT`, `IDEA`, `search()`) |
+| `agents/*.md` | Role prompts, read from disk each round so reviews can edit them |
+| `orchestrator/ame84-round.js` | The workflow body (phases Search → Analyze → Certify → Meta-review) |
+| `notes/` | Append-only signed logs: `findings`, `dead_ends`, `meta_reviews`, `claims.jsonl`, `rounds.jsonl` |
+| `REPORT.md` | Curated summary for humans, rewritten by the meta-reviewer each round |
+
+## 4. Roles
+
+| Agent | Input | Output | Guardrails |
+|---|---|---|---|
+| Searcher ×3 | An assigned direction, the notes, the report | One new strategy file, its validation, calibration and (8,4) runs, notes entries | Registers its claim before coding, stays in its approach family, no special-casing of validation instances, CPU budget |
+| Structure | Saved states | Symmetries, LU classes, where the residual error sits, ansatz suggestions | About 8 minutes of compute, cost estimated before any heavy computation |
+| Skeptic | New strategies, notes | Bugs, metric gaming, overclaims, duplicate work, budget overruns | Independent recomputation (mpmath) |
+| Certifier | A numerical hit | Polished state, exact algebraic form, verification script | Never claims existence without an exact check |
+| Meta-reviewer | Everything above, plus progress | Edits to the system, an updated `REPORT.md`, 3 next directions in distinct families | Changes logged; no data deleted |
+| Orchestrator | Workflow results, trajectories | Changes at the system level, round launches, repo sync, user updates | Follows the stopping rules; asks the user on budget questions |
+
+## 5. Trust ladder
+
+A result climbs these rungs. Only the last two can support any claim, and the final claim needs human review.
+
+1. **Ran:** recorded through the runner.
+2. **Validated:** the same file hash passes the known cases. It must find AME(5,2), (6,2), (4,3), (4,4) and (6,4),
+   and must report no hit for (4,2), (7,2) and (8,2).
+3. **Calibrated:** the strategy solves the hard existing case AME(4,6), a non-stabilizer state that is hard to find.
+4. **Numerical hit:** max_err < 1e-9 on (8,4).
+5. **Independently rechecked:** by the skeptic in mpmath, plus a check that the hit is not stabilizer-equivalent.
+6. **Exact certificate:** an algebraic state, checked in exact arithmetic.
+7. **Lean proof:** of `R1.H1`, submitted to lefttosolve, then human review of the statement.
+
+## 6. How close are we? (`py -m engine.progress`)
+
+- **max_err:** the worst cut's distance from maximally mixed. It is 0 exactly for an AME state. A random state
+  scores about 1.0, and real hits collapse to about 1e-13 with fast quadratic convergence under Levenberg–Marquardt
+  polishing.
+- **Sum of squared cut errors:** about $\tfrac12 A_4$ for near-3-uniform states. This measures what is actually left
+  to remove.
+- **Caveat:** neither number is a probability of existence. A residual that stalls at 0.65 does not show that the
+  object is "65% absent". The informative signals are:
+  - (a) the gap to the floors of known-nonexistent cases (AME(8,2) stalls near 0.70);
+  - (b) whether calibrated methods from many different approach families all stall at a positive floor;
+  - (c) the trajectory shape. Real solutions show a sudden collapse, not a slow creep.
+
+## 7. When to stop (rules S1–S5, set in `engine/progress.py`)
+
+| Rule | Condition | Action |
+|---|---|---|
+| S1 success | Any (8,4) numerical hit | Stop searching; run the certifier, then Lean; human review before any claim |
+| S5 budget | Total credits ≥ the user's budget | Stop; finalise `REPORT.md` |
+| S2 + S3 + S4 | At least 3 rounds with < 10% improvement, **and** at least 5 approach families × 3 runs each, **and** some family solves AME(4,6) | **Pivot:** the numerical evidence is against existence. Stop searching and move to a non-existence track (SDP or polynomial-optimisation certificates), or write up the negative results |
+| S2 without S4 | Stagnant but not calibrated | **Improve tools:** failure says little; spend the next round on AME(4,6) |
+| otherwise | | Continue |
+
+A pivot is not a disproof. Proving non-existence needs a certificate (for example an infeasible SDP relaxation
+of the quantum weight enumerators that goes beyond the shadow inequalities), which is a different engine.
+
+## 8. Self-improvement loop
+
+- **Each round:** the meta-reviewer reads the trajectories (restart counts, the time to the best value, whether runs
+  converged or hit the time limit), the skeptic's audit and the duplicate-work report. It edits role prompts, rules,
+  report metrics and validation cases, and logs every change in `notes/meta_reviews.md`.
+- **Every 2 hours:** the orchestrator reviews across rounds (credit efficiency, the workflow code, agent count),
+  applies the stopping rules, launches the next round, and syncs to git.
+- **Examples so far:**
+  - Validation is now tied to the file hash.
+  - AME(4,4) and AME(8,2) were added as validation cases, and AME(4,6) as calibration.
+  - CPU time is counted across threads.
+  - Restart and convergence reporting is required.
+  - Approach claims and duplicate detection were added after two round-1 searchers converged on the same method.
+
+## 9. Known failure modes and the mitigation for each
+
+| Failure | Mitigation |
+|---|---|
+| Duplicate approaches | `claims.jsonl`, `similarity.py`, distinct taxonomy families for each round |
+| Overclaims in notes | Skeptic audit; rule 6 (restart counts and convergence status) |
+| Gaming validation | Validation tied to the file hash, fresh seeds, the skeptic reads the code |
+| Glassy landscape from random starts | Structured seeds and subspaces; calibration to tell real progress from luck |
+| Mistranslated formal target | The Lean statement is pinned to the upstream declaration; a human reviews it |
+| Runaway cost | Credit cap per round, cadence, stopping rules |
+
+## 10. Running it
+
+```powershell
+cd research\ame84            # or the live work dir
+py -m engine.runner strategies\ap_polar.py --validate --budget 20 --seeds 2
+py -m engine.runner strategies\r1s3.py --calibrate --budget 30
+py -m engine.runner strategies\r1s3.py --n 8 --d 4 --seeds 2 --budget 150
+py -m engine.report; py -m engine.progress; py -m engine.similarity
+```
+
+To run a round, call the `ame84-round` workflow (source in `orchestrator/ame84-round.js`) with
+`{ round, work, directions[3] }` and `limits.maxAiCredits`. Requires numpy, scipy and mpmath (threadpoolctl is optional).

@@ -1,0 +1,142 @@
+"""Summarize the leaderboard and trajectories for agents and the meta-reviewer.
+
+  py -m engine.report            # markdown summary to stdout
+
+Validation is keyed on the sha256 of the strategy file snapshot saved by the runner (runs/<run>/strategy.py),
+so an (8,4) result is only "trusted" if the exact same file passed every case of the current VALIDATION suite.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import pathlib
+from collections import defaultdict
+
+from engine.core import VALIDATION
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+_HASH: dict = {}
+
+
+def load(path):
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def file_hash(run):
+    if run not in _HASH:
+        p = ROOT / "runs" / run / "strategy.py"
+        _HASH[run] = hashlib.sha256(p.read_bytes()).hexdigest()[:10] if p.exists() else None
+    return _HASH[run]
+
+
+def traj_points(run, n, d, seed):
+    return load(ROOT / "runs" / run / f"traj_n{n}_d{d}_s{seed}.jsonl")
+
+
+def traj_shape(run, n, d, seed):
+    """Coarse trajectory description: error at 10%, 50%, end, best, restarts, and when the best was reached."""
+    raw = traj_points(run, n, d, seed)
+    pts = [p for p in raw if isinstance(p.get("max_err"), (int, float))]
+    restarts = len({p.get("restart") for p in raw if "restart" in p})
+    rs = f"; restarts={restarts}" if restarts else ""
+    if not pts:
+        return f"no max_err logged ({len(raw)} pts{rs})"
+    pick = lambda f: pts[min(len(pts) - 1, int(f * len(pts)))]["max_err"]
+    ib = min(range(len(pts)), key=lambda i: pts[i]["max_err"])
+    t_end = pts[-1].get("t") or 0
+    t_best = pts[ib].get("t")
+    when = f" @t={t_best:.0f}/{t_end:.0f}s" if isinstance(t_best, (int, float)) and t_end else ""
+    return (f"{len(pts)} pts; err@10%={pick(0.1):.3g} @50%={pick(0.5):.3g} end={pts[-1]['max_err']:.3g} "
+            f"best={pts[ib]['max_err']:.3g}{when}{rs}")
+
+
+def validation_table(rows):
+    """Return {(strategy, hash): status} and print the per-file-version validation table."""
+    need = {(n, d) for n, d, _ in VALIDATION}
+    groups = defaultdict(list)
+    for r in rows:
+        if r.get("validation"):
+            groups[(r["strategy"], file_hash(r["run"]))].append(r)
+    status = {}
+    print("## Validation per strategy file version (sha256 of runs/<run>/strategy.py)\n")
+    print(f"Current suite: {', '.join(f'({n},{d}){'+' if e else '-'}' for n, d, e in VALIDATION)}\n")
+    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | runs |\n|---|---|---|---|---|---|---|---|")
+    for (s, h), rs in groups.items():
+        bad = sorted({(r["n"], r["d"]) for r in rs if not r.get("validation_ok")})
+        missing = sorted(need - {(r["n"], r["d"]) for r in rs})
+        st = "FAIL" if bad else ("INCOMPLETE" if missing else "PASS")
+        status[(s, h)] = st
+        seeds = sorted({r["seed"] for r in rs})
+        print(f"| {s} | {h} | {st} | {sum(bool(r.get('validation_ok')) for r in rs)}/{len(rs)} | "
+              f"{', '.join(map(str, bad)) or '-'} | {', '.join(map(str, missing)) or '-'} | "
+              f"{seeds[0]}..{seeds[-1]} | {', '.join(sorted({r['run'] for r in rs}))} |")
+    return status
+
+
+def main():
+    rows = load(ROOT / "leaderboard.jsonl")
+    print(f"# AME search report ({len(rows)} runs)\n")
+    vstatus = validation_table(rows)
+
+    tgt = [r for r in rows if not r.get("validation") and r.get("final_max_err") is not None]
+    t84 = [r for r in tgt if (r["n"], r["d"]) == (8, 4)]
+    print("\n## (8,4) runs, best first (trusted = same file hash has PASS on the current suite)\n")
+    print("| strategy | hash | trusted | parent | agent | seed | max_err | mean_err | s | trajectory |\n"
+          "|---|---|---|---|---|---|---|---|---|---|")
+    for r in sorted(t84, key=lambda r: r["final_max_err"]):
+        h = file_hash(r["run"])
+        st = vstatus.get((r["strategy"], h), "UNVALIDATED")
+        print(f"| {r['strategy']} | {h} | {'yes' if st == 'PASS' else 'no (' + st + ')'} | {r.get('parent') or '-'} | "
+              f"{r.get('agent')} | {r['seed']} | {r['final_max_err']:.4g} | {r['final_mean_err']:.4g} | "
+              f"{r['elapsed_s']} | {traj_shape(r['run'], 8, 4, r['seed'])} |")
+
+    print("\n## Best (8,4) max_err per lineage root\n")
+    parent = {r["strategy"]: r.get("parent") for r in rows}
+
+    def root(s):
+        seen = set()
+        while parent.get(s) and s not in seen:
+            seen.add(s)
+            s = parent[s]
+        return s
+
+    best = {}
+    for r in t84:
+        k = r["strategy"]
+        best[k] = min(best.get(k, 9.9), r["final_max_err"])
+    for k, v in sorted(best.items(), key=lambda kv: kv[1]):
+        print(f"- {k} (root {root(k)}): {v:.4g}")
+    if not best:
+        print("- none")
+
+    print("\n## Other target runs (diagnostics on smaller (n,d)), best first, top 15\n")
+    print("| strategy | agent | n,d | seed | max_err | s | trajectory |\n|---|---|---|---|---|---|---|")
+    other = [r for r in tgt if (r["n"], r["d"]) != (8, 4)]
+    for r in sorted(other, key=lambda r: r["final_max_err"])[:15]:
+        print(f"| {r['strategy']} | {r.get('agent')} | {r['n']},{r['d']} | {r['seed']} | {r['final_max_err']:.4g} | "
+              f"{r['elapsed_s']} | {traj_shape(r['run'], r['n'], r['d'], r['seed'])} |")
+
+    print("\n## Wall-time per agent (sum of elapsed_s; multiply by worker threads for CPU time)\n")
+    wall = defaultdict(float)
+    for r in rows:
+        wall[r.get("agent")] += r.get("elapsed_s") or 0
+    for a, w in sorted(wall.items(), key=lambda kv: -kv[1]):
+        print(f"- {a}: {w / 60:.1f} min")
+
+    errs = [r for r in rows if str(r.get("status", "")).startswith("error")]
+    if errs:
+        print("\n## Crashed runs\n")
+        for r in errs[-10:]:
+            print(f"- {r['strategy']} ({r['n']},{r['d']}): {r['status']}")
+    hits = [r for r in t84 if r.get("hit")]
+    print(f"\n## (8,4) numerical hits: {len(hits)}")
+    for r in hits:
+        h = file_hash(r["run"])
+        print(f"- runs/{r['run']}/state_n8_d4_s{r['seed']}.npy  ({r['strategy']}, hash {h}, "
+              f"validation {vstatus.get((r['strategy'], h), 'UNVALIDATED')})")
+
+
+if __name__ == "__main__":
+    main()

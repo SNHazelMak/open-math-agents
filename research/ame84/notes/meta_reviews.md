@@ -1,0 +1,76 @@
+# Meta reviews (append-only; newest last)
+
+Each review: date, what the trajectories/agent outputs showed, changes made to the system, and what to watch.
+
+## 2026-12-09 — meta-review, round 1
+
+**Progress.** First round with any (8,4) runs (baseline ap_polar never got past validation). Best (8,4) max_err
+= 0.6527 (r1s3, PSL(2,7)-invariant subspace, runs/20261209-205332_r1s3 s0; a true critical point inside the subspace
+per skeptic). Only 3 (8,4) runs were made, all by r1s3 (0.6527, 0.7341, 0.7354), and they cover only 3 PSL(2,7)
+restarts and ~10 AGL(1,8) restarts. Lineages: **r1s3 (symmetry-reduced L-BFGS+LM) is the only promising one**. It is
+the only strategy to pass validation (finds (6,4) in <1 s on fresh seeds 1000-1003), and the structure agent found
+it produces non-hexacode, non-stabilizer AME(6,4) states (several LU classes, numerical only). **r1s1 (projection/RRR
+variants) and r1s2 (random-start smooth descent)** are stagnant: they converge to genuine local minima at
+max_err ≈0.52–0.60 on (6,4).
+Structure result to build on: (8,4) near-solutions are ~3-uniform, so the defect is almost entirely A_4.
+
+**Problems.**
+- Duplicate ideas: r1s1 (L-BFGS on Σ dist² + RRR) and r1s2 (L-BFGS on Σ||DMM†−I||²) both spent their budget on
+  random-start local descent of essentially the same purity-type loss and hit the same glassy floor on (6,4).
+  Neither (8,4) run happened, so ~11 wall-min (r1s1 ×4 threads ≈ 25 CPU-min) produced only a negative result.
+- Budget: r1s3 used 11.7 wall-min of runner time (limit ~10 CPU-min); r1s1 ran ThreadPoolExecutor(4), so its
+  6.4 wall-min is ~25 CPU-min. The structure agent lost ~4.5 of ~7 min to an einsum it had to kill.
+- Validation gaps: report.py aggregated validation by strategy name across file versions (r1s3 "35/36"), and r1s3
+  was re-validated on the seeds it was tuned on. The skeptic hash-checked that this round's (8,4) runs used
+  validated files and that fresh seeds pass. (6,4) is weak evidence of d=4 ability, because AME(6,2)⊗AME(6,2)
+  ≅ hexacode.
+- Overclaims in notes (skeptic): "PSL(2,7) mean 0.626" is a per-cut mean, not a per-restart mean (n=3 restarts:
+  0.653/0.758/0.780). The Z_8 runs were time-limited (63–111 its), not a dead end. "(7,2) certified-no fingerprint"
+  and "(4,2) lower plateau" overclaim. r1s2's phase-only branch is dead code in the validated file. "Exist" for the
+  PSL(2,5) AME(6,4) states needs "numerical".
+- Logging: r1s3 logs max_err only once per restart (5–6 points over 150 s), so the report cannot tell plateaus
+  from slow convergence. No grad_norm is logged.
+- Minor: findings [structure] writes A_4 as "Σ_{|S|=4} d^4 tr ρ_S² − 35". With 70 four-subsets the constant is 70.
+  The reported numbers are consistent with 70, i.e. 2Σ_cuts err² = A_4+5A_3+15A_2+35A_1.
+
+**Changes made.**
+1. `engine/report.py` rewritten (backup of the old version: `analysis/report_r0_backup.py`):
+   - Validation is keyed on (strategy, sha256 of runs/<run>/strategy.py), with status PASS/FAIL/INCOMPLETE
+     against the current suite and the seeds used.
+   - New dedicated (8,4) table with a trusted flag (same hash PASS), plus best (8,4) per lineage root.
+   - Trajectory shape now includes restart count and the time at which the best value was reached.
+   - (6,4) diagnostics moved to a separate table. New section: wall-time per agent.
+2. `engine/core.py` VALIDATION: added (4,4,True), literature-backed: orthogonal Latin squares of order 4 / [4,2,3]_4
+   RS, Helwig et al. 2012. It is a d=4 positive case not built from d=2 AME states, since AME(4,2) does not exist.
+   Also added (8,2,False): Rains 1999, no [[8,0,5]]_2; Huber–Gühne–Siewert 2017. This negative case has the target's
+   35-cut geometry. Sanity runs (agent=meta, logged): r1s3 finds (4,4) in 0.04 s (seeds 2000–2001), and r1s3 on (8,2)
+   reaches 0.697 in 15 s (no false hit). Consequence: every strategy, r1s3 included, now shows INCOMPLETE until it is
+   re-validated on the extended suite (adds ~1–1.5 min per validation).
+3. README rules:
+   - Rule 1: extended suite, hash-keyed validation, fresh-seed final validation, note on (6,4) weakness.
+   - Rule 3: CPU = wall × worker threads; diagnostics count toward the budget.
+   - Rule 5: "numerical" qualifier.
+   - New rule 6: dead-end entries must give restart counts, converged vs time-limited, and per-restart stats.
+   - New rule 7: log max_err every ≤5 s, plus restart/grad_norm.
+4. `agents/searcher.md`:
+   - (6,4)/(4,4) priority; do not retry random-start descent or projection schemes; build on validated helpers.
+   - Fresh-seed re-validation (`--seed0 {{ROUND}}000`) after the last edit.
+   - Logging and convergence reporting; CPU accounting with threads.
+   - ≥~5 converged restarts before declaring a dead end; report A_4 ≈ 2Σ err².
+5. `agents/structure.md`: estimate cost before running and abort any computation over ~60 s; state the enumerator
+   normalization.
+6. `agents/skeptic.md`: use the hash/trusted columns, check rule-6 compliance, and estimate per-agent CPU use.
+
+**Next directions (round 2).**
+1. Twisted symmetry (r1s3 lineage): invariant subspaces of monomial actions (PSL(2,7), AGL(1,8), Z_8 permutations
+   × per-site Pauli/diagonal-phase twists × nontrivial characters), with orbit-basis parameters and an
+   analytic-Jacobian LM, run as ≥6 converged restarts per group.
+2. Code-supported phase ansatz: psi = Σ_{c∈C} e^{iθ_c}|c> on a linear F4 code C of length n with dual distance ≥ n/2+1.
+   For (8,4), use a strength-4 code with 4^5 words, e.g. the dual of an [8,3,5]_4 code. All 4-party diagonals are
+   then uniform by construction, and the search optimises phases (then magnitudes) to kill the off-diagonals.
+   Validate on (6,4) with a code strictly larger than the hexacode.
+3. Seeded deformation + basin hopping: start from 3-uniform F4 [[8,0,4]] stabilizer/graph states (A_1..3 = 0) and
+   minimise 2Σ err² ≈ A_4 with r1s2's exact gradient + LM, interleaved with discrete coset phase/sign-flip moves.
+   First measure the basin radius on (6,4) by deforming a [[6,0,3]]_4 / hexacode-perturbed seed.
+Watch: whether r1s3 re-validates on the extended suite; whether any direction drives A_4 below ~26 on (8,4);
+per-agent CPU.
