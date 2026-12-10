@@ -88,7 +88,7 @@ def main():
         model_runs[c.get("model", "claude-opus-5.5 (pre-diversity r1-2)" if (round_of(r.get("strategy")) or 0) <= 2 else "unknown")].append(r["final_max_err"])
     covered = [f for f, v in fam_runs.items() if len(v) >= MIN_RUNS_PER_FAMILY and f != "unregistered"]
 
-    calib = [r for r in rows if r.get("calibration") and (r["n"], r["d"]) == (8, 5)]
+    calib = [r for r in rows if (r["n"], r["d"]) == (8, 5) and not r.get("validation")]  # incl. queue runs
     calib_solved = sorted({r["strategy"] for r in calib if r.get("hit")})
     credits = sum(x.get("credits", 0) for x in rounds_meta)
 
@@ -148,5 +148,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 

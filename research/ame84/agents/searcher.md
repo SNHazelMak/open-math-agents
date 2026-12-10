@@ -29,6 +29,11 @@ Task (AlphaEvolve-style: evolve the search PROGRAM, not the state):
    Report 2*sum over cuts of err^2 (~= A_4 near 3-uniformity) alongside max_err.
 4. Append signed entries to notes\findings.md and/or notes\dead_ends.md (rule C), listing queued long-job ids.
 5. If the runner prints HIT for (8,4), stop and report it; do not claim existence (rule H).
+6. (Meta-review r5) Rule F: name which known floor (README) your best (8,4) state sits on, with the per-cut error
+   spread and per-cut Schmidt-rank deficit; do not queue long jobs that re-measure a known floor. Your (8,4) run must
+   use the same generator/initializer code path as validation (no hard-coded (8,4) graphs, adjacencies or states;
+   r5s1 round 5 ran only two hard-coded r4s2 graphs on (8,4)). In your summary, list CPU-min per item (validation,
+   (8,4), calibration, each analysis script) and the total against rule B.
 Obey README rules V, H, B, L, C, E throughout.
 
 Return JSON matching the schema: strategy name, whether validation passed, calibration_solved (AME(8,5); null if not

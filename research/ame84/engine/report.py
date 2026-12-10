@@ -4,6 +4,9 @@
 
 Validation is keyed on the sha256 of the strategy file snapshot saved by the runner (runs/<run>/strategy.py),
 so an (8,4) result is only "trusted" if the exact same file passed every case of the current VALIDATION suite.
+Meta-review round 5: a file that differs from a PASS version only in line endings (CRLF vs LF) inherits that PASS
+("PASS~<hash>"), and every AME(8,5) run counts as calibration even if it was launched through the long-run queue
+without --calibrate (r5s1's queued AME(8,5) hit was otherwise invisible to the calibration table).
 """
 from __future__ import annotations
 
@@ -16,6 +19,7 @@ from engine.core import VALIDATION
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 _HASH: dict = {}
+_CHASH: dict = {}
 
 
 def load(path):
@@ -29,6 +33,34 @@ def file_hash(run):
         p = ROOT / "runs" / run / "strategy.py"
         _HASH[run] = hashlib.sha256(p.read_bytes()).hexdigest()[:10] if p.exists() else None
     return _HASH[run]
+
+
+def content_hash(run):
+    """Hash with line endings normalised (CRLF -> LF), so an editor re-save does not drop validation."""
+    if run not in _CHASH:
+        p = ROOT / "runs" / run / "strategy.py"
+        _CHASH[run] = (hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:10]
+                       if p.exists() else None)
+    return _CHASH[run]
+
+
+def is_calibration(r):
+    return bool(r.get("calibration")) or ((r.get("n"), r.get("d")) == (8, 5) and not r.get("validation"))
+
+
+def trust_lookup(rows, vstatus):
+    """Return f(strategy, run) -> validation status, with line-ending-only variants of a PASS file inheriting it."""
+    pass_content = {}
+    for r in rows:
+        if r.get("validation") and vstatus.get((r["strategy"], file_hash(r["run"]))) == "PASS":
+            pass_content[(r["strategy"], content_hash(r["run"]))] = file_hash(r["run"])
+
+    def f(strategy, run):
+        st = vstatus.get((strategy, file_hash(run)), "UNVALIDATED")
+        if st != "PASS" and (strategy, content_hash(run)) in pass_content:
+            return "PASS~" + pass_content[(strategy, content_hash(run))]
+        return st
+    return f
 
 
 def traj_points(run, n, d, seed):
@@ -103,6 +135,7 @@ def main():
     rows = load(ROOT / "leaderboard.jsonl")
     print(f"# AME search report ({len(rows)} runs)\n")
     vstatus = validation_table(rows)
+    trust = trust_lookup(rows, vstatus)
 
     tgt = [r for r in rows if not r.get("validation") and r.get("final_max_err") is not None]
     t84 = [r for r in tgt if (r["n"], r["d"]) == (8, 4)]
@@ -111,8 +144,9 @@ def main():
           "|---|---|---|---|---|---|---|---|---|---|")
     for r in sorted(t84, key=lambda r: r["final_max_err"]):
         h = file_hash(r["run"])
-        st = vstatus.get((r["strategy"], h), "UNVALIDATED")
-        print(f"| {r['strategy']} | {h} | {'yes' if st == 'PASS' else 'no (' + st + ')'} | {r.get('parent') or '-'} | "
+        st = trust(r["strategy"], r["run"])
+        print(f"| {r['strategy']} | {h} | {'yes' if st.startswith('PASS') else 'no (' + st + ')'}"
+              f"{' (' + st + ')' if st.startswith('PASS~') else ''} | {r.get('parent') or '-'} | "
               f"{r.get('agent')} | {r['seed']} | {r['final_max_err']:.4g} | {r['final_mean_err']:.4g} | "
               f"{r['elapsed_s']} | {traj_shape(r['run'], 8, 4, r['seed'])} |")
 
@@ -145,21 +179,21 @@ def main():
 
     print("\n## Other target runs (diagnostics on smaller (n,d)), best first, top 15\n")
     print("| strategy | agent | n,d | seed | max_err | s | trajectory |\n|---|---|---|---|---|---|---|")
-    other = [r for r in tgt if (r["n"], r["d"]) != (8, 4) and not r.get("calibration")]
+    other = [r for r in tgt if (r["n"], r["d"]) != (8, 4) and not is_calibration(r)]
     for r in sorted(other, key=lambda r: r["final_max_err"])[:15]:
         print(f"| {r['strategy']} | {r.get('agent')} | {r['n']},{r['d']} | {r['seed']} | {r['final_max_err']:.4g} | "
               f"{r['elapsed_s']} | {traj_shape(r['run'], r['n'], r['d'], r['seed'])} |")
 
     # Calibration (added by meta-review round 3): results count only for a validated file hash.
-    cal = [r for r in tgt if r.get("calibration")]
+    cal = [r for r in tgt if is_calibration(r)]
     print("\n## Calibration runs (hard-but-existing cases), best per strategy file version\n")
     print("| strategy | hash | validated | n,d | runs | best max_err | hit |\n|---|---|---|---|---|---|---|")
     cg = defaultdict(list)
     for r in cal:
         cg[(r["strategy"], file_hash(r["run"]), r["n"], r["d"])].append(r)
     for (s, h, n, d), rs in sorted(cg.items(), key=lambda kv: min(r["final_max_err"] for r in kv[1])):
-        st = vstatus.get((s, h), "UNVALIDATED")
-        print(f"| {s} | {h} | {'yes' if st == 'PASS' else 'no (' + st + ')'} | {n},{d} | {len(rs)} | "
+        st = trust(s, rs[0]["run"])
+        print(f"| {s} | {h} | {'yes' if st.startswith('PASS') else 'no (' + st + ')'} | {n},{d} | {len(rs)} | "
               f"{min(r['final_max_err'] for r in rs):.4g} | {any(r.get('hit') for r in rs)} |")
     if not cg:
         print("| - | - | - | - | 0 | - | - |")
@@ -169,7 +203,7 @@ def main():
     print("| agent | total min | validate | (8,4) | calibration | other |\n|---|---|---|---|---|---|")
     wall = defaultdict(lambda: defaultdict(float))
     for r in rows:
-        kind = ("validate" if r.get("validation") else "calibration" if r.get("calibration")
+        kind = ("validate" if r.get("validation") else "calibration" if is_calibration(r)
                 else "t84" if (r.get("n"), r.get("d")) == (8, 4) else "other")
         wall[r.get("agent")][kind] += r.get("elapsed_s") or 0
     for a, w in sorted(wall.items(), key=lambda kv: -sum(kv[1].values())):
@@ -186,7 +220,7 @@ def main():
     for r in hits:
         h = file_hash(r["run"])
         print(f"- runs/{r['run']}/state_n8_d4_s{r['seed']}.npy  ({r['strategy']}, hash {h}, "
-              f"validation {vstatus.get((r['strategy'], h), 'UNVALIDATED')})")
+              f"validation {trust(r['strategy'], r['run'])})")
 
 
 if __name__ == "__main__":

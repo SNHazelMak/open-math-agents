@@ -54,5 +54,17 @@ no script are not citable; every cited theorem has an entry in notes/literature.
 **E - Exact searches enumerate.** Enumerate open finite families instead of sampling; skip families already proved
 empty; report null instead of a random fallback state.
 
+**F - Known floors (meta-review r5).** Before queuing or reporting, compare your best (8,4) state with the known
+floors and say which one it is: PSL(2,7) point 0.652668; AGL(1,8) ~0.735; the fully spread "0.73 plateau"
+(0.728-0.735, all 35 cut errors equal, ~23/256 near-zero Schmidt values per cut, A_4 ~ 35; reached by r1s3, r3s1,
+exploit_r4 random/perturbed starts and r5s3's full-space release); the graph-derived full-rank basins 0.52-0.64
+(r3s2/r4s2/exploit_r4 graph seeds). A result on a known floor is "re-measured", not progress, and must not be queued
+as a long job. Run `py analysis\r5_struct.py`-style diagnostics (cut-error spread, per-cut Schmidt rank) or equivalent.
+
+**Q - Long-run queue (meta-review r5).** Queue only a file hash that PASSes rule V (line-ending-only re-saves are
+accepted by the report as `PASS~<hash>`, but do not edit a file after validating it). Calibration jobs on the queue
+must use `--n 8 --d 5` (the report now counts every AME(8,5) run as calibration). Scripted samplers count as
+strategies: they need their own PASS before (8,4) queue time.
+
 Retired as searcher directions (stall review r4; their points remain seeds): cyclic/relaxed projections,
 random-start local descent, plain or Pauli-twisted symmetry subspaces, random linear code supports.

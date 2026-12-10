@@ -281,3 +281,134 @@
   pairing pi in S_16 (and the choice of representatives) to fix the 34 other cuts. Their cross terms are an explicit finite polynomial system, cheap to solve exactly or by L-BFGS (each evaluation is 35 matmuls of size 256 x 256). Since there is no deep
   coset, cancellation must come from the phases. (2) **Constrained continuous search with A_3 pinned to 0.** Add a hard penalty or augmented Lagrangian on every A3(T),
   since the equalized s1 floor is reached by trading a localized weight-3 defect (on {2,3,7}) for zero A4 on 5 sets. Then check whether the 0.57-0.59 minimax level persists when that escape is blocked.
+
+- [r5s1, round 5] `r5s1` (code-support; gpt-6.2-sol; parent `r4s2`; SHA-256 `25077676122b50591cb141c5e048c2728351c5c147953b4f454926d61b9745c4`) uses equal-weight orthogonal syndrome branches, a non-affine matching for the 16-branch target, and L-BFGS+LM on all nonselected cut residuals evaluated via finite-field characters. No archived tensors or exact AME graph initializers are used. The selected cut is checked with a direct flattening, and every reported final cut error is cross-checked against the Fourier residual.
+  **Validation:** initial `20261209-235455_r5s1_validate` passed 18/18; final `20261209-235555_r5s1_validate_noseed` (500–501) and `20261209-235613_r5s1_validate_noseed` (5000–5001) passed 18/18 each on the same production hash, with 0/20 positives solved at the first point, all positive starts in [0.5378, 1.5236], and maximum log gap 3.002 s. The first (6,4) prototype test used a 9/10 graph and went from 1.028859 to 1.05e-16 in one fit (`20261209-235507_r5s1_noseed`); the final four no-seed (6,4) cases solved in 1–2 fits. These are affine pairings with free continuous initial phases: for four branches all pairings are affine, unlike the (8,4) test. Independent check: `py -m analysis.r5s1_trajectory <run>`.
+  **Calibration:** one 600 s AME(8,5) job delegated to the long-run queue to stay inside the round CPU budget, `20261210-000016-e0c76d` (seed 0, exact validated snapshot).
+
+- [r5s1, round 5, results] **AME(8,4):** no HIT in `20261210-000019_r5s1`, exact validated hash `2507767612`, seed 0/1, 300 s each at one BLAS thread. Each seed annealed on both exact 34/35 F4 graphs from r4s2; four graph restarts (149.94–150.00 s each) were all time-limited, with respectively 1,926 / 1,893 / 1,868 / 1,783 pairing-phase fits in seed/restart order (7,458 of 7,471 optimizer-converged, distinct from convergence of annealing). The restart-level running bests were 0.85499134 / 0.85499134 / 0.85455351 / 0.85455351. The best logged state in each restart had `(max_err, 2*sum err^2)` of `(0.85499134, 40.63947)`, `(0.91732776, 49.30848)`, `(0.90127811, 43.23746)`, `(0.91346716, 45.27875)`; the seed-1 running-best update appeared by 93.26 s, between checkpoints. The saved seed-0/1 endpoints have `(max_err, 2*sum err^2, A4)` = `(0.85499134, 40.63947, 34.31801)` and `(0.85455351, 39.77649, 34.42793)`. The exact selected cut was independently checked below 2.1e-14, both matchings are non-affine, and both logged at gaps <=3.03 s. `analysis/r5s1_trajectory.py` reproduces the metrics from runner artifacts. This is not a no-go for the family. In-round CPU cost ~22.1 min excluding queue workers.
+  **AME(8,5) calibration:** queued job `20261210-000016-e0c76d` finished with numerical hit `8.84e-14` (proxy `5.47e-25`, 124.57 s; `20261210-000030_r5s1`); the successful graph had 32/35 perfect cuts and started at max_err 2.0, while the earlier 33/35 graph did not solve. The queue worker ran this as an explicit `(8,5)` target, so its leaderboard row is not marked `calibration:true`; the job record and snapshot identify the one calibration run.
+  **Long target job:** `20261210-001033-87f6a5`, seed 31, two hours, for additional graph/representative sampling after time-limited sweeps. **Next:** replace the monomial syndrome pairing by a dense 16-by-16 unitary U across the same graph codes; in syndrome/Schmidt bases the selected flattening remains `(U tensor I)/sqrt(D)`.
+
+- [exploit_r4, round 5 scripted job] `strategies/exploit_r4.py` (PARENT r4s2, hash `0533c811c2`; no LLM in the loop) is the
+  stall review r4 §2.3 basin sampler. Seed index k selects the start deterministically: k%3=0 "graph" (r4s2 rank-screened
+  graph state, random local-Clifford frame + diagonal two-site phase kick 0.1/0.25/0.5; a GUE kick would be LU-covariant
+  and make LC variants redundant), k%3=1 "saved" (frozen list of 23 runs/*/state_n8_d4_s*.npy with mtime before
+  2026-12-10 00:00, exact on the first pass, r3s2 kick 0.05 on the second), k%3=2 "perturbed" (graph or saved base +
+  eps*Haar, eps in 0.05..0.5). Each restart: smooth max annealed at tau = 0.1/0.03/0.01 x max u, then eps-active
+  min-norm (NNLS) minimax descent to stationarity (rel. min-norm < 1e-4 at delta <= 1e-3 max) and LM on the sum of
+  squares once max_err < 0.05. **Validation `20261210-000949_exploit_r4_validate_noseed` (seeds 5100-5101, 30 s, random
+  starts only): 16/18, FAIL on (6,4)**. Both (6,4) seeds ended at 0.508 (time-limited). In probes, 6 complex/real/phase
+  starts, 12 sparse random starts and 1 sum-of-squares L-BFGS run all stopped at 0.505-0.52. That is the random-start
+  failure the stall review already reported for this descent. solved@1st pt 0/10. The other positives were solved
+  from max_err ~1 in < 0.4 s, and the negatives had no hit. So this file is not trusted under rule V. Its (8,4) rows are
+  floor evidence, and any hit still goes to the certifier and the skeptic.
+  100 long-run jobs were queued (seeds 0-99, 0.1 h each, agent `longrun:exploit_r4`).
+  To read them, run `py analysis\exploit_r4_histogram.py`. It prints per-category best, median and worst max_err and
+  2*sum err^2 (about A4 near 3-uniformity), text histograms and a per-start table, and writes
+  `figures/exploit_floor_hist.png`.
+  How to read it:
+  - Every category piling up at 0.52-0.60 with no tail toward 0 is evidence for S3 (a positive floor across seed
+    families). It is not a non-existence argument.
+  - A start reaching < 0.5 shows the basins are not all equivalent and should be continued.
+  - Any max_err < 1e-9 is only a numerical candidate.
+  - Compare the "saved" rows with their sources' recorded values to see how far minimax stationarity moves each basin.
+
+- [r5s4, round 5, non-existence, claude-opus-5.5] **Cubic state-polynomial SDP for AME(n,2^m) (each site = m qubits) built and calibrated; it
+  excludes AME(7,2) = ((7,1,4))_2 but is FEASIBLE for AME(8,4).** Script `analysis/r5s4_sdp.py` (selftest | gate | minA n m); outputs
+  `certify/r5s4_sdp_gate.json`. Total compute ~6 CPU-min (all SDPs < 5 s each). Formulation (twirled over Paulis x Sp(2m,2)^n x S_n x complex
+  conjugation; every constraint holds for every pure state): z(u) = x_u^2, y(u,v) = s(u,v) x_u x_v x_{u+v} on commuting triangles;
+  (T) bordered Gram of {psi, x_u P_u psi} >= 0; (W) Gram of {P_u psi (x) P_u psi} >= 0; (P3) x_w * (rho^2 = rho); (C3) cubic MacWilliams
+  tr[rho^{x3} (x)_i pi_i] invariant under global S3 (rank 42 for (7,2), 176 for (8,4)); pure MacWilliams (+ qubit shadow for m = 1).
+  T and W lie in Sym^n(End_G C^{4^m}), End_G = M2 (+) C (+) C (rank-3 per-site scheme W(3,2) for m = 2); blocks = det(B)^j Sym^{n1-2j}(B)
+  prod L_i^{n_i} (GL2 Schur-Weyl), sizes <= n+2, 190 blocks / 224 triangle variables for (8,4). **Checks:** block spectra equal explicit
+  centralizer spectra for (n,m) = (2,1),(3,1),(2,2); twirled moments of random pure states satisfy every constraint for (3,1),(4,1),(5,1),(2,2)
+  (residuals <= 3e-15). **Gate** (objective = min sum_{a<=floor(n/2)} A_a, Shor-Laflamme, A_0 = 1; 0 iff the relaxation admits an AME point;
+  Clarabel and SCS agree): AME(4,2) 2.000 (LP already), AME(8,2) 26.000 (LP already), **AME(7,2): LP 0 (1e-7), cubic SDP 0.1575 (both
+  solvers; forced A_2 = 0.1575), the first in-project certificate-level separation of (7,2)**; positives AME(5,2), (6,2), (4,4), (5,4), (6,4) all
+  0 (|obj| <= 2e-5). The separating ingredients are T + P3 (C3 and W add nothing on these cases). **AME(8,4): LP 0, cubic SDP 0 (Clarabel
+  -2.5e-6, SCS 1e-8) with A = (1,0,0,0,0,840,4620,21000,39075)**, i.e. the cubic (Schrijver 3-point / Munne-Nemec-Huber Terwilliger) level does
+  not decide (8,4). Numerical only: the (7,2) separation is not converted to an exact dual certificate (calibration of a known theorem).
+  Next level (quartic moments x_a x_b x_c x_{a+b+c}, Litjens-Polak-Schrijver quadruple analogue): Sp(4,2) has 29 orbits on per-site triples,
+  so 3.0e7 S_8-orbit variables before S4 / twirl reduction (vs 116,280 for 7 qubits); a research-scale SDP, not an in-round job.
+
+- [r5s2, round 5] (family algebraic; claude-opus-5.5; strategies/r5s2.py sha256 168e4e4267, PARENT r4s1, own code (no imports);
+  1 BLAS thread.)  **Exact exhaustive enumerator** (exempt from the solved@1st-pt rule: deterministic exact solver, no seeds, no
+  random numbers used): per-site groups (Z4 / Z2^2 for d=4), elementary dual codes B enumerated in the Blokhuis-Brouwer geometric
+  picture (site subspaces L_i <= F_2^m, every hyperplane contains <= n-k-1 of them), information frame on the first n-k sites
+  (frames up to prod GL(r_i) x perms), all other sites over ALL subspaces; then index-1/2 supports D and, for index 4, EVERY
+  order-4 character phi of D with C = phi^-1{0,1}; exact K22 + R/Z phase solve (2-adic pivoting mod 2^24).
+  **Validation PASS 18/18 twice**: fresh seeds 5200-5201 (runs/*_r5s2_validate) and `--no-seed --seed0 500` (2 seeds), all
+  cases < 0.15 s.  Notable: AME(6,4) (types 4|4|22|22|22|22, 320 K22 equations) and AME(4,4) (types 4|4|4|22) are solved by the
+  NON-group union support phi^-1{0,1} with mixed Z4/Z2^2 sites, so the family-(c) mechanism is not vacuous at smaller n (LU class
+  of these states not checked; may be stabilizer up to LU).  Negatives exact: (4,2) 0.7071, (7,2) 0.8660 (phase system
+  inconsistent), (8,2), (8,3) no code -> null.
+  **AME(8,4) (runs/20261210-002925_r5s2, 2 seeds x 300 s budget, each finishes EXHAUSTIVELY in 6.2 s, returns null by rule E):**
+  the generic 2-torsion/Singleton prune leaves 5 families and every one has ZERO dual codes, so no support ever reaches the character
+  or phase stage: (c) M=4 z=2 [frames 1, nodes 103], (c) M=4 z=1 [7 frames, 34,175 nodes], (b) M=2 z=1 [1 frame, 109 nodes],
+  (b) M=2 z=0 [4 frames, 38,028 nodes], index-1 M=1 z=0 [1 frame, 217 nodes].  max_err / A_4 not applicable (no state).
+  **Saved exact checks** `analysis/r5s2_nogo_abc.py` (95 s, output `analysis/r5s2_nogo_abc.out`, ALL CHECKS PASSED):
+  Lemma 1 (exhaustive): max dim of binary [z,a,>=5] = 0,0,0,0,1,1,1,2 for z=1..8.  (a) new short proof: d(S)>=5 makes
+  S -> prod_T P_i a bijection for every 4-set T, so |S[2]| = 2^(2z_T + 4(4-z_T)) must be constant in T; it is not for 1<=z<=7
+  (table printed) -> no mixed Z4/Z2^2 stabilizer AME(8,4); z=0 is BMS, z=8 is Rains.  (b) (z,a,c) table: only elementary A with
+  z<=1, and the enumeration finds no additive (8,2^7,5)_4 (with or without a rank-1 site) -- our own proof of r4s1's Bierbrauer
+  citation (now in literature.md).  (c) (z,a,c) table: only elementary B with z in {1,2} (z=8 excluded since B[2] would be a
+  binary [8,4,5]); enumeration: none.  Independent cross-checks: z=2 by partial spreads (max 5 pairwise complementary lines in
+  PG(3,2), 6 needed); z=1 by shortening/extension (no additive (7,2^6,5)_4; the 80 frame-classes of additive (7,2^5,5)_4 codes all
+  have covering radius 3 < 4, so none extends); positive control (additive (8,2^6,5)_4 with z=0, F4-linear [8,3,5]_4 exist): 2000
+  codes found, all verified d>=5 by brute force over codewords; brute force over all subspaces vs DFS agree on existence for all
+  13 families of n=4, dmin=3.
+  **Conclusion:** every index-1 or index-2 OA support of AME(8,4) that is a group code or a union of two cosets of a group code
+  in prod G_i (G_i in {Z4, Z2^2}, any mix) is EMPTY already at the code level.  This closes r4s1's family (c) and the whole
+  index-2 union-of-two-cosets route.  Not covered: index-2 OAs that are not (unions of cosets of) group codes for a product
+  group structure, and index >= 4 supports.  No long-run jobs queued (the search is exhaustive and terminates in seconds).
+  Calibration AME(8,5) (runs/20261210-002940_r5s2_calibrate): NOT solved (exhaustive in 0.06 s: no index-1 [8,4,5]_5 support;
+  the known AME(8,5) is not an F5 index-1 OA state), as expected for this family.
+  Compute: ~22 CPU-min (1 thread), of which ~16 min were two aborted/over-long versions of the check script (an unneeded
+  re-normalised z=1 rerun with 10,795 unreduced frames), the rest: final check script 1.6 min, probes 1.7 min, validation +
+  (8,4) + calibration 0.3 min.
+
+- [r5s3, round 5] `strategies/r5s3.py` (family `global-stochastic`, PARENT `r4s3`, 24.59 KB <= 25 KB, validated hash `5297778f7d`, 1 worker thread): cyclotomic full-support cubic-phase states `psi(x) = d^(-n/2) exp(2*pi*i f(x)/q)` with `f` a degree <= 3 polynomial in the `n*log2(d)` bits (672 entangling monomials = 697 - 25 single-party local diagonal terms for (8,4), valued in `Z_8` or `Z_16`; `Z_{2d}/Z_{4d}` for non-pow2 `d`). Uses symmetry-reduced discrete PT (`Z_{n-1}_bord`, `Fstab_PSL{n-1}`, `Sub24_PSL7`, `AGL1_n`, `Z_n`, anti-unitary `Z_n_anti`/`D_n_anti`, bit-twisted `Z_n_btw`) with exact cut-orbit reduction, exact `F_p`-rank acceleration on pure prime-subgroup deg-2 states (verified to `< 4.4e-16` in `analysis/r5s3_85_fast.py`), and exact early-abort Metropolis on all cubic/non-Clifford proposals, followed by symmetry-broken full-cubic PT (`log(1+err^2)` then minimax `max_err^2 + 0.30*mean(err^2)`), continuous full-support phase polish (`|psi(x)| = d^(-n/2)`), and full-space annealed smooth-max L-BFGS + matrix-free LM polish.
+  * **Validation PASS 18/18 on fresh seeds 500..501 with `--no-seed`** (`runs/20261210-003613_r5s3_validate_noseed`, `solved@1st pt = 0/10`, every positive starts at `max_err >= 1.73`, no fallbacks): (5,2) `2.42e-16 / 6.77e-15` (2.05-2.59 s), (6,2) `8.10e-17 / 8.10e-17` (0.02-0.21 s), (4,3) `2.23e-16 / 1.89e-16` (2.54-2.65 s), (4,4) `1.44e-16 / 7.50e-17` (0.01-0.66 s), (6,4) `7.50e-17 / 7.50e-17` (0.73-11.63 s); negatives (4,2) `0.5774`, (7,2) `0.2810`, (8,2) `0.6639-0.6648`, (8,3) `0.7353-0.7368`.
+  * **Cheap test - exact non-hexacode AME(6,4) `Z_8`-cyclotomic phase state** (verified in `analysis/r5s3_analyze.py`, numerical/float64 check to `1.19e-16` entrywise across all 10 cuts): under `Z_5_bord` (`q=8`, 184 PT steps, `analysis/r5s3_log_pt_test.py` & `r5s3_analyze.py`), discrete PT found an explicit full-support `Z_8`-phase AME(6,4) state `f(b) = 4*sum_{i=1}^5 (b_{0,0}b_{i,1} + b_{0,1}b_{i,0} + b_{i,0}b_{i+2,0} + b_{i,0}b_{i+2,1} + b_{i,0}b_{i+3,1}) + 7*sum_{i=1}^5 b_{0,1}b_{i,1} (mod 8)` with `max_err = 1.53e-16`, `max |64 M M^dag - I|_{ij} = 1.19e-16`, and LU-invariant **`inv3R = 10.7500`** (`43/4`) across all 12 sampled party permutations (hexacode = `16.0000` for all 720 permutations; numerical until exact arithmetic certified). Its `7 mod 8` (`exp(-i pi/4)`) term applies five non-Clifford controlled-`T^dag` phases. In `strategies/r5s3.py`, the 200x faster `F_2`-rank branch found hexacode-class `(6,4)` (`inv3R = 16.0`) first on seeds 500-501 and 510-513 (`0.06-11.6 s`).
+  * **Target AME(8,4)** (`runs/20261210-005137_r5s3`, validated hash `5297778f7d`, 2 seeds x 300 s, 4 independent restarts of ~148 s each): no HIT. Best `s1`: **`max_err = 0.731497`** (`mean_err = 0.730975`, `min_err = 0.730214`, **`2*sum(err^2) = 37.4027`**, `|psi|_CV = 0.491`); `s0`: **`max_err = 0.732139`** (`mean_err = 0.731836`, `min_err = 0.731455`, **`2*sum(err^2) = 37.4908`**, `|psi|_CV = 0.496`). Per-stage breakdown (4 restarts, 0/4 converged in full_lbfgs, all 4/4 time-limited at `|grad| = 7.9e-3..1.7e-2`):
+    - Stage 1a symmetry-reduced discrete PT (`Z7_bord q8`: `0.9057 / 0.9640`, `2*sum(e^2) = 55.2 / 63.5`; `Fstab_PSL7 q8`: `1.0126 / 0.9897`, `A4 = 71.4 / 64.7`; `Sub24_PSL7 q16`: `1.0677 / 1.0720`, `A4 = 72.1 / 71.0`; `AGL1_8 q16`: `1.0338 / 1.0176`, `A4 = 72.2 / 71.1`).
+    - Stage 1b full 672-monomial discrete PT: severely time-limited at `114-252` steps (`max_err = 0.9702-1.0699`, `A4 = 57.4-69.5`).
+    - Stage 2a continuous full-support phase polish (`|psi| = 2^-8`): descended cleanly to **`0.7785-0.7868`** (`2*sum(e^2) = 42.24-43.21`, `|grad| = 6.5e-5..1.1e-4`), indicating a tight pure-phase floor near `0.78` from dense cubic starts.
+    - Stage 2b full-space release: `0.7315-0.7348` (`2*sum(e^2) = 37.40-37.75`), still slowly decreasing at the time limit (`|grad| ~ 1e-2`).
+  * **Calibration AME(8,5)** (`runs/20261210-004108_r5s3_calibrate`, validated hash `5297778f7d`, 600 s, 1 seed): NOT solved (`max_err = 0.819817`, `2*sum(err^2) = 45.54`, 4 restarts, time-limited). Root cause: `cprob = 0.25` triggered slow `625 x 625` cubic evals (~1.2 s/step) so full-space PT ran only 18 steps/restart, whereas pure prime-subgroup `F_5`-rank PT (`analysis/r5s3_85_fast.py`) solved AME(8,5) from a random start (`max_err = 2.0`) to `5.78e-14` in `4.6 s` (1,570 steps).
+  * **Long-run queue jobs submitted** (validated hash `5297778f7d`, 2 h each, 12 x 600 s restarts covering all 8 symmetry groups + unconverged full-cubic PT and `full_lbfgs`): `20261210-010325-1fc91b` (seed 10), `20261210-010325-9c961e` (seed 11).
+  * **Budget (rule B/C)**: 26.3 runner min (1 worker thread: validate 6.0 + (8,4) 10.1 + calibrate 10.2) + ~2.5 min off-runner diagnostics (`analysis/r5s3_diag.py`, `r5s3_pt_test.py`, `r5s3_pt_test2.py`, `r5s3_polish_test.py`, `r5s3_cubic_check.py`, `r5s3_log_pt_test.py`, `r5s3_cubic_84_exp.py`, `r5s3_85_fast.py`, `r5s3_analyze.py`, `r5s3_psl_s8_proof.py`) = ~28.8 CPU-min total.
+
+- [structure, round 5] Scripts analysis/r5_struct.py (out: r5_struct.out; A(T)/cut statistics, first run crashed only in its final
+  fingerprint-distance table, fixed afterwards, not rerun) and analysis/r5_struct2.py (out: r5_struct2.out; cut spectra, LU-overlap
+  permutation tests, (6,4) invariants). ~6.5 min wall, OMP_NUM_THREADS=4, mostly single-threaded. Shor-Laflamme A_j = sum over all
+  j-subsets of A(T), A_0 = 1 (ideal AME(8,4): A_1..4 = 0). All statements numerical.
+  **AME(6,4): round-5 hits span >= 4 LU classes, most not hexacode.** Invariant I(R) = 4096 tr[rho_R^{x3} P_sig] over all 15
+  4-subsets R (fixed round-1 sig; hexacode = 16 for all R and all relabelings). r5s1 hits (uniform |psi| = 1/64, phases in mu_4,
+  not mu_2): I = 16 on 5 R and 1 on 10 R (val s0, noseed s500 and the other noseed seeds), so **not LU-equivalent to the hexacode**
+  (Z4-phase / Z4-graph-like class). r5s2 index-2 union-support hits (nnz 128, |psi|*64 = 4*sqrt2, phases in mu_2, identical on all 5
+  seeds): I in {10.75 x9, 10.0 x5, 12.25 x1}, **not hexacode**; its I(0123) = 10.75 = 43/4 equals the value r5s3 reported for its Z8
+  cubic-phase state (full 15-R profile of that state not checked, so same class is a conjecture). r5s3 noseed s500/s100 = hexacode (16
+  everywhere); r5s3 s501: I = 16 x7, 4 x8, **another non-hexacode class**. Together with r4s3's I = 1.018 / 4.853 this strongly suggests
+  AME(6,4) has a continuum (or many) LU classes; "(6,4) solved" in validation does not mean "hexacode found".
+  **(8,4) endpoints: two distinct floors, with different defect geometry.**
+  (i) *Equalised 0.73 plateau* (exploit_r4 s1, s2, s4, s5 = 0.7285-0.7304 and r5s3 s0/s1 = 0.7321/0.7315): all 35 cut errors equal to
+  <= 1e-3, A(T) constant over every k-subset (CV <= 0.02 for k = 2,3,4), A_j ~ (1, 0, 0.0025, 0.40, 35.2-35.4, ...), 2*sum e^2 ~ 37.2-37.5,
+  and **every cut is nearly rank-deficient: ~23 of the 256 Schmidt values 256*lambda < 0.05 (min ~1e-4), top ~2.5-2.8.** Cut-spectrum
+  multisets agree to 0.10-0.22 across these states (vs 0.7-3 to other basins): **r5s3's full-space release fell into the same generic
+  plateau as exploit_r4's random/perturbed starts, it is not a new cubic-phase basin.** ex_s1 has an exact LU symmetry under the party
+  involution (01)(23)(45)(67) (LU overlap 1.0000, not under (01) 0.25 or the 8-cycle 0.07; r5s3 s1 has none of these: 0.25/0.09/0.06).
+  (ii) *Graph-derived 0.59-0.63 basins* (r4s2 s0/s1 0.585/0.590, exploit s6 0.6177, s0 0.6300, s3 0.6429, s7 0.6289): full-rank cuts
+  (min 256*lambda 0.07-0.17), A_4 = 25.4-26.5 (vs 35 for the plateau), A_3 = 0.15-0.24. Error is spread over all cuts (cut-error CV
+  0.007-0.021; s7 exactly equalised: A2(T) = 5e-4, A3(T) = 3.4e-3, A4(T) = 0.3788 for every T and all 35 cut errors 0.6288) but cut spectra still differ by up
+  to 1.34 between cuts and no tested party permutation is an LU symmetry (s7: (01) 0.26, 8-cycle 0.26, (01)(23)(45)(67) 0.12). A residual
+  3-body defect is localised on 1-2 triples in s3/s6 ((2,3,5) 0.033; (1,4,5) 0.028), the same mechanism as r4s2 s1.
+  (iii) r5s1 endpoints (0.855): selected cut exact (error 0), the rest spread (mean 0.74), cut spectra with 32-fold degeneracies
+  (code structure), A_3 ~ 1.0 concentrated on 1-2 triples ((1,6,7) 0.33; (0,1,5) 0.22 + (2,3,7) 0.18), A_2 nonzero on (6,7)/(0,5).
+  Ansatz suggestions: (1) **Rank barrier.** Minimax/full-space descents should add a per-cut log-det or sigma_min barrier
+  (e.g. -mu * sum_cuts sum log(256*lambda_i + eps)), or reject steps that create near-null Schmidt directions: the 0.73 attractor is
+  a rank-deficient equalised plateau, while every better basin keeps all cuts full rank. (2) **Z2^4-equivariant ansatz** psi =
+  (V_0 (x) ... (x) V_7) psi o pi for pi = (01)(23)(45)(67) (found exactly in a stationary point), i.e. parametrise psi on
+  Sym/Antisym of each pair (10 + 6 dims per pair) to halve the variables, seeded from the graph-derived 0.59-0.63 basins rather than the plateau.
+  (structure, round 5)

@@ -28,3 +28,7 @@ Return a short list of concrete problems found (or "none found") with file refer
   with the same descent) and say whether the (8,4) method solves them alone; check stopping tolerances can reach
   1e-9; check the returned state is the best measured iterate; for exact searches, check that sampled families are
   not already proved empty and that no-go proofs have saved scripts and cited references in notes/literature.md.
+- (Meta-review round 5) Check the long-run queue (`py -m engine.longrun status`): flag pending/running jobs whose
+  file hash does not PASS (report column; `PASS~` = line-ending-only variant is fine), jobs that re-measure a known
+  floor (README rule F), and queued calibration jobs. For each (8,4) result, say which known floor it sits on.
+  Grep each new strategy for hard-coded (8,4)-only data (adjacency lists, saved states) used outside no-seed mode.

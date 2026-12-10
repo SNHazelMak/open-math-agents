@@ -62,6 +62,10 @@ Verification status: arXiv IDs/titles/authors were checked against the arXiv API
 - **AME(8,3):** non-existent per RL paper (their ref [48]; *source unverified*, presumably shadow/Huber–Grassl).
 - **AI/numerics for (8,4):** Gupta–Kandpal–Paul–Shankar–Lakshminarayan–Dhomkar, arXiv:2612.03319 (Dec 2026): RL builds Clifford+ circuits with reward = # maximally mixed half-cuts; AME(8,5) recovered, AME(8,4) state with **68/70** four-party marginals max mixed; (8,3): 66/70. Stabilizer-class ceiling per Ball et al. Rel.: gives a ready warm start and a benchmark; nothing non-stabilizer yet.
 
+- **Additive quaternary codes (cited by r4s1 no-go (b), added by r5s2 round 5).** Blokhuis–Brouwer, *Small additive quaternary codes*, European J. Combin. 25 (2004) 161–167 (doi:10.1016/S0195-6698(03)00096-9): parameters of optimal additive codes over $\mathbb F_4$ (written $[n,k,d]$ with $k=\log_2|C|$) for $n\le12$. Bierbrauer–Edel–Faina–Marcugini–Pambianco, *Short additive quaternary codes*, IEEE TIT 55 (2009) 952–954 (extends to $n=13$; *not re-fetched, citation from memory*). Kurz, arXiv:2410.07650: optimal additive quaternary codes of dimension 3.5 completed (abstract checked Dec 2026). Rel.: r4s1's no-go (b) needs "no additive $(8,2^7,5)_4$" ($[8,7,5]$ in BB notation); **r5s2 verified this and the needed $(8,2^6,5)_4$ / $(7,2^5,5)_4$ facts by its own exhaustive enumeration** (`analysis/r5s2_nogo_abc.py`), so the no-go does not rest on the table.
+- **Delsarte duality for group codes** (used by r4s1/r5s2). Delsarte, *Four fundamental parameters of a code and their combinatorial significance*, Inform. Control 23 (1973) 407–438 (*not re-fetched*): an additive/group code $D$ is an OA of strength $t$ iff its dual (annihilator) $D^\perp$ has minimum (site) distance $\ge t+1$; holds for any finite abelian alphabet group with the character-group dual. Rel.: turns "index-$M$ strength-4 group-code support" into "dual of size $4^4/M$ with distance $\ge5$".
+- **Partial spreads in PG(3,2)** (r5s2, z = 2 case): $\mathbb F_2^4$ has at most 5 pairwise complementary 2-dim subspaces (a spread has $(2^4-1)/3=5$ lines); elementary, also verified by clique search in `analysis/r5s2_nogo_abc.py`.
+
 ## F. Physics connections
 
 - **HaPPY codes.** Pastawski–Yoshida–Harlow–Preskill, JHEP 06 (2015) 149, arXiv:1503.06237: perfect tensors (AME states) as tiles; $((7,4,4))_4$'s tensor has legs $1+7$. Rel.: contraction of smaller perfect tensors (e.g. two 5-leg ones along 1 leg) gives a rank-8 candidate; checking all 35 cuts is exact.
@@ -82,3 +86,9 @@ Verification status: arXiv IDs/titles/authors were checked against the arXiv API
 8. **Refined enumerators / pair-weight LP.** *Idea:* treat each ququart as 2 qubits; use Ball's 16-qubit picture to define split weight enumerators $(a,b)$ and impose Rains' shadow/MacWilliams positivity on the refined classes. *Why:* HG20 only used the full-ququart weight; refinement is not LU-invariant so must be formulated in an LU-averaged way. *Test:* LP/SDP on ~$10^3$ variables. *Caveat:* speculative; may collapse to HG20. *(unverified idea)*
 
 **Priority:** run 1 (hours), 2 and 3 in parallel (days), 4 as the principled middle-ground, 5 as the only route to a negative answer.
+
+- [r5s4] Block-diagonalization references used by `analysis/r5s4_sdp.py`: A. Schrijver, "New code upper bounds from the Terwilliger algebra
+  and semidefinite programming", IEEE TIT 51 (2005) 2859; D. Gijswijt, A. Schrijver, H. Tanaka, "New upper bounds for nonbinary codes based
+  on the Terwilliger algebra and semidefinite programming", JCTA 113 (2006) 1719; B. Litjens, S. Polak, A. Schrijver, "Semidefinite bounds for
+  nonbinary codes based on quadruples", Des. Codes Cryptogr. 84 (2017) 87 (Sym^n(End_G V) block structure via Schur-Weyl, used here with
+  End_G = M2 + C + C). Result: the qubit-pair (Sp(4,2)) cubic level separates ((7,1,4))_2 but not AME(8,4) (notes/findings.md r5s4).

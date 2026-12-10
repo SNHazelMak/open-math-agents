@@ -222,3 +222,66 @@
   7. Budgets OK: r4s1 ~8.7, r4s2 2.1 wall-min x 4 workers = 8.4 + 0.3 diag, r4s3 8.95 CPU-min (1 thread). Metric (engine/core.py) agrees
      with an independent einsum purity recompute on all four saved (8,4) states to 1e-6. No (8,4) hits, so LU/stabilizer and mpmath
      checks are moot this round. `engine.similarity` flags no pairs; r4s1 (exact index-2) vs r4s3 (numeric index-4 near-OA) do not overlap.
+
+- [r5s4, round 5, non-existence] **Cubic-level (3-point / Terwilliger) state-polynomial SDP does not exclude AME(8,4).** `analysis/r5s4_sdp.py minA 8 2`
+  and `gate`: with T (bordered x_u x_v <P_u P_v> Gram), W (two-copy Gram), P3 (x_w * purity), C3 (cubic MacWilliams, rank 176), pure
+  MacWilliams, under full Paulis x Sp(4,2)^8 x S_8 symmetry, min A_1+..+A_4 = 0 (Clarabel and SCS) with the ideal AME enumerator. The same
+  program excludes AME(7,2) (min 0.1575), so the formulation is not weak in general; (8,4) needs the quartic level (29 per-site triple orbits,
+  ~3e7 raw orbit variables) or extra non-symmetric structure. A per-site 3-copy Gram {P_u (x) P_v (x) P_{u+v}} psi^{x3} gives another
+  cubic constraint whose per-site algebra (dim 6, non-commutative) was built but not block-decomposed; untested. Converged (convex), not
+  time-limited.
+
+- [r5s2, round 5] **Index-1/index-2 group-code and union-of-two-cosets OA supports for AME(8,4): exhaustively EMPTY**
+  (strategies/r5s2.py sha256 168e4e4267, runs/20261210-002925_r5s2; analysis/r5s2_nogo_abc.py + .out).  No dual code B exists
+  in any of the 5 families surviving the 2-torsion prune (additive (8,2^6,5)_4 with 1-2 rank-<=1 sites, (8,2^7,5)_4 with 0-1,
+  (8,2^8,5)_4), so r4s1's family (c) never reaches the character stage; exhaustive (not sampled; no restart notion), with an
+  independent shortening/covering-radius proof for z=1 and a partial-spread proof for z=2.  Do not re-run random group-code /
+  union-of-coset support sampling (r4s1 style) for (8,4).  Open neighbours: non-group index-2 OAs; index-4 additive supports
+  (B = additive (8,2^6,5)_4 with z=0 DOES exist) where each cut is a union of K_{4,4} blocks needing 4x4 complex Hadamards.
+
+- [r5s3, round 5] **Plain `PSL(2,7)`-invariant cubic bit-polynomial phase states on `(8,4)`: dead end by exact proof** (`analysis/r5s3_psl_s8_proof.py`, <1 s). Because `PSL(2,7)` (order 168) is 3-homogeneous on 8 points with triple stabilizer `A_3` and every 3-bit monomial `b_{i,u} b_{j,v} b_{l,w}` (`u,v,w in {0,1}`) has two equal bit indices by pigeonhole, all 9 `PSL(2,7)` orbits of the 672 entangling degree <= 3 bit-monomials are strictly `S_8`-invariant. Thus every plain `PSL(2,7)`-invariant cubic phase state lies in `Sym^8(C^4)`, forcing 4-party RDM rank `<= dim Sym^4(C^4) = 35` and an exact lower bound `max_err >= sqrt(256/35 - 1) = 2.512824` (numerically `3.9004` over `Z_8` in `analysis/r5s3_pt_test.py`). Subgroups `Fstab_PSL7` (order 21, 40 orbits), `Sub24_PSL7` (`S_4`, order 24, 35 orbits), and `AGL(1,8)` (order 56, 13 orbits, breaks `S_8` at degree 3) escape this obstruction; our 4 in-round `(8,4)` restarts (`runs/20261210-005137_r5s3`) reached `max_err = 0.7315-0.7348` (`2*sum(e^2) = 37.40-37.75`) and were all 4/4 time-limited (`|grad| = 7.9e-3..1.7e-2`, unconverged, not a dead end; 2h long runs `20261210-010325-1fc91b` and `-9c961e` queued).
+
+- [Skeptic, round 5] (checks in `analysis/skeptic_r5_check.py`, ~5 CPU-min incl. one slow einsum attempt; fresh-seed no-seed reruns
+  `runs/20261210-0115{45,50,54,58}_r5s{3,1}_noseed`, seeds 5950-5951, AME_NO_FALLBACK=1, agent=skeptic). No (8,4) hit, so LU/stabilizer
+  and mpmath checks are moot. Metric: own flatten/einsum recompute matches `engine/core.py` on all 4 saved r5s1/r5s3 (8,4) states to 2e-15.
+  1. **r5s1 (8,4) path differs from the validated path (rule V, "no branching on saved files / (n,d)").** `strategies/r5s1.py:18,243`
+     hard-codes two r4s2 34/35 graphs in `_NEAR_GRAPHS[4]` (only length-28 = n=8, q=4 matches, i.e. (8,4) only), used unless
+     AME_NO_SEED=1. Both (8,4) seeds spent 100% of their time on exactly these two archive graphs (restart 1 = graph `1,2,0,1,..`,
+     restart 2 = graph `0,3,3,0,..` in both `traj_n8_d4_s{0,1}.jsonl`); the validated graph generator was never run on (8,4). So the
+     "4 restarts" are 2 graphs x 2 seeds, and findings' "No archived tensors or exact AME graph initializers are used" is misleading.
+     Seed 0's best (0.85499) appeared at t=3.1 s and ~1,900 later pairing fits never improved it; the result (0.855) is worse than the
+     parent r4s2 (0.52). The 2 h job `20261210-001033-87f6a5` starts with the same two graphs.
+  2. **r5s3's (8,4) number is the known ~0.73 / ~37 floor, not progress from the cubic PT.** Both saved states have all 35 cut errors
+     in [0.730, 0.732] (2*sum e^2 = 37.40/37.49). That is the same flat attractor as exploit_r4 seeds 1,2,4,5,8 (0.7285-0.7304,
+     37.1-37.3), r1s3 AGL (0.734-0.735, 37.4-37.7) and r3s1 (0.737, 37.26) (dead_ends lines 34-38, 57, 104). The cubic/symmetry PT
+     stages ended at 0.906-1.07; the number came from the full-space L-BFGS release (the retired "random-start local descent"
+     direction). Overlap waste: r5s3 10.1 (8,4) min + the two queued 2 h jobs (`20261210-010325-1fc91b/-9c961e`) are likely to
+     re-measure this floor.
+  3. **Hash bookkeeping (CRLF).** `strategies/r5s2.py` (168e4e4267) and `strategies/r5s3.py` (fc6f4c3f79) were rewritten CRLF->LF
+     after validation. Their content is byte-identical modulo line endings to the validated run copies fbe28e2646 / 5297778f7d. But
+     the r5s2 dead_ends entry cites `sha256 168e4e4267` for `runs/20261210-002925_r5s2`, which ran fbe28e2646, and 168e4e4267 has
+     no validation. The r5s3 2 h queue snapshots are the LF file (25,184 B, fc6f4c3f79), not 5297778f7d as the job note says.
+     `engine.report` will mark those long runs UNVALIDATED. The fix is to normalize line endings before hashing or re-validate.
+  4. **r5s3 symmetry groups behind its (8,4) runs are never exercised on a validation positive.** `_build_symmetries` (r5s3.py:58-88)
+     is formula-driven, not an explicit (n,d) branch. But `Sub24_PSL7` needs n-1 >= 7 and `AGL1_8` needs a prime-power n >= 5, so on
+     the suite they appear only for (8,2)/(8,3) negatives. Positives (4,4)/(6,4) are solved in <1 s by Z3_bord/Z5_bord PT (my reruns:
+     first point 1.0-1.73, so not solved at init). Validation passes, but it is easy relative to (8,4). The (8,5) calibration with
+     this hash failed (0.8198). The "AME(8,5) in 4.6 s" claim comes from off-runner `analysis/r5s3_85_fast.py`, not r5s3.py.
+  5. **r5s3 budget (rule B) is likely under-reported.** The 28.8 CPU-min total lists 7 off-runner scripts at ~2.5 min. It omits
+     `analysis/r5s3_cal_and_84_check.py`, `r5s3_cubic_check.py`, `r5s3_polish_test.py` and `r5s3_pt_test2.py`, several of which run
+     (8,4)/(8,5) PT, and an earlier validated hash bac6bf68f9. It is probably at or over 30.
+  6. **Long-run queue spent on a FAIL hash.** `exploit_r4` 0533c811c2 FAILS validation ((6,4)), yet it has 48.2 queue-min of (8,4)
+     runs and still has many 6-min jobs pending ahead of the validated r5s3 2 h jobs (`py -m engine.longrun status`). README B
+     allows queue jobs only for validated files.
+  7. Verified, no problem: r5s3's non-hexacode AME(6,4) Z_8 phase state (findings line 373). I rebuilt it from the printed f
+     (either bit order) and got max_err 2e-15. Its Kempe invariant (A|B|C two-party groups, 3 copies) is 43/16384 on all 15
+     pairings, against 1/256 for the hexacode. So it is not LU-equivalent to the hexacode under any party permutation, and since
+     43/16384 is not a power of 1/2 it is non-stabilizer (consistent with inv3R = 10.75). r5s1/r5s3 (4,4)/(6,4) reproduce on fresh
+     seeds 5950-5951 with --no-seed and AME_NO_FALLBACK=1 (8/8 hits, first points 0.93-1.73). r5s2 is exact and declares it, so
+     20/20 solved@1st pt is exempt. Its no-go script and .out are saved, and Blokhuis–Brouwer and Delsarte are in literature.md.
+     r5s4's "LP gives 0 for AME(7,2)" is consistent: the pure AME(7,2) enumerator (1,0,0,0,35,42,28,22) has a non-negative
+     Rains shadow (my check). r5s3's PSL(2,7) => S_8 orbit argument checks out (by-hand count, not scripted: 9 orbits, 672 monomials; each PSL orbit size equals the S_8 orbit size).
+  8. Similarity: no flagged pairs. The real overlap is semantic, not textual: r5s3 full-space release, exploit_r4 and r4s3 all
+     land in the same 0.73 basin (item 2). r5s1 and r5s2 are both "code-support" but do not overlap (continuous syndrome
+     pairing on graph codes vs exact enumeration of additive dual codes). Claims.jsonl entries match the code, except r5s1's
+     seeding entry, which understates that the archived graphs are the only (8,4) inputs (item 1).
