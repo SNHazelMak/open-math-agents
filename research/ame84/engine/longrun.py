@@ -68,8 +68,8 @@ def _claim():
     jobs = []
     for p in DIRS["pending"].glob("*.json"):
         try:
-            jobs.append((-json.loads(p.read_text(encoding="utf-8")).get("priority", 0), p.name, p))
-        except (OSError, json.JSONDecodeError):
+            jobs.append((-int(json.loads(p.read_text(encoding="utf-8")).get("priority", 0) or 0), p.name, p))
+        except (OSError, json.JSONDecodeError, ValueError, TypeError):
             continue
     for _, name, p in sorted(jobs):
         try:

@@ -177,3 +177,28 @@ To run a round, call the `ame84-round` workflow (source in `orchestrator/ame84-r
 
 
 
+
+## 11. Architecture v2 (2026-12-10): AlphaEvolve islands + Aletheia proof track
+
+Chosen from the user's Tier S survey. Rounds of large searcher agents are paused, and two lanes replace them:
+
+- **Program evolution** (`engine/evo.py`, workflow `ame84-evolve`, prompt `agents/mutator.md`):
+  - **Islands:** four, seeded from validated programs: deform (r6s1), nearoa (r4s3), halfcut (r5s1), phasepoly (r5s3).
+  - **Mutations:** cheap models at low effort make one-shot edits (pilot 1 measured about 0.7 credits each).
+  - **Gate:** no seeds allowed. A candidate must solve AME(4,4) and AME(6,4) and report no hit on AME(8,3).
+  - **Fitness:** the max_err of one 180 s (8,4) run.
+  - **Warm vs cold:** deform and nearoa (exploitation) warm-start from the shared best state `evo/best_state.npy`
+    through `problem.init_state` (rule W), and a winner replaces that state. Halfcut and phasepoly stay cold
+    (exploration).
+  - **Migration:** every 25 evaluations, the best program migrates to the weakest island.
+  - **Noise:** measured by replicate evaluations (`py -m engine.evo noise`).
+  - **Throughput:** limited by CPU (4 workers × 2 threads), not credits.
+- **Aletheia proof track** (workflow `ame84-aletheia`): a generator (Claude Opus 5.5, high effort), an adversarial
+  verifier (GPT-6.2 Sol, high effort, re-runs the scripts), and a reviser (Claude Opus 5.5, medium effort). Honest
+  failure is an acceptable outcome. Output goes to `notes/aletheia/<slug>/`.
+- **Lessons:**
+  - A cold, short fitness cannot see deep basins. Under the fixed protocol, r6s1's program scores 0.752 while its
+    best state is 0.5059, hence the warm islands.
+  - `AME_NO_FALLBACK` silently disabled checkpoint loaders.
+  - Never kill `engine.evo` processes by pattern: that also killed the workflow's wait step.
+  - Do not register workflows while a run is active.

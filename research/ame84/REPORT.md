@@ -9,10 +9,10 @@ live in `notes/`; numbers here should be traceable to `leaderboard.jsonl` / `run
 
 ## Progress
 
-**Best error so far: max_err = 0.5212** (r4s2, GPT-6.2 Sol, hash 3d4e9ca7ad, seed 0; Σerr² 7.89; 0 = AME state,
-numerical solutions reach ~1e-13). It came from the post-round-4 long-run continuation of the r4s2 basin
-(run 20261209-234632_r4s2), which stopped by itself after 87 s of a 2 h budget, so it is **unconverged**. Its validation
-PASS tested the seed screen, not the descent. Round 5 did not improve it.
+**Best error so far: max_err = 0.5059** (r6s1, GPT-6.2 Sol, hash aff9255b5a, seed 0, run 20261210-013736_r6s1;
+Σerr² 8.22, all 35 cuts full rank; 0 = AME state, numerical solutions reach ~1e-13). It is a 300 s, single-restart
+**continuation of the r4s2 0.5212 graph basin** (warm start loaded from runs/, see rule W), still improving at the
+cutoff, so **time-limited**. The hash passes no-seed validation, but that path does not load checkpoints.
 
 ![Best error vs round](figures/progress.png)
 
@@ -22,68 +22,74 @@ AME(8,2), which does not exist. Right: smallest $\sum_\text{cuts}\text{err}^2$. 
 | round | best this round | best so far | min Σerr² | note |
 |---|---|---|---|---|
 | 1 | 0.6527 | 0.6527 | 13.76 | PSL(2,7)-invariant critical point (r1s3) |
-| 2 | 0.6527 | 0.6527 | 6.00 | same PSL point again (r2s1); r2s3 quantized points with 28–29 exact cuts but max_err 1.0 |
+| 2 | 0.6527 | 0.6527 | 6.00 | same PSL point again (r2s1); r2s3 quantized points: 28–29 exact cuts but max_err 1.0 |
 | 3 | 0.6240 | 0.6240 | 9.77 | r3s2 smooth-max descent from near-stabilizer seeds (time-limited) |
 | 4 | 0.5212 | 0.5212 | 7.89 | r4s2 graph-seeded minimax: 0.5848 in-round, 0.5212 in a long-run continuation |
-| 5 | 0.6177 | 0.5212 | 13.09 | no improvement: exploit_r4 sampler (failing hash) 0.6177; r5s3 0.7315 = known 0.73 plateau; r5s1 0.855; r5s2/r5s4 exact, no states |
+| 5 | 0.7315 | 0.5212 | 18.70 | no new best; r5s3 = 0.73 plateau, r5s1 0.855; r5s2/r5s4 exact, no states |
+| 6 | 0.5059 | 0.5059 | 8.22 | r6s1 log-det-barrier continuation of the 0.5212 basin (−2.9%); r6s2 0.6195; r6s3 SDP feasible |
 
-`engine.progress` lists exploit_r4 under "round 0"; it ran in round 5 (attribution bug, see System lessons).
-**Stall rule S2: 1 round** with < 10% improvement since the round-4 stall review reset the count → not triggered.
+Round 6 improved by 2.9% (< 10%). **Stall rule S2: 2 rounds** below 10% since the round-4 reset → not triggered,
+but round 7 triggers a stall review unless it reaches max_err ≤ 0.455.
 
-## Status (after round 5)
+## Status (after round 6)
 
 | | |
 |---|---|
-| Best (8,4) max_err | **0.5212** (r4s2 long run); best validated-hash result 0.7315 (r5s3, on the 0.73 plateau) |
-| (8,4) hits | none (35 logged (8,4) runs) |
-| `engine.progress` | **CONTINUE**. S1 success no; S2 stagnation 1 round → no; S3 coverage 4 families (symmetry-subspace, code-support, seeded-deformation, global-stochastic) → no; S4 calibration "no" in progress, **but r5s1 (validated 2507767612) solved AME(8,5) to 8.84e-14 via the queue** (affine/stabilizer-type solution, so weak evidence); S5 budget no |
-| Validated file versions (round 5) | r5s1 2507767612 (36/36, no-seed), r5s2 fbe28e2646 (exact solver), r5s3 5297778f7d (18/18, no-seed); exploit_r4 0533c811c2 **FAILS** (6,4) |
-| Closed this round | index-1/2 group-code supports for (8,4) (r5s2 exhaustive, 6.2 s per run; no-gos scripted) |
-| Credits | 4,652 logged through round 4 (round 5 not yet logged) |
+| Best (8,4) max_err | **0.5059** (r6s1 continuation, time-limited); best from a fresh generator: 0.6195 (r6s2 s1, buggy-selection hash 58d00d8a5b) |
+| (8,4) hits | none (54 logged (8,4) runs incl. 16 evo-pilot runs) |
+| `engine.progress` | **CONTINUE**. S1 success no; S2 stagnation 2 rounds → no; S3 coverage 4 families (symmetry-subspace, code-support, seeded-deformation, global-stochastic) → no; S4 calibration YES (r5s1 solved AME(8,5)); S5 budget no |
+| Validated (round 6) | r6s1 aff9255b5a (no-seed 18/18 + evo gate), r6s2 8d55a8f12b (18/18; queued 2548765a67 is a line-ending variant). All round-6 validations used seed0 600 instead of rule-V 6100/6200 |
+| Retired this round | cubic/3-copy state-polynomial SDP for (8,4) (r6s3: strictly feasible) |
+| Queue | r6s1 2 h job 986f50 pending (restarts from 0.5212, not 0.5059); two r6s2 2 h coverage jobs on the 0.52–0.64 floor; r5s1/r5s3 2 h jobs running; 90 exploit_r4 jobs paused (failing hash) |
+| Credits | 8,415 logged (`engine.progress`); evo pilot running (cap 1,500) |
 
 ## What works
 
-- **Graph-seeded minimax deformation (r3s2 → r4s2 → exploit_r4)**: 0.6240 → 0.5848 → 0.5212; exploit_r4's graph starts
-  reach 0.6177–0.6429 with full-rank cuts. All runs time-limited or self-stopped early, so the floor is unknown.
-- **Exact enumeration with scripted no-gos (r5s2)**: exhaustive in seconds, solves (6,4) and (4,4) on non-group union
-  supports, and closes index-1/2 group-code supports for (8,4).
-- **Validation that tests the method**: r5s1 and r5s3 pass with no seeds (0/20 and 0/10 solved at the first point);
-  skeptic reproduced (4,4)/(6,4) 8/8 on fresh seeds 5950–5951.
-- **Metric**: skeptic's independent recomputation matches `engine/core.py` on all four saved round-5 (8,4) states (2e-15).
+- **Graph-seeded minimax deformation (r3s2 → r4s2 → exploit_r4 → r6s1)**: 0.6240 → 0.5848 → 0.5212 → 0.5059. Every
+  step is a time-limited continuation of the same basin, so the floor is unknown; gains are shrinking (−11%, −3%).
+- **Exact enumeration with scripted no-gos (r5s2)**: closes index-1/2 group-code supports for (8,4) in seconds.
+- **No-seed validation**: r6s1 and r6s2 solve (4,4)/(6,4) from random phases (0/10 solved at the first point); the
+  skeptic re-ran both on fresh seed 6950 with `AME_NO_SEED=1 AME_NO_FALLBACK=1` (0.5–12 s per case).
+- **Metric**: skeptic's SVD recomputation matches `engine/core.py` to ~1e-15 on the round-6 (8,4) states.
 
 ## What does not work (and why we think so)
 
 | Approach | Result | Evidence strength |
 |---|---|---|
 | Cyclic / relaxed projections (ap_polar, r1s1) | AME(6,4) floor 0.56–0.94 | ~14 runs; retired |
-| Random-start local descent (r1s2, r4s2 descent) | (6,4) 0.51–0.62, (4,4) 0.14 | converged restarts; retired |
+| Random-start local descent (r1s2, r4s2 descent) | (6,4) 0.51–0.62 | converged restarts; retired |
 | Plain PSL(2,7)/AGL(1,8) symmetry subspaces | 0.6527 / 0.73–0.78 | many converged restarts, rounds 1–3 |
 | Pauli-twisted subspaces (r3s1) | 1.34–1.67 | 23 subspaces, converged; provably empty |
 | Linear F_q code supports (r2s2) | 0.7205 | 2 × 150 s, 9 restarts each |
-| Index-4 near-OA + full-space release (r4s3) | 0.7326 | 2 × 150 s, time-limited |
-| Index-1/2 group-code supports (r4s1, r5s2) | no support exists | exhaustive enumeration + scripted no-gos (a)–(c) |
-| Cyclotomic cubic phase states (r5s3) | PT 0.91–1.07, pure-phase 0.78, full-space 0.7315 | 4 restarts; PT time-limited, pure-phase stationary (|grad| ~1e-4), release time-limited |
-| Half-cut syndrome ansatz on two hard-coded graphs (r5s1) | 0.855 | 4 restarts, best at t = 3 s, no improvement after ~1,900 fits |
-| Random/perturbed starts in any full-space descent | 0.7285–0.7304 plateau | exploit_r4 4 × 6 min, r5s3 2 runs, r1s3/r3s1 |
-| Cubic state-polynomial SDP (r5s4) | feasible for (8,4): does not decide | AME(7,2) gate passed (0.1575 > 0) |
+| Index-4 near-OA + full-space release (r4s3) | 0.7326 (0.645 in a 2 h job) | time-limited |
+| Index-1/2 group-code supports (r4s1, r5s2) | no support exists | exhaustive enumeration + scripted no-gos |
+| Random dives over index-4 additive supports (r6s2) | engine 0.6195 / 0.670 | ~48 converged restarts on ~50 of ~1,300–2,700 classes; selection bug (unnormalised scoring), not exhaustive |
+| Cyclotomic cubic phase states (r5s3) | 0.7315 | 4 restarts; partly time-limited |
+| Half-cut syndrome ansatz (r5s1) | 0.855 | 4 restarts, stalled at t = 3 s |
+| Random/perturbed starts in any full-space descent | 0.7285–0.7304 plateau | exploit_r4 4 × 6 min, r5s3, r1s3/r3s1 |
+| Evo pilot, 180 s cold fitness (12 mutants + 4 seeds) | 0.748–0.976 | 1 run each, time-limited; fitness protocol cannot see the 0.5 basin |
+| Cubic (r5s4) and 3-copy (r6s3) state-polynomial SDPs | feasible for (8,4): does not decide | gates pass; retired |
 
-Lesson: two attractors dominate; random starts fall into a rank-deficient 0.73 plateau, graph seeds reach full-rank
-0.52–0.64 basins. Seeds matter more than optimisers.
+Lesson: random starts fall into the rank-deficient 0.73 plateau; graph seeds reach full-rank 0.52–0.64 basins; only
+continuation of one graph basin has gone below 0.52.
 
 ## Mathematical observations
 
 - **(certified, elementary)** An AME(8,4) state has ⟨P⟩ = 0 for every non-identity Pauli on ≤ 4 parties (r3s1).
 - **(exact, scripted: analysis/r5s2_nogo_abc.py)** No additive (8,2^6,5)_4 code with 1–2 rank-≤1 sites, and no
-  (8,2^7,5)_4 or (8,2^8,5)_4 code exist, so index-1/2 group-code OA supports cannot carry AME(8,4); not yet human-reviewed.
+  (8,2^7,5)_4 or (8,2^8,5)_4 code, so index-1/2 group-code supports cannot carry AME(8,4); not yet human-reviewed.
 - **(exact, structure r4)** 34/35 F4 graph states: A = (1,0,0,0,30,720,4800,20880,39105), covering radius 4.
-- **(numerical)** The 0.73 plateau: all 35 cut errors equal, A(T) constant per subset size, A_4 ≈ 35.3, ~23/256
-  near-zero Schmidt values per cut. Graph-derived basins: full-rank cuts, A_4 = 25–26.5, residual 3-body defect on
-  1–2 triples. One plateau state (exploit s1) is LU-invariant under (01)(23)(45)(67).
-- **(numerical)** AME(6,4) has at least four non-hexacode LU classes among validation hits (invariant 16 for hexacode;
-  r5s1 1/16, r5s2 10–12.25, r5s3 4/16, r4s3 1.02/4.85). r5s3's Z8-phase state was rebuilt by the skeptic (2e-15) and
-  is not LU-equivalent to the hexacode (Kempe invariant 43/16384 vs 1/256), hence non-stabilizer.
-- **(numerical, SDP)** The cubic (Terwilliger-level) state-polynomial SDP is feasible for (8,4) with enumerator
-  (1,0,0,0,0,840,4620,21000,39075); it excludes AME(7,2) (0.1575). Quartic level is research-scale.
+- **(numerical)** 0.73 plateau: all 35 cut errors equal, ~23/256 near-zero Schmidt values per cut, A_4 ≈ 35.
+- **(numerical, structure r6)** Every full-rank basin below 0.62 (r4s2 s1, exploit s3/s6, r6s1 s0, r6s2 s1) lowers
+  A_4 to 14–21 by paying a weight-3 defect on one or two disjoint triples; in the 0.5059 state these are {0,5,7} and
+  {1,2,3}. Its A(T) fingerprint is invariant under a 6-element group generated by (0 5 7)(1 2 3) and
+  (0 2)(1 7)(3 5)(4 6), and cut errors are constant on its orbits; the 3-cycle is NOT confirmed as an LU symmetry of
+  the state (overlap test 0.763).
+- **(numerical, SDP)** The 3-copy Gram SDP (r6s3) stays strictly feasible for (8,4): its equations vanish exactly in Q
+  at a rational point and positivity was checked in 50-digit arithmetic (worst eigenvalue −4e-48, so not an exact
+  proof). Its gate negatives are already excluded by linear constraints, so the new constraints were not shown to bite.
+- **(numerical)** AME(6,4) validation hits include several non-hexacode LU classes; round 6 adds full-support
+  generic-phase (r6s1) and 256-entry equal-modulus non-stabilizer (r6s2) solutions.
 
 ## Already ruled out by literature (not by us)
 
@@ -92,23 +98,25 @@ F4 stabilizer and additive codes (Ball–Moreno–Simoens 2025); Z4 stabilizer; 
 
 ## System lessons (multi-agent process)
 
-- Rounds 1–3: duplicated descent → repeats banned; credit cap mid-round → prompts snapshotted; validation/(8,4) path
-  mismatch → rules on fallbacks and calibration.
-- Round 4: PASS via exact seeds (20/20 solved at the first point) → no-seed validation, relative tolerances, best-iterate
-  return, enumeration over sampling.
-- Round 5: (a) r5s1 hard-coded two (8,4) graphs, so its (8,4) path was unvalidated; (b) r5s3's best was a re-measured
-  known floor, and two 2 h jobs were queued on it; (c) a failing sampler (exploit_r4) holds ~3 h of queue ahead of
-  validated jobs; (d) CRLF→LF re-saves broke hash trust; (e) a queued AME(8,5) hit was invisible to the S4 gate;
-  (f) progress puts non-`rNsM` runs in "round 0"; (g) r4s2's 2 h jobs used 87 s. Fixes: README rules F (known floors)
-  and Q (queue hygiene), searcher step 6, skeptic queue audit, report `PASS~` line-ending trust and AME(8,5)-as-
-  calibration. Pending for the orchestrator: progress round attribution/S4 counting, queue priorities.
+- Rounds 1–4: duplicated descent → repeats banned; seed-solved validation → no-seed validation; sampling → enumeration.
+- Round 5: hard-coded (8,4) data, floors re-queued, failing sampler in the queue → rules F and Q.
+- Round 6: (a) the searcher prompt said `--seed0 {{ROUND}}00`, contradicting rule V (1000·N+100·M), so all agents used
+  600; (b) the round-5 direction "continue from checkpoints" contradicted rule V's ban on saved-file reads, so the best
+  result's (8,4) path was never validated (and its queued job restarts from the older state); (c) r6s2 logged a metric
+  on unnormalised vectors (logged 0.528 vs engine 0.6195, ~15% NaN points) and its claim said "exhaustive" while the
+  code sampled; (d) r6s2 ~32 CPU-min (budget 30), 9.5 of it on an aborted classification; (e) the evo pilot's 180 s
+  cold fitness lands every program near the 0.75 plateau. Fixes: report "rule-V seed0" column, "loads runs/" marker,
+  "Rule L" section and NaN-safe trajectories; README rule W (declared warm starts) and claims-track-code; searcher
+  step 2 seed formula and step 7; skeptic checklist.
 
-## Next directions (round 6)
+## Next directions (round 7)
 
-1. **algebraic** (extends r5s2): exhaustively classify index-4 additive supports D = B^⊥ (B an additive
-   (8,2^6,5)_4 code with z = 0) and solve the per-class 35×64 K_{4,4} block conditions with the non-quadratic
-   F4(a) Hadamard family; no-seed validation on the (6,4) analogue.
-2. **seeded-deformation** (extends r4s2/exploit_r4): minimax from the full-rank 0.52–0.64 checkpoints with a per-cut
-   log-det Schmidt-rank barrier and optional (01)(23)(45)(67) LU-equivariance, LM polish, long runs that use their budget.
-3. **non-existence** (extends r5s4): block-decompose the 3-copy Gram positivity {P_u⊗P_v⊗P_{u+v}}ψ^{⊗3} and test (8,4),
-   gated on excluding AME(7,2) and staying feasible on the positives.
+1. **symmetry-subspace** (lineage extension of r6s1, new group): descend inside states with an exact LU-twisted
+   symmetry under (0 5 7)(1 2 3) (optionally with (0 2)(1 7)(3 5)(4 6)), free local unitaries as parameters, seeded
+   under rule W from the symmetrised 0.5059 state and from fresh graph seeds; 9 cut orbits to equalise.
+2. **seeded-deformation** (extends r6s1): controlled floor test from the 0.5212 checkpoint — equal-budget runs with/
+   without the log-det barrier and with A_3(T) pinned to 0 on {0,5,7},{1,2,3}; if pinned runs return to 0.59–0.62,
+   the gain is the triple escape; run ≥ 2 h actually used via rule W.
+3. **algebraic** (extends r6s2): enumerate all index-4 additive (8,2^6,5)_4 z = 0 classes exactly (invariant bucketing
+   before canonical forms, offline analysis script on the queue) and run the exact F4(a) second-difference pairing
+   CSP per class, turning sampling into an exhaustive negative or a candidate support.

@@ -20,6 +20,9 @@ class Problem:
             subsets = [c for c in subsets if 0 in c]
         self.cuts = [(list(c), [j for j in range(n) if j not in c]) for c in subsets]
         self.shape = (d,) * n
+        # Declared warm start (README rule W): set by the runner from AME_INIT; strategies may start from it.
+        self.init_state = None
+        self.init_from = None
 
     def random_state(self, rng: np.random.Generator) -> np.ndarray:
         psi = rng.normal(size=self.shape) + 1j * rng.normal(size=self.shape)

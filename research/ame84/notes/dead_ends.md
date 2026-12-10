@@ -285,3 +285,70 @@
      land in the same 0.73 basin (item 2). r5s1 and r5s2 are both "code-support" but do not overlap (continuous syndrome
      pairing on graph codes vs exact enumeration of additive dual codes). Claims.jsonl entries match the code, except r5s1's
      seeding entry, which understates that the archived graphs are the only (8,4) inputs (item 1).
+
+- [r6s2, round 6] Exhaustive isomorphism classification of additive (8,2^6,5)_4 z=0 codes (index-4 supports) inside a runner
+  budget: not feasible with r6s2's canonical form (1.37M frame-normalised leaves, ~500-1,070 leaves per class, 0.8-2.8 s per
+  class -> ~45-90 CPU-min). Numerically, 50 converged restarts on ~50 distinct supports (2 x 300 s, `20261210-105948_r6s2`) gave
+  best 0.6195 (full rank, three error bands) and per-support L2 floors 2*sum e^2 = 16-22 with error concentrated on few cuts; no
+  support approached 0. Not a dead end for the family (only ~2-4% of classes covered); queued `20261210-111627-af26d4`,
+  `20261210-111631-48569e` for coverage. The exact F4(a)-pairing CSP (per block: a row-pair difference delta in A_T is matched
+  to a column subgroup beta in B_T with second difference Delta_delta Delta_beta theta = 1/2 on the block; generic F4(a) gives
+  18 (delta1, beta1, beta2) patterns per block, 2,240 blocks) was formulated but not run: needs a propagation solver.
+
+- [r6s3, round 6, non-existence; extends r5s4] **Complete cubic-level state-polynomial SDP (T + W + P3 + C3 + 3-copy Gram `K30` +
+  conjugate 3-copy Gram `K21` + MacWilliams) for AME(8,4): DEAD END BY EXACT FEASIBILITY PROOF** (`analysis/r6s3_sdp3.py`,
+  `certify/r6s3_sdp3_gate.json`, `certify/r6s3_ame84_feasible_cert.json`). Convex problem (no restart notion; Clarabel and SCS agree
+  to 8 digits on the 3D AME hull). While `K30` cuts the 3D feasible volume on the exact rational AME(8,4) affine hull (`nw = 3`) by
+  80.4% (5.1x) and `K21` alone already certifies `AME(7,2)` (`minA = 0.157464`), a strictly interior 3D spectrahedron survives for
+  `AME(8,4)` (`lam = +0.014955`, Clarabel & SCS). Exhibited an explicit rational point `t_q = (701/10^12, 267/2*10^11, 919/5*10^11)`
+  satisfying all 2,174 exact rational equations identically (`0` in `Q`) where all 380 unreduced PSD blocks (`T, W, K30, K21`) have
+  50-digit `mpmath` `worst_rel_eig >= -4.17e-48` and `min_active_pos_rel_eig >= +0.08086`. Because every other 3-copy Pauli sector
+  `u+v+w = c` is unitarily equivalent to `K30`/`K21` and `Paulis x Sp(4,2)^8 x S_8 x conj` twirling is lossless by convexity, NO
+  further cubic-moment (3-copy) symmetry-reduced SDP can decide `AME(8,4)`. Any SDP non-existence proof must move to quartic
+  (4-copy / 4-point) moments or break the symmetry to target a restricted subclass (e.g. a specific symmetry group or code support).
+
+- [Skeptic, round 6] (script `analysis/skeptic_r6_check.py`; fresh-seed no-seed re-runs `runs/20261210-11592{4,8}_r6s2_noseed`,
+  `runs/20261210-11593{1,2}_r6s1_noseed`, seed 6950, AME_NO_SEED=1 + AME_NO_FALLBACK=1, agent=skeptic; ~2.5 CPU-min total.)
+  No (8,4) hit, so no LU/stabilizer or mpmath check was needed. Independent SVD recomputation matches the engine to 1e-15:
+  r6s1 s0 max 0.5059006, min 0.3476811, 2*sum e^2 16.44487, min 256*lambda 0.24369; r6s2 s1 max 0.6195103, min 0.54800,
+  2*sum e^2 22.788, min 256*lambda 0.322, 1024 nonzeros. Fresh-seed no-seed (4,4)/(6,4): r6s1 solves both (1.0e-10/9.7e-11,
+  0.5-5 s), r6s2 solves both (6e-14/7e-16, 12 s), so neither positive is solved by a seed. Problems:
+  1. r6s2 (8,4) results come from hash `58d00d8a5b`, which has a normalisation bug (fixed in `8d55a8f12b`): the internal
+     best-state selection and logged errors used the unnormalised amplitude vector. Logged best_max_err is 0.5594 (s0) and
+     0.5279 (s1) while the engine measures the returned states at 0.6700 and 0.6195; 26/172 and 28/185 trajectory points log
+     max_err = NaN. The trajectory is not the engine metric (rule L), and the returned state is not necessarily the lowest
+     normalised iterate. The queue note "endpoints 0.53-0.72" probably quotes the unnormalised numbers. The 10.3 CPU-min of
+     (8,4) compute is uninformative about per-support floors.
+  2. r6s2 `notes/claims.jsonl` (both entries) says "exhaustive over classes" and "deterministic class enumeration". The code does
+     random DFS dives deduped by an invariant, about 50 supports out of an estimated 1,300-2,700 classes. The claim does not
+     match the code. Also, 9.5 CPU-min went on the aborted classification, which produced nothing usable.
+  3. r6s2 queued two 2 h coverage jobs (`af26d4`, `48569e`) on a method whose best (8,4) value (0.6195) lies inside the known
+     graph-derived 0.52-0.64 range (rule F). The "class coverage" justification is reasonable, but the jobs will log the same
+     unnormalised-bug-free metric only because the file was fixed. The queue hash `2548765a67` has no runs. It is a CRLF-only
+     variant of PASS `8d55a8f12b` (checked with `git diff --ignore-cr-at-eol`), so it is acceptable, but the report cannot show
+     PASS~ for it.
+  4. r6s2 used about 32 CPU-min, over the rule B budget of 30 (self-reported).
+  5. Seeds: rule V asks for `--seed0 1000*round+100*k` = 6100/6200/6300. Both r6s1 and r6s2 used 600. r6s2 reused r6s1's seeds,
+     so the report shows "fresh seeds NO" for every r6s2 hash.
+  6. r6s1 (8,4) takes a different code path from validation (rule V, "no branching on saved files"). `_checkpoints()` globs
+     `runs/*_r4s2` and `runs/*_exploit_r4` state files. Seed 0 starts from `20261209-234632_r4s2/state_n8_d4_s0.npy` (hash
+     `3d4e9ca7ad`, INCOMPLETE). Seed 1 starts from `20261210-005218_exploit_r4/state_n8_d4_s6.npy` (hash `0533c811c2`, FAIL).
+     The checkpoint path of the final hash `aff9255b5a` was only validated in no-seed mode, where it is disabled. Earlier
+     `bcddd4b9f0` was validated with seeds. Each seed also spends 27-34 s screening a random graph and then discards it.
+  7. Rule F placement: r6s1 s0 0.5059 is a 300 s time-limited deformation of the r4s2 0.52117 graph basin. The best was still
+     improving at t=303/303 s, with 1 restart. That is an incremental move inside the known graph-derived basin, not a new basin.
+     r6s1 s1 0.6176 re-measures the exploit_r4 0.6177 floor exactly (5 CPU-min wasted). r6s2 0.6195/0.670 lies inside the
+     0.52-0.64 range. The queued r6s1 2 h job (`986f50`, seed 0) does not resume from the 0.5059 state, because the glob excludes
+     r6s1 runs. It redoes the same 300 s from 0.52117 and then continues. That is acceptable, but its note "continue beyond the
+     short trajectory" is only approximately true.
+  8. r6s3 (analysis only, no runner records, so the 15.9 CPU-min is self-reported; certify `total_s` 331 s is consistent). The
+     "exact feasibility proof / strictly feasible" claim is overstated. The PSD check is 50-digit floating point with worst
+     eigenvalues of -4.2e-48 (hull-forced kernels). That is not an exact proof of PSD at the rational point; it would need an
+     exact kernel or LDL argument. Separately: the 80.4% volume cut is Monte Carlo from 547 vs 107 hits (roughly +/-10%
+     relative), so do not quote 3 digits. The gate's only negatives, (4,2), (7,2) and (8,2), are already excluded by the
+     linear MacWilliams/shadow part ((7,2) is "linearly inconsistent in exact Q"), so the gate never tests whether K30/K21 add
+     discriminating power. The cert's raw lam values are 0.01882 and 0.00508. The findings quote 0.055388 and 0.014955 in
+     "normalized gate coords". The ratio (3.7x) agrees.
+  Overlap: r6s1 (seeded deformation), r6s2 (additive-support phase CSP) and r6s3 (SDP) do not overlap. similarity flags only
+  r5s2 vs r6s2 at 0.07 (lineage). No hard-coded (8,4) adjacency or state literals in r6s1, r6s2, or the imported r4s2 `_Graph`.
+  CPU estimates (report wall x 1 thread + analysis): r6s1 ~24.4, r6s2 ~32 (over), r6s3 ~15.9 (unverifiable).

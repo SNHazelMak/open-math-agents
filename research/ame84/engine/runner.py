@@ -47,6 +47,17 @@ def load_strategy(path: str):
 
 def run_one(mod, n, d, seed, budget, run_dir: pathlib.Path, agent: str):
     problem = Problem(n, d)
+    init_err = None
+    init_path = os.environ.get("AME_INIT")
+    if init_path and not os.environ.get("AME_NO_SEED"):
+        try:
+            psi0 = np.load(init_path)
+            if psi0.shape == problem.shape:
+                problem.init_state = psi0 / np.linalg.norm(psi0)
+                problem.init_from = init_path
+                init_err = problem.metrics(problem.init_state)["max_err"]
+        except (OSError, ValueError):
+            pass
     rng = np.random.default_rng(seed)
     traj = (run_dir / f"traj_n{n}_d{d}_s{seed}.jsonl").open("w")
     t0 = time.time()
@@ -73,6 +84,7 @@ def run_one(mod, n, d, seed, budget, run_dir: pathlib.Path, agent: str):
         "budget_s": budget, "elapsed_s": round(time.time() - t0, 2), "status": status,
         "final_max_err": final["max_err"], "final_mean_err": final["mean_err"],
         "hit": bool(final["max_err"] is not None and final["max_err"] < HIT_TOL),
+        "init_from": problem.init_from, "init_err": init_err,
     }
 
 
@@ -89,10 +101,13 @@ def main():
     ap.add_argument("--informational", action="store_true", help="run informational hard cases (AME(4,6))")
     ap.add_argument("--no-seed", action="store_true",
                     help="set AME_NO_SEED=1: strategies must not start from stored/exact solutions (validation rule V)")
+    ap.add_argument("--init", help="declared warm start (rule W): path to a state .npy; sets AME_INIT, exposed as problem.init_state")
     ap.add_argument("--agent", default=os.environ.get("AME_AGENT", "human"))
     args = ap.parse_args()
     if args.no_seed:
         os.environ["AME_NO_SEED"] = "1"
+    if args.init:
+        os.environ["AME_INIT"] = str(pathlib.Path(args.init).resolve())
 
     mod = load_strategy(args.strategy)
     stamp = time.strftime("%Y%m%d-%H%M%S")

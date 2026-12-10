@@ -21,7 +21,8 @@ Task (AlphaEvolve-style: evolve the search PROGRAM, not the state):
    Non-searching directions (e.g. a non-existence certificate) still put their code in analysis\{{LABEL}}_*.py and
    their verifiable outputs in certify\ or notes\, and skip steps 2-3 unless they also produce states.
 2. Validate (rule V): `py -m engine.runner strategies\{{LABEL}}.py --validate --budget 30 --seeds 2 --agent {{LABEL}}`,
-   iterate on your own file, then final `--validate --no-seed --seed0 {{ROUND}}00` with the exact file you will run.
+   iterate on your own file, then final `--validate --no-seed --seed0 <1000*{{ROUND}} + 100*k>` (k = the number after 's' in your label,
+   e.g. r7s2 -> 7200; meta-review r6: the old `{{ROUND}}00` text gave 600 to every agent) with the exact file you will run.
 3. Target: `py -m engine.runner strategies\{{LABEL}}.py --n 8 --d 4 --seeds 2 --budget 300 --agent {{LABEL}}`
    (restarts >= 120 s, rule B). Calibration gate once: `--calibrate --budget 600 --seeds 1` (AME(8,5)); if too slow
    in-round, submit it to the queue. Long runs (rule B): if (8,4) restarts are time-limited or still improving,
@@ -34,7 +35,12 @@ Task (AlphaEvolve-style: evolve the search PROGRAM, not the state):
    use the same generator/initializer code path as validation (no hard-coded (8,4) graphs, adjacencies or states;
    r5s1 round 5 ran only two hard-coded r4s2 graphs on (8,4)). In your summary, list CPU-min per item (validation,
    (8,4), calibration, each analysis script) and the total against rule B.
-Obey README rules V, H, B, L, C, E throughout.
+7. (Meta-review r6) Warm starts only under README rule W (one explicit checkpoint path, logged `init_from`, judged
+   against the parent). If your method changes from your claims.jsonl entry, re-register before running. Check the
+   report's "Rule L" section lists none of your runs (logged max_err = engine metric, no NaN). Stop at 30 CPU-min:
+   abandon an over-budget precomputation and report it instead of overrunning (r6s2 spent 9.5 CPU-min on an aborted
+   classification and ended at ~32).
+Obey README rules V, H, B, L, C, E, F, Q, W throughout.
 
 Return JSON matching the schema: strategy name, whether validation passed, calibration_solved (AME(8,5); null if not
 run), best (8,4) max_err (null if not run), a 2-4 sentence summary of what the trajectories showed, and one concrete

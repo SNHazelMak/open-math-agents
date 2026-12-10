@@ -412,3 +412,127 @@
   (V_0 (x) ... (x) V_7) psi o pi for pi = (01)(23)(45)(67) (found exactly in a stationary point), i.e. parametrise psi on
   Sym/Antisym of each pair (10 + 6 dims per pair) to halve the variables, seeded from the graph-derived 0.59-0.63 basins rather than the plateau.
   (structure, round 5)
+
+- [r6s1, round 6] `strategies/r6s1.py` (`aff9255b5a`, parent `r4s2`, also uses `exploit_r4` artifacts): normalized shifted per-cut log-det barrier inside annealed smooth max, relative gradient/temperature and matrix-free LM near a solution. Both validation and target screen randomly generated graphs with the same rank-based initializer and use the same full-space descent; the generic run-artifact loader can supersede the generated perturbed start with a dimension-compatible graph-derived checkpoint, and is disabled by `--no-seed` / `AME_NO_FALLBACK=1`. No permutation symmetry was imposed. `analysis/r6s1_check.py` independently finite-differenced the tangent gradients (discrepancy <= 1.5e-10), checked the LM normal quadratic form and reproduced the engine cut metric.
+  * Final validation `20261210-013254_r6s1_validate_noseed` (fresh seeds 600-601, both seeding flags enforced): **18/18 PASS**, solved@1st pt 0/10, first stochastic graph states had max_err 0.413-1.636 and the perturbed descent starts 0.192-0.294; all positives finished at max_err <= 2.03e-10. The first ordinary and development no-seed suites also each passed 18/18 at the earlier hash `bcddd4b9f0`.
+  * Target `20261210-013736_r6s1` (seeds 0-1, two 300 s restarts, both time-limited, 0 hits; last reported gradient norms 0.00111/0.0239). Seed 0: parent `20261209-234632_r4s2` 0.5211663 -> **0.5059005532** (first logged at t=246.1 s, 2.93% lower); cut errors [0.3476811, 0.5059006] (spread 0.1582194), mean 0.4825814, **2*sum(err^2)=16.44487** vs parent 15.78807, exact-weight A4=14.43870 and A3=0.40111. Numerical Schmidt rank 256/256 on all 35 cuts, near-null count zero per cut using D*lambda < 0.05, min D*lambda=0.243686. Squared overlap with parent 0.99890: this improves the max metric in the 0.5212 graph-derived basin, below the documented floor, not a new basin, not the equalized 0.73, PSL, or AGL floor. Some cut errors were traded for a smaller maximum rather than achieving a lower total residual.
+  * Seed 1: `20261210-005218_exploit_r4` 0.6177278 -> 0.6175926 (first logged at t=296.6 s), a remeasurement of the known graph-derived floor with cut errors [0.5590131, 0.6175926], **2*sum(err^2)=26.32921**, exact-weight A4=25.56570, min D*lambda=0.0084264. All 35 cuts numerically full-rank, but cuts 13/15/25/30/34 (zero-based engine order) retain 2/14/16/30/10 near-null values respectively (all others zero), vs 9/24/16/29/16 at the start. This shows the shifted barrier is soft, not a uniform spectral bound. No separate queue job for this basin. Target descent logs were <=5 s apart; the two initializer-to-start gaps were 6.41/7.38 s while screening checkpoint spectra.
+  * Queue: `20261210-014939-986f50` seed 0, 7200 s, to continue the improved full-rank basin with a scaled schedule (six wall-clock slots, no early exit on stationarity); `20261210-014059-12f526` seed 0, (8,5), 600 s, queued calibration not run (found in `queue/paused`). Both snapshots match the PASS hash.
+  * Rule B (one BLAS thread): 12.62 CPU-min validation (4.31 initial + 4.16 development no-seed + 4.15 final no-seed), 10.15 on (8,4), 0 in-round calibration, ~1.65 for `analysis/r6s1_check.py` including both derivative/seed checks and run summaries, ~24.42 total of ~30. Next: same-checkpoint, equal-budget paired barrier ablation at matched temperatures; report smallest cut eigenvalues as well as max and total cut error.
+
+- [r6s2, round 6] `strategies/r6s2.py` (family `algebraic`, PARENT `r5s2`, final validated hash `2548765a67`; (8,4) run used the
+  previous validated hash, which differs only in best-state selection). Index-d additive supports D = B^perp, B an additive
+  (n, d^(n-k-1), >=k+1) code with z = 0 (for (8,4): (8,2^6,5)_4, |D| = 1024, every cut = 64 disjoint full K_{4,4} blocks,
+  AME <=> 256 X X^+ = I for all 35x64 blocks). Solve per support: random unimodular phases (block = 4x4 complex Hadamard, F4(a)
+  family; quadratic = stabilizer phases are measure zero and excluded by BMS), released moduli L-BFGS, LM with exact block
+  Jacobian, then a sum(err^8) stage; best state selected by the engine (normalised) metric.
+  * **Exhaustive classification did NOT fit the budget (negative on feasibility, not on existence).** The frame-normalised DFS
+    (frame-free codes excluded by the integer MacWilliams check for (8,4)) gives **1,367,820 labelled leaves (2.62M nodes, 31 s)**
+    over 715 subspaces of F_2^6. Canonical forms (336 ordered frames x |GL(2,2)|^3 = 216) take 0.8-2.8 s per class and each class
+    absorbs only ~500-1,070 leaves, so the reduction needs **~1,300-2,700 classes x ~2 s ~ 45-90 CPU-min** (an aborted 9.5-min
+    attempt did not finish). So search() draws supports by random dives through the same DFS tree, deduped by a code invariant
+    (weight distributions of B and D + sorted per-4-set weight profile of A_T), on every (n, d) (same code path as validation).
+    `classify()` is kept for offline use. Also found: `frame_free_possible` is True for (6,4) (the docstring claim was wrong), so
+    the (6,4) frame-normalised family may miss frame-free codes (irrelevant for validation, relevant for any (6,4) class count).
+  * Validation `20261210-111146_r6s2_validate_noseed` (`--no-seed --seed0 600`, final hash): **18/18 PASS**, first points are
+    random phases (max_err 0.87-0.92 on (6,4)), positives solved in 0.01-0.8 s; negatives (4,2) 0.5774, (7,2) 0.671-0.672,
+    (8,3) 0.725-0.727, (8,2) null (no z=0 code, rule E).
+  * **(8,4)** `20261210-105948_r6s2` (2 x 300 s, 1 thread, 0 hits; restarts are converged per support, ~6-20 s each, 23 + 25 restarts
+    on 24 + 26 distinct supports, i.e. ~50 of the ~1,300-2,700 classes). s1: **max_err 0.619510**, cut errors 0.548-0.6195 in three
+    bands (14 / 13 / 8 cuts), mean 0.5699, **2*sum err^2 = 22.79**, all 35 cuts full rank (min 256*lambda = 0.322, zero near-null
+    values), nnz 1024. s0: max_err 0.670004, cut errors 0.102-0.670 (very uneven), 2*sum e^2 = 21.96, 317 near-null Schmidt values
+    (up to 24 per cut, min 256*lambda 1.2e-4). Rule F: s1 lies inside the 0.52-0.64 range of the graph-derived full-rank basins
+    but above r6s1's 0.5059, so it is re-measured territory, not progress; it is a new construction (index-4 additive support), not
+    a graph state. Per-support L2 stationary points have 2*sum e^2 = 16.1-22.2 (cf. 37 at the 0.73 plateau) but concentrate the
+    error on few cuts (many supports end at an identical 2*sum e^2 = 18.215 / 19.041 / 20.574, i.e. structurally equivalent
+    supports); restart-end max_err values logged in the traj (0.53-0.72) are on the unnormalised c and are fixed in the final hash.
+    Script: `analysis/r6s2_diag.py`.
+  * Queue (validated `2548765a67`): `20261210-111621-5a5090` calibration AME(8,5) 10 min (not run in-round);
+    `20261210-111627-af26d4` (seed 10) and `20261210-111631-48569e` (seed 11), 2 h each, for class coverage (new supports per
+    restart), not floor re-measurement.
+  * Budget (rule B, CPU-min, 1 thread unless noted): aborted full classification 9.5, DFS/canonical-form timing probes 1.7, suite
+    classify 0.1, smoke test 2.0, validation 2.6 (failed: dive bug, (6,2)/(4,3)) + 2.7 + 2.2 (final), (8,4) 10.3, diag 0.2,
+    report/status 1.0: **~32 total** (over ~30 by the aborted classification).
+
+- [r6s3, round 6, non-existence; extends r5s4; gemini-4-neon] **3-copy Gram positivity (`K30` + conjugate `K21`) added to r5s4's
+  cubic state-polynomial SDP via exact Wedderburn/Sym^n block-diagonalization: shrinks the AME(8,4) 3D feasible volume by 80.4%
+  (5.1x) but AME(8,4) REMAINS STRICTLY FEASIBLE (verified to 50 decimal digits at an explicit rational point).**
+  Script: `analysis/r6s3_sdp3.py` (`selftest` | `gate` | `certify_84` | `ablate 7 1`). Outputs: `certify/r6s3_sdp3_gate.json`
+  (96/96 clean records, Clarabel & SCS) and `certify/r6s3_ame84_feasible_cert.json` (exact `Fraction` hull + 50-digit `mpmath` proof).
+  No `strategies/r6s3.py` (non-searching direction, steps 2-3 skipped per prompt; no long-run jobs queued).
+  * **Algebra & block-diagonalization:** Twirling the 3-copy Gram matrices `K30 = Gram{(P_u (x) P_v (x) P_{u+v}) |psi>^{x3}} >= 0`
+    and `K21 = Gram{(P_u (x) P_v (x) P_{u+v}^T) (|psi> (x) |psi> (x) |psi*>)} >= 0` over `Paulis x Sp(2m,2)^n x S_n x conj`
+    (lossless by convexity; every sector `u+v+w = c` is unitarily equivalent to `c = 0`) places both in `Sym^n(A_m)` where the
+    non-commutative per-site *-algebra `A_m` (dim 5 for m=1, dim 6 for m=2; `E_0..E_4` Hermitian, `E_5` skew-Hermitian) has an
+    exact real Wedderburn *-isomorphism `A_1 ~= M_2(R) (+) R`, `A_2 ~= M_2(R) (+) R (+) R` (blocks of size <= n+1, 95 blocks each
+    for `n=8, m=2`). Verified (`selftest`, 21.7 s): all 36 structure constants match to `<= 5.4e-12`, `star_err = 0.0`, all irrep
+    multiplicities strictly positive (`K30`: 16, 80, 80, 80; `K21`: 16, 80, 144, 16), explicit tensor-product spectra match for
+    `(1,1),(2,1),(1,2)`, and random pure-state soundness holds to `<= 1.7e-14` on `(2,1)..(5,1),(2,2)`. Also replaced `r5s4`'s
+    random-point SVD `C3` with exact monomial expansion (`exact_C3_matrix` / `exact_rational_hull`) and natural `(z, y)` facial
+    reduction.
+  * **Gate (96/96 clean `optimal`/`determined`/`linearly_infeasible`, Clarabel and SCS agree):**
+    - Negatives excluded: `AME(4,2)` `minA = 2.000000`, `AME(8,2)` `minA = 26.000000`, **`AME(7,2)` `minA = 0.157464`** (both
+      solvers across `r5s4`, `+K30`, `+K30+K21`). Bonus exact finding (`certify_84`): in `lam` mode (`A_1..A_3 = 0, y(w<=3) = 0`),
+      `AME(7,2)` is **already linearly infeasible in exact `Fraction` arithmetic** (`23 x 23` rational system `MacWilliams + P3 + C3`
+      is inconsistent in `Q`, 0 PSD blocks needed); in `minA` ablation (`ablate 7 1`), `K21` alone (without `T, W, P3, C3`) gives
+      `0.157464` while `K30` alone gives `0.0`.
+    - Positives strictly feasible (`minA ~ 0` and positive `lam` on exact AME hull, Clarabel & SCS agree): `AME(5,2)` (`lam = +0.6667`,
+      `nw=0`), `AME(6,2)` (`lam = +0.02469`, `nw=0`), `AME(4,4)` (`lam = +0.5556`, `nw=0`), `AME(5,4)` (`lam = +0.8376`, `nw=2`),
+      `AME(6,4)` (`lam = +0.5962`, `nw=2`).
+  * **AME(8,4) result — STRICTLY FEASIBLE (not excluded):**
+    - Exact `Fraction` RREF (`certify_84`): imposing `A_1..A_4 = 0`, `y(w<=4) = 0`, MacWilliams, `P3`, and all 2,174 exact rational
+      `C3` monomial equations reduces the 97 active cubic variables to an **exact 3-dimensional affine hull** (`rank = 94/97`, `nw = 3`,
+      free orbits `(2,0,1,1,4,0), (2,1,1,1,3,0), (3,0,0,0,5,0)`, unique `A = (1,0,0,0,0,840,4620,21000,39075)`).
+    - `K30` is genuinely non-redundant on `AME(8,4)`: it cuts the 3D feasible volume by **80.4%** (`1.5887e-27 -> 0.3108e-27`,
+      `547/20000 -> 107/20000` MC hits) and drops the strict interior margin `lam` by **3.7x** (exact-hull coords: `+1.881676e-2 ->
+      +5.080526e-3`; normalized `gate` coords: `+0.055388 -> +0.014955`, 8-digit agreement between Clarabel and SCS). `K21` adds
+      zero further shrinkage on `AME(8,4)` (`vol = 0.3108e-27`, identical `lam` and bounding box).
+    - **Rigor / 50-digit feasibility proof:** At the explicit rational interior point `t_q = (701/10^12, 267/2*10^11, 919/5*10^11)`,
+      ALL 2,174 exact rational equations vanish identically in `Q`, and 50-digit `mpmath` evaluation of all **380 unreduced PSD
+      blocks** (`95 T + 95 W + 95 K30 + 95 K21`) verifies `worst_rel_eig >= -4.17e-48` (`T`: `-1.47e-48`, `W`: `-4.17e-48`,
+      `K30`: `-3.09e-49`, `K21`: `-1.81e-48`) with `min_active_pos_rel_eig >= +0.08086`. Because feasibility is strictly interior on
+      the exact affine hull, no floating-point tolerance issue can flip the verdict: **the entire cubic state-polynomial SDP
+      (T, W, K30, K21, P3, C3, MacWilliams) provably cannot rule out AME(8,4).** (Had an infeasibility emerged, turning it into an
+      exact certificate would require a rational dual Farkas/SDP witness `(u, Y_b >> 0)` with `sum <Y_b, A_b> + u^T A_e = 0` and
+      `u^T b_e < 0` checked in exact arithmetic or interval Cholesky, plus exact algebraic `Sym^n` Wedderburn verification.)
+  * **Budget (rule B, 1 thread):** `selftest` 0.73 + `gate` 2.77 + `certify_84` 5.88 + `ablate` 1.00 + dev probes ~5.5 = **~15.9 CPU-min**
+    (within ~30 CPU-min cap). No long-run jobs queued.
+
+
+- [structure, round 6] Scripts analysis/r6_struct.py (out: r6_struct.out; stopped after 5 of 9 (8,4) states at the ~7.5 min wall mark, so the
+  evo_seed-* states, pairwise LU overlaps and its part C were not run there) and analysis/r6_struct2.py (out: r6_struct2.out; fingerprint
+  automorphism groups + part C). ~9 min wall total (OMP_NUM_THREADS=4, mostly 1 thread), slightly over the 8 min allowance. Shor-Laflamme
+  A_j = sum over all j-subsets of A(T), A_0 = 1. All statements numerical, not certified.
+  **AME(6,4) round-6 hits: none is hexacode-class.** Invariant I(R) = 4096 tr[rho_R^{x3} P_sig] over all 15 R (fixed round-1 sig; hexacode = 16
+  for every R and every relabeling, so any value != 16 rules out LU-equivalence to the hexacode, even after relabeling).
+  r6s1 hits (6): full support, |psi|*64 in 0.95-0.96, generic phases, I in {1, 16} (5-10 R at 1), the same Z4-graph-like class family as r5s1.
+  r6s2 hits (6): **minimal support (nnz 256, |psi|*64 = 4 exactly) with generic (non-root-of-unity) phases**, I in {1, 4, 16}: profile
+  {1:11, 4:1, 16:3} on s600 and {1:9, 4:2, 16:4} on s601 (identical across the 3 validation runs, so deterministic per seed). These are index-1
+  OA-support AME(6,4) states with continuous F4(a)-type Hadamard phases, so they are outside the stabilizer/hexacode class.
+  Together with r4s3/r5 this confirms that AME(6,4) has many LU classes, including continuous minimal-support families.
+  **(8,4) best basin (r6s1 s0, 0.50590, and parent r4s2 s0, 0.52117) has a hidden Z6 = Z3 x Z2 party symmetry at the level of LU invariants.**
+  The A(T) fingerprint (all 256 subsets) of r6s1 s0 is invariant to < 1e-6 under a group of order 6 generated by g3 = (0 5 7)(1 2 3) and
+  g2 = (0 2)(1 7)(3 5)(4 6), with site orbits {0,1,2,3,5,7} | {4,6}. The parent r4s2 s0 has only the g2 part (order 2). So the r6s1 barrier
+  descent gained g3, and the cut errors are exactly constant on the Z6 orbits of the 35 cuts: orbits of size 6,6,6,3,3 sit at 0.5052-0.5059
+  (24 cuts within 2% of the max), one 6-orbit at 0.4707, a 3-orbit at 0.3477 ({0,1,3,6},{0,1,4,5},{0,3,4,7}), and two fixed cuts at 0.4429. The
+  residual error is therefore spread, not concentrated: top-5 cuts carry 0.156 of sum e^2 (uniform 0.143), corr(cut err, A4(T)+A4(Tc)) = 0.63.
+  A_j = (1, 0, 0, 0.401, 14.44, ...). A_2 = 0, and **A_3 sits entirely on the two disjoint triples {0,5,7} and {1,2,3} (0.179 each)**, which are the g3
+  orbits, swapped by g2. Sites 4 and 6 carry no 3-body defect. The g3 fingerprint symmetry is **not** a verified LU symmetry: the polar-ascent
+  overlap |<psi|U psi o g3>| reached only 0.763 (2 restarts, 100 sweeps; 0.334 with conjugation) and g3^-1 only 0.357. So the state is at best a
+  weak deformation of a Z3-LU-symmetric point, or the ascent is stuck. Local basis: max_U IPR gives effective support ~950 (computational 35,207),
+  and all cuts are full rank (min 256*lambda 0.244).
+  **r6s2 s1 (0.6195, index-4 additive support):** support = a 10-dim F2-subspace of F2^16 (XOR-closed, contains 0), with generic phases and released
+  moduli (|psi| CV 0.31). It has the same defect motif: **A_3 = 0.301, of which 0.2999 is on the single triple (0,2,3)**. Cut errors fall in about 7
+  bands (0.62 x8, 0.562-0.563 x13, 0.548-0.550 x14). The best fingerprint permutation (dev 0.016) is not an LU symmetry (overlap 0.125). r6s1 s1
+  (0.6176) is the equalised graph-basin type: CV 0.017, A4(T) flat, 72 near-null Schmidt values, A_3 spread over all 56 triples.
+  **Common mechanism, now seen in r4s2 s1, r5 exploit s3/s6, r6s1 s0 and r6s2 s1:** every sub-0.62 full-rank basin lowers A_4 (14-21, vs 25-26
+  in the equalised graph basins and 35 on the plateau) by paying a 3-body defect localised on 1-2 disjoint triples. The best one has the most
+  symmetric version of this (two triples exchanged by an involution).
+  Ansatz suggestions: (1) **Z3-equivariant search on the 3+3+2 partition.** Parametrise psi with an exact LU symmetry
+  psi = (V (x) ... ) psi o g3 for g3 = (0 5 7)(1 2 3) (V_i acting on the 6 cycled sites, sites 4 and 6 fixed, V^3-consistency), optionally also g2,
+  and seed it from the Z6-symmetrised r6s1 s0 point (average psi over U-aligned g3 images, then descend). This cuts the variables about 3x and, under the full Z6, leaves
+  only the 9 cut orbits listed above to equalise. (2) **Triple-defect pinning.** Use the r6s1 barrier
+  descent with an augmented-Lagrangian constraint A3(T) <= epsilon on the two defect triples (or on all 56). If the max error rises back to the
+  0.59-0.62 equalised level, the 0.506 basin's progress comes entirely from the triple escape, and that is evidence for a positive floor. If it
+  does not, the escape is not essential.
+  (structure, round 6)

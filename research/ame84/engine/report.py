@@ -7,11 +7,18 @@ so an (8,4) result is only "trusted" if the exact same file passed every case of
 Meta-review round 5: a file that differs from a PASS version only in line endings (CRLF vs LF) inherits that PASS
 ("PASS~<hash>"), and every AME(8,5) run counts as calibration even if it was launched through the long-run queue
 without --calibrate (r5s1's queued AME(8,5) hit was otherwise invisible to the calibration table).
+Meta-review round 6: (i) "rule-V seed0" column checks rNsM validation seeds against README rule V (seed0 >= 1000*N+100*M;
+round 6 agents used 600 because agents/searcher.md said {{ROUND}}00); (ii) (8,4) rows whose strategy snapshot reads
+saved states from runs/ are marked "loads runs/" (rule V/W: the (8,4) path then differs from the no-seed validation
+path); (iii) a "Rule L" section flags runs whose logged best max_err is far below the engine's final metric or that
+logged NaN (r6s2 hash 58d00d8a5b scored unnormalised vectors: logged 0.528, engine 0.6195).
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import math
+import re
 import pathlib
 from collections import defaultdict
 
@@ -63,6 +70,24 @@ def trust_lookup(rows, vstatus):
     return f
 
 
+_RUNS_RE = re.compile(r"""["']runs["']|/ *"runs"|state_n\{?n""")
+
+
+def loads_saved_states(run):
+    """True if the strategy snapshot reads saved states from runs/ (README rule V/W, meta-review round 6)."""
+    p = ROOT / "runs" / run / "strategy.py"
+    return bool(p.exists() and _RUNS_RE.search(p.read_text(encoding="utf-8", errors="replace")))
+
+
+def rule_v_seed0(strategy, seeds):
+    """README rule V: validation seed0 for agent rNsM must be >= 1000*N + 100*M ('-' for other strategies)."""
+    m = re.fullmatch(r"r(\d+)s(\d+)", strategy)
+    if not m:
+        return "-"
+    lo = 1000 * int(m.group(1)) + 100 * int(m.group(2))
+    return "ok" if min(seeds) >= lo else f"NO (<{lo})"
+
+
 def traj_points(run, n, d, seed):
     return load(ROOT / "runs" / run / f"traj_n{n}_d{d}_s{seed}.jsonl")
 
@@ -70,7 +95,7 @@ def traj_points(run, n, d, seed):
 def first_err(run, n, d, seed):
     """First numeric max_err in a trajectory (inf if none)."""
     for p in traj_points(run, n, d, seed):
-        if isinstance(p.get("max_err"), (int, float)):
+        if isinstance(p.get("max_err"), (int, float)) and math.isfinite(p["max_err"]):
             return p["max_err"]
     return float("inf")
 
@@ -82,7 +107,7 @@ def has_err_log(run, n, d, seed):
 def traj_shape(run, n, d, seed):
     """Coarse trajectory description: error at 10%, 50%, end, best, restarts, and when the best was reached."""
     raw = traj_points(run, n, d, seed)
-    pts = [p for p in raw if isinstance(p.get("max_err"), (int, float))]
+    pts = [p for p in raw if isinstance(p.get("max_err"), (int, float)) and math.isfinite(p["max_err"])]
     restarts = len({p.get("restart") for p in raw if "restart" in p})
     rs = f"; restarts={restarts}" if restarts else ""
     if not pts:
@@ -109,7 +134,7 @@ def validation_table(rows):
     print("'solved@1st pt' (meta-review round 4) = positive cases whose FIRST logged max_err is already < 1e-9, i.e.\n"
           "solved by a seed/initializer before any search step; a high count means validation tested the seed\n"
           "generator, not the method run on (8,4) (README rule 11). Fine for exact/algebraic solvers, suspect otherwise.\n")
-    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | fresh seeds | solved@1st pt | runs |\n|---|---|---|---|---|---|---|---|---|---|")
+    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | fresh seeds | rule-V seed0 | solved@1st pt | runs |\n|---|---|---|---|---|---|---|---|---|---|---|")
     # Seeds used by OTHER file versions of the same strategy (any run kind): a PASS whose seeds are all in
     # this set was obtained on tuning seeds, violating README rule 1 (added by meta-review round 3).
     used_by = defaultdict(set)
@@ -127,7 +152,7 @@ def validation_table(rows):
         at_start = sum(first_err(r["run"], r["n"], r["d"], r["seed"]) < 1e-9 for r in pos)
         print(f"| {s} | {h} | {st} | {sum(bool(r.get('validation_ok')) for r in rs)}/{len(rs)} | "
               f"{', '.join(map(str, bad)) or '-'} | {', '.join(map(str, missing)) or '-'} | "
-              f"{seeds[0]}..{seeds[-1]} | {fresh} | {at_start}/{len(pos)} | {', '.join(sorted({r['run'] for r in rs}))} |")
+              f"{seeds[0]}..{seeds[-1]} | {fresh} | {rule_v_seed0(s, [x for x in seeds if x is not None])} | {at_start}/{len(pos)} | {', '.join(sorted({r['run'] for r in rs}))} |")
     return status
 
 
@@ -146,7 +171,8 @@ def main():
         h = file_hash(r["run"])
         st = trust(r["strategy"], r["run"])
         print(f"| {r['strategy']} | {h} | {'yes' if st.startswith('PASS') else 'no (' + st + ')'}"
-              f"{' (' + st + ')' if st.startswith('PASS~') else ''} | {r.get('parent') or '-'} | "
+              f"{' (' + st + ')' if st.startswith('PASS~') else ''}"
+              f"{', loads runs/' if loads_saved_states(r['run']) else ''} | {r.get('parent') or '-'} | "
               f"{r.get('agent')} | {r['seed']} | {r['final_max_err']:.4g} | {r['final_mean_err']:.4g} | "
               f"{r['elapsed_s']} | {traj_shape(r['run'], 8, 4, r['seed'])} |")
 
@@ -209,6 +235,24 @@ def main():
     for a, w in sorted(wall.items(), key=lambda kv: -sum(kv[1].values())):
         print(f"| {a} | {sum(w.values()) / 60:.1f} | {w['validate'] / 60:.1f} | {w['t84'] / 60:.1f} | "
               f"{w['calibration'] / 60:.1f} | {w['other'] / 60:.1f} |")
+
+    # Rule L (meta-review round 6): the logged trajectory must use the engine metric on the returned state.
+    print("\n## Rule L: logged best vs engine final metric (non-validation runs; flags only)\n")
+    flagged = 0
+    for r in tgt:
+        raw = traj_points(r["run"], r["n"], r["d"], r["seed"])
+        vals = [p.get("max_err") for p in raw if "max_err" in p]
+        nan = sum(1 for v in vals if not isinstance(v, (int, float)) or (isinstance(v, float) and math.isnan(v)))
+        fin = [v for v in vals if isinstance(v, (int, float)) and math.isfinite(v)]
+        low = min(fin) if fin else None
+        gap = low is not None and low < r["final_max_err"] - max(0.02, 0.05 * r["final_max_err"])
+        if nan or gap:
+            flagged += 1
+            print(f"- {r['strategy']} [{file_hash(r['run'])}] ({r['n']},{r['d']}) seed {r['seed']}: engine "
+                  f"{r['final_max_err']:.4g}, logged best {low if low is None else round(low, 4)}, "
+                  f"{nan}/{len(vals)} NaN/non-numeric points")
+    if not flagged:
+        print("- none")
 
     errs = [r for r in rows if str(r.get("status", "")).startswith("error")]
     if errs:

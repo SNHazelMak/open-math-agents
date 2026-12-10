@@ -16,6 +16,14 @@ So any solution is non-stabilizer up to local unitaries.
   that forces psi into an eigenspace of such a P (e.g. Pauli-twisted subspaces from the extended Hamming or
   even-weight codes) contains no solution: filter twists so every forced Pauli has weight >= 5.
 
+## Necessary conditions from the proof track (Aletheia run necessary-conditions, draft 2; verifier: correct up to minor issues; NOT yet human-reviewed; see notes/aletheia/necessary-conditions/)
+- Overlap with any unit product vector, and every |amplitude|^2 in any orthonormal product basis, is at most 7/2560.
+- Hence support in any local product basis is at least 512 (Bernal 2019 only gives > 256).
+- Each 4|4 cut's rescaled flattening is unitary with all entries of modulus at most 7/10.
+- Only 8 permutation cycle types can be plain (untwisted) party symmetries of an AME(8,4) state (Theorem 1).
+- Single-cut arguments cannot exclude plain PSL(2,7), AGL(1,8), AGammaL(1,8) or regular order-8 symmetry; excluding
+  them needs multi-cut reasoning (open).
+
 ## Layout
 - `engine/core.py` problem definition, cut projections, error metric (do not edit without the orchestrator).
 - `engine/runner.py` runs a strategy, writes `runs/<stamp>_<name>/traj_*.jsonl`, `state_*.npy`, appends `leaderboard.jsonl`.
@@ -33,7 +41,8 @@ So any solution is non-stabilizer up to local unitaries.
 AME(4,2), (7,2), (8,2), (8,3). The method run on (8,4) must solve each positive from a start with max_err >= 0.1:
 also pass `--validate --no-seed` (sets AME_NO_SEED=1, disables exact/archived seeds and inherited fallbacks
 AME_NO_FALLBACK=1); a PASS counts only if "solved@1st pt" <= 2/10 (exact solvers exempt, must say so). No branching
-on saved files or on (n,d). Calibration gate: `--calibrate` = AME(8,5) (exists, same 35-cut geometry; validated hash
+on saved files or on (n,d). (Meta-review r6: seed0 for agent rNsM is 1000*N+100*M, e.g. r7s2 -> 7200; the report's
+"rule-V seed0" column checks it. Saved-file reads are allowed only as a declared continuation under rule W.) Calibration gate: `--calibrate` = AME(8,5) (exists, same 35-cut geometry; validated hash
 only, 1 run per round, long-run queue if slow). `--informational` = AME(4,6), not a gate.
 
 **H - Hits must be reachable and are only candidates.** Stopping tolerances must allow max_err < 1e-9 (relative
@@ -66,5 +75,20 @@ accepted by the report as `PASS~<hash>`, but do not edit a file after validating
 must use `--n 8 --d 5` (the report now counts every AME(8,5) run as calibration). Scripted samplers count as
 strategies: they need their own PASS before (8,4) queue time.
 
+**W - Warm starts are declared continuations (meta-review r6).** Loading a saved state from runs/ (the report marks
+such (8,4) rows "loads runs/") is allowed only if: the strategy takes the checkpoint from ONE explicit path constant
+or env var `AME_INIT=<run>/state_*.npy` (no globbing over other agents' runs, never over FAILing/INCOMPLETE hashes),
+logs `init_from` and the parent's max_err in its first trajectory point, and the same descent passes `--validate
+--no-seed`. The result is reported as "continuation of <run>: parent -> new" and its gain is judged against the parent
+(rule F), not as a new basin. Long jobs that continue a state must load that state (r6s1's queued job would have
+restarted from 0.52117 instead of its own 0.50590). Restarted searches from fresh generators remain the default.
+
+**Claims track code.** If the implemented method differs from your notes/claims.jsonl entry (e.g. "exhaustive
+enumeration" became random dives), re-register before running (r6s2 did not). Logged max_err must be the engine metric
+on the normalised state, never NaN (report "Rule L" section).
+
 Retired as searcher directions (stall review r4; their points remain seeds): cyclic/relaxed projections,
 random-start local descent, plain or Pauli-twisted symmetry subspaces, random linear code supports.
+Retired meta-review r6: cubic/3-copy state-polynomial SDP for (8,4) (r5s4, r6s3: strictly feasible, numerical 50-digit
+check); random dives over index-4 additive supports without class enumeration (r6s2: ~50 supports, 0.62-0.72).
+

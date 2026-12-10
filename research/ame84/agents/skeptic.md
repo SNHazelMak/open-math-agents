@@ -32,3 +32,8 @@ Return a short list of concrete problems found (or "none found") with file refer
   file hash does not PASS (report column; `PASS~` = line-ending-only variant is fine), jobs that re-measure a known
   floor (README rule F), and queued calibration jobs. For each (8,4) result, say which known floor it sits on.
   Grep each new strategy for hard-coded (8,4)-only data (adjacency lists, saved states) used outside no-seed mode.
+- (Meta-review round 6) Read the report's new "rule-V seed0" column, the "loads runs/" marker in the (8,4) table and
+  the "Rule L" section; for each "loads runs/" result, name the parent checkpoint and its hash status (rule W) and
+  check queued continuation jobs actually load the state they claim to continue. For non-existence certificates,
+  state whether the check is exact (rational/interval) or floating point, and whether the gate's negative cases are
+  already excluded by weaker constraints (then the gate does not test the new constraint).
