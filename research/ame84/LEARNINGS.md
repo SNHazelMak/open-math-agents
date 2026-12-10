@@ -1,0 +1,199 @@
+# Learnings: a multi-agent research loop on AME(8,4)
+
+Written 2026-12-10 after six rounds of the round-based system, a stall review, a pivot to architecture v2
+(AlphaEvolve-style islands plus an Aletheia-style proof track), and a pause. About 11,300 AI credits in total.
+Companion documents: `DESIGN.md` (how the system works), `REPORT.md` (curated status), `notes/` (raw signed
+logs), `notes/literature.md` (math survey), `notes/aletheia/` (proof-track drafts and reviews).
+
+## 1. Where the problem stands
+
+**Question.** Is there a unit vector in $(\mathbb C^4)^{\otimes 8}$ whose every 4-party marginal is maximally
+mixed? Equivalently, a pure $((8,1,5))_4$ code or a $((7,4,4))_4$ quantum MDS code. The Lean target is
+`OpenQuantumProblem35.ame_8_4_open.R1.H1`.
+
+**Status: undecided.**
+
+- **Search:** the best numerical state has max cut error **0.5059**. Zero would be an AME state; a random state
+  scores about 1.0. That is r6s1, `evo/best_state.npy`.
+- **Rigorous results:** large families are ruled out (§2.1), and there are new necessary conditions (§2.2).
+- **No candidate solution** and no non-existence proof.
+
+| Round | Best this round | Best so far | What moved it |
+|---|---|---|---|
+| 1 | 0.6527 | 0.6527 | PSL(2,7)-invariant subspace (a critical point, re-found three times) |
+| 2 | 0.6527 | 0.6527 | Same point; near-stabilizer "quantized" points with 28–29 exact cuts, but max_err 1.0 |
+| 3 | 0.6240 | 0.6240 | Spreading the defect of near-stabilizer states (GPT-6.2 Sol) |
+| 4 | 0.5848 (0.5212 in a long run) | 0.5212 | Minimax descent from F4 graph states with 34/35 exact cuts |
+| 5 | 0.7315 | 0.5212 | Nothing new; exact exclusions and an SDP gate instead |
+| 6 | 0.5059 | 0.5059 | Same graph basin plus a log-det rank barrier |
+| evo pilots | 0.5059 | 0.5059 | About 50 warm mutations; none escaped 0.5059 in 180 s |
+
+## 2. Mathematical learnings
+
+### 2.1 Ruled out, by us or confirmed by us
+
+Literature, re-verified rather than rederived:
+- Every F4 stabilizer state, including additive codes that are not F4-linear (Ball–Moreno–Simoens).
+- Z4 stabilizer states.
+- Canonical Z4 graph states (Wójcik et al.).
+- Minimal support (Bernal).
+
+New in this project, all with saved exact checks and audited in `notes/aletheia/nogo-index12/draft_2.md`
+(verifier verdict: minor issues only):
+- **Graph-state codes (CWS, ((7,4,4))₄):** excluded for every Pauli/Weyl label mix, F4, Z2² or Z4, including mixed
+  bases with 1 or 6 cyclic sites.
+- **Small supports:**
+  - Index 1 (256 words) is impossible: it would need four mutually orthogonal Latin squares of order 4.
+  - A single coset of order 512 is impossible, by Blokhuis–Brouwer (via Kurz) plus two independent computer
+    searches.
+  - Two cosets of one order-256 subgroup are impossible. One sub-case rests only on computation.
+- **Mixed Z4/Z2² stabilizer states:** impossible. The proof is elementary when at least one site is cyclic.
+- **Pauli-twisted symmetry subspaces:** a solution has zero expectation for every Pauli of weight at most 4, so any
+  ansatz that forces such an eigenvalue contains no solution. Most extended-Hamming and even-weight twists fall into
+  this class.
+
+### 2.2 New necessary conditions (proof track, LLM-verified, not yet human-reviewed)
+
+From `notes/aletheia/necessary-conditions/draft_2.md`:
+- **Amplitude bound:** $|\langle\phi|\psi\rangle|^2 \le 7/2560$ for every unit product vector $\phi$. So in any
+  product basis every $|\psi_x|^2 \le 7/2560$, and the **support has at least 512 entries** (Bernal gave more than
+  256).
+- **Code-projector bound:** for the associated $((7,4,4))_4$ code projector, $\langle a|\Pi|a\rangle \le 7/640$.
+- **Cut unitaries:** each rescaled 4|4 flattening is a unitary whose entries have modulus at most $7/10$.
+- **Symmetries:** only 8 permutation cycle types can be plain (untwisted) party symmetries.
+- **A barrier:** no single-cut argument can exclude plain PSL(2,7), AΓL(1,8), AGL(1,8) (any character), or the
+  regular order-8 groups (exact rank computations). Excluding them requires reasoning that links several cuts.
+
+### 2.3 Landscape facts, numerical
+
+**Two kinds of floors:**
+- Random starts end on a **rank-deficient plateau at about 0.73**. All cuts are equal there, about 23 of the 256
+  Schmidt values are near zero, and $A_4 \approx 35$.
+- Graph-state starts end in **full-rank basins at 0.50–0.64**, with $A_4 \approx 14$–$26$.
+
+**Near-solutions are almost 3-uniform:** $A_1 \approx A_2 \approx A_3 \approx 0$. The defect is the weight-4
+Shor–Laflamme term. Even this is only partial: the basins below 0.62 lower $A_4$ by accepting a weight-3 defect on
+one or two disjoint triples. In the 0.5059 state those triples are $\{0,5,7\}$ and $\{1,2,3\}$, swapped by an
+involution.
+
+**Other observations:**
+- The **F4 graph states with 34/35 exact cuts** (the stabilizer ceiling, matching Gupta et al. 2026's 68/70) are
+  the best seeds. All 30 weight-4 stabilizers sit on the two halves of the one bad cut.
+- The 0.6527 PSL(2,7) point is stationary for the sum-of-squares loss, not for minimax: minimax moves it to 0.6315.
+- **Many non-hexacode AME(6,4) states exist**: at least four LU classes, including an explicit $\mathbb Z_8$
+  phase-polynomial state and minimal-support states with generic phases. So "passes (6,4)" does not mean "found
+  the hexacode", and d = 4 AME states come in families. That weakens the stabilizer no-go as evidence against
+  (8,4).
+
+### 2.4 Non-existence techniques
+
+- The **LP** (MacWilliams plus shadow, with a finer pair-type enumerator) is feasible for (8,4). It even wrongly
+  allows AME(7,2), which does not exist.
+- The **cubic state-polynomial SDP** (qubit-pair Munné–Nemec–Huber level) correctly excludes AME(7,2), AME(4,2) and
+  AME(8,2), but is feasible for (8,4).
+- Adding **3-copy Gram positivity** shrinks the feasible region about 5× and is still feasible. There is an explicit
+  rational point, but its positive-semidefiniteness was checked only in 50-digit floating point, so it is not an
+  exact certificate.
+- **Conclusion:** deciding (8,4) by SDP needs the quartic level (on the order of 10⁷ orbit variables) or SDPs that
+  break the symmetry for subclasses. This is research-scale, with a low prior.
+
+## 3. Multi-agent harness learnings
+
+### 3.1 What worked
+
+- **An exact, cheap oracle plus a validation gate.**
+  - The metric (35 cut errors) was independently rechecked every round.
+  - Known cases kept the search honest: solve AME(5,2), (6,2), (4,3), (4,4) and (6,4); no hit on AME(4,2), (7,2),
+    (8,2) or (8,3).
+  - Validation keyed by **file hash**, with fresh seeds and `--no-seed` runs, closed loophole after loophole.
+- **A skeptic agent every round.** It found real problems every time: validation that tested only the seed
+  generator, a tolerance that could never report a hit, normalisation bugs, overclaims in notes, budget overruns,
+  duplicate floors, and a misattributed theorem. Of all the roles, it had the best value per credit.
+- **A meta-reviewer that edits the system.** Prompts, report columns and rules evolved from evidence.
+- **A stall rule** (three rounds with less than 10% improvement → pause and review) triggered once, and led to the
+  architecture changes in §3.3.
+- **The proof track (generator → adversarial verifier on a different model → reviser).** It produced the most
+  durable output: refereeable proofs and new conditions. The verifier caught retractable claims every time.
+- **Different models across searchers.** GPT-6.2 Sol produced every best search result in rounds 3, 4 and 6, but it
+  always held the best lineage, so this does not show model superiority.
+- **A literature survey early,** before inventing methods. It found the 68/70 benchmark, the CWS and SDP routes,
+  and corrected notation traps (codes "over GF(4)" in Calderbank–Rains–Shor–Sloane are qubit codes).
+
+### 3.2 What did not work
+
+- **Large searcher agents are expensive samplers.** About 300 credits each, and only about 18 strategy programs in
+  six rounds. A single mutation in the evolution lane costs **0.2–8 credits**, 40–1,500× cheaper.
+- **Short cold fitness can't see deep basins.** A 180 s cold run scores r6s1's own program at 0.752, while its best
+  state is 0.5059. Selection then rewards reaching the plateau quickly, not depth. Warm-started islands fixed the
+  blindness but revealed a hard floor.
+- **Evaluation noise is island-specific.** Replicate spreads were 0.005–0.013 for deformation and near-OA programs
+  and **0.195** for phase-polynomial programs. Pilot 1's "gains" were mostly noise. Measure noise before selecting.
+- **Cheap mutators at low effort mostly tweak parameters**, and some return no-op copies. No-op detection must
+  ignore metadata lines.
+- **Rules accumulated** to 14 and had to be consolidated into 6 (V/H/B/L/C/E). Patching prompts round by round
+  creates contradictions; for example, the seed formula in the prompt disagreed with the README.
+- **Calibration on AME(4,6) was ill-posed.** It was unsolved in 24 runs, so stopping rule S4 could never fire.
+  AME(8,5), which exists and has the same 35-cut geometry, is a better gate.
+- **Duplicate work came from re-measuring known floors, not from duplicate ideas.** Text similarity of approach
+  claims and code never caught it; the skeptic and an explicit list of known floors did.
+
+### 3.3 Architecture conclusions
+
+- The strongest pattern is **search plus reliable feedback**, not more agents or roles. This matches the Tier S
+  survey: AlphaProof Nexus, AlphaEvolve, Aletheia.
+- **Split reasoning from compute:**
+  - Agents decide *what* to try.
+  - Plain workers (a long-run queue and evolution evaluators) spend the CPU at no credit cost.
+  - The machine had sat about 75% idle under the round-based design.
+- **Exploit and explore islands.** Warm islands that start from a shared best state (rule W, `problem.init_state`)
+  accumulate gains, Nexus-style. Cold islands preserve diversity. Migrate only within the same class: a warm program
+  migrating into a cold island carried a misleading score.
+- **The proof track and the search track complement each other.** Proofs prune the search: ≥ 512 support, the
+  amplitude bound, symmetry barriers.
+
+## 4. Operational learnings (Copilot app, Windows)
+
+- **Workflow resume needs prompt snapshots.** Editing a role prompt mid-round changed the journal keys, and a resume
+  re-ran finished agents (about 400 credits lost). Fix: snapshot all prompts in a journaled step at round start.
+- **Registering or re-authoring a workflow while another run is active disconnected that run.**
+- **Resuming requires a credit cap strictly above the previous cap.** Caps were hit mid-analysis twice.
+- **Never kill processes by command-line pattern too broadly.** Killing `engine.evo` also killed the workflow's
+  wait step and errored the run.
+- **Detached workers do not survive interruptions.** Jobs left "running" must be requeued, and claims need
+  lock files: `os.replace` races on Windows.
+- **PowerShell `ConvertTo-Json` / `Add-Member` wrote numbers as strings,** and crashed workers that did arithmetic on
+  them. Edit queue JSON from Python.
+- **`AME_NO_FALLBACK`-style flags can silently disable warm-start loaders.** Make warm starts explicit (rule W).
+- **Git push:** the browser sign-in picked the enterprise account `hazelmak_microsoft`, which cannot write to
+  `SNHazelMak/open-math-agents` (HTTP 403). Use the personal account.
+- **Disk was not the problem:** the whole project is about 100 MB.
+
+## 5. Cost data
+
+| Item | Credits |
+|---|---|
+| Round 1 / 2 / 3 / 4 / 5 / 6 | 790 / 1,405 / 1,383 / 1,074 / 2,193 / 1,937 |
+| Evolution pilots 1–2 (about 91 mutations) | about 280 |
+| Proof track: necessary conditions / index-1/2 audit | 876 / 1,332 |
+| **Total** (excluding the two research-survey agents) | **about 11,300** |
+
+- High-effort searcher agent: about 300 credits.
+- Medium-effort analysis agent: 100–200 credits.
+- Proof-track run: 900–1,300 credits.
+- Mutation: 0.2–8 credits.
+- CPU: 16 cores, free.
+
+## 6. Recommended next steps
+
+1. **Proof track:** reasoning that links several cuts to exclude plain PSL(2,7) and AGL(1,8) symmetry, which a
+   single cut provably cannot do. Hand proof for the one computer-only index-2 sub-case. Human review of §2.2.
+2. **Search track:**
+   - Stop warm mutations.
+   - Run 1 h or longer warm floor tests from 0.5059, with and without $A_3$ pinned on the two defect triples.
+   - Re-seed the cold islands with distinct programs, e.g. an exact LU-symmetry ansatz for $(0\,5\,7)(1\,2\,3)$.
+   - Evaluate noisy islands three times and take the median.
+3. **Exact track:** finish the index-4 additive-support classification offline (about 1,300–2,700 classes), then
+   the exact F4(a) pairing CSP for each class.
+4. **Science question** (from the Tier S survey): compare architectures under equal budgets on solved, masked
+   problems. This project's logs (`leaderboard.jsonl`, `evo/db.jsonl`, `notes/rounds.jsonl`) give one prospective
+   case study.
