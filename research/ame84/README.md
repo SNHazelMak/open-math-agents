@@ -11,6 +11,10 @@ Open step on lefttosolve: `OpenQuantumProblem35.ame_8_4_open.R1.H1` (vanishing W
 - Minimal-support states: every solution has > 4^4 nonzero coefficients in every local product basis (Bernal 2019).
 - Shadow inequalities do not exclude it (Huber–Grassl 2020).
 So any solution is non-stabilizer up to local unitaries.
+- (Elementary, noted round 3 by r3s1, checked by skeptic) An AME(8,4) state has <P> = 0 for every non-identity
+  Pauli/Weyl operator P acting on <= 4 parties, so it is never an eigenvector of such a P. Any ansatz subspace
+  that forces psi into an eigenspace of such a P (e.g. Pauli-twisted subspaces from the extended Hamming or
+  even-weight codes) contains no solution: filter twists so every forced Pauli has weight >= 5.
 
 ## Layout
 - `engine/core.py` problem definition, cut projections, error metric (do not edit without the orchestrator).
@@ -41,3 +45,17 @@ So any solution is non-stabilizer up to local unitaries.
    per-cut. Time-limited runs are "unconverged", not dead ends.
 7. Trajectories must log `max_err` at least every ~5 s (not only once per restart), plus `restart` and, where
    available, `grad_norm`, so the report can distinguish plateaus from slow convergence.
+
+Added by meta-review round 3:
+8. Validated path = (8,4) path. `search()` must not branch on the presence of saved states/files, on specific
+   (n,d) values, or on anything validation instances never trigger. If you seed from saved points, load them through
+   a generic loader that also feeds validation instances (e.g. saved (6,4)/(4,4) points), or label the (8,4) result
+   "unvalidated path" in your notes. The report's "fresh seeds" column must say yes for your final PASS.
+9. New method, not inherited fallback. If your file calls a parent's routine (e.g. r1s3 PSL orbits, cyclic
+   fallbacks), support `AME_NO_FALLBACK=1` to disable it, and state in your notes which validation cases the new
+   method solves on its own. Do not spend more than ~20% of (8,4) time re-finding known points
+   (PSL(2,7) 0.652668, AGL(1,8) ~0.735, r3s2 basin ~0.624) unless that is the explicit purpose.
+10. Calibration counts only for a validated file hash (report "Calibration runs" table). Tune on (6,4)/(4,4),
+   not on calibration; at most 2 calibration runs per round. Any computation outside the runner (stabilizer
+   analysis, Pauli fits) counts toward rule 3, must be saved as `analysis/<label>_*.py`, and its wall time x
+   threads must be stated in your notes entry; a claim with no saved script is not citable.

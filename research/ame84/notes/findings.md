@@ -96,3 +96,77 @@
   Observation: the r1s3 best point max_err 0.652668 (A4-proxy 27.52) is reproduced exactly from two unrelated starts,
   once in the plain 516-dim PSL subspace and once in a 56-dim twisted subspace, so it is a highly symmetric
   isolated critical point (it carries extra monomial symmetry beyond PSL(2,7)). Best (8,4) this run: 0.652668, no hit.
+
+- [r3s2, round 3] Parent seed diagnostic (`20261209-213113_r2s3`): 29/28 near-perfect cuts (all below 9.3e-4, not exactly zero in the files), seed A4=12.0000022/14.0000008. Binary Pauli expectations (XOR shifts and Walsh transform) are not 0 or unit modulus in the saved basis: largest nonidentity modulus on the bad cut (0,1,2,7) of s1 is 0.7406. The bad residuals D*rho-I are nearly Pauli products (second/first one-site operator Schmidt ratio <8.8e-4). Diagonalizing their dominant local factors in compatible frames gives 16 independent near-unit binary Pauli expectations per state (11 X-shift + 5 Z for s0, 13 + 3 for s1). These generators must commute since any anticommuting pair has sum of squared expectations <=1; the joint-eigenspace projector union bound gives fidelity >=0.999750/0.9999995 with a stabilizer in the fitted frames. This is a numerical proximity result, not exact stabilization of the input files.
+  `r3s2` (hash 6e467a3a08) passed initial and fresh validation 16/16 each, including AME(6,4)/(4,4) via the generic scored code pool (`20261209-220207_r3s2_validate`, `20261209-220229_r3s2_validate`). Target (`20261209-220306_r3s2`): non-Clifford two-site kicks and log-sum-exp of squared cut errors (with a mean-square anchor) broke the concentration in 6/6 restarts; none reached stationarity, all time-limited, 44-58 iterations each and target evaluations logged every <=2.41 s. Per-restart endpoint (max_err/A4/grad_norm), s0: 0.63165/19.528/0.0479, 0.63064/21.387/0.0278, 0.65702/18.277/0.00814; s1: 0.62574/19.018/0.0223, 0.62799/20.682/0.0368, 0.65509/18.270/0.00901. All endpoints had zero cuts below 0.01; the `done` log is a summary, not a fourth restart. Best accepted iterate: max_err 0.6240473, exact-weight A4=19.0661, 2*sum err^2=19.5424 (A3=0.09227); no HIT and no stationary-point claim. The softer loss preserved a lower A4 but a worse max_err in both final-budget restarts (kick strength and gate count also varied, so not a controlled causal comparison).
+  Calibration (`20261209-220506_r3s2_calibrate`): AME(4,6) not found, best max_err=0.197889. 24 restarts: 18 stationary (per-restart max_err 0.19893-0.20418, |g|<1e-5), 4 iteration-capped and 2 time-limited. Approx. 2.7 runner wall-minutes across all runs, <=10.8 CPU-minutes at four threads. Next: fit Pauli frames, enumerate two-site Pauli generators preserving the near-perfect-cut marginals to first order, then test whether finite non-Clifford angles reduce the worst cuts before unrestricted descent.
+
+- [r3s1, round 3] `strategies/r3s1.py` (PARENT r2s1; imports r2s1's TwistedAnsatz/_fg/_lm): eigenspaces of H = S x| G with
+  S a CSS Pauli group from G-invariant modules M = B (x) L (B an F_p[G]-submodule of F_p^n found as G-orbit spans: repetition,
+  extended Hamming H8, even weight; L an F_p-line of F_d or F_d), G-invariant characters, plus Z_7-characters of AGL(1,8).
+  Validation PASS 16/16 on fresh seeds 3100-3101 (runs/20261209-221715_r3s1_validate; the seed-3000 run of an earlier version
+  failed (5,2),(4,3) because it had no cyclic/fallback ansatz). (6,4)/(4,4) found by the plain PSL restart in 0.06-4.3 s.
+  Calibration AME(4,6): NOT solved (0.170 / 0.184 after 30 s; d=6 is not a prime power, so only plain/r2s1-twist restarts).
+  **Monomial stabilizer of the 0.652668 point** (runs/20261209-213511_r2s1 state s1, analysis/r3s1_stab.py, ~1 CPU-min useful):
+  backtracking over all 240 cosets of PSL(2,7) in S8 x level perms (pruned by 1-/2-site moments of |psi|^4,|psi|^6) + exact
+  modulus check + product-phase fit: the full monomial stabilizer (computational basis) is exactly PSL(2,7) x scalars, order
+  168; pure-local monomial symmetries (pi = id) are trivial, and no level permutation is allowed at all. So the r2s1
+  remark "carries extra monomial symmetry beyond PSL(2,7)" is not supported for this state (the 56-dim global-twist hit was
+  presumably an LU image of it). PSL-plain converged restarts over rounds 1-3 land on few discrete values: 0.652668
+  (A4-proxy 27.52; 3 times: r1s3, r2s1, r3s1 s1), 0.780229 (28.43; r2s1, r3s1 s0), 0.758 (r1s3, n=1).
+
+- [r3s3, round 3] `strategies/r3s3.py` (family `global-stochastic`, PARENT `r1s2`, validated hash `5d0b5f55b7`, 1 worker
+  thread / 12.8 CPU-min total): two-stage population global search combining (1) vectorized discrete Parallel Tempering
+  (conflict-targeted Heat-Bath + Hamming-1 prefix-neighbor swaps + column crossover) on compact D x (n-k) orthogonal-array
+  tables minimizing exact k-marginal collision energy E_OA, (2) memetic continuous state population with LU-aligned
+  crossover/DE, 2-qudit entangling mutations, batched eigh/Newton-Schulz Sinkhorn + Product-Space RRR waves, and L-BFGS+LM,
+  plus (3) compact permutation-orbit Differential Evolution (`DE/current-to-best/1/bin` + L-BFGS/LM).
+  * **Validation PASS 16/16 on fresh seeds 3100..3101** (runs/20261209-224307_r3s3_validate): (4,3) 0.0 in 0.02-0.03 s and
+    (4,4) 0.0 in 0.14-0.28 s directly from Stage 1 OA-PT (numerical/exact permutation states); (5,2) 1.1e-16 in 0.6-0.8 s;
+    (6,2) 2.6-2.9e-16 in 0.9 s; (6,4) 3.3e-16 / 9.7e-16 in 14.6-16.6 s (via restart 2 PSL(2,5) orbit DE); negatives
+    (4,2) 0.577350 (=1/sqrt 3), (7,2) 0.318697, (8,2) 0.798-0.811. Also found a full-space (non-orbit) numerical AME(6,4)
+    hit 5.70e-16 in 6.01 s on seed 0 (runs/20261209-223400_r3s3) from a Stage-1 sparse near-OA support (oa_E=388, eps=0.005).
+  * **Calibration AME(4,6) (hard non-stabilizer target)**: Stage 1 OA-PT reliably finds Euler's optimal 2-collision
+    almost-OLS(6) (oa_E=4, max_err=1/3, mean_err=1/9, 2 cuts exact) in 1.4-4.7 s with zero prime-power assumptions.
+    From oa_E=4 + small complex/real perturbations, cyclic polar drops to sin(pi/18)=0.173648 and L-BFGS converges
+    reproducibly on both seeds to a sharp non-glassy critical point at **max_err = 0.0871557427 (= sin(pi/36))**,
+    **A4_proxy = 0.0303845 (= 4 sin^2(pi/36))**, |grad| = 9.4e-9..1.5e-7 (runs/20261209-221939_r3s3_calibrate and
+    20261209-223659_r3s3_calibrate; cut 1 exact 3.5e-10, cuts 0 & 2 have flat 18+18 singular values sqrt(1 +- sin(pi/36))).
+    This beats r3s1 (0.170-0.184) and r3s2 (0.198-0.199) by >2x in max_err and >5x in A4_proxy, though AME(4,6) was not
+    solved to <1e-9. Budget cap (~12 CPU-min) reached after fresh-seed validation, so (8,4) was not run this round.
+
+- [structure, round 3] Analysis scripts analysis/r3_a84.py, r3_frame.py, r3_a64.py, r3_a64_minsupp.py, r3_additive.py (~5 CPU-min).
+  Normalisation everywhere: Shor-Laflamme A_j = sum over all j-subsets, A_0 = 1 (ideal AME(8,4): A_1..4 = 0).
+  **AME(6,4) hits of rounds 2-3 (22 numerical hits, 13 runs).** LU test: I = 4096 tr[rho_R^{x3} P_sig] (R=(0,1,2,3), round-1 sig). The hexacode
+  gives 16 for all 720 relabelings, so I != 16 at the identity labelling rules out LU equivalence up to relabeling. Hexacode-equivalent (I = 16, support 64):
+  r2s3_validate s2000/s2001 (seeded from MDS codes) and all four r3s2_validate hits (codeword states). Not hexacode: the r2s2 hits (I = 2.1-9.7,
+  uniform modulus on 256 codewords), the r2s1/r3s1/r3s3 orbit and full-space hits (I = 8.7-15.99), and the r2s3 probe runs (I = 1.0, 10.0).
+  (a) **Minimal support with free phases.** 214614_r2s2 s2900 (I=9.72) and 223400_r3s3 s0 (I=10.58) reach max_U IPR*64 = 1.000000 in a local basis:
+  support = OA(64,6,4,3) of index 1 with modulus exactly 1/8, and the phases are NOT a product of per-site phases (residual spread of +-2.5 rad).
+  Reason: for an index-1 OA of strength n/2 every flattening is a phased permutation matrix, so **any** phase function gives an AME state. This is a
+  continuous family (64 - 19 = 45 phase parameters mod diagonal LU), which explains the many inequivalent "non-stabilizer AME(6,4)" classes of
+  round 1. It is a d=4 artefact of the existence of the MDS hexacode and has no (8,4) analogue, because an index-1 OA(256,8,4,4) is excluded (Bernal).
+  (b) **Rigidity.** First-order tangent space of the AME set (LOBPCG on sum_{c>=2} ||Herm(V_c U_c^+)||^2 restricted to V = A U_1; LU orbit = 91 real dims):
+  hexacode nullity >= 420 (all 420 lowest eigenvalues < 1e-6; a highly singular point). Non-minimal-support hits 212616_r2s2 s0 (support 256) and
+  212639_r2s3 s0 (full support) have nullity exactly 91, so they are **isolated mod LU** (spectral gap 0.33 / 0.29; residuals 2e-10 and 8e-7, so the second is
+  less certain). So generic d=4 AME points are rigid isolated points, and the stabilizer/MDS points are high-multiplicity hubs. This fits r2s3's
+  observation that stabilizer seeds have large basins. It also suggests any AME(8,4) state is an isolated non-stabilizer point, not a family to slide along.
+  **(8,4) near-solutions.** The r3s2 best (0.6240, s1): A_1..4 = 0, 0.001, 0.092, 19.07. The defect is **spread**: A4(T) over all 70 4-sets lies in
+  0.063-0.389 (CV 0.31), the per-site and per-pair loads are uniform to +-10%, and the cut errors are 0.26-0.62 with only 5 cuts below 0.41 (s0: 0.38-0.63, CV 0.17).
+  No relabeling other than the identity preserves the 2-4-body marginal spectra, and there is no continuous local symmetry (dim 0), for both r3s2 states and both r2s3 parents.
+  They are LU-far from their r2s3 parents (LU overlap 0.08-0.09), from each other (0.07) and from the PSL 0.6527 point (0.06), so they sit in a new basin,
+  not a deformation of the stabilizer seed. The residual R_T = 256 rho_T - I on the worst 4-set of s1 is dominated by one product operator
+  (single-site op-Schmidt sv 1, 0.27, 0.27, <0.13), with a dominant one-site factor of eigenvalues ~(+-1/2, +-1/2), i.e. a binary-Pauli-like Z(x)1 on a qubit pair. The
+  dominant one-site factors are different for different 4-sets: they span >= 10 of 15 traceless directions per site, with no |overlap| > 0.9 cluster larger than 9/35.
+  So there is no single hidden local frame. The PSL point's residual is instead isotropic (16 near-equal op-Schmidt values per site).
+  **lambda = 2 OA support: exact reduction and an additive no-go.** For a state supported on a strength-4 OA C of size 512 (index 2), every row and column of
+  each 4|4 flattening has exactly 2 entries. Unitarity therefore forces every cut's support graph to be a disjoint union of K_{2,2} blocks (a longer cycle
+  gives two rows overlapping in exactly 1 entry). Equivalently the partner involutions sigma_T (c -> the unique other codeword differing from c only in T) satisfy
+  sigma_S sigma_{S^c} = sigma_{S^c} sigma_S for all 35 cuts. MacWilliams then forces the distance distribution A_1..3 = 0, A_4 = 70, A_5..8 = 112, 112, 176, 41
+  (dual B_5..8 = 56, 28, 24, 19, LP-feasible). If C is **additive**, its dual would be an additive [8, 3.5, 5] quaternary code, which does not exist
+  (Bierbrauer-Edel-Faina-Marcugini-Pambianco, "Short additive quaternary codes"; my random greedy search also stalls at F2-dim 6). So **index-2 supports
+  must be non-additive**. Given a valid support, the AME condition with uniform modulus is purely a phase problem: f(c) f(sigma_S sigma_Sc c) = - f(sigma_S c) f(sigma_Sc c) for all
+  c and all 35 S (4480 equations in 512 unknown phases, linear mod 2pi, so solvable or refuted exactly). A quadratic f on an additive C would be a stabilizer state, consistent with the no-go.
+  Ansatz suggestions: (1) Search over non-additive OA(512,8,4,4) supports (e.g. with r3s3's OA-PT tables) under the extra commuting-involution (K_{2,2}) constraint, then solve the phase system exactly. Any solution would be an exactly certifiable AME(8,4) state, and if no such support exists that rules out index 2 completely. (2) For continuous search, seed from the
+  new r3s2 basin (spread defect, no symmetry). Replace sum-of-squares losses with per-4-set A4(T) balancing, because concentrated-defect stabilizer points
+  are high-multiplicity hubs (hexacode nullity >= 420 vs 91 for generic points) that attract descent.

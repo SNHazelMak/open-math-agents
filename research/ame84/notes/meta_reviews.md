@@ -84,3 +84,60 @@ per-agent CPU.
   medium effort; cap 3,000/round; searchers on different models (claude-opus-5.5, gpt-6.2-sol, gemini-4-neon) for
   diversity, model recorded in claims and in engine.progress.
 - Round 2 never got structure/skeptic/meta; round 3's analysts cover rounds 2-3.
+
+## Meta-review round 3 — 2026-12-09 23:10 (meta)
+
+**Progress.** Best trusted (8,4) max_err 0.6527 -> 0.6240 (r3s2, hash 6e467a3a08, seed 1; Σerr² 9.77). That is a
+4.4% gain, below the 10% S2 threshold: S2 counter = 2 rounds, so a round 4 with < 10% gain (best > 0.5616) triggers
+PAUSE & REVIEW. engine.progress: S1-S5 all "no", recommendation CONTINUE; S3 coverage 3 families (needs 5).
+- Promising: seeded-deformation (r2s3 -> r3s2). New basin, defect spread over all 70 4-sets (structure), but both
+  runs were 54 s, all 6 restarts time-limited, |grad| 0.008-0.048, best at the last logged point -> unconverged.
+- Stagnant: symmetry-subspace (r1s3 -> r2s1 -> r3s1). 0.652668 re-found a 3rd round; 23 Hamming/even-weight
+  Pauli-twisted subspaces converged at 1.34-1.67 and are provably empty (Pauli-eigenvector argument).
+- No data: global-stochastic (r3s3) never ran (8,4); its budget went to 7 calibration tuning runs on unvalidated hashes.
+
+**Problems.**
+1. Validation/(8,4) path mismatch: r3s2's search() takes a different branch when saved r2s3 (8,4) states exist,
+   which validation never exercises (skeptic, strategies/r3s2.py:184-245).
+2. Validation passes via inherited fallbacks (r3s3 solves (6,4) only through r1s3's PSL orbit; r3s1 needed a cyclic
+   fallback) -> validation does not test the new method.
+3. Calibration result 0.0872 (r3s3) came from hashes 340f0d871b (unvalidated) and 95504c0e82 (FAIL); the validated
+   5d0b5f55b7 never calibrated. Calibration was used as a tuning target (7 runs, seeds 0-1).
+4. Budget: r3s3 12.8, r3s1 ~15 (11.4 runner + ~4 analysis), r3s2 ~10.8 CPU-min + unlogged Pauli diagnostics.
+   r3s2's Pauli-frame fidelity claim has no saved script.
+5. Duplicate compute via imports: ~30% of r3s1's (8,4) time re-found 0.6527/0.78/0.737; r3s3 would spend up to 45%
+   of (8,4) in r1s3's orbit code. engine.similarity missed it (code Jaccard ≤ 0.15; claims axes differ).
+6. Note discrepancies: r3s1 "25" Hamming subspaces vs 23 in trajectories; r3s3 dead-end "6 runs/12 seeds" vs 7/14;
+   r3s3 lacks rule-6 converged/time-limited breakdown. r3s2's first file crashed 10 validation cases (unpack error).
+7. README rule 1 seed formula (1000*round+100*k) vs searcher prompt (`--seed0 {ROUND}000`) inconsistent; no tool
+   flagged non-fresh validation.
+
+**Duplicate-work check.** `py -m engine.similarity`: no flagged pairs; r1s3 vs r2s1 ok (lineage extension); top
+code similarity r2s1 vs r3s1 0.15. Skeptic overlap: r3s1 plain-PSL/AGL restarts duplicate r1s3/r2s1 (~30% of its
+(8,4) time); r3s3 imports r1s3's orbit routine. Note r3s3 has two claim lines (latest wins).
+
+**Changes made.**
+- engine/report.py (backup analysis/report_r3_backup.py): validation table gains a "fresh seeds" column (NO if every
+  seed of a PASS was used by another file version of the same strategy); new "Calibration runs" table keyed by file
+  hash with a validated flag; calibration rows removed from the small-(n,d) diagnostics table; wall-time per agent
+  split into validate / (8,4) / calibration / other with a note that out-of-runner work is not counted; crashed
+  runs show the file hash.
+- README: new "ruled out" bullet (no eigenvector of a weight ≤ 4 Pauli -> filter twisted ansätze); rules 8
+  (validated path = (8,4) path, no saved-file/(n,d) branches), 9 (AME_NO_FALLBACK=1, ≤20% of (8,4) time re-finding
+  known points), 10 (calibration only on validated hash, ≤2 runs; out-of-runner analysis saved and counted).
+- agents/searcher.md: step 6 enforcing rules 8-10 and a hard 10 CPU-min cap including diagnostics.
+- agents/skeptic.md: check rules 8-10 (path diff, no-fallback re-run, fresh-seed and calibration columns,
+  unsaved scripts).
+- No VALIDATION changes (no new literature-backed case needed).
+
+**Next directions (round 4).**
+1. algebraic (new family): enumerate/anneal non-additive 512-word strength-4 OA(512,8,4,4) supports satisfying the
+   2x2-block condition on all 35 cuts, then solve the 4480-equation unimodular phase system exactly; a solution is
+   certifiable, an exhaustive no-go rules out index 2.
+2. seeded-deformation (explicit lineage extension of r3s2): from the r3s2 basin, run few long restarts of balanced
+   minimax descent (epigraph/SLSQP or log-sum-exp with annealed temperature + Riemannian trust region) to
+   stationarity, logging |grad|, to decide whether 0.624 is a basin floor.
+3. global-stochastic (explicit lineage extension of r3s3): run the validated near-OA population search on (8,4)
+   with AME_NO_FALLBACK=1, seeding its population from random non-linear index-4 (1024-row) strength-4 near-OA
+   tables with random phases (index 2 is direction 1's job; linear-code supports were r2s2's), no calibration tuning.
+Watch: whether any (8,4) restart converges below 0.56 (avoids S2 pause); rule 8-10 compliance; per-agent CPU.

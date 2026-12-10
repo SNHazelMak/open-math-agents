@@ -62,8 +62,15 @@ def validation_table(rows):
     status = {}
     print("## Validation per strategy file version (sha256 of runs/<run>/strategy.py)\n")
     print(f"Current suite: {', '.join(f'({n},{d}){'+' if e else '-'}' for n, d, e in VALIDATION)}\n")
-    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | runs |\n|---|---|---|---|---|---|---|---|")
+    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | fresh seeds | runs |\n|---|---|---|---|---|---|---|---|---|")
+    # Seeds used by OTHER file versions of the same strategy (any run kind): a PASS whose seeds are all in
+    # this set was obtained on tuning seeds, violating README rule 1 (added by meta-review round 3).
+    used_by = defaultdict(set)
+    for r in rows:
+        used_by[(r["strategy"], file_hash(r["run"]))].add(r.get("seed"))
     for (s, h), rs in groups.items():
+        other = set().union(*[v for (s2, h2), v in used_by.items() if s2 == s and h2 != h])
+        fresh = "yes" if any(r["seed"] not in other for r in rs) else "NO"
         bad = sorted({(r["n"], r["d"]) for r in rs if not r.get("validation_ok")})
         missing = sorted(need - {(r["n"], r["d"]) for r in rs})
         st = "FAIL" if bad else ("INCOMPLETE" if missing else "PASS")
@@ -71,7 +78,7 @@ def validation_table(rows):
         seeds = sorted({r["seed"] for r in rs})
         print(f"| {s} | {h} | {st} | {sum(bool(r.get('validation_ok')) for r in rs)}/{len(rs)} | "
               f"{', '.join(map(str, bad)) or '-'} | {', '.join(map(str, missing)) or '-'} | "
-              f"{seeds[0]}..{seeds[-1]} | {', '.join(sorted({r['run'] for r in rs}))} |")
+              f"{seeds[0]}..{seeds[-1]} | {fresh} | {', '.join(sorted({r['run'] for r in rs}))} |")
     return status
 
 
@@ -113,23 +120,42 @@ def main():
 
     print("\n## Other target runs (diagnostics on smaller (n,d)), best first, top 15\n")
     print("| strategy | agent | n,d | seed | max_err | s | trajectory |\n|---|---|---|---|---|---|---|")
-    other = [r for r in tgt if (r["n"], r["d"]) != (8, 4)]
+    other = [r for r in tgt if (r["n"], r["d"]) != (8, 4) and not r.get("calibration")]
     for r in sorted(other, key=lambda r: r["final_max_err"])[:15]:
         print(f"| {r['strategy']} | {r.get('agent')} | {r['n']},{r['d']} | {r['seed']} | {r['final_max_err']:.4g} | "
               f"{r['elapsed_s']} | {traj_shape(r['run'], r['n'], r['d'], r['seed'])} |")
 
+    # Calibration (added by meta-review round 3): results count only for a validated file hash.
+    cal = [r for r in tgt if r.get("calibration")]
+    print("\n## Calibration runs (hard-but-existing cases), best per strategy file version\n")
+    print("| strategy | hash | validated | n,d | runs | best max_err | hit |\n|---|---|---|---|---|---|---|")
+    cg = defaultdict(list)
+    for r in cal:
+        cg[(r["strategy"], file_hash(r["run"]), r["n"], r["d"])].append(r)
+    for (s, h, n, d), rs in sorted(cg.items(), key=lambda kv: min(r["final_max_err"] for r in kv[1])):
+        st = vstatus.get((s, h), "UNVALIDATED")
+        print(f"| {s} | {h} | {'yes' if st == 'PASS' else 'no (' + st + ')'} | {n},{d} | {len(rs)} | "
+              f"{min(r['final_max_err'] for r in rs):.4g} | {any(r.get('hit') for r in rs)} |")
+    if not cg:
+        print("| - | - | - | - | 0 | - | - |")
+
     print("\n## Wall-time per agent (sum of elapsed_s; multiply by worker threads for CPU time)\n")
-    wall = defaultdict(float)
+    print("Runner time only; diagnostics outside the runner are not counted here (README rule 3/4).\n")
+    print("| agent | total min | validate | (8,4) | calibration | other |\n|---|---|---|---|---|---|")
+    wall = defaultdict(lambda: defaultdict(float))
     for r in rows:
-        wall[r.get("agent")] += r.get("elapsed_s") or 0
-    for a, w in sorted(wall.items(), key=lambda kv: -kv[1]):
-        print(f"- {a}: {w / 60:.1f} min")
+        kind = ("validate" if r.get("validation") else "calibration" if r.get("calibration")
+                else "t84" if (r.get("n"), r.get("d")) == (8, 4) else "other")
+        wall[r.get("agent")][kind] += r.get("elapsed_s") or 0
+    for a, w in sorted(wall.items(), key=lambda kv: -sum(kv[1].values())):
+        print(f"| {a} | {sum(w.values()) / 60:.1f} | {w['validate'] / 60:.1f} | {w['t84'] / 60:.1f} | "
+              f"{w['calibration'] / 60:.1f} | {w['other'] / 60:.1f} |")
 
     errs = [r for r in rows if str(r.get("status", "")).startswith("error")]
     if errs:
         print("\n## Crashed runs\n")
         for r in errs[-10:]:
-            print(f"- {r['strategy']} ({r['n']},{r['d']}): {r['status']}")
+            print(f"- {r['strategy']} [{file_hash(r['run'])}] ({r['n']},{r['d']}): {r['status']}")
     hits = [r for r in t84 if r.get("hit")]
     print(f"\n## (8,4) numerical hits: {len(hits)}")
     for r in hits:

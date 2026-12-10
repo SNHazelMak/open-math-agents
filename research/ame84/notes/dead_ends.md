@@ -110,3 +110,74 @@
   time-limited (dims 1000-4096): unconverged, not a dead end. Explanation (hypothesis): a global twist V^{(x)8} commutes
   with the permutation action, so these subspaces are (V-eigenspace) ∩ (perm-invariant), mostly sub-slices of the plain
   invariant space. They inherit its basins rather than opening new ones.
+
+- [r3s1, round 3] Structured code-twisted PSL(2,7)/AGL(1,8) subspaces on (8,4) (runs/20261209-221936_r3s1, validated hash,
+  2 seeds x 150 s, 1 BLAS thread): 27 restarts, 26 converged (L-BFGS line-search end, rel |g|/f 1e-8..2e-7, then 3 LM steps), 1
+  time-limited. Per restart (max_err / A4-proxy = 2 sum_cuts err^2):
+  * plain PSL 2/2: 0.7802/28.43, 0.6527/27.52; plain AGL 2/2 (dim 1216): 0.7370/37.26, 0.7396/37.31.
+  * H8-based classes (all prio-2 classes that fit the window, dims 34-96): PSL 11 converged: max_err 1.337-1.387, A4-proxy
+    46.7-51.2; AGL 11 converged: 1.384 (x8, A4 26.944), 1.421/31.35, 1.667/41.6, 1.669/41.4; 1 PSL time-limited 1.388.
+  Best (8,4) 0.652668 (the plain-PSL point again), no hit. **This direction is a dead end for a structural reason, not just
+  numerically:** if psi is an eigenvector of a non-identity Pauli P with weight <= n/2 = 4, then tr(rho_T P) = eigenvalue != 0 for
+  T = supp(P), whereas an AME state has tr(rho_T P) = 0; so every element of S must have weight >= 5. H8 (x) L and the even-weight
+  code contain weight-4 / weight-2 words, so their eigenspaces contain NO AME(8,4) state (the converged max_err > 1.33 is the
+  forced defect on the cuts containing a weight-4 stabilizer). For PSL(2,7)/AGL(1,8) the only G-invariant B (x) L modules
+  with minimum weight >= 5 are repetition-type (weight 8), i.e. global V^{(x)8} twists, already covered by r2s1. (Note the
+  AGL H8 points have A4-proxy 26.94 < 27.52 but max_err 1.38: again the sum-of-squares loss favours concentrated defects.)
+  Any future Pauli-twisted ansatz should filter S by min weight >= n/2+1 (generic necessary condition), which leaves only
+  non-tensor F_d-modules or groups with non-2-transitive orbits on supports. Not tried (budget): nontrivial Z_7 characters of
+  AGL(1,8) on the plain subspace (dim 1200 each, consistent by construction; they were queued after the code classes).
+
+- [r3s3, round 3] AME(4,6) calibration traps under OA-PT + memetic Sinkhorn/RRR/L-BFGS (6 calibrate runs x 2 seeds x 30 s,
+  runs/20261209-220652..223659_r3s3_calibrate, 24 total restarts across 12 seeds; NOT a dead end for global-stochastic,
+  as AME(4,6) is known to exist via Sinkhorn from specific almost-OLS(6) perturbations):
+  * Across 12 calibrate seeds (2 restarts/seed): 10/12 seeds reached converged L-BFGS stationary points (|grad| < 1e-5,
+    positive random-direction curvature ~427 at the 0.08716 state); restart-2 cycles were mostly time-limited by the 30 s
+    budget. Per-seed best max_err / A4_proxy across our v3-v7 runs (8 seeds once OA-PT hit oa_E=4):
+    0.08716/0.0304 (4x, exact sin(pi/36)), 0.14654/0.0867 (3x), 0.16207/0.1576 (1x), 0.16769/0.1443 (1x), 0.16903/0.1714
+    (1x, exact 1/sqrt 35, loss=3.0). (Earlier v1-v2 runs where OA-PT only reached oa_E=8..10 stalled at 0.185-0.201.)
+  * Explanation: even starting from oa_E=4 (Euler's 2-collision almost-OLS(6)), cyclic polar projection has an attracting
+    fixed point at max_err = sin(pi/18) = 0.173648 (2 cuts exact, 1 cut 0.1736) and L-BFGS has a genuine local minimum at
+    max_err = sin(pi/36) = 0.0871557 (1 cut exact, 2 cuts 18+18 spectrum sqrt(1 +- sin(pi/36))). Product-Space RRR escaped
+    the sin(pi/18) fixed point (moving to 0.16-0.18) but did not drop into the narrow AME(4,6) Sinkhorn channel within
+    100-240 batched iterations (~4 s/wave). Escaping to AME(4,6) likely needs many more independent oa_E=4 equivalence
+    classes + faster single-state Sinkhorn (1000-5000 sweeps, or block-sparse unitary parametrization) rather than short
+    120-240 sweep batched waves.
+  * On AME(6,4) without orbit DE (runs/20261209-223400_r3s3 and 223810_r3s3_validate, 4 seeds, 8 restarts): Stage-1 OA-PT
+    in 2.5-5 s only lowered oa_E to 388-460 (vs 0 for an exact OA(64,6,4,3)); 1/4 seeds (oa_E=388) hit 5.70e-16 in 6.0 s,
+    while 3/4 seeds (oa_E >= 402) were time-limited/maxiter-stopped on the 0.517-0.521 glassy floor (unconverged, |grad| 1.6-13.9).
+    Adding compact PSL(2,n-1) orbit-basis DE restarts solved (6,4) 2/2 to <1e-15 on fresh seeds 3100-3101.
+
+- [skeptic, round 3] Review of r3s1/r3s2/r3s3 (script: analysis/skeptic_r3_check.py; ~3 CPU-min incl. one r3s3 revalidation).
+  * Metric OK: independent einsum-RDM recomputation reproduces leaderboard max_err for r3s2 s0/s1 (0.628085/0.624047),
+    r3s1 s1 (0.652668), r1s3 s0 (0.735404); mpmath (40 digits) reproduces r3s3 (4,6) cut errors (0.0871557427, 3.5e-10,
+    9.3e-12). No (8,4) hits, so no stabilizer-LU / precision issue arises. All current files match their PASS hashes.
+  * r3s3 revalidated by skeptic on fresh seeds 3950-3951 (runs/*_r3s3_validate, agent=skeptic): PASS 16/16, but (6,4)
+    s3950 took 22.4 s on a 20 s budget (strategy overruns budget_s) and (6,4) is solved only by the inherited r1s3
+    PSL orbit-basis DE; hash 95504c0e82 without that patch FAILED (6,4) on seeds 3000-3001. Same pattern for r3s1
+    (e317f17415 failed (5,2),(4,3); fixed by adding a cyclic/plain fallback). Validation therefore mostly certifies
+    inherited fallbacks, not the new machinery.
+  * r3s2: validation never exercises its (8,4) code path. search() takes a different branch when saved r2s3 (8,4)
+    states exist (52 s cap, different tau/angle/kick schedule); validation instances always use the generic code-pool
+    branch. Its "fresh" seeds were 3000-3001 (not 3200 per README rule 1). The Pauli-frame/fidelity>=0.99975 claim in
+    findings.md has no saved script (only analysis/r3s1_stab.py exists) and is not reproducible as recorded.
+  * r3s2 0.62405 "best" is time-limited/unconverged (6/6 restarts, |grad| 0.008-0.048, best at t=54/54 s): a lower bound
+    on what this path reaches, not a plateau; it beats 0.6527 by 0.029 only.
+  * r3s3 (4,6) headline 0.0871557 = sin(pi/36) is from unvalidated hashes 340f0d871b and 95504c0e82 (the latter FAILED
+    validation); the validated 5d0b5f55b7 never ran calibration. "Reproducible across seeds" = seeds 0,1 under two code
+    versions after 7 calibrate tuning runs, all on seeds 0-1 (tuned-seed result). "Genuine local minimum" rests on
+    random-direction curvature, not a Hessian spectrum. Dead-end entry says "6 calibrate runs x 2 seeds / 12 seeds";
+    leaderboard has 7 runs / 14 seeds (220652, 221427, 221939, 222534, 223014, 223257, 223659); rule-6 per-restart
+    converged/time-limited breakdown missing ("mostly time-limited").
+  * r3s1: data supports claims (27 restart_end records, 26 converged, 1 time-limited; best = r2s1's 0.652668 point,
+    identical cut-error vector, overlap 0.078 so an LU/perm image, not the same vector). Minor: summary JSON says
+    "25 Hamming subspaces"; trajectories show 23 (22 converged + 1 TL). Structural weight<=4 argument checks out for
+    binary/tensor B(x)L modules (a dim-1/2 code with min wt>=5 cannot be invariant under transitive PSL(2,7)/AGL(1,8)
+    unless it is the repetition code).
+  * Duplicate compute: r3s1 restarts 1-2 per seed (plain PSL 516 / plain AGL 1216) re-run r1s3/r2s1 and re-landed on
+    0.6527/0.7802/0.737 again: ~45 s of each 150 s seed = ~1.5 of 5 wall-min (30%) of r3s1's (8,4) budget wasted.
+    r3s3 imports r1s3.Ansatz for PSL/AGL orbit DE and would spend up to 45% of an (8,4) run there (same basins).
+    engine.similarity scores are low (<=0.15) and miss this because the overlap is via imports.
+  * Budget (rule 3): r3s3 12.8 CPU-min (1 thread) > 10, of which ~7 min was calibration tuning; r3s1 11.4 runner
+    CPU-min + ~4 min off-runner stabilizer analysis (~15 CPU-min); r3s2 2.7 wall-min x 4 workers = ~10.8 CPU-min plus
+    unlogged Pauli diagnostics. All three are at or over budget.

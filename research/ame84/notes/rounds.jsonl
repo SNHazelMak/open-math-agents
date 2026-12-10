@@ -1,3 +1,4 @@
 {"round": 1, "run_id": "7a2138d5-693b-4b90-b5d8-1642ec4cfe18", "credits": 790, "agents": 6, "cap": null}
 {"round": 2, "run_id": "a3053f7b-ac01-4443-b57b-d11f70754199", "credits": 1003, "agents": 5, "cap": 1000, "status": "error: maxAiCredits reached during Analyze; search results journaled"}
 {"round": 2, "run_id": "a3053f7b-ac01-4443-b57b-d11f70754199", "credits": 402, "agents": 3, "cap": 1400, "status": "attempt 2: resume re-ran searchers (prompt files edited mid-round changed journal keys); cancelled at cap; v2 code archived in strategies/attic"}
+{"round": 3, "run_id": "52364040-5362-440d-80e1-5a96021a9a56", "credits": 1383, "agents": 6, "cap": 3000, "status": "completed", "models": ["claude-opus-5.5", "gpt-6.2-sol", "gemini-4-neon"]}

@@ -19,3 +19,7 @@ Return a short list of concrete problems found (or "none found") with file refer
   current validation suite. Flag runs whose strategy was edited after validation or validated only on tuned seeds.
 - Check that dead_ends entries follow README rule 6 (restart counts, converged vs time-limited, per-restart stats).
 - Estimate CPU use per agent (report wall-time section x worker threads) against README rule 3.
+- (Meta-review round 3) Check README rules 8-10: diff the code path taken on (8,4) vs validation instances
+  (saved-file / (n,d) branches); re-run (4,4)/(6,4) with AME_NO_FALLBACK=1 when a strategy imports parent
+  routines; use the report's "fresh seeds" and "Calibration runs ... validated" columns; flag any findings claim
+  whose script is not saved under analysis\.

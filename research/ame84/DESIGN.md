@@ -114,7 +114,7 @@ A result climbs these rungs. Only the last two can support any claim, and the fi
 | S1 success | Any (8,4) numerical hit | Stop searching; run the certifier, then Lean; human review before any claim |
 | S5 budget | Total credits ≥ the user's budget | Stop; finalise `REPORT.md` |
 | S2 + S3 + S4 | At least 3 rounds with < 10% improvement, **and** at least 5 approach families × 3 runs each, **and** some family solves AME(4,6) | **Pivot:** the numerical evidence is against existence. Stop searching and move to a non-existence track (SDP or polynomial-optimisation certificates), or write up the negative results |
-| S2 without S4 | Stagnant but not calibrated | **Improve tools:** failure says little; spend the next round on AME(4,6) |
+| S2 without S3 + S4 | Best error < 10% better for 3 consecutive rounds | **Pause and review:** notify the user and launch no round. A stall reviewer (`agents/stall_review.md`) reviews each lineage's math and the harness, writing `notes/stall_review_rN.md`. The orchestrator applies the changes, then resumes. |
 | otherwise | | Continue |
 
 A pivot is not a disproof. Proving non-existence needs a certificate (for example an infeasible SDP relaxation

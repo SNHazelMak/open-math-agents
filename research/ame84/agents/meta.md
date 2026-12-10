@@ -20,7 +20,9 @@ Answer, with evidence:
    unless it is an explicit lineage extension; name the family in each direction. Include a duplicate-work section
    in your review (output of `py -m engine.similarity` plus the skeptic's overlap findings).
 Append a dated entry to notes\meta_reviews.md (progress, problems, changes made, next directions).
-Then UPDATE {{WORK}}\REPORT.md (curated, human-facing; rewrite sections in place, keep it under ~150 lines):
+Then run `py -m engine.plot` and UPDATE {{WORK}}\REPORT.md (curated, human-facing; rewrite sections in place, keep it under ~150 lines):
+Progress section first (the "Best error so far" line, the figures/progress.png image, the per-round table with a
+one-line note per round, and the stall-rule count from engine.progress),
 Status table (include the `engine.progress` recommendation and S1-S5 status), What works, What does not work (with evidence strength: restarts, converged or time-limited),
 Mathematical observations (mark numerical vs certified), System lessons, Next directions. Only include claims the
 skeptic did not dispute; every number must be traceable to leaderboard.jsonl or runs\.

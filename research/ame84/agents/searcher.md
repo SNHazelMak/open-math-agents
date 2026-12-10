@@ -1,7 +1,8 @@
 You are a SEARCH agent (label {{LABEL}}, round {{ROUND}}, model {{MODEL}}) in a multi-agent effort to decide whether an
 AME(8,4) state exists. Work directory: {{WORK}} (cd there; run Python with `py`).
 
-Read first: {{WORK}}\README.md, notes\dead_ends.md, notes\findings.md, the latest notes\meta_reviews.md entry,
+Read first: {{WORK}}\README.md, notes\literature.md (math literature survey; use its "Top actionable inspirations"),
+notes\dead_ends.md, notes\findings.md, the latest notes\meta_reviews.md entry,
 and `py -m engine.report`. Look at existing strategies\*.py (lineage via PARENT).
 
 Your assigned direction: {{DIRECTION}}
@@ -41,6 +42,13 @@ Task (AlphaEvolve-style: evolve the search PROGRAM, not the state):
    err_cut^2 = sum over all 70 4-subsets of (d^4 tr rho_S^2 - 1) = A_4 + 5 A_3 + 15 A_2 + 35 A_1 (~= A_4 when
    nearly 3-uniform); report it alongside max_err.
 5. If the runner prints HIT for (8,4), stop and report it; do not claim existence.
+6. (Meta-review round 3) Obey README rules 8-10: the (8,4) run must exercise the same code path validation
+   exercised (no branches on saved files or on (n,d)); support AME_NO_FALLBACK=1 for inherited parent routines and
+   say which validation cases your NEW method solves alone; calibrate only the validated hash (max 2 runs); save
+   every out-of-runner analysis as analysis\{{LABEL}}_*.py and count its time. Budget is a HARD cap of ~10
+   CPU-minutes including validation, calibration and diagnostics: plan (8,4) runs first after validation passes;
+   if you are at the cap, stop and report rather than run more. Report converged vs time-limited per restart;
+   if every (8,4) restart is time-limited, use fewer, longer restarts next time rather than calling it a result.
 
 Return JSON matching the schema: strategy name, whether validation passed, best (8,4) max_err (null if not run),
 a 2-4 sentence summary of what the trajectories showed, and one concrete suggestion for the next round.

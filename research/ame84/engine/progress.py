@@ -121,9 +121,11 @@ def main():
     elif checks["stagnant"] and checks["coverage"] and checks["calibrated"]:
         rec = ("PIVOT: calibrated methods across many families all fail → numerical evidence against existence. "
                "Stop searching; switch to a non-existence track (SDP / polynomial certificates) or publish negative results.")
-    elif checks["stagnant"] and not checks["calibrated"]:
-        rec = ("IMPROVE TOOLS: we are stuck but our methods cannot find the hard known case AME(4,6) either, "
-               "so failure on (8,4) says little. Next round: target calibration first.")
+    elif checks["stagnant"]:
+        rec = ("PAUSE & REVIEW: best error stuck for "
+               f"{stagnant} rounds. Notify the user, do not launch a round, run the stall review "
+               "(math approach of each searcher lineage + multi-agent harness), apply improvements, then resume."
+               + ("" if checks["calibrated"] else " Calibration AME(4,6) is unsolved, so failures are weakly informative."))
     else:
         rec = "CONTINUE."
     print(f"\n**Recommendation: {rec}**")
