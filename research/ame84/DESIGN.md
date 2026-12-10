@@ -23,7 +23,7 @@ cases and the role prompts to use it on another constructive existence problem.
 ```mermaid
 flowchart TB
   O["Orchestrator (Copilot session)<br/>2-hourly review automation"] -->|launch round N| W
-  subgraph W["Workflow ame84-round (cap 1,000 credits)"]
+  subgraph W["Workflow ame84-round (cap 1,500 credits)"]
     direction TB
     subgraph P1["Search: 3 agents in parallel"]
       S1[Searcher A] & S2[Searcher B] & S3[Searcher C]
@@ -146,3 +146,4 @@ py -m engine.report; py -m engine.progress; py -m engine.similarity
 
 To run a round, call the `ame84-round` workflow (source in `orchestrator/ame84-round.js`) with
 `{ round, work, directions[3] }` and `limits.maxAiCredits`. Requires numpy, scipy and mpmath (threadpoolctl is optional).
+

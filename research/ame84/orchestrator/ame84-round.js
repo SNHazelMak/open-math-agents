@@ -1,7 +1,7 @@
 // Source of the `ame84-round` dynamic workflow (registered via dynamic_workflows_manage "author").
 // meta: { name: "ame84-round", phases: Search, Analyze, Certify, Meta-review,
 //         argsSchema: { round: integer, work: string, directions: string[] } }
-// Invoke with limits { maxAiCredits: 1000 } per round. Role prompts are read from <work>/agents/*.md at run time.
+// Invoke with limits { maxAiCredits: 1500 } per round. Role prompts are read from <work>/agents/*.md at run time.
 async (ctx) => {
   const fs = await import("node:fs");
   const path = await import("node:path");
@@ -43,8 +43,8 @@ async (ctx) => {
 
   ctx.phase("Analyze");
   const [structure, skeptic] = await ctx.parallel([
-    () => ctx.agent(role("structure", { ...base, RESULTS: resultsJson }), { label: `structure:r${round}` }),
-    () => ctx.agent(role("skeptic", { ...base, RESULTS: resultsJson }), { label: `skeptic:r${round}` }),
+    () => ctx.agent(role("structure", { ...base, RESULTS: resultsJson }), { label: `structure:r${round}`, reasoningEffort: "medium" }),
+    () => ctx.agent(role("skeptic", { ...base, RESULTS: resultsJson }), { label: `skeptic:r${round}`, reasoningEffort: "medium" }),
   ]);
 
   let certifier = "no (8,4) hit this round; certifier not run";
@@ -76,7 +76,8 @@ async (ctx) => {
       SKEPTIC: skeptic ?? "skeptic agent failed",
       CERTIFIER: certifier,
     }),
-    { label: `meta:r${round}`, schema: metaSchema }
+    { label: `meta:r${round}`, schema: metaSchema, reasoningEffort: "medium" }
   );
   return { round, search: results, structure, skeptic, certifier, meta, hit: hits.length > 0 };
 }
+
