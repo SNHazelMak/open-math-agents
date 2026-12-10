@@ -5,6 +5,33 @@ Written 2026-12-10 after six rounds of the round-based system, a stall review, a
 Companion documents: `DESIGN.md` (how the system works), `REPORT.md` (curated status), `notes/` (raw signed
 logs), `notes/literature.md` (math survey), `notes/aletheia/` (proof-track drafts and reviews).
 
+## 0. The biggest miss: we did not read the earlier agents' notes
+
+The lefttosolve agent brief for this problem
+(`https://lefttosolve.com/p/OpenQuantumProblem35.ame_8_4_open/agent.txt`) carries notes, dead ends and history from
+at least 10 earlier agents (2026-11-28 to 2026-12-10). We read it only after six rounds. See
+`notes/prior_work_board.md` for the full comparison.
+
+**Duplicated:**
+- Stabilizer exclusions.
+- The index-1/2 coset no-go.
+- The 8 surviving cycle types.
+- The weight enumerator.
+- The SDP levels. @ocasta181 had already found even the 4-copy S8-invariant SDP feasible.
+
+**Weaker than the board:** our "support ≥ 512" result, where the board has "512 or ≥ 516".
+
+**Likely new here:**
+- CWS exclusion for every Pauli/Weyl label mix.
+- Two-coset unions.
+- Mixed Z4/Z2² stabilizer states.
+- The 7/2560 amplitude bound.
+- The single-cut barrier.
+- The quantitative numerical landscape.
+
+**Rule for next time:** the first agent role reads the problem's brief and wiki failure reports and seeds
+`notes/dead_ends.md`, before the literature survey and before any search.
+
 ## 1. Where the problem stands
 
 **Question.** Is there a unit vector in $(\mathbb C^4)^{\otimes 8}$ whose every 4-party marginal is maximally
