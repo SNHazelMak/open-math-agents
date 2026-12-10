@@ -181,3 +181,44 @@
   * Budget (rule 3): r3s3 12.8 CPU-min (1 thread) > 10, of which ~7 min was calibration tuning; r3s1 11.4 runner
     CPU-min + ~4 min off-runner stabilizer analysis (~15 CPU-min); r3s2 2.7 wall-min x 4 workers = ~10.8 CPU-min plus
     unlogged Pauli diagnostics. All three are at or over budget.
+
+- [r4s1, round 4] **CWS ((7,4,4))_4 with F4/Z2^2 or Z4 labels and index-2 group-code OA supports for (8,4): dead ends by proof**
+  (details and arguments in findings r4s1). Exact, not numerical: binary-additive CWS K >= 3 => additive [[7,1,4]]_4 (BMS); on 30
+  sampled 3-uniform binary bases the coset covering radius is <= 3 (no good syndromes at all). Z4 base states cannot be 3-uniform
+  (reduction to pure binary [[7,k,4]]_2; exhaustive 2^21-graph check). Index-2 group-code supports are impossible for every per-site
+  group type, and mixed Z4/Z2^2 stabilizer AME(8,4) states are impossible (2-torsion counting + BMS/Bierbrauer et al.).
+  Not covered: mixed-label CWS bases with z in {1,6} Z4 sites; union-of-two-coset supports with z in {1,2} (r4s1 random sampling of
+  ~13k such candidates found no dual code with d >= 5, not exhaustive); non-group index-2 OAs in general.
+
+- [Skeptic, round 4] (checks in `analysis/skeptic_r4_check.py`, 14 s x 1 thread; runner re-runs `20261209-232827_r4s3`,
+  `-232835_r4s3`, `-232836_r4s1`, ~11 s x 1 thread; total ~0.5 CPU-min.)
+  1. **r4s2 validation is vacuous for the (8,4) mechanism (rule 8 spirit).** In both validation runs
+     (`20261209-230414/230419_r4s2_validate`) every positive case starts from a seed that is *already* an exact AME state
+     (stabilizer graph seed, or for seed 4001 an archived r3s2 *validation solution* loaded by `_archive`, `strategies/r4s2.py:172-190`),
+     `phase=seed max_err=0`; the descent then moves *away* (restart_end ~1e-6) and `keep` returns the seed. The continuous
+     minimax descent, which is the only thing that runs from a non-solution on (8,4), never solved a validation case. Re-test from
+     random starts (same `_Loss`/`_refine`, same tau schedule): (4,4) 0.1404/0.1404, (6,4) 0.5088/0.5117, all stopped at
+     `grad_tol` (stationary) -> fails both d=4 positives. "PASS" for hash 3d4e9ca7ad certifies the graph screen, not the descent.
+  2. **r4s2 descent cannot report a hit.** `_refine` stops at `|grad| < 1e-5` whenever `max u > 1e-12`; since |grad| ~ err this
+     halts at max_err ~1e-6 (random-start (5,2): 1.6e-6 `grad_tol`; validation restart_end values 1e-6). An (8,4) AME basin would be
+     returned as ~1e-6, not < 1e-9. Tolerance must be relative or followed by an LM polish.
+  3. r4s2 seed-0 (8,4) run (half its (8,4) compute) is a continuation of the r3s2 0.624 archive state with essentially the r3s2
+     objective (smooth max of cut defects, r3s2 `_kick`) -> overlaps its parent; the 0.624 -> 0.5848 drop is real (recomputed
+     independently: 0.584777 / 0.589680, matches leaderboard) but both runs are time-limited (|grad| ~1e-3), not floors.
+  4. **r4s3**: fresh-seed re-run reproduces (6,4) 5.3e-14/3.9e-12 and (4,4) 4.7e-16/7.8e-14 with `AME_NO_FALLBACK=1` (seeds 4470-4471).
+     But the schedule branches on size (`strategies/r4s3.py:960,975,979`: `N > 8192` -> 3 restarts, Stage-1 4.5 s, Stage-2a 10 s caps)
+     which no validation instance triggers (largest N=4096), so the "identical path for (6,4) and (8,4)" claim holds for code but not
+     for time allocation. Returned (8,4) s1 state (0.7326, a Stage-2a support state) is not the best measured iterate (0.7117 inside
+     Stage-2b L-BFGS); harmless (not gamed) but the reported best_84 understates the trajectory. 0/6 Stage-2b converged: unconverged.
+  5. **r4s1**: (8,4) run spent 2 x 150 s and 564,669 candidates with `n_dual_ok = 0` (`runs/20261209-231719_r4s1/traj_*` last line);
+     by r4s1's own proofs (a)/(b) the M=1 and M=2 families (~2/3 of draws) are empty, so ~3+ CPU-min sampled provably empty spaces and
+     only ~2% of draws hit the open family (c). Trajectory logs `max_err: null` throughout (rule 7: no error logged). Returned state
+     is a random vector; its 1.004 should not enter "best per lineage". Re-run (6,4) fresh seeds 4470-4471: exact 0.0, OK.
+  6. **Uncited / unscripted claims (rule 10)**: r4s1 no-go (b) for z <= 1 rests on "no additive (8,2^7,5)_4 code (Bierbrauer et al.)",
+     which is not in `notes/literature.md` and has no script; the 2-torsion counting proofs (a)-(c) for mixed Z4/Z2^2 stabilizer
+     AME(8,4) and index-2 group supports are pen-and-paper and have no saved check. `analysis/r4s1_cws.py` covers only the CWS part.
+     Treat (a)-(c) and the dead_ends line "index-2 group-code supports are impossible for every per-site group type" as unreviewed
+     until a human checks the proofs and the reference.
+  7. Budgets OK: r4s1 ~8.7, r4s2 2.1 wall-min x 4 workers = 8.4 + 0.3 diag, r4s3 8.95 CPU-min (1 thread). Metric (engine/core.py) agrees
+     with an independent einsum purity recompute on all four saved (8,4) states to 1e-6. No (8,4) hits, so LU/stabilizer and mpmath
+     checks are moot this round. `engine.similarity` flags no pairs; r4s1 (exact index-2) vs r4s3 (numeric index-4 near-OA) do not overlap.

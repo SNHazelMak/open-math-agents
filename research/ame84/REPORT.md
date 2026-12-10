@@ -9,8 +9,9 @@ live in `notes/`; numbers here should be traceable to `leaderboard.jsonl` / `run
 
 ## Progress
 
-**Best error so far: max_err = 0.6240** (r3s2, GPT-6.2 Sol, round 3, hash 6e467a3a08, validated; 0 = AME state,
-numerical solutions reach ~1e-13). **Unconverged**: all restarts were time-limited.
+**Best error so far: max_err = 0.5848** (r4s2, GPT-6.2 Sol, round 4, hash 3d4e9ca7ad, seed 0; Σerr² 10.45; 0 = AME
+state, numerical solutions reach ~1e-13). **Unconverged** (1 restart, time-limited at 56 s), and its validation PASS
+tested the seed screen, not the descent that produced this number (see System lessons).
 
 ![Best error vs round](figures/progress.png)
 
@@ -23,30 +24,34 @@ Regenerate with `py -m engine.plot`._
 | 1 | 0.6527 | 0.6527 | 13.76 | PSL(2,7)-invariant critical point (r1s3) |
 | 2 | 0.6527 | 0.6527 | 6.00 | same PSL point again (r2s1); r2s3 quantized points with 28–29 exact cuts but max_err 1.0 |
 | 3 | 0.6240 | 0.6240 | 9.77 | r3s2 smooth-max descent from near-stabilizer seeds (time-limited); r3s1 hit 0.652668 a 3rd time |
+| 4 | 0.5848 | 0.5848 | 10.45 | r4s2 continued the r3s2 basin (0.5848) and found a new equalized basin from a 34/35 F4 graph seed (0.5897); both time-limited |
 
-## Status (after round 3)
+**Stall rule S2: 3 rounds with < 10% improvement (4.4%, 6.3%) → triggered.**
+
+## Status (after round 4)
 
 | | |
 |---|---|
-| Best (8,4) max_err | **0.6240** (r3s2 seed 1; seed 0: 0.6281). Previous: 0.6527 (PSL(2,7) point, reached in rounds 1, 2, 3) |
-| (8,4) hits | none (15 (8,4) runs) |
-| `engine.progress` | **CONTINUE**. S1 success no; S2 stagnation 2 rounds < 10% (round 3 gained 4.4%) → no; S3 coverage 3 families (symmetry-subspace, code-support, seeded-deformation) → no; S4 calibration AME(4,6) unsolved → no; S5 budget no |
-| Stall warning | if round 4 does not reach max_err < 0.5616 (10% below 0.624), S2 triggers PAUSE & REVIEW |
-| Validated file versions | r2s1, r2s2, r2s3, r3s1 (ac4474fa3f), r3s2 (6e467a3a08), r3s3 (5d0b5f55b7) on the 8-case suite |
-| Credits | 2,195 spent (rounds 1–3) |
+| Best (8,4) max_err | **0.5848** (r4s2 s0); r4s2 s1 0.5897; previous 0.6240 (r3s2) |
+| (8,4) hits | none (21 (8,4) runs) |
+| `engine.progress` | **PAUSE & REVIEW**: S1 success no; **S2 stagnation YES (3 rounds)**; S3 coverage 3 families (symmetry-subspace, code-support, seeded-deformation) → no; S4 calibration AME(4,6) unsolved → no; S5 budget no |
+| Action | run the stall review (agents/stall_review.md) before round 5; round-5 directions below are provisional |
+| Validated file versions (round 4) | r4s1 (6cec6aabe5), r4s2 (3d4e9ca7ad, but 20/20 positives solved at the first logged point), r4s3 (f6016eefea) |
+| Calibration AME(4,6) | best validated 0.1249 (r4s3), 0.1696 (r3s1); unsolved |
+| Credits | 3,578 spent (rounds 1–4) |
 
 ## What works
 
-- **Symmetry-reduced smooth optimisation (r1s3 lineage).** L-BFGS + Levenberg–Marquardt on
-  $\sum_\text{cuts}\|D\,MM^\dagger-I\|^2$ inside a group-invariant subspace finds AME(6,4) and AME(4,4) in < 1 s and is
-  the fallback that most later strategies' validation still relies on.
-- **Defect spreading from near-stabilizer seeds (r3s2).** Log-sum-exp (smooth max) descent after two-site
-  non-Clifford kicks moved below the PSL point: 0.6240 / 0.6281 in 54 s runs. Basin is new (overlap 0.09 with its
-  seed, 0.06 with the PSL point).
-- **Validation gate + file hashes.** 8 known cases (4 exist, 3 do not, plus (4,4)); results trusted only for a PASS
-  hash. Skeptic reproduced logged max_err for r3s2 s0/s1, r3s1 s1 and r1s3 with independent code; r3s3 re-validated
-  16/16 on new seeds 3950–3951.
-- **Discrete near-OA tempering (r3s3)** solves the combinatorial OA problem for (4,3), (4,4) to 0 in < 0.3 s.
+- **Symmetry-reduced smooth optimisation (r1s3 lineage)** finds AME(6,4) and AME(4,4) in < 1 s.
+- **Smooth-max (minimax) deformation from near-stabilizer seeds (r3s2 → r4s2)**: 0.6527 → 0.6240 → 0.5848, plus a second
+  basin at 0.5897 from a 34/35 F4 graph seed. All restarts time-limited, so the floor is unknown.
+- **Exact rank screen of F4 graph states (r4s2)**: finds graphs with 34/35 maximally mixed cuts in both trials.
+- **Exact group-code support + mod-2^24 phase solve (r4s1)** solves (5,2), (6,2), (4,3), (4,4), (6,4) exactly
+  (skeptic re-ran (6,4) on fresh seeds 4470–4471: exact 0).
+- **Non-linear index-d near-OA population search (r4s3)** solves all five positive validation cases alone
+  (AME_NO_FALLBACK=1; skeptic reproduced (6,4) 5.3e-14 and (4,4) 4.7e-16 on fresh seeds).
+- **Validation gate + file hashes**; skeptic's independent purity recomputation matches `engine/core.py` on all four
+  saved round-4 (8,4) states.
 
 ## What does not work (and why we think so)
 
@@ -54,36 +59,35 @@ Regenerate with `py -m engine.plot`._
 |---|---|---|
 | Cyclic alternating projections (ap_polar) | AME(6,4) stuck at 0.94 | 2 seeds × 20 s |
 | DR / RRR / RAAR, averaged projections (r1s1) | AME(6,4) floor 0.56–0.60 | ~12 runs |
-| Random-start L-BFGS variants (r1s2) | AME(6,4) floor 0.52–0.62 | ~10 restarts, converged local minima |
-| Plain PSL(2,7)/AGL(1,8)-invariant (8,4) | 0.6527 / 0.73–0.78 | many converged restarts over rounds 1–3 (r1s3, r2s1, r3s1) |
-| Pauli-twisted subspaces from extended Hamming / even-weight codes (r3s1) | 1.34–1.67 | 23 subspaces (dims 34–96), converged; **provably empty** (see below) |
-| Linear F_q code supports with free phases (r2s2) | best 0.7205 | 2 × 150 s, 9 restarts each |
-| Quantized-point deformation (r2s3) | max_err 1.0 (28–29 exact cuts) | 2 × 150 s, 3 restarts each |
-| Smooth-max deformation (r3s2) | 0.624 | 6 restarts, **all time-limited** (|grad| 0.008–0.048): not a dead end |
+| Random-start L-BFGS variants (r1s2) | AME(6,4) floor 0.52–0.62 | ~10 restarts, converged |
+| Plain PSL(2,7)/AGL(1,8)-invariant (8,4) | 0.6527 / 0.73–0.78 | many converged restarts, rounds 1–3 |
+| Pauli-twisted Hamming / even-weight subspaces (r3s1) | 1.34–1.67 | 23 subspaces, converged; provably empty |
+| Linear F_q code supports with free phases (r2s2) | 0.7205 | 2 × 150 s, 9 restarts each |
+| Quantized-point deformation (r2s3) | 1.0 (28–29 exact cuts) | 2 × 150 s, 3 restarts each |
+| Index-4 non-linear near-OA supports + full-space release (r4s3) | 0.7326 (0.7117 measured) | 2 × 150 s; 7/24 support runs converged, 0/6 full-space stages converged (time-limited) |
+| Random index-1/2 group-code supports (r4s1) | no support with dual distance ≥ 5 | 564,669 draws, 0 passed; ~2/3 from families r4s1 says are proved empty |
+| Smooth-max minimax from random starts (r4s2 descent) | (4,4) 0.140, (6,4) ~0.51 | skeptic re-test, stationary (grad_tol) |
 
-Lesson: on d = 4 the landscape is glassy; seeds/subspaces matter more than the optimiser, and stabilizer-like hubs
-attract plain sum-of-squares descent.
+Lesson: on d = 4 the landscape is glassy; seeds matter more than optimisers, and validation must test the method
+actually used on (8,4), not its seeder.
 
 ## Mathematical observations
 
-- **(certified, elementary)** An AME(8,4) state has zero expectation for every non-identity Pauli on ≤ 4 parties, so
-  no subspace forcing it into an eigenspace of such a Pauli can contain a solution (r3s1; skeptic agreed). Kills the
-  Hamming/even-weight twisted ansätze; surviving twists must force only weight ≥ 5 Paulis.
-- **(numerical)** The full monomial stabilizer of the saved 0.652668 point is exactly PSL(2,7) (order 168): no level
-  permutations or local phases (r3s1).
-- **(numerical)** The best r3s2 state has $A_1..A_4$ = 0, 0.001, 0.092, 19.07 (A_0 = 1): almost 3-uniform; the weight-4
-  defect covers all 70 4-sets (0.06–0.39 each), party loads uniform within ±10%, no permutation or continuous local
-  symmetry, and worst-cut residuals are dominated by different product operators per 4-set (structure).
-- **(numerical)** AME(6,4) hits: only codeword-seeded ones are hexacode-equivalent; two are hexacode-support states
-  with free non-product phases (a 45-parameter minimal-support family, which has no (8,4) analogue since minimal
-  support is ruled out for (8,4)); two generic hits look rigid (tangent space = 91-dim LU orbit). The hexacode is a
-  singular hub (tangent nullity ≥ 420).
-- **(proved by structure agent, not yet certified)** A state on a 512-word strength-4 OA support (index 2) must split
-  every cut's support into 2×2 blocks, which forces the coefficient distance distribution (A_4 = 70); additive such supports are ruled out
-  (no additive [8, 3.5, 5] code, Bierbrauer et al.). Non-additive index-2 supports reduce to an exact phase system
-  (4480 equations, 512 phases).
-- **Calibration:** AME(4,6) unsolved. Validated hashes reach 0.1696 (r3s1) and 0.1979 (r3s2); r3s3's lower value
-  came from unvalidated file versions and is not counted.
+- **(certified, elementary)** An AME(8,4) state has ⟨P⟩ = 0 for every non-identity Pauli on ≤ 4 parties; no ansatz
+  forcing an eigenspace of such a P can contain a solution (r3s1).
+- **(exact, structure r4)** The 34/35 F4 graph states have A = (1, 0, 0, 0, 30, 720, 4800, 20880, 39105); all 30
+  weight-4 stabilizers lie on the two halves of the one bad cut (15 each); covering radius 4 (no coset of min weight
+  ≥ 5), so fixing that cut by superposing Pauli-shifted copies needs exact cross-term cancellation.
+- **(numerical)** 0.5848 state: LU overlap 0.972 with the r3s2 0.624 state; 29/35 cuts in [0.5, 0.6];
+  A_1..4 = 0, 0.0007, 0.17, 20.0; no LU permutation symmetry (an antiunitary relabeling reaches overlap only 0.70).
+- **(numerical)** 0.5897 state: new basin, all 35 cuts in [0.566, 0.590]; weight-3 defect concentrated on triple
+  {2,3,7} and A4(T) = 0 exactly on the five 4-sets containing it — the descent trades a 3-body defect for 5 cuts.
+- **(numerical)** AME(6,4): r4s1/r4s2 hits are hexacode-class (invariant I = 16); two r4s3 hits (I = 1.02, 4.85) are
+  not LU-equivalent to the hexacode even after relabeling; isolated vs family undecided (eigensolver unconverged).
+- **(unreviewed)** r4s1 argues that index-2 group-code supports, CWS ((7,4,4))_4 with F4/Z2^2 or Z4 labels, and mixed
+  Z4/Z2^2 stabilizer AME(8,4) are impossible. Only the CWS part has a saved check (`analysis/r4s1_cws.py`); the rest
+  is pen-and-paper and cites a result missing from literature.md. Not citable until reviewed.
+- **(proved by structure agent r3, not certified)** index-2 OA supports force a 2×2-block structure on every cut.
 
 ## Already ruled out by literature (not by us)
 
@@ -92,22 +96,21 @@ F4 stabilizer and additive codes (Ball–Moreno–Simoens 2025); Z4 stabilizer; 
 
 ## System lessons (multi-agent process)
 
-- Round 1: duplicated "local descent" → repeats banned; CPU = wall × threads; rule 6 on dead-end evidence;
-  validation keyed by file hash.
-- Round 2: credit cap hit mid-round and resume re-ran searchers → prompts snapshotted per round, cap 3,000,
-  one model per searcher.
-- Round 3: (a) r3s2's (8,4) run took a code branch validation never exercised; (b) validation passed via inherited
-  fallbacks (r1s3 orbit code, cyclic fallback), not new methods; (c) calibration was tuned across 7 unvalidated
-  versions; (d) all three searchers at/over 10 CPU-min, with unlogged out-of-runner analysis and one claim without a
-  saved script; (e) ~30% of r3s1's (8,4) time re-found known points, invisible to `engine.similarity`.
-  Fixes: README rules 8–10, searcher/skeptic prompts, report columns "fresh seeds", calibration-by-hash table,
-  per-agent time split (validate / (8,4) / calibration / other).
+- Round 1: duplicated "local descent" → repeats banned; CPU = wall × threads; validation keyed by file hash.
+- Round 2: credit cap hit mid-round, resume re-ran searchers → prompts snapshotted per round, one model per searcher.
+- Round 3: validation/(8,4) path mismatch, inherited fallbacks, calibration tuning → README rules 8–10.
+- Round 4: (a) r4s2's PASS came entirely from exact seeds (20/20 positives solved at the first logged point; its
+  descent fails (4,4)/(6,4) from random starts) and its absolute |grad| < 1e-5 stop cannot reach 1e-9; (b) r4s1
+  sampled families its own proofs exclude, logged no max_err, returned a random fallback, and left no-go proofs
+  unscripted; (c) r4s3 returned a worse iterate than it measured. Fixes: README rules 11–14, report column
+  "solved@1st pt", unlogged runs excluded from "best per lineage", searcher step 7, skeptic checks. Budgets were
+  respected (8.7 / ~8.7 / 8.95 CPU-min).
 
-## Next directions (round 4)
+## Next directions (round 5, provisional pending the S2 stall review)
 
-1. **algebraic** — search non-additive 512-word strength-4 OA supports meeting the 2×2-block condition on all 35
-   cuts, then solve the phase system exactly (certifiable hit, or a no-go for index 2).
-2. **seeded-deformation** (extends r3s2) — few long balanced-minimax restarts from the r3s2 basin, run to
-   stationarity with |grad| logged, to decide whether ~0.62 is a floor.
-3. **global-stochastic** (extends r3s3) — first (8,4) runs of the validated near-OA population search with
-   fallbacks disabled, seeded from non-linear index-4 near-OA tables; no calibration tuning.
+1. **algebraic** (extends r4s1) — exhaustively enumerate the open index-2 family (index-4 group codes with
+   |B| = 64, d(B) ≥ 5, 1–2 Z4 sites, all 1024 characters) with the exact phase solve, and script no-gos (a)–(c).
+2. **code-support** (new) — half-cut block ansatz around the 34/35 F4 graph states: 16 phases + pairing π with the
+   bad cut fixed exactly, solved algebraically or by L-BFGS + LM polish.
+3. **seeded-deformation** (extends r4s2) — 1–2 long restarts from the 0.5848/0.5897 checkpoints with A3(T) pinned to 0
+   by augmented Lagrangian, relative tolerance + LM polish, validated from non-solution seeds (rule 11).

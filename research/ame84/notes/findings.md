@@ -170,3 +170,114 @@
   Ansatz suggestions: (1) Search over non-additive OA(512,8,4,4) supports (e.g. with r3s3's OA-PT tables) under the extra commuting-involution (K_{2,2}) constraint, then solve the phase system exactly. Any solution would be an exactly certifiable AME(8,4) state, and if no such support exists that rules out index 2 completely. (2) For continuous search, seed from the
   new r3s2 basin (spread defect, no symmetry). Replace sum-of-squares losses with per-4-set A4(T) balancing, because concentrated-defect stabilizer points
   are high-multiplicity hubs (hexacode nullity >= 420 vs 91 for generic points) that attract descent.
+
+- [r4s2, round 4] `r4s2` (`3d4e9ca7ad`, parent `r3s2`) passed 16/16 on fresh seeds 4000–4001 (`20261209-230419_r4s2_validate`); with `AME_NO_FALLBACK=1` the same hash passed 16/16, solving all five positives via exact graph seeds. Fresh validation exercised both graph and dimension-matched archive starts through the same annealed sphere trust loop.
+  **(8,4)** (`20261209-230439_r4s2`): both F4 search passes found **34/35** perfect cuts, with remaining Schmidt rank 16 (independent exact kernel count; edges in logs); grouped binary and Z4 maxima were 26 and 28 respectively. Two continuous restarts, both time-limited (0 stationary), with max_err logged at gaps <=2.09 s. Per-restart endpoint `(max_err, 2*sum err^2, A4, |grad|)` at tau=0.028: archived 0.624 seed `(0.585208, 20.84549, 19.95979, 9.61e-4)`; F4 seed `(0.591362, 23.03775, 21.42650, 1.12e-3)`. Their best iterates were `0.58477663/20.90355/20.02042` and `0.58968027/23.15344/21.52332` (max_err/proxy/A4). No HIT: 0.624 is not a floor along this continuation, but no lower stationary floor was established.
+  **(4,6)** not solved (`20261209-230644_r4s2_calibrate`, same hash): both restarts stationary for the smoothed loss, endpoints `0.198058/9.07e-6` and `0.195324/8.22e-6` (max_err/|grad|); best `0.19531766`. Cost: 125.86 runner wall seconds x 4 plus 4.72 diagnostic wall seconds x 4 (~8.71 CPU-min); exact-rank, finite-difference and trajectory checks in `analysis/r4s2_summary.py`. Next: give the archived 0.58478 checkpoint one longer fixed-tau continuation to |grad| < 1e-5 before lowering tau.
+
+- [r4s1, round 4] (family algebraic; claude-opus-5.5; strategies/r4s1.py, PARENT None, no inherited code; 1 BLAS thread.)
+  **Validation PASS 16/16 on fresh seeds 4000-4001** (first and only validation of this hash; runs/*_r4s1_validate) by the new
+  exact method alone: (5,2),(6,2) by the exact mod-2^24 Smith-form phase solve on index-2 binary group-code supports
+  (28 K22 equations, phases in Z/4 found), (4,3),(4,4),(6,4) by index-1 group codes (Z3 / F4-linear, hexacode-type) in
+  0.01-4.4 s. Negatives: (4,2) 0.7071 and (7,2) 0.8660 = the phase system on the index-2 supports ([4,3,2], Hamming [7,4,3])
+  is exactly inconsistent; (8,2) no support exists (returns random state).
+  **CWS / union-stabilizer route to ((7,4,4))_4 is closed for the two pure label types** (analysis/r4s1_cws.py, 13 s, plus
+  r4s1_cws_sanity.py 3 s). QMDS => pure => the CWS base stabilizer state must be 3-uniform on 7 ququarts.
+  (i) Binary-additive labels (F4, Z2^2 = 14-qubit graph with paired qubits): a 3-clique {0,a,b} has a, b, a+b in Good, so
+  {0,a,b,a+b} is an additive [[7,1,4]]_4 code, excluded by Ball-Moreno-Simoens. Computationally even stronger: on 30 sampled
+  3-uniform bases (15 F4-linear 7-vertex graphs, 15 random 14-qubit pair-graphs) the Good set (syndromes whose stabilizer coset
+  has no element of site-weight <= 3) is EMPTY, i.e. covering radius <= 3, so there is not even a ((7,2,4)) CWS code on them.
+  Sanity check: with weight <= 2 errors |Good| ~ 11860/16384.
+  (ii) Z4 labels: no 3-uniform Z4 stabilizer state on 7 ququarts exists. Proof: S-bar = S mod 2 is binary isotropic and
+  T = {x : 2x in S} mod 2 equals S-bar^perp; every nonzero x in T has wt(x) = wt(2x) >= 4, so T would be a pure [[7,k>=0,4]]_2,
+  which does not exist. Exhaustive check of the graph special case: 0 of all 2^21 binary graphs on 7 vertices is 3-uniform.
+  (iii) Mixed per-site types (z Z4-sites): counting with S[2] and 2S excludes z = 2..5 for the base state; z in {1,6} is NOT settled.
+  **New exact no-gos for (8,4)** (2-torsion counting, same idea): (a) no *mixed* Z4/Z2^2 stabilizer AME(8,4) exists: for z >= 4
+  injectivity of S[2] on 4 sites forces S[2] = 2S, which is then not injective on a 4-set containing a Z2^2 site (z < 8); z <= 3
+  forces S elementary abelian with |S| <= 2^(16-2z), so z = 0 (BMS); z = 8 is the Z4 case. (b) No index-2 OA support that is a
+  group code for ANY per-site abelian group type: its dual A (|A| = 128, Hamming distance 5) has |A[2]| >= 32 > 16 for z >= 4,
+  is elementary and violates Singleton for z in {2,3}, and is an additive (8,2^7,5)_4 code for z <= 1 (Bierbrauer et al.: none).
+  (c) Non-additive union supports C = A u (A+t), 2t not in A: then A+<t> is an index-4 strength-4 group code whose dual B
+  (|B| = 64, d >= 5) must be elementary abelian with z <= 2, and C = phi^-1{0,1} for a character phi with image Z4 that is
+  nontrivial on each of the 70 order-4 subgroups supported on 4-sets. This finite family is the only open part of the
+  union-of-two-cosets index-2 route.
+  **(8,4) run** (runs/20261209-231719_r4s1, validated hash, 2 seeds x 150 s): 564,669 random dual subgroups B over random
+  per-site types (all M = 1/2/4), 0 with min site-weight >= 5, so no support reached the phase stage (each candidate is an exact
+  test; there is no convergence/time-limited notion per restart). Returned state is a random fallback (max_err 1.004/1.006,
+  meaningless; A_4 not reported). Consistent with (a)-(b); for (c) only ~2% of candidates had z in {1,2} with socle generators,
+  so this is a sampling negative, not exhaustive.
+  **Calibration AME(4,6): not solved (0.7071), and INVALID**: GroupSpace.closure takes the max instead of the lcm of component
+  orders, which is wrong only for non-prime-power d (Z6: orders 2 and 3), so for d = 6 the "subgroups" were not closed (76/200
+  test supports failed strength). Validation and (8,4) (d in {2,3,4}) are unaffected. Not fixed to keep the validated hash.
+  Compute: ~8.7 CPU-min (validation 121 s, (8,4) 301 s, calibration 60 s, quick tests ~22 s, analysis ~18 s; 1 thread).
+
+- [r4s3, round 4] `strategies/r4s3.py` (family `global-stochastic`, PARENT `r3s3`, validated hash `f6016eefea`,
+  `AME_NO_FALLBACK=1`, 1 worker thread): index-`d` (`M = d^(k+1)` rows: 1024 for (8,4), 256 for (6,4), 64 for (4,4),
+  216 for (4,6)) non-linear strength-`k` near-OA population search with NO `r1s3` orbit fallback and NO linear codes.
+  Stage 1 combines quasigroup-tree PT + non-linear coordinate-conditioned slice switching (enforcing both `Z_d`-affine=False
+  and `XOR`-affine=False) with random-start free-table PT; Stage 2a runs fast sparse support-restricted phase then free-amplitude
+  L-BFGS + sparse LM; Stage 2b releases into full-space balanced smooth-max (`tau=6, anchor=0.25`) / quartic (`tau=0`)
+  L-BFGS + LU-aligned crossover/entangling kicks + LM polish (identical code path for (6,4) and (8,4)).
+  * **Validation PASS 16/16 on fresh seeds 4000..4001** (`runs/20261209-231525_r4s3_validate`, `AME_NO_FALLBACK=1`):
+    the NEW method solves all 5 positive cases on its own with zero fallback: (5,2) 1.35e-16/1.88e-16 (0.50-0.51 s),
+    (6,2) 2.76e-16/2.61e-16 (0.51-0.66 s), (4,3) 3.26e-16/3.10e-16 (0.09-0.13 s), (6,4) 7.94e-14/5.03e-15 (4.35-4.56 s;
+    solved from strictly non-linear 256-row `oa_E=0` OA supports + Stage 2a phases -> Stage 2b full-space release),
+    (4,4) 2.37e-16/5.33e-13 (0.07-0.17 s); negatives (4,2) 0.5774, (7,2) 0.3071, (8,2) 0.7260/0.7348 (all within 20 s).
+    Pre-validation diagnostics (`analysis/r4s3_oa_diag.py`, `r4s3_oa_diag2.py`, `r4s3_nl_diag.py`, `r4s3_qg_pt_diag.py`,
+    `r4s3_unit_check.py`) showed why random high-singleton near-OAs fall into the 0.52 glassy floor on (6,4) whereas
+    low-singleton non-linear quasigroup/slice-switched index-`d` near-OAs enter the AME(6,4)/(4,4) basins directly.
+  * **Target AME(8,4)** (`runs/20261209-231753_r4s3`, validated hash `f6016eefea`, `AME_NO_FALLBACK=1`, 2 seeds x 150 s,
+    6 independent restarts, all seeded from strictly non-linear 1024-row strength-4 near-OA tables `is_nonlinear=True`,
+    `oa_E` per restart: s0 640/4600/4332, s1 1088/4096/5120): no HIT. Best returned `max_err = 0.732550` (`mean_err = 0.6935`,
+    `A4_proxy = 33.72`, s1 r1 `supp_phase_end`); s0 best returned `0.814489` (`mean_err = 0.5365`, `A4_proxy = 21.61`).
+    Stage 2a (12 supports x 2 sub-stages = 24 L-BFGS runs): 7/24 converged (`2/12` `supp_phase`, `5/12` `supp_free`), 17/24
+    time-limited; best converged non-linear 1024-row support reached `A4_proxy = 17.64` (`max_err = 1.0161`, `|grad|=4.3e-5`,
+    s0 r1 supp0 `oa_E=640`, `tau=4`). Stage 2b full-space release (6 restarts): **0/6 converged, 6/6 time-limited** at 60-84
+    L-BFGS iters (~35 s each, **unconverged, not a dead end**). Per-restart Stage 2b endpoints (`max_err / A4_proxy / |grad| / it / tau`):
+    s0 r1 `0.8145 / 21.61 / 18.32 / 74 / tau=6` (passed through `max_err=0.7258, A4_proxy=31.95` at it 35);
+    s0 r2 `1.1530 / 34.15 / 78.25 / 60 / tau=0`;
+    s0 r3 `0.8885 / 35.37 / 6.16 / 78 / tau=6`;
+    s1 r1 `0.9409 / 21.24 / 24.87 / 84 / tau=6` (passed through `max_err=0.7117, A4_proxy=31.16` at it 54);
+    s1 r2 `0.9964 / 16.79 / 1396.8 / 68 / tau=0` (broke below the integer 18.00 shelf to 16.79, still dropping sharply);
+    s1 r3 `0.8863 / 26.91 / 20.32 / 68 / tau=6`.
+    Trajectory finding: with `tau=6, anchor=0.25`, Stage 2b initially lowered `max_err` to `0.712-0.726` then traded higher
+    `max_err` for steep `A4_proxy` drops (`31 -> 21`) before hitting the ~35 s per-restart cap; stronger annealed `tau` (smaller
+    anchor), tracking best-`max_err` iterate inside L-BFGS, and 1-2 longer restarts (~75-140 s) are needed to reach stationarity.
+  * **Calibration AME(4,6)** (`runs/20261209-232306_r4s3_calibrate`, validated hash `f6016eefea`, 1 run x 2 seeds x 30 s,
+    no calibration tuning): NOT solved, but best validated calibration `max_err = 0.124889` (`mean_err = 0.1188`,
+    `A4_proxy = 0.0850`, s0 r4, converged `stalled`, `|grad|=2.3e-4`, from exact non-linear 216-row OA `oa_E=0`); s1 best
+    `0.174481` (`A4_proxy = 0.1793`, r2, converged `stalled`, `|grad|=8.7e-6`). Across 14 restarts (39 full-space L-BFGS calls):
+    12 converged, 25 maxiter-capped, 2 time-limited; Stage 2a converged 74/77 calls.
+  * **Budget (rule 3/10)**: 8.40 runner CPU-min (1 thread: validate 2.16 + (8,4) 5.03 + calibrate 0.99 + (6,4) sanity 0.22) +
+    0.55 out-of-runner CPU-min (`analysis/r4s3_oa_diag.py` 6.30 s, `r4s3_oa_diag2.py` 5.28 s, `r4s3_nl_diag.py` 17.81 s,
+    `r4s3_qg_pt_diag.py` 3.43 s, `r4s3_unit_check.py` 0.01 s) = **8.95 CPU-minutes** total.
+
+- [structure, round 4] Scripts analysis/r4_a64.py, r4_a84.py, r4_a84b.py, r4_a84c.py (total wall ~5.1 min incl. one aborted rerun, OMP_NUM_THREADS=4,
+  mostly single-threaded numpy). Normalisation: Shor-Laflamme A_j = sum over all j-subsets of A(T), A_0 = 1 (ideal AME(8,4): A_1..4 = 0, A_5..8 = 840, 4620, 21000, 39075).
+  **AME(6,4) round-4 hits vs hexacode** (I = 4096 tr[rho_R^{x3} P_sig], R = (0,1,2,3), round-1 sig; hexacode = 16 for all 720 relabelings).
+  All r4s1 hits (6) and all r4s2 hits (6) give I = 16.0000, so they are hexacode-class. The r4s2 states have full support (nnz 4096) but max_U IPR*64 = 1.0000,
+  i.e. they are LU images of minimal-support codeword states. r4s3 (non-linear OA supports): 231525_validate s4000 I = 16.0000 (hexacode-class), 231408 s4050
+  I = 15.935 (not hexacode, close to it), and **231408 s4051 I = 1.018 and 231525_validate s4001 I = 4.853 (not LU-equivalent to the hexacode even after relabeling; numerical, not certified)**.
+  Caveat: max_U IPR (2 random restarts) returned 0.25 for the exact hexacode, so the IPR values below 1 (0.25-0.50) are lower bounds only.
+  The tangent nullity of 231408 s4051 is **inconclusive**: there are 96 eigenvalues below 1e-6, but the next ones are at 2e-6 and LOBPCG did not converge on the tail (residual up to 1e-3, 74 s), so isolated (91) vs. a family cannot be decided from this run.
+  **The 34/35 F4 graph states of r4s2 (exact).** Both graphs (traj graph_end, s0 and s1) have A = (1, 0, 0, 0, 30, 720, 4800, 20880, 39105). All 30 weight-4 stabilizers
+  lie on the two halves of the single bad cut (s0: {0,5,6,7}|{1,2,3,4}; s1: {0,2,3,6}|{1,4,5,7}), 15 on each half. So K_T is an F2^4 isotropic group with all 15 nontrivial
+  elements of full weight 4, and psi = (E_T (x) E_Tc)|Phi_16> with E_T the encoder of a 16-dim (2-ququart) code on each half. Exhaustive coset enumeration
+  (16-qubit form, all 3.74e6 Paulis of site-weight <= 4): coset min-weight histogram w = 0..4 is [1, 120, 6210, 58293, 912] (s0) and [1, 120, 6210, 57795, 1410] (s1).
+  The **covering radius is 4: there are no cosets of min weight >= 5**, and every coset contains at least 30 Paulis of weight <= 4. Consequence: an AME state of the form
+  sum_j c_j E_j|G> with orthogonal Pauli shifts whose pairwise syndrome differences are "deep" (the CWS-like route to fixing the one bad cut) cannot exist on these graphs.
+  Any shift-superposition ansatz needs exact cancellation of the cross terms.
+  **(8,4) r4s2 endpoints.** s0 (0.58478) has LU overlap 0.972 with its r3s2 s1 parent (0.624), so it is the same basin, pushed further. The defect is spread: 29/35 cuts in
+  [0.5, 0.6], min 0.395, CV 0.089. A_1..4 = 0, 0.0007, 0.1745, 20.02, and A4(T) lies in 0.139-0.340 (CV 0.20). Per-site A4 load is uniform to +-2%. A small weight-3 defect sits on two disjoint
+  triples, (4,5,6) and (0,1,7), at 0.072 each. The A(T) fingerprint suggests pi = (0 6)(1 5)(4 7) (dev 1.7e-3, spectra match to 4e-2 at |T| = 4), but it is **not** a unitary
+  LU symmetry (overlap 0.107 with 8 restarts). With complex conjugation added it reaches 0.70, so at best there is a weakly broken antiunitary relabeling symmetry.
+  s1 (0.58968, from the graph s1 seed) is a new basin: LU overlap 0.315 with its seed and 0.108 with the r3s2 parent. **All 35 cuts lie in [0.566, 0.590] (CV 0.013)**, so the minimax
+  equalisation is essentially complete. Its defect has a sharp structure. A_3 = 0.325 sits almost entirely on the single triple {2,3,7} (0.3205; 33/56 triples < 1e-6),
+  **A4(T) = 0 exactly for the five 4-sets containing {2,3,7}**, and the other 65 4-sets carry A4(T) = 0.32-0.347 (total A_4 = 21.52). Per-site loads are 9.96 on {2,3,7} and 11.24 elsewhere.
+  No party permutation preserves the fingerprint (min dev 8e-3). Reading: the minimax descent escapes the weight-4 constraints of the 5 sets containing {2,3,7}
+  by paying a localized 3-body defect. Both endpoints are time-limited, not stationary (r4s2 notes), so these floors are not established.
+  Ansatz suggestions: (1) **Half-cut block ansatz around the 34/35 graph state.** Write psi = sum_{a} c_a (P_a (x) Q_{pi(a)})|G>, where P_a (Q_b) are the 16 coset
+  representatives of K_T^perp on T (on T^c), i.e. the 16 orthogonal shifted copies of each half-code. Cut T is exactly maximally mixed iff |c_a| = 1/4. This leaves 16 phases plus a
+  pairing pi in S_16 (and the choice of representatives) to fix the 34 other cuts. Their cross terms are an explicit finite polynomial system, cheap to solve exactly or by L-BFGS (each evaluation is 35 matmuls of size 256 x 256). Since there is no deep
+  coset, cancellation must come from the phases. (2) **Constrained continuous search with A_3 pinned to 0.** Add a hard penalty or augmented Lagrangian on every A3(T),
+  since the equalized s1 floor is reached by trading a localized weight-3 defect (on {2,3,7}) for zero A4 on 5 sets. Then check whether the 0.57-0.59 minimax level persists when that escape is blocked.

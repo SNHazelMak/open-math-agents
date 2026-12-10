@@ -23,3 +23,8 @@ Return a short list of concrete problems found (or "none found") with file refer
   (saved-file / (n,d) branches); re-run (4,4)/(6,4) with AME_NO_FALLBACK=1 when a strategy imports parent
   routines; use the report's "fresh seeds" and "Calibration runs ... validated" columns; flag any findings claim
   whose script is not saved under analysis\.
+- (Meta-review round 4) Check README rules 11-14: read the report's "solved@1st pt" column and, for any strategy
+  with positives solved at the first logged point, re-run (4,4)/(6,4) with `AME_NO_SEED=1` (or from random starts
+  with the same descent) and say whether the (8,4) method solves them alone; check stopping tolerances can reach
+  1e-9; check the returned state is the best measured iterate; for exact searches, check that sampled families are
+  not already proved empty and that no-go proofs have saved scripts and cited references in notes/literature.md.

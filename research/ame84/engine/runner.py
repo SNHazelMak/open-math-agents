@@ -27,7 +27,7 @@ import time
 
 import numpy as np
 
-from engine.core import Problem, VALIDATION, CALIBRATION
+from engine.core import Problem, VALIDATION, CALIBRATION, INFORMATIONAL
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RUNS = ROOT / "runs"
@@ -85,24 +85,35 @@ def main():
     ap.add_argument("--seed0", type=int, default=0)
     ap.add_argument("--budget", type=float, default=120, help="seconds per seed")
     ap.add_argument("--validate", action="store_true", help="run the known (n,d) validation suite")
-    ap.add_argument("--calibrate", action="store_true", help="run the hard-but-existing calibration suite")
+    ap.add_argument("--calibrate", action="store_true", help="run the calibration gate (AME(8,5), exists)")
+    ap.add_argument("--informational", action="store_true", help="run informational hard cases (AME(4,6))")
+    ap.add_argument("--no-seed", action="store_true",
+                    help="set AME_NO_SEED=1: strategies must not start from stored/exact solutions (validation rule V)")
     ap.add_argument("--agent", default=os.environ.get("AME_AGENT", "human"))
     args = ap.parse_args()
+    if args.no_seed:
+        os.environ["AME_NO_SEED"] = "1"
 
     mod = load_strategy(args.strategy)
     stamp = time.strftime("%Y%m%d-%H%M%S")
-    suffix = "_validate" if args.validate else "_calibrate" if args.calibrate else ""
+    suffix = ("_validate" if args.validate else "_calibrate" if args.calibrate
+              else "_informational" if args.informational else "")
+    if args.no_seed:
+        suffix += "_noseed"
     run_dir = RUNS / f"{stamp}_{mod.NAME}{suffix}"
     run_dir.mkdir(parents=True, exist_ok=True)
     (run_dir / "strategy.py").write_text(pathlib.Path(args.strategy).read_text(encoding="utf-8"), encoding="utf-8")
 
-    cases = VALIDATION if args.validate else CALIBRATION if args.calibrate else [(args.n, args.d, None)]
+    cases = (VALIDATION if args.validate else CALIBRATION if args.calibrate
+             else INFORMATIONAL if args.informational else [(args.n, args.d, None)])
     records = []
     for n, d, exists in cases:
         for s in range(args.seed0, args.seed0 + args.seeds):
             rec = run_one(mod, n, d, s, args.budget, run_dir, args.agent)
             rec["validation"] = args.validate
             rec["calibration"] = args.calibrate
+            rec["informational"] = args.informational
+            rec["no_seed"] = args.no_seed
             if exists is not None:
                 rec["expected_exists"] = exists
                 rec["validation_ok"] = rec["hit"] == exists
@@ -112,7 +123,7 @@ def main():
         for rec in records:
             f.write(json.dumps(rec) + "\n")
     (run_dir / "summary.json").write_text(json.dumps(records, indent=1), encoding="utf-8")
-    if not (args.validate or args.calibrate) and any(r["hit"] for r in records):
+    if not (args.validate or args.calibrate or args.informational) and any(r["hit"] for r in records):
         print("HIT: candidate AME state found; hand to certifier", flush=True)
 
 

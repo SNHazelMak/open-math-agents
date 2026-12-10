@@ -55,6 +55,17 @@ CPU-minutes, with 4 BLAS threads per run.
 an edit made mid-round changes the prompt text, saved agent results no longer match it, and a resume re-runs
 already-finished agents. That happened in round 2 and cost about 400 credits.
 
+**Long-run lane.** Search agents are about reasoning; long compute should not cost credits.
+- Searchers get about 30 CPU-minutes in-round.
+- They can also submit up to 3 jobs per round (at most 6 hours each) of their *validated* strategy file to
+  `queue/` with `py -m engine.longrun submit ...`. The file is snapshotted at submission.
+- Three detached workers (`py -m engine.longrun work --threads 3`, 9 of the 16 cores) run the jobs
+  between and during rounds, writing to the same leaderboard as agent `longrun:<label>`.
+- A long-run (8,4) hit writes `notes/HIT_FROM_LONGRUN.txt`.
+- The orchestrator checks worker health and the queue every 2 hours.
+- Added after the round-4 stall: every best (8,4) run had been cut off by its time limit, not stopped at a true
+  floor, while the machine sat idle about 75% of the time.
+
 ## 3. Components
 
 | Path | Role |
@@ -87,8 +98,8 @@ A result climbs these rungs. Only the last two can support any claim, and the fi
 
 1. **Ran:** recorded through the runner.
 2. **Validated:** the same file hash passes the known cases. It must find AME(5,2), (6,2), (4,3), (4,4) and (6,4),
-   and must report no hit for (4,2), (7,2) and (8,2).
-3. **Calibrated:** the strategy solves the hard existing case AME(4,6), a non-stabilizer state that is hard to find.
+   and must report no hit for (4,2), (7,2), (8,2) and (8,3), also with `--no-seed`.
+3. **Calibrated:** the strategy solves AME(8,5), which exists and has the same 35-cut geometry (AME(4,6) is informational only).
 4. **Numerical hit:** max_err < 1e-9 on (8,4).
 5. **Independently rechecked:** by the skeptic in mpmath, plus a check that the hit is not stabilizer-equivalent.
 6. **Exact certificate:** an algebraic state, checked in exact arithmetic.
@@ -113,7 +124,7 @@ A result climbs these rungs. Only the last two can support any claim, and the fi
 |---|---|---|
 | S1 success | Any (8,4) numerical hit | Stop searching; run the certifier, then Lean; human review before any claim |
 | S5 budget | Total credits ≥ the user's budget | Stop; finalise `REPORT.md` |
-| S2 + S3 + S4 | At least 3 rounds with < 10% improvement, **and** at least 5 approach families × 3 runs each, **and** some family solves AME(4,6) | **Pivot:** the numerical evidence is against existence. Stop searching and move to a non-existence track (SDP or polynomial-optimisation certificates), or write up the negative results |
+| S2 + S3 + S4 | At least 3 rounds with < 10% improvement, **and** at least 5 approach families × 3 runs each, **and** some family solves AME(8,5) | **Pivot:** the numerical evidence is against existence. Stop searching and move to a non-existence track (SDP or polynomial-optimisation certificates), or write up the negative results |
 | S2 without S3 + S4 | Best error < 10% better for 3 consecutive rounds | **Pause and review:** notify the user and launch no round. A stall reviewer (`agents/stall_review.md`) reviews each lineage's math and the harness, writing `notes/stall_review_rN.md`. The orchestrator applies the changes, then resumes. |
 | otherwise | | Continue |
 
@@ -129,7 +140,11 @@ of the quantum weight enumerators that goes beyond the shadow inequalities), whi
   applies the stopping rules, launches the next round, and syncs to git.
 - **Examples so far:**
   - Validation is now tied to the file hash.
-  - AME(4,4) and AME(8,2) were added as validation cases, and AME(4,6) as calibration.
+  - AME(4,4), AME(8,2) and AME(8,3) were added as validation cases. AME(4,6) was the first calibration case, but
+    24 runs never solved it, so after the round-4 stall review it became informational and AME(8,5) the gate.
+  - After the round-4 stall: the 14 README rules were consolidated into 6, the `--no-seed` validation flag and the
+    "non-existence" approach family were added, plus the long-run lane, a scripted basin sampler, and searchers
+    assigned to models by fit.
   - CPU time is counted across threads.
   - Restart and convergence reporting is required.
   - Approach claims and duplicate detection were added after two round-1 searchers converged on the same method.
@@ -157,6 +172,8 @@ py -m engine.report; py -m engine.progress; py -m engine.similarity
 
 To run a round, call the `ame84-round` workflow (source in `orchestrator/ame84-round.js`) with
 `{ round, work, directions[3] }` and `limits.maxAiCredits`. Requires numpy, scipy and mpmath (threadpoolctl is optional).
+
+
 
 
 

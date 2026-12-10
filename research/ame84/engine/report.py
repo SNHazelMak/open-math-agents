@@ -35,6 +35,18 @@ def traj_points(run, n, d, seed):
     return load(ROOT / "runs" / run / f"traj_n{n}_d{d}_s{seed}.jsonl")
 
 
+def first_err(run, n, d, seed):
+    """First numeric max_err in a trajectory (inf if none)."""
+    for p in traj_points(run, n, d, seed):
+        if isinstance(p.get("max_err"), (int, float)):
+            return p["max_err"]
+    return float("inf")
+
+
+def has_err_log(run, n, d, seed):
+    return first_err(run, n, d, seed) != float("inf")
+
+
 def traj_shape(run, n, d, seed):
     """Coarse trajectory description: error at 10%, 50%, end, best, restarts, and when the best was reached."""
     raw = traj_points(run, n, d, seed)
@@ -62,7 +74,10 @@ def validation_table(rows):
     status = {}
     print("## Validation per strategy file version (sha256 of runs/<run>/strategy.py)\n")
     print(f"Current suite: {', '.join(f'({n},{d}){'+' if e else '-'}' for n, d, e in VALIDATION)}\n")
-    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | fresh seeds | runs |\n|---|---|---|---|---|---|---|---|---|")
+    print("'solved@1st pt' (meta-review round 4) = positive cases whose FIRST logged max_err is already < 1e-9, i.e.\n"
+          "solved by a seed/initializer before any search step; a high count means validation tested the seed\n"
+          "generator, not the method run on (8,4) (README rule 11). Fine for exact/algebraic solvers, suspect otherwise.\n")
+    print("| strategy | file hash | status | ok/total | failing | missing cases | seeds | fresh seeds | solved@1st pt | runs |\n|---|---|---|---|---|---|---|---|---|---|")
     # Seeds used by OTHER file versions of the same strategy (any run kind): a PASS whose seeds are all in
     # this set was obtained on tuning seeds, violating README rule 1 (added by meta-review round 3).
     used_by = defaultdict(set)
@@ -76,9 +91,11 @@ def validation_table(rows):
         st = "FAIL" if bad else ("INCOMPLETE" if missing else "PASS")
         status[(s, h)] = st
         seeds = sorted({r["seed"] for r in rs})
+        pos = [r for r in rs if r.get("expected_exists")]
+        at_start = sum(first_err(r["run"], r["n"], r["d"], r["seed"]) < 1e-9 for r in pos)
         print(f"| {s} | {h} | {st} | {sum(bool(r.get('validation_ok')) for r in rs)}/{len(rs)} | "
               f"{', '.join(map(str, bad)) or '-'} | {', '.join(map(str, missing)) or '-'} | "
-              f"{seeds[0]}..{seeds[-1]} | {fresh} | {', '.join(sorted({r['run'] for r in rs}))} |")
+              f"{seeds[0]}..{seeds[-1]} | {fresh} | {at_start}/{len(pos)} | {', '.join(sorted({r['run'] for r in rs}))} |")
     return status
 
 
@@ -109,14 +126,22 @@ def main():
             s = parent[s]
         return s
 
-    best = {}
+    # Runs whose trajectory never logged a numeric max_err (README rule 7) return an unmeasured fallback state
+    # (e.g. r4s1's random vector when no candidate support existed); they are listed separately, not ranked.
+    best, unlogged = {}, defaultdict(int)
     for r in t84:
         k = r["strategy"]
+        if not has_err_log(r["run"], 8, 4, r["seed"]):
+            unlogged[k] += 1
+            continue
         best[k] = min(best.get(k, 9.9), r["final_max_err"])
     for k, v in sorted(best.items(), key=lambda kv: kv[1]):
         print(f"- {k} (root {root(k)}): {v:.4g}")
     if not best:
         print("- none")
+    for k, c in sorted(unlogged.items()):
+        if k not in best:
+            print(f"- {k} (root {root(k)}): excluded ({c} run(s) with no max_err logged; returned state is a fallback)")
 
     print("\n## Other target runs (diagnostics on smaller (n,d)), best first, top 15\n")
     print("| strategy | agent | n,d | seed | max_err | s | trajectory |\n|---|---|---|---|---|---|---|")

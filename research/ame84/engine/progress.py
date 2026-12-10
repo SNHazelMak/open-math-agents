@@ -35,6 +35,17 @@ def round_of(agent):
     return int(m.group(1)) if m else None
 
 
+def has_err_log(r):
+    """False for runs whose trajectory never logged max_err (e.g. exact searches returning a fallback state)."""
+    p = ROOT / "runs" / r["run"] / f"traj_n{r['n']}_d{r['d']}_s{r['seed']}.jsonl"
+    if not p.exists():
+        return True
+    for line in p.read_text(encoding="utf-8").splitlines():
+        if '"max_err"' in line and '"max_err": null' not in line:
+            return True
+    return False
+
+
 def loss_of_state(run, seed, n=8, d=4):
     p = ROOT / "runs" / run / f"state_n{n}_d{d}_s{seed}.npy"
     if not p.exists():
@@ -50,7 +61,7 @@ def main():
     claims = {c["label"]: c for c in load_claims()}
     rounds_meta = load(ROOT / "notes" / "rounds.jsonl")
     target = [r for r in rows if (r["n"], r["d"]) == (8, 4) and not r.get("validation") and not r.get("calibration")
-              and r.get("final_max_err") is not None]
+              and r.get("final_max_err") is not None and has_err_log(r)]
     hits = [r for r in target if r.get("hit")]
 
     best_by_round = {}
@@ -61,20 +72,23 @@ def main():
     for k in sorted(best_by_round):
         cum = min(cum, best_by_round[k])
         history.append((k, best_by_round[k], cum))
-    stagnant = 0
+    stagnant, reviewed = 0, []
     for i in range(1, len(history)):
         prev, cur = history[i - 1][2], history[i][2]
         stagnant = stagnant + 1 if cur > prev * (1 - MIN_REL_IMPROVEMENT) else 0
+        if (ROOT / "notes" / f"stall_review_r{history[i][0]}.md").exists():
+            reviewed.append(history[i][0])
+            stagnant = 0  # a completed stall review restarts the count
 
     fam_runs = defaultdict(list)
     model_runs = defaultdict(list)
     for r in target:
         c = claims.get(r.get("strategy"), {})
         fam_runs[c.get("family", "unregistered")].append(r["final_max_err"])
-        model_runs[c.get("model", "claude-opus-5.5" if (round_of(r.get("strategy")) or 0) <= 2 else "unknown")].append(r["final_max_err"])
+        model_runs[c.get("model", "claude-opus-5.5 (pre-diversity r1-2)" if (round_of(r.get("strategy")) or 0) <= 2 else "unknown")].append(r["final_max_err"])
     covered = [f for f, v in fam_runs.items() if len(v) >= MIN_RUNS_PER_FAMILY and f != "unregistered"]
 
-    calib = [r for r in rows if r.get("calibration")]
+    calib = [r for r in rows if r.get("calibration") and (r["n"], r["d"]) == (8, 5)]
     calib_solved = sorted({r["strategy"] for r in calib if r.get("hit")})
     credits = sum(x.get("credits", 0) for x in rounds_meta)
 
@@ -96,7 +110,7 @@ def main():
     print("\n| searcher model | (8,4) runs | best max_err |\n|---|---|---|")
     for m, v in sorted(model_runs.items(), key=lambda kv: min(kv[1])):
         print(f"| {m} | {len(v)} | {min(v):.4g} |")
-    print(f"\nCalibration AME(4,6) solved by: {', '.join(calib_solved) or 'nobody yet'} "
+    print(f"\nCalibration AME(8,5) solved by: {', '.join(calib_solved) or 'nobody yet'} "
           f"({len(calib)} calibration runs).\n")
 
     checks = {
@@ -109,10 +123,11 @@ def main():
     print("## Stopping rules\n")
     print(f"- S1 success (numerical hit): {'YES' if checks['hit'] else 'no'}")
     print(f"- S2 stagnation (≥{STAGNATION_ROUNDS} rounds <{int(MIN_REL_IMPROVEMENT*100)}% better): "
-          f"{stagnant} round(s) → {'YES' if checks['stagnant'] else 'no'}")
+          f"{stagnant} round(s) → {'YES' if checks['stagnant'] else 'no'}"
+          f"{f' (count reset by stall reviews after rounds {reviewed})' if reviewed else ''}")
     print(f"- S3 coverage (≥{MIN_FAMILIES} families × ≥{MIN_RUNS_PER_FAMILY} runs): {len(covered)} "
           f"({', '.join(covered) or '-'}) → {'YES' if checks['coverage'] else 'no'}")
-    print(f"- S4 calibration (a family solves AME(4,6)): {'YES' if checks['calibrated'] else 'no'}")
+    print(f"- S4 calibration (a family solves AME(8,5), same 35-cut geometry): {'YES' if checks['calibrated'] else 'no'}")
     print(f"- S5 budget exhausted: {'YES' if checks['budget'] else 'no'}")
     if checks["hit"]:
         rec = "STOP SEARCH → certify the hit (certifier, then Lean step R1.H1); human review before any claim."
@@ -125,7 +140,7 @@ def main():
         rec = ("PAUSE & REVIEW: best error stuck for "
                f"{stagnant} rounds. Notify the user, do not launch a round, run the stall review "
                "(math approach of each searcher lineage + multi-agent harness), apply improvements, then resume."
-               + ("" if checks["calibrated"] else " Calibration AME(4,6) is unsolved, so failures are weakly informative."))
+               + ("" if checks["calibrated"] else " Calibration AME(8,5) is unsolved, so failures are weakly informative."))
     else:
         rec = "CONTINUE."
     print(f"\n**Recommendation: {rec}**")
@@ -133,4 +148,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 

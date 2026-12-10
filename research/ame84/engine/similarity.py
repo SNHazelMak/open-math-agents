@@ -30,6 +30,7 @@ TAXONOMY = [
     "seeded-deformation",  # start near a structured state (stabilizer, product, known AME) and deform
     "global-stochastic",   # annealing, basin hopping, evolutionary populations, CMA-ES over a parametrization
     "algebraic",           # exact / symbolic constructions, number fields, Gröbner, combinatorial designs
+    "non-existence",       # certificates that no AME(8,4) exists: LP/SDP/state-polynomial hierarchies, shadow
     "other",
 ]
 AXES = ["objective", "parametrization", "seeding", "symmetry"]

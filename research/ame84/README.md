@@ -26,36 +26,33 @@ So any solution is non-stabilizer up to local unitaries.
 - `notes/meta_reviews.md` periodic system reviews and changes made.
 - `certify/` exact / interval certification of hits.
 
-## Rules
-1. Validation first: a strategy's (8,4) result counts only if it passes `--validate` (it must find AME(5,2),
-   AME(6,2), AME(4,3), AME(6,4), AME(4,4) and must NOT report hits for AME(4,2), AME(7,2), AME(8,2)).
-   Validation is keyed on the sha256 of the exact strategy file (see `py -m engine.report`): any edit to the file
-   requires re-validation, and the final validation after edits must use fresh seeds
-   (`--seed0 <1000*round + 100*k>`), not the seeds you tuned on. Note (6,4) is weak evidence of d=4 ability
-   (AME(6,2)⊗AME(6,2) is LU-equivalent to the hexacode); (4,4) was added as a non-product d=4 case.
-2. A "hit" (max_err < 1e-9) is a candidate only. It goes to the certifier and the skeptic.
-3. Budgets: each search agent may use at most ~10 CPU-minutes of runs per round; set OMP_NUM_THREADS=4.
-   CPU-minutes = wall time x worker threads (a ThreadPoolExecutor(4) run of 1 wall-minute costs 4 CPU-minutes).
-   Diagnostic runs on small (n,d) count toward the budget.
-4. Log everything through the runner; do not run ad hoc searches whose trajectories are not recorded.
-5. Never claim existence or a new result without an exact certificate and human review. Numerically found
-   lower-case states (e.g. non-hexacode AME(6,4)) are "numerical" until certified; say so.
-6. Dead-end entries must state: number of independent restarts, whether each run ended at a stationary point
-   (report |grad| or step size) or was cut off by the time limit, and whether a statistic is per-restart or
-   per-cut. Time-limited runs are "unconverged", not dead ends.
-7. Trajectories must log `max_err` at least every ~5 s (not only once per restart), plus `restart` and, where
-   available, `grad_norm`, so the report can distinguish plateaus from slow convergence.
+## Rules (consolidated after stall review r4; history of rules 1-14 in notes/meta_reviews.md)
 
-Added by meta-review round 3:
-8. Validated path = (8,4) path. `search()` must not branch on the presence of saved states/files, on specific
-   (n,d) values, or on anything validation instances never trigger. If you seed from saved points, load them through
-   a generic loader that also feeds validation instances (e.g. saved (6,4)/(4,4) points), or label the (8,4) result
-   "unvalidated path" in your notes. The report's "fresh seeds" column must say yes for your final PASS.
-9. New method, not inherited fallback. If your file calls a parent's routine (e.g. r1s3 PSL orbits, cyclic
-   fallbacks), support `AME_NO_FALLBACK=1` to disable it, and state in your notes which validation cases the new
-   method solves on its own. Do not spend more than ~20% of (8,4) time re-finding known points
-   (PSL(2,7) 0.652668, AGL(1,8) ~0.735, r3s2 basin ~0.624) unless that is the explicit purpose.
-10. Calibration counts only for a validated file hash (report "Calibration runs" table). Tune on (6,4)/(4,4),
-   not on calibration; at most 2 calibration runs per round. Any computation outside the runner (stabilizer
-   analysis, Pauli fits) counts toward rule 3, must be saved as `analysis/<label>_*.py`, and its wall time x
-   threads must be stated in your notes entry; a claim with no saved script is not citable.
+**V - Validation is the (8,4) path.** An (8,4) result counts only if the exact file (sha256) passes
+`--validate` on fresh seeds (`--seed0 <1000*round + 100*k>`): find AME(5,2), (6,2), (4,3), (4,4), (6,4); no hit on
+AME(4,2), (7,2), (8,2), (8,3). The method run on (8,4) must solve each positive from a start with max_err >= 0.1:
+also pass `--validate --no-seed` (sets AME_NO_SEED=1, disables exact/archived seeds and inherited fallbacks
+AME_NO_FALLBACK=1); a PASS counts only if "solved@1st pt" <= 2/10 (exact solvers exempt, must say so). No branching
+on saved files or on (n,d). Calibration gate: `--calibrate` = AME(8,5) (exists, same 35-cut geometry; validated hash
+only, 1 run per round, long-run queue if slow). `--informational` = AME(4,6), not a gate.
+
+**H - Hits must be reachable and are only candidates.** Stopping tolerances must allow max_err < 1e-9 (relative
+tolerance or LM/Newton polish). A hit goes to the certifier and skeptic; never claim existence without an exact
+certificate and human review; call uncertified states "numerical".
+
+**B - Budget.** ~30 CPU-minutes in-round per searcher (CPU-min = wall x threads), including validation,
+calibration and analysis. (8,4) restarts >= 120 s; no self-imposed caps below the budget. Longer runs: up to 3 jobs
+per round in the long-run queue (`py -m engine.longrun submit`, validated file, <= 6 h each).
+
+**L - Log and return the best.** Everything through the runner. Log max_err every <= 5 s plus restart and grad_norm.
+Return/save the lowest-max_err state measured, not the last stage's.
+
+**C - Claims need evidence.** Dead ends state restart counts, converged vs time-limited, per-restart statistics
+(>= 5 converged restarts before "dead end"). Out-of-runner analysis is saved as `analysis/<label>_*.py`; claims with
+no script are not citable; every cited theorem has an entry in notes/literature.md.
+
+**E - Exact searches enumerate.** Enumerate open finite families instead of sampling; skip families already proved
+empty; report null instead of a random fallback state.
+
+Retired as searcher directions (stall review r4; their points remain seeds): cyclic/relaxed projections,
+random-start local descent, plain or Pauli-twisted symmetry subspaces, random linear code supports.

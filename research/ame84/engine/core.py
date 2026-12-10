@@ -71,12 +71,21 @@ VALIDATION = [
     # AME(8,2) does not exist (Rains, IEEE TIT 45, 266 (1999): no [[8,0,5]]_2; Huber-Guehne-Siewert PRL 118,
     #   200502 (2017)). Negative case with the same 35-cut geometry as the (8,4) target.
     (8, 2, False),
+    # AME(8,3) does not exist (shadow inequalities; Huber-Wyderka AME table, checked 2026-12-10). Second negative
+    #   case with the 35-cut geometry, at odd local dimension.
+    (8, 3, False),
 ]
 
 
-# Calibration: cases that EXIST but are known to be hard to find (non-stabilizer, no simple construction).
-# Not required for validation; used to judge whether a strategy's failure on (8,4) is informative.
-# AME(4,6): exists, no stabilizer/OLS-of-order-6 construction (Rather et al., PRL 128, 080507 (2022)).
+# Calibration (stopping rule S4, stall review r4): an EXISTING case with the same 8-party / 35-cut geometry.
+# AME(8,5) exists (stabilizer and classical-MDS constructions; Huber-Wyderka AME table). State dim 5^8 = 390625,
+# cuts are 625x625, so run it with a generous budget (long-run queue if needed).
 CALIBRATION = [
+    (8, 5, True),
+]
+
+# Informational only (no longer a gate): AME(4,6) exists but is notoriously hard to find numerically
+# (Rather et al., PRL 128, 080507 (2022)); 24 calibration runs never solved it (best ~0.087-0.17).
+INFORMATIONAL = [
     (4, 6, True),
 ]
