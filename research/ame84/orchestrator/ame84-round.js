@@ -1,7 +1,9 @@
 // Source of the `ame84-round` dynamic workflow (registered via dynamic_workflows_manage "author").
 // meta: { name: "ame84-round", phases: Search, Analyze, Certify, Meta-review,
-//         argsSchema: { round: integer, work: string, directions: string[] } }
-// Invoke with limits { maxAiCredits: 1500 } per round. Role prompts are read from <work>/agents/*.md at run time.
+//         argsSchema: { round: integer, work: string, directions: string[], models?: string[] } }
+// Invoke with limits { maxAiCredits: 3000 } per round. args.models: one model per searcher
+// (default claude-opus-5.5, gpt-6.2-sol, gemini-4-neon). Role prompts are snapshotted in a journaled step
+// at round start so that edits made mid-round cannot change journal keys on resume.
 async (ctx) => {
   const fs = await import("node:fs");
   const path = await import("node:path");
@@ -9,8 +11,17 @@ async (ctx) => {
   if (!Number.isInteger(round) || typeof work !== "string" || !Array.isArray(directions) || directions.length === 0) {
     throw new Error("args must be { round: integer, work: string, directions: non-empty string[] }");
   }
+  const defaultModels = ["claude-opus-5.5", "gpt-6.2-sol", "gemini-4-neon"];
+  const models = Array.isArray(ctx.args.models) && ctx.args.models.length > 0 ? ctx.args.models : defaultModels;
+  const roles = await ctx.step(`roles-r${round}`, () => {
+    const out = {};
+    for (const name of ["searcher", "structure", "skeptic", "certifier", "meta"]) {
+      out[name] = fs.readFileSync(path.join(work, "agents", `${name}.md`), "utf8");
+    }
+    return out;
+  });
   const role = (name, vars) => {
-    let t = fs.readFileSync(path.join(work, "agents", `${name}.md`), "utf8");
+    let t = roles[name];
     for (const [k, v] of Object.entries(vars)) t = t.split(`{{${k}}}`).join(String(v));
     return t;
   };
@@ -23,6 +34,7 @@ async (ctx) => {
     properties: {
       strategy: { type: "string" },
       validation_passed: { type: "boolean" },
+      calibration_solved: { type: ["boolean", "null"] },
       best_84_max_err: { type: ["number", "null"] },
       summary: { type: "string" },
       suggestion: { type: "string" },
@@ -31,14 +43,19 @@ async (ctx) => {
   const search = await ctx.parallel(
     directions.map((dir, i) => () => {
       const label = `r${round}s${i + 1}`;
-      return ctx.agent(role("searcher", { ...base, LABEL: label, DIRECTION: dir }), {
-        label: `searcher:${label}`,
+      const model = models[i % models.length];
+      return ctx.agent(role("searcher", { ...base, LABEL: label, DIRECTION: dir, MODEL: model }), {
+        label: `searcher:${label}:${model}`,
         schema: searchSchema,
+        model,
       });
     })
   );
-  const results = search.map((r, i) => r ?? { strategy: `r${round}s${i + 1}`, failed: true, direction: directions[i] });
-  ctx.log(`search done: ${JSON.stringify(results.map((r) => [r.strategy, r.validation_passed, r.best_84_max_err]))}`);
+  const results = search.map((r, i) => ({
+    ...(r ?? { strategy: `r${round}s${i + 1}`, failed: true, direction: directions[i] }),
+    model: models[i % models.length],
+  }));
+  ctx.log(`search done: ${JSON.stringify(results.map((r) => [r.strategy, r.model, r.validation_passed, r.best_84_max_err]))}`);
   const resultsJson = JSON.stringify(results);
 
   ctx.phase("Analyze");
@@ -78,6 +95,5 @@ async (ctx) => {
     }),
     { label: `meta:r${round}`, schema: metaSchema, reasoningEffort: "medium" }
   );
-  return { round, search: results, structure, skeptic, certifier, meta, hit: hits.length > 0 };
+  return { round, models, search: results, structure, skeptic, certifier, meta, hit: hits.length > 0 };
 }
-

@@ -23,7 +23,7 @@ cases and the role prompts to use it on another constructive existence problem.
 ```mermaid
 flowchart TB
   O["Orchestrator (Copilot session)<br/>2-hourly review automation"] -->|launch round N| W
-  subgraph W["Workflow ame84-round (cap 1,500 credits)"]
+  subgraph W["Workflow ame84-round (cap 3,000 credits)"]
     direction TB
     subgraph P1["Search: 3 agents in parallel"]
       S1[Searcher A] & S2[Searcher B] & S3[Searcher C]
@@ -43,6 +43,17 @@ flowchart TB
 
 At most 3 agents run concurrently; a round uses 6 agents (7 when there is a hit). Each searcher gets about 12
 CPU-minutes, with 4 BLAS threads per run.
+
+**Models and cost.**
+- Searchers run at high reasoning effort, about 300 credits each.
+- Each searcher in a round uses a different model (Claude Opus 5.5, GPT-6.2 Sol, Gemini 4 Neon) for diversity;
+  `engine.progress` compares results by model.
+- The structure, skeptic and meta-reviewer agents run at medium effort.
+- Each round is capped at 3,000 credits. Round 2 hit a 1,000 cap before its analysis ran.
+
+**Resume safety.** The workflow snapshots the role prompts in a journaled step at the start of each round. Otherwise,
+an edit made mid-round changes the prompt text, saved agent results no longer match it, and a resume re-runs
+already-finished agents. That happened in round 2 and cost about 400 credits.
 
 ## 3. Components
 
@@ -146,4 +157,6 @@ py -m engine.report; py -m engine.progress; py -m engine.similarity
 
 To run a round, call the `ame84-round` workflow (source in `orchestrator/ame84-round.js`) with
 `{ round, work, directions[3] }` and `limits.maxAiCredits`. Requires numpy, scipy and mpmath (threadpoolctl is optional).
+
+
 

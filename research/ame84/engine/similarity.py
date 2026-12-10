@@ -47,6 +47,8 @@ def load_claims():
     for line in CLAIMS.read_text(encoding="utf-8").splitlines():
         if line.strip():
             c = json.loads(line)
+            if c.get("archived"):
+                continue
             latest[c["label"]] = c  # re-registration replaces the earlier claim
     return list(latest.values())
 
@@ -137,3 +139,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

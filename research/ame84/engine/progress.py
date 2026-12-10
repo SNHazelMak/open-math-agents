@@ -67,9 +67,11 @@ def main():
         stagnant = stagnant + 1 if cur > prev * (1 - MIN_REL_IMPROVEMENT) else 0
 
     fam_runs = defaultdict(list)
+    model_runs = defaultdict(list)
     for r in target:
-        fam = claims.get(r.get("strategy"), {}).get("family", "unregistered")
-        fam_runs[fam].append(r["final_max_err"])
+        c = claims.get(r.get("strategy"), {})
+        fam_runs[c.get("family", "unregistered")].append(r["final_max_err"])
+        model_runs[c.get("model", "claude-opus-5.5" if (round_of(r.get("strategy")) or 0) <= 2 else "unknown")].append(r["final_max_err"])
     covered = [f for f, v in fam_runs.items() if len(v) >= MIN_RUNS_PER_FAMILY and f != "unregistered"]
 
     calib = [r for r in rows if r.get("calibration")]
@@ -91,6 +93,9 @@ def main():
     print("\n| family | (8,4) runs | best max_err |\n|---|---|---|")
     for f, v in sorted(fam_runs.items(), key=lambda kv: min(kv[1])):
         print(f"| {f} | {len(v)} | {min(v):.4g} |")
+    print("\n| searcher model | (8,4) runs | best max_err |\n|---|---|---|")
+    for m, v in sorted(model_runs.items(), key=lambda kv: min(kv[1])):
+        print(f"| {m} | {len(v)} | {min(v):.4g} |")
     print(f"\nCalibration AME(4,6) solved by: {', '.join(calib_solved) or 'nobody yet'} "
           f"({len(calib)} calibration runs).\n")
 

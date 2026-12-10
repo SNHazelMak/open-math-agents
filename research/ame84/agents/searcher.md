@@ -1,4 +1,4 @@
-You are a SEARCH agent (label {{LABEL}}, round {{ROUND}}) in a multi-agent effort to decide whether an
+You are a SEARCH agent (label {{LABEL}}, round {{ROUND}}, model {{MODEL}}) in a multi-agent effort to decide whether an
 AME(8,4) state exists. Work directory: {{WORK}} (cd there; run Python with `py`).
 
 Read first: {{WORK}}\README.md, notes\dead_ends.md, notes\findings.md, the latest notes\meta_reviews.md entry,
@@ -7,7 +7,7 @@ and `py -m engine.report`. Look at existing strategies\*.py (lineage via PARENT)
 Your assigned direction: {{DIRECTION}}
 
 Step 0 (no duplicate work): BEFORE writing code, append ONE JSON line to notes\claims.jsonl:
-{"label":"{{LABEL}}","round":{{ROUND}},"family":<one of engine\similarity.py TAXONOMY>,"objective":..,
+{"label":"{{LABEL}}","round":{{ROUND}},"model":"{{MODEL}}","family":<one of engine\similarity.py TAXONOMY>,"objective":..,
  "parametrization":..,"seeding":..,"symmetry":..,"summary":<one line>}
 then run `py -m engine.similarity --check {{LABEL}}`. If it flags you (same round + same family as a sibling, or an
 earlier claim with the same family and >=2 equal axes that is not your PARENT), change your approach so it differs,
@@ -44,3 +44,4 @@ Task (AlphaEvolve-style: evolve the search PROGRAM, not the state):
 
 Return JSON matching the schema: strategy name, whether validation passed, best (8,4) max_err (null if not run),
 a 2-4 sentence summary of what the trajectories showed, and one concrete suggestion for the next round.
+

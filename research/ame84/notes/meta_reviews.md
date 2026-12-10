@@ -74,3 +74,13 @@ Structure result to build on: (8,4) near-solutions are ~3-uniform, so the defect
    First measure the basin radius on (6,4) by deforming a [[6,0,3]]_4 / hexacode-perturbed seed.
 Watch: whether r1s3 re-validates on the extended suite; whether any direction drives A_4 below ~26 on (8,4);
 per-agent CPU.
+
+## Orchestrator review, 2026-12-09 22:05
+- Round 2 attempt 1 hit the 1,000-credit cap during Analyze (searchers ~300 credits each at high effort).
+- Resume re-ran all three searchers instead of replaying them: the workflow read agents/*.md at call time and the
+  searcher prompt had been edited mid-round, so journal keys no longer matched. ~400 credits spent on partial v2 work
+  (archived in strategies/attic, claims relabelled *_v2partial). Validated round-2 files restored from runs/.
+- Fixes: workflow snapshots all role prompts in a journaled step at round start (resume-safe); analysis agents at
+  medium effort; cap 3,000/round; searchers on different models (claude-opus-5.5, gpt-6.2-sol, gemini-4-neon) for
+  diversity, model recorded in claims and in engine.progress.
+- Round 2 never got structure/skeptic/meta; round 3's analysts cover rounds 2-3.
