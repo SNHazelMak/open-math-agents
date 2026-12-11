@@ -1,0 +1,19 @@
+[
+ {
+  "run": "20261209-212754_r2s3",
+  "strategy": "r2s3",
+  "parent": "r1s2",
+  "idea": "Seeds = best-scoring random linear-code (stabilizer) states; eps-perturb (basin-radius schedule), L-BFGS on quartic loss + LM, basin hopping with coset phase/sign flips.",
+  "agent": "r2s3",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 30.03,
+  "status": "ok",
+  "final_max_err": 5.584325431236475e-16,
+  "final_mean_err": 5.402099184117322e-16,
+  "hit": true,
+  "validation": false
+ }
+]

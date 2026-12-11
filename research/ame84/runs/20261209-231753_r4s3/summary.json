@@ -1,0 +1,38 @@
+[
+ {
+  "run": "20261209-231753_r4s3",
+  "strategy": "r4s3",
+  "parent": "r3s3",
+  "idea": "Index-d non-linear strength-k near-OA population search (1024-row for (8,4)) with random phases: non-linear quasigroup-warped + random free-table PT, sparse support-phase/amplitude memetic evolution, and full-space LU-aligned memetic population with balanced smooth-max L-BFGS + LM polish (no orbit fallback).",
+  "agent": "r4s3",
+  "n": 8,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 150.0,
+  "elapsed_s": 150.73,
+  "status": "ok",
+  "final_max_err": 0.8144888403983438,
+  "final_mean_err": 0.5364546529160173,
+  "hit": false,
+  "validation": false,
+  "calibration": false
+ },
+ {
+  "run": "20261209-231753_r4s3",
+  "strategy": "r4s3",
+  "parent": "r3s3",
+  "idea": "Index-d non-linear strength-k near-OA population search (1024-row for (8,4)) with random phases: non-linear quasigroup-warped + random free-table PT, sparse support-phase/amplitude memetic evolution, and full-space LU-aligned memetic population with balanced smooth-max L-BFGS + LM polish (no orbit fallback).",
+  "agent": "r4s3",
+  "n": 8,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 150.0,
+  "elapsed_s": 151.06,
+  "status": "ok",
+  "final_max_err": 0.7325502230000596,
+  "final_mean_err": 0.6934520472963271,
+  "hit": false,
+  "validation": false,
+  "calibration": false
+ }
+]

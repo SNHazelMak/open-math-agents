@@ -1,0 +1,49 @@
+== r6s1_s0: fingerprint automorphism group order 6
+   site orbits [[0, 1, 2, 3, 5, 7], [4, 6]]
+   cycle types {(1, 1, 1, 1, 1, 1, 1, 1): 1, (6, 2): 2, (2, 2, 2, 2): 1, (3, 3, 1, 1): 2}
+   cut orbit size  6: errs [0.5059]  e.g. (0, 1, 2, 3)
+   cut orbit size  6: errs [0.5056]  e.g. (0, 1, 2, 4)
+   cut orbit size  6: errs [0.4707]  e.g. (0, 1, 2, 5)
+   cut orbit size  6: errs [0.5059]  e.g. (0, 1, 2, 6)
+   cut orbit size  3: errs [0.5058]  e.g. (0, 1, 2, 7)
+   cut orbit size  3: errs [0.5052]  e.g. (0, 1, 3, 4)
+   cut orbit size  3: errs [0.3477]  e.g. (0, 1, 3, 6)
+   cut orbit size  1: errs [0.4429]  e.g. (0, 4, 5, 7)
+   cut orbit size  1: errs [0.4429]  e.g. (0, 5, 6, 7)
+== r4s2_s0: fingerprint automorphism group order 2
+   site orbits [[0, 2], [1, 7], [3, 5], [4, 6]]
+   cycle types {(1, 1, 1, 1, 1, 1, 1, 1): 1, (2, 2, 2, 2): 1}
+   cut orbit size  2: errs [0.5101]  e.g. (0, 1, 2, 3)
+   cut orbit size  2: errs [0.4908]  e.g. (0, 1, 2, 4)
+   cut orbit size  2: errs [0.4391]  e.g. (0, 1, 2, 5)
+   cut orbit size  2: errs [0.5011]  e.g. (0, 1, 2, 6)
+   cut orbit size  1: errs [0.5212]  e.g. (0, 1, 2, 7)
+   cut orbit size  1: errs [0.4782]  e.g. (0, 1, 3, 4)
+   cut orbit size  2: errs [0.4391]  e.g. (0, 1, 3, 5)
+   cut orbit size  1: errs [0.3253]  e.g. (0, 1, 3, 6)
+   cut orbit size  2: errs [0.4391]  e.g. (0, 1, 3, 7)
+   cut orbit size  1: errs [0.3253]  e.g. (0, 1, 4, 5)
+   cut orbit size  2: errs [0.5011]  e.g. (0, 1, 4, 7)
+   cut orbit size  1: errs [0.4782]  e.g. (0, 1, 5, 6)
+   cut orbit size  2: errs [0.5101]  e.g. (0, 1, 5, 7)
+   cut orbit size  2: errs [0.4908]  e.g. (0, 1, 6, 7)
+   cut orbit size  2: errs [0.4908]  e.g. (0, 2, 3, 4)
+   cut orbit size  1: errs [0.5212]  e.g. (0, 2, 3, 5)
+   cut orbit size  2: errs [0.5011]  e.g. (0, 2, 3, 6)
+   cut orbit size  1: errs [0.5212]  e.g. (0, 2, 4, 6)
+   cut orbit size  1: errs [0.3253]  e.g. (0, 3, 4, 7)
+   cut orbit size  2: errs [0.5101]  e.g. (0, 3, 5, 7)
+   cut orbit size  1: errs [0.4782]  e.g. (0, 3, 6, 7)
+   cut orbit size  1: errs [0.4506]  e.g. (0, 4, 5, 7)
+   cut orbit size  1: errs [0.4506]  e.g. (0, 5, 6, 7)
+
+== (C) r6s2_s1 support: 1024 points; |psi|*32 levels [0.618 0.623 0.624 0.626 0.627 0.628]
+   support - v0 closed under XOR (sampled 64x64): True; contains 0: True
+   phases relative: in mu_q for q = none (generic); magnitude CV 0.308
+   band 0.62: 3 cuts [(0, 1, 2, 6), (0, 2, 4, 7), (0, 3, 6, 7)]
+   band 0.619: 5 cuts [(0, 1, 2, 4), (0, 1, 3, 5), (0, 2, 5, 6), (0, 3, 4, 6), (0, 3, 5, 7)]
+   band 0.563: 6 cuts [(0, 1, 3, 6), (0, 1, 4, 5), (0, 1, 5, 6), (0, 2, 5, 7), (0, 3, 4, 7), (0, 4, 6, 7)]
+   band 0.562: 7 cuts [(0, 1, 2, 7), (0, 1, 3, 4), (0, 1, 3, 7), (0, 1, 4, 7), (0, 1, 6, 7), (0, 3, 5, 6), (0, 4, 5, 6)]
+   band 0.55: 1 cuts [(0, 5, 6, 7)]
+   band 0.549: 4 cuts [(0, 1, 2, 5), (0, 1, 4, 6), (0, 2, 4, 5), (0, 4, 5, 7)]
+   band 0.548: 9 cuts [(0, 1, 2, 3), (0, 1, 5, 7), (0, 2, 3, 4), (0, 2, 3, 5), (0, 2, 3, 6), (0, 2, 3, 7), (0, 2, 4, 6), (0, 2, 6, 7), (0, 3, 4, 5)]

@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261209-221936_r3s1_calibrate",
+  "strategy": "r3s1",
+  "parent": "r2s1",
+  "idea": "Eigenspaces of (G-invariant CSS Pauli code group S from F_p[G]-submodules, e.g. ext. Hamming (x) F_q) x| PSL/AGL with G-invariant characters (incl. Z_7 chars of AGL); one class per restart, each run to stationarity.",
+  "agent": "r3s1",
+  "n": 4,
+  "d": 6,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 29.64,
+  "status": "ok",
+  "final_max_err": 0.16960876471485917,
+  "final_mean_err": 0.1696087647148591,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ },
+ {
+  "run": "20261209-221936_r3s1_calibrate",
+  "strategy": "r3s1",
+  "parent": "r2s1",
+  "idea": "Eigenspaces of (G-invariant CSS Pauli code group S from F_p[G]-submodules, e.g. ext. Hamming (x) F_q) x| PSL/AGL with G-invariant characters (incl. Z_7 chars of AGL); one class per restart, each run to stationarity.",
+  "agent": "r3s1",
+  "n": 4,
+  "d": 6,
+  "seed": 1,
+  "budget_s": 30.0,
+  "elapsed_s": 29.62,
+  "status": "ok",
+  "final_max_err": 0.18406273278076754,
+  "final_mean_err": 0.18406273278076743,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]

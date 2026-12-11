@@ -1,0 +1,2 @@
+{"t": 0.431, "restart": 0, "source": "structured_code", "tau": 0.3, "angle": 0.34, "pairs": [[0, 1]], "max_err": 1.0000000000000002, "mean_err": 0.2000000000000002, "A4est": 14.000000000000005, "small_cuts": 28, "phase": "seed"}
+{"t": 0.434, "restart": 0, "source": "structured_code", "tau": 0.3, "angle": 0.34, "pairs": [[0, 1]], "max_err": 0.9931970971234669, "mean_err": 0.36093551983425953, "A4est": 16.033032423653545, "small_cuts": 0, "f": 0.5188931491966691, "grad_norm": 0.49394848776080846, "phase": "lbfgs_eval", "it": 0}

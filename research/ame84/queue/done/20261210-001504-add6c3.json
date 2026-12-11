@@ -1,0 +1,22 @@
+{
+ "id": "20261210-001504-add6c3",
+ "strategy": "queue\\snapshots\\20261210-001504-add6c3_exploit_r4.py",
+ "source": "strategies\\exploit_r4.py",
+ "n": 8,
+ "d": 4,
+ "seed": 3,
+ "budget_s": 360,
+ "by": "exploit_r4",
+ "note": "basin sampler seed 3",
+ "priority": 0,
+ "submitted": 1796890504.0878139,
+ "status": "done",
+ "started": 1796891978.571497,
+ "worker": 53280,
+ "finished": 1796892345.895175,
+ "rc": 0,
+ "log": "queue\\logs\\20261210-001504-add6c3.log",
+ "run": "20261210-003944_exploit_r4",
+ "final_max_err": 0.6428999700351681,
+ "hit": false
+}

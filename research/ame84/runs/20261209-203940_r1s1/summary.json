@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-203940_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "Divide-and-concur RRR (Douglas-Rachford on product space of cut sets) with beta schedule, gap-based restarts, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 20.0,
+  "elapsed_s": 20.11,
+  "status": "ok",
+  "final_max_err": 0.6601486965877869,
+  "final_mean_err": 0.6548549425087637,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-203940_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "Divide-and-concur RRR (Douglas-Rachford on product space of cut sets) with beta schedule, gap-based restarts, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 20.0,
+  "elapsed_s": 20.39,
+  "status": "ok",
+  "final_max_err": 0.6546807744766535,
+  "final_mean_err": 0.6503533674723462,
+  "hit": false,
+  "validation": false
+ }
+]

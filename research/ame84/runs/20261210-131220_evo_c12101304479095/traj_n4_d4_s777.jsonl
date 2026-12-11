@@ -1,0 +1,2 @@
+{"t": 0.004, "phase": "graph", "restart": 1, "graph_edges": [1, 0, 1, 1, 1, 1], "selected_cut": 1, "rank_deficits": [0, 1, 0], "branches": 4, "previous_best_max_err": null, "grad_norm": null}
+{"t": 0.03, "phase": "phase_lbfgs", "restart": 1, "step": 1, "max_err": 1.5274648134670137, "best_max_err": 1.5274648134670137, "A4_proxy": 5.409206230078417, "grad_norm": 6.581684820695332, "affine": true, "singleton_lower_bound": 0.0}

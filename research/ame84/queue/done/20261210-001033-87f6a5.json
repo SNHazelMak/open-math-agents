@@ -1,0 +1,22 @@
+{
+ "id": "20261210-001033-87f6a5",
+ "strategy": "queue\\snapshots\\20261210-001033-87f6a5_r5s1.py",
+ "source": "strategies\\r5s1.py",
+ "n": 8,
+ "d": 4,
+ "seed": 31,
+ "budget_s": 7200,
+ "by": "r5s1",
+ "note": "[requeued after pause] Time-limited non-affine half-cut matching sweeps; fresh seed and further graph/representative sampling after slight improvement on the second in-round seed",
+ "priority": 0,
+ "submitted": 1796890233.9726474,
+ "status": "done",
+ "started": 1796928067.7265775,
+ "worker": 34768,
+ "finished": 1796935301.8437986,
+ "rc": 0,
+ "log": "queue\\logs\\20261210-001033-87f6a5.log",
+ "run": "20261210-104138_r5s1",
+ "final_max_err": 0.8665482406416092,
+ "hit": false
+}

@@ -1,0 +1,1 @@
+EVO_RESULT {"gate": [[4, 4, 7.499399432609228e-17, true, "ok"], [6, 4, 7.49939943260926e-17, true, "ok"], [8, 3, 0.7411273524156847, true, "ok"]], "run": "20261210-122353_evo_rep-seed-phasepoly-9b65", "gate_ok": true, "e84": 0.7820334358219904, "hit": false, "status84": "ok"}

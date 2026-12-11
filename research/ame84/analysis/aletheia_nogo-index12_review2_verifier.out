@@ -1,0 +1,10 @@
+{'M': 4, 'types': '4|4|2x2|2x2|2x2|2x2|2x2|2x2', 'fam_codes': 0, 'fam_supports': 0}
+{'M': 4, 'types': '4|2x2|2x2|2x2|2x2|2x2|2x2|2x2', 'fam_codes': 0, 'fam_supports': 0}
+{'M': 2, 'types': '4|2x2|2x2|2x2|2x2|2x2|2x2|2x2', 'fam_codes': 0, 'fam_supports': 0}
+{'M': 2, 'types': '2x2|2x2|2x2|2x2|2x2|2x2|2x2|2x2', 'fam_codes': 0, 'fam_supports': 0}
+{'M': 1, 'types': '2x2|2x2|2x2|2x2|2x2|2x2|2x2|2x2', 'fam_codes': 0, 'fam_supports': 0}
+r5s2.search: 5 exhausted families, 72632 total nodes, 0 codes
+Lemma C: distinct zero-based leaves 0, 1 are equivalent.
+  Frame keys: (1, 4, 10, 16, 34), (1, 4, 10, 16, 34); column-space indexes: [32, 75, 91, 107, 134, 151, 178], [32, 75, 91, 107, 134, 151, 181]
+  Linear map T on standard basis 1,2,4,8,16: (3, 1, 5, 16, 24)
+  Source-to-target site permutation: (0, 2, 3, 1, 4, 6, 5)

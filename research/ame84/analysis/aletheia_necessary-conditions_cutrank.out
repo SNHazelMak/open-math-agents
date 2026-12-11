@@ -1,0 +1,47 @@
+prime p = 2147483353 (56 | p-1), primitive 56th root w = 126339925
+
+Z8 (regular): |G| = 8; linear characters: 8; admissible (Thm 1 + Lemma 3.1): 2
+    cycle types of cut-swapping elements: [(2, 2, 2, 2), (4, 4), (8,)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [28]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+Z4xZ2 (regular): |G| = 8; linear characters: 8; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2), (4, 4)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+Z2^3 (regular, translations of F_2^3): |G| = 8; linear characters: 8; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+Q8 (regular): |G| = 8; linear characters: 4; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2), (4, 4)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+D4 (regular, order 8): |G| = 8; linear characters: 4; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2), (4, 4)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+<(01)(23)(45)(67)> (order 2): |G| = 2; linear characters: 2; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+AGL(1,8) (order 56): |G| = 56; linear characters: 7; admissible (Thm 1 + Lemma 3.1): 7
+    cycle types of cut-swapping elements: [(2, 2, 2, 2)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 8]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 16]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 24]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 32]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 40]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 48]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+AGammaL(1,8) (order 168): |G| = 168; linear characters: 1; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2), (2, 6)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+PSL(2,7) (order 168): |G| = 168; linear characters: 1; admissible (Thm 1 + Lemma 3.1): 1
+    cycle types of cut-swapping elements: [(2, 2, 2, 2), (4, 4)]
+    chi exponents (w^e, w = e^(2 pi i/56)) on generators: [0, 0, 0]; min cut rank mod p over 35 cuts = 256; ALL 35 FULL RANK -> no single-cut invertibility obstruction
+
+summary: [('Z8 (regular)', True), ('Z8 (regular)', True), ('Z4xZ2 (regular)', True), ('Z2^3 (regular, translations of F_2^3)', True), ('Q8 (regular)', True), ('D4 (regular, order 8)', True), ('<(01)(23)(45)(67)> (order 2)', True), ('AGL(1,8) (order 56)', True), ('AGL(1,8) (order 56)', True), ('AGL(1,8) (order 56)', True), ('AGL(1,8) (order 56)', True), ('AGL(1,8) (order 56)', True), ('AGL(1,8) (order 56)', True), ('AGL(1,8) (order 56)', True), ('AGammaL(1,8) (order 168)', True), ('PSL(2,7) (order 168)', True)]
+ALL CHECKS PASSED

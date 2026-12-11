@@ -1,0 +1,22 @@
+{
+ "id": "20261210-001502-e5d6f8",
+ "strategy": "queue\\snapshots\\20261210-001502-e5d6f8_exploit_r4.py",
+ "source": "strategies\\exploit_r4.py",
+ "n": 8,
+ "d": 4,
+ "seed": 1,
+ "budget_s": 360,
+ "by": "exploit_r4",
+ "note": "basin sampler seed 1",
+ "priority": 0,
+ "submitted": 1796890502.1258094,
+ "status": "done",
+ "started": 1796890874.0548513,
+ "worker": 53280,
+ "finished": 1796891239.9792702,
+ "rc": 0,
+ "log": "queue\\logs\\20261210-001502-e5d6f8.log",
+ "run": "20261210-002118_exploit_r4",
+ "final_max_err": 0.7304337742508147,
+ "hit": false
+}

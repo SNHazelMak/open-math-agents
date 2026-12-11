@@ -1,0 +1,23 @@
+[A] max dim of binary [z,a,>=5]: {1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 1, 7: 1, 8: 2}
+[A] Plotkin-sum: a=2 needs z >= 7.5 -> [8] ; a=3 needs z >= 8.75 -> []
+[B] |X| = 2^7 (index-2 group dual A): surviving (z,a,c): [(0, 0, 7), (1, 0, 7)]
+[B] |X| = 2^6 (union dual B):          surviving (z,a,c): [(0, 0, 6), (1, 0, 6), (2, 0, 6)]
+[B'] z=0: log2|S[2]| would have to equal each of [16] -> no contradiction from this count
+[B'] z=1: log2|S[2]| would have to equal each of [14, 16] -> contradiction
+[B'] z=2: log2|S[2]| would have to equal each of [12, 14, 16] -> contradiction
+[B'] z=3: log2|S[2]| would have to equal each of [10, 12, 14, 16] -> contradiction
+[B'] z=4: log2|S[2]| would have to equal each of [8, 10, 12, 14, 16] -> contradiction
+[B'] z=5: log2|S[2]| would have to equal each of [8, 10, 12, 14] -> contradiction
+[B'] z=6: log2|S[2]| would have to equal each of [8, 10, 12] -> contradiction
+[B'] z=7: log2|S[2]| would have to equal each of [8, 10] -> contradiction
+[B'] z=8: log2|S[2]| would have to equal each of [8] -> no contradiction from this count
+[B''] mixed 7-site 3-uniform stabilizer bases, 1<=z<=6: surviving (z, a_min, a_max): [(1, 0, 0), (6, 6, 6)]
+[C] Latin squares of order 4: 576
+[C] maximum number of mutually orthogonal Latin squares of order 4: 3
+[D] lines of PG(3,2): 35; maximum set of pairwise disjoint (= complementary) lines: 5
+[E] 7-vertex graphs: 2097152; 3-uniform graph states: 0 (3.7s)
+[F] self-dual (7,2^7,>=4): forced A_4..A_7 = {4: '35', 5: '42', 6: '28', 7: '22'} ; MacWilliams transform = ['1', '0', '0', '0', '35', '42', '28', '22'] (nonnegative integers: the LP alone does NOT exclude it; the exclusion uses (E) or the literature)
+[G] Delsarte LP max size F_4^8, d=5 (index-2 dual A, any z<=1): 160.0000  (needed 128: not excluded)
+[G] Delsarte LP max size F_2 x F_4^7, d=5 (union dual B, z=1): 80.0000  (needed 64: not excluded)
+[G] Delsarte LP max size F_2^2 x F_4^6, d=5 (union dual B, z=2): 40.0000  (needed 64: EXCLUDED)
+ALL CHECKS PASSED (43.8s)

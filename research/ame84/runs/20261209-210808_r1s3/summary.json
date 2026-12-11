@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-210808_r1s3",
+  "strategy": "r1s3",
+  "parent": "ap_polar",
+  "idea": "L-BFGS (orbit-basis params for perm groups) inside group-invariant subspaces (Z_n with local twist V and character, AGL(1,q), PSL(2,q)) on cut-orbit reps.",
+  "agent": "meta",
+  "n": 4,
+  "d": 4,
+  "seed": 2000,
+  "budget_s": 20.0,
+  "elapsed_s": 0.03,
+  "status": "ok",
+  "final_max_err": 5.396153548866529e-13,
+  "final_mean_err": 5.396153548866529e-13,
+  "hit": true,
+  "validation": false
+ },
+ {
+  "run": "20261209-210808_r1s3",
+  "strategy": "r1s3",
+  "parent": "ap_polar",
+  "idea": "L-BFGS (orbit-basis params for perm groups) inside group-invariant subspaces (Z_n with local twist V and character, AGL(1,q), PSL(2,q)) on cut-orbit reps.",
+  "agent": "meta",
+  "n": 4,
+  "d": 4,
+  "seed": 2001,
+  "budget_s": 20.0,
+  "elapsed_s": 0.04,
+  "status": "ok",
+  "final_max_err": 4.2641141356186454e-13,
+  "final_mean_err": 4.264114135618646e-13,
+  "hit": true,
+  "validation": false
+ }
+]

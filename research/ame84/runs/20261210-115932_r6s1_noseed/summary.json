@@ -1,0 +1,22 @@
+[
+ {
+  "run": "20261210-115932_r6s1_noseed",
+  "strategy": "r6s1",
+  "parent": "r4s2",
+  "idea": "Anneal smooth minimax with normalized per-cut log-det barriers and LM near small residuals.",
+  "agent": "skeptic",
+  "n": 4,
+  "d": 4,
+  "seed": 6950,
+  "budget_s": 60.0,
+  "elapsed_s": 0.48,
+  "status": "ok",
+  "final_max_err": 1.0214946352684613e-10,
+  "final_mean_err": 1.0062312379942257e-10,
+  "hit": true,
+  "validation": false,
+  "calibration": false,
+  "informational": false,
+  "no_seed": true
+ }
+]

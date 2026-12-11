@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261209-220506_r3s2_calibrate",
+  "strategy": "r3s2",
+  "parent": "r2s3",
+  "idea": "Kick parent near-stabilizers with defect-targeted two-site gates, then minimize smooth max cut error on the sphere.",
+  "agent": "r3s2",
+  "n": 4,
+  "d": 6,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 8.02,
+  "status": "ok",
+  "final_max_err": 0.1989145231190861,
+  "final_mean_err": 0.19780407841730716,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ },
+ {
+  "run": "20261209-220506_r3s2_calibrate",
+  "strategy": "r3s2",
+  "parent": "r2s3",
+  "idea": "Kick parent near-stabilizers with defect-targeted two-site gates, then minimize smooth max cut error on the sphere.",
+  "agent": "r3s2",
+  "n": 4,
+  "d": 6,
+  "seed": 1,
+  "budget_s": 30.0,
+  "elapsed_s": 8.03,
+  "status": "ok",
+  "final_max_err": 0.1978885469988143,
+  "final_mean_err": 0.19769141473539953,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]

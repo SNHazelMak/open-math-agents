@@ -1,0 +1,2 @@
+{"t": 0.195, "restart": 0, "source": "structured_code", "tau": 0.3, "angle": 0.34, "max_err": 0.0, "mean_err": 0.0, "A4est": 0.0, "small_cuts": 3, "phase": "seed_hit", "grad_norm": 0.0, "converged": true}
+{"t": 0.196, "max_err": 0.0, "mean_err": 0.0, "A4est": 0.0, "small_cuts": 3, "phase": "done", "restart": 0}

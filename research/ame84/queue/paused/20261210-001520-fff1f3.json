@@ -1,0 +1,14 @@
+{
+ "id": "20261210-001520-fff1f3",
+ "strategy": "queue\\snapshots\\20261210-001520-fff1f3_exploit_r4.py",
+ "source": "strategies\\exploit_r4.py",
+ "n": 8,
+ "d": 4,
+ "seed": 28,
+ "budget_s": 360,
+ "by": "exploit_r4",
+ "note": "basin sampler seed 28",
+ "priority": -1,
+ "submitted": 1796890520.2350278,
+ "status": "pending"
+}

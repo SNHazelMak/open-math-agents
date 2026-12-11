@@ -1,0 +1,19 @@
+[
+ {
+  "run": "20261209-212614_r2s2",
+  "strategy": "r2s2",
+  "parent": "r1s3",
+  "idea": "Phases (then magnitudes) on a random strength-n/2 linear F_q code [n,>=n/2+1]: diagonals uniform by construction; sparse fibre-pair loss, L-BFGS + sparse LM, many restarts.",
+  "agent": "r2s2",
+  "n": 4,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 15.0,
+  "elapsed_s": 0.02,
+  "status": "ok",
+  "final_max_err": 5.823028522250089e-16,
+  "final_mean_err": 4.755578946686061e-16,
+  "hit": true,
+  "validation": false
+ }
+]

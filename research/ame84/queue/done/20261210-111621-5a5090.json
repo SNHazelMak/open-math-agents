@@ -1,0 +1,22 @@
+{
+ "id": "20261210-111621-5a5090",
+ "strategy": "queue\\snapshots\\20261210-111621-5a5090_r6s2.py",
+ "source": "strategies\\r6s2.py",
+ "n": 8,
+ "d": 5,
+ "seed": 0,
+ "budget_s": 600,
+ "by": "r6s2",
+ "note": "Calibration gate AME(8,5) for validated hash 2548765a67 (index-5 additive supports), moved to queue to stay near rule-B budget",
+ "submitted": 1796930181.9689198,
+ "status": "done",
+ "priority": -1,
+ "started": 1796935376.5550315,
+ "worker": 86292,
+ "finished": 1796935992.9913492,
+ "rc": 0,
+ "log": "queue\\logs\\20261210-111621-5a5090.log",
+ "run": "20261210-124300_r6s2",
+ "final_max_err": 0.6597066685682497,
+ "hit": false
+}

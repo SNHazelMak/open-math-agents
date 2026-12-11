@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-204908_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "L-BFGS (accelerated averaged projections) with continuation either in the constraint set (add cuts one by one) or in relaxed singular-value bands eps->0, RRR kicks, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 25.0,
+  "elapsed_s": 25.13,
+  "status": "ok",
+  "final_max_err": 0.9482762718240226,
+  "final_mean_err": 0.6519803202269242,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-204908_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "L-BFGS (accelerated averaged projections) with continuation either in the constraint set (add cuts one by one) or in relaxed singular-value bands eps->0, RRR kicks, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 25.0,
+  "elapsed_s": 25.03,
+  "status": "ok",
+  "final_max_err": 0.572085126128549,
+  "final_mean_err": 0.5655804747076435,
+  "hit": false,
+  "validation": false
+ }
+]

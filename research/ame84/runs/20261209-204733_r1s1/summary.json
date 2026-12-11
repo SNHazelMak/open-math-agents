@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-204733_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "L-BFGS continuation on distances to relaxed (singular-value band) cut sets, eps->0, alternating free/cyclic-symmetric restarts, RRR kicks, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 25.0,
+  "elapsed_s": 25.07,
+  "status": "ok",
+  "final_max_err": 0.5675526587730084,
+  "final_mean_err": 0.5613021554286807,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-204733_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "L-BFGS continuation on distances to relaxed (singular-value band) cut sets, eps->0, alternating free/cyclic-symmetric restarts, RRR kicks, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 25.0,
+  "elapsed_s": 25.26,
+  "status": "ok",
+  "final_max_err": 0.5637419337311729,
+  "final_mean_err": 0.5553676040172791,
+  "hit": false,
+  "validation": false
+ }
+]

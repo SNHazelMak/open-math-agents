@@ -1,0 +1,2 @@
+{"run": "20261209-234541_r1s3", "strategy": "r1s3", "parent": "ap_polar", "idea": "L-BFGS (orbit-basis params for perm groups) inside group-invariant subspaces (Z_n with local twist V and character, AGL(1,q), PSL(2,q)) on cut-orbit reps.", "agent": "longrun:test", "n": 5, "d": 2, "seed": 99, "budget_s": 18.0, "elapsed_s": 0.06, "status": "ok", "final_max_err": 8.520205917401172e-15, "final_mean_err": 7.306509123714362e-15, "hit": true, "validation": false, "calibration": false}
+HIT: candidate AME state found; hand to certifier

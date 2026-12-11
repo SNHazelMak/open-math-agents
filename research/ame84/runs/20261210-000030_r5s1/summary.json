@@ -1,0 +1,22 @@
+[
+ {
+  "run": "20261210-000030_r5s1",
+  "strategy": "r5s1",
+  "parent": "r4s2",
+  "idea": "Anneal orthogonal half-code syndrome representatives and permutation, then fit uniform branch phases by Fourier-residual L-BFGS and LM.",
+  "agent": "longrun:r5s1",
+  "n": 8,
+  "d": 5,
+  "seed": 0,
+  "budget_s": 600.0,
+  "elapsed_s": 124.57,
+  "status": "ok",
+  "final_max_err": 8.840525335345611e-14,
+  "final_mean_err": 8.838786312229124e-14,
+  "hit": true,
+  "validation": false,
+  "calibration": false,
+  "informational": false,
+  "no_seed": false
+ }
+]

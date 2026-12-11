@@ -1,0 +1,14 @@
+{
+ "id": "20261210-111627-af26d4",
+ "strategy": "queue\\snapshots\\20261210-111627-af26d4_r6s2.py",
+ "source": "strategies\\r6s2.py",
+ "n": 8,
+ "d": 4,
+ "seed": 10,
+ "budget_s": 7200,
+ "by": "r6s2",
+ "note": "Class coverage, not floor re-measurement: each restart is a NEW index-4 additive support (invariant-deduped); 10-min run covered ~50 of an estimated ~1500-2700 equivalence classes (endpoints 0.53-0.72); 2 h covers ~600 more supports to look for a support with a lower floor (validated 2548765a67)",
+ "submitted": 1796930187.3215961,
+ "status": "pending",
+ "priority": -1
+}

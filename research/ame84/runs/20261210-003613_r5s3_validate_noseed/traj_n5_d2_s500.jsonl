@@ -1,0 +1,2 @@
+{"t": 0.005, "max_err": 1.7320508075688776, "mean_err": 1.7320508075688779, "A4_proxy": 60.00000000000002, "restart": 0, "phase": "pt_Z4_bord_q8_init", "grad_norm": null}
+{"t": 2.02, "max_err": 0.0, "mean_err": 0.0, "A4_proxy": 0.0, "E_pt": 0.0, "steps": 13, "restart": 0, "phase": "pt_full_mm_q8", "grad_norm": null}

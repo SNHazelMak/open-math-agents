@@ -1,0 +1,15 @@
+aletheia_necessary-conditions_perm: saved output matched exactly
+aletheia_necessary-conditions_overlap: saved output matched exactly
+aletheia_necessary-conditions_exact: saved output matched exactly
+aletheia_necessary-conditions_cutrank: saved output matched exactly
+All 16 group/character cases have all 35 full-rank reductions.
+r5s2_nogo_abc: saved output matched apart from timing
+r5s4 cubic SDP (numerical):
+C:\Users\hazelmak\AppData\Local\Programs\Python\Python312\Lib\site-packages\cvxpy\problems\problem.py:1504: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+{'use_W': False, 'use_T': False, 'use_P3': False, 'use_C3': False} {"n": 8, "m": 2, "k": 4, "mode": "minA", "solver": "CLARABEL", "status": "optimal", "obj": 4.499785413496315e-08, "lam": 0.0, "nblocks": 0, "ny": 224, "c3_rank": 0, "build_s": 0.41, "solve_s": 0.01, "A": [1.0, 0.0, 0.0, 0.0, 0.0, 840.0, 4620.0, 21000.0, 39075.0]}
+{'use_T': False, 'use_P3': False, 'use_C3': False} {"n": 8, "m": 2, "k": 4, "mode": "minA", "solver": "CLARABEL", "status": "optimal_inaccurate", "obj": -4.96307298151055e-07, "lam": -6.9069176322805615e-12, "nblocks": 95, "ny": 224, "c3_rank": 0, "build_s": 0.45, "solve_s": 0.39, "A": [1.0, 0.0, 0.0, -0.0, -0.0, 840.0, 4620.0001, 21000.0001, 39074.9998]}
+{'use_C3': False} {"n": 8, "m": 2, "k": 4, "mode": "minA", "solver": "CLARABEL", "status": "optimal_inaccurate", "obj": -0.00010060930054713819, "lam": -1.0055207751928221e-09, "nblocks": 190, "ny": 224, "c3_rank": 0, "build_s": 0.36, "solve_s": 2.02, "A": [1.0, 0.0, -0.0, -0.0, -0.0001, 840.0, 4620.0006, 21000.0005, 39074.9991]}
+{'use_T': False, 'use_P3': False} {"n": 8, "m": 2, "status": "error:Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for mor"}
+{'use_W': False} {"n": 8, "m": 2, "k": 4, "mode": "minA", "solver": "CLARABEL", "status": "optimal", "obj": -6.139955949304786e-08, "lam": 3.143585082413202e-12, "nblocks": 95, "ny": 224, "c3_rank": 176, "build_s": 0.36, "solve_s": 0.79, "A": [1.0, 0.0, 0.0, -0.0, -0.0, 840.0, 4620.0, 21000.0, 39075.0]}
+{} {"n": 8, "m": 2, "k": 4, "mode": "minA", "solver": "CLARABEL", "status": "optimal_inaccurate", "obj": -2.4557469166437454e-06, "lam": -1.8032984449864482e-10, "nblocks": 190, "ny": 224, "c3_rank": 176, "build_s": 0.35, "solve_s": 1.37, "A": [1.0, 0.0, -0.0, -0.0, -0.0, 840.0, 4620.0001, 21000.0001, 39074.9998]}

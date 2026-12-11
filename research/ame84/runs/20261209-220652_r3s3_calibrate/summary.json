@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261209-220652_r3s3_calibrate",
+  "strategy": "r3s3",
+  "parent": "r1s2",
+  "idea": "Two-stage population global search: vectorized parallel tempering + crossover on D x (n-k) near-OA supports, followed by memetic evolutionary population with LU-aligned crossover/DE, 2-qudit entangling mutations, and hybrid polar/L-BFGS+LM refinement.",
+  "agent": "r3s3",
+  "n": 4,
+  "d": 6,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 29.98,
+  "status": "ok",
+  "final_max_err": 0.18497175555962095,
+  "final_mean_err": 0.1786260736338172,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ },
+ {
+  "run": "20261209-220652_r3s3_calibrate",
+  "strategy": "r3s3",
+  "parent": "r1s2",
+  "idea": "Two-stage population global search: vectorized parallel tempering + crossover on D x (n-k) near-OA supports, followed by memetic evolutionary population with LU-aligned crossover/DE, 2-qudit entangling mutations, and hybrid polar/L-BFGS+LM refinement.",
+  "agent": "r3s3",
+  "n": 4,
+  "d": 6,
+  "seed": 1,
+  "budget_s": 30.0,
+  "elapsed_s": 30.01,
+  "status": "ok",
+  "final_max_err": 0.1933491019002436,
+  "final_mean_err": 0.18785080536184362,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]

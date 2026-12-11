@@ -1,0 +1,5 @@
+{"t": 0.0, "max_err": null, "restart": 0, "grad_norm": null, "n_cand": 0, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 2.001, "max_err": null, "restart": 7653, "grad_norm": null, "n_cand": 7653, "n_dual_ok": 2, "n_strength": 1, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 4.001, "max_err": null, "restart": 14188, "grad_norm": null, "n_cand": 14188, "n_dual_ok": 8, "n_strength": 1, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 4.355, "max_err": 0.0, "restart": 15030, "grad_norm": null, "n_cand": 15030, "n_dual_ok": 9, "n_strength": 2, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 1}
+{"t": 4.36, "event": "done", "max_err": 0.0, "restart": 15030, "grad_norm": null, "best_info": {"M": 1, "types": "2x2|2x2|2x2|2x2|2x2|2x2"}, "n_cand": 15030, "n_dual_ok": 9, "n_strength": 2, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 1}

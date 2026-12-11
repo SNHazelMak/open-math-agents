@@ -1,0 +1,2 @@
+{"t": 1.492, "max_err": 1.0000000000000002, "mean_err": 0.4000000000000002, "A4_proxy": 8.000000000000004, "oa_E": 32, "oa_elites": 6, "oa_sweeps": 1280, "grad_norm": 0.0, "restart": 1, "phase": "oa_pt_end"}
+{"t": 1.568, "max_err": 2.816885438298705e-16, "pop_med_err": 3.29723028867283e-16, "A4_proxy": 1.1640768069694953e-30, "grad_norm": 0.0, "sweep": 25, "restart": 1, "phase": "polar_init"}

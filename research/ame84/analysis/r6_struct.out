@@ -1,0 +1,72 @@
+== (A) AME(6,4) I(R)*4096 over 15 R (hexacode: 16 everywhere)
+   hexacode [np.float64(16.0)]
+   012736_r6s1_validate:s0                I-profile {1.0: 8, 16.0: 7} nnz 4096 |psi|*64 levels [np.float64(0.951), np.float64(0.953), np.float64(0.954), np.float64(0.957)] phases mu_none
+   012736_r6s1_validate:s1                I-profile {1.0: 6, 16.0: 9} nnz 4096 |psi|*64 levels [np.float64(0.957), np.float64(0.961), np.float64(0.962), np.float64(0.963)] phases mu_none
+   012746_r6s1_validate_noseed:s600       I-profile {1.0: 10, 16.0: 5} nnz 4096 |psi|*64 levels [np.float64(0.951), np.float64(0.953), np.float64(0.954), np.float64(0.956)] phases mu_none
+   012746_r6s1_validate_noseed:s601       I-profile {1.0: 8, 16.0: 7} nnz 4096 |psi|*64 levels [np.float64(0.959), np.float64(0.96), np.float64(0.961), np.float64(0.962)] phases mu_none
+   013254_r6s1_validate_noseed:s600       I-profile {1.0: 10, 16.0: 5} nnz 4096 |psi|*64 levels [np.float64(0.951), np.float64(0.953), np.float64(0.954), np.float64(0.956)] phases mu_none
+   013254_r6s1_validate_noseed:s601       I-profile {1.0: 8, 16.0: 7} nnz 4096 |psi|*64 levels [np.float64(0.959), np.float64(0.96), np.float64(0.961), np.float64(0.962)] phases mu_none
+   105305_r6s2_validate_noseed:s600       I-profile {1.0: 11, 4.0: 1, 16.0: 3} nnz 256 |psi|*64 levels [np.float64(4.0)] phases mu_none
+   105305_r6s2_validate_noseed:s601       I-profile {1.0: 9, 4.0: 2, 16.0: 4} nnz 256 |psi|*64 levels [np.float64(4.0)] phases mu_none
+   105600_r6s2_validate_noseed:s600       I-profile {1.0: 11, 4.0: 1, 16.0: 3} nnz 256 |psi|*64 levels [np.float64(4.0)] phases mu_none
+   105600_r6s2_validate_noseed:s601       I-profile {1.0: 9, 4.0: 2, 16.0: 4} nnz 256 |psi|*64 levels [np.float64(4.0)] phases mu_none
+   111146_r6s2_validate_noseed:s600       I-profile {1.0: 11, 4.0: 1, 16.0: 3} nnz 256 |psi|*64 levels [np.float64(4.0)] phases mu_none
+   111146_r6s2_validate_noseed:s601       I-profile {1.0: 9, 4.0: 2, 16.0: 4} nnz 256 |psi|*64 levels [np.float64(4.0)] phases mu_none
+
+== (B) AME(8,4) endpoints
+
+-- r6s1_s0(0.506): max_err 0.50590 min 0.3477 mean 0.4826 CV 0.094 2sum e^2 16.445
+   top-5 cuts [((0, 1, 4, 7), 0.5059), ((0, 2, 4, 5), 0.5059), ((0, 1, 2, 6), 0.5059), ((0, 3, 4, 5), 0.5059), ((0, 2, 3, 6), 0.5059)]  bottom-3 [((0, 3, 4, 7), 0.3477), ((0, 1, 3, 6), 0.3477), ((0, 1, 4, 5), 0.3477)]
+   share of sum e^2: top5 0.156 (uniform 0.143); #cuts within 2% of max 24
+   mean err of cuts placing site p with site 0 (p=1..7): [0.4753, 0.5011, 0.4753, 0.4758, 0.4822, 0.4863, 0.4822]
+   A_j [1.0, 0.0, 0.0, 0.4011, 14.4387, 784.655, 4695.4017, 20955.471, 39084.6325]
+   A2(T): sum 0.0000 CV 1.654 #<1e-4 28/28 top [(np.float64(0.0), (0, 7)), (np.float64(0.0), (5, 7)), (np.float64(0.0), (0, 5))]
+   A3(T): sum 0.4011 CV 4.629 #<1e-4 30/56 top [(np.float64(0.1792), (0, 5, 7)), (np.float64(0.1792), (1, 2, 3)), (np.float64(0.0061), (1, 4, 5))]
+   A4(T): sum 14.4387 CV 0.361 #<1e-4 0/70 top [(np.float64(0.2557), (1, 3, 5, 7)), (np.float64(0.2557), (0, 1, 2, 7)), (np.float64(0.2557), (0, 2, 3, 5))]
+   corr(cut err, A4(T)+A4(Tc)) 0.634; min 256*lambda 0.2437; near-null(<0.05) total 0
+   comp basis: nnz(>1e-8) 65536  1/IPR 35207
+   max_U IPR -> effective support 1/IPR 953 (AME needs > 256 nonzeros; uniform 65536)  17.8s
+   best fingerprint perms (dev): [([5, 2, 3, 1, 4, 7, 6, 0], 0.0), ([7, 3, 1, 2, 4, 0, 6, 5], 0.0), ([2, 7, 0, 5, 6, 3, 4, 1], 0.0)]
+   LU overlap under [5, 2, 3, 1, 4, 7, 6, 0]: 0.7633 (with conj 0.3336) 28.5s
+   LU overlap under [7, 3, 1, 2, 4, 0, 6, 5]: 0.3566 (with conj 0.3361) 23.9s
+
+-- r4s2_s0(0.521): max_err 0.52117 min 0.3253 mean 0.4720 CV 0.110 2sum e^2 15.788
+   top-5 cuts [((0, 1, 2, 7), 0.5212), ((0, 2, 3, 5), 0.5212), ((0, 2, 4, 6), 0.5212), ((0, 4, 5, 6), 0.5101), ((0, 1, 5, 7), 0.5101)]  bottom-3 [((0, 3, 4, 7), 0.3253), ((0, 1, 4, 5), 0.3253), ((0, 1, 3, 6), 0.3253)]
+   share of sum e^2: top5 0.169 (uniform 0.143); #cuts within 2% of max 3
+   mean err of cuts placing site p with site 0 (p=1..7): [0.4592, 0.4953, 0.4592, 0.4657, 0.4752, 0.4745, 0.4752]
+   A_j [1.0, 0.0, 0.0, 0.4092, 13.7417, 787.4907, 4690.9929, 20958.5293, 39083.8362]
+   A2(T): sum 0.0000 CV 1.653 #<1e-4 28/28 top [(np.float64(0.0), (5, 7)), (np.float64(0.0), (2, 3)), (np.float64(0.0), (0, 5))]
+   A3(T): sum 0.4092 CV 4.804 #<1e-4 30/56 top [(np.float64(0.1896), (0, 5, 7)), (np.float64(0.1896), (1, 2, 3)), (np.float64(0.0041), (3, 6, 7))]
+   A4(T): sum 13.7417 CV 0.385 #<1e-4 0/70 top [(np.float64(0.2715), (0, 1, 2, 7)), (np.float64(0.2715), (0, 2, 3, 5)), (np.float64(0.2715), (1, 3, 5, 7))]
+   corr(cut err, A4(T)+A4(Tc)) 0.584; min 256*lambda 0.2701; near-null(<0.05) total 0
+   comp basis: nnz(>1e-8) 65536  1/IPR 34949
+   max_U IPR -> effective support 1/IPR 972 (AME needs > 256 nonzeros; uniform 65536)  10.1s
+   best fingerprint perms (dev): [([2, 7, 0, 5, 6, 3, 4, 1], 0.0), ([5, 2, 3, 1, 4, 7, 6, 0], 0.0), ([7, 3, 1, 2, 4, 0, 6, 5], 0.0)]
+
+-- r6s1_s1(0.618): max_err 0.61759 min 0.5590 mean 0.6132 CV 0.017 2sum e^2 26.329
+   top-5 cuts [((0, 1, 2, 7), 0.6176), ((0, 2, 3, 6), 0.6173), ((0, 1, 3, 4), 0.6171), ((0, 1, 2, 3), 0.6171), ((0, 1, 3, 6), 0.6171)]  bottom-3 [((0, 4, 5, 6), 0.6094), ((0, 4, 6, 7), 0.5919), ((0, 3, 5, 7), 0.559)]
+   share of sum e^2: top5 0.145 (uniform 0.143); #cuts within 2% of max 33
+   mean err of cuts placing site p with site 0 (p=1..7): [0.6161, 0.6159, 0.6117, 0.6136, 0.6115, 0.6134, 0.6103]
+   A_j [1.0, 0.0, 0.0038, 0.1414, 25.5657, 738.8718, 4769.4843, 20901.4273, 39099.5058]
+   A2(T): sum 0.0038 CV 2.959 #<1e-4 23/28 top [(np.float64(0.0021), (0, 7)), (np.float64(0.0005), (0, 6)), (np.float64(0.0004), (2, 7))]
+   A3(T): sum 0.1414 CV 1.540 #<1e-4 0/56 top [(np.float64(0.0278), (1, 4, 5)), (np.float64(0.0079), (3, 5, 6)), (np.float64(0.0075), (2, 6, 7))]
+   A4(T): sum 25.5657 CV 0.037 #<1e-4 0/70 top [(np.float64(0.3771), (1, 3, 4, 6)), (np.float64(0.3761), (0, 1, 3, 5)), (np.float64(0.3761), (0, 1, 3, 6))]
+   corr(cut err, A4(T)+A4(Tc)) 0.934; min 256*lambda 0.0084; near-null(<0.05) total 72
+   comp basis: nnz(>1e-8) 65536  1/IPR 27065
+   max_U IPR -> effective support 1/IPR 2513 (AME needs > 256 nonzeros; uniform 65536)  35.9s
+   best fingerprint perms (dev): [([7, 1, 2, 3, 4, 5, 6, 0], 0.0117), ([3, 6, 4, 0, 2, 7, 1, 5], 0.0225), ([0, 2, 1, 3, 6, 7, 4, 5], 0.0226)]
+
+-- r6s2_s1(0.620): max_err 0.61951 min 0.5480 mean 0.5699 CV 0.048 2sum e^2 22.788
+   top-5 cuts [((0, 3, 6, 7), 0.6195), ((0, 2, 4, 7), 0.6195), ((0, 1, 2, 6), 0.6195), ((0, 1, 2, 4), 0.6194), ((0, 3, 4, 6), 0.6194)]  bottom-3 [((0, 1, 2, 3), 0.5481), ((0, 2, 6, 7), 0.548), ((0, 2, 4, 6), 0.548)]
+   share of sum e^2: top5 0.168 (uniform 0.143); #cuts within 2% of max 8
+   mean err of cuts placing site p with site 0 (p=1..7): [0.5701, 0.5691, 0.5719, 0.5683, 0.5674, 0.5731, 0.5692]
+   A_j [1.0, 0.0, 0.0001, 0.3014, 21.2787, 756.7117, 4739.2709, 20924.8669, 39092.5703]
+   A2(T): sum 0.0001 CV 1.856 #<1e-4 28/28 top [(np.float64(0.0), (0, 2)), (np.float64(0.0), (1, 7)), (np.float64(0.0), (4, 7))]
+   A3(T): sum 0.3014 CV 7.379 #<1e-4 50/56 top [(np.float64(0.2999), (0, 2, 3)), (np.float64(0.0002), (3, 5, 6)), (np.float64(0.0002), (1, 3, 5))]
+   A4(T): sum 21.2787 CV 0.296 #<1e-4 0/70 top [(np.float64(0.3837), (1, 2, 4, 5)), (np.float64(0.3837), (0, 3, 6, 7)), (np.float64(0.3837), (0, 1, 2, 6))]
+   corr(cut err, A4(T)+A4(Tc)) 0.704; min 256*lambda 0.3220; near-null(<0.05) total 0
+   comp basis: nnz(>1e-8) 1024  1/IPR 778
+   max_U IPR -> effective support 1/IPR 1483 (AME needs > 256 nonzeros; uniform 65536)  7.9s
+   best fingerprint perms (dev): [([0, 7, 3, 2, 5, 4, 6, 1], 0.0164), ([0, 5, 2, 3, 7, 1, 6, 4], 0.0671), ([0, 4, 3, 2, 1, 7, 6, 5], 0.0674)]
+   LU overlap under [0, 7, 3, 2, 5, 4, 6, 1]: 0.1249 (with conj 0.1008) 45.1s
+   LU overlap under [0, 5, 2, 3, 7, 1, 6, 4]: 0.1373 (with conj 0.1256) 40.4s

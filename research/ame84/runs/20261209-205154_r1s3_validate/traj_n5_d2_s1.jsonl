@@ -1,0 +1,7 @@
+{"t": 0.014, "max_err": 0.6000000000000001, "mean_err": 0.6, "min_err": 0.6000000000000001, "phase": "lbfgs_end", "restart": 1, "ansatz": "agl(5)|G|=20,orbits=6", "it": 25}
+{"t": 0.034, "max_err": 0.6000000000000001, "mean_err": 0.6, "min_err": 0.6000000000000001, "phase": "lbfgs_end", "restart": 2, "ansatz": "psl(4)|G|=60,orbits=6", "it": 27}
+{"t": 0.171, "max_err": 0.38221449835636045, "mean_err": 0.2982427676188401, "min_err": 0.21427103688131977, "phase": "lbfgs_end", "restart": 3, "ansatz": "Z5[V=I,m=5,j=3]", "it": 28}
+{"t": 0.418, "max_err": 0.3822144980072548, "mean_err": 0.2982427677556527, "min_err": 0.21427103750405052, "phase": "lbfgs_end", "restart": 4, "ansatz": "Z5[V=Z,m=10,j=9]", "it": 16}
+{"t": 0.619, "max_err": 0.3822144986058646, "mean_err": 0.2982427675210607, "min_err": 0.21427103643625675, "phase": "lbfgs_end", "restart": 5, "ansatz": "Z5[V=X,m=10,j=8]", "it": 19}
+{"t": 0.679, "max_err": 0.38221449828033977, "mean_err": 0.29824276764863217, "min_err": 0.21427103701692451, "phase": "lbfgs_end", "restart": 6, "ansatz": "Z5[V=F,m=10,j=1]", "it": 14}
+{"t": 0.737, "max_err": 2.495840706301562e-13, "mean_err": 2.077445432253569e-13, "min_err": 1.6313532755074923e-13, "phase": "lbfgs_end", "restart": 7, "ansatz": "none", "it": 32}

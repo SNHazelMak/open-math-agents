@@ -1,0 +1,38 @@
+[
+ {
+  "run": "20261209-214618_r2s2",
+  "strategy": "r2s2",
+  "parent": "r1s3",
+  "idea": "Phases (then magnitudes) on a random strength-n/2 linear F_q code [n,>=n/2+1]: diagonals uniform by construction; sparse fibre-pair loss, L-BFGS + sparse LM, many restarts.",
+  "agent": "skeptic",
+  "n": 4,
+  "d": 4,
+  "seed": 2900,
+  "budget_s": 20.0,
+  "elapsed_s": 0.04,
+  "status": "ok",
+  "final_max_err": 1.3227391364721734e-15,
+  "final_mean_err": 1.0207347076288704e-15,
+  "hit": true,
+  "validation": false,
+  "calibration": false
+ },
+ {
+  "run": "20261209-214618_r2s2",
+  "strategy": "r2s2",
+  "parent": "r1s3",
+  "idea": "Phases (then magnitudes) on a random strength-n/2 linear F_q code [n,>=n/2+1]: diagonals uniform by construction; sparse fibre-pair loss, L-BFGS + sparse LM, many restarts.",
+  "agent": "skeptic",
+  "n": 4,
+  "d": 4,
+  "seed": 2901,
+  "budget_s": 20.0,
+  "elapsed_s": 0.05,
+  "status": "ok",
+  "final_max_err": 4.077052278849187e-16,
+  "final_mean_err": 3.7135302023392123e-16,
+  "hit": true,
+  "validation": false,
+  "calibration": false
+ }
+]

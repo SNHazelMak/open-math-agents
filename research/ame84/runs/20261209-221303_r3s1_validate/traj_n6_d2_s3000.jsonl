@@ -1,0 +1,3 @@
+{"t": 0.083, "phase": "setup", "restart": 0, "plain_dims": {"psl": 8}, "n_classes": {"psl": 7}}
+{"t": 0.094, "max_err": 3.7593402933916653e-16, "sum2err2": 2.8265278883036265e-30, "loss": 2.4231809819037157e-30, "grad_norm": 4.346769455181241e-14, "rel_grad": 1.793827818740267e+16, "it": 24, "restart": 1, "phase": "restart_end", "status": "hit", "converged": true, "ansatz": "psl-plain", "dim": 8, "group_order": 60}
+{"t": 0.094, "phase": "summary", "restart": 1, "max_err": 3.7593402933916653e-16, "groups": {"psl-plain": {"n": 1, "conv": 1, "errs": [0.0], "s2": [0.0], "labels": ["psl-plain"], "best": 0.0, "median": 0.0, "worst": 0.0}}}

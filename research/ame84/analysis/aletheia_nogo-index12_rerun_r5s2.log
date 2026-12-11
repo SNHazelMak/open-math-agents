@@ -1,0 +1,38 @@
+[lemma1] max dim of binary [z,a,>=5]: {1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 1, 7: 1, 8: 2}
+[a] log2 |prod_T P_i[2]| over 4-sets T (must be constant for a stabilizer AME(8,4)):
+   z=0: values [16] -> possible only if excluded elsewhere
+   z=1: values [14, 16] -> IMPOSSIBLE (non-constant)
+   z=2: values [12, 14, 16] -> IMPOSSIBLE (non-constant)
+   z=3: values [10, 12, 14, 16] -> IMPOSSIBLE (non-constant)
+   z=4: values [8, 10, 12, 14, 16] -> IMPOSSIBLE (non-constant)
+   z=5: values [8, 10, 12, 14] -> IMPOSSIBLE (non-constant)
+   z=6: values [8, 10, 12] -> IMPOSSIBLE (non-constant)
+   z=7: values [8, 10] -> IMPOSSIBLE (non-constant)
+   z=8: values [8] -> possible only if excluded elsewhere
+[b] surviving (z, a, c) for |A| = 2^7: [(0, 0, 7), (1, 0, 7)]
+[c] surviving (z, a, c) for |B| = 2^6: [(0, 0, 6), (1, 0, 6), (2, 0, 6)]
+[enum] exhaustive families (n=8, dmin=5):
+   (c) z=2                                        types=4|4|22|22|22|22|22|22 m=6: frames=1 nodes=103 codes=0 bad=0 (0.1s)
+   (c) z=1                                        types=4|22|22|22|22|22|22|22 m=6: frames=7 nodes=34175 codes=0 bad=0 (2.1s)
+   (b) z=1                                        types=4|22|22|22|22|22|22|22 m=7: frames=1 nodes=109 codes=0 bad=0 (0.3s)
+   (b) z=0                                        types=22|22|22|22|22|22|22|22 m=7: frames=4 nodes=38028 codes=0 bad=0 (4.3s)
+   index-1 z=0 (BMS)                              types=22|22|22|22|22|22|22|22 m=8: frames=1 nodes=217 codes=0 bad=0 (2.1s)
+   CONTROL z=0 m=6 (F4-linear [8,3,5]_4 exist)    types=22|22|22|22|22|22|22|22 m=6: frames=10795 nodes=1058725 codes=2000 bad=0 (46.3s)
+[indep] additive (7, 2^6, 5)_4: frames=1 nodes=85 codes=0 (0.1s)
+[indep] additive (7, 2^5, 5)_4: 80 frame-classes (all d>=5 verified); covering radii [3] -> max 3 (need >= 4 for a z=1 extension) (18.1s)
+[z=2] max set of pairwise complementary lines in PG(3,2): 5 (< 6 needed) over 35 lines
+[bf] n=4, dmin=3: brute force over all subspaces vs DFS (existence per family)
+   z=0 m=1: brute-force codes=   189  DFS frame-classes=   3
+   z=0 m=2: brute-force codes=  4248  DFS frame-classes=  15
+   z=0 m=3: brute-force codes=  9072  DFS frame-classes=  17
+   z=0 m=4: brute-force codes=   432  DFS frame-classes=   6
+   z=1 m=1: brute-force codes=    81  DFS frame-classes=   4
+   z=1 m=2: brute-force codes=   630  DFS frame-classes=   7
+   z=1 m=3: brute-force codes=   216  DFS frame-classes=   3
+   z=2 m=1: brute-force codes=    33  DFS frame-classes=   3
+   z=2 m=2: brute-force codes=    72  DFS frame-classes=   2
+   z=3 m=1: brute-force codes=    13  DFS frame-classes=   4
+   z=3 m=2: brute-force codes=     6  DFS frame-classes=   1
+   z=4 m=1: brute-force codes=     5  DFS frame-classes=   3
+   z=4 m=2: brute-force codes=     0  DFS frame-classes=   0
+ALL CHECKS PASSED (96.5s)

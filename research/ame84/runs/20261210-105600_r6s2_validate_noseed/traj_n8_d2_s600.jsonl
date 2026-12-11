@@ -1,0 +1,2 @@
+{"t": 0.001, "max_err": NaN, "best_max_err": Infinity, "restart": 0, "class": -1, "stage": "init", "grad_norm": NaN, "n_sub": 8, "rep_orbits": 4, "frame_dead": false, "enum_s": 0.0}
+{"t": 0.008, "max_err": NaN, "best_max_err": Infinity, "restart": 0, "class": -1, "stage": "init", "grad_norm": NaN, "enum": "no code found by dives", "dives": 1}

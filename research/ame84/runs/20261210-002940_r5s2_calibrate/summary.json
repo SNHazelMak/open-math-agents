@@ -1,0 +1,24 @@
+[
+ {
+  "run": "20261210-002940_r5s2_calibrate",
+  "strategy": "r5s2",
+  "parent": "r4s1",
+  "idea": "Exhaustive geometric (hyperplane-count) enumeration of elementary dual group codes B with an information frame, all order-4 characters of B^perp, index-1/2 OA supports, exact K22 phase solve mod 2^m.",
+  "agent": "r5s2",
+  "n": 8,
+  "d": 5,
+  "seed": 0,
+  "budget_s": 600.0,
+  "elapsed_s": 0.07,
+  "status": "ok",
+  "final_max_err": null,
+  "final_mean_err": null,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "informational": false,
+  "no_seed": false,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "id": "20261210-000016-e0c76d",
+ "strategy": "queue\\snapshots\\20261210-000016-e0c76d_r5s1.py",
+ "source": "strategies\\r5s1.py",
+ "n": 8,
+ "d": 5,
+ "seed": 0,
+ "budget_s": 600,
+ "by": "r5s1",
+ "note": "Single AME(8,5) calibration gate (600 s), delegated to queue to stay inside round CPU budget",
+ "priority": 0,
+ "submitted": 1796889616.0170908,
+ "status": "done",
+ "started": 1796889627.393565,
+ "worker": 63564,
+ "finished": 1796889754.9400513,
+ "rc": 0,
+ "log": "queue\\logs\\20261210-000016-e0c76d.log",
+ "run": "20261210-000030_r5s1",
+ "final_max_err": 8.840525335345611e-14,
+ "hit": true
+}

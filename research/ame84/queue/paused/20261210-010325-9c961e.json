@@ -1,0 +1,14 @@
+{
+ "id": "20261210-010325-9c961e",
+ "strategy": "queue\\snapshots\\20261210-010325-9c961e_r5s3.py",
+ "source": "strategies\\r5s3.py",
+ "n": 8,
+ "d": 4,
+ "seed": 11,
+ "budget_s": 7200,
+ "by": "r5s3",
+ "note": "cyclotomic Z8/Z16 cubic PT + continuous polish second independent 2h seed (validated hash 5297778f7d)",
+ "priority": 0,
+ "submitted": 1796893405.8719625,
+ "status": "pending"
+}

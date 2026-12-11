@@ -1,0 +1,3 @@
+{"t": 0.012, "max_err": 4.634531232754695e-10, "A4_proxy": 1.1444198661585899e-18, "loss": 5.1498893977136545e-18, "grad_norm": 6.991285028733512e-09, "restart": 1, "stage": "phase_end", "converged": true, "code_dim": 3, "p": 1.0}
+{"t": 0.013, "max_err": 3.591312131393248e-10, "A4_proxy": 7.700014036762528e-19, "loss": 3.4650063165431384e-18, "grad_norm": 3.8448265566252765e-08, "restart": 1, "stage": "free_end", "converged": true, "code_dim": 3, "p": 1.0, "support": 27}
+{"t": 0.015, "max_err": 3.7939786092035125e-16, "loss": 3.7202990352412286e-30, "stage": "lm", "it": 0, "lam": 1e-05, "restart": 1}

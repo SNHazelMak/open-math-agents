@@ -1,0 +1,2 @@
+{"t": 0.036, "max_err": 2.6457513110645907, "mean_err": 1.8228756555322954, "A4_proxy": 80.0, "restart": 0, "phase": "pt_Z5_bord_q8_init", "grad_norm": null}
+{"t": 0.722, "max_err": 7.49939943260926e-17, "mean_err": 7.499399432609249e-17, "A4_proxy": 1.124819836996399e-31, "restart": 0, "phase": "hit_Fstab_PSL5_q8", "grad_norm": 0.0}

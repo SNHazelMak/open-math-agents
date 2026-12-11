@@ -1,0 +1,20 @@
+[
+ {
+  "run": "20261209-221654_r3s1",
+  "strategy": "r3s1",
+  "parent": "r2s1",
+  "idea": "Eigenspaces of (G-invariant CSS Pauli code group S from F_p[G]-submodules, e.g. ext. Hamming (x) F_q) x| PSL/AGL with G-invariant characters (incl. Z_7 chars of AGL); one class per restart, each run to stationarity.",
+  "agent": "r3s1",
+  "n": 5,
+  "d": 2,
+  "seed": 3900,
+  "budget_s": 5.0,
+  "elapsed_s": 0.27,
+  "status": "ok",
+  "final_max_err": 1.7533208543677434e-16,
+  "final_mean_err": 1.364934684018799e-16,
+  "hit": true,
+  "validation": false,
+  "calibration": false
+ }
+]

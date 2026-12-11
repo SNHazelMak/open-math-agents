@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261209-223659_r3s3_calibrate",
+  "strategy": "r3s3",
+  "parent": "r1s2",
+  "idea": "Two-stage population global search: multi-island vectorized parallel tempering (conflict Heat-Bath + Hamming-1 prefix swaps + column crossover) on compact D x (n-k) near-OA supports, followed by memetic evolutionary state population with Gershgorin-certified Newton-Schulz batched RRR + Sinkhorn waves, LU-aligned crossover/DE, entangling mutations, and L-BFGS+LM.",
+  "agent": "r3s3",
+  "n": 4,
+  "d": 6,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 30.05,
+  "status": "ok",
+  "final_max_err": 0.08715574274801073,
+  "final_mean_err": 0.058103828502570565,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ },
+ {
+  "run": "20261209-223659_r3s3_calibrate",
+  "strategy": "r3s3",
+  "parent": "r1s2",
+  "idea": "Two-stage population global search: multi-island vectorized parallel tempering (conflict Heat-Bath + Hamming-1 prefix swaps + column crossover) on compact D x (n-k) near-OA supports, followed by memetic evolutionary state population with Gershgorin-certified Newton-Schulz batched RRR + Sinkhorn waves, LU-aligned crossover/DE, entangling mutations, and L-BFGS+LM.",
+  "agent": "r3s3",
+  "n": 4,
+  "d": 6,
+  "seed": 1,
+  "budget_s": 30.0,
+  "elapsed_s": 30.02,
+  "status": "ok",
+  "final_max_err": 0.08715574274801073,
+  "final_mean_err": 0.05810382850152827,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]

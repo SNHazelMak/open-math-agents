@@ -1,0 +1,14 @@
+{
+ "id": "20261210-014059-12f526",
+ "strategy": "queue\\snapshots\\20261210-014059-12f526_r6s1.py",
+ "source": "strategies\\r6s1.py",
+ "n": 8,
+ "d": 5,
+ "seed": 0,
+ "budget_s": 600,
+ "by": "r6s1",
+ "note": "One 600-second AME(8,5) calibration gate for no-seed PASS hash aff9255b5a; queued to stay within the in-round 30 CPU-min budget.",
+ "priority": 0,
+ "submitted": 1796895659.3057804,
+ "status": "pending"
+}

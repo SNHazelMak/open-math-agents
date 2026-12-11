@@ -1,0 +1,9 @@
+[S] |ball_2| in (F_2^2)^7 = 211; 32*|ball_2| = 6752 < 4^7 = 16384: True -> covering radius of any (7,2^5) code is >= 3
+[W] ZX = i XZ: True; (XZ)^4 = -I: True
+[K] m=3 r=1: pairs with equal column space = 8; not related by GL(1,2): 0
+[K] m=3 r=2: pairs with equal column space = 316; not related by GL(2,2): 0
+[K] m=4 r=1: pairs with equal column space = 16; not related by GL(1,2): 0
+[K] m=4 r=2: pairs with equal column space = 1396; not related by GL(2,2): 0
+[P] 2-subspaces of F_2^4: 35; max pairwise trivially-intersecting family: 5; families of size 5: 56, all cover F_2^4\{0}: True
+[H] hexacode as additive code: |R| = 64 (dim 6), site distance 4, symplectic-isotropic True; covering radius in (F_2^2)^6 = 2
+ALL CHECKS PASSED

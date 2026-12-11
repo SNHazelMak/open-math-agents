@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-204226_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "Divide-and-concur RRR/RAAR on product space of cut sets, threaded eigh-polar, beta/mode cycling, gap-stall restarts, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 20.0,
+  "elapsed_s": 20.04,
+  "status": "ok",
+  "final_max_err": 0.5843398328714945,
+  "final_mean_err": 0.5794998048734554,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-204226_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "Divide-and-concur RRR/RAAR on product space of cut sets, threaded eigh-polar, beta/mode cycling, gap-stall restarts, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 20.0,
+  "elapsed_s": 20.02,
+  "status": "ok",
+  "final_max_err": 0.5860856321209323,
+  "final_mean_err": 0.5804242305721881,
+  "hit": false,
+  "validation": false
+ }
+]

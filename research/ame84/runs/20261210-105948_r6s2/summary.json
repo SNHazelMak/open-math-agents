@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261210-105948_r6s2",
+  "strategy": "r6s2",
+  "parent": "r5s2",
+  "idea": "Index-d additive supports D=B^perp (B additive, d(B)>=k+1, z=0) drawn by random dives through the frame-normalised DFS tree, deduped by a code invariant, then per-support solve of the K_{d,d} block-unitarity conditions: unimodular (complex Hadamard) phases, released moduli, LM polish, err^8 stage.",
+  "agent": "r6s2",
+  "n": 8,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 300.0,
+  "elapsed_s": 318.45,
+  "status": "ok",
+  "final_max_err": 0.6700041232020977,
+  "final_mean_err": 0.544179848144114,
+  "hit": false,
+  "validation": false,
+  "calibration": false,
+  "informational": false,
+  "no_seed": false
+ },
+ {
+  "run": "20261210-105948_r6s2",
+  "strategy": "r6s2",
+  "parent": "r5s2",
+  "idea": "Index-d additive supports D=B^perp (B additive, d(B)>=k+1, z=0) drawn by random dives through the frame-normalised DFS tree, deduped by a code invariant, then per-support solve of the K_{d,d} block-unitarity conditions: unimodular (complex Hadamard) phases, released moduli, LM polish, err^8 stage.",
+  "agent": "r6s2",
+  "n": 8,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 300.0,
+  "elapsed_s": 300.28,
+  "status": "ok",
+  "final_max_err": 0.6195103229885818,
+  "final_mean_err": 0.5698961402028082,
+  "hit": false,
+  "validation": false,
+  "calibration": false,
+  "informational": false,
+  "no_seed": false
+ }
+]

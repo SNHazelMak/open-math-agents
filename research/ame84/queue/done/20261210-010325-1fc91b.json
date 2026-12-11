@@ -1,0 +1,22 @@
+{
+ "id": "20261210-010325-1fc91b",
+ "strategy": "queue\\snapshots\\20261210-010325-1fc91b_r5s3.py",
+ "source": "strategies\\r5s3.py",
+ "n": 8,
+ "d": 4,
+ "seed": 10,
+ "budget_s": 7200,
+ "by": "r5s3",
+ "note": "[requeued after pause] cyclotomic Z8/Z16 cubic PT + continuous phase/full polish: 12 x 600s restarts covering all 8 symmetry groups (Z7_bord, Fstab_PSL7, Sub24_PSL7, AGL1_8, Z8, Z8_anti, Z8_btw, D8_anti) and unconverged full-cubic PT / full_lbfgs (|grad|~1e-2)",
+ "priority": 0,
+ "submitted": 1796893405.280895,
+ "status": "done",
+ "started": 1796928075.973791,
+ "worker": 82496,
+ "finished": 1796935307.7403944,
+ "rc": 0,
+ "log": "queue\\logs\\20261210-010325-1fc91b.log",
+ "run": "20261210-104140_r5s3",
+ "final_max_err": 0.7286115030198385,
+ "hit": false
+}

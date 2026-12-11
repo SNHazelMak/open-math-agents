@@ -1,5 +1,5 @@
-runs/
-analysis/
-certify/*.npy
 __pycache__/
-*.npy
+*.pyc
+queue/locks/
+evo/locks/
+*.tmp.npy

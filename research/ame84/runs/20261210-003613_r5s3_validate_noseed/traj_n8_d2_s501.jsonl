@@ -1,0 +1,13 @@
+{"t": 0.017, "max_err": 1.7320508075688772, "mean_err": 1.1464101615137754, "A4_proxy": 98.0, "restart": 0, "phase": "pt_Z7_bord_q8_init", "grad_norm": null}
+{"t": 3.129, "max_err": 0.7256821819469098, "mean_err": 0.6996880261589162, "A4_proxy": 34.28456057564899, "grad_norm": 6.263942255275558e-10, "restart": 0, "phase": "phase_lbfgs_end"}
+{"t": 4.195, "max_err": 0.6711699743904049, "mean_err": 0.6582159771422886, "A4_proxy": 30.32867866420891, "grad_norm": 1.1574185026972023e-08, "restart": 0, "phase": "full_lbfgs_end"}
+{"t": 7.497, "max_err": 0.7251426902733555, "mean_err": 0.6887485886918981, "A4_proxy": 33.24394614620418, "grad_norm": 4.773108106485721e-10, "restart": 1, "phase": "phase_lbfgs_end"}
+{"t": 8.262, "max_err": 0.6725676428591092, "mean_err": 0.6569914082898866, "A4_proxy": 30.217027301503975, "grad_norm": 1.4752489289154973e-08, "restart": 1, "phase": "full_lbfgs_end"}
+{"t": 11.793, "max_err": 0.7217666586161894, "mean_err": 0.6968110659133608, "A4_proxy": 34.00137489631025, "grad_norm": 9.288044855038047e-10, "restart": 2, "phase": "phase_lbfgs_end"}
+{"t": 13.314, "max_err": 0.6638991277943197, "mean_err": 0.6570862946533401, "A4_proxy": 30.22568450964256, "grad_norm": 1.3975432004586845e-08, "restart": 2, "phase": "full_lbfgs_end"}
+{"t": 16.926, "max_err": 0.7164346770995524, "mean_err": 0.6929632934790858, "A4_proxy": 33.62777831991196, "grad_norm": 6.245750882384694e-10, "restart": 3, "phase": "phase_lbfgs_end"}
+{"t": 18.322, "max_err": 0.6641289178394251, "mean_err": 0.6577047015817835, "A4_proxy": 30.28240820874936, "grad_norm": 1.4074198637277691e-08, "restart": 3, "phase": "full_lbfgs_end"}
+{"t": 22.102, "max_err": 0.718617090217225, "mean_err": 0.6984967847718154, "A4_proxy": 34.164107294135825, "grad_norm": 7.260256260746212e-10, "restart": 4, "phase": "phase_lbfgs_end"}
+{"t": 23.34, "max_err": 0.6692782894678777, "mean_err": 0.6599846216761394, "A4_proxy": 30.492179118294708, "grad_norm": 1.0455378910433433e-08, "restart": 4, "phase": "full_lbfgs_end"}
+{"t": 27.591, "max_err": 0.716572360810819, "mean_err": 0.6968788785465541, "A4_proxy": 34.004722853148486, "grad_norm": 4.937263457873959e-10, "restart": 5, "phase": "phase_lbfgs_end"}
+{"t": 29.368, "max_err": 0.6641717360733861, "mean_err": 0.6571284674293381, "A4_proxy": 30.229492424441542, "grad_norm": 3.7505604417312385e-08, "restart": 5, "phase": "full_lbfgs_end"}

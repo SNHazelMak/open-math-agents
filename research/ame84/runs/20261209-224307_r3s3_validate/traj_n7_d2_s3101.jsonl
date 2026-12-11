@@ -1,0 +1,11 @@
+{"t": 0.884, "max_err": 1.0000000000000002, "mean_err": 0.2000000000000002, "A4_proxy": 14.000000000000004, "oa_E": 56, "oa_elites": 6, "oa_sweeps": 1600, "grad_norm": 0.0, "restart": 1, "phase": "oa_pt_end"}
+{"t": 3.697, "max_err": 0.43377277263969183, "pop_med_err": 0.5808768566055408, "A4_proxy": 5.617486076346392, "grad_norm": 0.0, "sweep": 175, "restart": 1, "phase": "polar_init"}
+{"t": 8.105, "max_err": 0.4774193338302396, "pop_med_err": 0.5031252875475614, "A4_proxy": 10.624364460543182, "grad_norm": 0.0, "it": 200, "restart": 1, "phase": "rrr_init"}
+{"t": 9.438, "max_err": 0.31869657757838565, "best_err": 0.31869657757838565, "A4_proxy": 3.893129770992367, "loss": 14.75206611570248, "grad_norm": 6.488331657154248e-07, "converged": true, "why": "grad_tol", "restart": 1, "gen": 0, "phase": "init_lbfgs"}
+{"t": 9.629, "max_err": 0.3969965159620029, "best_err": 0.31869657757838565, "A4_proxy": 4.543924200895394, "loss": 17.06777299276428, "grad_norm": 1.4955657248903617e-06, "converged": true, "why": "grad_tol", "restart": 1, "gen": 0, "phase": "init_lbfgs"}
+{"t": 12.447, "max_err": 0.43254754118026295, "pop_med_err": 0.5396386925101907, "A4_proxy": 5.480240000752815, "grad_norm": 0.0, "sweep": 175, "restart": 1, "phase": "polar_gen"}
+{"t": 13.173, "max_err": 0.3186965768305177, "best_err": 0.3186965768305177, "A4_proxy": 3.893129770992369, "loss": 14.75206611570248, "grad_norm": 4.3077576117226006e-07, "converged": true, "why": "grad_tol", "restart": 1, "gen": 1, "phase": "memetic_lbfgs"}
+{"t": 15.395, "max_err": 0.38917750478984203, "A4_proxy": 8.450948092050295, "loss": 30.162356521142723, "grad_norm": 1.2867708867676024e-06, "converged": true, "why": "grad_tol", "restart": 2, "phase": "orbit_de_end", "ansatz": "agl(7)|G|=42,orbits=10"}
+{"t": 16.576, "max_err": 1.0000000000000002, "mean_err": 0.2000000000000002, "A4_proxy": 14.000000000000007, "oa_E": 56, "oa_elites": 6, "oa_sweeps": 1600, "grad_norm": 0.0, "restart": 3, "phase": "oa_pt_end"}
+{"t": 19.438, "max_err": 0.4328833087099215, "pop_med_err": 0.5417267022092559, "A4_proxy": 5.438563442480825, "grad_norm": 0.0, "sweep": 175, "restart": 3, "phase": "polar_init"}
+{"t": 20.012, "phase": "done", "max_err": 0.3186965768305177, "restart": 3}

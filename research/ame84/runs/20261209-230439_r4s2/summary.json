@@ -1,0 +1,38 @@
+[
+ {
+  "run": "20261209-230439_r4s2",
+  "strategy": "r4s2",
+  "parent": "r3s2",
+  "idea": "Screen graph/stabilizer seeds by exact cut ranks; anneal the smooth max with transported sphere quasi-Newton trust steps.",
+  "agent": "r4s2",
+  "n": 8,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 150.0,
+  "elapsed_s": 56.26,
+  "status": "ok",
+  "final_max_err": 0.5847766283150189,
+  "final_mean_err": 0.5443330783399657,
+  "hit": false,
+  "validation": false,
+  "calibration": false
+ },
+ {
+  "run": "20261209-230439_r4s2",
+  "strategy": "r4s2",
+  "parent": "r3s2",
+  "idea": "Screen graph/stabilizer seeds by exact cut ranks; anneal the smooth max with transported sphere quasi-Newton trust steps.",
+  "agent": "r4s2",
+  "n": 8,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 150.0,
+  "elapsed_s": 56.54,
+  "status": "ok",
+  "final_max_err": 0.5896802725727162,
+  "final_mean_err": 0.5750682776337186,
+  "hit": false,
+  "validation": false,
+  "calibration": false
+ }
+]

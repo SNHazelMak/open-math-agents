@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261210-013736_r6s1",
+  "strategy": "r6s1",
+  "parent": "r4s2",
+  "idea": "Anneal smooth minimax with normalized per-cut log-det barriers and LM near small residuals.",
+  "agent": "r6s1",
+  "n": 8,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 300.0,
+  "elapsed_s": 304.46,
+  "status": "ok",
+  "final_max_err": 0.5059005532295359,
+  "final_mean_err": 0.4825814037364708,
+  "hit": false,
+  "validation": false,
+  "calibration": false,
+  "informational": false,
+  "no_seed": false
+ },
+ {
+  "run": "20261210-013736_r6s1",
+  "strategy": "r6s1",
+  "parent": "r4s2",
+  "idea": "Anneal smooth minimax with normalized per-cut log-det barriers and LM near small residuals.",
+  "agent": "r6s1",
+  "n": 8,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 300.0,
+  "elapsed_s": 304.35,
+  "status": "ok",
+  "final_max_err": 0.617592562052086,
+  "final_mean_err": 0.6132094605737081,
+  "hit": false,
+  "validation": false,
+  "calibration": false,
+  "informational": false,
+  "no_seed": false
+ }
+]

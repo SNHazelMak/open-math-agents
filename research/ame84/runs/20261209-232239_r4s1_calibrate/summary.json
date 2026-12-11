@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261209-232239_r4s1_calibrate",
+  "strategy": "r4s1",
+  "parent": null,
+  "idea": "Exact: abelian-group (Z4/Z2^2/mixed, Fq-linear) and non-additive union-of-coset OA supports of index 1/2, K22 block test, unimodular phase system solved exactly mod 2^m (Smith form).",
+  "agent": "r4s1",
+  "n": 4,
+  "d": 6,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 30.01,
+  "status": "ok",
+  "final_max_err": 0.7071067811865476,
+  "final_mean_err": 0.7071067811865476,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ },
+ {
+  "run": "20261209-232239_r4s1_calibrate",
+  "strategy": "r4s1",
+  "parent": null,
+  "idea": "Exact: abelian-group (Z4/Z2^2/mixed, Fq-linear) and non-additive union-of-coset OA supports of index 1/2, K22 block test, unimodular phase system solved exactly mod 2^m (Smith form).",
+  "agent": "r4s1",
+  "n": 4,
+  "d": 6,
+  "seed": 1,
+  "budget_s": 30.0,
+  "elapsed_s": 30.0,
+  "status": "ok",
+  "final_max_err": 0.7071067811865476,
+  "final_mean_err": 0.7071067811865476,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]

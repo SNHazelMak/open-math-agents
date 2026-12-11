@@ -1,0 +1,8 @@
+{"t": 0.002, "max_err": NaN, "best_max_err": Infinity, "restart": 0, "class": -1, "stage": "init", "grad_norm": NaN, "n_sub": 5, "rep_orbits": 3, "frame_dead": false, "enum_s": 0.0}
+{"t": 0.003, "max_err": NaN, "best_max_err": Infinity, "restart": 0, "class": 0, "stage": "init", "grad_norm": NaN, "supports": 1, "dives": 1, "new_class": 1}
+{"t": 0.004, "max_err": 0.9044983152719368, "best_max_err": 0.9044983152719368, "restart": 0, "class": 0, "stage": "phase", "grad_norm": NaN, "sum2": 4.068253779067437, "start": 1}
+{"t": 0.075, "max_err": 0.2272757024720369, "best_max_err": 0.22532951539208343, "restart": 0, "class": 0, "stage": "l8", "grad_norm": 9.368200501526517e-11, "sum2": 0.28397024439270235, "end": 1}
+{"t": 0.08, "max_err": NaN, "best_max_err": 0.22532951539208343, "restart": 1, "class": 1, "stage": "l8", "grad_norm": 9.368200501526517e-11, "supports": 2, "dives": 6, "new_class": 1}
+{"t": 0.081, "max_err": 0.9403693851025429, "best_max_err": 0.22532951539208343, "restart": 1, "class": 1, "stage": "phase", "grad_norm": 9.368200501526517e-11, "sum2": 4.288084118763643, "start": 1}
+{"t": 0.185, "max_err": 1.267179581248395e-16, "best_max_err": 1.267179581248395e-16, "restart": 1, "class": 1, "stage": "lm", "grad_norm": 6.698588632394296e-12, "sum2": 9.237918580513354e-32, "end": 1}
+{"t": 0.185, "max_err": NaN, "best_max_err": 1.267179581248395e-16, "restart": 2, "class": 1, "stage": "lm", "grad_norm": 6.698588632394296e-12, "final": 1}

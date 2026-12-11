@@ -1,0 +1,3 @@
+{"t": 0.011, "max_err": 0.6000000000000002, "mean_err": 0.6000000000000003, "min_err": 0.6000000000000002, "phase": "lbfgs_end", "restart": 1, "ansatz": "agl(5)|G|=20,orbits=6", "it": 24}
+{"t": 0.02, "max_err": 0.6000000000000002, "mean_err": 0.6000000000000003, "min_err": 0.6000000000000002, "phase": "lbfgs_end", "restart": 2, "ansatz": "psl(4)|G|=60,orbits=6", "it": 23}
+{"t": 0.054, "max_err": 8.520205917401172e-15, "mean_err": 7.306509123714362e-15, "min_err": 6.074741052015014e-15, "phase": "lbfgs_end", "restart": 3, "ansatz": "Z5[V=I,m=5,j=0]", "it": 23}

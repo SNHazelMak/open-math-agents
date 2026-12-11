@@ -1,0 +1,7 @@
+{"t": 2.541, "max_err": 2.6457513110645907, "mean_err": 1.9147909082680201, "A4_proxy": 266.0, "restart": 0, "phase": "pt_Z7_bord_q8_init", "grad_norm": null}
+{"t": 9.914, "max_err": 0.9928898165443869, "mean_err": 1.0545423619754133, "A4_proxy": 68.65603065490723, "E_pt": 0.4892206158456647, "steps": 184, "restart": 0, "phase": "pt_Fstab_PSL7_q8", "grad_norm": null}
+{"t": 34.716, "max_err": 1.1506057304994206, "mean_err": 1.1506057304994206, "A4_proxy": 75.89793419837952, "E_pt": 0.32574543374441783, "steps": 48, "restart": 1, "phase": "pt_Sub24_PSL7_q16", "grad_norm": null}
+{"t": 40.675, "max_err": 1.098415288795568, "mean_err": 1.098415288795568, "A4_proxy": 76.67515778541564, "E_pt": 0.7393822582832654, "steps": 80, "restart": 1, "phase": "pt_AGL1_8_q16", "grad_norm": null}
+{"t": 77.436, "max_err": 1.0, "mean_err": 1.0, "A4_proxy": 64.0, "E_pt": 0.3168672825416893, "steps": 24, "restart": 2, "phase": "pt_Z8_q8", "grad_norm": null}
+{"t": 83.511, "max_err": 0.976548644921246, "mean_err": 1.0018781667410621, "A4_proxy": 65.23439037799835, "E_pt": 0.3168672825416893, "steps": 72, "restart": 2, "phase": "pt_Z8_anti_q8", "grad_norm": null}
+{"t": 121.038, "max_err": 0.9964446104363418, "mean_err": 0.9964446104363418, "A4_proxy": 61.96603500843048, "E_pt": 0.5149093341302451, "steps": 48, "restart": 3, "phase": "pt_D8_anti_q16", "grad_norm": null}

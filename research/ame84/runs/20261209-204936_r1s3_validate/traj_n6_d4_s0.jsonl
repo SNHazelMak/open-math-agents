@@ -1,0 +1,22 @@
+{"t": 1.002, "loss": 2.2865237798936013e-10, "it": 767, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 2.004, "loss": 3.807170021987652e-11, "it": 1533, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 3.005, "loss": 5.555616572513077e-12, "it": 2109, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 4.005, "loss": 9.144646607095746e-13, "it": 2583, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 5.007, "max_err": 7.076085951445724e-09, "mean_err": 7.076085949010925e-09, "min_err": 7.076085946576126e-09, "phase": "lbfgs_end", "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144", "it": 3092}
+{"t": 5.985, "max_err": 7.076085951445724e-09, "mean_err": 7.076085949010925e-09, "min_err": 7.076085946576126e-09, "phase": "polish", "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 6.99, "loss": 137.95503993253035, "it": 122, "restart": 2, "ansatz": "Z6[V=I,m=6,j=0]"}
+{"t": 7.993, "loss": 1.8331357095723288e-06, "it": 241, "restart": 2, "ansatz": "Z6[V=I,m=6,j=0]"}
+{"t": 8.998, "loss": 8.106527624384611e-12, "it": 359, "restart": 2, "ansatz": "Z6[V=I,m=6,j=0]"}
+{"t": 9.999, "loss": 1.0858935016184032e-14, "it": 485, "restart": 2, "ansatz": "Z6[V=I,m=6,j=0]"}
+{"t": 11.0, "max_err": 1.9573000888835478e-09, "mean_err": 1.4878594955935865e-09, "min_err": 1.2359487049056046e-09, "phase": "lbfgs_end", "restart": 2, "ansatz": "Z6[V=I,m=6,j=0]", "it": 600}
+{"t": 11.975, "max_err": 1.9573000888835478e-09, "mean_err": 1.4878594955935865e-09, "min_err": 1.2359487049056046e-09, "phase": "polish", "ansatz": "Z6[V=I,m=6,j=0]"}
+{"t": 12.983, "loss": 143.37856096548614, "it": 81, "restart": 3, "ansatz": "Z6[V=Z,m=12,j=5]"}
+{"t": 13.985, "loss": 142.65001515058557, "it": 150, "restart": 3, "ansatz": "Z6[V=Z,m=12,j=5]"}
+{"t": 14.525, "max_err": 0.546098740263537, "mean_err": 0.5351388570640161, "min_err": 0.5200269857877354, "phase": "lbfgs_end", "restart": 3, "ansatz": "Z6[V=Z,m=12,j=5]", "it": 194}
+{"t": 15.54, "loss": 144.40556091840614, "it": 82, "restart": 4, "ansatz": "Z6[V=X,m=12,j=7]"}
+{"t": 16.55, "loss": 142.9836178116778, "it": 147, "restart": 4, "ansatz": "Z6[V=X,m=12,j=7]"}
+{"t": 17.25, "max_err": 0.5464131137804256, "mean_err": 0.5361593468729822, "min_err": 0.5025711967778594, "phase": "lbfgs_end", "restart": 4, "ansatz": "Z6[V=X,m=12,j=7]", "it": 202}
+{"t": 18.255, "loss": 157.110818128822, "it": 72, "restart": 5, "ansatz": "Z6[V=F,m=12,j=1]"}
+{"t": 19.258, "loss": 156.10472551859257, "it": 148, "restart": 5, "ansatz": "Z6[V=F,m=12,j=1]"}
+{"t": 19.756, "max_err": 0.6020030191327821, "mean_err": 0.5677258404600882, "min_err": 0.5608756903774662, "phase": "lbfgs_end", "restart": 5, "ansatz": "Z6[V=F,m=12,j=1]", "it": 191}
+{"t": 20.004, "max_err": 0.5758026662422231, "mean_err": 0.5636540927179213, "min_err": 0.5535629520825945, "phase": "lbfgs_end", "restart": 6, "ansatz": "none", "it": 29}

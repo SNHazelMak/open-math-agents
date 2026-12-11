@@ -1,0 +1,22 @@
+{
+ "id": "20261209-234531-055f3b",
+ "strategy": "queue\\snapshots\\20261209-234531-055f3b_r1s3.py",
+ "source": "strategies\\r1s3.py",
+ "n": 5,
+ "d": 2,
+ "seed": 99,
+ "budget_s": 18,
+ "by": "test",
+ "note": "queue smoke test",
+ "priority": 0,
+ "submitted": 1796888731.4450972,
+ "status": "done",
+ "started": 1796888731.972944,
+ "worker": 19320,
+ "finished": 1796888741.806976,
+ "rc": 0,
+ "log": "queue\\logs\\20261209-234531-055f3b.log",
+ "run": "20261209-234541_r1s3",
+ "final_max_err": 8.520205917401172e-15,
+ "hit": true
+}

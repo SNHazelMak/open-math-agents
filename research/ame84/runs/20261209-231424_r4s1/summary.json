@@ -1,0 +1,20 @@
+[
+ {
+  "run": "20261209-231424_r4s1",
+  "strategy": "r4s1",
+  "parent": null,
+  "idea": "Exact: abelian-group (Z4/Z2^2/mixed, Fq-linear) and non-additive union-of-coset OA supports of index 1/2, K22 block test, unimodular phase system solved exactly mod 2^m (Smith form).",
+  "agent": "r4s1",
+  "n": 6,
+  "d": 2,
+  "seed": 7,
+  "budget_s": 3.0,
+  "elapsed_s": 0.04,
+  "status": "ok",
+  "final_max_err": 6.123233995736766e-17,
+  "final_mean_err": 6.123233995736766e-17,
+  "hit": true,
+  "validation": false,
+  "calibration": false
+ }
+]

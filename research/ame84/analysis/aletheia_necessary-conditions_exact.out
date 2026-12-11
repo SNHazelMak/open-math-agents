@@ -1,0 +1,33 @@
+(1) AME(6,2) wheel graph state (centre 0, pentagon 1-4-3-2-5): exact product overlap
+    cross-adjacency matrices of all 10 cuts are invertible over F_2 (graph state is AME(6,2))
+    centre-0 amplitude polynomial (x8): -t**5 - 5*t**4 + 5*t + 1;  centre-1: t**5 - 5*t**4 - 5*t + 1
+    outer bras (1,t)/sqrt(1+|t|^2), t = sqrt(2-sqrt3) e^(i pi/4); centre bra optimal by Cauchy-Schwarz;
+    squared overlap = 1/12  (nsimplify 1/12)
+    LP bound L(6,3,2) = 1/12: attained EXACTLY by a pure AME(6,2) state
+
+(2) AME(6,2): integer Hadamards on two nonadjacent outer vertices -> support size
+    Hadamard on vertices 1,2: |supp| = 16
+    Hadamard on vertices 1,3: |supp| = 16
+    Hadamard on vertices 2,4: |supp| = 16
+    Hadamard on vertices 3,5: |supp| = 16
+    Hadamard on vertices 4,5: |supp| = 16
+
+(3) ((7,4,4))_4 code: degree-3 certificate g(k) = k(k-2)(k-3)/140
+    g(0..7) = ['0', '1/70', '0', '0', '2/35', '3/14', '18/35', '1']
+    E g(N) = 7/640
+    LP value L(7,3,4) = 7/640 (certificate optimal)
+
+(4) (4,d): exact witnesses
+    d = 3..12: primal (counts 0,1,4) and dual C(k,2)/6 both give L = 1/d^2 (ratio 1); (4,2): L*4 = 2/3
+
+(5) (8,3): L = 19/2835, L * 3^4 = 19/35
+
+(6) Lemma 3.1: +-1 eigenvalue multiplicities of P_sigma (exact orbit count)
+    d=4, sigma type (1, 1, 1, 1): dim E_+1 = 256, dim E_-1 = 0  (both even: True)
+    d=4, sigma type (1, 1, 2): dim E_+1 = 160, dim E_-1 = 96  (both even: True)
+    d=4, sigma type (1, 3): dim E_+1 = 96, dim E_-1 = 0  (both even: True)
+    d=4, sigma type (2, 2): dim E_+1 = 136, dim E_-1 = 120  (both even: True)
+    d=4, sigma type (4,): dim E_+1 = 70, dim E_-1 = 66  (both even: True)
+    d=3, two-site swap: dim E_+1 = 6, dim E_-1 = 3 (odd E_-1 => chi = +1 impossible, review_1 example)
+
+ALL CHECKS PASSED

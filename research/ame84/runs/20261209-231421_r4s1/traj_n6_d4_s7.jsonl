@@ -1,0 +1,4 @@
+{"t": 0.001, "max_err": null, "restart": 0, "grad_norm": null, "n_cand": 0, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 2.002, "max_err": null, "restart": 7896, "grad_norm": null, "n_cand": 7896, "n_dual_ok": 6, "n_strength": 1, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 3.001, "max_err": null, "restart": 12162, "grad_norm": null, "n_cand": 12162, "n_dual_ok": 11, "n_strength": 4, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 3.001, "event": "done", "max_err": null, "restart": 12162, "grad_norm": null, "best_info": null, "n_cand": 12162, "n_dual_ok": 11, "n_strength": 4, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}

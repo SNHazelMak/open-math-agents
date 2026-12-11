@@ -1,0 +1,19 @@
+[
+ {
+  "run": "20261209-204434_r1s2",
+  "strategy": "r1s2",
+  "parent": "ap_polar",
+  "idea": "L-BFGS on sum_cuts ||D MM^+ - I||_F^2 (unnormalized, real params) after a few polar sweeps; matrix-free LM polish to 1e-12.",
+  "agent": "r1s2",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 20.0,
+  "elapsed_s": 21.63,
+  "status": "ok",
+  "final_max_err": 0.6235290449440095,
+  "final_mean_err": 0.6159112427164358,
+  "hit": false,
+  "validation": false
+ }
+]

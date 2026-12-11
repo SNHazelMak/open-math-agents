@@ -1,0 +1,2 @@
+{"t": 0.011, "max_err": 4.6419310421579e-16, "sum2err2": 1.2928514280089477e-30, "loss": 2.33572967412874e-30, "grad_norm": 2.7973070005486864e-14, "phase": "lm", "it": 0, "mu": 0.0002, "restart": 1, "ansatz": "psl-plain"}
+{"t": 0.012, "max_err": 4.6419310421579e-16, "sum2err2": 1.2928514280089477e-30, "loss": 2.33572967412874e-30, "grad_norm": 2.7973070005486864e-14, "rel_grad": 1.1976159020166242e+16, "it": 49, "restart": 1, "phase": "restart_end", "status": "hit", "converged": true, "ansatz": "psl-plain", "dim": 36, "group_order": 12}

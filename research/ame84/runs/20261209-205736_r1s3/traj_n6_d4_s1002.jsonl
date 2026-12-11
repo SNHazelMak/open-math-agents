@@ -1,0 +1,1 @@
+{"t": 0.213, "max_err": 3.086696501735689e-13, "mean_err": 3.086686944614047e-13, "min_err": 3.086677387492405e-13, "phase": "lbfgs_end", "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144", "it": 136}

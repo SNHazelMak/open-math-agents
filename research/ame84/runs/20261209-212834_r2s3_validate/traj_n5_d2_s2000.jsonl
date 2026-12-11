@@ -1,0 +1,7 @@
+{"t": 0.605, "phase": "seed_pool", "codes": 4000, "tiers": [4.0, 8.0, 12.0, 20.0, 24.0, 36.0], "tier_sizes": [722, 425, 1375, 497, 537, 384], "best_seed_max_err": 1.0}
+{"t": 0.605, "phase": "restart", "seed_score": 4.0, "seed_max_err": 1.0, "restart": 0, "tier": 0, "eps": 0.05}
+{"t": 0.719, "f": 3.041026584375099e-15, "max_err": 9.533195941365845e-09, "mean_err": 8.639937396116436e-09, "A4est": 1.5007018030347246e-15, "grad_norm": 1.0536810344560228e-06, "phase": "descent_end", "converged": true, "why": "near_solution", "it": 27, "hop": 0, "restart": 0, "tier": 0, "eps": 0.05}
+{"t": 0.722, "max_err": 1.7899086490742726e-16, "mean_err": 1.4906943430175856e-16, "min_err": 8.920974651746907e-17, "phase": "lm", "it": 0, "lam": 1e-07, "f": 9.184567579213254e-31}
+{"t": 0.723, "max_err": 1.7899086490742726e-16, "mean_err": 1.4906943430175856e-16, "min_err": 8.920974651746907e-17, "phase": "lm_end", "hop": 0, "restart": 0, "tier": 0, "eps": 0.05}
+{"t": 0.723, "phase": "restart_end", "restart_best_max_err": 1.7899086490742726e-16, "hops": 0, "restart": 0, "tier": 0, "eps": 0.05}
+{"t": 0.723, "phase": "done", "max_err": 1.7899086490742726e-16, "restarts": 1}

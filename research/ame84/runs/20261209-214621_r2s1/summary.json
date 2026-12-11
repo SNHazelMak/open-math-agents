@@ -1,0 +1,38 @@
+[
+ {
+  "run": "20261209-214621_r2s1",
+  "strategy": "r2s1",
+  "parent": "r1s3",
+  "idea": "Invariant subspaces of monomial (perm x local affine/Pauli/phase twist x character) actions of AGL/PSL/Z_n, phased-orbit basis, L-BFGS on cut-orbit reps + analytic-Jacobian matrix-free LM; plain then random twists.",
+  "agent": "skeptic",
+  "n": 6,
+  "d": 4,
+  "seed": 2900,
+  "budget_s": 20.0,
+  "elapsed_s": 0.26,
+  "status": "ok",
+  "final_max_err": 3.154820866992499e-16,
+  "final_mean_err": 3.1431008918689844e-16,
+  "hit": true,
+  "validation": false,
+  "calibration": false
+ },
+ {
+  "run": "20261209-214621_r2s1",
+  "strategy": "r2s1",
+  "parent": "r1s3",
+  "idea": "Invariant subspaces of monomial (perm x local affine/Pauli/phase twist x character) actions of AGL/PSL/Z_n, phased-orbit basis, L-BFGS on cut-orbit reps + analytic-Jacobian matrix-free LM; plain then random twists.",
+  "agent": "skeptic",
+  "n": 6,
+  "d": 4,
+  "seed": 2901,
+  "budget_s": 20.0,
+  "elapsed_s": 0.51,
+  "status": "ok",
+  "final_max_err": 1.4752444927072309e-15,
+  "final_mean_err": 1.4589595979610494e-15,
+  "hit": true,
+  "validation": false,
+  "calibration": false
+ }
+]

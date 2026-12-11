@@ -1,0 +1,19 @@
+[
+ {
+  "run": "20261209-205332_r1s3",
+  "strategy": "r1s3",
+  "parent": "ap_polar",
+  "idea": "L-BFGS (orbit-basis params for perm groups) inside group-invariant subspaces (Z_n with local twist V and character, AGL(1,q), PSL(2,q)) on cut-orbit reps.",
+  "agent": "r1s3",
+  "n": 8,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 120.0,
+  "elapsed_s": 120.56,
+  "status": "ok",
+  "final_max_err": 0.6526677457153861,
+  "final_mean_err": 0.6261846630403505,
+  "hit": false,
+  "validation": false
+ }
+]

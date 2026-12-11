@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-204341_r1s3",
+  "strategy": "r1s3",
+  "parent": "ap_polar",
+  "idea": "L-BFGS inside group-invariant subspaces (Z_n with local twist V and character, AGL(1,q), PSL(2,q)) on cut-orbit reps.",
+  "agent": "r1s3",
+  "n": 8,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 150.0,
+  "elapsed_s": 150.81,
+  "status": "ok",
+  "final_max_err": 0.7354039563374007,
+  "final_mean_err": 0.7313627595380457,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-204341_r1s3",
+  "strategy": "r1s3",
+  "parent": "ap_polar",
+  "idea": "L-BFGS inside group-invariant subspaces (Z_n with local twist V and character, AGL(1,q), PSL(2,q)) on cut-orbit reps.",
+  "agent": "r1s3",
+  "n": 8,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 150.0,
+  "elapsed_s": 150.65,
+  "status": "ok",
+  "final_max_err": 0.7340767454517939,
+  "final_mean_err": 0.7338474246429322,
+  "hit": false,
+  "validation": false
+ }
+]

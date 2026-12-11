@@ -1,0 +1,1 @@
+{"t": 0.028, "max_err": 5.396153548866529e-13, "mean_err": 5.396153548866529e-13, "min_err": 5.396153548866529e-13, "phase": "lbfgs_end", "restart": 1, "ansatz": "agl(4)|G|=12,orbits=36", "it": 48}

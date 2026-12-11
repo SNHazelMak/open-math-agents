@@ -1,0 +1,3 @@
+{"t": 0.04, "max_err": 1.0, "mean_err": 1.0, "A4_proxy": 20.0, "restart": 0, "phase": "pt_Z5_bord_q8_init", "grad_norm": null}
+{"t": 0.072, "max_err": 6.415258473663099e-17, "mean_err": 6.415258473663099e-17, "A4_proxy": 7.923539425204619e-32, "E_pt": 3.9617697126023095e-33, "steps": 33, "restart": 0, "phase": "pt_Z5_bord_q8", "grad_norm": null}
+{"t": 0.084, "max_err": 1.132354971168819e-16, "mean_err": 1.0858850263984061e-16, "A4_proxy": 2.3635399726293755e-31, "restart": 0, "phase": "hit_Z5_bord_q8", "grad_norm": 0.0}

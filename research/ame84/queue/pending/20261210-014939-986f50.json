@@ -1,0 +1,14 @@
+{
+ "id": "20261210-014939-986f50",
+ "strategy": "queue\\snapshots\\20261210-014939-986f50_r6s1.py",
+ "source": "strategies\\r6s1.py",
+ "n": 8,
+ "d": 4,
+ "seed": 0,
+ "budget_s": 7200,
+ "by": "r6s1",
+ "note": "[requeued after pause] Time-limited new 0.50590 max_err below 0.52117 from r4s2; scaled Schmidt minimum 0.24369, all 35 full rank; continue tight minimax and barrier schedule beyond the short trajectory (validated aff9255b5a). The exploit replicate remains on the known floor and is not separately queued.",
+ "submitted": 1796896179.2987704,
+ "status": "pending",
+ "priority": -1
+}

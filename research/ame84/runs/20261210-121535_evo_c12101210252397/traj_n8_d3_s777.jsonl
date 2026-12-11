@@ -1,0 +1,2 @@
+{"t": 0.838, "max_err": 1.5910260764922226, "mean_err": 0.8841443424447268, "A4_proxy": 57.04970985245581, "oa_E": 4328, "oa_rows": 243, "is_nonlinear": true, "pool_size": 8, "grad_norm": 0.0, "restart": 1, "phase": "oa_pt_end"}
+{"t": 1.033, "max_err": 1.4469827196124652, "A4_proxy": 47.684496184956174, "loss": 116.94153072240591, "grad_norm": 0.26781681302034616, "converged": false, "why": "time_limit", "restart": 1, "phase": "supp_phase_end", "supp_idx": 0, "tau": 4.0}

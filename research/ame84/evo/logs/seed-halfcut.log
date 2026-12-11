@@ -1,0 +1,1 @@
+EVO_RESULT {"gate": [[4, 4, 3.925231146709438e-17, true, "ok"], [6, 4, 6.339430396481405e-17, true, "ok"], [8, 3, 1.4142135623730923, true, "ok"]], "run": "20261210-104339_evo_seed-halfcut", "gate_ok": true, "e84": 0.8828256119800545, "hit": false, "status84": "ok"}

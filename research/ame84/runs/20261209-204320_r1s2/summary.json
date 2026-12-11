@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-204320_r1s2",
+  "strategy": "r1s2",
+  "parent": "ap_polar",
+  "idea": "L-BFGS on sum_cuts ||D MM^+ - I||_F^2 (unnormalized, real params) after a few polar sweeps; matrix-free LM polish to 1e-12.",
+  "agent": "r1s2",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 20.0,
+  "elapsed_s": 20.53,
+  "status": "ok",
+  "final_max_err": 0.5237627165841561,
+  "final_mean_err": 0.518094961696811,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-204320_r1s2",
+  "strategy": "r1s2",
+  "parent": "ap_polar",
+  "idea": "L-BFGS on sum_cuts ||D MM^+ - I||_F^2 (unnormalized, real params) after a few polar sweeps; matrix-free LM polish to 1e-12.",
+  "agent": "r1s2",
+  "n": 6,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 20.0,
+  "elapsed_s": 20.66,
+  "status": "ok",
+  "final_max_err": 0.5257005430659897,
+  "final_mean_err": 0.5157008559659552,
+  "hit": false,
+  "validation": false
+ }
+]

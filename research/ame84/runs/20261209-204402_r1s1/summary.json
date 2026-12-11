@@ -1,0 +1,36 @@
+[
+ {
+  "run": "20261209-204402_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "L-BFGS on sum of squared distances to cut sets (=accelerated averaged projections) with divide-and-concur RRR kicks to escape stalls, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 0,
+  "budget_s": 20.0,
+  "elapsed_s": 20.16,
+  "status": "ok",
+  "final_max_err": 0.5686024238966372,
+  "final_mean_err": 0.5591574688848414,
+  "hit": false,
+  "validation": false
+ },
+ {
+  "run": "20261209-204402_r1s1",
+  "strategy": "r1s1",
+  "parent": "ap_polar",
+  "idea": "L-BFGS on sum of squared distances to cut sets (=accelerated averaged projections) with divide-and-concur RRR kicks to escape stalls, cyclic polish.",
+  "agent": "r1s1",
+  "n": 6,
+  "d": 4,
+  "seed": 1,
+  "budget_s": 20.0,
+  "elapsed_s": 20.03,
+  "status": "ok",
+  "final_max_err": 0.5679465588747623,
+  "final_mean_err": 0.5633246948594086,
+  "hit": false,
+  "validation": false
+ }
+]

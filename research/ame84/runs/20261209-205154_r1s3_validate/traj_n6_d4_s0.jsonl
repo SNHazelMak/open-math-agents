@@ -1,0 +1,6 @@
+{"t": 1.002, "loss": 1.20854688707565e-10, "it": 977, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 2.002, "loss": 8.734888442971318e-12, "it": 1666, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 3.003, "loss": 1.0409586335719447e-12, "it": 2423, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 4.003, "loss": 1.497776681191686e-14, "it": 3269, "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144"}
+{"t": 5.005, "max_err": 1.442246077535691e-09, "mean_err": 1.442246076163263e-09, "min_err": 1.442246074790835e-09, "phase": "lbfgs_end", "restart": 1, "ansatz": "psl(5)|G|=60,orbits=144", "it": 4103}
+{"t": 8.506, "max_err": 5.487683923450139e-16, "phase": "lm_polish", "ansatz": "psl(5)|G|=60,orbits=144"}

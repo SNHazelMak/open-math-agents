@@ -1,0 +1,3 @@
+C:\Users\hazelmak\.copilot\session-state\8abe61f1-3bde-48c6-881d-f8358f80f941\files\ame84\evo\programs\c121013004223c4.py:318: RuntimeWarning: overflow encountered in exp
+  acc = (dE <= 0) | (rng.random(len(pa)) < np.exp(-np.minimum(dE * betas[pa], 50.0)))
+EVO_RESULT {"gate": [[4, 4, 1.284248643499377e-13, true, "ok"], [6, 4, 5.334276519379531e-16, true, "ok"], [8, 3, 0.7416693932640543, true, "ok"]], "run": "20261210-130456_evo_c121013004223c4", "gate_ok": true, "sumsq": 19.001888816156328, "e84": 0.7534910836446876, "hit": false, "status84": "ok"}

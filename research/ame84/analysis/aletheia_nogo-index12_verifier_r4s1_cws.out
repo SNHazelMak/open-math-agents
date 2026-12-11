@@ -1,0 +1,32 @@
+[check2] binary graphs on 7 vertices: 2097152, 3-uniform: 0  (32.8s)
+[check1:f4lin] uniform base #1: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #2: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #3: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #4: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #5: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #6: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #7: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #8: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #9: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #10: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #11: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #12: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #13: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #14: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:f4lin] uniform base #15: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #1: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #2: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #3: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #4: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #5: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #6: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #7: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #8: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #9: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #10: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #11: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #12: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #13: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #14: |Good|=0 triangle(0,a,b,a+b)=False
+[check1:bin14] uniform base #15: |Good|=0 triangle(0,a,b,a+b)=False
+[check1] summary (tried, pair-3-uniform, with triangle): {'f4lin': [157, 15, 0], 'bin14': [4969, 15, 0]}  total 45.6s

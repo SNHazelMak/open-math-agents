@@ -1,0 +1,6 @@
+{"t": 0.004, "phase": "graph", "restart": 1, "graph_edges": [1, 0, 1, 1, 1, 1, 0, 0, 0, 0], "selected_cut": 3, "rank_deficits": [0, 0, 0, 1, 1, 0, 0, 0, 0, 0], "branches": 2, "previous_best_max_err": null, "grad_norm": null}
+{"t": 0.006, "phase": "phase_lbfgs", "restart": 1, "step": 1, "max_err": 1.0, "best_max_err": 1.0, "A4_proxy": 5.5234352481107205, "grad_norm": 2.7243107785050884, "affine": true, "singleton_lower_bound": 0.0}
+{"t": 0.008, "phase": "phase_end", "restart": 1, "step": 1, "max_err": 1.0, "A4_proxy": 5.5234352481107205, "grad_norm": 2.7243107785050884, "phase_start_err": 1.0, "affine": true, "status": "converged", "iterations": 6}
+{"t": 0.037, "phase": "phase_end", "restart": 1, "step": 11, "max_err": 6.123233995736766e-17, "A4_proxy": 1.4997597826618576e-32, "grad_norm": 6.927648449883946e-16, "phase_start_err": 0.9685146610971792, "affine": true, "status": "converged", "iterations": 8}
+{"t": 0.038, "phase": "restart_end", "restart": 1, "trials": 11, "steps": 11, "converged_phase_fits": 11, "max_err": 6.123233995736766e-17, "grad_norm": null, "status": "hit"}
+{"t": 0.042, "phase": "best", "restart": 1, "steps": 11, "converged_phase_fits": 11, "max_err": 0.0, "A4_proxy": 0.0, "selected_cut_err": 0.0, "affine": true, "grad_norm": null, "matching": [1, 0], "representatives": [[4], [2]]}

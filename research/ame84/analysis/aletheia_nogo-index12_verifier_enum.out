@@ -1,0 +1,28 @@
+[enum] n=8, dmin=5 (types: 1 = Z4 site restricted to its 2-torsion, 2 = Z2^2 site)
+   (c) z=2 |B|=2^6    m=6: frame subspaces=1 orbit reps=1 nodes=103 codes=0 (0.8s)
+   (c) z=1 |B|=2^6    m=6: frame subspaces=127 orbit reps=7 nodes=34175 codes=0 (7.5s)
+   (b) z=1 |A|=2^7    m=7: frame subspaces=1 orbit reps=1 nodes=109 codes=0 (1.3s)
+   (b) z=0 |A|=2^7    m=7: frame subspaces=255 orbit reps=4 nodes=38028 codes=0 (46.8s)
+   idx1 z=0 |S|=2^8   m=8: frame subspaces=1 orbit reps=1 nodes=217 codes=0 (26.6s)
+   CONTROL z=0 |B|=2^6 m=6: stopped after 50 codes (exist, as expected); all verified d>=5, |B|=64 by brute force: True (325.3s)
+[lemmaC] additive (7,2^5,5)_4: frame subspaces=63 orbit reps=3 nodes=2167 codes found=80; covering radii in (F_2^2)^7: [3] (5.5s)
+[bf] exact leaf-set comparison, DFS (no reductions) vs brute force over all subspaces
+   n=4 dmin=3 types=[2, 2, 2, 2] m=1: brute-force configs=33 DFS leaves=33 (distinct 33) equal=True; with reductions: 3 leaves
+   n=4 dmin=3 types=[2, 2, 2, 2] m=2: brute-force configs=245 DFS leaves=245 (distinct 245) equal=True; with reductions: 15 leaves
+   n=4 dmin=3 types=[1, 2, 2, 2] m=1: brute-force configs=13 DFS leaves=13 (distinct 13) equal=True; with reductions: 4 leaves
+   n=4 dmin=3 types=[1, 2, 2, 2] m=2: brute-force configs=31 DFS leaves=31 (distinct 31) equal=True; with reductions: 7 leaves
+   n=4 dmin=3 types=[1, 2, 2, 2] m=3: brute-force configs=6 DFS leaves=6 (distinct 6) equal=True; with reductions: 3 leaves
+   n=4 dmin=3 types=[1, 1, 2, 2] m=1: brute-force configs=5 DFS leaves=5 (distinct 5) equal=True; with reductions: 3 leaves
+   n=4 dmin=3 types=[1, 1, 2, 2] m=2: brute-force configs=3 DFS leaves=3 (distinct 3) equal=True; with reductions: 2 leaves
+   n=4 dmin=3 types=[1, 1, 1, 2] m=1: brute-force configs=5 DFS leaves=5 (distinct 5) equal=True; with reductions: 4 leaves
+   n=4 dmin=3 types=[1, 1, 1, 2] m=2: brute-force configs=1 DFS leaves=1 (distinct 1) equal=True; with reductions: 1 leaves
+   n=4 dmin=3 types=[1, 1, 1, 1] m=1: brute-force configs=5 DFS leaves=5 (distinct 5) equal=True; with reductions: 3 leaves
+   n=4 dmin=3 types=[1, 1, 1, 1] m=2: brute-force configs=0 DFS leaves=0 (distinct 0) equal=True; with reductions: 0 leaves
+   n=5 dmin=4 types=[1, 1, 2, 2, 2] m=1: brute-force configs=6 DFS leaves=6 (distinct 6) equal=True; with reductions: 3 leaves
+   n=5 dmin=4 types=[1, 1, 2, 2, 2] m=2: brute-force configs=4 DFS leaves=4 (distinct 4) equal=True; with reductions: 2 leaves
+   n=5 dmin=4 types=[1, 2, 2, 2, 2] m=1: brute-force configs=16 DFS leaves=16 (distinct 16) equal=True; with reductions: 4 leaves
+   n=5 dmin=4 types=[1, 2, 2, 2, 2] m=2: brute-force configs=52 DFS leaves=52 (distinct 52) equal=True; with reductions: 7 leaves
+   n=5 dmin=3 types=[1, 1, 1, 2, 2] m=1: brute-force configs=16 DFS leaves=16 (distinct 16) equal=True; with reductions: 6 leaves
+   n=5 dmin=3 types=[1, 1, 1, 2, 2] m=2: brute-force configs=48 DFS leaves=48 (distinct 48) equal=True; with reductions: 15 leaves
+   n=5 dmin=3 types=[1, 1, 1, 2, 2] m=3: brute-force configs=15 DFS leaves=15 (distinct 15) equal=True; with reductions: 8 leaves
+ALL CHECKS PASSED (420.4s)

@@ -1,0 +1,4 @@
+{"t": 3.067, "max_err": 0.9185586535436918, "mean_err": 0.8062493995643691, "A4_proxy": 13.3125, "oa_E": 426, "oa_sweeps": 1920, "grad_norm": 0.0, "restart": 1, "phase": "oa_pt"}
+{"t": 5.247, "max_err": 0.8660254037844386, "mean_err": 0.774597231467429, "A4_proxy": 12.125, "oa_E": 388, "oa_elites": 12, "oa_sweeps": 3520, "grad_norm": 0.0, "restart": 1, "phase": "oa_pt_end"}
+{"t": 6.0, "max_err": 5.697919179350579e-16, "mean_err": 5.463288162407299e-16, "min_err": 5.157095456144463e-16, "phase": "lm", "it": 0, "lam": 1e-07, "f": 4.7485441385008774e-29}
+{"t": 6.002, "max_err": 1.0024742800096242e-15, "best_err": 1.0024742800096242e-15, "A4_proxy": 1.5421933251781713e-19, "loss": 4.935162552489661e-18, "grad_norm": 8.276314336823157e-08, "converged": true, "why": "grad_tol", "restart": 1, "gen": 0, "idx": 0, "phase": "init_lbfgs"}

@@ -1,0 +1,64 @@
+(A) spectral lemma check, k = 4 tensor factors, d = 4
+    24 x 24 pairs checked; violations of [spec P(p) = c spec P(q) <=> c=1 and same cycle type]: 0
+    cycle type (1, 1, 1, 1): spectrum {angle: mult} = {'0': 256}
+    cycle type (1, 1, 2): spectrum {angle: mult} = {'0': 160, '1/2': 96}
+    cycle type (1, 3): spectrum {angle: mult} = {'0': 96, '1/3': 80, '2/3': 80}
+    cycle type (2, 2): spectrum {angle: mult} = {'0': 136, '1/2': 120}
+    cycle type (4,): spectrum {angle: mult} = {'0': 70, '1/4': 60, '1/2': 66, '3/4': 60}
+
+(B) cycle types of S_8: cut test (m = 4) and power closure
+                 8  ADMISSIBLE
+               1.7  ADMISSIBLE
+               2.6  ADMISSIBLE
+             1.1.6  fails via power pi^3
+               3.5  fails via power pi^5
+             1.2.5  fails via power pi^5
+           1.1.1.5  ADMISSIBLE
+               4.4  ADMISSIBLE  (chi(pi)=1 forced)
+             1.3.4  fails cut test witness S=(0, 1, 2, 3)
+             2.2.4  fails cut test witness S=(0, 1, 2, 3)
+           1.1.2.4  fails cut test witness S=(0, 1, 2, 3)
+         1.1.1.1.4  fails cut test witness S=(0, 1, 2, 3)
+             2.3.3  fails via power pi^3
+           1.1.3.3  ADMISSIBLE  (chi(pi)=1 forced)
+           1.2.2.3  fails cut test witness S=(0, 1, 2, 7)
+         1.1.1.2.3  fails cut test witness S=(0, 1, 2, 5)
+       1.1.1.1.1.3  fails cut test witness S=(0, 1, 2, 3)
+           2.2.2.2  ADMISSIBLE  (chi(pi)=1 forced)
+         1.1.2.2.2  fails cut test witness S=(0, 1, 2, 3)
+       1.1.1.1.2.2  fails cut test witness S=(0, 1, 2, 3)
+     1.1.1.1.1.1.2  fails cut test witness S=(0, 1, 2, 3)
+    1.1.1.1.1.1.1.1  ADMISSIBLE  (chi(pi)=1 forced)
+    admissible cycle types: [(8,), (1, 7), (2, 6), (1, 1, 1, 5), (4, 4), (1, 1, 3, 3), (2, 2, 2, 2), (1, 1, 1, 1, 1, 1, 1, 1)]
+
+(C) named groups on 8 points (plain party action, trivial local action)
+    Z8 (regular)                               |G|=     8  not excluded by Thm 1; element types {(8,): 4, (4, 4): 2, (2, 2, 2, 2): 1, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 8230
+    Z4xZ2 (regular)                            |G|=     8  not excluded by Thm 1; element types {(4, 4): 4, (2, 2, 2, 2): 3, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 8296
+    Z2^3 (regular, translations of F_2^3)      |G|=     8  not excluded by Thm 1; element types {(2, 2, 2, 2): 7, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 8416
+    Q8 (regular)                               |G|=     8  not excluded by Thm 1; element types {(4, 4): 6, (2, 2, 2, 2): 1, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 8236
+    D4 (regular, order 8)                      |G|=     8  not excluded by Thm 1; element types {(2, 2, 2, 2): 5, (4, 4): 2, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 8356
+    D8 (octagon, order 16)                     |G|=    16  EXCLUDED  witness pi=[(1, 7), (2, 6), (3, 5)] (type (1, 1, 2, 2, 2)), S=(0, 1, 4, 7)
+    AGL(1,8) (order 56)                        |G|=    56  not excluded by Thm 1; element types {(1, 7): 48, (2, 2, 2, 2): 7, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 1216
+    AGammaL(1,8) (order 168)                   |G|=   168  not excluded by Thm 1; element types {(1, 1, 3, 3): 56, (2, 6): 56, (1, 7): 48, (1, 1, 1, 1, 1, 1, 1, 1): 1, (2, 2, 2, 2): 7}; dim of plain-invariant subspace (d=4) = 496
+    AGL(3,2) (order 1344)                      |G|=  1344  EXCLUDED  witness pi=[(4, 5), (6, 7)] (type (1, 1, 1, 1, 2, 2)), S=(0, 1, 2, 3)
+    PSL(2,7) (order 168)                       |G|=   168  not excluded by Thm 1; element types {(4, 4): 42, (1, 7): 48, (1, 1, 3, 3): 56, (2, 2, 2, 2): 21, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 516
+    PGL(2,7) (order 336)                       |G|=   336  EXCLUDED  witness pi=[(0,), (1,), (2, 4, 6, 3, 7, 5)] (type (1, 1, 6)), pi^3 violates S=(0, 1, 2, 3)
+    <(01)(23)(45)(67)> (order 2)               |G|=     2  not excluded by Thm 1; element types {(2, 2, 2, 2): 1, (1, 1, 1, 1, 1, 1, 1, 1): 1}; dim of plain-invariant subspace (d=4) = 32896
+    Z2 wr Z4 pairs-block (order 64)            |G|=    64  EXCLUDED  witness pi=[(6, 7)] (type (1, 1, 1, 1, 1, 1, 2)), S=(0, 1, 2, 3)
+    S8                                         |G|= 40320  EXCLUDED  witness pi=[(0, 1)] (type (1, 1, 1, 1, 1, 1, 2)), S=(0, 1, 2, 3)
+    A8                                         |G|= 20160  EXCLUDED  witness pi=[(0, 1, 2)] (type (1, 1, 1, 1, 1, 3)), S=(0, 1, 2, 3)
+
+(D) NUMERICAL sanity check (floating point, tolerance 1e-9; not used in any proof): permutation symmetries (|<psi|P_pi|psi>| = 1) of explicit AME states
+    AME(4,3) OA state: max_err 0.0e+00; 3 symmetries, types {(1, 1, 1, 1): 1, (1, 3): 2}; admissible types for n=4: [(1, 1, 1, 1), (1, 3), (2, 2), (4,)]; violations: []
+        characters chi(pi) by type (one representative each): {(1, 1, 1, 1): np.complex128(1+0j), (1, 3): np.complex128(1+0j)}
+    AME(4,4) OA state: max_err 0.0e+00; 1 symmetries, types {(1, 1, 1, 1): 1}; admissible types for n=4: [(1, 1, 1, 1), (1, 3), (2, 2), (4,)]; violations: []
+        characters chi(pi) by type (one representative each): {(1, 1, 1, 1): np.complex128(1+0j)}
+    AME(6,2) graph state [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 4), (1, 5), (2, 3), (2, 5), (3, 4)]: max_err 0.0e+00; 10 symmetries, types {(1, 1, 1, 1, 1, 1): 1, (1, 1, 2, 2): 5, (1, 5): 4}; admissible types for n=6: [(1, 1, 1, 1, 1, 1), (1, 1, 2, 2), (1, 1, 4), (1, 5), (2, 2, 2), (2, 4), (3, 3), (6,)]; violations: []
+        characters chi(pi) by type (one representative each): {(1, 1, 1, 1, 1, 1): np.complex128(1+0j), (1, 1, 2, 2): np.complex128(1+0j), (1, 5): np.complex128(1+0j)}
+    all symmetries of the test states are admissible and chi = 1 where a cut is fixed: OK
+
+(E) global twist V^{(x)n} P_pi: closed-form spectrum of V^{(x)k}P(sigma) vs brute force
+    12/12 random (d, sigma) cases agree
+    V=diag(1,1,-1,-1), pi=(01): tr on S=0.0+0.0j, on S^c=0.0+0.0j; spectra equal up to a phase c in {+-1,+-i}? True
+
+ALL CHECKS PASSED

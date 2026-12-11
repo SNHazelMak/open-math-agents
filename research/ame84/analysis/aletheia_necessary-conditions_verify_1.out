@@ -1,0 +1,7 @@
+aletheia_necessary-conditions_perm: saved output matched exactly
+aletheia_necessary-conditions_overlap: saved output matched exactly
+r5s2_nogo_abc: saved output matched apart from timing
+r5s4 cubic SDP (numerical): {"n": 8, "m": 2, "k": 4, "mode": "lam", "solver": "CLARABEL", "status": "optimal", "obj": -1.461989268391709e-08, "lam": -1.461989268391709e-08, "nblocks": 190, "ny": 92, "c3_rank": 97, "build_s": 0.64, "solve_s": 1.62, "A": [1.0, 0.0, 0.0, 0.0, 0.0, 840.0, 4620.0, 21000.0, 39075.0]}
+r6s3 full three-copy level (numerical, targeted ablate calculation):
+CLARABEL optimal 0.0015634494798675294 0.7
+SCS optimal -1.6646928813202067e-07 1.32

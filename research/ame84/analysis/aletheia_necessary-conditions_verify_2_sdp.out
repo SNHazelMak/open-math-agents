@@ -1,0 +1,25 @@
+=== Step 1: Exact Fraction consistency check of AME(7,2) and positives ===
+  AME(7,2): nc=23 rank=23 nw=0 inconsistent=True
+  AME(5,2): nc=10 rank=10 nw=0 inconsistent=False
+  AME(6,2): nc=13 rank=13 nw=0 inconsistent=False
+  AME(4,4): nc=13 rank=13 nw=0 inconsistent=False
+  AME(5,4): nc=31 rank=29 nw=2 inconsistent=False
+  AME(6,4): nc=40 rank=38 nw=2 inconsistent=False
+
+=== Step 2: Exact Fraction 3D affine hull for AME(8,4) ===
+  AME(8,4) exact hull: nc=97, rank=94, nw=3, 2174 exact equations verified!
+  Free triangle variables: [(2, 0, 1, 1, 4, 0), (2, 1, 1, 1, 3, 0), (3, 0, 0, 0, 5, 0)]
+
+=== Step 3: 3D feasible spectrahedron geometry (r5s4 vs +K30 vs +K30+K21) ===
+  r5s4          : lam_CLARABEL=+1.88167642e-02, lam_SCS=+1.88167642e-02, vol=1.5887e-27 (hits=547/20000), bbox=[[0.30483, 1.04998], [0.64918, 3.55637], [-11.00781, 15.80608]]
+  r5s4+K30      : lam_CLARABEL=+5.08052634e-03, lam_SCS=+5.08052634e-03, vol=0.3108e-27 (hits=107/20000), bbox=[[0.32472, 1.04514], [0.65321, 3.53648], [-10.92495, 15.78592]]
+  r5s4+K30+K21  : lam_CLARABEL=+5.08052634e-03, lam_SCS=+5.08052635e-03, vol=0.3108e-27 (hits=107/20000), bbox=[[0.32472, 1.04514], [0.65321, 3.53648], [-10.92495, 15.78592]]
+
+=== Step 4: 50-digit mpmath exact PSD verification at rational interior point ===
+  Rational free coords t_q = ['701/1000000000000', '267/200000000000', '919/500000000000'] (ALL 2174 exact equations = 0 in Q)
+  mpmath(50dps) T   (95 blks, 6.8s): worst_rel_eig=-1.47e-48, min_active_pos_rel_eig=1.812e-01
+  mpmath(50dps) W   (95 blks, 7.7s): worst_rel_eig=-4.17e-48, min_active_pos_rel_eig=1.915e-01
+  mpmath(50dps) K30 (95 blks, 56.0s): worst_rel_eig=-3.09e-49, min_active_pos_rel_eig=1.640e-01
+  mpmath(50dps) K21 (95 blks, 57.7s): worst_rel_eig=-1.81e-48, min_active_pos_rel_eig=8.086e-02
+
+Exact affine-hull data match the archive; PSD checks are numerical.

@@ -1,0 +1,12 @@
+{"t": 0.0, "max_err": null, "restart": 0, "grad_norm": null, "n_cand": 0, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 2.0, "max_err": null, "restart": 10859, "grad_norm": null, "n_cand": 10859, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 4.002, "max_err": null, "restart": 19879, "grad_norm": null, "n_cand": 19879, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 6.002, "max_err": null, "restart": 28955, "grad_norm": null, "n_cand": 28955, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 8.002, "max_err": null, "restart": 38677, "grad_norm": null, "n_cand": 38677, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 10.002, "max_err": null, "restart": 46323, "grad_norm": null, "n_cand": 46323, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 12.003, "max_err": null, "restart": 57189, "grad_norm": null, "n_cand": 57189, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 14.004, "max_err": null, "restart": 67085, "grad_norm": null, "n_cand": 67085, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 16.004, "max_err": null, "restart": 74308, "grad_norm": null, "n_cand": 74308, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 18.004, "max_err": null, "restart": 84006, "grad_norm": null, "n_cand": 84006, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 20.0, "max_err": null, "restart": 92041, "grad_norm": null, "n_cand": 92041, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}
+{"t": 20.0, "event": "done", "max_err": null, "restart": 92041, "grad_norm": null, "best_info": null, "n_cand": 92041, "n_dual_ok": 0, "n_strength": 0, "n_k22": 0, "n_solved": 0, "n_phase_fail": 0, "n_lam1": 0}

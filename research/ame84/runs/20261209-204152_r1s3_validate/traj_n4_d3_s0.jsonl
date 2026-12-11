@@ -1,0 +1,7 @@
+{"t": 0.017, "max_err": 0.7071067811865478, "mean_err": 0.7071067811865478, "min_err": 0.7071067811865478, "phase": "lbfgs_end", "restart": 1, "ansatz": "agl(4)|G|=12", "it": 28}
+{"t": 0.037, "max_err": 0.7071067811865478, "mean_err": 0.7071067811865476, "min_err": 0.7071067811865476, "phase": "lbfgs_end", "restart": 2, "ansatz": "psl(3)|G|=12", "it": 23}
+{"t": 0.086, "max_err": 0.7071067811865476, "mean_err": 0.5338446573954879, "min_err": 0.4472135954999581, "phase": "lbfgs_end", "restart": 3, "ansatz": "Z4[V=I,m=4,j=1]", "it": 34}
+{"t": 0.197, "max_err": 0.3535533907199571, "mean_err": 0.35355339059327373, "min_err": 0.3535533905299319, "phase": "lbfgs_end", "restart": 4, "ansatz": "Z4[V=Z,m=12,j=2]", "it": 30}
+{"t": 0.338, "max_err": 0.7071067642965386, "mean_err": 0.23577511090916448, "min_err": 0.00010928421547742524, "phase": "lbfgs_end", "restart": 5, "ansatz": "Z4[V=X,m=12,j=0]", "it": 53}
+{"t": 0.403, "max_err": 0.3535533905932742, "mean_err": 0.353553390593274, "min_err": 0.353553390593274, "phase": "lbfgs_end", "restart": 6, "ansatz": "Z4[V=F,m=4,j=0]", "it": 58}
+{"t": 0.42, "max_err": 1.8103905461221408e-13, "mean_err": 1.773437161028276e-13, "min_err": 1.7479151613186628e-13, "phase": "lbfgs_end", "restart": 7, "ansatz": "none", "it": 34}

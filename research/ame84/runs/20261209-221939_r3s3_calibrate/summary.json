@@ -1,0 +1,42 @@
+[
+ {
+  "run": "20261209-221939_r3s3_calibrate",
+  "strategy": "r3s3",
+  "parent": "r1s2",
+  "idea": "Two-stage population global search: vectorized parallel tempering (conflict Heat-Bath + Hamming-1 prefix swaps + column crossover) on compact D x (n-k) near-OA supports, followed by memetic evolutionary state population with fast eigh Sinkhorn/polar waves, LU-aligned crossover/DE, entangling mutations, and L-BFGS+LM refinement.",
+  "agent": "r3s3",
+  "n": 4,
+  "d": 6,
+  "seed": 0,
+  "budget_s": 30.0,
+  "elapsed_s": 30.16,
+  "status": "ok",
+  "final_max_err": 0.08715574274765835,
+  "final_mean_err": 0.05810382861615857,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ },
+ {
+  "run": "20261209-221939_r3s3_calibrate",
+  "strategy": "r3s3",
+  "parent": "r1s2",
+  "idea": "Two-stage population global search: vectorized parallel tempering (conflict Heat-Bath + Hamming-1 prefix swaps + column crossover) on compact D x (n-k) near-OA supports, followed by memetic evolutionary state population with fast eigh Sinkhorn/polar waves, LU-aligned crossover/DE, entangling mutations, and L-BFGS+LM refinement.",
+  "agent": "r3s3",
+  "n": 4,
+  "d": 6,
+  "seed": 1,
+  "budget_s": 30.0,
+  "elapsed_s": 30.03,
+  "status": "ok",
+  "final_max_err": 0.08715574274765824,
+  "final_mean_err": 0.05810382852604032,
+  "hit": false,
+  "validation": false,
+  "calibration": true,
+  "expected_exists": true,
+  "validation_ok": false
+ }
+]
