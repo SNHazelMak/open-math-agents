@@ -46,6 +46,7 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 ## 4. Architecture log
 | # | Architecture (Tier S) | Rounds | Credits | Metric trajectory | Outcome |
 |---|---|---|---|---|---|
+| A | AlphaEvolve/FunSearch program evolution (`sre-evolve`; 4 islands, cheap low-effort mutators, 12 CPU eval workers) | 1–5 | 135.8 | min P − 49/625 was −1e-16 in every round (float noise); 51 programs, 0 hits | 5 flat rounds, so pivot to B. Cheap (about 2.6 credits per mutation), but every mechanism (deflation, tunnelling, Clifford-orbit moves, DE, saddle escape) reconverges to 49/625. This is evidence for the conjecture, not a route to a disproof. |
 
 ## 5. Round log
 | Round | Arch | What | Credits | Metric | Flat (arch/overall) |
@@ -56,6 +57,7 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | 3 | A | sre-evolve, 1 gen × 8 mutations, distinct foci, top-2 parents | 20.5 | 34 programs, 0 hits; min fitness −1.4e-16 (noise); new: DE over flat-magnitude phases (nd=42) | 3/3 |
 | 4 | A | sre-evolve, 1 gen × 8 mutations | 21.1 | 42 programs (2 crashes), 0 hits; new: Clifford-orbit moves, geodesic probes from archived minima (nd=77) | 4/4 |
 | 5 | A | sre-evolve, 1 gen × 8 mutations | 20.8 | 51 programs, 0 hits; new: DE over real amplitudes on ansatz island | 5/5 → pivot |
+| 6 | B | sre-teams r6: sdp (gpt-6.2-sol), analytic (opus), literature (sonnet) + gpt-6.2-sol-high conference. First attempt halted (extension disconnect); resumed from journal. | 461 | verified L = 1/13 (unchanged). Accepted: exact certificate that the degree-4 characteristic SDP (with rank-one minors) = 1/13 exactly; rigorous reduction P ≥ 1/13 + (156/775)·V*, V* = min of a 44-parameter cq-state local variance (numerical V* ≈ 5.9e-4 → 0.077042, rejected as unproven). | 1/6 |
 
 ## 6. Credit ledger (cap 11,000, workflow runs only)
 | Item | Credits | Running total |
@@ -65,3 +67,4 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | r3 sre-evolve (run 79c461d2) | 20.5 | 93.9 |
 | r4 sre-evolve (run 93142a49) | 21.1 | 115.0 |
 | r5 sre-evolve (run d12518cd) | 20.8 | 135.8 |
+| r6 sre-teams (run 6348ea77) | 461 | 596.8 |

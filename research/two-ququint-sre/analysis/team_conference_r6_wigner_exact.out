@@ -1,0 +1,3 @@
+2*S_b=(a,b) means a+b*sqrt(5); histogram: [((-10, 0), 6), ((0, 0), 6), ((5, -5), 3), ((5, 5), 3), ((10, 0), 6), ((20, 0), 1)]
+sum f^3 = 4; twice sum |f| = (140, 30) in the basis (1, sqrt(5))
+Hankel bound at Alltop: 11/200; Holder bound at Alltop: strictly below 1/13

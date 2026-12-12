@@ -1,0 +1,9 @@
+orbit variables=29; raw PSD orders=313,313
+affine dimension=4
+orders for [0 0 0 0]: {1: 311, 2: 1}
+orders for [1 0 0 0]: {1: 11, 4: 74, 6: 1}
+active cones=242, preparation=19.267s
+C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\site-packages\cvxpy\problems\problem.py:1504: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+optimal_inaccurate: 0.076924954390029; gap from 1/13=1.877467e-06; solve wall=1.608s solver=0.028s
+affine residual=2.99e-13, full-block eigenvalue minima=-7.59e-15,-2.25e-15
