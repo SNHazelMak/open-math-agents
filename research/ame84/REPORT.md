@@ -27,6 +27,11 @@ index-4 binary-additive supports (z = 0), with any phases ([theorem and audit](n
 [referee report](notes/aletheia/fde80ef3-27c7-4640-bbe5-bfc9c2ade798/review_1.md)). Computer-assisted; does not cover cyclic or mixed
 site groups, nonlinear arrays, or AME(8,4) in general.
 
+**The 2√3 − 3 state (2026-12-12, refereed, verdict gap):** an exact algebraic state with every cut error equal to 2√3 − 3,
+encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, and a **strict local minimum modulo local unitaries**
+(computer-assisted). Whether 2√3 − 3 bounds the whole twisted eigenspace is open ([draft](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/draft_1.md),
+[review](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/review_1.md)).
+
 **Extended (2026-12-12, refereed):** cyclic or mixed index-4 additive supports do not exist ([audit](notes/aletheia/ed2a015d-fec5-448b-83c5-8207eeb2955e/review_1.md)),
 so no AME(8,4) state is supported inside any coset of an order-1,024 subgroup for any abelian order-4 site groups.
 With the earlier index-1 and index-2 results, all subgroup-coset supports of size 256, 512 or 1,024 are excluded.

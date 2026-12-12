@@ -587,3 +587,20 @@ moves that split the equal triple excess. If that session is flat, the approach 
 Candidate for the switch: a GL(2,3)-equivariant moment/SDP or representation-theory bound (a proof-side
 attack on the fingerprint class), or an AlphaProof Nexus-style proof population, decided from the outcome of proof
 run `36426e0b`. Spend about 11,269 of 16,000, plus reservations of 1,500 (proof) and 700 (team).
+
+**2026-12-12 ~16:00 Pacific: proof run `36426e0b` (Astra) verdict gap, 631.36 credits. Exact results about the 2√3 − 3 state:**
+- **Exact algebraic state ψ\***, encoded as three logical qubits in a stabilizer *code* (not a stabilizer state), inside
+  V = ker(T + iI) with T = D_0 D_1 P_π, π = (0 4 2 6)(1 3 7 5), D = diag(1,1,−1,−1); dim V = 8,192, support 32,640 =
+  2·64 + 4·8,128 (word orbits). All 35 cut errors are **exactly 2√3 − 3**. The value is the exact minimax on a complex
+  projective line in V: two cut classes, of 19 and 16 cuts, cross at h = √3/2. The team's numerical state matches ψ\* to
+  3.3e-8 after local gates. (Proved, by exact finite identities.)
+- **Strict local minimum modulo local unitaries in the full pure-state space** (computer-assisted exact: positive KKT weights
+  with all cuts active, plus an exact positive-curvature certificate checked with Arb and integer congruences). This
+  explains why every local move returned to it: **local search from this basin cannot improve the record.**
+- Of the 48 fingerprint-preserving permutations (GL(2,3)), only a **dihedral group of order 8** lifts to LU-compensated
+  symmetries of ψ\*.
+- **Open:** a lower bound of 2√3 − 3 on all of V (which would give a symmetry no-go). Proved only on a 4-dimensional
+  encoded subsector (F ≥ 1/5). A three-vector ensemble shows that **no fixed weighted average of squared cut errors** can prove
+  the sharp bound; a nonlinear or state-dependent argument would be needed.
+Implication for search: the next approach must target other basins or fingerprints, not local refinement. The proof lane
+is idle pending team run `9c278e63`. Spend about 11,900 of 16,000 (team run reserved ≤ 700).
