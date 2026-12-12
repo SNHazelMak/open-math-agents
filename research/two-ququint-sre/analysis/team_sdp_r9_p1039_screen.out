@@ -1,0 +1,56 @@
+p=1039 rows=10000 rank=4199 fill=950791 width=1255 updates=198227413 wall=5.16s
+p=1039 rank=4975 trial violations=161985 wall=7.99s
+p=1039 rank=5071 trial violations=161630 wall=8.63s
+p=1039 rank=5167 trial violations=161238 wall=9.24s
+p=1039 rank=5263 trial violations=160657 wall=9.74s
+p=1039 rank=5359 trial violations=160200 wall=10.36s
+p=1039 rank=5455 trial violations=159905 wall=10.94s
+p=1039 rank=5551 trial violations=159551 wall=11.69s
+p=1039 rank=5647 trial violations=159168 wall=12.76s
+p=1039 rank=5743 trial violations=158566 wall=13.60s
+p=1039 rank=5839 trial violations=151401 wall=15.25s
+p=1039 rank=5935 trial violations=151212 wall=15.73s
+p=1039 rank=6031 trial violations=150451 wall=16.28s
+p=1039 rank=6127 trial violations=150330 wall=16.62s
+p=1039 rank=6223 trial violations=150234 wall=16.97s
+p=1039 rank=6319 trial violations=150098 wall=17.49s
+p=1039 rank=6415 trial violations=149991 wall=17.94s
+p=1039 rank=6511 trial violations=149877 wall=18.42s
+p=1039 rank=6607 trial violations=148938 wall=18.81s
+p=1039 rank=6703 trial violations=148832 wall=19.24s
+p=1039 rank=6799 trial violations=148748 wall=19.75s
+p=1039 rank=6895 trial violations=146913 wall=20.28s
+p=1039 rank=6991 trial violations=145918 wall=21.07s
+p=1039 rank=7087 trial violations=145772 wall=21.60s
+p=1039 rank=7183 trial violations=145588 wall=22.01s
+p=1039 rank=7279 trial violations=145470 wall=22.40s
+p=1039 rank=7375 trial violations=145353 wall=22.75s
+p=1039 rank=7471 trial violations=140773 wall=24.00s
+p=1039 rank=7567 trial violations=138902 wall=24.40s
+p=1039 rank=7663 trial violations=137601 wall=25.12s
+p=1039 rank=7759 trial violations=136948 wall=25.55s
+p=1039 rank=7855 trial violations=134466 wall=26.16s
+p=1039 rank=7951 trial violations=134361 wall=26.65s
+p=1039 rank=8047 trial violations=134241 wall=27.16s
+p=1039 rank=8143 trial violations=134006 wall=27.54s
+p=1039 rank=8239 trial violations=133910 wall=28.44s
+p=1039 rank=8335 trial violations=132603 wall=28.86s
+p=1039 rank=8431 trial violations=131602 wall=29.28s
+p=1039 rank=8527 trial violations=131384 wall=29.66s
+p=1039 rank=8623 trial violations=131204 wall=29.98s
+p=1039 rank=8719 trial violations=131007 wall=30.33s
+p=1039 rank=8815 trial violations=130808 wall=31.08s
+p=1039 rank=8911 trial violations=130630 wall=31.46s
+p=1039 rank=9007 trial violations=123757 wall=32.64s
+p=1039 rank=9103 trial violations=123546 wall=33.11s
+p=1039 rank=9199 trial violations=114875 wall=34.11s
+p=1039 rank=9295 trial violations=113882 wall=34.77s
+p=1039 rank=9391 trial violations=111981 wall=35.37s
+p=1039 rank=9487 trial violations=98135 wall=36.23s
+p=1039 rank=9583 trial violations=10936 wall=38.63s
+p=1039 rows=20000 rank=9586 fill=2078846 width=1255 updates=3571430332 wall=41.26s
+p=1039 rows=30000 rank=9586 fill=2078846 width=1255 updates=9548559274 wall=97.29s
+p=1039 rank=9586 trial violations=0 wall=99.99s
+p=1039 rank=9586 trial violations=0 wall=100.05s
+p=1039 rank=9586 trial violations=0 wall=100.13s
+p=1039 processed=30443/177549 modular_independent=9586 zero_pivot=-1 fill=2078846 width=1255 updates=9831237832 wall=100.14s

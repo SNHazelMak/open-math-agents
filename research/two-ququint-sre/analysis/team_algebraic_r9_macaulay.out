@@ -1,0 +1,5 @@
+unrestricted: exact integer dual annihilates all 105625 rows; target numerator = 17550
+slice trivial: 118 projected distinct rows, 641 occurring QQ columns, modular (prime, rank, augmented rank) = [(1009, 115, 116), (1013, 115, 116)]
+  exact rank 115; rational dual verified on all rows (78 nonzero entries)
+slice nontrivial: 276 projected distinct rows, 710 occurring QQ columns, modular (prime, rank, augmented rank) = [(1009, 180, 181), (1013, 180, 181)]
+  exact rank 180; rational dual verified on all rows (164 nonzero entries)

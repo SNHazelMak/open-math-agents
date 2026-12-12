@@ -1,0 +1,3 @@
+real optimum, complex residual^2 = 0.00012318114788516498
+from real optimum (+noise), after LM with row-gauge rebalancing: min 1.2312e-04, sorted: [0.00012312 0.00012312 0.00012312 0.00012312 0.00012312 0.00012312
+ 0.00012312 0.00012312 0.00012312 0.00012312]

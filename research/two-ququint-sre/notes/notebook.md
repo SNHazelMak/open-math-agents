@@ -331,3 +331,74 @@ coupled lines.
 
 See [the algebraic proofs](teams/algebraic/round8.md)
 and the [scope audit](teams/conference_8.md#algebraic--scoped-exclusions-and-a-negative-linear-screen).
+
+## Round 9 — exact cutoffs and certificate reductions
+
+### Pinned degree-six characteristic Gram SDP is feasible
+
+The repaired $\mathbb Q(\sqrt5)$ pseudomoment passes all
+1,953,433 indexed original affine rows exactly and all 15
+quotient PSD blocks have certified strictly positive margins.
+Its pins give purity $1/13$. This cutoff applies to the same
+constraints with the pins removed, not to stronger positivity
+tests or physical existence. The 177,549-row Galois-split
+rational system has homogeneous rank 9,586: a modular minor
+gives the lower bound and 52 exactly checked independent kernel
+vectors give the upper bound. Normalization leaves 51 affine
+parameters in this system. See the
+[certificate audit and replays](teams/conference_9.md#sdp--accept-the-exact-feasibility-cutoff).
+
+The exact affine witness also gives an obstruction to pure ideal
+certificates. The lifted pair-swap equations annihilate each
+rank-one minor times any degree-four product of matrix entries.
+These generate the degree-six kernel of substituting $\rho_{ij}=\psi_i\phi_j$
+in that degree, by transposing column labels in any two monomials
+with the same row and column multisets. Thus the witness defines a
+functional on all $(6,6)$ amplitude forms. The pins make it zero
+on the full Gram-residual ideal in that bidegree (and hence the
+local ideal), but $N^6$ evaluates to 1. Multiplication by powers
+of $N$ shows that neither ideal contains $N^j$ for $j\le 6$.
+See the [proof](teams/conference_9.md#the-sdp-witness-also-excludes-macaulay-identities-through-total-degree-twelve).
+
+### Local six-copy small-block reduction
+
+For the rational local Gram-residual ideal $I$, full $3|3$ moment
+positivity at local variance zero implies $L_6\perp I_{6,6}$:
+the squared norms of $R_i\psi_a\bar\psi_b$ sum to $N^2R_i^2$
+for each $i$, so their positive Gram rows vanish. With this linear
+annihilation imposed, the small block using these rows and
+$N$ times $(2,2)$ monomials is $\operatorname{diag}(0,M_{22})$.
+The remaining linear compatibility with the four-copy contraction
+is exactly $L_4\perp(I_{6,6}:N^2)_{4,4}$ by consistency on
+$I_{6,6}\cap N^2 R_{4,4}$, where $R_{4,4}$ denotes the full
+polynomial space of bidegree $(4,4)$. This does not test full
+$3|3$ positivity or resolve the double colon. See the
+[proof and scope](teams/conference_9.md#analytic--accept-the-linear-reduction-not-infeasibility).
+
+For the invariant projection $\pi$ of the same local model, an
+independent rational calculation gives
+$\pi((I_{5,5}:N)_{4,4})=\pi(I_{4,4})$: the rank of the projected
+ideal columns in bidegree $(5,5)$ is 115, adjoining $N$ times
+the 67 invariant $(4,4)$ coordinates gives rank 167, and the
+projected $(4,4)$ ideal already has rank 15. All sub-colon products with
+$N(\nu m)\in I_{5,5}$ are therefore redundant on the invariant
+four-copy zero face. In particular $N^5\notin I_{5,5}$ in this
+**local** ideal, since $N$ and $N^4$ are invariant and the
+four-copy witness annihilates $I_{4,4}$ but has $L_4(N^4)=1$.
+See `analysis/team_conference_r9_colon_exact.py` and
+`analysis/team_conference_r9_replay_colon-exact.out`. This does
+not by itself decide the unrestricted degree-ten test.
+
+### Full product-column Macaulay spans
+
+For the full rational Gram residuals, exact coefficient duals
+exclude $N^3$ and $N^4$ from the unrestricted total-degree-six
+and total-degree-eight Macaulay spans. The sextic identity is
+also excluded on both tested order-three eigenmodes (the second
+nontrivial eigenvalue is conjugate). Weyl and
+$\mathrm{GL}(2,5)$ averaging reduce the unrestricted degree-ten
+$N^5$ membership test to 5,426 orbit sums, possibly dependent.
+That particular matrix was not tested; nonmembership follows
+instead from the SDP witness above. See the
+[proof and exact replay](teams/conference_9.md#algebraic--accept-the-bounded-degree-obstructions-and-reduction).
+None of these cutoffs shows that a physical SIC exists.

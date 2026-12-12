@@ -171,3 +171,36 @@
      Every polynomial multiple and modulus square of such a minor is
      also zero. This does not exclude rank constraints on lifted
      matrices with additional independent entries.
+
+## Round 9
+
+18. **Full product-column Macaulay identities at total degrees six and
+    eight.** Exact coefficient duals annihilate the unrestricted
+    residual span with the allowed multipliers and are nonzero on
+    $N^3$ and $N^4$, respectively. The sextic identity is also excluded
+    on the tested order-three trivial and nontrivial eigenmodes.
+    Do not repeat those degrees with the same generators. This
+    is not a cutoff for higher-degree identities or positivity
+    certificates. See [the proof audit](teams/conference_9.md#algebraic--accept-the-bounded-degree-obstructions-and-reduction).
+19. **Separate the SIC face using the unchanged degree-six
+    characteristic Gram SDP.** An exact normalized pseudomoment
+    satisfies every pinned affine constraint and is positive
+    definite on the 15 quotient blocks. Its objective is $1/13$.
+    The same point is feasible with the pins removed, so no
+    separating dual or stronger bound can follow from the unchanged
+    formulation. This completes the test left open in Round 8.
+    See [the exact witness audit](teams/conference_9.md#sdp--accept-the-exact-feasibility-cutoff).
+    The same affine point excludes **all** norm-power identities
+    $N^j$ with $j\le 6$ in the full Gram-residual ideal and in the
+    local ideal. In particular do not screen $N^5$ or $N^6$ again:
+    the [amplitude functional proof](teams/conference_9.md#the-sdp-witness-also-excludes-macaulay-identities-through-total-degree-twelve)
+    covers both, without using positivity.
+20. **Single-$N$ colon through bidegree $(5,5)$ on the invariant
+    local face.** Exact rational elimination gives
+    $\pi((I_{5,5}:N)_{4,4})=\pi(I_{4,4})$, so this condition
+    and lower single-colon products of the indicated degree
+    give no new constraint. It also excludes the degree-ten
+    identity $N^5\in I_{5,5}$ in the local ideal. This does not
+    decide the full double colon $(I_{6,6}:N^2)_{4,4}$, the
+    unrestricted Gram ideal, or full lifted positivity.
+    See [the rational rank check](teams/conference_9.md#analytic--accept-the-linear-reduction-not-infeasibility).

@@ -1,0 +1,2 @@
+p=1039 processed=9586/9586 modular_independent=9586 zero_pivot=-1 fill=2078846 width=1255 updates=1894873174 wall=10.76s
+p=1039 rank exactly 9586; 52 independent kernel vectors passed all 177549 rows; wall=13.53s

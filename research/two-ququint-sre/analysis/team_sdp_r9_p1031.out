@@ -1,0 +1,6 @@
+p=1031 rows=10000 rank=4199 fill=950787 width=1254 updates=198242162 wall=5.19s
+p=1031 rows=20000 rank=7659 fill=1800355 width=1254 updates=2810140050 wall=30.59s
+p=1031 rows=30000 rank=9226 fill=2058593 width=1254 updates=6299095470 wall=61.53s
+p=1031 rows=40000 rank=9557 fill=2077246 width=1254 updates=10089855935 wall=96.08s
+p=1031 rows=50000 rank=9586 fill=2078711 width=1254 updates=14137240196 wall=134.01s
+p=1031 completed=52608/177549 modular_rank=9586 zero_pivot=-1 fill=2078711 width=1254 updates=15695315387 wall=150.17s

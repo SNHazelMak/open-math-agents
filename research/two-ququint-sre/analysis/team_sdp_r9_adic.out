@@ -1,0 +1,21 @@
+using 9586 modular pivots from prefix 30452/177549; free excluding normalization=51
+numerical affine refinement 1: initial max residual=5.52245903e-14 projected l2=5.66718272e-14 iterations=60 CPU=4.000s
+numerical affine refinement 2: initial max residual=1.37540477e-14 projected l2=1.25764568e-14 iterations=60 CPU=7.609s
+p=1033 processed=9586/9586 modular_independent=9586 zero_pivot=-1 fill=2078861 width=1254 updates=1895076149 wall=24.60s
+p=1033 p-adic digits=16/40 wall=25.94s
+p=1033 p-adic digits=32/40 wall=27.39s
+p=1033 p-adic digits=40/40 wall=28.09s
+p-adic modulus bits=401 unreconstructed=3762/9638
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-cautious-umbrella\research\two-ququint-sre\analysis\team_sdp_r9_lift.py", line 342, in <module>
+    parser.add_argument("--digits", type=int, default=64)
+        ^^^^^^^^^^
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-cautious-umbrella\research\two-ququint-sre\analysis\team_sdp_r9_lift.py", line 173, in lift
+    assert not (np.any(real) or np.any(radical)), (q, b, p)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-cautious-umbrella\research\two-ququint-sre\analysis\team_sdp_r9_lift.py", line 258, in adic
+    try:
+         
+AssertionError

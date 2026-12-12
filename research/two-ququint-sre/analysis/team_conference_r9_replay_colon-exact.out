@@ -1,0 +1,13 @@
+=== -m analysis.team_conference_r9_colon_exact ===
+(4,4) zero sector: 67625 monomials, 67 permutation orbits (0.2s)
+(5,5) zero sector: 1229305 monomials, 725 permutation orbits (2.0s)
+p=1000003: dim pi(I_{4,4}) = 15  (from 14025 columns)  (3.7s)
+p=1000003: dim pi(I_{5,5}) = 115 (from 320525 columns), rank[A|B] = 167, #orbits44 = 67
+p=1000003: dim pi((I_{5,5}:N)_{4,4}) = 15, dim pi(I_{4,4}) = 15, EXCESS = 0  (36.9s)
+p=999983: dim pi(I_{4,4}) = 15  (from 14025 columns)  (38.0s)
+p=999983: dim pi(I_{5,5}) = 115 (from 320525 columns), rank[A|B] = 167, #orbits44 = 67
+p=999983: dim pi((I_{5,5}:N)_{4,4}) = 15, dim pi(I_{4,4}) = 15, EXCESS = 0  (74.8s)
+degree 4: generated 1500 columns from orbit representatives; 19 distinct nonzero columns
+degree 5: generated 26200 columns from orbit representatives; 126 distinct nonzero columns
+exact rational ranks: I44=15, I55=115, [I55|N*R44]=167; invariant colon=15, excess=0
+exit=0

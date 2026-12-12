@@ -1,0 +1,20 @@
+using 9586 modular pivots from prefix 30452/177549; free excluding normalization=51
+numerical affine refinement 1: initial max residual=5.52245903e-14 projected l2=5.66718272e-14 iterations=60 CPU=3.203s
+numerical affine refinement 2: initial max residual=1.37540477e-14 projected l2=1.25764568e-14 iterations=60 CPU=6.062s
+p=1033 processed=9586/9586 modular_independent=9586 zero_pivot=-1 fill=2078861 width=1254 updates=1895076149 wall=10.92s
+p=1033 p-adic digits=16/192 wall=11.66s
+p=1033 p-adic digits=32/192 wall=12.50s
+p=1033 p-adic digits=48/192 wall=13.25s
+p=1033 p-adic digits=64/192 wall=14.01s
+p=1033 p-adic digits=80/192 wall=14.64s
+p=1033 p-adic digits=96/192 wall=15.31s
+p=1033 p-adic digits=112/192 wall=15.99s
+p=1033 p-adic digits=128/192 wall=16.69s
+p=1033 p-adic digits=144/192 wall=17.37s
+p=1033 p-adic digits=160/192 wall=18.13s
+p=1033 p-adic digits=176/192 wall=18.93s
+p=1033 p-adic digits=192/192 wall=19.69s
+p-adic modulus bits=1923 unreconstructed=0/9638
+common denominator bits=256 max coordinate change=1.69713996e-12
+exact rational row replay: failures=0/177549
+exact original cosine row replay: failures=0/1953433; modulus bits=302 exceeds bound bits=285; CPU=31.344s

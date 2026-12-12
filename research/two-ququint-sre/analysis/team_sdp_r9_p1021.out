@@ -1,0 +1,3 @@
+p=1021 rows=10000 rank=4199 fill=1234733 width=1385 updates=261388517 wall=8.42s
+p=1021 rows=20000 rank=7659 fill=2363046 width=1385 updates=3682838181 wall=102.18s
+p=1021 completed=26560/177549 modular_rank=8826 zero_pivot=-1 fill=2712012 width=1385 updates=6381531622 wall=180.25s

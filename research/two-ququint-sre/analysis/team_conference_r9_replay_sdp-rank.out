@@ -1,0 +1,71 @@
+=== -m analysis.team_sdp_r9_assemble ===
+universal old and sparse swap ranks modulo 101: 144; spans match
+rational rows=177549 columns=9638 nonzeros=10081767 max coefficient=60840; CPU=154.359s
+exit=0
+=== -m analysis.team_sdp_r9_lift rank --prime 1033 --strategy 3 ===
+p=1033 processed=9586/9586 modular_independent=9586 zero_pivot=-1 fill=2078861 width=1254 updates=1895076149 wall=11.87s
+p=1033 rank exactly 9586; 52 independent kernel vectors passed all 177549 rows; wall=14.95s
+exit=0
+=== -m analysis.team_sdp_r9_lift rank --prime 1039 --strategy 3 ===
+p=1039 processed=9586/9586 modular_independent=9586 zero_pivot=-1 fill=2078846 width=1255 updates=1894873174 wall=12.64s
+p=1039 rank exactly 9586; 52 independent kernel vectors passed all 177549 rows; wall=16.91s
+exit=0
+=== -m analysis.team_sdp_r9_basis --replay ===
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=8/52; rows/vector=177549; CPU=14.312s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=16/52; rows/vector=177549; CPU=29.172s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=24/52; rows/vector=177549; CPU=39.719s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=32/52; rows/vector=177549; CPU=49.000s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=40/52; rows/vector=177549; CPU=62.047s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=48/52; rows/vector=177549; CPU=76.625s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=52/52; rows/vector=177549; CPU=83.719s
+rational rank exactly 9586 using the modular minor and 52 independent exact kernel vectors
+exit=0

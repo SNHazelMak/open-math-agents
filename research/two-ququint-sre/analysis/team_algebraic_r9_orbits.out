@@ -1,0 +1,10 @@
+degree-eight GL quotient: 6 N^2*R orbit sums, 109 R*R orbit sums; 115 total
+frozen degree-eight dual: direct unweighted checks on all 115 orbit sums give zero and numerator 338 on N^4
+degree-eight selected columns: 27200; modular ranks 108/109
+degree-eight exact rational coefficient dual verified on all 115 orbit sums; 5 nonzero entries
+(0, 0, 0, 0) (0, 0, 0, 0) -10/338
+(0, 0, 0, 1) (0, 0, 0, 1) -21/338
+(0, 0, 1, 1) (0, 0, 1, 1) 6/338
+(0, 0, 1, 2) (0, 0, 1, 2) 3/338
+(0, 0, 1, 5) (0, 0, 1, 5) 30/338
+degree-ten GL quotient: 5426 generator?multiplier orbit sums before discarding dependencies

@@ -1,0 +1,72 @@
+p=1033 processed=9586/9586 modular_independent=9586 zero_pivot=-1 fill=2078861 width=1254 updates=1895076149 wall=13.22s
+p=1033 p-adic kernel digits=48 vectors=4 wall=25.34s
+p=1033 p-adic kernel digits=48 vectors=8 wall=33.69s
+p=1033 p-adic kernel digits=48 vectors=12 wall=42.19s
+p=1033 p-adic kernel digits=48 vectors=16 wall=51.33s
+p=1033 p-adic kernel digits=48 vectors=20 wall=60.78s
+p=1033 p-adic kernel digits=48 vectors=24 wall=71.03s
+p=1033 p-adic kernel digits=48 vectors=28 wall=82.44s
+p=1033 p-adic kernel digits=48 vectors=32 wall=91.18s
+p=1033 p-adic kernel digits=48 vectors=36 wall=101.58s
+p=1033 p-adic kernel digits=48 vectors=40 wall=110.42s
+p=1033 p-adic kernel digits=48 vectors=44 wall=118.67s
+p=1033 p-adic kernel digits=48 vectors=48 wall=127.18s
+p=1033 p-adic kernel digits=48 vectors=52 wall=135.66s
+rational kernel maximum denominator=333857229012271726336778972509981938488263239143320320; max |numerator|=333857229012271726336778972509981938488263239143320320
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=8/52; rows/vector=177549; CPU=14.422s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=16/52; rows/vector=177549; CPU=27.859s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=24/52; rows/vector=177549; CPU=39.938s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=32/52; rows/vector=177549; CPU=49.406s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=40/52; rows/vector=177549; CPU=63.266s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=48/52; rows/vector=177549; CPU=78.328s
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+exact rational row replay: failures=0/177549
+rational kernel vectors checked=52/52; rows/vector=177549; CPU=86.094s
+rational rank exactly 9586 using the modular minor and 52 independent exact kernel vectors

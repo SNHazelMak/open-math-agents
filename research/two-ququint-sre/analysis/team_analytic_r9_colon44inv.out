@@ -1,0 +1,8 @@
+(4,4) zero sector: 67625 monomials, 67 permutation orbits (0.1s)
+(5,5) zero sector: 1229305 monomials, 725 permutation orbits (1.2s)
+p=1000003: dim pi(I_{4,4}) = 15  (from 14025 columns)  (2.4s)
+p=1000003: dim pi(I_{5,5}) = 115 (from 320525 columns), rank[A|B] = 167, #orbits44 = 67
+p=1000003: dim pi((I_{5,5}:N)_{4,4}) = 15, dim pi(I_{4,4}) = 15, EXCESS = 0  (35.3s)
+p=999983: dim pi(I_{4,4}) = 15  (from 14025 columns)  (36.6s)
+p=999983: dim pi(I_{5,5}) = 115 (from 320525 columns), rank[A|B] = 167, #orbits44 = 67
+p=999983: dim pi((I_{5,5}:N)_{4,4}) = 15, dim pi(I_{4,4}) = 15, EXCESS = 0  (69.0s)
