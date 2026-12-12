@@ -408,3 +408,12 @@ counted as a round. Pilot spend about **5,410 of 11,000** (4,476 + 934).
 roughly 3,000 per 60-minute session. Compute is free; agent time is not. Teams v2: each agent prepares
 one job and leaves. The workflow runs it for a fixed time without an agent, verifies it, and the next
 session's agent reads the results.
+
+**2026-12-11 22:40 Pacific, scheduled review (no completed round).** No hits. Incumbent re-scored
+0.4893868541594769. Team trial v2 `ca83a689`: session 1 setup cost **359.88** (Opus 70.72, Astra
+250.74, Sol 38.42); its 45-minute jobs are running unattended. Unverified live team states
+(engine.core on `best_state.npy`): symmetry **0.485519**, floor 0.48938647, exact 0.48938685. They count
+only after the workflow's verification snapshot. Proof run `ad81df6b` (resumed, Gemini 4 Neon xhigh): the
+drafter has spent 413.58 in 35 minutes with no file written yet (run total 608.12 including the halted
+attempt). It is within its 2,500 limit; watch it. Spend about 6,179 of 11,000; outstanding headroom on the
+two active runs about 3,532 (fits). No launch: both lanes are active.
