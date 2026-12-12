@@ -13,7 +13,7 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    (proof: `ame84-tier-s` with `lanes = proof`; search: the current search approach). Never register or
    re-register any workflow while any run is active: it disconnects that run. Don't relaunch a
    declined run. Pilot budget (user, 2026-12-11 21:15):
-   **11,000 credits in total, counting workflow runs only** (coordination and setup are not counted).
+   **16,000 credits in total, counting workflow runs only** (11,000, extended by 5,000 on 2026-12-12) (coordination and setup are not counted).
    About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
    Per-run ceilings: **60 credits per search generation**, **2,500 per proof cycle** and **2,000 per
    three-session team trial (v2)**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot

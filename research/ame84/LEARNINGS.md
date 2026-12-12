@@ -507,3 +507,15 @@ gave a real theorem; its own "certified" label hid one wrong reason.
 
 Spend: about **9,433 of 11,000** (all runs final). About 1,567 remain: enough for one more 3-session team trial
 (about 1,250), not for the 2,000 ceiling.
+
+**2026-12-12 12:23 Pacific: budget extended (user: +5,000, total 16,000); team trial v3 and a proof run launched.**
+`ame84-teams` now accepts `teams` as an argument, so briefs can change without re-registering the workflow.
+Team trial v3 `55142a4b` (3 sessions × 45 min, limit 2,000), same approach (team streak 1):
+- symmetry (Opus): new LU-twisted symmetry fits for the 0.4771 state across all admissible cycle types,
+  followed by twisted-then-full-space descent;
+- floor (Sol): larger structured moves (two-party kicks on the worst cuts, local frame re-randomisation, Schmidt resets,
+  crossover with older basins, simulated annealing);
+- exact (Astra): extend the refereed index-4 exclusion to cyclic Z_4 sites (z ≥ 1) and mixed site groups.
+Proof run `5be78e46` (Astra drafter, limit 1,500): the 512-word branch, combining Neon's (H_d3) theorem with the
+avoidance residual, then the 70-word star exhaustion under the corrected hypotheses.
+Spend: about 9,433 of 16,000; reserved headroom for active runs 3,500.
