@@ -1,0 +1,4 @@
+pin-normal similitude cycles (length,count): s=[(1, 94), (2, 909), (4, 3863)], s^2=[(1, 1912), (2, 7726)]
+Galois-compatible real coefficient count including normalization: 9638
+universal old and sparse swap ranks modulo 101: 144; spans match
+distinct rational rows=177549 active=9638 max row width=90 total nonzeros=10081767; wall=210.558s

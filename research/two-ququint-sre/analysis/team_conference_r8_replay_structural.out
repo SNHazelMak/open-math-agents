@@ -1,0 +1,59 @@
+=== -m analysis.team_algebraic_r8_exact ===
+parity d= 5 sign=+1: degree 7, nonzero remainder (minimum absolute factor 16)
+parity d= 5 sign=-1: degree 7, nonzero remainder (minimum absolute factor 360)
+parity d=25 sign=+1: degree 157, nonzero remainder (minimum absolute factor 400)
+parity d=25 sign=-1: degree 157, nonzero remainder (minimum absolute factor 152)
+order-3 permutation eigenmode trivial: 9 complex amplitudes, 170 rows, 1145 occurring quartic monomials, exact rank 57; linearized system consistent (verified substitution)
+order-3 permutation eigenmode nontrivial: 8 complex amplitudes, 170 rows, 936 occurring quartic monomials, exact rank 57; linearized system consistent (verified substitution)
+exit=0
+
+=== -m analysis.team_sdp_r8_rational ===
+rational-only affine system: 152 rows, 29 variables
+coefficient rank=29; augmented rank=30
+exact contradictory RREF row: Matrix([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]])
+Consequently any degree-six witness needs nonrational moments.
+exit=0
+
+=== -m analysis.team_sdp_r8_face ===
+charge=0; exact pin sum=168, sector rank counts=[(0, 40), (1, 12), (2, 72), (12, 1)]
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 sector=0 full=221 pin=12 reduced=209
+charge=0 sector=1 full=130 pin=2 reduced=128
+charge=0 sector=2 full=89 pin=1 reduced=88
+charge=0 sector=5 full=122 pin=2 reduced=120
+charge=0 sector=27 full=88 pin=0 reduced=88
+charge=5; exact pin sum=168, sector rank counts=[(0, 40), (1, 12), (2, 72), (12, 1)]
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 sector=0 full=221 pin=12 reduced=209
+charge=5 sector=1 full=130 pin=2 reduced=128
+charge=5 sector=2 full=89 pin=1 reduced=88
+charge=5 sector=5 full=122 pin=2 reduced=120
+charge=5 sector=25 full=130 pin=2 reduced=128
+charge=5 sector=26 full=122 pin=2 reduced=120
+charge=5 sector=27 full=88 pin=0 reduced=88
+charge=5 sector=50 full=89 pin=1 reduced=88
+charge=5 sector=51 full=88 pin=0 reduced=88
+charge=5 sector=52 full=122 pin=2 reduced=120
+exact reduced cone orders: [209, 128, 88, 120, 88, 209, 128, 88, 120, 128, 120, 88, 88, 88, 120]; wall=23.276s
+exit=0
+
+=== -m analysis.team_sdp_r8_sparse ===
+universal old and sparse swap ranks modulo 101: 144; spans match
+inequivalent spectator multisets=1654
+nonzero before dedup=241920; distinct normalized rows=122704 active columns=17364; total nonzeros=4431209
+nonzeros per row histogram=[(3, 6), (4, 68), (6, 207), (7, 24), (8, 394), (9, 149), (10, 420), (11, 408), (12, 520), (13, 364), (14, 499), (15, 576), (16, 1690), (17, 1841), (18, 6522), (19, 455), (20, 1307), (21, 276), (22, 1625), (23, 3035), (24, 9469), (25, 156), (26, 118), (27, 522), (28, 2006), (29, 4933), (30, 6967), (31, 71), (32, 166), (33, 165), (34, 111), (35, 548), (36, 1369), (37, 2132), (38, 8021), (39, 6016), (40, 24566), (41, 43), (42, 111), (43, 94), (44, 179), (45, 194), (46, 342), (47, 788), (48, 4078), (49, 8069), (50, 21084)]
+exact sparse assembly wall=124.088s
+exit=0
+
+=== -m analysis.team_sdp_r8_galois ===
+pin-normal similitude cycles (length,count): s=[(1, 94), (2, 909), (4, 3863)], s^2=[(1, 1912), (2, 7726)]
+Galois-compatible real coefficient count including normalization: 9638
+exit=0
+
+=== -m analysis.team_sdp_r8_galois --assemble ===
+pin-normal similitude cycles (length,count): s=[(1, 94), (2, 909), (4, 3863)], s^2=[(1, 1912), (2, 7726)]
+Galois-compatible real coefficient count including normalization: 9638
+universal old and sparse swap ranks modulo 101: 144; spans match
+distinct rational rows=177549 active=9638 max row width=90 total nonzeros=10081767; wall=198.908s
+exit=0
+

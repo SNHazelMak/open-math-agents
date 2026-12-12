@@ -126,3 +126,48 @@
     A positive certificate for this method can still improve $1/13$;
     this cutoff does not apply to bounds combining several lines
     before taking a minimum.
+
+## Round 8
+
+13. **Local symmetric four-copy relaxation with 2|2 PPT, as tested.**
+     The objective is a sum of squares of $(2,2)$ residuals, and its
+     exact optimum is zero. The frozen rational witness is normalized
+     and has zero objective; an independent integer and fraction-free
+     check covers all block orbits, including the four PPT kernels.
+     See `analysis/team_conference_r8_local_exact.py` and its `.out`,
+     and the [proof of the lift](teams/conference_8.md#analytic--exact-optimum-zero-for-local-dps4--22-ppt).
+     This does not exclude higher-degree localizers, other cuts, or
+     several lines combined before minimization.
+14. **Rational-only affine rounding on the pinned characteristic
+     SDP.** The rational-only equations already contradict each
+     other at degree four (ranks 29 and 30), so purely rational
+     moments cannot repair the degree-six candidate. The particular
+     dyadic coefficient rounding over $\mathbb Q(\sqrt5)$ tested
+     in Round 8 has positive definite compressed matrices but fails
+     122,163 affine rows and is not a witness. See the
+     [SDP audit](teams/conference_8.md#sdp--exact-compression-not-a-certificate).
+     The full real relaxation and exact $\mathbb Q(\sqrt5)$
+     reconstruction are **not** ruled out.
+15. **Linearizing only the quartic Gram equations on the tested
+     fixed-point-free order-three permutation slice.** With quartic
+     normalization, the linearized equations have rank 57 and are
+     consistent in every eigenmode. Exact row substitution is
+     recorded in `analysis/team_conference_r8_replay_structural.out`.
+     This is a cutoff for scalar linear combinations of those rows,
+     not for nonlinear amplitude constraints or higher-degree
+     multiples; it is not an existence result.
+16. **Using a cyclic dimension-25 SIC as an elementary-abelian SIC.**
+     The cyclic covariance group is Sylow in the full projective
+     unitary symmetry group of any such cyclic SIC. A group of order
+     625 and exponent 5 cannot be conjugate there to the cyclic
+     group of exponent 25. See the
+     [Sylow proof](teams/algebraic/round8.md#1-audit-of-cyclic-sics-without-assuming-the-full-group-is-clifford).
+     This does not rule out other SICs.
+17. **Adding raw amplitude rank-one minors as localizing equations.**
+     In the amplitude moment model the entries are already
+     $\rho_{ij}=\psi_i\bar\psi_j$, and
+     $\rho_{ij}\rho_{kl}-\rho_{il}\rho_{kj}$ is identically zero:
+     the two terms have the same commuting amplitude factors.
+     Every polynomial multiple and modulus square of such a minor is
+     also zero. This does not exclude rank constraints on lifted
+     matrices with additional independent entries.

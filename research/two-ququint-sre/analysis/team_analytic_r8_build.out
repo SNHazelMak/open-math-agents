@@ -1,0 +1,17 @@
+group order 2000
+symmetry check: max |V(g psi) - V(psi)| = 2.7755575615628914e-16  V(psi) = 0.16843213796470766
+Y blocks 8200 max 10
+raw ordered variables 67625
+canonical real variables 55  t=54.6s
+Y block orbits 18  t=62.3s
+PPT rows 105625 blocks 16075 max 325
+PPT block orbits 23  t=74.6s
+rep blocks: 41  sizes Y max 10  PPT sizes hist (array([  1,   2,   3,   4,   5,   9,  10,  16,  18,  25,  37,  50,  59,
+       325]), array([1, 2, 3, 2, 5, 1, 1, 1, 1, 1, 1, 2, 1, 1]))
+F4 terms 78125 dropped (unbalanced) 0
+check: L(N^4) = 0.999999999999988  L(V) = 0.3325744224087255  direct V = 0.33257442240871576
+check: L(N^4) = 1.0000000000000064  L(V) = 0.1501054686526502  direct V = 0.1501054686526605
+check: L(N^4) = 0.9999999999999993  L(V) = 0.14308421873873073  direct V = 0.14308421873873192
+Haar: L(N^4) = 1.0  L(V) = E_Haar[V] = 0.1698444006136313
+Haar: min eigenvalue over all rep blocks (Y and PPT) = 2.0350020350018095e-06
+saved; total time 152.6s

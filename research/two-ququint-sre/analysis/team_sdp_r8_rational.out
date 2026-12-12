@@ -1,0 +1,4 @@
+rational-only affine system: 152 rows, 29 variables
+coefficient rank=29; augmented rank=30
+exact contradictory RREF row: Matrix([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]])
+Consequently any degree-six witness needs nonrational moments.

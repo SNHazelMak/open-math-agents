@@ -1,0 +1,54 @@
+lookup table built t=41.6s
+representative PPT rows: 646  t=42.3s
+label (1, 0, 0) distinct equations so far 22  t=52.2s
+label (2, 0, 0) distinct equations so far 22  t=77.0s
+label (3, 0, 0) distinct equations so far 22  t=102.4s
+label (4, 0, 0) distinct equations so far 22  t=128.4s
+distinct integer equations: (22, 55)  t=153.7s
+rank of zero-face equations: 14  of 55
+nullspace dimension: 41
+obj restricted to the face (must vanish identically): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+distance of SDP solution from the exact face span: 8.471537807461059e-08
+exact normalisation L(N^4) = 1   exact objective L(V) = 0
+block 0 (Y, n=2): exact PSD True, rank 2, min nonzero pivot 2.892e-06
+block 1 (Y, n=3): exact PSD True, rank 3, min nonzero pivot 5.081e-06
+block 2 (Y, n=3): exact PSD True, rank 3, min nonzero pivot 5.211e-06
+block 3 (Y, n=1): exact PSD True, rank 1, min nonzero pivot 1.119e-05
+block 4 (Y, n=1): exact PSD True, rank 1, min nonzero pivot 2.233e-06
+block 5 (Y, n=2): exact PSD True, rank 2, min nonzero pivot 4.020e-06
+block 6 (Y, n=3): exact PSD True, rank 3, min nonzero pivot 1.779e-06
+block 7 (Y, n=1): exact PSD True, rank 1, min nonzero pivot 1.703e-06
+block 8 (Y, n=2): exact PSD True, rank 2, min nonzero pivot 4.124e-06
+block 9 (Y, n=5): exact PSD True, rank 5, min nonzero pivot 1.996e-06
+block 10 (Y, n=2): exact PSD True, rank 2, min nonzero pivot 1.938e-06
+block 11 (Y, n=3): exact PSD True, rank 3, min nonzero pivot 2.028e-06
+block 12 (Y, n=1): exact PSD True, rank 1, min nonzero pivot 3.978e-06
+block 13 (Y, n=3): exact PSD True, rank 3, min nonzero pivot 1.910e-06
+block 14 (Y, n=4): exact PSD True, rank 4, min nonzero pivot 1.962e-06
+block 15 (Y, n=5): exact PSD True, rank 5, min nonzero pivot 1.878e-06
+block 16 (Y, n=5): exact PSD True, rank 5, min nonzero pivot 2.069e-06
+block 17 (Y, n=10): exact PSD True, rank 10, min nonzero pivot 2.106e-06
+block 18 (G, n=3): exact PSD True, rank 3, min nonzero pivot 1.691e-06
+block 19 (G, n=1): exact PSD True, rank 1, min nonzero pivot 1.788e-06
+block 20 (G, n=2): exact PSD True, rank 2, min nonzero pivot 4.127e-06
+block 21 (G, n=5): exact PSD True, rank 5, min nonzero pivot 1.996e-06
+block 22 (G, n=2): exact PSD True, rank 2, min nonzero pivot 1.938e-06
+block 23 (G, n=3): exact PSD True, rank 3, min nonzero pivot 2.028e-06
+block 24 (G, n=5): exact PSD True, rank 5, min nonzero pivot 3.972e-06
+block 25 (G, n=5): exact PSD True, rank 5, min nonzero pivot 1.877e-06
+block 26 (G, n=3): exact PSD True, rank 3, min nonzero pivot 1.920e-06
+block 27 (G, n=9): exact PSD True, rank 9, min nonzero pivot 1.891e-06
+block 28 (G, n=4): exact PSD True, rank 4, min nonzero pivot 2.098e-06
+block 29 (G, n=4): exact PSD True, rank 4, min nonzero pivot 2.099e-06
+block 30 (G, n=5): exact PSD True, rank 5, min nonzero pivot 1.655e-06
+block 31 (G, n=10): exact PSD True, rank 10, min nonzero pivot 2.016e-06
+block 32 (G, n=5): exact PSD True, rank 5, min nonzero pivot 2.100e-06
+block 33 (G, n=37): exact PSD True, rank 37, min nonzero pivot 1.872e-06
+block 34 (G, n=16): exact PSD True, rank 16, min nonzero pivot 1.775e-06
+block 35 (G, n=18): exact PSD True, rank 18, min nonzero pivot 1.907e-06
+block 36 (G, n=325): exact PSD True, rank 313, min nonzero pivot 1.774e-07
+block 37 (G, n=50): exact PSD True, rank 48, min nonzero pivot 5.300e-07
+block 38 (G, n=25): exact PSD True, rank 24, min nonzero pivot 1.648e-06
+block 39 (G, n=50): exact PSD True, rank 48, min nonzero pivot 2.387e-06
+block 40 (G, n=59): exact PSD True, rank 59, min nonzero pivot 1.355e-06
+ALL BLOCKS EXACTLY PSD: True   total time 666.4s

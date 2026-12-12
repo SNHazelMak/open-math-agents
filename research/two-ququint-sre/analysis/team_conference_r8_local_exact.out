@@ -1,0 +1,5 @@
+normalization=1, objective=0, exact integer character sums
+full blocks=8200, checked orbits=18, kernels=[]
+full blocks=16075, checked orbits=23, kernels=[(25, 1), (50, 2), (50, 2), (325, 12)]
+exact zero-face equations=22, rank=14
+Frozen witness is feasible for the full 2|2 PPT relaxation at value zero.

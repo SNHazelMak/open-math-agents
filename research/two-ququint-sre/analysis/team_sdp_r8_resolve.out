@@ -1,0 +1,70 @@
+charge=0 multiplier=0 columns=6 equations=1878
+charge=0 multiplier=1 columns=61 equations=19093
+charge=5 multiplier=0 columns=61 equations=19093
+charge=5 multiplier=5 columns=61 equations=19093
+charge=5 multiplier=10 columns=61 equations=19093
+charge=5 multiplier=15 columns=61 equations=19093
+charge=5 multiplier=20 columns=61 equations=19093
+charge=5 multiplier=1 columns=1129 equations=353377
+charge=5 multiplier=125 columns=1185 equations=370905
+charge=5 multiplier=250 columns=1185 equations=370905
+charge=5 multiplier=375 columns=1185 equations=370905
+charge=5 multiplier=500 columns=1185 equations=370905
+exact affine representation 1953433 equations, 17363 nonconstant variables preparation=30.753s
+affine seed LSQR iterations=85
+charge=0; exact pin sum=168, sector rank counts=[(0, 40), (1, 12), (2, 72), (12, 1)]
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 sector=0 full=221 pin=12 reduced=209
+charge=0 sector=1 full=130 pin=2 reduced=128
+charge=0 sector=2 full=89 pin=1 reduced=88
+charge=0 sector=5 full=122 pin=2 reduced=120
+charge=0 sector=27 full=88 pin=0 reduced=88
+charge=5; exact pin sum=168, sector rank counts=[(0, 40), (1, 12), (2, 72), (12, 1)]
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 sector=0 full=221 pin=12 reduced=209
+charge=5 sector=1 full=130 pin=2 reduced=128
+charge=5 sector=2 full=89 pin=1 reduced=88
+charge=5 sector=5 full=122 pin=2 reduced=120
+charge=5 sector=25 full=130 pin=2 reduced=128
+charge=5 sector=26 full=122 pin=2 reduced=120
+charge=5 sector=27 full=88 pin=0 reduced=88
+charge=5 sector=50 full=89 pin=1 reduced=88
+charge=5 sector=51 full=88 pin=0 reduced=88
+charge=5 sector=52 full=122 pin=2 reduced=120
+  charge=0 sector=0 scaled min=-0.00758300739 mean-diagonal scale=1.23120794e-05
+  charge=0 sector=1 scaled min=-0.0390060248 mean-diagonal scale=9.47815464e-07
+  charge=0 sector=2 scaled min=-0.0242805624 mean-diagonal scale=6.53216554e-07
+  charge=0 sector=5 scaled min=-0.0254334312 mean-diagonal scale=8.10998437e-07
+  charge=0 sector=27 scaled min=4.65018715e-06 mean-diagonal scale=4.64465996e-07
+  charge=5 sector=0 scaled min=-0.0539488024 mean-diagonal scale=3.70823187e-06
+  charge=5 sector=1 scaled min=7.3961698e-06 mean-diagonal scale=9.57704977e-07
+  charge=5 sector=2 scaled min=1.56823011e-07 mean-diagonal scale=6.16053846e-07
+  charge=5 sector=5 scaled min=3.75647552e-06 mean-diagonal scale=8.49336511e-07
+  charge=5 sector=25 scaled min=5.14892104e-09 mean-diagonal scale=8.20191718e-07
+  charge=5 sector=26 scaled min=1.75942678e-07 mean-diagonal scale=6.60194642e-07
+  charge=5 sector=27 scaled min=5.27668217e-05 mean-diagonal scale=4.06784824e-07
+  charge=5 sector=50 scaled min=2.55592916e-06 mean-diagonal scale=5.40393541e-07
+  charge=5 sector=51 scaled min=6.74500333e-05 mean-diagonal scale=3.74862398e-07
+  charge=5 sector=52 scaled min=4.12341289e-07 mean-diagonal scale=6.3556158e-07
+iteration=0 target=0.002 loss=0.00339423203 scaled minimum=-0.0539488024 max affine residual=2.44e-15 elapsed=152.931s
+iteration=1 target=0.002 loss=0.000391640731 scaled minimum=-0.0182553097 max affine residual=2.44e-15 elapsed=174.102s
+iteration=2 target=0.002 loss=0.000168021582 scaled minimum=-0.00314903872 max affine residual=2.44e-15 elapsed=199.053s
+iteration=3 target=0.002 loss=0.000153262987 scaled minimum=3.27341822e-10 max affine residual=2.8e-15 elapsed=229.009s
+iteration=4 target=0.002 loss=0.000149720394 scaled minimum=5.44202165e-10 max affine residual=4.21e-14 elapsed=263.287s
+  charge=0 sector=0 scaled min=5.9489005e-10 mean-diagonal scale=1.23120794e-05
+  charge=0 sector=1 scaled min=5.33636698e-06 mean-diagonal scale=9.47815464e-07
+  charge=0 sector=2 scaled min=6.77499095e-06 mean-diagonal scale=6.53216554e-07
+  charge=0 sector=5 scaled min=1.30577863e-06 mean-diagonal scale=8.10998437e-07
+  charge=0 sector=27 scaled min=5.04994908e-06 mean-diagonal scale=4.64465996e-07
+  charge=5 sector=0 scaled min=3.20281487e-09 mean-diagonal scale=3.70823187e-06
+  charge=5 sector=1 scaled min=8.08912512e-06 mean-diagonal scale=9.57704977e-07
+  charge=5 sector=2 scaled min=1.57838379e-07 mean-diagonal scale=6.16053846e-07
+  charge=5 sector=5 scaled min=3.86005177e-06 mean-diagonal scale=8.49336511e-07
+  charge=5 sector=25 scaled min=5.66579709e-09 mean-diagonal scale=8.20191718e-07
+  charge=5 sector=26 scaled min=1.73635255e-07 mean-diagonal scale=6.60194642e-07
+  charge=5 sector=27 scaled min=5.44249828e-05 mean-diagonal scale=4.06784824e-07
+  charge=5 sector=50 scaled min=2.38206204e-06 mean-diagonal scale=5.40393541e-07
+  charge=5 sector=51 scaled min=6.73376284e-05 mean-diagonal scale=3.74862398e-07
+  charge=5 sector=52 scaled min=4.09734275e-07 mean-diagonal scale=6.3556158e-07
+iteration=5 target=0.002 loss=0.000148030275 scaled minimum=5.9489005e-10 max affine residual=1.81e-13 elapsed=286.268s
+Floating-point diagnostics only; no exact affine or PSD verification.

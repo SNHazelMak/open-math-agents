@@ -1,0 +1,20 @@
+charge=0; exact pin sum=168, sector rank counts=[(0, 40), (1, 12), (2, 72), (12, 1)]
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 sector=0 full=221 pin=12 reduced=209
+charge=0 sector=1 full=130 pin=2 reduced=128
+charge=0 sector=2 full=89 pin=1 reduced=88
+charge=0 sector=5 full=122 pin=2 reduced=120
+charge=0 sector=27 full=88 pin=0 reduced=88
+charge=5; exact pin sum=168, sector rank counts=[(0, 40), (1, 12), (2, 72), (12, 1)]
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 sector=0 full=221 pin=12 reduced=209
+charge=5 sector=1 full=130 pin=2 reduced=128
+charge=5 sector=2 full=89 pin=1 reduced=88
+charge=5 sector=5 full=122 pin=2 reduced=120
+charge=5 sector=25 full=130 pin=2 reduced=128
+charge=5 sector=26 full=122 pin=2 reduced=120
+charge=5 sector=27 full=88 pin=0 reduced=88
+charge=5 sector=50 full=89 pin=1 reduced=88
+charge=5 sector=51 full=88 pin=0 reduced=88
+charge=5 sector=52 full=122 pin=2 reduced=120
+exact reduced cone orders: [209, 128, 88, 120, 88, 209, 128, 88, 120, 128, 120, 88, 88, 88, 120]; wall=22.312s

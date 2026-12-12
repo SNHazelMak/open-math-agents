@@ -59,6 +59,7 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | 5 | A | sre-evolve, 1 gen × 8 mutations | 20.8 | 51 programs, 0 hits; new: DE over real amplitudes on ansatz island | 5/5 → pivot |
 | 6 | B | sre-teams r6: sdp (gpt-6.2-sol), analytic (opus), literature (sonnet) + gpt-6.2-sol-high conference. First attempt halted (extension disconnect); resumed from journal. | 461 | verified L = 1/13 (unchanged). Accepted: exact certificate that the degree-4 characteristic SDP (with rank-one minors) = 1/13 exactly; rigorous reduction P ≥ 1/13 + (156/775)·V*, V* = min of a 44-parameter cq-state local variance (numerical V* ≈ 5.9e-4 → 0.077042, rejected as unproven). | 1/6 |
 | 7 | B | sre-teams r7 (same teams; conference directions from r6) | 575 | verified L = 1/13. Accepted: pinned degree-6 Gram SDP reduced exactly to 15 Hermitian cones (order ≤ 221), not yet certified either way; Haar obstruction (any convex relaxation in 2nd-order block moments gives 0 for the local problem, so degree-8 moments are needed); bare 4-copy (λ_min ≈ −27.66) and six-MUB relaxations fail exactly; numerical V* corrected to 2.46e-4 (would give 0.0769726, unproven). Literature: Zhu needs prime d; KRMM/Busoni/Erew–Goldstein are numerical, conjectural or critical-point results. | 2/7 |
+| 8 | B | sre-teams r8: sdp (gpt-6.2-sol), analytic (opus), algebraic (gpt-6.2-sol, replaces literature) + gpt-6.2-sol-high conference | 779 | verified L = 1/13. Accepted: exact pin quotient (largest cone order 209, but the rounded candidate fails 122,163 affine equations, so it is uncertified); local DPS(4)+2\|2 PPT relaxation of V_ℓ0 = 0 exactly (rational witness, dead end); algebraic: cyclic-Weyl d=25 SIC is not also Z5²-covariant, even-order projective unitary SIC symmetries are excluded, and the fixed-plane order-3 Clifford class has P ≥ 1/13 + 3/5408. These are subclass exclusions only; the global bound is unchanged. | 3/8 |
 
 ## 6. Credit ledger (cap 11,000, workflow runs only)
 | Item | Credits | Running total |
@@ -70,3 +71,4 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | r5 sre-evolve (run d12518cd) | 20.8 | 135.8 |
 | r6 sre-teams (run 6348ea77) | 461 | 596.8 |
 | r7 sre-teams (run 6ec3d464) | 575 | 1171.8 |
+| r8 sre-teams (run 15e1dffa) | 779 | 1950.8 |

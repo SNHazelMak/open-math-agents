@@ -1,0 +1,6 @@
+parity d= 5 sign=+1: degree 7, nonzero remainder (minimum absolute factor 16)
+parity d= 5 sign=-1: degree 7, nonzero remainder (minimum absolute factor 360)
+parity d=25 sign=+1: degree 157, nonzero remainder (minimum absolute factor 400)
+parity d=25 sign=-1: degree 157, nonzero remainder (minimum absolute factor 152)
+order-3 permutation eigenmode trivial: 9 complex amplitudes, 170 rows, 1145 occurring quartic monomials, exact rank 57; linearized system consistent (verified substitution)
+order-3 permutation eigenmode nontrivial: 8 complex amplitudes, 170 rows, 936 occurring quartic monomials, exact rank 57; linearized system consistent (verified substitution)

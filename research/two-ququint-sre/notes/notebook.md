@@ -263,3 +263,71 @@ on $Y^\Gamma$.
 The exact cutoff for a bare symmetric four-copy bound and the explicit
 zero of the classical six-MUB relaxation are proved in
 [dead ends 10–11](dead_ends.md#round-7).
+
+## Round 8 — exact quotient and scoped cutoffs
+
+### Pinned degree-six characteristic Gram SDP
+
+The opposite-pair pins remove exactly 168 directions from each
+Round 7 charge space. The compressed two-copy pin $26U_z-I$
+is traceless on the 13-dimensional even relative space (for
+$z\ne0$, its Weyl part has compressed trace $1/2$). Tensoring
+with the third, fixed Weyl and projecting onto symmetric triples
+bounds the dimension of the pin span by $13^2-1$. The shear-sector
+modular ranks sum to 168, attaining that bound; selected
+complementary monomials extend the modular bases. The exact
+reduced orders are
+`[209,128,88,120,88]` at charge zero and
+`[209,128,88,120,128,120,88,88,88,120]` at nonzero charge.
+
+The swap equations are equivalently $D(u,r)=D(r,u)$ for the
+partial Fourier transform $D(u,r)=\sum_v\omega^{v\cdot r}F(u,v)$
+of the even opposite-pair moment at fixed spectators. This is
+left parity invariance of the relative Weyl expansion. There are
+1,654 spectator orbits and 122,704 distinct normalized nonzero
+rows of width at most 50 (4,431,209 nonzero entries); these counts
+are not ranks. The similitude/Galois reduction for a **strict**
+witness has 9,638 rational coefficients including normalization.
+It gives 177,549 distinct rational rows of width at most 90.
+The rounding tested in Round 8 gives positive definite matrices
+but fails the affine equations, so feasibility and separation
+both remain open. See the
+[proof and exact replay](teams/conference_8.md#sdp--exact-compression-not-a-certificate).
+
+### Local symmetric four-copy + 2|2 PPT cutoff
+
+This relaxation of $V_{\ell_0}$ has optimum **exactly zero**.
+The lower bound is $\sum_z L(R_z^2)\ge0$ from 2|2 PPT, where
+$R_z=q(z)-N^2/26$ and $N=\sum_x|\psi_x|^2$. An independently
+checked rational functional has normalization one, objective
+zero, and all PSD blocks. The diagonal characters and affine
+coordinate symmetries reduce the full matrices to 18 four-copy
+and 23 PPT representative blocks with 55 real moment variables.
+The zero-objective kernel equations have rank 14, yielding 41
+homogeneous dimensions before normalization. All four-copy
+blocks are full rank at the witness; the nontrivial PPT kernels
+have dimensions 12, 2, 2 and 1. The actual Haar four-copy
+functional is strictly feasible and has exact mean variance
+$775/4563>0$. See the
+[proof and independent checker](teams/conference_8.md#analytic--exact-optimum-zero-for-local-dps4--22-ppt).
+This does not address higher-degree localizing constraints or
+coupled lines.
+
+### Symmetry exclusions for possible SICs
+
+- In dimension 25, no cyclic Weyl SIC can also have elementary-
+  abelian Weyl covariance, even after unitary conjugacy. The
+  cyclic group is Sylow in the full projective unitary symmetry
+  group of its SIC, and its exponent 25 rules out conjugacy to
+  the elementary-abelian group of exponent 5.
+- Any dimension-25 SIC has no nontrivial even-order projective
+  **unitary** symmetry. This makes no claim about antiunitaries.
+- For a two-ququint state fixed projectively by an order-three
+  unitary Clifford with a nonzero symplectic fixed plane, the
+  unmoved marginal has rank at most two. The 24 nonidentity
+  Weyls on that plane give a verified restricted bound
+  $P\ge 1/13+3/5408$, excluding elementary-abelian SICs in
+  that class. An arbitrary fiducial need not have this symmetry.
+
+See [the algebraic proofs](teams/algebraic/round8.md)
+and the [scope audit](teams/conference_8.md#algebraic--scoped-exclusions-and-a-negative-linear-screen).
