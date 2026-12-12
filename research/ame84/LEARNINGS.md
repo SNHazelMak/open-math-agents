@@ -458,3 +458,22 @@ remain**, not enough for another full team trial at the current ceiling.
 0.4771339, exact unchanged (its job already finished). The audit of the exact team's claim (`fde80ef3`) is in
 progress at 483.07 credits, with control, census, Fourier, RUP and shadow checks being written. Spend about
 9,164 of 11,000; headroom on active runs at most about 1,301. No launch.
+
+**2026-12-12 ~01:00 Pacific: audit `fde80ef3` accepted, an exact exclusion.** Astra drafted (xhigh) and GPT-6.2 Sol
+refereed. Verdict **accept**, cost **716.49**. Theorem (computer-assisted, refereed): the **1,579** classes of
+index-4 binary-additive supports (z = 0; census independently re-derived, 51,335 rooted types, mass
+check 1,367,820 leaves) admit **no** AME(8,4) state supported inside them, with any phases; the diagonal test forces
+uniform moduli. Verdict strata: 1,532 Fourier refutations, 14 RUP refutations, 27 signed-lattice contradictions, 2
+local-template failures. The two 30-byte "empty" certificates turned out to be valid Boolean weakenings that are
+already UNSAT. **The exact team's archived verdict for the final class `85848042902006` was wrong for the
+stated reason** (a NumPy reshape interleaved different physical blocks). The audit replaced it with a correct
+calculation (120,384 residual cases replayed). The controls passed: phases found on an AME(6,4) additive support,
+plus two independent 20-case negative samples.
+
+**Lessons.** (1) The team trial plus a referee is productive: the team produced the computation, and the proof
+lane's audit both confirmed it and caught a real bug. **Never accept a team's "certified" label without an independent
+audit.** (2) Astra drafted again, cheaply and acceptably (716 for draft plus review). (3) This is a partial
+exclusion, so it is not a Left to Solve submission and not posted. Recorded in `notes/dead_ends.md`.
+
+Spend: about **9,397 of 11,000** (8,681 + 716.49). Team v2 has at most 784 of its limit left, so after it
+finishes at most about 819 remain.

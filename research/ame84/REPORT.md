@@ -21,6 +21,11 @@ cutoff, so **time-limited**. The hash passes no-seed validation, but that path d
 _Left: every (8,4) run (coloured by approach family), best per round, best so far; dashed line = best reached on
 AME(8,2), which does not exist. Right: smallest $\sum_\text{cuts}\text{err}^2$. Regenerate with `py -m engine.plot`._
 
+**Exact exclusion (2026-12-12, refereed):** no AME(8,4) state is supported on any of the **1,579** classes of
+index-4 binary-additive supports (z = 0), with any phases ([theorem and audit](notes/aletheia/fde80ef3-27c7-4640-bbe5-bfc9c2ade798/draft_1.md),
+[referee report](notes/aletheia/fde80ef3-27c7-4640-bbe5-bfc9c2ade798/review_1.md)). Computer-assisted; does not cover cyclic or mixed
+site groups, nonlinear arrays, or AME(8,4) in general.
+
 **Restart reference run:** neither cold-search island beat 0.5059. For the 512-word equality
 case, the independent referee upheld two local six-word phase exclusions, but the full branch
 remains open. See the [referee's corrections and exact scope](notes/aletheia/8b1a2379-587b-4fb2-99ec-b67fcb4221b4/review_2.md).

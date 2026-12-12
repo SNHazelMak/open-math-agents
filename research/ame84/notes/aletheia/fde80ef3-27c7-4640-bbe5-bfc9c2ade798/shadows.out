@@ -1,0 +1,7 @@
+torus.cpp
+   Creating library torus.lib and object torus.exp
+Real components passing linear tests: [0] ; free bits: 22 ; distinct reduced determinant tuples (before fixing z): 1792
+Simple deflations: 46 ; direct collision exclusions: 119920 ; further mandatory lattice exclusions: 457 ; nine-axis contradictions (h,z,block): [(559630319808, 0, 768), (147179184208, 0, 768), (34903163138, 0, 768), (348194377769, 0, 768), (2527591024416, 0, 768), (6047330961944, 0, 768), (530276725115, 0, 768)] ; uncovered: []
+Explicit integer identities verified for 63 final axis tests.
+Last key: 85848042902006 ; components: 64 ; real solutions: 0 ; homogeneous shadows including 0: 1928
+Nonzero shadows: 46 deflatable; 1881 branched on EACH component; 120384 conditional exclusions

@@ -7,3 +7,4 @@ teams/**/*.dll
 teams/**/*.obj
 teams/**/*.lib
 teams/**/*.exp
+notes/**/*.dll

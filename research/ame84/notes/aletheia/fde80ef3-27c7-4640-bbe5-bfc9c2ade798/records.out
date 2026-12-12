@@ -1,0 +1,9 @@
+classes.sqlite same 1579 keys and recorded methods: {'Fourier': 1532, 'global_lattice': 27, 'no_block_template': 2, 'circle_template': 3, 'root_sat': 14, 'separate_shadow_check': 1}
+Original final-branch reasons: Counter({('forced_blocks', 'opposed_form'): 15048})
+s3.sqlite same 1579 keys and recorded methods: {'Fourier': 1532, 'global_lattice': 27, 'no_block_template': 2, 'circle_template': 3, 'root_sat': 14, 'separate_shadow_check': 1}
+34baa3ef02189246af8d270c8898d37ebf9646fe92a3c7218a673ad93c6566d2 classes.jsonl
+608f9c3cb1d75467f79282459d23114054cc8d2ba846aa84d6607fc9b373b9b1 spectral_witnesses.jsonl
+9ca90b3ab9011e1d4f9076cecdc5a2ee3b09275652a208460821928ec0385c7c solve.py
+49d1b8c790d4f9c71edd283f20a5902ba57519b8a7e7dca6d84f3bebf4e88bc9 components.py
+cf9a17a79359dd8738b4060683a5a86b228648da57bbb35e23c9a685986bde2c characters.py
+d49a878be034ccf1bdf91abcb4e55a70e38a5e58d5aabac9a723ec8bd362c196 torus.cpp

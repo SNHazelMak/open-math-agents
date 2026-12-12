@@ -352,3 +352,10 @@
   Overlap: r6s1 (seeded deformation), r6s2 (additive-support phase CSP) and r6s3 (SDP) do not overlap. similarity flags only
   r5s2 vs r6s2 at 0.07 (lineage). No hard-coded (8,4) adjacency or state literals in r6s1, r6s2, or the imported r4s2 `_Graph`.
   CPU estimates (report wall x 1 thread + analysis): r6s1 ~24.4, r6s2 ~32 (over), r6s3 ~15.9 (unverifiable).
+
+- [audit fde80ef3, 2026-12-12, **closed exactly**] Index-4 binary-additive supports, z = 0: D = B^perp with B binary-linear
+  of dimension 6 in (F_2^2)^8 and site-distance at least 5. There are exactly 1,579 classes under GL(2,2)^8 x| S_8,
+  and none supports an AME(8,4) state (any phases; the diagonal marginals force uniform moduli). Affine translates
+  are also covered. Computer-assisted, independently refereed (verdict accept): `notes/aletheia/fde80ef3-…/draft_1.md`,
+  `review_1.md`. Not covered: mixed or cyclic (Z_4) site groups, nonlinear arrays, other support sizes. Do not search this
+  family again (including r6s2-style random dives).

@@ -1,0 +1,6 @@
+torus.cpp
+   Creating library torus.lib and object torus.exp
+Rebuilt 81134483020293 root blocks per cut 64 distinct disjunctions 20 cores 34 c9932a8d8460617cc3600a14125c28cc4cad02b4ccedcf021df6c463171d458b
+Rebuilt 81188303121625 root blocks per cut 1 distinct disjunctions 28 cores 0 d4e04bcf52b8cd13c20c216defa92294f55342bac7d478ac3a206de21eba3f6f
+Rebuilt 81189031227575 root blocks per cut 1 distinct disjunctions 28 cores 0 3a1521044796c967e71cbf8155ccea0a0a43a9102a9eda1588fd5dfae4875067
+Non-Fourier breakdown: {'global_lattice': 27, 'root_sat': 14, 'no_block_template': 2, 'circle_template': 3, 'separate_shadow_check': 1} Smith/Hermite-rejected theory cores: 34

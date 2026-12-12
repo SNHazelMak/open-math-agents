@@ -1,0 +1,7 @@
+torus.cpp
+   Creating library torus.lib and object torus.exp
+Known hexacode with one local binary Fourier transform: 256 words, all 10 Grams exact.
+Team backbone accepted support; 45 global signed rectangles.
+Team phase search (no witness supplied): 26647 variables, 132029 clauses; recovered signs pass every physical Gram.
+Single flipped coefficient rejected by independent cut check.
+Unrestricted circle control: candidate with phases {'blocks': 64, 'free': 9, 'parameters': 76, 'forms': 36, 'equations': 72, 'distinct_blocks': 1, 'branches': 1, 'seed': 2, 'max_err': 0}
