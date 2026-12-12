@@ -359,3 +359,7 @@
   are also covered. Computer-assisted, independently refereed (verdict accept): `notes/aletheia/fde80ef3-…/draft_1.md`,
   `review_1.md`. Not covered: mixed or cyclic (Z_4) site groups, nonlinear arrays, other support sizes. Do not search this
   family again (including r6s2-style random dives).
+- [audit ed2a015d, 2026-12-12, **closed exactly**] Extends the entry above to **all abelian order-4 site groups** (binary,
+  cyclic Z_4 or mixed): cyclic or mixed index-4 additive supports do not exist (independent enumeration found zero order-64
+  dual codes of distance at least 5; counting arguments refereed). Combined theorem: no AME(8,4) state is supported inside any
+  coset of an order-1,024 subgroup, for any such site groups. Refereed (accept): `notes/aletheia/ed2a015d-…/`.

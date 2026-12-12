@@ -540,3 +540,12 @@ exhaustion, so the (8,4) star shape and the 512-word phase problem stay open. As
 verdicts gap, accept, gap, at 609, 716 and 685 credits.
 Launched audit `ed2a015d` (Astra, limit 1,000) of the exact team's empty-census claim for z ≥ 1 supports.
 Spend about 10,418 (9,433 + 685 + team v3 so far ≈ 300) of 16,000.
+
+**2026-12-12 ~13:20 Pacific: audit `ed2a015d` accepted (287.43 credits).** The exact team's z ≥ 1 empty-census claim holds:
+an independent enumeration found zero cyclic or mixed order-64 dual codes of distance at least 5, and the counting
+arguments and the replay of the binary census passed. **Combined refereed theorem: no AME(8,4) state is supported inside
+any coset of an order-1,024 subgroup of G_1 × … × G_8, for any abelian order-4 site groups G_i.** With the index-1 and
+index-2 results (r5s2 and the nogo-index12 audit), every subgroup-coset support of size 256, 512 or 1,024 is now
+excluded. Not covered: nonlinear (non-coset) supports, other sizes, unrestricted AME(8,4). Not a Left to Solve
+submission. Team trial v3 plus proof audit: this was the exact team's most productive output (two refereed theorems
+for about 1,300 credits of team and audit time).

@@ -1,0 +1,7 @@
+classes.jsonl SHA-256 34baa3ef02189246af8d270c8898d37ebf9646fe92a3c7218a673ad93c6566d2
+classes.sqlite SHA-256 44d728a87da90665ad0cce7c6154363fef1af2807f0db41b9578a2fb6bd43847
+Physical classes = distinct SQLite class keys: 1579
+Eight-site binary-rank profiles: {(2, 2, 2, 2, 2, 2, 2, 2): 1579}
+Minimum nonzero site weights: {5: 1579}
+Minimum residual subspace size, class keys: {4: 1579}
+Minimum residual subspace size, all listed rooted keys: {4: 51335}

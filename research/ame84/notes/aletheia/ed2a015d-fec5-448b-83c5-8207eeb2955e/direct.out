@@ -1,0 +1,18 @@
+r=1: occupied words per cyclic map on 2B / B[2]: [0, 1] [0, 16]
+r=1: minimum z from 2B=5, |B[2]|=32; surviving z: [5, 6, 7, 8] [] []
+r=2: occupied words per cyclic map on 2B / B[2]: [0, 2] [0, 8]
+r=2: minimum z from 2B=8, |B[2]|=16; surviving z: [8] [8] []
+r=3: occupied words per cyclic map on 2B / B[2]: [0, 4] [0, 4]
+r=3: minimum z from 2B=9, |B[2]|=8; surviving z: [] [] []
+shortened size 16: lower 75 > upper 72
+shortened size 32: lower 155 > upper 144
+shortened size 64: lower 315 > upper 288
+120 frame-free spectra, first invalid dual coefficient: {1: 114, 2: 5, 3: 1}
+All-Klein positive control (21 maps), join = scalar brute force: (21, 152, 462, 610)
+127 distinct first-four-site hyperplanes: 10 fail the site ranks.
+(b,k)=(0, 2): 27 hyperplanes; prefixes of lengths 5,6,7,8: (108, 720, 240, 0)
+(b,k)=(0, 3): 27 hyperplanes; prefixes of lengths 5,6,7,8: (214, 4344, 5688, 0)
+(b,k)=(1, 1): 9 hyperplanes; prefixes of lengths 5,6,7,8: (72, 252, 192, 0)
+(b,k)=(1, 2): 27 hyperplanes; prefixes of lengths 5,6,7,8: (144, 2160, 1536, 0)
+(b,k)=(1, 3): 27 hyperplanes; prefixes of lengths 5,6,7,8: (284, 7232, 10760, 0)
+Complete count at length eight: zero.

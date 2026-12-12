@@ -26,6 +26,10 @@ index-4 binary-additive supports (z = 0), with any phases ([theorem and audit](n
 [referee report](notes/aletheia/fde80ef3-27c7-4640-bbe5-bfc9c2ade798/review_1.md)). Computer-assisted; does not cover cyclic or mixed
 site groups, nonlinear arrays, or AME(8,4) in general.
 
+**Extended (2026-12-12, refereed):** cyclic or mixed index-4 additive supports do not exist ([audit](notes/aletheia/ed2a015d-fec5-448b-83c5-8207eeb2955e/review_1.md)),
+so no AME(8,4) state is supported inside any coset of an order-1,024 subgroup for any abelian order-4 site groups.
+With the earlier index-1 and index-2 results, all subgroup-coset supports of size 256, 512 or 1,024 are excluded.
+
 **Restart reference run:** neither cold-search island beat 0.5059. For the 512-word equality
 case, the independent referee upheld two local six-word phase exclusions, but the full branch
 remains open. See the [referee's corrections and exact scope](notes/aletheia/8b1a2379-587b-4fb2-99ec-b67fcb4221b4/review_2.md).
