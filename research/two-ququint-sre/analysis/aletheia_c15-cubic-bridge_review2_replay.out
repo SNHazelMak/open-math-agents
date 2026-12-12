@@ -1,0 +1,57 @@
+certify: replay equals archive apart from timings
+certify2: replay equals archive apart from timings
+review1_interval: replay equals archive apart from timings
+
+archive
+Uniform phase starts: 9/291 at 0.9621467481
+explore
+  mu=0.0: n=301 best tr s^3=0.9621467481; top5=[0.962147, 0.962147, 0.962147, 0.962147, 0.962147]
+  mu=10.0: n=2 best tr s^3=0.9621467481; top5=[0.962147, 0.962147]
+  mu=1000.0: n=62 best tr s^3=0.9621467481; top5=[0.962147, 0.962147, 0.962147, 0.962147, 0.962147]
+  total cpu 270.4s
+explore2
+  random ascents: 100
+  M1 (numerical) = 120.6142793462; 24 sqrt26 = 122.3764683262; Lambda = 0.9861762523
+  l3 minimisation: 195 starts, min sum|c|^3 = 4.8000000000 (Alltop 24/5 = 4.8); #within 1e-8 of 4.8: 15; next values [4.8      4.972664 4.999918 5.000221 5.0054  ]
+  total cpu 220.0s
+explore3
+  re-polished best: tr s^3 = 0.9621467481029, max|grad| = 2.18e-10
+  max over hops: 0.9621467481028846  improvement over best: 1.1102230246251565e-16
+  Haar-flat starts: n=167, max=0.9621467481, #>0.9621=9
+  total cpu 95.1s
+
+.review1
+Uniform phase starts: 9/273 at 0.9621467481
+explore
+  mu=0.0: n=283 best tr s^3=0.9621467481; top5=[0.962147, 0.962147, 0.962147, 0.962147, 0.962147]
+  mu=10.0: n=2 best tr s^3=0.9621467481; top5=[0.962147, 0.962147]
+  mu=1000.0: n=63 best tr s^3=0.9621467481; top5=[0.962147, 0.962147, 0.962147, 0.962147, 0.962147]
+  total cpu 270.6s
+explore2
+  random ascents: 91
+  M1 (numerical) = 120.6142793462; 24 sqrt26 = 122.3764683262; Lambda = 0.9861762523
+  l3 minimisation: 214 starts, min sum|c|^3 = 4.8000000000 (Alltop 24/5 = 4.8); #within 1e-8 of 4.8: 16; next values [4.8      4.972664 4.999918 5.000221 5.0054  ]
+  total cpu 220.1s
+explore3
+  re-polished best: tr s^3 = 0.9621467481029, max|grad| = 2.18e-10
+  max over hops: 0.9621467481028846  improvement over best: 1.1102230246251565e-16
+  Haar-flat starts: n=112, max=0.9621467481, #>0.9621=4
+  total cpu 95.3s
+
+.review2
+Uniform phase starts: 11/318 at 0.9621467481
+explore
+  mu=0.0: n=328 best tr s^3=0.9621467481; top5=[0.962147, 0.962147, 0.962147, 0.962147, 0.962147]
+  mu=10.0: n=2 best tr s^3=0.9621467481; top5=[0.962147, 0.962147]
+  mu=1000.0: n=73 best tr s^3=0.9621467481; top5=[0.962147, 0.962147, 0.962147, 0.962147, 0.962147]
+  total cpu 271.4s
+explore2
+  random ascents: 106
+  M1 (numerical) = 120.6142793462; 24 sqrt26 = 122.3764683262; Lambda = 0.9861762523
+  l3 minimisation: 261 starts, min sum|c|^3 = 4.8000000000 (Alltop 24/5 = 4.8); #within 1e-8 of 4.8: 20; next values [4.8      4.972664 4.999918 5.000221 5.0054  ]
+  total cpu 220.0s
+explore3
+  re-polished best: tr s^3 = 0.9621467481029, max|grad| = 2.18e-10
+  max over hops: 0.9621467481028846  improvement over best: 1.1102230246251565e-16
+  Haar-flat starts: n=127, max=0.9621467481, #>0.9621=5
+  total cpu 95.2s

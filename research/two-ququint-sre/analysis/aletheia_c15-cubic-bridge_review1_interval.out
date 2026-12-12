@@ -1,0 +1,9 @@
+independent cubic: [0.962146748102884780768644195725925316205917400 +/- 4.03e-46]
+cubic is strictly BELOW the original certificate's printed strict lower bound
+all 625 direct parity inequalities verified
+floating parity cluster counts (size: multiplicity): [(1, 1), (3, 8), (6, 100)]
+cluster-preserving affine maps (bracket multiplier, order): [(-1, 2), (-1, 6), (-1, 6), (1, 1), (1, 3), (1, 3)]
+only identity can preserve all parity values of the exact dyadic witness
+dyadic witness phase derivative at (0, 0, 0, 1) (nonstationary): [7.758052267065192412766369e-12 +/- 5.18e-38]
+L1 minus draft center: [2.919462754257782090041401e-24 +/- 2.46e-49]
+all quoted decimal caps verified using rational comparisons and balls

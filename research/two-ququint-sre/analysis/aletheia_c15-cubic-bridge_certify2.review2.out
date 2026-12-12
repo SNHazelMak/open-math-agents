@@ -1,0 +1,39 @@
+float |d|-r max deviation at stored point: 1.39e-16 (only used to read phases)
+tr sigma*  (exact value 1): [1.000000000000000000000000 +/- 3e-30]
+tr sigma*^2 (exact value 1): [1.000000000000000000000000 +/- 3e-30]
+tr sigma*^3 real part: [0.9621467481028847807686442 +/- 4.28e-27]
+tr sigma*^3 imag part (exact value 0): [+/- 1.25e-58]
+certified (exact rational test): tr sigma*^3 > 96214674810288478/10^17 : True
+Rayleigh quotient v^dag sigma* v / v^dag v (<= lambda_max): [0.9860962984639368422472137 +/- 1.25e-26]
+(float spectrum of sigma*: top 0.9860962985, second 0.1498305732, min -0.0328025380)
+max_w f(w) enclosure (the largest upper endpoint): [0.5155772197069170897843415 +/- 2.33e-26]
+min_w f(w) enclosure (the smallest lower endpoint): [-0.3567531420876687736422480 +/- 2.81e-26]
+hull of Im f(w) (exact value 0): [+/- 5.02e-59]
+certified: all 625 f(w) < 1 : True
+certified: all 625 f(w) > -1: True
+cpu so far 0.1s
+l1(phi): [120.6142793461521741546664 +/- 2.93e-24]
+P(phi): [0.07976017273592978730968617 +/- 2.88e-27]
+certified: l1(phi) > 120614/1000 : True
+certified: |l1(phi) - 120.6142793461521741546664| < 3e-24 : True
+certified: l1(phi) > 120.6142793461521741 : True
+l1(Alltop) (claimed exactly 120): [120.0000000000000000000000 +/- 3e-27]
+P(Alltop) - 49/625 (claimed exactly 0): [+/- 3.06e-59]
+delta_max := 1 - (certified lower bound of tr sigma*^3): [0.03785325189711522000000000 +/- 1e-31]
+eta(delta_max) upper: [0.1513998607042534057174708 +/- 2.77e-26]
+max output of cubic bridge A: 1/13 + eta(delta_max)^2/26 (upper): [0.07780468914697182055985652 +/- 3.65e-27]
+max output of crude bridge 1/13 + delta_max/91: [0.07733904672414412329670330 +/- 3.30e-27]
+max output of c14 Prop.5: 1/13 + delta_max^2/234: [0.07692920029350079682479477 +/- 9.7e-29]
+certified: cubic bridge A can never reach 49/625: True
+max output of l1-Hoelder bridge B: (1 + 24^3/l1(phi)^2)/25 (upper): [0.07800985945871623113598990 +/- 2.77e-27]
+certified: Hoelder bridge B can never reach 49/625: True
+Lambda lower bound (1 + 120.6142793461521741/sqrt26)/25: [0.9861762523137863573607058 +/- 2.39e-27]
+certified: phi(0.151399860704254) > delta_max : True
+certified: cubic Prop.2 cap < 77804689147/1000000000000 : True ; and cap < 49/625 : True
+certified: crude cap < 193347617/2500000000 : True ; and cap < 49/625 : True
+certified: c14 Prop.5 cap < 769292003/10000000000 : True ; and cap < 49/625 : True
+certified: Hoelder cap < 156019719/2000000000 : True ; and cap < 49/625 : True
+certified: Rayleigh > 0.98609629846 : True
+certified: Lambda > 0.98617625231 : True
+49/625 - 1/13 = 12/8125: [0.001476923076923076923076923 +/- 7.70e-29]
+total cpu 0.2s
