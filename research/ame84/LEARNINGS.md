@@ -477,3 +477,33 @@ exclusion, so it is not a Left to Solve submission and not posted. Recorded in `
 
 Spend: about **9,397 of 11,000** (8,681 + 716.49). Team v2 has at most 784 of its limit left, so after it
 finishes at most about 819 remain.
+
+**2026-12-12 ~01:30 Pacific: team trial v2 `ca83a689` complete (3 sessions, 1,251.43 credits).**
+
+| Session | Symmetry (Opus) | Floor (Sol) | Exact (Astra) | Global best after |
+|---|---:|---:|---:|---:|
+| 1 | 0.484879 | 0.489385 | (copy) | 0.4848787 |
+| 2 | **0.477134** | 0.483441 | (copy) | 0.4771342 |
+| 3 | 0.477134 | **0.4771070** | (copy) | **0.4771070263198721** |
+
+Session 3's best (floor team, polish of the shared state) was verified by engine.core and by independent code
+over 70 cut orientations: 0.4771070263198717. Adopted: `evo/best_state.npy` = `teams/ca83a689-…/floor/verified_s3.npy`
+(sha256 a436de6e…); the previous state is in `evo/best_state_prev_0.47713.npy`.
+
+**Rule refinement (materiality threshold).** Session 3 lowered the record by only **2.7e-5** (polish), and all
+full-space kicks in the symmetry team's session 3 (eps 0.04–0.12) returned above the record (`hop3_log_3.jsonl`).
+Counting that as progress would let polishing reset the stall counters indefinitely. **From session 3 on, only an
+improvement of at least 1e-3 in the global best resets the streaks**; smaller verified improvements are adopted as
+the incumbent but the round counts as flat. Streaks: approach (teams) **1**, overall **1**.
+
+**What the team trial taught.** (1) The order-6 LU-twisted symmetry ansatz found a new basin (0.5059 → 0.4894),
+and full-space kicks then lowered it further (→ 0.4771). Better states keep *less* of the twisted symmetry
+(fitted overlaps 1.0, 0.91, about 0.68), so the symmetry is a **basin finder, not the answer**. (2) Small full-space kicks
+now stall at 0.4771: the next mechanism needs larger or structured moves, for example a new symmetry ansatz from
+the 0.4771 state, or other admissible cycle types. (3) Pinning A_3 = 0 on the defect triples hurt (0.54–0.55), and
+lower triple weights do not track lower max cut error. (4) Unattended jobs cost about 1,250 credits for 3 sessions × 3
+teams, versus about 735 per 15 minutes when agents watched their own jobs. (5) The exact team's computation, once audited,
+gave a real theorem; its own "certified" label hid one wrong reason.
+
+Spend: about **9,433 of 11,000** (all runs final). About 1,567 remain: enough for one more 3-session team trial
+(about 1,250), not for the 2,000 ceiling.

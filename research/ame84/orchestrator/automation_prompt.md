@@ -26,7 +26,8 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    seed, timer tick, failed run, retry or proof review. Pass `stop_after_flat = 3 - approach streak`
    so the lane stops by itself when the approach stalls.
    Compare the best individual saved state on all 35 cuts using `engine.core.Problem(8, 4)`.
-   A reproducibly lower global error resets both the per-approach and overall streaks; otherwise
+   A reproducibly lower global error **by at least 1e-3** resets both streaks (smaller verified gains are adopted as the
+   incumbent but the round counts as flat; rule added 2026-12-12 after a 2.7e-5 polish gain); otherwise
    increment both. Don't use rounded displays, program medians, or an improvement on a worse local
    parent. Track proof progress separately. Before any pivot or new launch, if the overall streak is
    **30 or more consecutive flat search rounds**, pause the entire pilot: checkpoint results and
@@ -96,3 +97,4 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
 - 0.5059005532295359: r6s1 warm continuation, 2026-12-10 (`evo/best_state_prev_0.5059.npy`).
 - **0.4893868541594765**: LU-twisted H6 symmetry team, 2026-12-11 22:01 (`evo/best_state.npy`;
   verified with engine.core and with independent code over all 70 cut orientations). Both streaks reset to 0.
+- **0.4771342366652221**: team v2 symmetry session 2. **0.4771070263198721**: team v2 floor session 3 (polish; counted flat).

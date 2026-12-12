@@ -1,10 +1,10 @@
 {
- "max_err": 0.4771342366652221,
- "from": "teams/ca83a689-b37d-483d-9928-ee5b6cd96469/symmetry/verified_s2.npy",
- "cid": "team-symmetry session 2 (team trial v2 ca83a689)",
- "sha256": "944273697d3cab346dac3fd8a38e311ee5669ebe918cf922d0edca1bd74411d0",
+ "max_err": 0.4771070263198721,
+ "from": "teams/ca83a689-b37d-483d-9928-ee5b6cd96469/floor/verified_s3.npy",
+ "cid": "team-floor session 3 (team trial v2 ca83a689): polish + full-space kicks of the shared 0.477134 state",
+ "sha256": "a436de6ef8744c8587af2678372d320f5cc3f16299e77ccc57b3aee907c17745",
  "previous": {
-  "max_err": 0.4893868541594765,
-  "file": "evo/best_state_prev_0.4894.npy"
+  "max_err": 0.4771342366652221,
+  "file": "evo/best_state_prev_0.47713.npy"
  }
 }

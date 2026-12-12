@@ -9,7 +9,7 @@ live in `notes/`; numbers here should be traceable to `leaderboard.jsonl` / `run
 
 ## Progress
 
-**Best error so far: max_err = 0.477134** (2026-12-12, team trial v2, symmetry team session 2: full-space kicks and re-descent from the twisted-symmetric basin). Earlier on 2026-12-11: **0.489387** (Quantum Agents-style team trial, symmetry team: the 0.5059 state
+**Best error so far: max_err = 0.477107** (2026-12-12, team trial v2: symmetry team found 0.477134 via full-space kicks from the twisted-symmetric basin; floor team polished it to 0.477107 in session 3). Earlier on 2026-12-11: **0.489387** (Quantum Agents-style team trial, symmetry team: the 0.5059 state
 fitted to an exactly LU-twisted symmetry under an order-6 group, (0 5 7)(1 2 3) plus an involution, then
 minimax descent inside that subspace; verified on all 35 cuts by two independent codes). Previous: **0.5059** (r6s1, GPT-6.2 Sol, hash aff9255b5a, seed 0, run 20261210-013736_r6s1;
 Σerr² 8.22, all 35 cuts full rank; 0 = AME state, numerical solutions reach ~1e-13). It is a 300 s, single-restart

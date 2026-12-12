@@ -73,3 +73,5 @@ The two 30-byte certificates reported by the moderator indeed contain **no theor
 * **Verified (exact):** Class 81188303121625: 8 of 28 distinct block disjunctions suffice after imposing the global lattice and verified theory lemmas. Each deletion is SAT in the Boolean relaxation; the full subformula is UNSAT. DIMACS file: `s3_81188303121625.cnf.gz`. Reproduce: `& $p -B "$d\audit_s3.py"`.
 
 * **Verified (exact):** Class 81189031227575: 5 of 28 distinct block disjunctions suffice after imposing the global lattice and verified theory lemmas. Each deletion is SAT in the Boolean relaxation; the full subformula is UNSAT. DIMACS file: `s3_81189031227575.cnf.gz`. Reproduce: `& $p -B "$d\audit_s3.py"`.
+
+* **Verified (exact replay):** S3 per-class checkpoint counts on the supplied census: {'certified none': 1579}. This does not classify states outside these supports. Reproduce: `& $p -B "$d\audit_s3.py"`.
