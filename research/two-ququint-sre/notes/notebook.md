@@ -115,3 +115,151 @@ The matching witness is independently replayed by `py -m analysis.team_sdp_r6_ex
 `analysis/team_conference_r6_rerun.out` records the exact equality and PSD checks over
 $\mathbb Q(\sqrt5)$ with annihilators of degrees 2 and 12. This is a pseudomoment,
 not an actual SIC fiducial; the result does not include the two supplementary amplitude cones.
+
+## Round 7 — exact pinned SDP and local obstructions
+
+### Degree-six characteristic SDP on the SIC face
+
+The pinned relaxation reduces exactly to 15 Hermitian cones of order at most 221.
+In charge $q=0$ the orders are $88,89,122,130,221$; for a nonzero charge
+representative they are $88$ twice, $89$ twice, $122$ three times,
+$130$ twice, and $221$ once. There are 17,363 nonconstant moment variables
+after the opposite-pair substitutions and before the affine equations.
+The reduction is of the **necessary** SDP, not an equivalence to existence
+of a physical fiducial. Neither feasibility nor infeasibility is certified.
+See the [conference proof audit](teams/conference_7.md#sdp--exact-reduction-no-certificate)
+and the exact SDP computations replayed there.
+
+### Flat row Fourier matrices and the Haar obstruction
+
+Let $t=1/26$, and set $X_j=\sum_k\omega^{jk}\rho_k$ for the local blocks
+in Round 6. With the unphased second-factor Weyl $O_w=X^{u_2}Z^{v_2}$,
+the corresponding local characteristic is exactly $\operatorname{tr}(X_j O_w)$.
+This follows by writing the trace on each row, where the first-ququint
+modulation contributes $\omega^{jk}$. Thus exact zero variance is equivalent
+to $|\operatorname{tr}(X_j O_w)|^2=t$ for all $(j,w)\ne(0,0)$, with
+$\operatorname{tr}X_0=1$ and inverse-Fourier blocks
+$\rho_k=5^{-1}\sum_j\omega^{-jk}X_j$ PSD of rank one. The weights are strictly
+positive by the two-circle argument in Round 6, so rank one (not merely rank
+at most one) is necessary. Conversely these inverse blocks factor as weighted
+pure rows and assemble a unit $\psi$ giving the prescribed characteristics.
+Weyl Parseval gives $\|X_j\|_F^2=5t$ for $j\ne0$ and
+$\|X_0\|_F^2=(1+24t)/5=5/13$. Fourier-transforming
+$\rho_k^2=\operatorname{tr}(\rho_k)\rho_k$ and multiplying by $5$ gives
+$\sum_{b+c=j}X_b X_c=\sum_{b+c=j}\operatorname{tr}(X_b)X_c$.
+The $j=0$ trace is the consistent identity
+$5/13+4\cdot5t=1+4t=5\sum_k r_k^2$; this is not a contradiction.
+
+For Haar unit vectors $\varphi$ in dimension $d$,
+$\mathbb E[(\varphi\varphi^\dagger)^{\otimes2}]=(I+F)/(d(d+1))$.
+Indeed coordinate-phase invariance kills entries unless the two
+coordinate multisets agree. Permutation invariance leaves one diagonal
+fourth moment $\alpha$ and one distinct-index moment $\beta$.
+Replacing one coordinate by the normalized sum of two coordinates yields
+$\alpha=(2\alpha+4\beta)/4$; expanding the square of the unit norm gives
+$d\alpha+d(d-1)\beta=1$. These determine the displayed matrix.
+A nonidentity Weyl has zero trace (no fixed points if it shifts, and
+otherwise a nontrivial character sum), and its squared
+Hilbert–Schmidt norm is $d$. Hence the two-copy Haar average gives
+$\mathbb E|\langle\varphi|O_z|\varphi\rangle|^2=1/(d+1)$ at every
+nonidentity Weyl.
+
+In dimension 25 this is precisely the flat local target. More strongly,
+fix any weight profile on the two-circle torus and take independent
+dimension-5 Haar unit vectors in the five rows. Phase and permutation
+invariance and unit trace give a one-copy mean of $I/5$. Thus for
+nonzero $w$ the one-row characteristic has mean zero and squared
+absolute mean $1/6$.
+Independence makes all cross-row terms vanish, so the squared local
+characteristic averaged at every $(j,w)$ with $w\ne0$ is
+$\sum_k r_k^2/6=(1+4t)/30=t$. For $w=0$ the weight Fourier
+magnitudes already equal the target, with value 1 at the origin.
+These are averages of actual two-copy points, so they belong to any
+convex feasible set containing those points. If the relaxation
+evaluates the squared residuals of the **averaged** characteristics,
+it has value zero at this moment, including at every fixed weight
+on the torus. This is not an obstruction to averaging the squared
+residuals themselves or to nonconvex use of the two-copy variables.
+
+### Full SIC face as a rational matrix residual
+
+On two copies of the 25-dimensional space use
+$C|x,y\rangle=|(x+y)/2,(x-y)/2\rangle$, with coordinates $s,d\in\mathbb F_5^2$.
+For $\xi=C(\psi\otimes\psi)$ put $B=\operatorname{tr}_s|\xi\rangle\langle\xi|$
+and $J|d\rangle=|-d\rangle$. The shift and phase of
+$C(W_{u,v}\otimes W_{-u,-v})C^\dagger$ are $d\mapsto d+u$ and
+$\omega^{u\cdot v+2v\cdot d}$, so it equals $I\otimes W_{u,2v}$.
+Thus $q(u,v)=\operatorname{tr}(B W_{u,2v})$. Summing over $v$ in
+$\sum_{u,v}W_{u,v}$ enforces $d+3u=0$ and sends $d$ to $-d$; the
+sum is $25J$. Weyl orthogonality then shows that the coefficients of
+$t(I+J)$ are 1 at the identity and $t$ elsewhere. Applying Weyl
+Parseval to $B-t(I+J)$ and using the Round 6 global variance identity gives
+$$P-1/13=\|B-t(I+J)\|_F^2.$$
+The copy swap becomes $J$, so $\xi$ uses only the 13-dimensional even
+relative space. There $B$ must be $I_{13}/13$ for a SIC. Equivalently,
+the $25$-by-$13$ array with columns $\psi(s)^2$ and
+$\sqrt{2}\,\psi(s+d)\psi(s-d)$ for the 12 nonzero pairs $\{d,-d\}$
+must have Gram matrix $I_{13}/13$ (the Gram is the transpose of $B$
+in these coordinates). Equivalently remove the $\sqrt2$ factors
+and use target Gram diagonal $(1/13,1/26,\ldots,1/26)$.
+The resulting equations have rational coefficients in the real and
+imaginary amplitudes. No
+infeasibility follows just from the isometry condition without enforcing
+the displayed product structure.
+
+### Exact block sizes for the proposed local four-copy PPT test
+
+Let $Y$ be a positive trace-one moment on $\operatorname{Sym}^4(\mathbb C^{25})$
+with $Y^\Gamma\succeq0$, where $\Gamma$ transposes the last two factors.
+Pure-copy projectors satisfy both PSD requirements, as transposition
+on those factors replaces their vector by its conjugate. The local
+objective operator in dead end 10 is invariant under simultaneous row
+phases and second-ququint Weyls: row phases commute with every local
+$O_z$, and Weyl conjugation multiplies $O_z$ by a phase canceled in
+each term. Twirling preserves feasibility and the objective: a twirl
+conjugation $U^{\otimes4}$ becomes $U^{\otimes2}\otimes\overline U^{\otimes2}$
+on $Y^\Gamma$.
+
+- On $Y$, a row multiplicity $m$ with $\sum m_i=4$ has dimension
+  $D_m=\prod_i\binom{m_i+4}{4}$ by counting symmetric monomials
+  in each row's five amplitudes. On such a sector the collective
+  second-ququint shift and modulation obey $ZX=\omega^4 XZ$ and
+  $X^5=Z^5=I$. Shifting the $Z$ eigenspaces with $X$ cycles all five
+  eigenspaces; choosing one basis and its four translates identifies
+  the action with a five-dimensional Weyl factor times a multiplicity
+  space. A commuting matrix has the same block on every eigenspace
+  and no entries between different eigenspaces. Thus the PSD
+  orders are $D_m/5$. The multiplicity patterns $4,31,22,211,1111$
+  yield orders $14,35,45,75,125$ with counts $5,20,10,30,5$.
+- The partial-transpose support is contained in
+  $\operatorname{Sym}^2(\mathbb C^{25})\otimes\operatorname{Sym}^2(\mathbb C^{25})$:
+  the projector onto this larger space factors across the cut and
+  is real in the computational basis, so it still bounds the support
+  after partial transpose. Row characters are differences
+  $\delta=a-b$ of two multiplicity vectors of weight two. Each factor
+  is a five-dimensional Weyl module (the same cycle argument with
+  $\omega^2$) times a space of dimension $D_a/5=3$ for a double row
+  or 5 for two different rows. On the Weyl module tensored with its
+  conjugate, the action is conjugation on its matrix space. The Weyl
+  operators are a joint eigenbasis giving each character once. Therefore for
+  each $\delta$ each Weyl character has order
+  $\sum_{a-b=\delta}(D_a/5)(D_b/5)$. For $\delta=0$ the order is
+  $5\cdot3^2+10\cdot5^2=295$. For $\delta=e_i-e_j$ the shared unit
+  can be in row $i$, row $j$, or any of three other rows, giving
+  $2\cdot3\cdot5+3\cdot5^2=105$. Otherwise the positive weight of
+  $\delta$ is two and the two supports are disjoint, giving order
+  9 (two double rows), 15 (one double row), or 25 (two split rows).
+  Their respective counts are $5\cdot4=20$,
+  $2\cdot5\binom42=60$, and $\binom52\binom32=30$.
+  These are exact block sizes, not a solution of the PPT test.
+
+  An integer-amplitude witness, normalized by the square root of its
+  integer squared norm, proves $V_*<1/4000$ by the Round 6 three-matrix
+  formula. The exact fraction and cross-multiplication check are in
+  `analysis/team_conference_r7_local_witness.py` and its `.out`. This is
+  an **upper** bound on $V_*$, not a lower bound on $P$; see dead end 12
+  for the resulting limit on the line-averaging method.
+
+The exact cutoff for a bare symmetric four-copy bound and the explicit
+zero of the classical six-MUB relaxation are proved in
+[dead ends 10–11](dead_ends.md#round-7).

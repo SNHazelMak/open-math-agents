@@ -1,0 +1,44 @@
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 sector=0 stencil wall=18.279s
+charge=0 sector=1 stencil wall=4.223s
+charge=0 sector=2 stencil wall=1.974s
+charge=0 sector=5 stencil wall=3.674s
+charge=0 sector=27 stencil wall=1.764s
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 sector=0 stencil wall=11.400s
+charge=5 sector=1 stencil wall=3.810s
+charge=5 sector=2 stencil wall=1.839s
+charge=5 sector=5 stencil wall=4.368s
+charge=5 sector=25 stencil wall=6.174s
+charge=5 sector=26 stencil wall=5.462s
+charge=5 sector=27 stencil wall=2.917s
+charge=5 sector=50 stencil wall=2.798s
+charge=5 sector=51 stencil wall=2.616s
+charge=5 sector=52 stencil wall=5.801s
+charge=5 sector=75 stencil wall=3.535s
+charge=5 sector=76 stencil wall=3.851s
+charge=5 sector=77 stencil wall=6.220s
+charge=5 sector=100 stencil wall=7.359s
+charge=5 sector=101 stencil wall=5.332s
+charge=5 sector=102 stencil wall=3.034s
+charge=0 multiplier=0 columns=6 equations=1878
+charge=0 multiplier=1 columns=61 equations=19093
+charge=5 multiplier=0 columns=61 equations=19093
+charge=5 multiplier=5 columns=61 equations=19093
+charge=5 multiplier=10 columns=61 equations=19093
+charge=5 multiplier=15 columns=61 equations=19093
+charge=5 multiplier=20 columns=61 equations=19093
+charge=5 multiplier=1 columns=1129 equations=353377
+charge=5 multiplier=125 columns=1185 equations=370905
+charge=5 multiplier=250 columns=1185 equations=370905
+charge=5 multiplier=375 columns=1185 equations=370905
+charge=5 multiplier=500 columns=1185 equations=370905
+exact affine representation 1953433 equations, 17363 nonconstant variables preparation=155.183s
+iteration=0 scaled negative-spectrum penalty=0.00273076695882 scaled min eigenvalue=-0.0493079269638 max affine residual=1.41e-14
+descent step=2.5587e-05 wall=35.742s
+iteration=1 scaled negative-spectrum penalty=0.000172982769749 scaled min eigenvalue=-0.0177599716905 max affine residual=1.64e-14
+descent step=7.2235e-05 wall=38.972s
+iteration=2 scaled negative-spectrum penalty=4.22760229063e-06 scaled min eigenvalue=-0.00290233111818 max affine residual=1.91e-14
+descent step=1.4067e-05 wall=33.515s
+iteration=3 scaled negative-spectrum penalty=2.66245402001e-20 scaled min eigenvalue=-1.64176473436e-10 max affine residual=1.91e-14
+numerical conic attempt total wall=265.902s

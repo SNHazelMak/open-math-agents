@@ -1,0 +1,3 @@
+two-qudit nonzero labels with tr O_z != 0: 0
+one-qudit nonzero labels with tr O_w != 0: 0
+E|c(z)|^2 (Haar, d=25) = 1/26  ; product-Haar A_0 = 1/26 = t? True

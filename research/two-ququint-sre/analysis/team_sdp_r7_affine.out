@@ -1,0 +1,14 @@
+charge=0 multiplier=0 columns=6 equations=1878
+charge=0 multiplier=1 columns=61 equations=19093
+charge=5 multiplier=0 columns=61 equations=19093
+charge=5 multiplier=5 columns=61 equations=19093
+charge=5 multiplier=10 columns=61 equations=19093
+charge=5 multiplier=15 columns=61 equations=19093
+charge=5 multiplier=20 columns=61 equations=19093
+charge=5 multiplier=1 columns=1129 equations=353377
+charge=5 multiplier=125 columns=1185 equations=370905
+charge=5 multiplier=250 columns=1185 equations=370905
+charge=5 multiplier=375 columns=1185 equations=370905
+charge=5 multiplier=500 columns=1185 equations=370905
+exact affine representation 1953433 equations, 17363 nonconstant variables preparation=34.921s
+numerical affine LSQR stop=1 iters=78 max residual=1.40938272668e-14 l2 residual=6.45626119736e-13; wall=23.774s

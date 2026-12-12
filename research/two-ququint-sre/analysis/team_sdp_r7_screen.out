@@ -1,0 +1,3 @@
+charge=[0, 0, 0, 0] ordered trace=4375/169; numerical pin kernel codim=168; min(trace*projector_diagonal/required_diagonal)=4.84615384615 at [0, 0, 0]; wall=2.184s
+charge=[0, 0, 1, 0] ordered trace=439375/17576; numerical pin kernel codim=168; min(trace*projector_diagonal/required_diagonal)=43.6218859847 at [5, 5, 20]; wall=2.198s
+Screen only: ratios below one could motivate exact infeasibility checks; passing is not joint SDP feasibility.

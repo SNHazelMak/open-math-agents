@@ -13,3 +13,6 @@
 - Godsil & Roy, quant-ph/0511004 (equiangular lines, MUBs, spin models). Whether SICs covariant under the
   elementary-abelian Heisenberg group of F_5^4 exist in d=25: NOT resolved here; numerics (4000 starts) never get
   near P = 1/13 (min 49/625).
+
+## Round 7 (literature team)
+Zhu 1003.3591 requires prime d (25 not prime); Godsil-Roy 2009 gives constructions only; 2603.09155 is conjectural (min non-local magic); 2512.19657 gives critical-point (extremality) statements only; 2607.07197 d=5 numerical. No improvement of 1/13 found. See notes/teams/literature/round7.md.

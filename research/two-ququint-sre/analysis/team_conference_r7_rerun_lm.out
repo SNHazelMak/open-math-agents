@@ -1,0 +1,8 @@
+=== -m analysis.team_analytic_r7_lm ===
+jac check 5.12128459136948e-10
+best V = 2.463623e-04 over 2261 LM runs
+best V = 2.463623e-04 over 2186 LM runs
+best V = 2.463623e-04 over 2226 LM runs
+best V = 5.908714e-04 over 2159 LM runs
+exit=0
+

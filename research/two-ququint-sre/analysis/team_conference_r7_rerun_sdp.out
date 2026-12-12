@@ -1,0 +1,152 @@
+=== -m analysis.team_sdp_r7_gram ===
+charge=[0, 0, 0, 0] order=65417 row orbits=6 sizes=[1, 312, 624, 12480, 26000, 26000]
+charge=[0, 0, 1, 0] order=65417 row orbits=61 sizes=[1, 1, 1, 1, 1, 1, 1, 60, 60, 60, 60, 60, 120, 120, 120, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 1000, 1000, 1500, 1500, 1500, 1500, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000]
+compressed order=13689 shear block orders/multiplicities=[(88, 40), (89, 12), (122, 60), (130, 12), (221, 1)]
+exact structural audit wall=16.863s
+exit=0
+
+=== -m analysis.team_sdp_r7_counts ===
+cycles=(1, 1, 1, 1, 1, 1) multiplicity=1 fixed ordered orbits by rank=[1, 781, 101530, 2517944, 9684400]
+cycles=(1, 1, 1, 1, 2) multiplicity=15 fixed ordered orbits by rank=[1, 157, 4186, 22568, 12400]
+cycles=(1, 1, 1, 3) multiplicity=40 fixed ordered orbits by rank=[1, 31, 160, 248, 496]
+cycles=(1, 1, 2, 2) multiplicity=45 fixed ordered orbits by rank=[1, 37, 346, 992, 496]
+cycles=(1, 1, 4) multiplicity=90 fixed ordered orbits by rank=[1, 9, 30, 40, 16]
+cycles=(1, 2, 3) multiplicity=120 fixed ordered orbits by rank=[1, 7, 16, 32, 16]
+cycles=(1, 5) multiplicity=144 fixed ordered orbits by rank=[1, 1, 5, 4, 20]
+cycles=(2, 2, 2) multiplicity=15 fixed ordered orbits by rank=[1, 37, 346, 992, 496]
+cycles=(2, 4) multiplicity=90 fixed ordered orbits by rank=[1, 9, 30, 40, 16]
+cycles=(3, 3) multiplicity=40 fixed ordered orbits by rank=[1, 1, 130, 104, 520]
+cycles=(6,) multiplicity=120 fixed ordered orbits by rank=[1, 1, 10, 8, 16]
+sextic variables before pin/affine elimination=18207
+pin-normal-form orbit counts by residual degree 0..6=[1, 0, 0, 4, 18, 318, 17023]
+exact orbit count wall=1.646s
+exit=0
+
+=== -m analysis.team_sdp_r7_orbits ===
+orbit lookup size=18207 pin-normal-form=[1, 0, 0, 4, 18, 318, 17023] wall=3.099s
+exact orbit lookup audit wall=4.544s
+exit=0
+
+=== -m analysis.team_sdp_r7_bases ===
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge basis wall=8.090s
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge basis wall=8.157s
+exact modular basis audit wall=16.253s
+exit=0
+
+=== -m analysis.team_sdp_r7_cones ===
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 shear character=0 exact order-12 submatrix terms=711
+charge=0 shear character=1 exact order-12 submatrix terms=5261
+charge=0 shear character=29 exact order-12 submatrix terms=5587
+charge=0 shear character=124 exact order-12 submatrix terms=16502
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 shear character=0 exact order-12 submatrix terms=804
+charge=5 shear character=1 exact order-12 submatrix terms=5836
+charge=5 shear character=29 exact order-12 submatrix terms=6616
+charge=5 shear character=124 exact order-12 submatrix terms=27429
+exact cone assembly audit wall=20.909s
+exit=0
+
+=== -m analysis.team_sdp_r7_screen ===
+charge=[0, 0, 0, 0] ordered trace=4375/169; numerical pin kernel codim=168; min(trace*projector_diagonal/required_diagonal)=4.84615384615 at [0, 0, 0]; wall=1.651s
+charge=[0, 0, 1, 0] ordered trace=439375/17576; numerical pin kernel codim=168; min(trace*projector_diagonal/required_diagonal)=43.6218859847 at [5, 5, 20]; wall=1.719s
+Screen only: ratios below one could motivate exact infeasibility checks; passing is not joint SDP feasibility.
+exit=0
+
+=== -m analysis.team_sdp_r7_affine --iterations 80 --candidate C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-cautious-umbrella\research\two-ququint-sre\analysis\conference-r7-myk2m9tg\candidate.npy ===
+charge=0 multiplier=0 columns=6 equations=1878
+charge=0 multiplier=1 columns=61 equations=19093
+charge=5 multiplier=0 columns=61 equations=19093
+charge=5 multiplier=5 columns=61 equations=19093
+charge=5 multiplier=10 columns=61 equations=19093
+charge=5 multiplier=15 columns=61 equations=19093
+charge=5 multiplier=20 columns=61 equations=19093
+charge=5 multiplier=1 columns=1129 equations=353377
+charge=5 multiplier=125 columns=1185 equations=370905
+charge=5 multiplier=250 columns=1185 equations=370905
+charge=5 multiplier=375 columns=1185 equations=370905
+charge=5 multiplier=500 columns=1185 equations=370905
+exact affine representation 1953433 equations, 17363 nonconstant variables preparation=28.139s
+numerical affine LSQR stop=1 iters=78 max residual=1.40938272668e-14 l2 residual=6.45626119736e-13; wall=16.281s
+exit=0
+
+=== -m analysis.team_sdp_r7_spectrum --candidate C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-cautious-umbrella\research\two-ququint-sre\analysis\conference-r7-myk2m9tg\candidate.npy ===
+charge=0 inequivalent cones=5 order/count=[(88, 1), (89, 1), (122, 1), (130, 1), (221, 1)] reps=[0, 1, 2, 5, 27]
+charge=0 cones after conjugation=5 order/count=[(88, 1), (89, 1), (122, 1), (130, 1), (221, 1)] reps=[0, 1, 2, 5, 27]
+charge=5 inequivalent cones=16 order/count=[(88, 4), (89, 3), (122, 5), (130, 3), (221, 1)] reps=[0, 1, 2, 5, 25, 26, 27, 50, 51, 52, 75, 76, 77, 100, 101, 102]
+charge=5 cones after conjugation=10 order/count=[(88, 2), (89, 2), (122, 3), (130, 2), (221, 1)] reps=[0, 1, 2, 5, 25, 26, 27, 50, 51, 52]
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 char=0 order=221 min=-9.771602592e-08 max=0.003853074592 negative<-1e-10=7 wall=16.845s
+charge=0 char=1 order=130 min=-3.780122595e-08 max=5.645521112e-06 negative<-1e-10=1 wall=6.718s
+charge=0 char=2 order=89 min=-1.626797762e-08 max=4.668871676e-06 negative<-1e-10=1 wall=2.810s
+charge=0 char=5 order=122 min=-2.159258796e-08 max=4.11500205e-06 negative<-1e-10=1 wall=5.403s
+charge=0 char=27 order=88 min=2.15986395e-12 max=1.69280184e-06 negative<-1e-10=0 wall=2.486s
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 char=0 order=221 min=-2.095389208e-07 max=0.000409126732 negative<-1e-10=2 wall=17.603s
+charge=5 char=1 order=130 min=-2.710344418e-17 max=1.922054018e-05 negative<-1e-10=0 wall=6.524s
+charge=5 char=2 order=89 min=-3.268221932e-17 max=9.17832243e-06 negative<-1e-10=0 wall=2.902s
+charge=5 char=5 order=122 min=-2.663595903e-17 max=1.581348704e-05 negative<-1e-10=0 wall=5.760s
+charge=5 char=25 order=130 min=-2.842405628e-17 max=1.513617302e-05 negative<-1e-10=0 wall=6.540s
+charge=5 char=26 order=122 min=-2.737912236e-21 max=1.147869794e-05 negative<-1e-10=0 wall=5.698s
+charge=5 char=27 order=88 min=2.146474543e-11 max=1.609325714e-06 negative<-1e-10=0 wall=2.826s
+charge=5 char=50 order=89 min=-2.768962778e-17 max=8.576115968e-06 negative<-1e-10=0 wall=2.716s
+charge=5 char=51 order=88 min=2.528448109e-11 max=1.44965757e-06 negative<-1e-10=0 wall=2.814s
+charge=5 char=52 order=122 min=1.325444945e-21 max=1.171666944e-05 negative<-1e-10=0 wall=5.428s
+charge=5 char=75 order=89 min=-2.768974615e-17 max=8.576115968e-06 negative<-1e-10=0 wall=3.379s
+charge=5 char=76 order=88 min=1.974169359e-12 max=1.496484421e-06 negative<-1e-10=0 wall=3.028s
+charge=5 char=77 order=122 min=-2.444450703e-17 max=1.223024996e-05 negative<-1e-10=0 wall=5.362s
+charge=5 char=100 order=130 min=-2.842401292e-17 max=1.513617302e-05 negative<-1e-10=0 wall=7.149s
+charge=5 char=101 order=122 min=-4.455848737e-17 max=8.999832528e-06 negative<-1e-10=0 wall=6.042s
+charge=5 char=102 order=88 min=1.791281167e-11 max=1.583953563e-06 negative<-1e-10=0 wall=3.127s
+numerical spectral diagnostic total wall=141.915s
+exit=0
+
+=== -m analysis.team_sdp_r7_polish C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-cautious-umbrella\research\two-ququint-sre\analysis\conference-r7-myk2m9tg\candidate.npy --steps 3 ===
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 sector=0 stencil wall=21.458s
+charge=0 sector=1 stencil wall=7.748s
+charge=0 sector=2 stencil wall=3.346s
+charge=0 sector=5 stencil wall=6.203s
+charge=0 sector=27 stencil wall=3.230s
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 sector=0 stencil wall=12.239s
+charge=5 sector=1 stencil wall=4.529s
+charge=5 sector=2 stencil wall=1.881s
+charge=5 sector=5 stencil wall=3.448s
+charge=5 sector=25 stencil wall=3.955s
+charge=5 sector=26 stencil wall=3.417s
+charge=5 sector=27 stencil wall=1.856s
+charge=5 sector=50 stencil wall=1.933s
+charge=5 sector=51 stencil wall=1.773s
+charge=5 sector=52 stencil wall=3.737s
+charge=5 sector=75 stencil wall=2.022s
+charge=5 sector=76 stencil wall=2.056s
+charge=5 sector=77 stencil wall=4.467s
+charge=5 sector=100 stencil wall=5.968s
+charge=5 sector=101 stencil wall=5.298s
+charge=5 sector=102 stencil wall=3.061s
+charge=0 multiplier=0 columns=6 equations=1878
+charge=0 multiplier=1 columns=61 equations=19093
+charge=5 multiplier=0 columns=61 equations=19093
+charge=5 multiplier=5 columns=61 equations=19093
+charge=5 multiplier=10 columns=61 equations=19093
+charge=5 multiplier=15 columns=61 equations=19093
+charge=5 multiplier=20 columns=61 equations=19093
+charge=5 multiplier=1 columns=1129 equations=353377
+charge=5 multiplier=125 columns=1185 equations=370905
+charge=5 multiplier=250 columns=1185 equations=370905
+charge=5 multiplier=375 columns=1185 equations=370905
+charge=5 multiplier=500 columns=1185 equations=370905
+exact affine representation 1953433 equations, 17363 nonconstant variables preparation=151.739s
+iteration=0 scaled negative-spectrum penalty=0.00273076695882 scaled min eigenvalue=-0.0493079269638 max affine residual=1.41e-14
+descent step=2.5587e-05 wall=32.070s
+iteration=1 scaled negative-spectrum penalty=0.000172982769749 scaled min eigenvalue=-0.0177599716905 max affine residual=1.64e-14
+descent step=7.2235e-05 wall=35.678s
+iteration=2 scaled negative-spectrum penalty=4.22760229063e-06 scaled min eigenvalue=-0.00290233111818 max affine residual=1.91e-14
+descent step=1.4067e-05 wall=39.216s
+iteration=3 scaled negative-spectrum penalty=2.66245402001e-20 scaled min eigenvalue=-1.64176473436e-10 max affine residual=1.91e-14
+numerical conic attempt total wall=262.063s
+exit=0
+

@@ -1,0 +1,5 @@
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge basis wall=7.595s
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge basis wall=8.095s
+exact modular basis audit wall=15.696s

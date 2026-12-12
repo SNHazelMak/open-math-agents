@@ -1,0 +1,30 @@
+charge=0 inequivalent cones=5 order/count=[(np.int64(88), 1), (np.int64(89), 1), (np.int64(122), 1), (np.int64(130), 1), (np.int64(221), 1)] reps=[0, 1, 2, 5, 27]
+charge=5 inequivalent cones=16 order/count=[(np.int64(88), 4), (np.int64(89), 3), (np.int64(122), 5), (np.int64(130), 3), (np.int64(221), 1)] reps=[0, 1, 2, 5, 25, 26, 27, 50, 51, 52, 75, 76, 77, 100, 101, 102]
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 char=0 order=221 min=-9.771602592e-08 max=0.003853074592 negative<-1e-10=7 wall=26.346s
+charge=0 char=1 order=130 min=-3.780122595e-08 max=5.645521112e-06 negative<-1e-10=1 wall=6.698s
+charge=0 char=2 order=89 min=-1.626797762e-08 max=4.668871676e-06 negative<-1e-10=1 wall=3.926s
+charge=0 char=5 order=122 min=-2.159258796e-08 max=4.11500205e-06 negative<-1e-10=1 wall=7.155s
+charge=0 char=27 order=88 min=2.15986395e-12 max=1.69280184e-06 negative<-1e-10=0 wall=3.766s
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 char=0 order=221 min=-2.095389208e-07 max=0.000409126732 negative<-1e-10=2 wall=23.129s
+charge=5 char=1 order=130 min=-2.710344418e-17 max=1.922054018e-05 negative<-1e-10=0 wall=8.177s
+charge=5 char=2 order=89 min=-3.268221932e-17 max=9.17832243e-06 negative<-1e-10=0 wall=4.173s
+charge=5 char=5 order=122 min=-2.663595903e-17 max=1.581348704e-05 negative<-1e-10=0 wall=6.508s
+charge=5 char=25 order=130 min=-2.842405628e-17 max=1.513617302e-05 negative<-1e-10=0 wall=4.685s
+charge=5 char=26 order=122 min=-2.737912236e-21 max=1.147869794e-05 negative<-1e-10=0 wall=3.880s
+charge=5 char=27 order=88 min=2.146474543e-11 max=1.609325714e-06 negative<-1e-10=0 wall=1.988s
+charge=5 char=50 order=89 min=-2.768962778e-17 max=8.576115968e-06 negative<-1e-10=0 wall=2.189s
+charge=5 char=51 order=88 min=2.528448109e-11 max=1.44965757e-06 negative<-1e-10=0 wall=1.947s
+charge=5 char=52 order=122 min=1.325444945e-21 max=1.171666944e-05 negative<-1e-10=0 wall=3.709s
+charge=5 char=75 order=89 min=-2.768974615e-17 max=8.576115968e-06 negative<-1e-10=0 wall=1.935s
+charge=5 char=76 order=88 min=1.974169359e-12 max=1.496484421e-06 negative<-1e-10=0 wall=1.715s
+charge=5 char=77 order=122 min=-2.444450703e-17 max=1.223024996e-05 negative<-1e-10=0 wall=3.587s
+charge=5 char=100 order=130 min=-2.842401292e-17 max=1.513617302e-05 negative<-1e-10=0 wall=4.063s
+charge=5 char=101 order=122 min=-4.455848737e-17 max=8.999832528e-06 negative<-1e-10=0 wall=3.452s
+charge=5 char=102 order=88 min=1.791281167e-11 max=1.583953563e-06 negative<-1e-10=0 wall=1.786s
+numerical spectral diagnostic total wall=154.508s
+charge=0 inequivalent cones=5 order/count=[(88, 1), (89, 1), (122, 1), (130, 1), (221, 1)] reps=[0, 1, 2, 5, 27]
+charge=0 cones after conjugation=5 order/count=[(88, 1), (89, 1), (122, 1), (130, 1), (221, 1)] reps=[0, 1, 2, 5, 27]
+charge=5 inequivalent cones=16 order/count=[(88, 4), (89, 3), (122, 5), (130, 3), (221, 1)] reps=[0, 1, 2, 5, 25, 26, 27, 50, 51, 52, 75, 76, 77, 100, 101, 102]
+charge=5 cones after conjugation=10 order/count=[(88, 2), (89, 2), (122, 3), (130, 2), (221, 1)] reps=[0, 1, 2, 5, 25, 26, 27, 50, 51, 52]

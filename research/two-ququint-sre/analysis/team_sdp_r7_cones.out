@@ -1,0 +1,11 @@
+charge=[0, 0, 0, 0] modular ranks=13689/13689 complete sectors=125/125 samples=512
+charge=0 shear character=0 exact order-12 submatrix terms=711
+charge=0 shear character=1 exact order-12 submatrix terms=5261
+charge=0 shear character=29 exact order-12 submatrix terms=5587
+charge=0 shear character=124 exact order-12 submatrix terms=16502
+charge=[0, 0, 1, 0] modular ranks=13689/13689 complete sectors=125/125 samples=768
+charge=5 shear character=0 exact order-12 submatrix terms=804
+charge=5 shear character=1 exact order-12 submatrix terms=5836
+charge=5 shear character=29 exact order-12 submatrix terms=6616
+charge=5 shear character=124 exact order-12 submatrix terms=27429
+exact cone assembly audit wall=27.896s
