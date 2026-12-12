@@ -202,3 +202,17 @@ Chosen from the user's Tier S survey. Rounds of large searcher agents are paused
   - `AME_NO_FALLBACK` silently disabled checkpoint loaders.
   - Never kill `engine.evo` processes by pattern: that also killed the workflow's wait step.
   - Do not register workflows while a run is active.
+
+### Two-hour restart pilot (2026-12-11)
+
+`orchestrator/ame84-tier-s.js` runs the proof and search lanes under **one** workflow credit meter.
+The session automation checks hits, active runs, cumulative spend and stalls before starting another
+generation. The 6,000-credit pilot includes roughly 2,500 spent before transfer; it is not a per-run
+allowance. `lanes` can be `proof`, `search` or `both`. A revision goes back to an independent verifier.
+
+For search, `engine.cold_pilot` keeps the legacy queue and best state untouched. It starts two separate
+populations from r4s2 (graph) and r6s2 (block supports), gates the baselines and mutants, and selects
+parents by the median of three 180-second cold trials on seeds 777-779. Up to six single-threaded target
+trials run at once. Results live in `evo/cold/<island>/<run-id>/result.json` (or `baseline/`); the
+`best` field is a single state, **not** the median program score. Inspect `HIT-*.json` for individual
+candidates even if a later trial failed. A known-negative gate case must not crash or return NaN.
