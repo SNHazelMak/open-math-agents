@@ -452,3 +452,9 @@ they flagged the copied exact-team states and the empty certificates.
 Spend: pre-transfer 2,500 + workflow runs 6,180.54 (including team v2 so far, 1,215.64) = **about 8,681 of 11,000**.
 Outstanding headroom: team v2 at most 784 more, proof audit at most 1,000. After both, **at most about 1,335
 remain**, not enough for another full team trial at the current ceiling.
+
+**2026-12-12 00:41 Pacific, scheduled review (no completed round).** No hits. Incumbent re-scored
+0.47713423666522253. Team v2 session 3 jobs are running; unverified live states: floor 0.4771073, symmetry
+0.4771339, exact unchanged (its job already finished). The audit of the exact team's claim (`fde80ef3`) is in
+progress at 483.07 credits, with control, census, Fourier, RUP and shadow checks being written. Spend about
+9,164 of 11,000; headroom on active runs at most about 1,301. No launch.
