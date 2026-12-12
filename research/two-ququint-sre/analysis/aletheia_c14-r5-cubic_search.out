@@ -1,0 +1,13 @@
+# Output of aletheia_c14-r5-cubic_search.py (SLSQP feasibility search, problems A/B); args = problem seed
+
+### py analysis\aletheia_c14-r5-cubic_search.py A_2
+selftest: |class values (direct) - formulas| = 2.8e-15; (B_rho) identity residual = 4.7e-16; grad FD err = 1.7e-10
+start: e3=0.374 e4=0.137 v-M3=3.82 min p=-0.01189
+problem A seed 2 sigma 0.35: Iteration limit reached (nit 800)
+  e3=-1.13e-02 e4=-2.75e-03 v_eq-M3=2.83e-03  min p=-0.0293265  max p=0.190506
+  M3=0.036775 Y=0.033961 vA=0.039601 vAc=0.951031 tr rho^3=0.056159 lambda=[-0.3207,0.3349]  CPU 774s
+
+
+
+# The logs of runs A -1, A 1, B -1, B 1, B 2 were not retained; their end states (all with min p < 0 or equality residual > 1e-3) are in aletheia_c14-r5-cubic_search_<P>_<seed>.json.
+# NOTE: run A 2 used 774 s CPU, above the 5-min per-script target; its result is diagnostic only.

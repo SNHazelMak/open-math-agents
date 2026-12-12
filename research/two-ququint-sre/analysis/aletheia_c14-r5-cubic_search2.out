@@ -1,0 +1,43 @@
+# Output of aletheia_c14-r5-cubic_search2.py (penalty continuation); args = problem seed
+
+### py analysis\aletheia_c14-r5-cubic_search2.py A_-1
+beta=300 kappa=10: e3=-2.87e-02 e4=-7.46e-03 v-M3=6.52e-03 v_other=0.1162 min p=-0.009426  CPU 14s
+beta=1000 kappa=100: e3=-2.51e-02 e4=-6.33e-03 v-M3=4.36e-03 v_other=0.1111 min p=-0.012801  CPU 18s
+beta=3000 kappa=1000: e3=-2.39e-02 e4=-5.88e-03 v-M3=3.64e-03 v_other=0.1105 min p=-0.021229  CPU 28s
+beta=10000 kappa=10000: e3=-2.38e-02 e4=-5.85e-03 v-M3=3.61e-03 v_other=0.1102 min p=-0.025700  CPU 33s
+beta=30000 kappa=100000: e3=-2.38e-02 e4=-5.85e-03 v-M3=3.61e-03 v_other=0.1101 min p=-0.027085  CPU 37s
+problem A seed -1 sigma 0.0: polish: Iteration limit reached
+  e3=-2.38e-02 e4=-5.85e-03 v_eq-M3=3.61e-03  min p=-0.0270846  max p=0.214597
+  M3=0.073006 Y=0.040657 vA=0.076616 vAc=0.110087 tr rho^3=0.901644 lambda=[-0.0850,0.9659]  CPU 844s
+
+### py analysis\aletheia_c14-r5-cubic_search2.py A_3
+beta=300 kappa=10: e3=-3.74e-02 e4=-8.92e-03 v-M3=5.32e-03 v_other=0.1310 min p=-0.011093  CPU 11s
+beta=1000 kappa=100: e3=-1.97e-02 e4=-4.96e-03 v-M3=2.04e-03 v_other=0.0936 min p=-0.012431  CPU 36s
+beta=3000 kappa=1000: e3=-1.86e-02 e4=-4.67e-03 v-M3=1.72e-03 v_other=0.0920 min p=-0.017808  CPU 42s
+beta=10000 kappa=10000: e3=-1.86e-02 e4=-4.62e-03 v-M3=1.64e-03 v_other=0.0916 min p=-0.020520  CPU 45s
+beta=30000 kappa=100000: e3=-1.86e-02 e4=-4.61e-03 v-M3=1.66e-03 v_other=0.0912 min p=-0.024759  CPU 48s
+problem A seed 3 sigma 0.35: polish: Iteration limit reached
+  e3=-1.86e-02 e4=-4.61e-03 v_eq-M3=1.66e-03  min p=-0.0247588  max p=0.208707
+  M3=0.057025 Y=0.040161 vA=0.058688 vAc=0.091227 tr rho^3=0.918515 lambda=[-0.0803,0.9718]  CPU 869s
+
+### py analysis\aletheia_c14-r5-cubic_search2.py B_-1
+beta=300 kappa=10: e3=-1.55e-02 e4=-3.09e-03 v-M3=8.98e-03 v_other=1.0017 min p=-0.007334  CPU 38s
+beta=1000 kappa=100: e3=-6.16e-03 e4=8.59e-04 v-M3=3.03e-03 v_other=1.0005 min p=-0.008491  CPU 96s
+beta=3000 kappa=1000: e3=-2.11e-03 e4=1.21e-03 v-M3=8.19e-04 v_other=1.0001 min p=-0.012646  CPU 178s
+beta=10000 kappa=10000: e3=-1.08e-03 e4=1.02e-03 v-M3=3.72e-04 v_other=1.0001 min p=-0.018406  CPU 269s
+beta=30000 kappa=100000: e3=-8.91e-04 e4=8.57e-04 v-M3=3.14e-04 v_other=1.0000 min p=-0.027124  CPU 338s
+problem B seed -1 sigma 0.0: polish: Iteration limit reached
+  e3=-8.91e-04 e4=8.57e-04 v_eq-M3=3.14e-04  min p=-0.0271239  max p=0.222981
+  M3=0.065558 Y=0.047613 vA=1.000050 vAc=0.065872 tr rho^3=0.530213 lambda=[-0.1763,0.8014]  CPU 1041s
+
+### py analysis\aletheia_c14-r5-cubic_search2.py B_3
+beta=300 kappa=10: e3=-1.65e-02 e4=-2.92e-03 v-M3=7.71e-03 v_other=1.0019 min p=-0.007834  CPU 33s
+beta=1000 kappa=100: e3=-5.67e-03 e4=9.60e-04 v-M3=2.56e-03 v_other=1.0004 min p=-0.008237  CPU 109s
+beta=3000 kappa=1000: e3=-2.40e-03 e4=1.54e-03 v-M3=8.76e-04 v_other=1.0001 min p=-0.012597  CPU 140s
+beta=10000 kappa=10000: e3=-1.55e-03 e4=1.39e-03 v-M3=5.09e-04 v_other=1.0001 min p=-0.018064  CPU 175s
+beta=30000 kappa=100000: e3=-1.38e-03 e4=1.36e-03 v-M3=4.40e-04 v_other=1.0001 min p=-0.026387  CPU 241s
+problem B seed 3 sigma 0.35: polish: Iteration limit reached
+  e3=-1.38e-03 e4=1.36e-03 v_eq-M3=4.40e-04  min p=-0.026387  max p=0.222113
+  M3=0.096349 Y=0.048315 vA=1.000073 vAc=0.096789 tr rho^3=0.544248 lambda=[-0.1648,0.8098]  CPU 1011s
+
+

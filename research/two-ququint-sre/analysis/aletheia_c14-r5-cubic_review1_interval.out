@@ -1,0 +1,8 @@
+Contraction maps the exact box strictly inside its half-radius box; preconditioner is nonsingular.
+Every stabilizer probability is > 0.0004676.
+1.8970890157 < v_A < 1.8970890159, excluding the printed singleton: [1.89708901584672241 +/- 5.52e-18]
+0.1259873859 < tr(rho^3) < 0.1259873861, excluding the printed singleton: [0.12598738596029971 +/- 4.28e-18]
+0.1490637877 < M3, v_Ac < 0.1490637879: [0.1490637877673218276 +/- 5.76e-20] [0.14906378776732183 +/- 3.40e-18]
+3.56 < f_W(0) < 3.57: [3.563721051146050712 +/- 4.98e-19]
+3.65 < f_c13(0) < 3.66 on c13 review_2's independently verified root box: [3.651222828840189285289 +/- 4.97e-22]
+CPU 2.2 s

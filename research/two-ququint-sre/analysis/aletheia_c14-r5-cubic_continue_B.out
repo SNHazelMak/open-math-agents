@@ -1,0 +1,27 @@
+# Output of: py -u analysis\aletheia_c14-r5-cubic_continue.py B, then polish runs (continue.py B 3 150 polish)
+delta=-0.0448: eq resid 5.0e-08  min p=+0.000732  M3=0.1629 vA=2.0226 vAc=0.1182 tr rho^3=0.1149 [80 it, 9]  CPU 71s
+delta=-0.0424: eq resid 1.4e-07  min p=+0.000721  M3=0.1621 vA=2.0162 vAc=0.1197 tr rho^3=0.1154 [80 it, 9]  CPU 139s
+delta=-0.0400: eq resid 1.4e-08  min p=+0.000705  M3=0.1614 vA=2.0100 vAc=0.1213 tr rho^3=0.1157 [80 it, 9]  CPU 207s
+delta=-0.0377: eq resid 1.1e-08  min p=+0.000689  M3=0.1608 vA=2.0037 vAc=0.1231 tr rho^3=0.1162 [80 it, 9]  CPU 276s
+delta=-0.0353: eq resid 3.9e-08  min p=+0.000670  M3=0.1601 vA=1.9973 vAc=0.1248 tr rho^3=0.1168 [80 it, 9]  CPU 356s
+delta=-0.0330: eq resid 2.9e-07  min p=+0.000653  M3=0.1595 vA=1.9907 vAc=0.1265 tr rho^3=0.1174 [80 it, 9]  CPU 435s
+delta=-0.0306: eq resid 3.9e-08  min p=+0.000634  M3=0.1589 vA=1.9836 vAc=0.1283 tr rho^3=0.1183 [80 it, 9]  CPU 515s
+delta=-0.0283: eq resid 6.9e-08  min p=+0.000610  M3=0.1584 vA=1.9763 vAc=0.1302 tr rho^3=0.1194 [80 it, 9]  CPU 589s
+delta=-0.0259: eq resid 4.4e-08  min p=+0.000595  M3=0.1578 vA=1.9695 vAc=0.1319 tr rho^3=0.1201 [80 it, 9]  CPU 660s
+delta=-0.0236: eq resid 3.1e-07  min p=+0.000567  M3=0.1571 vA=1.9630 vAc=0.1335 tr rho^3=0.1206 [80 it, 9]  CPU 720s
+delta=-0.0212: eq resid 7.3e-08  min p=+0.000548  M3=0.1564 vA=1.9569 vAc=0.1352 tr rho^3=0.1209 [80 it, 9]  CPU 781s
+delta=-0.0188: eq resid 2.8e-08  min p=+0.000531  M3=0.1556 vA=1.9511 vAc=0.1368 tr rho^3=0.1211 [80 it, 9]  CPU 842s
+delta=-0.0165: eq resid 1.2e-08  min p=+0.000491  M3=0.1548 vA=1.9444 vAc=0.1383 tr rho^3=0.1217 [80 it, 9]  CPU 897s
+delta=-0.0141: eq resid 1.0e-08  min p=+0.000434  M3=0.1538 vA=1.9374 vAc=0.1397 tr rho^3=0.1223 [80 it, 9]  CPU 948s
+delta=-0.0118: eq resid 6.5e-08  min p=+0.000393  M3=0.1527 vA=1.9305 vAc=0.1409 tr rho^3=0.1229 [80 it, 9]  CPU 995s
+delta=-0.0094: eq resid 4.4e-08  min p=+0.000340  M3=0.1516 vA=1.9235 vAc=0.1422 tr rho^3=0.1235 [80 it, 9]  CPU 1042s
+delta=-0.0071: eq resid 8.4e-08  min p=+0.000273  M3=0.1505 vA=1.9163 vAc=0.1434 tr rho^3=0.1241 [80 it, 9]  CPU 1091s
+delta=-0.0047: eq resid 7.6e-08  min p=+0.000207  M3=0.1495 vA=1.9098 vAc=0.1448 tr rho^3=0.1246 [80 it, 9]  CPU 1138s
+delta=-0.0024: eq resid 1.8e-07  min p=+0.000137  M3=0.1487 vA=1.9031 vAc=0.1464 tr rho^3=0.1252 [80 it, 9]  CPU 1184s
+delta=+0.0000: eq resid 6.2e-08  min p=+0.000066  M3=0.1480 vA=1.8968 vAc=0.1480 tr rho^3=0.1256 [80 it, 9]  CPU 1230s
+
+# polish runs (final lines; full state saved in aletheia_c14-r5-cubic_continue_B.json):
+delta=+0.0000: eq resid 3.3e-08 min p=+0.000286
+delta=+0.0000: min p=+0.000416
+delta=+0.0000: min p=+0.000468 M3=0.1491 vA=1.8971 vAc=0.1491 tr rho^3=0.1260 [150 it] CPU 291s
+

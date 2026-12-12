@@ -1,0 +1,51 @@
+# Output of aletheia_c14-r5-cubic_parity.py; args = mode start maxiter (mode N = R1-R4+R6, A = +R5, B = +R5c; start re_X resumes from parity_<mode>_X.json)
+# NOTE: run 'A re_1 1500' was stopped by hand after 1131 s CPU (exceeded the 5-min budget) without output.
+
+mode A start 1: Iteration limit reached (nit 250)
+  eq resid 2.4e-02  min p=-0.023492  max f=0.5802  margin tau=-0.366815
+  M3=0.0692 Y=0.0403 vA=0.0770 vAc=0.8933 tr rho^3=0.1120 lambda=[-0.3013,0.4105]  CPU 122s
+
+mode A start c13: Iteration limit reached (nit 250)
+  eq resid 6.0e-01  min p=-0.034645  max f=2.4591  margin tau=-0.626662
+  M3=0.0759 Y=0.0502 vA=0.6736 vAc=0.5515 tr rho^3=0.1746 lambda=[-0.2666,0.4519]  CPU 109s
+
+mode B start B: Iteration limit reached (nit 250)
+  eq resid 3.5e-06  min p=-0.036113  max f=2.5414  margin tau=-0.061655
+  M3=0.0582 Y=0.0490 vA=1.3679 vAc=0.0582 tr rho^3=0.3451 lambda=[-0.1929,0.6694]  CPU 48s
+
+mode B start re_B: Optimization terminated successfully (nit 789)
+  eq resid 2.4e-13  min p=-0.027361  max f=2.4687  margin tau=-0.058750
+  M3=0.0703 Y=0.0481 vA=1.2947 vAc=0.0703 tr rho^3=0.3878 lambda=[-0.2032,0.7044]  CPU 129s
+
+mode N start 1: Iteration limit reached (nit 250)
+  eq resid 2.4e-06  min p=-0.031024  max f=2.9099  margin tau=-0.076395
+  M3=0.0348 Y=0.0572 vA=1.0888 vAc=0.1696 tr rho^3=0.3382 lambda=[-0.2115,0.6716]  CPU 49s
+
+mode N start 2: Iteration limit reached (nit 1500)
+  eq resid 1.3e-08  min p=-0.032826  max f=1.9692  margin tau=-0.038770
+  M3=0.0366 Y=0.0420 vA=1.2439 vAc=0.2057 tr rho^3=0.2273 lambda=[-0.2713,0.5530]  CPU 301s
+
+mode N start 3: Iteration limit reached (nit 1500)
+  eq resid 7.2e-08  min p=-0.028967  max f=2.1166  margin tau=-0.044662
+  M3=0.0341 Y=0.0427 vA=1.1793 vAc=0.2861 tr rho^3=0.1754 lambda=[-0.2820,0.4887]  CPU 299s
+
+mode N start 4: Optimization terminated successfully (nit 1136)
+  eq resid 4.7e-13  min p=-0.032755  max f=2.1315  margin tau=-0.045261
+  M3=0.0329 Y=0.0439 vA=1.2013 vAc=0.2326 tr rho^3=0.2162 lambda=[-0.2372,0.5302]  CPU 232s
+
+mode N start 5: Iteration limit reached (nit 1500)
+  eq resid 2.2e-08  min p=-0.026917  max f=1.9864  margin tau=-0.039457
+  M3=0.0246 Y=0.0393 vA=1.2643 vAc=0.2404 tr rho^3=0.1644 lambda=[-0.2768,0.4642]  CPU 294s
+
+mode N start c13: Iteration limit reached (nit 250)
+  eq resid 1.5e-04  min p=-0.027891  max f=2.4159  margin tau=-0.056654
+  M3=0.0260 Y=0.0485 vA=1.1831 vAc=0.2005 tr rho^3=0.2465 lambda=[-0.2373,0.5911]  CPU 47s
+
+mode N start re_1: Optimization terminated successfully (nit 1142)
+  eq resid 2.7e-13  min p=-0.027641  max f=2.7284  margin tau=-0.069135
+  M3=0.0461 Y=0.0503 vA=0.8996 vAc=0.1639 tr rho^3=0.4555 lambda=[-0.2089,0.7601]  CPU 224s
+
+mode N start re_c13: Optimization terminated successfully (nit 1267)
+  eq resid 7.5e-13  min p=-0.020790  max f=2.2711  margin tau=-0.050843
+  M3=0.0417 Y=0.0433 vA=0.9882 vAc=0.3837 tr rho^3=0.1848 lambda=[-0.2859,0.5380]  CPU 236s
+

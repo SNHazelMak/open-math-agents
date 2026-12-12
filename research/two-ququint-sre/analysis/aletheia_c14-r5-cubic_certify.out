@@ -1,0 +1,25 @@
+== Part 0 (float convention check; entries are 5th roots of unity, so agreement to 1e-12 is exact) ==
+  max |monomial formula - defining matrix| over all 625 A_w and all 625 D_z: 1.4e-15
+== Part 1 (RIGOROUS ball arithmetic, Krawczyk in 3 variables) ==
+  Newton 0: max|F| ~ 5.70e-15
+  Newton 1: max|F| ~ 1.09e-28
+  Newton 2: max|F| ~ 2.75e-35
+  Newton 3: max|F| ~ 2.75e-35
+  centre (s,t,q) ~ (1.335895e-13, 1.907220e-13, -1.406921e-13); box radius 2^-60
+  |F(centre)| <= 2.75e-35
+  preconditioner Y exact dyadic, det Y = 760133 (nonzero: True)
+  row norms of I - Y J(X): upper bounds [1.951550108760475e-14, 7.047989850840485e-15, 2.9624243945998524e-14] (< 1: True)
+  Krawczyk K(X) strictly inside X: True
+  over the whole box: min of 3900 stabilizer probabilities >= 0.0004676547; > 0: True
+  over the whole box: v_A in [1.8970890158, 1.8970890158]  (> 1: True)
+  over the whole box: tr rho^3 in [0.1259873860, 0.1259873860]  (< 1: True)
+  over the whole box: M3 in [0.1490637878, 0.1490637878], v_Ac in [0.1490637878, 0.1490637878]
+  sanity: sum of 3900 probabilities in [156.000000000000000, 156.000000000000000] (= 156)
+  => (R1)-(R4) + (R5': v_Ac = M3) have a solution with all p > 0; it has v_A > 1 and tr rho^3 < 1.
+CPU 61s
+== Part 2 (float diagnostics, NOT claims) ==
+  M3=0.149064 Y=0.050813 vA=1.897089 vAc=0.149064; eigenvalues of rho in [-0.2870, 0.3927], tr rho^3=0.125987
+  Wigner values f(w)=tr rho A_w in [-0.2713, 3.5637] (density operators: [-1,1]); argmax w = (0, 0, 0, 0); #|f|>1: 1
+  (B_rho) check: tr rho^3 - [1 + (3 M3 - vA - 2 vAc)/2] = 1.11e-16
+  c13 Theorem D witness (theta0): max_w f(w) = 3.6512 at w = (0, 0, 0, 0), v_A = 2.0289
+total CPU 61s

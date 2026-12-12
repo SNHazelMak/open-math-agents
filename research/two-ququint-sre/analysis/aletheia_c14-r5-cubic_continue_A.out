@@ -1,0 +1,22 @@
+# Output of: py -u analysis\aletheia_c14-r5-cubic_continue.py A
+delta=+1.7719: eq resid 3.1e-06  min p=-0.000733  M3=0.1551 vA=1.9269 vAc=0.1353 tr rho^3=0.1338 [80 it, 9]  CPU 53s
+delta=+1.6786: eq resid 9.7e-06  min p=-0.002070  M3=0.1452 vA=1.8238 vAc=0.1528 tr rho^3=0.1531 [80 it, 9]  CPU 104s
+delta=+1.5854: eq resid 1.6e-06  min p=-0.003031  M3=0.1353 vA=1.7207 vAc=0.1697 tr rho^3=0.1730 [80 it, 9]  CPU 154s
+delta=+1.4921: eq resid 2.1e-05  min p=-0.003710  M3=0.1248 vA=1.6168 vAc=0.1881 tr rho^3=0.1906 [80 it, 9]  CPU 203s
+delta=+1.3988: eq resid 1.7e-05  min p=-0.004872  M3=0.1119 vA=1.5107 vAc=0.2055 tr rho^3=0.2069 [80 it, 9]  CPU 253s
+delta=+1.3056: eq resid 3.9e-05  min p=-0.006726  M3=0.0949 vA=1.4005 vAc=0.2191 tr rho^3=0.2230 [80 it, 9]  CPU 306s
+delta=+1.2123: eq resid 2.8e-05  min p=-0.008544  M3=0.0826 vA=1.2949 vAc=0.2356 tr rho^3=0.2408 [80 it, 9]  CPU 359s
+delta=+1.1191: eq resid 1.5e-05  min p=-0.011025  M3=0.0727 vA=1.1918 vAc=0.2356 tr rho^3=0.2776 [80 it, 9]  CPU 410s
+delta=+1.0258: eq resid 7.9e-06  min p=-0.014315  M3=0.0721 vA=1.0979 vAc=0.2359 tr rho^3=0.3232 [80 it, 9]  CPU 466s
+delta=+0.9326: eq resid 3.7e-05  min p=-0.015726  M3=0.0830 vA=1.0155 vAc=0.2226 tr rho^3=0.3941 [80 it, 9]  CPU 525s
+delta=+0.8393: eq resid 1.1e-03  min p=-0.040072  M3=0.0803 vA=0.9208 vAc=0.1803 tr rho^3=0.4782 [80 it, 9]  CPU 607s
+delta=+0.7460: eq resid 7.1e-02  min p=-0.034251  M3=0.0790 vA=0.8964 vAc=0.1803 tr rho^3=0.4877 [80 it, 9]  CPU 703s
+delta=+0.6528: eq resid 1.6e-01  min p=-0.029480  M3=0.0796 vA=0.8948 vAc=0.1826 tr rho^3=0.4871 [80 it, 9]  CPU 816s
+delta=+0.5595: eq resid 2.4e-01  min p=-0.030739  M3=0.0792 vA=0.8776 vAc=0.1816 tr rho^3=0.4955 [80 it, 9]  CPU 913s
+delta=+0.4663: eq resid 3.3e-01  min p=-0.028476  M3=0.0826 vA=0.8784 vAc=0.1838 tr rho^3=0.4979 [80 it, 9]  CPU 1010s
+delta=+0.3730: eq resid 4.2e-01  min p=-0.028745  M3=0.0823 vA=0.8751 vAc=0.1839 tr rho^3=0.4988 [80 it, 9]  CPU 1119s
+delta=+0.2798: eq resid 5.1e-01  min p=-0.030376  M3=0.0826 vA=0.8753 vAc=0.1840 tr rho^3=0.4991 [80 it, 9]  CPU 1234s
+delta=+0.1865: eq resid 6.1e-01  min p=-0.031118  M3=0.0827 vA=0.8748 vAc=0.1847 tr rho^3=0.4989 [80 it, 9]  CPU 1344s
+delta=+0.0933: eq resid 7.0e-01  min p=-0.030496  M3=0.0824 vA=0.8743 vAc=0.1844 tr rho^3=0.4990 [80 it, 9]  CPU 1478s
+delta=+0.0000: eq resid 7.9e-01  min p=-0.030334  M3=0.0823 vA=0.8742 vAc=0.1843 tr rho^3=0.4990 [80 it, 9]  CPU 1620s
+

@@ -1,0 +1,3 @@
+Lemma 1(i) single-qudit exact: sum_z w^{[w,z]} D_z = 5 D_{-2w} Pi for all 25 w: True
+number of Lagrangians: 156 ; cover counts of nonzero vectors: {6}
+CPU 2.2 s

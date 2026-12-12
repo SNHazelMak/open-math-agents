@@ -1,0 +1,75 @@
+Floating replay: aletheia_c14-r5-cubic_search.py A 2 0.35 8 | cap: 8
+selftest: |class values (direct) - formulas| = 2.8e-15; (B_rho) identity residual = 4.7e-16; grad FD err = 1.7e-10
+start: e3=0.374 e4=0.137 v-M3=3.82 min p=-0.01189
+problem A seed 2 sigma 0.35: Iteration limit reached (nit 8)
+  e3=-2.04e-01 e4=-4.48e-02 v_eq-M3=4.10e-02  min p=-0.0735659  max p=0.199124
+  M3=0.037102 Y=0.038231 vA=0.078122 vAc=0.250993 tr rho^3=0.255792 lambda=[-0.2287,0.5193]  CPU 3s
+Floating replay: aletheia_c14-r5-cubic_search2.py A -1 0.0 | cap: 8
+beta=300 kappa=10: e3=-1.89e-01 e4=-4.27e-02 v-M3=6.10e-02 v_other=0.2507 min p=-0.056987  CPU 1s
+beta=1000 kappa=100: e3=-9.31e-02 e4=-2.02e-02 v-M3=1.83e-02 v_other=0.3142 min p=-0.045613  CPU 2s
+beta=3000 kappa=1000: e3=-5.83e-02 e4=-1.38e-02 v-M3=4.07e-03 v_other=0.2236 min p=-0.045758  CPU 3s
+beta=10000 kappa=10000: e3=-4.47e-02 e4=-1.07e-02 v-M3=4.13e-03 v_other=0.1613 min p=-0.033811  CPU 3s
+beta=30000 kappa=100000: e3=-3.49e-02 e4=-8.38e-03 v-M3=8.38e-03 v_other=0.1457 min p=-0.033819  CPU 4s
+problem A seed -1 sigma 0.0: polish: Iteration limit reached
+  e3=-3.49e-02 e4=-8.38e-03 v_eq-M3=8.38e-03  min p=-0.0338192  max p=0.213437
+  M3=0.084484 Y=0.043876 vA=0.092868 vAc=0.145705 tr rho^3=0.847242 lambda=[-0.1009,0.9453]  CPU 11s
+Floating replay: aletheia_c14-r5-cubic_continue.py A 2 6 | cap: 6
+delta=+0.9326: eq resid 6.1e-01  min p=-0.029954  M3=0.1329 vA=1.6772 vAc=0.1677 tr rho^3=0.1733 [6 it, 9]  CPU 5s
+delta=+0.0000: eq resid 1.3e+00  min p=-0.031665  M3=0.0973 vA=1.4069 vAc=0.2031 tr rho^3=0.2091 [6 it, 9]  CPU 10s
+Floating replay: aletheia_c14-r5-cubic_continue.py B 2 6 | cap: 6
+delta=-0.0236: eq resid 1.7e-06  min p=-0.004128  M3=0.1561 vA=1.9679 vAc=0.1326 tr rho^3=0.1177 [6 it, 9]  CPU 3s
+delta=+0.0000: eq resid 7.3e-06  min p=-0.008094  M3=0.1477 vA=1.9087 vAc=0.1477 tr rho^3=0.1195 [6 it, 9]  CPU 6s
+Floating replay: aletheia_c14-r5-cubic_parity.py N c13 250 | cap: None
+mode N start c13: Iteration limit reached (nit 250)
+  eq resid 1.5e-04  min p=-0.027891  max f=2.4159  margin tau=-0.056654
+  M3=0.0260 Y=0.0485 vA=1.1831 vAc=0.2005 tr rho^3=0.2465 lambda=[-0.2373,0.5911]  CPU 38s
+  search A_-1 delta=+0.00000: eq=4.08e-01, min p=-0.03032768, upper-bound violation=0.00e+00
+  search A_1 delta=+0.00000: eq=2.29e-02, min p=-0.02806770, upper-bound violation=0.00e+00
+  search A_2 delta=+0.00000: eq=1.13e-02, min p=-0.02932650, upper-bound violation=0.00e+00
+  search B_-1 delta=+0.00000: eq=5.43e-03, min p=-0.02727301, upper-bound violation=7.58e-05
+  search B_1 delta=+0.00000: eq=3.00e-03, min p=-0.02873247, upper-bound violation=0.00e+00
+  search B_2 delta=+0.00000: eq=7.18e-03, min p=-0.02759839, upper-bound violation=0.00e+00
+search: 6 stored endpoints checked; 0 pass floating screening at their sampled delta.
+  search2 A_-1 delta=+0.00000: eq=2.38e-02, min p=-0.02708457, upper-bound violation=0.00e+00
+  search2 A_3 delta=+0.00000: eq=1.86e-02, min p=-0.02475876, upper-bound violation=0.00e+00
+  search2 B_-1 delta=+0.00000: eq=8.91e-04, min p=-0.02712388, upper-bound violation=4.95e-05
+  search2 B_3 delta=+0.00000: eq=1.38e-03, min p=-0.02638703, upper-bound violation=7.26e-05
+search2: 4 stored endpoints checked; 0 pass floating screening at their sampled delta.
+  continue A delta=+1.77187: eq=3.11e-06, min p=-0.00073254, upper-bound violation=0.00e+00
+  continue A delta=+1.67861: eq=9.69e-06, min p=-0.00206957, upper-bound violation=0.00e+00
+  continue A delta=+1.58535: eq=1.62e-06, min p=-0.00303086, upper-bound violation=0.00e+00
+  continue A delta=+1.49210: eq=2.08e-05, min p=-0.00370969, upper-bound violation=0.00e+00
+  continue A delta=+1.39884: eq=1.65e-05, min p=-0.00487173, upper-bound violation=0.00e+00
+  continue A delta=+1.30559: eq=3.86e-05, min p=-0.00672554, upper-bound violation=0.00e+00
+  continue A delta=+1.21233: eq=2.82e-05, min p=-0.00854390, upper-bound violation=0.00e+00
+  continue A delta=+1.11907: eq=1.52e-05, min p=-0.01102536, upper-bound violation=0.00e+00
+  continue A delta=+1.02582: eq=7.87e-06, min p=-0.01431546, upper-bound violation=0.00e+00
+  continue A delta=+0.93256: eq=3.74e-05, min p=-0.01572644, upper-bound violation=0.00e+00
+  continue A delta=+0.83930: eq=1.13e-03, min p=-0.04007185, upper-bound violation=0.00e+00
+  continue A delta=+0.74605: eq=7.14e-02, min p=-0.03425085, upper-bound violation=0.00e+00
+  continue A delta=+0.65279: eq=1.62e-01, min p=-0.02948013, upper-bound violation=0.00e+00
+  continue A delta=+0.55954: eq=2.39e-01, min p=-0.03073862, upper-bound violation=0.00e+00
+  continue A delta=+0.46628: eq=3.30e-01, min p=-0.02847566, upper-bound violation=0.00e+00
+  continue A delta=+0.37302: eq=4.20e-01, min p=-0.02874489, upper-bound violation=0.00e+00
+  continue A delta=+0.27977: eq=5.13e-01, min p=-0.03037629, upper-bound violation=0.00e+00
+  continue A delta=+0.18651: eq=6.06e-01, min p=-0.03111837, upper-bound violation=0.00e+00
+  continue A delta=+0.09326: eq=6.99e-01, min p=-0.03049587, upper-bound violation=0.00e+00
+  continue A delta=+0.00000: eq=7.92e-01, min p=-0.03033368, upper-bound violation=0.00e+00
+  continue B delta=+0.00000: eq=3.31e-08, min p=+0.00028599, upper-bound violation=0.00e+00
+  continue B delta=+0.00000: eq=2.89e-08, min p=+0.00041647, upper-bound violation=0.00e+00
+  continue B delta=+0.00000: eq=7.21e-08, min p=+0.00046767, upper-bound violation=0.00e+00
+continue: 23 stored endpoints checked; 0 pass floating screening at their sampled delta.
+  parity A_1 delta=+0.00000: eq=2.40e-02, min p=-0.02349194, upper-bound violation=0.00e+00
+  parity A_c13 delta=+0.00000: eq=5.98e-01, min p=-0.03464465, upper-bound violation=1.46e+00
+  parity B_B delta=+0.00000: eq=3.53e-06, min p=-0.03611263, upper-bound violation=1.54e+00
+  parity B_re_B delta=+0.00000: eq=2.37e-13, min p=-0.02736140, upper-bound violation=1.47e+00
+  parity N_1 delta=+0.00000: eq=2.41e-06, min p=-0.03102396, upper-bound violation=1.91e+00
+  parity N_2 delta=+0.00000: eq=1.26e-08, min p=-0.03282580, upper-bound violation=9.69e-01
+  parity N_3 delta=+0.00000: eq=7.18e-08, min p=-0.02896734, upper-bound violation=1.12e+00
+  parity N_4 delta=+0.00000: eq=4.68e-13, min p=-0.03275480, upper-bound violation=1.13e+00
+  parity N_5 delta=+0.00000: eq=2.17e-08, min p=-0.02691664, upper-bound violation=9.86e-01
+  parity N_c13 delta=+0.00000: eq=1.55e-04, min p=-0.02789094, upper-bound violation=1.42e+00
+  parity N_re_1 delta=+0.00000: eq=2.73e-13, min p=-0.02764121, upper-bound violation=1.73e+00
+  parity N_re_c13 delta=+0.00000: eq=7.54e-13, min p=-0.02078994, upper-bound violation=1.27e+00
+parity: 12 stored endpoints checked; 0 pass floating screening at their sampled delta.
+Total CPU 89.6 s
