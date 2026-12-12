@@ -604,3 +604,19 @@ run `36426e0b`. Spend about 11,269 of 16,000, plus reservations of 1,500 (proof)
   the sharp bound; a nonlinear or state-dependent argument would be needed.
 Implication for search: the next approach must target other basins or fingerprints, not local refinement. The proof lane
 is idle pending team run `9c278e63`. Spend about 11,900 of 16,000 (team run reserved ≤ 700).
+
+**2026-12-12 ~16:30 Pacific: one-session team round `9c278e63` flat (191.57 credits); approach switch #2.**
+The floor team (Sol) ran 24 trials (triple gates, pair gates, biased descent): every route re-descended to the equal-excess MK floor;
+best 0.4641016151377555 (equal within roundoff). The symmetry team (Opus) tried other patterns (all-triples penalty, half MK,
+two blocks, Fano 7_3 + point, MK minus one, one block). Penalties split the MK excesses only while applied; on release
+the state returns to MK at 0.4647, and the Fano subspace from a cold start was unconverged at 0.73. Exact facts recorded by the teams: **MK
+is the unique 8_3 configuration** (840 labelled, one S_8 orbit, stabiliser of order 48); **a unitary inside an MK triple
+preserves the spectra of the five cuts containing it**, so such a gate alone cannot lower the maximum. Streaks: teams approach
+**3**, overall **3**, so **switch**.
+
+**Approach #3: twisted-code census (a change of construction and exact search method).** Evidence for it: the record is a strict local
+minimum mod LU (proof `36426e0b`) and lies on an encoded line in a three-qubit code inside a twisted eigenspace; twist
+fits to the incumbent only lead back to MK. Two teams in run `427f0a7b`: census (Astra), a blind sweep of twisted
+eigenspaces over all cycle types, twists and eigenvalues, from random starts inside each; code (Opus), a minimax over the full
+8-dimensional logical space of ψ\*'s code and over neighbouring codes. 2 sessions = 2 rounds; limit 900. The approach streak resets to 0;
+overall stays 3. Spend about 12,092 of 16,000.

@@ -98,3 +98,10 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
 - **0.4893868541594765**: LU-twisted H6 symmetry team, 2026-12-11 22:01 (`evo/best_state.npy`;
   verified with engine.core and with independent code over all 70 cut orientations). Both streaks reset to 0.
 - **0.4771342366652221**: team v2 symmetry session 2. **0.4771070263198721**: team v2 floor session 3 (polish; counted flat).
+
+### Approach history (search)
+1. Cold AlphaEvolve islands (`ame84-tier-s` search lane): 3 flat rounds; retired 2026-12-11.
+2. Quantum Agents-style teams (`ame84-teams`, symmetry/floor/exact): 0.5059 → 0.4894 → 0.4771 → 0.4641 (= 2√3 − 3);
+   3 flat rounds after that; retired 2026-12-12 16:30. The record is a strict local minimum mod LU.
+3. **Twisted-code census** (current, since 2026-12-12 16:30): `ame84-teams` with teams census (Astra) and code (Opus);
+   approach streak restarted at 0; overall streak 3.
