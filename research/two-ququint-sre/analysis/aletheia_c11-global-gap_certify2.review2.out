@@ -1,0 +1,16 @@
+Part A: 625*B(d,e) = 25*[e=+-d] for all 625 pairs: PASSED
+Part A: B_even = diag(1/25, (2/25)^12), P(Alltop) = 49/625: PASSED
+Part B: exact tr B_even(psi*/|psi*|) = 1: PASSED
+Part B: Im of relative-port entry (0,1) is nonzero ( -3294120427497 ) -> conj(G) matters, spectrum not
+Part B: lambda_min(B_even(psi*)) > 1/25: all 26 leading minors positive: PASSED
+Part B: lambda_min(B_even(psi*)) > 1/20: all 26 leading minors positive: PASSED
+Part B: lambda_min(B_even(psi*)) > 51459/1000000: all 26 leading minors positive: PASSED
+Part B: lambda_min < 51460/10^6 (negative leading minor of order 25): PASSED
+Part B: exact P(psi*/|psi*|) in (0.0904, 0.0906): PASSED
+Part D: g(1/25) = g(37/325) = 49/625, g(2/25) = 1/13 + 1/97500: PASSED
+Part D: 26*sqrt26*(2*sqrt24+23) < 4348.2218 < 4349: PASSED
+Part D: 623 + 23*sqrt26 < 741: PASSED
+Part D: 624*(1/26) = 24 = sum_{z!=0} q(z): PASSED
+Part E (float): max_z |F_z(c)| = 1.97e-14  (sum_z q = 25 checked)
+Part E (float): Alltop nonzero overlaps have |c| = 1/5 and phase in mu_10 (max dev 5.1e-15)
+ALL ASSERTIONS PASSED

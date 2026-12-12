@@ -1,0 +1,5 @@
+lambda_min > 1/25: 26 positive leading minors
+lambda_min > 1/20: 26 positive leading minors
+51459/1000000 < lambda_min < 51460/1000000; negative leading minor of order 25 at upper endpoint
+Im(unweighted integer relative-port entry 0,1) = -3294120427497
+trace = 1; P = 9048898020946933921736053202457/100012780612494545960153774400625; 904/10000 < P < 906/10000

@@ -1,0 +1,22 @@
+Alltop         P=0.078400 frame=0.078400 M=0.07200 Mbound=0.076923 lmaxQ=0.08000 -> 0.076933  
+random0        P=0.113964 frame=0.080431 M=0.12239 Mbound=0.079163 lmaxQ=0.18098 -> 0.088653  
+random1        P=0.107427 frame=0.079818 M=0.11550 Mbound=0.078536 lmaxQ=0.16399 -> 0.085136  
+random2        P=0.125875 frame=0.089659 M=0.16573 Mbound=0.085467 lmaxQ=0.21115 -> 0.096441  
+random3        P=0.109636 frame=0.078773 M=0.09668 Mbound=0.077346 lmaxQ=0.16282 -> 0.084916  
+random4        P=0.111821 frame=0.083461 M=0.14654 Mbound=0.082174 lmaxQ=0.18175 -> 0.088827  
+random5        P=0.112879 frame=0.079212 M=0.09873 Mbound=0.077438 lmaxQ=0.17004 -> 0.086317  
+random6        P=0.110200 frame=0.078896 M=0.10281 Mbound=0.077649 lmaxQ=0.17374 -> 0.087078  
+random7        P=0.113536 frame=0.084021 M=0.14629 Mbound=0.082136 lmaxQ=0.20393 -> 0.094399  
+random8        P=0.111172 frame=0.079451 M=0.10321 Mbound=0.077672 lmaxQ=0.17912 -> 0.088238  
+random9        P=0.111139 frame=0.079991 M=0.12210 Mbound=0.079134 lmaxQ=0.18814 -> 0.090323  
+localmin0      P=0.083322 frame=0.077258 M=0.06904 Mbound=0.076923 lmaxQ=0.10951 -> 0.078074  
+localmin1      P=0.083479 frame=0.077211 M=0.07295 Mbound=0.076923 lmaxQ=0.10907 -> 0.078043  
+localmin2      P=0.082875 frame=0.077395 M=0.07070 Mbound=0.076923 lmaxQ=0.11608 -> 0.078584  
+localmin3      P=0.078400 frame=0.078400 M=0.05577 Mbound=0.076923 lmaxQ=0.08000 -> 0.076933  
+localmin4      P=0.082875 frame=0.077395 M=0.07070 Mbound=0.076923 lmaxQ=0.11608 -> 0.078584  
+localmin5      P=0.083391 frame=0.077222 M=0.07256 Mbound=0.076923 lmaxQ=0.10907 -> 0.078042  
+localmin6      P=0.084090 frame=0.077264 M=0.07528 Mbound=0.076923 lmaxQ=0.11376 -> 0.078393  
+localmin7      P=0.083623 frame=0.077376 M=0.07482 Mbound=0.076923 lmaxQ=0.11346 -> 0.078369  
+localmin8      P=0.083181 frame=0.077146 M=0.07294 Mbound=0.076923 lmaxQ=0.10785 -> 0.077959  
+localmin9      P=0.084014 frame=0.077362 M=0.07340 Mbound=0.076923 lmaxQ=0.11419 -> 0.078428  
+states where the Q-stabilizer bound beats the frame bound: 0 of 20
