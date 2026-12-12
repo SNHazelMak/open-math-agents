@@ -525,3 +525,9 @@ Spend: about 9,433 of 16,000; reserved headroom for active runs 3,500.
 (no verified states yet); the exact job has already exited (see `exact/job_s1.out.json`). Proof run `5be78e46`
 (Astra): 478.77 so far; draft_1 and its star-search scripts are written; awaiting the referee. Spend about 10,211
 of 16,000; headroom on active runs at most about 2,722. No launch.
+Addendum: the exact team's session 1 job finished in 5 s because its census is **empty**. The team claims
+(labelled verified, **not refereed**) that index-4 additive supports with cyclic or mixed site groups (z ≥ 1) cannot
+exist at all. Order-4 dual words are impossible by counting (r = 1, 2, 3 cases); in the elementary case the only possible rank profile
+needs a rank-one site, which no class in the refereed binary census has; and a direct mixed DFS gives zero leaves.
+If it holds, the refereed z = 0 theorem then covers **all** index-4 additive supports with any abelian order-4
+site groups. Queue a referee audit when the proof lane is free (`teams/55142a4b-…/exact/mixed.py`, `notebook.md`).
