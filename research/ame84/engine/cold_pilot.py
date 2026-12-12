@@ -24,7 +24,7 @@ def save(path, data):
     tmp.replace(path)
 
 
-def prepare(island, tag):
+def prepare(island, tag, rank=0):
     if not tag.isascii() or not tag.replace("-", "").isalnum() or len(tag) > 80:
         raise ValueError("invalid generation tag")
     folder = POP / island / tag
@@ -38,11 +38,14 @@ def prepare(island, tag):
         rec = json.loads(path.read_text())
         if rec["status"] == "scored":
             population.append((rec["median"], str(path.parent / "strategy.py")))
-    parent = min(population)[1] if population else str(ROOT / "strategies" / (SEEDS[island] + ".py"))
+    # rank > 0 spreads the candidates of one generation over the best few parents.
+    population.sort()
+    pick = population[min(rank, len(population) - 1)] if population else None
+    parent = pick[1] if pick else str(ROOT / "strategies" / (SEEDS[island] + ".py"))
     candidate = folder / "strategy.py"
     shutil.copyfile(parent, candidate)
     info = {"island": island, "parent": parent, "candidate": str(candidate),
-            "parent_median": min(population)[0] if population else None}
+            "parent_median": pick[0] if pick else None}
     save(manifest, info)
     return info
 
@@ -108,6 +111,7 @@ def main():
     p = ops.add_parser("prepare")
     p.add_argument("island", choices=SEEDS)
     p.add_argument("tag")
+    p.add_argument("--rank", type=int, default=0)
     ops.add_parser("evaluate").add_argument("folder", type=pathlib.Path)
     p = ops.add_parser("trial")
     p.add_argument("folder", type=pathlib.Path)
@@ -118,7 +122,7 @@ def main():
     if a.op == "trial":
         trial(a.folder, a.n, a.d, a.seed, a.budget, a.gate)
     else:
-        out = prepare(a.island, a.tag) if a.op == "prepare" else evaluate(a.folder)
+        out = prepare(a.island, a.tag, a.rank) if a.op == "prepare" else evaluate(a.folder)
         print(json.dumps(out))
 
 

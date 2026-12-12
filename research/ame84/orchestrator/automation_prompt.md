@@ -9,13 +9,19 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    hit or an exclusion of the 512-word branch alone is not a solution. For an exact full result,
    the coordinator owns the Left to Solve submission procedure below. Report stalls and blockers.
 2. Inspect active and finished workflow runs and their costs. Do not duplicate workers/generations,
-   re-author during a run, or relaunch a declined run. Keep the **6,000-credit cumulative pilot**
-   across architectures, including about 2,500 spent before transfer. Reserve unsettled spend and a
-   margin for post-paid limits. If spend cannot be bounded, pause paid work. A pivot is not a new budget.
+   re-author during a run, or relaunch a declined run. Pilot budget (user, 2026-12-11 21:15):
+   **11,000 credits in total, counting workflow runs only** (coordination and setup are not counted).
+   About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
+   Per-run ceilings: **60 credits per search generation** and **2,500 per proof cycle**. A combined run's
+   limit is the sum. Reserve unsettled spend; if spend cannot be bounded, pause paid work. A pivot is not
+   a new budget.
 3. Start the new observation window **after** run `8b1a2379-587b-4fb2-99ec-b67fcb4221b4`,
    whose search results were already in at the time of the request. Both flat streaks start at 0; incumbent maximum
-   cut error = **0.5059005532295359**. Count each distinct completed search round with a valid (8,4)
-   target evaluation once, not each island, seed, timer tick, failed run, retry or proof review.
+   cut error = **0.5059005532295359**. A search round is one workflow search **generation**: from round 3
+   on, 4 mutations per island (8 in total), each with a distinct focus, spread over the best two parents.
+   Rounds 1–2 had one mutation per island. Count each completed generation once, not each island,
+   seed, timer tick, failed run, retry or proof review. Pass `stop_after_flat = 3 - approach streak`
+   so the lane stops by itself when the approach stalls.
    Compare the best individual saved state on all 35 cuts using `engine.core.Problem(8, 4)`.
    A reproducibly lower global error resets both the per-approach and overall streaks; otherwise
    increment both. Don't use rounded displays, program medians, or an improvement on a worse local

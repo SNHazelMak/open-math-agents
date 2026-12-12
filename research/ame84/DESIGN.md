@@ -216,3 +216,8 @@ parents by the median of three 180-second cold trials on seeds 777-779. Up to si
 trials run at once. Results live in `evo/cold/<island>/<run-id>/result.json` (or `baseline/`); the
 `best` field is a single state, **not** the median program score. Inspect `HIT-*.json` for individual
 candidates even if a later trial failed. A known-negative gate case must not crash or return NaN.
+
+**Round size (2026-12-11 21:15).** One search round = one workflow generation of `candidates`
+mutations per island (default 4) with distinct focus areas, parents drawn from the best two
+programs (`cold_pilot prepare --rank`). The lane stops after `stop_after_flat` generations without
+beating `incumbent`. Ceilings: 60 credits per search generation, 2,500 per proof cycle.

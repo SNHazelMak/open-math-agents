@@ -303,3 +303,22 @@ either new program. Best this round: **0.652182583261603**; global best before/a
 Settled workflow charge **5.03 credits**. At the accounting check, about **143 credits** remained
 before reserves and ongoing coordination (about 2,500 before transfer; 2,004.41 coordinator/SDP;
 1,352.98 across the three workflows, including this one). Recheck before any next launch.
+
+**2026-12-11 21:15 Pacific, budget and round-size decision (user).** Rounds 1–2 tested only two
+mutations each, so three flat rounds would have meant pivoting after six mutations (the earlier
+pilot used about 91 before calling a floor). Search is not credit-limited.
+
+The pilot total rises to **11,000 credits, counting workflow runs only**; coordination and setup
+no longer count. Used so far: about 2,500 before transfer + 1,352.98 in three workflow runs =
+**about 3,853**; **about 7,147 remain**. Per-run spend so far, against its ceiling:
+
+| Run type | Spent | Ceiling | Binding? |
+|---|---:|---:|---|
+| Search round, 2 mutations | 4.47, 5.03 | 16 | No |
+| Proof cycle (draft, review, revision, review) | 1,343 (earlier 876, 1,332) | 1,500 | Nearly |
+| Old round-based system | 790–2,193 | 1,000–4,500 | A 1,000 cap was hit mid-analysis |
+
+New per-run ceilings: **60 credits per search generation** (8 mutations; expected 10–25) and
+**2,500 per proof cycle** (Astra at xhigh is untested; expected 1,300–1,800). From round 3 a search
+generation runs 4 mutations per island, each with a distinct focus (move, objective, seed or restart
+policy), spread over the best two parents, with at most 12 single-thread trials at once.
