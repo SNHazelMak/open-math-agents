@@ -23,6 +23,10 @@ AME(8,2), which does not exist. Right: smallest $\sum_\text{cuts}\text{err}^2$. 
 case, the independent referee upheld two local six-word phase exclusions, but the full branch
 remains open. See the [referee's corrections and exact scope](notes/aletheia/8b1a2379-587b-4fb2-99ec-b67fcb4221b4/review_2.md).
 
+**19:53 Pacific review:** the archived best reproduced across all 35 cuts. The next
+generation is search-only: the remaining pilot allowance, after accounting for coordination,
+is below the measured cost of another full proof cycle. Both stall counters were zero at launch.
+
 | round | best this round | best so far | min Σerr² | note |
 |---|---|---|---|---|
 | 1 | 0.6527 | 0.6527 | 13.76 | PSL(2,7)-invariant critical point (r1s3) |

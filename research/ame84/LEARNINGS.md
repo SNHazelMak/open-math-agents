@@ -258,3 +258,17 @@ three-round rule after each switch, keeping the global best and budget intact. K
 streak across switches: **30 consecutive completed search rounds without a verified new best**
 pauses the entire pilot until the user restarts it. A verified improvement resets both streaks. See
 `orchestrator/automation_prompt.md` for the counting and evidence rules.
+
+**2026-12-11 19:53 Pacific, scheduled review (not a round).** No new completed
+generation or hit. The saved incumbent re-scored at 0.5059005532295369 over 35 cuts
+(roundoff against the archived 0.5059005532295359). Flat streaks: approach 0, overall 0.
+No new SDP result was available. Nothing changed on the completed-round progress plot.
+
+Budget correction: the roughly 2,157 nominal credits above exclude non-workflow activity.
+At 19:53 the session usage ledger showed **1,328.34 coordinator credits** including setup,
+plus **42.93** for the separate SDP agent. Counting those conservatively against the pilot,
+and counting the reference workflow only once, leaves **about 785 credits** before
+ongoing charges and reserves. This is a snapshot, not an additional charge per review.
+Defer another full proof cycle (prior runs cost 876–1,343 credits). Started search-only
+run `8fde7cb1-5dbd-4532-9026-a83394b69df5`, with a shared 16-credit reservation for
+two mutations. Do not book the reservation as spend or count this round until it finishes.
