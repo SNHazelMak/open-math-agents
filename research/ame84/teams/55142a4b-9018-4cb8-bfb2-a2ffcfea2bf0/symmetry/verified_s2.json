@@ -1,0 +1,11 @@
+{
+  "team": "symmetry",
+  "session": 2,
+  "incumbent": 0.4771070263198721,
+  "status": "scored",
+  "max_err": 0.4641016151377557,
+  "mean_err": 0.4641016151377552,
+  "sha256": "6880649225bf4b18169d462abe08c1e53883e286d2ea35cd931cfa74a1da698e",
+  "beats_incumbent": true,
+  "hit": false
+}

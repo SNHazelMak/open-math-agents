@@ -1,0 +1,1 @@
+{"script": "structured_hops.py", "args": ["--seed", "841207", "--seconds", "2600", "--hop-seconds", "95"]}

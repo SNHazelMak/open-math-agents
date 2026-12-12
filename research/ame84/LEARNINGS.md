@@ -549,3 +549,21 @@ index-2 results (r5s2 and the nogo-index12 audit), every subgroup-coset support 
 excluded. Not covered: nonlinear (non-coset) supports, other sizes, unrestricted AME(8,4). Not a Left to Solve
 submission. Team trial v3 plus proof audit: this was the exact team's most productive output (two refereed theorems
 for about 1,300 credits of team and audit time).
+
+**2026-12-12 14:45 Pacific: team v3 sessions 1-2; new incumbent 0.4641016151377557 = 2√3 − 3.**
+Session 1 (counted round): the symmetry team (Opus) computed the A(T) fingerprint and found exactly **48 party
+permutations** preserving it (next best 0.044): apparently GL(2,3), the Möbius–Kantor configuration's automorphism group,
+with cycle types 12×(8), 8×(6,2), 8×(3,3,1,1), 6×(4,4), 1×(2^4). Polar LU-twist fits were poor and multimodal (overlap
+0.2–0.55), but descent inside the twisted invariant subspace V1_44 of the (4,4) element pi = [4,3,6,7,2,1,0,5] (twist
+diag [1,1,−1,−1], mu angle −1/4, dimension 8192) reached **0.46410161513776**; releasing to the full space did not move it.
+Verified by engine.core and independent code: max 0.46410161513775466 = **2√3 − 3** to 2.8e-16; **all 35 cut errors
+equal**; support 32,640 of 65,536; 8,159 distinct moduli. Adopted (`evo/best_state.npy`; previous state in
+`evo/best_state_prev_0.47711.npy`). The improvement of 0.013 is at least 1e-3, so both **streaks reset to 0**.
+Session 2: flat (the best equals the shared state; the floor team's 32 structured hops (pair, frame, Schmidt, interpolate,
+crossover) never went below it; frame and Schmidt moves descended back to exactly 2√3 − 3). The exact team (session 2)
+replayed its z ≥ 1 census (now refereed). Streaks: approach **1**, overall **1**.
+
+**Interpretation (conjecture):** 2√3 − 3 looks like a symmetry-enforced value: the infimum of the maximum cut error over the
+twisted subspace V1_44. If that is provable, **no AME(8,4) state has this LU-twisted (4,4) symmetry**, which is a
+multi-cut obstruction of the kind Prop 3.3 says a single cut cannot give. Proof run `36426e0b` (Astra, limit 1,500) launched to attempt exactly this.
+Spend about 11,237 of 16,000 (team v3 at 831.51).

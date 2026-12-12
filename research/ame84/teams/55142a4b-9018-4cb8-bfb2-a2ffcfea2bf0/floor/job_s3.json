@@ -1,0 +1,1 @@
+{"script": "structured_hops_s3.py", "args": ["--seed", "347821", "--seconds", "2540", "--hop-seconds", "103"]}
