@@ -1,0 +1,6 @@
+{"key": 81134483008122, "status": "unsat", "blocks_per_cut": 1, "free": 28, "parameters": 36, "vars": 161, "clauses": 467, "conflicts": 4757}
+{"key": 81134483020293, "status": "undecided", "blocks_per_cut": 1, "free": 40, "parameters": 43, "vars": 44, "clauses": 1, "conflicts": 0}
+{"key": 81188303121625, "status": "undecided", "blocks_per_cut": 1, "free": 28, "parameters": 40, "vars": 226, "clauses": 692, "conflicts": 0}
+{"key": 85848042902006, "status": "undecided", "blocks_per_cut": 1, "free": 68, "parameters": 76, "vars": 77, "clauses": 1, "conflicts": 0}
+{"key": 81189031227575, "status": "undecided", "blocks_per_cut": 1, "free": 33, "parameters": 38, "vars": 62, "clauses": 86, "conflicts": 0}
+{"key": 85872548008370, "status": "unsat", "blocks_per_cut": 1, "free": 25, "parameters": 32, "vars": 39, "clauses": 24, "conflicts": 0}

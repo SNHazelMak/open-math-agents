@@ -1,1 +1,10 @@
-{"max_err": 0.5059005532295359, "from": "20261210-013736_r6s1", "cid": "r6s1"}
+{
+ "max_err": 0.4893868541594765,
+ "from": "teams/94ee27fe-eb79-4799-bfb6-d204e1856096/symmetry/verified_s1.npy",
+ "cid": "team-symmetry (halted run 94ee27fe, LU-twisted H6 ansatz)",
+ "sha256": "f6ab83b9ad28c70e77d09b2d5f012238fcd1c5f984b086093f5164257e0d2173",
+ "previous": {
+  "max_err": 0.5059005532295359,
+  "file": "evo/best_state_prev_0.5059.npy"
+ }
+}

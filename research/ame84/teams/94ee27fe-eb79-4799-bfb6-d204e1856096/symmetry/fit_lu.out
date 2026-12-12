@@ -1,0 +1,23 @@
+max_err 0.5059005532295366
+g3 restart 0 overlap 0.3538
+g3 restart 1 overlap 0.07336
+g3 restart 2 overlap 0.33385
+g3 restart 3 overlap 0.0929
+g3 cycle [0, 5, 7] monodromy eig angles/2pi (det-normalised) [-0.3752 -0.125   0.1251  0.3751] phase f 0.4289
+g3 cycle [1, 2, 3] monodromy eig angles/2pi (det-normalised) [-0.3767 -0.1266  0.1266  0.3766] phase f 0.4289
+g3 cycle [4] monodromy eig angles/2pi (det-normalised) [-0.375 -0.125  0.125  0.375] phase f 0.4289
+g3 cycle [6] monodromy eig angles/2pi (det-normalised) [-0.375 -0.125  0.125  0.375] phase f 0.4289
+g2 restart 0 overlap 0.47511
+g2 restart 1 overlap 0.20248
+g2 restart 2 overlap 0.34489
+g2 restart 3 overlap 0.32758
+g2 cycle [0, 2] monodromy eig angles/2pi (det-normalised) [-0.25   -0.25    0.0833  0.4167] phase f -0.2611
+g2 cycle [1, 7] monodromy eig angles/2pi (det-normalised) [-0.4999 -0.1667  0.1666  0.5   ] phase f -0.2611
+g2 cycle [3, 5] monodromy eig angles/2pi (det-normalised) [-0.5    -0.1667  0.1667  0.5   ] phase f -0.2611
+g2 cycle [4, 6] monodromy eig angles/2pi (det-normalised) [-0.25   -0.25    0.0833  0.4167] phase f -0.2611
+h6 restart 0 overlap 0.35122
+h6 restart 1 overlap 0.35055
+h6 restart 2 overlap 0.35308
+h6 restart 3 overlap 0.82221
+h6 cycle [0, 3, 7, 2, 5, 1] monodromy eig angles/2pi (det-normalised) [-0.5 -0.   0.   0.5] phase f -0.1562
+h6 cycle [4, 6] monodromy eig angles/2pi (det-normalised) [-0.5    -0.1667  0.1667  0.5   ] phase f -0.1562

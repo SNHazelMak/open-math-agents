@@ -3,3 +3,7 @@ __pycache__/
 queue/locks/
 evo/locks/
 *.tmp.npy
+teams/**/*.dll
+teams/**/*.obj
+teams/**/*.lib
+teams/**/*.exp

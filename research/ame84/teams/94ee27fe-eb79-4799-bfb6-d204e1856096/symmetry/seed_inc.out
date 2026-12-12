@@ -1,0 +1,13 @@
+refined overlap 0.8222134862623105
+norm after gauge 0.9999999999999986
+gauge-form overlap 0.822213486262308
+site 0 angles/2pi [-0.497 -0.497  0.003  0.003] rounded k/12 [0 0 6 6]
+site 4 angles/2pi [ 0.2575 -0.0758 -0.4092 -0.4092] rounded k/12 [0 8 4 4]
+mu k/72 6 weight 0.7962 dim 5464
+mu k/72 24 weight 0.056 dim 5464
+mu k/72 60 weight 0.056 dim 5464
+mu k/72 66 weight 0.037 dim 5460
+mu k/72 18 weight 0.037 dim 5460
+mu k/72 42 weight 0.0105 dim 5464
+projected max_err 0.7629345494805054
+lemma11 violations []
