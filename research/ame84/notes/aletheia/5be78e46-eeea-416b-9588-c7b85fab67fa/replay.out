@@ -1,0 +1,8 @@
+before solve: tokens=264, slots=118, vars=5340, clauses=900484, literals=7406356
+clause lengths: {1: 8, 2: 5248, 3: 43296, 4: 15648, 5: 16668, 6: 72772, 7: 71400, 8: 220836, 9: 287928, 10: 7920, 11: 158760}
+symmetric: all 900484 unrestricted clauses true
+  fresh unrestricted solver, no assumptions: SAT; 110 words
+latin: all 900484 unrestricted clauses true
+  fresh unrestricted solver, no assumptions: SAT; 118 words
+closed: all 900484 unrestricted clauses true
+  fresh unrestricted solver, no assumptions: SAT; 118 words

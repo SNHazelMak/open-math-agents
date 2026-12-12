@@ -1,0 +1,23 @@
+
+symmetric bare star: 55 distinct blocks, 59 marks, 13 distinct missing corners, 20 overfull fibres after one round
+  fibre (0, 1, 2, 4) ['03303020', '03313321', '03333112'] forced: [('03333112', ((0, 1, 3, 4), '33020030', '33320112', '03033030'))]
+before tests D=(0, 1, 2): column-order counts [6, 3, 3, 6, 3], distinct unordered candidates 162
+counts: {'zero cap': 20, 'paired cap': 1}
+
+latin bare star: 31 distinct blocks, 35 marks, 36 distinct missing corners, 138 overfull fibres after one round
+  fibre (0, 1, 2, 3) ['30300303', '30303010', '30302323'] forced: [('30302323', ((0, 3, 4, 5), '21211212', '20311223', '31202312'))]
+before tests D=(0, 1, 2): column-order counts [6, 6, 6, 6, 6], distinct unordered candidates 1296
+counts: {'zero cap': 185, 'paired cap': 26}
+
+closed bare star: 63 distinct blocks, 67 marks, 0 distinct missing corners, 0 overfull fibres after one round
+before tests D=(0, 1, 2): column-order counts [3, 3, 6, 3, 3], distinct unordered candidates 81
+counts: {'zero cap': 32, 'paired cap': 4, 'one-round cap': 1, 'one-round cap + H': 1}
+before joint search: choices [4, 4, 4, 4, 4, 4, 4, 4] product 65536
+necessary pair matrix at offset 1 ['1111', '0100', '0100', '1001']
+necessary pair matrix at offset 2 ['1011', '1111', '0000', '0000']
+all-0: cap passes; minimum distance 2
+all-1: cap passes; minimum distance 3
+exact joint counts: {'cap': 2, 'cap + H': 1}
+unique one-round D=012 contexts: 11123 13322 21232
+union of all forced choices: 118 words, 16 overfull fibres
+  fibre (0, 1, 2, 4) ['22203010', '22213133', '22223311']

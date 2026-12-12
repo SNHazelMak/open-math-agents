@@ -531,3 +531,12 @@ exist at all. Order-4 dual words are impossible by counting (r = 1, 2, 3 cases);
 needs a rank-one site, which no class in the refereed binary census has; and a direct mixed DFS gives zero leaves.
 If it holds, the refereed z = 0 theorem then covers **all** index-4 additive supports with any abelian order-4
 site groups. Queue a referee audit when the proof lane is free (`teams/55142a4b-…/exact/mixed.py`, `notebook.md`).
+
+**2026-12-12 ~13:00 Pacific: proof run `5be78e46` (Astra) complete, verdict gap, 684.89 credits.** The corrections to
+the Neon draft were applied (70-word target scoped to (S)+(P), physical-word set semantics, Corollary 1's phase
+dependence, SAT description aligned). The joint local test is feasible, but **all three literal bare stars are excluded
+from any (S) support**. A stronger closure search found conflicts in all 24 sampled models but stopped before
+exhaustion, so the (8,4) star shape and the 512-word phase problem stay open. Astra's record: three drafts,
+verdicts gap, accept, gap, at 609, 716 and 685 credits.
+Launched audit `ed2a015d` (Astra, limit 1,000) of the exact team's empty-census claim for z ≥ 1 supports.
+Spend about 10,418 (9,433 + 685 + team v3 so far ≈ 300) of 16,000.

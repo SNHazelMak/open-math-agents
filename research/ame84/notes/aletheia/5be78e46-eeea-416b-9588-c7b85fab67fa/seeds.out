@@ -1,0 +1,19 @@
+five positive controls: reversed sites + local symbol permutations
+symmetric physical words 110
+  original-ten image: None matching prefixes: [110, 1054, 148, 136, 0, 0, 0, 0, 0, 0]
+  kappa image: None matching prefixes: [110, 176, 48, 0, 0, 0]
+  sigma image: None matching prefixes: [110, 176, 48, 0, 0, 0]
+  tf1 image: None matching prefixes: [110, 1054, 148, 136, 0, 0, 0, 0]
+  tf2 image: None matching prefixes: [110, 1054, 148, 152, 0, 0, 0, 0]
+latin physical words 118
+  original-ten image: None matching prefixes: [118, 1168, 1008, 104, 32, 0, 0, 0, 0, 0]
+  kappa image: None matching prefixes: [118, 240, 0, 0, 0, 0]
+  sigma image: None matching prefixes: [118, 240, 0, 0, 0, 0]
+  tf1 image: None matching prefixes: [118, 1168, 1312, 576, 8, 0, 0, 0]
+  tf2 image: None matching prefixes: [118, 1168, 112, 120, 0, 0, 0, 0]
+closed physical words 118
+  original-ten image: None matching prefixes: [118, 1032, 1536, 24, 0, 0, 0, 0, 0, 0]
+  kappa image: None matching prefixes: [118, 272, 16, 0, 0, 0]
+  sigma image: None matching prefixes: [118, 272, 16, 0, 0, 0]
+  tf1 image: None matching prefixes: [118, 1032, 1552, 400, 0, 0, 0, 0]
+  tf2 image: None matching prefixes: [118, 1032, 56, 8, 0, 0, 0, 0]

@@ -1,0 +1,27 @@
+unrestricted eager base before solve: 5340 900484 7406356
+after three exact literal conflict audits, before first solve: 5340 901839 7426162
+call 1 words 113 forced 74 overfull fibres 477 cuts 653
+call 2 words 114 forced 97 overfull fibres 801 cuts 1098
+call 3 words 114 forced 91 overfull fibres 780 cuts 1122
+call 4 words 114 forced 83 overfull fibres 623 cuts 837
+call 5 words 114 forced 94 overfull fibres 681 cuts 949
+call 6 words 114 forced 82 overfull fibres 558 cuts 735
+call 7 words 113 forced 86 overfull fibres 666 cuts 987
+call 8 words 114 forced 95 overfull fibres 741 cuts 1071
+call 9 words 114 forced 69 overfull fibres 400 cuts 513
+call 10 words 116 forced 98 overfull fibres 788 cuts 1129
+call 11 words 117 forced 109 overfull fibres 912 cuts 1373
+call 12 words 114 forced 84 overfull fibres 620 cuts 871
+call 13 words 115 forced 101 overfull fibres 886 cuts 1340
+call 14 words 114 forced 100 overfull fibres 849 cuts 1412
+call 15 words 114 forced 90 overfull fibres 637 cuts 863
+call 16 words 116 forced 93 overfull fibres 730 cuts 983
+call 17 words 112 forced 73 overfull fibres 434 cuts 600
+call 18 words 115 forced 74 overfull fibres 465 cuts 582
+call 19 words 116 forced 90 overfull fibres 691 cuts 991
+call 20 words 114 forced 80 overfull fibres 535 cuts 731
+call 21 words 112 forced 97 overfull fibres 731 cuts 1020
+call 22 words 113 forced 82 overfull fibres 556 cuts 704
+call 23 words 113 forced 74 overfull fibres 503 cuts 624
+call 24 words 113 forced 88 overfull fibres 658 cuts 985
+candidate limit reached; no exhaustion certified

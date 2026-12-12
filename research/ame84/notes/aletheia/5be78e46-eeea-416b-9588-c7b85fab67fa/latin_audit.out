@@ -1,0 +1,17 @@
+physical words: 118 minimum distance: 3 maximum four-fibre: 2
+70-word star; eight exact paired eight-context classes. Label multiplicities: {1: 118}
+  012 13311 22223 31132
+  034 11323 22232 33111
+  056 12331 23222 31113
+  145 13213 22322 31131
+  167 11313 22232 33121
+  236 11313 23222 32131
+  247 13123 22232 31311
+  357 11313 23131 32222
+central unused words present: 24 / 30; 24 symbol upper-bound slacks: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+distinct internal blocks: 127 cut marks: 155 missing distinct corners: 100 open marks: 108
+diagonal triangles by active sites: {}
+internal phases: SOLVABLE; 29 half phases, all remaining phases zero
+one synchronous closure round: 218 physical words; 584 overfull fibres
+cap certificate: (0, 1, 2, 3) 30300303 30303010 30302323
+  forced 30302323 by ((0, 3, 4, 5), '21211212', '20311223', '31202312')

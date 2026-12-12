@@ -1,0 +1,6 @@
+before solve: tokens=264, slots=118, vars=5604, clauses=903237, literals=7413861
+clause lengths: {1: 385, 2: 5248, 3: 45672, 4: 15648, 5: 16668, 6: 72772, 7: 71400, 8: 220836, 9: 287928, 10: 7920, 11: 158760}
+round=1 physical_words=118 new_cap=0 new_root=36
+round=2 physical_words=118 new_cap=0 new_root=72
+round=3 physical_words=118 new_cap=0 new_root=36
+STOP: False (None = unknown; no certified negative conclusion)

@@ -1,0 +1,23 @@
+before solve: tokens=264, slots=118, vars=5340, clauses=66980, literals=259964
+clause lengths: {1: 8, 2: 3456, 3: 42600, 4: 3204, 5: 3888, 6: 4428, 7: 9072, 9: 324}
+round=1 physical_words=117 new_cap=79
+round=2 physical_words=116 new_cap=62
+round=3 physical_words=117 new_cap=63
+round=4 physical_words=115 new_cap=51
+round=5 physical_words=117 new_cap=72
+round=10 physical_words=114 new_cap=42
+round=20 physical_words=117 new_cap=42
+round=30 physical_words=116 new_cap=24
+round=40 physical_words=115 new_cap=66
+round=50 physical_words=117 new_cap=38
+round=60 physical_words=117 new_cap=74
+round=70 physical_words=117 new_cap=45
+round=80 physical_words=115 new_cap=37
+round=90 physical_words=117 new_cap=68
+round=100 physical_words=116 new_cap=46
+round=110 physical_words=116 new_cap=45
+round=120 physical_words=115 new_cap=60
+round=130 physical_words=114 new_cap=16
+round=140 physical_words=115 new_cap=40
+round=150 physical_words=117 new_cap=41
+Round limit; no certified negative conclusion.
