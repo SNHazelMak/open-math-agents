@@ -1,0 +1,5 @@
+evo/locks/
+evo/evalq/
+evo/workers/
+__pycache__/
+*.pyc
