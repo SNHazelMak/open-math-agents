@@ -1,0 +1,19 @@
+degree=(4,2) quadratic=(1, 0, 0) full order=1801
+parity=(1, 1) order=478 independent kernel=4
+parity=(-1, 1) order=461 independent kernel=0
+parity=(1, -1) order=438 independent kernel=0
+parity=(-1, -1) order=424 independent kernel=0
+quotient entries requested=428596 shift groups=90
+ groups checked=10/90 CPU=24.000s
+ groups checked=20/90 CPU=32.953s
+ groups checked=30/90 CPU=37.359s
+ groups checked=40/90 CPU=41.406s
+ groups checked=50/90 CPU=45.312s
+ groups checked=60/90 CPU=49.359s
+ groups checked=70/90 CPU=53.469s
+ groups checked=80/90 CPU=57.719s
+ groups checked=90/90 CPU=61.594s
+parity=(1, 1) quotient=474 diagnostic_min=2.08415633031e-10 certified PD CPU=64.438s
+parity=(-1, 1) quotient=461 diagnostic_min=3.79804863002e-10 certified PD CPU=67.219s
+parity=(1, -1) quotient=438 diagnostic_min=3.7802011056e-10 certified PD CPU=69.328s
+parity=(-1, -1) quotient=424 diagnostic_min=7.6766680603e-10 certified PD CPU=71.203s

@@ -1,0 +1,22 @@
+n=4 rep 0 label (0, 0, 0) (orbit 1, 325 terms): 325 multipliers -> 3 distinct nonzero primitive columns (0.2s)
+n=4 rep 1 label (0, 0, 1) (orbit 4, 25 terms): 50 multipliers -> 2 distinct nonzero primitive columns (0.0s)
+n=4 rep 2 label (0, 1, 0) (orbit 4, 25 terms): 50 multipliers -> 2 distinct nonzero primitive columns (0.0s)
+n=4 rep 3 label (0, 1, 1) (orbit 4, 325 terms): 325 multipliers -> 4 distinct nonzero primitive columns (0.2s)
+n=4 rep 4 label (0, 1, 2) (orbit 4, 25 terms): 25 multipliers -> 1 distinct nonzero primitive columns (0.0s)
+n=4 rep 5 label (0, 1, 3) (orbit 4, 25 terms): 25 multipliers -> 1 distinct nonzero primitive columns (0.0s)
+n=4 rep 6 label (0, 1, 4) (orbit 4, 325 terms): 325 multipliers -> 4 distinct nonzero primitive columns (0.2s)
+n=4 rep 7 label (1, 0, 0) (orbit 20, 325 terms): 325 multipliers -> 6 distinct nonzero primitive columns (0.2s)
+n=4 rep 8 label (1, 0, 1) (orbit 80, 25 terms): 50 multipliers -> 2 distinct nonzero primitive columns (0.0s)
+n=4: 67 orbits, 25 columns, exact rank pi(I_44) = 15
+n=5 rep 0 label (0, 0, 0) (orbit 1, 325 terms): 4025 multipliers -> 9 distinct nonzero primitive columns (1.4s)
+n=5 rep 1 label (0, 0, 1) (orbit 4, 25 terms): 2250 multipliers -> 10 distinct nonzero primitive columns (0.1s)
+n=5 rep 2 label (0, 1, 0) (orbit 4, 25 terms): 2250 multipliers -> 10 distinct nonzero primitive columns (0.2s)
+n=5 rep 3 label (0, 1, 1) (orbit 4, 325 terms): 4025 multipliers -> 15 distinct nonzero primitive columns (1.6s)
+n=5 rep 4 label (0, 1, 2) (orbit 4, 25 terms): 1725 multipliers -> 8 distinct nonzero primitive columns (0.1s)
+n=5 rep 5 label (0, 1, 3) (orbit 4, 25 terms): 1725 multipliers -> 8 distinct nonzero primitive columns (0.1s)
+n=5 rep 6 label (0, 1, 4) (orbit 4, 325 terms): 4025 multipliers -> 15 distinct nonzero primitive columns (1.2s)
+n=5 rep 7 label (1, 0, 0) (orbit 20, 325 terms): 4025 multipliers -> 30 distinct nonzero primitive columns (1.4s)
+n=5 rep 8 label (1, 0, 1) (orbit 80, 25 terms): 2150 multipliers -> 44 distinct nonzero primitive columns (0.1s)
+n=5: 725 orbits, 149 columns, exact rank pi(I_55) = 115
+n=5: rank [pi(I55) | N R44] = 167; colon dim = 15
+reproduction OK (7.7s)

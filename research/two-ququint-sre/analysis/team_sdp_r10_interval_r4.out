@@ -1,0 +1,11 @@
+degree=(4,2) quadratic=(0, 0, 0) full order=2659
+shift quotient groups=89
+ groups checked=10/89 CPU=25.953s
+ groups checked=20/89 CPU=36.375s
+ groups checked=30/89 CPU=41.828s
+ groups checked=40/89 CPU=45.953s
+ groups checked=50/89 CPU=50.141s
+ groups checked=60/89 CPU=54.078s
+ groups checked=70/89 CPU=58.109s
+ groups checked=80/89 CPU=62.250s
+order=160 diagnostic_min=2.05879210936e-09 certified PD CPU=66.125s

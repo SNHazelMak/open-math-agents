@@ -1,0 +1,170 @@
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_count
+Weyl-only compatible pairs before translations: 564110025
+Weyl-only multiplier orbits: 22564425
+Weyl, quadratic and GL candidate columns by residual representative: {((0, 0), (0, 0)): 497, ((0, 0), (0, 1)): 4895, ((0, 1), (0, 0)): 4895, ((0, 1), (0, 1)): 5013, ((0, 1), (0, 2)): 4747, ((0, 1), (1, 0)): 45840}
+total columns before dependencies: 65887
+columns by unmatched multiplier degree: {0: 201, 1: 0, 2: 2094, 3: 8932, 4: 27256, 5: 27404}
+total rows: 187205
+rows by unmatched degree: {0: 301, 1: 0, 2: 0, 3: 4697, 4: 17656, 5: 52770, 6: 72042, 7: 39739}
+including transpose: columns 33496 rows 94518
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_audit
+verified a non-free translation orbit and its coefficient
+verified 80 exact forward-vs-inverse orbit coefficients
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_screen
+GL residual reps and stabilizer sizes: [(((0, 0), (0, 0)), 480), (((0, 0), (0, 1)), 40), (((0, 1), (0, 0)), 40), (((0, 1), (0, 1)), 40), (((0, 1), (0, 2)), 40), (((0, 1), (1, 0)), 4)]
+matched coefficient representatives: 301
+selected slice: 301 rows, 1302 columns, 19183 nonzero entries
+rows after exact singleton peeling: 51
+mod 1009 peeled slice: 51 x 120; pivot count 51; separating row dependency None
+mod 1013 peeled slice: 51 x 120; pivot count 51; separating row dependency None
+rational peeled slice: 0 verified independent augmented row dependencies; rank(A) >= 51, rank([A|target]) <= 51
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_screen --offdiag 3 --cap 20000
+GL residual reps and stabilizer sizes: [(((0, 0), (0, 0)), 480), (((0, 0), (0, 1)), 40), (((0, 1), (0, 0)), 40), (((0, 1), (0, 1)), 40), (((0, 1), (0, 2)), 40), (((0, 1), (1, 0)), 4)]
+matched coefficient representatives: 301
+degree-3 unmatched support: 4697 affine orbits
+selected slice: 4998 rows, 17432 columns, 310704 nonzero entries
+rows after exact singleton peeling: 320
+mod 1009 peeled slice: 320 x 1100; pivot count 320; separating row dependency None
+mod 1013 peeled slice: 320 x 1100; pivot count 320; separating row dependency None
+rational peeled slice: 0 verified independent augmented row dependencies; rank(A) >= 320, rank([A|target]) <= 320
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_screen --offdiag 3 --offdiag 4 --cap 30000
+GL residual reps and stabilizer sizes: [(((0, 0), (0, 0)), 480), (((0, 0), (0, 1)), 40), (((0, 1), (0, 0)), 40), (((0, 1), (0, 1)), 40), (((0, 1), (0, 2)), 40), (((0, 1), (1, 0)), 4)]
+matched coefficient representatives: 301
+degree-3 unmatched support: 4697 affine orbits
+degree-4 unmatched support: 17656 affine orbits
+selected slice: 22654 rows, 44658 columns, 1031564 nonzero entries
+rows after exact singleton peeling: 2131
+mod 1009 peeled slice: 2131 x 4844; pivot count 2117; separating row dependency None
+mod 1013 peeled slice: 2131 x 4844; pivot count 2117; separating row dependency None
+rational peeled slice: 1 verified independent augmented row dependencies; rank(A) >= 2117, rank([A|target]) <= 2130
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_screen --offdiag 3 --offdiag 4 --cap 30000 --prime 2305843009213693951 --prime 170141183460469231731687303715884105727
+GL residual reps and stabilizer sizes: [(((0, 0), (0, 0)), 480), (((0, 0), (0, 1)), 40), (((0, 1), (0, 0)), 40), (((0, 1), (0, 1)), 40), (((0, 1), (0, 2)), 40), (((0, 1), (1, 0)), 4)]
+matched coefficient representatives: 301
+degree-3 unmatched support: 4697 affine orbits
+degree-4 unmatched support: 17656 affine orbits
+selected slice: 22654 rows, 44658 columns, 1031564 nonzero entries
+rows after exact singleton peeling: 2131
+mod 2305843009213693951 peeled slice: 2131 x 4844; pivot count 2117; separating row dependency None
+mod 170141183460469231731687303715884105727 peeled slice: 2131 x 4844; pivot count 2117; separating row dependency None
+rational peeled slice: 14 verified independent augmented row dependencies; rank(A) >= 2117, rank([A|target]) <= 2117
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_peel 7 6 5 4 3
+begin unmatched layer 7
+constructed 5000; 5729 columns encountered; 552 forced zero; CPU 27.7s
+constructed 10000; 9987 columns encountered; 642 forced zero; CPU 31.1s
+constructed 15000; 11378 columns encountered; 659 forced zero; CPU 33.8s
+constructed 20000; 12090 columns encountered; 681 forced zero; CPU 36.8s
+constructed 25000; 12571 columns encountered; 681 forced zero; CPU 39.9s
+constructed 30000; 12652 columns encountered; 681 forced zero; CPU 43.0s
+constructed 35000; 12652 columns encountered; 681 forced zero; CPU 46.2s
+finished layer 7: 39739 rows
+columns forced zero: 681 minimum active columns on a matched row: 2
+begin unmatched layer 6
+constructed 40000; 13619 columns encountered; 745 forced zero; CPU 62.3s
+constructed 45000; 17569 columns encountered; 1405 forced zero; CPU 64.6s
+constructed 50000; 21276 columns encountered; 1643 forced zero; CPU 66.8s
+constructed 55000; 23000 columns encountered; 1888 forced zero; CPU 68.9s
+constructed 60000; 23878 columns encountered; 1989 forced zero; CPU 70.9s
+constructed 65000; 24898 columns encountered; 2071 forced zero; CPU 73.5s
+constructed 70000; 25674 columns encountered; 2088 forced zero; CPU 75.8s
+constructed 75000; 25959 columns encountered; 2118 forced zero; CPU 78.1s
+constructed 80000; 26064 columns encountered; 2130 forced zero; CPU 81.1s
+constructed 85000; 26072 columns encountered; 2155 forced zero; CPU 83.6s
+constructed 90000; 26088 columns encountered; 2160 forced zero; CPU 86.5s
+constructed 95000; 26096 columns encountered; 2163 forced zero; CPU 88.9s
+constructed 100000; 26096 columns encountered; 2163 forced zero; CPU 92.7s
+constructed 105000; 26096 columns encountered; 2163 forced zero; CPU 96.0s
+constructed 110000; 26096 columns encountered; 2163 forced zero; CPU 99.8s
+finished layer 6: 72042 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 5
+constructed 115000; 27202 columns encountered; 2163 forced zero; CPU 105.2s
+constructed 120000; 29192 columns encountered; 2163 forced zero; CPU 108.5s
+constructed 125000; 29947 columns encountered; 2163 forced zero; CPU 111.9s
+constructed 130000; 30441 columns encountered; 2163 forced zero; CPU 114.8s
+constructed 135000; 30733 columns encountered; 2163 forced zero; CPU 117.6s
+constructed 140000; 31021 columns encountered; 2163 forced zero; CPU 120.8s
+constructed 145000; 31139 columns encountered; 2163 forced zero; CPU 124.4s
+constructed 150000; 31196 columns encountered; 2163 forced zero; CPU 128.4s
+constructed 155000; 31231 columns encountered; 2163 forced zero; CPU 132.5s
+constructed 160000; 31253 columns encountered; 2163 forced zero; CPU 136.5s
+finished layer 5: 52770 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 4
+constructed 165000; 31532 columns encountered; 2163 forced zero; CPU 142.0s
+constructed 170000; 32458 columns encountered; 2163 forced zero; CPU 146.4s
+constructed 175000; 32732 columns encountered; 2163 forced zero; CPU 152.1s
+constructed 180000; 32907 columns encountered; 2163 forced zero; CPU 158.1s
+finished layer 4: 17656 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 3
+constructed 185000; 33496 columns encountered; 2163 forced zero; CPU 165.9s
+finished layer 3: 4697 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+singleton column peeling did not separate
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_algebraic_r10_peel 7 6 5 4 3 --two-term
+begin unmatched layer 7
+constructed 5000; 5729 columns encountered; 552 forced zero; CPU 27.3s
+constructed 10000; 9987 columns encountered; 642 forced zero; CPU 30.6s
+constructed 15000; 11378 columns encountered; 659 forced zero; CPU 33.3s
+constructed 20000; 12090 columns encountered; 681 forced zero; CPU 36.4s
+constructed 25000; 12571 columns encountered; 681 forced zero; CPU 39.6s
+constructed 30000; 12652 columns encountered; 681 forced zero; CPU 42.7s
+constructed 35000; 12652 columns encountered; 681 forced zero; CPU 45.7s
+finished layer 7: 39739 rows
+columns forced zero: 681 minimum active columns on a matched row: 2
+begin unmatched layer 6
+constructed 40000; 13619 columns encountered; 745 forced zero; CPU 61.3s
+constructed 45000; 17569 columns encountered; 1405 forced zero; CPU 63.6s
+constructed 50000; 21276 columns encountered; 1643 forced zero; CPU 65.9s
+constructed 55000; 23000 columns encountered; 1888 forced zero; CPU 67.9s
+constructed 60000; 23878 columns encountered; 1989 forced zero; CPU 69.8s
+constructed 65000; 24898 columns encountered; 2071 forced zero; CPU 72.3s
+constructed 70000; 25674 columns encountered; 2088 forced zero; CPU 74.7s
+constructed 75000; 25959 columns encountered; 2118 forced zero; CPU 77.1s
+constructed 80000; 26064 columns encountered; 2130 forced zero; CPU 80.0s
+constructed 85000; 26072 columns encountered; 2155 forced zero; CPU 82.5s
+constructed 90000; 26088 columns encountered; 2160 forced zero; CPU 85.4s
+constructed 95000; 26096 columns encountered; 2163 forced zero; CPU 87.7s
+constructed 100000; 26096 columns encountered; 2163 forced zero; CPU 91.6s
+constructed 105000; 26096 columns encountered; 2163 forced zero; CPU 94.9s
+constructed 110000; 26096 columns encountered; 2163 forced zero; CPU 98.5s
+finished layer 6: 72042 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 5
+constructed 115000; 27202 columns encountered; 2163 forced zero; CPU 104.2s
+constructed 120000; 29192 columns encountered; 2163 forced zero; CPU 107.3s
+constructed 125000; 29947 columns encountered; 2163 forced zero; CPU 110.8s
+constructed 130000; 30441 columns encountered; 2163 forced zero; CPU 113.8s
+constructed 135000; 30733 columns encountered; 2163 forced zero; CPU 116.8s
+constructed 140000; 31021 columns encountered; 2163 forced zero; CPU 120.2s
+constructed 145000; 31139 columns encountered; 2163 forced zero; CPU 123.8s
+constructed 150000; 31196 columns encountered; 2163 forced zero; CPU 127.7s
+constructed 155000; 31231 columns encountered; 2163 forced zero; CPU 131.7s
+constructed 160000; 31253 columns encountered; 2163 forced zero; CPU 135.8s
+finished layer 5: 52770 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 4
+constructed 165000; 31532 columns encountered; 2163 forced zero; CPU 141.3s
+constructed 170000; 32458 columns encountered; 2163 forced zero; CPU 145.8s
+constructed 175000; 32732 columns encountered; 2163 forced zero; CPU 151.3s
+constructed 180000; 32907 columns encountered; 2163 forced zero; CPU 157.1s
+finished layer 4: 17656 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 3
+constructed 185000; 33496 columns encountered; 2163 forced zero; CPU 164.7s
+finished layer 3: 4697 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+singleton column peeling did not separate
+exact singleton and two-term substitutions: 4681 free column variables: 28815
+mod 1009 matched rows after two-term peeling: 301 x 778; pivot count 301; separating row dependency None
+mod 1013 matched rows after two-term peeling: 301 x 778; pivot count 301; separating row dependency None
+two-term peeling and matched rank screens did not separate
+exit=0
+PASS

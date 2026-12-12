@@ -1,0 +1,212 @@
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_amplitude
+(6,0) charge=(0,0) order=10 float_min=2.98014538e-09 certified PD; entries=17 CPU=11.516s
+(6,0) charge=(0,1) order=8 float_min=6.10321733e-09 certified PD; entries=38 CPU=11.625s
+(6,0) charge=(0,2) order=8 float_min=6.46924895e-09 certified PD; entries=59 CPU=12.531s
+(6,0) charge=(0,3) order=8 float_min=6.46924895e-09 certified PD; entries=59 CPU=12.531s
+(6,0) charge=(0,4) order=8 float_min=6.10321733e-09 certified PD; entries=59 CPU=12.531s
+(5,1) charge=(0,0) order=26 float_min=1.60434999e-09 certified PD; entries=59 CPU=12.578s
+(5,1) charge=(0,1) order=25 float_min=3.06642317e-09 certified PD; entries=59 CPU=12.625s
+(5,1) charge=(0,2) order=25 float_min=1.98477471e-09 certified PD; entries=59 CPU=12.656s
+(5,1) charge=(0,3) order=25 float_min=1.98477471e-09 certified PD; entries=59 CPU=12.688s
+(5,1) charge=(0,4) order=25 float_min=3.06642317e-09 certified PD; entries=59 CPU=12.734s
+(4,2) charge=(0,0) order=44 float_min=1.91330644e-09 certified PD; entries=59 CPU=12.828s
+(4,2) charge=(0,1) order=41 float_min=1.34954572e-09 certified PD; entries=59 CPU=12.922s
+(4,2) charge=(0,2) order=42 float_min=1.46425656e-09 certified PD; entries=59 CPU=12.969s
+(4,2) charge=(0,3) order=42 float_min=1.46425656e-09 certified PD; entries=59 CPU=13.016s
+(4,2) charge=(0,4) order=41 float_min=1.34954572e-09 certified PD; entries=59 CPU=13.094s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_spatial --counts
+(6,0) total centered rows=23751 representative orders=[159, 218, 173, 179, 204]
+(5,1) total centered rows=118755 representative orders=[775, 1095, 845, 905, 1010]
+(4,2) total centered rows=266175 representative orders=[2659, 1801, 2457, 2193, 2021]
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_interval --r 6 --all
+degree=(6,0) quadratic=(0, 0, 0) full order=159
+shift quotient groups=87
+ groups checked=10/87 CPU=22.375s
+ groups checked=20/87 CPU=32.719s
+ groups checked=30/87 CPU=37.750s
+ groups checked=40/87 CPU=42.562s
+ groups checked=50/87 CPU=47.578s
+ groups checked=60/87 CPU=52.578s
+ groups checked=70/87 CPU=57.875s
+ groups checked=80/87 CPU=63.188s
+parity=(0, 0) order=159 diagnostic_min=1.19687474781e-09 certified PD CPU=67.859s
+degree=(6,0) quadratic=(1, 0, 0) full order=218
+shift quotient groups=89
+ groups checked=10/89 CPU=77.969s
+ groups checked=20/89 CPU=82.109s
+ groups checked=30/89 CPU=84.031s
+ groups checked=40/89 CPU=86.359s
+ groups checked=50/89 CPU=88.609s
+ groups checked=60/89 CPU=90.625s
+ groups checked=70/89 CPU=92.625s
+ groups checked=80/89 CPU=94.656s
+parity=(0, 0) order=218 diagnostic_min=1.20519771518e-09 certified PD CPU=99.828s
+degree=(6,0) quadratic=(2, 0, 0) full order=173
+shift quotient groups=90
+ groups checked=10/90 CPU=110.062s
+ groups checked=20/90 CPU=114.156s
+ groups checked=30/90 CPU=116.281s
+ groups checked=40/90 CPU=118.219s
+ groups checked=50/90 CPU=120.109s
+ groups checked=60/90 CPU=122.109s
+ groups checked=70/90 CPU=124.078s
+ groups checked=80/90 CPU=126.000s
+ groups checked=90/90 CPU=127.938s
+parity=(0, 0) order=173 diagnostic_min=1.59196299805e-09 certified PD CPU=129.344s
+degree=(6,0) quadratic=(1, 0, 1) full order=179
+shift quotient groups=89
+ groups checked=10/89 CPU=138.828s
+ groups checked=20/89 CPU=142.844s
+ groups checked=30/89 CPU=144.938s
+ groups checked=40/89 CPU=146.891s
+ groups checked=50/89 CPU=148.875s
+ groups checked=60/89 CPU=150.922s
+ groups checked=70/89 CPU=152.969s
+ groups checked=80/89 CPU=154.953s
+parity=(0, 0) order=179 diagnostic_min=1.50684164309e-09 certified PD CPU=158.547s
+degree=(6,0) quadratic=(1, 0, 2) full order=204
+shift quotient groups=89
+ groups checked=10/89 CPU=169.219s
+ groups checked=20/89 CPU=173.672s
+ groups checked=30/89 CPU=175.812s
+ groups checked=40/89 CPU=177.828s
+ groups checked=50/89 CPU=180.000s
+ groups checked=60/89 CPU=182.062s
+ groups checked=70/89 CPU=184.125s
+ groups checked=80/89 CPU=186.203s
+parity=(0, 0) order=204 diagnostic_min=1.69054354067e-09 certified PD CPU=190.500s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_interval --r 5 --all --parity
+degree=(5,1) quadratic=(0, 0, 0) full order=775
+shift quotient groups=90
+ groups checked=10/90 CPU=32.469s
+ groups checked=20/90 CPU=43.109s
+ groups checked=30/90 CPU=48.781s
+ groups checked=40/90 CPU=54.141s
+ groups checked=50/90 CPU=59.594s
+ groups checked=60/90 CPU=65.203s
+ groups checked=70/90 CPU=70.859s
+ groups checked=80/90 CPU=76.391s
+ groups checked=90/90 CPU=82.156s
+parity=(1, 1) order=221 diagnostic_min=6.0658384767e-10 certified PD CPU=85.594s
+parity=(-1, 1) order=192 diagnostic_min=1.10085740028e-09 certified PD CPU=87.859s
+parity=(1, -1) order=192 diagnostic_min=1.10085740028e-09 certified PD CPU=90.047s
+parity=(-1, -1) order=170 diagnostic_min=7.5937375314e-10 certified PD CPU=91.516s
+degree=(5,1) quadratic=(1, 0, 0) full order=1095
+shift quotient groups=90
+ groups checked=10/90 CPU=114.062s
+ groups checked=20/90 CPU=118.891s
+ groups checked=30/90 CPU=121.766s
+ groups checked=40/90 CPU=124.078s
+ groups checked=50/90 CPU=126.625s
+ groups checked=60/90 CPU=129.172s
+ groups checked=70/90 CPU=131.859s
+ groups checked=80/90 CPU=134.266s
+ groups checked=90/90 CPU=136.656s
+parity=(1, 1) order=292 diagnostic_min=8.36352048931e-10 certified PD CPU=144.938s
+parity=(-1, 1) order=283 diagnostic_min=9.77547221275e-10 certified PD CPU=152.516s
+parity=(1, -1) order=264 diagnostic_min=1.00843573136e-09 certified PD CPU=158.844s
+parity=(-1, -1) order=256 diagnostic_min=9.43012839914e-10 certified PD CPU=164.344s
+degree=(5,1) quadratic=(2, 0, 0) full order=845
+shift quotient groups=90
+ groups checked=10/90 CPU=180.203s
+ groups checked=20/90 CPU=185.078s
+ groups checked=30/90 CPU=187.719s
+ groups checked=40/90 CPU=190.031s
+ groups checked=50/90 CPU=192.594s
+ groups checked=60/90 CPU=195.266s
+ groups checked=70/90 CPU=198.000s
+ groups checked=80/90 CPU=200.625s
+ groups checked=90/90 CPU=203.078s
+parity=(1, 1) order=231 diagnostic_min=6.16039686472e-10 certified PD CPU=207.312s
+parity=(-1, 1) order=214 diagnostic_min=1.03633455687e-09 certified PD CPU=210.438s
+parity=(1, -1) order=208 diagnostic_min=1.03028069134e-09 certified PD CPU=213.281s
+parity=(-1, -1) order=192 diagnostic_min=9.95731894592e-10 certified PD CPU=215.609s
+degree=(5,1) quadratic=(1, 0, 1) full order=905
+shift quotient groups=90
+ groups checked=10/90 CPU=231.703s
+ groups checked=20/90 CPU=236.469s
+ groups checked=30/90 CPU=239.109s
+ groups checked=40/90 CPU=241.391s
+ groups checked=50/90 CPU=243.938s
+ groups checked=60/90 CPU=246.625s
+ groups checked=70/90 CPU=249.266s
+ groups checked=80/90 CPU=251.672s
+ groups checked=90/90 CPU=254.000s
+parity=(1, 1) order=235 diagnostic_min=6.28428134304e-10 certified PD CPU=258.312s
+parity=(-1, 1) order=226 diagnostic_min=9.00841852247e-10 certified PD CPU=262.172s
+parity=(1, -1) order=226 diagnostic_min=9.00841852247e-10 certified PD CPU=266.203s
+parity=(-1, -1) order=218 diagnostic_min=9.1671546533e-10 certified PD CPU=269.719s
+degree=(5,1) quadratic=(1, 0, 2) full order=1010
+shift quotient groups=90
+ groups checked=10/90 CPU=288.562s
+ groups checked=20/90 CPU=293.594s
+ groups checked=30/90 CPU=296.484s
+ groups checked=40/90 CPU=298.734s
+ groups checked=50/90 CPU=301.375s
+ groups checked=60/90 CPU=304.109s
+ groups checked=70/90 CPU=306.875s
+ groups checked=80/90 CPU=309.422s
+ groups checked=90/90 CPU=311.828s
+parity=(1, 1) order=265 diagnostic_min=6.40807264618e-10 certified PD CPU=318.062s
+parity=(-1, 1) order=259 diagnostic_min=9.28754235025e-10 certified PD CPU=323.688s
+parity=(1, -1) order=246 diagnostic_min=9.4000724783e-10 certified PD CPU=328.578s
+parity=(-1, -1) order=240 diagnostic_min=9.83173862803e-10 certified PD CPU=333.125s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_interval --r 4 --cap 160
+degree=(4,2) quadratic=(0, 0, 0) full order=2659
+shift quotient groups=89
+ groups checked=10/89 CPU=27.000s
+ groups checked=20/89 CPU=38.344s
+ groups checked=30/89 CPU=43.828s
+ groups checked=40/89 CPU=49.406s
+ groups checked=50/89 CPU=54.938s
+ groups checked=60/89 CPU=60.594s
+ groups checked=70/89 CPU=66.031s
+ groups checked=80/89 CPU=71.594s
+parity=(0, 0) order=160 diagnostic_min=2.05879210936e-09 certified PD CPU=77.766s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_interval --r 5 --cap 160
+degree=(5,1) quadratic=(0, 0, 0) full order=775
+shift quotient groups=89
+ groups checked=10/89 CPU=26.344s
+ groups checked=20/89 CPU=37.047s
+ groups checked=30/89 CPU=42.516s
+ groups checked=40/89 CPU=48.000s
+ groups checked=50/89 CPU=53.516s
+ groups checked=60/89 CPU=58.875s
+ groups checked=70/89 CPU=64.344s
+ groups checked=80/89 CPU=69.797s
+parity=(0, 0) order=160 diagnostic_min=1.48362482552e-09 certified PD CPU=75.906s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_spatial --r 4 --cap 160 --audit
+exact line overlap agrees; numerical FFT checked on line
+bidegree=(4,2) quad=(0, 0, 0) lines=5 full order=2659
+ shift quotient groups in first chunk=89
+numerical min=2.05879210936e-09 negatives=0 max=2.7354944966e-07 CPU=65.188s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_spatial --r 4
+bidegree=(4,2) quad=(0, 0, 0) lines=5 full order=2659
+ shift quotient groups in first chunk=90
+ entries=400000/3536470
+ entries=600000/3536470
+ entries=800000/3536470
+ entries=1000000/3536470
+ entries=1200000/3536470
+ entries=1400000/3536470
+ entries=1600000/3536470
+ entries=1800000/3536470
+ entries=2000000/3536470
+ entries=2200000/3536470
+ entries=2400000/3536470
+ entries=2600000/3536470
+ entries=2800000/3536470
+ entries=3000000/3536470
+ entries=3200000/3536470
+ entries=3400000/3536470
+ entries=3536470/3536470
+numerical min=-2.48606418224e-22 negatives=0 max=3.86338034187e-06 CPU=111.547s
+exit=0
+PASS

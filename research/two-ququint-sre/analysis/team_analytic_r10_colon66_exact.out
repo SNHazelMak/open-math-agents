@@ -1,0 +1,8 @@
+rank_p A = 1912; selected 1912 independent rows (45.8s)
+p=2147483647: rref done, 1912 pivots (54.9s)
+p=2147483629: rref done, 1912 pivots (63.4s)
+exact kernel relations verified: 378 (max height 4494400) (79.8s)
+rank_Q A = 1912 (lower bound rank_p = 1912, upper bound from 378 exact relations)
+rank_Q [A|B] >= rank_p [A|B] = 1964
+dim pi((I66:N^2)_44) <= 15; contains pi(I44) of exact dim 15
+RESULT (exact over Q): pi((I66:N^2)_44) = pi(I44), excess 0 (102.1s)

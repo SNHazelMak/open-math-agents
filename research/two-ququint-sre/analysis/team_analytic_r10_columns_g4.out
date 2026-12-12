@@ -1,0 +1,2 @@
+n=6 rep 4 label (0, 1, 2) (orbit 4, 25 terms): 54725 multipliers -> 95 distinct nonzero primitive columns (3.3s)
+max |coef| = 20  nnz = 1525

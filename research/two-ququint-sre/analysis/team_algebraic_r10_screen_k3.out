@@ -1,0 +1,8 @@
+GL residual reps and stabilizer sizes: [(((0, 0), (0, 0)), 480), (((0, 0), (0, 1)), 40), (((0, 1), (0, 0)), 40), (((0, 1), (0, 1)), 40), (((0, 1), (0, 2)), 40), (((0, 1), (1, 0)), 4)]
+matched coefficient representatives: 301
+degree-3 unmatched support: 4697 affine orbits
+selected slice: 4998 rows, 17432 columns, 310704 nonzero entries
+rows after exact singleton peeling: 320
+mod 1009 peeled slice: 320 x 1100; pivot count 320; separating row dependency None
+mod 1013 peeled slice: 320 x 1100; pivot count 320; separating row dependency None
+rational peeled slice: 0 verified independent augmented row dependencies; rank(A) >= 320, rank([A|target]) <= 320

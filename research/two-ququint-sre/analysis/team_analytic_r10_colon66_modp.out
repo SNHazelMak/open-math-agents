@@ -1,0 +1,4 @@
+rows (6,6) orbits = 10265, A columns = 2290, B columns = 67 (2.6s)
+nonzero rows: 10143
+p=2147483647: rank A = 1912, rank [A|B] = 1964, colon dim = 15 (56.4s)
+p=1000000007: rank A = 1912, rank [A|B] = 1964, colon dim = 15 (103.6s)

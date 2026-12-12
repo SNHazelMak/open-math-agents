@@ -402,3 +402,53 @@ That particular matrix was not tested; nonmembership follows
 instead from the SDP witness above. See the
 [proof and exact replay](teams/conference_9.md#algebraic--accept-the-bounded-degree-obstructions-and-reduction).
 None of these cutoffs shows that a physical SIC exists.
+
+## Round 10 — degree-twelve SOS cutoff and degree-fourteen reduction
+
+### All degree-six amplitude Gram cones pass at the pinned point
+
+The exact Round 9 functional on $(6,6)$ forms is PSD on the
+$(6,0),(5,1),(4,2)$ Gram cones as well as the balanced
+$(3,3)$ cone. The independent checks are of five full blocks,
+20 sign blocks, and 20 sign-complement blocks, respectively.
+In $(4,2)$ the excluded directions are actual Fourier-pin
+kernel vectors; the complements are certified by exact integer
+bounds. Averaging a degree-twelve spherical SOS over global
+phase and homogenizing its factors reduces it to these four
+cones and their conjugates. Since the functional gives
+$F(N^2P_{\rm raw})=1/13$ and $F(N^6)=1$, such an SOS cannot
+prove $L>1/13$. See the [certificate and proof audit](teams/conference_10.md#sdp--accept-the-degree-twelve-spherical-sos-cutoff).
+
+### Exact invariant double colon and a full single-line six-copy cutoff
+
+For the local Gram-residual ideal $I$, the invariant projection
+satisfies $\pi((I_{6,6}:N^2)_{4,4})=\pi(I_{4,4})$. The projected
+$(6,6)$ ideal has rank 1,912, proved by a modular minor and
+378 independent exact integer relations; adjoining the 67
+invariant $N^2R_{4,4}$ columns gives rank 1,964. The colon
+therefore has dimension 15, equal to its known subspace
+$\pi(I_{4,4})$. The six-copy linear kernel condition adds no
+constraint to the invariant four-copy face.
+
+Existence of a lift with full $3|3$ positivity follows separately:
+restrict the global pinned functional to the local problem and
+twirl by local symmetries. It kills the local ideal, has PSD
+Gram matrices, and its four-copy contraction lies on the local zero
+face. Thus the standard single-line six-copy relaxation has
+optimum zero. This does not lift every point of the four-copy
+face or decide feasibility for physical pure rows. See the
+[rank and restriction proofs](teams/conference_10.md#analytic--accept-the-exact-double-colon-also-a-full-local-lift-exists).
+
+### Exact unrestricted Macaulay reduction at degree fourteen
+
+For the full Gram-residual ideal, $N^7$ membership is equivalent
+to an integer orbit-coefficient system with 94,518 row slots and
+33,496 candidate columns after the phase, affine and transpose
+projections. Exact singleton and two-term substitutions leave
+28,815 variables. Before transpose the full defect-at-most-four
+slice has both coefficient and augmented rank 22,640: a modular
+minor and 14 independent core row dependencies checked
+against every column and the target give equality. Consequently
+no coefficient functional supported only on these rows separates
+the target. Full degree-fourteen membership is still open. See
+the [reduction and exact elimination audit](teams/conference_10.md#algebraic--accept-the-finite-reduction-and-low-defect-cutoff).

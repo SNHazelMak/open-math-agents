@@ -1,0 +1,31 @@
+degree=(4,2) quadratic=(0, 0, 0) full order=2659
+parity=(1, 1) order=717 independent kernel=24
+parity=(-1, 1) order=660 independent kernel=0
+parity=(1, -1) order=660 independent kernel=0
+parity=(-1, -1) order=622 independent kernel=12
+quotient entries requested=937488 shift groups=90
+ groups checked=10/90 CPU=52.500s
+ groups checked=20/90 CPU=62.828s
+ groups checked=30/90 CPU=68.781s
+ groups checked=40/90 CPU=74.047s
+ groups checked=50/90 CPU=79.312s
+ groups checked=60/90 CPU=84.812s
+ groups checked=70/90 CPU=90.906s
+ groups checked=80/90 CPU=96.781s
+ groups checked=90/90 CPU=102.297s
+parity=(1, 1) quotient=693 diagnostic_min=4.60395595029e-11 certified PD CPU=174.906s
+parity=(-1, 1) quotient=660 diagnostic_min=8.73571925043e-10 certified PD CPU=223.516s
+parity=(1, -1) quotient=660 diagnostic_min=8.73571925043e-10 certified PD CPU=280.375s
+parity=(-1, -1) quotient=610 diagnostic_min=6.81319591167e-11 certified PD CPU=326.391s
+degree=(4,2) quadratic=(1, 0, 0) full order=1801
+parity=(1, 1) order=478 independent kernel=4
+parity=(-1, 1) order=461 independent kernel=0
+parity=(1, -1) order=438 independent kernel=0
+parity=(-1, -1) order=424 independent kernel=0
+quotient entries requested=428596 shift groups=90
+ groups checked=10/90 CPU=336.547s
+ groups checked=20/90 CPU=339.469s
+ groups checked=30/90 CPU=341.156s
+ groups checked=40/90 CPU=342.812s
+ groups checked=50/90 CPU=344.484s
+ groups checked=60/90 CPU=346.250s

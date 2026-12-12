@@ -1,0 +1,4 @@
+exact line overlap agrees; numerical FFT checked on line
+bidegree=(4,2) quad=(0, 0, 0) lines=5 full order=2659
+ shift quotient groups=90
+numerical min=1.71389898223e-09 negatives=0 max=7.94926556112e-07 CPU=63.156s

@@ -1,0 +1,57 @@
+begin unmatched layer 7
+constructed 5000; 5729 columns encountered; 552 forced zero; CPU 18.9s
+constructed 10000; 9987 columns encountered; 642 forced zero; CPU 22.1s
+constructed 15000; 11378 columns encountered; 659 forced zero; CPU 24.6s
+constructed 20000; 12090 columns encountered; 681 forced zero; CPU 27.4s
+constructed 25000; 12571 columns encountered; 681 forced zero; CPU 30.4s
+constructed 30000; 12652 columns encountered; 681 forced zero; CPU 33.1s
+constructed 35000; 12652 columns encountered; 681 forced zero; CPU 36.0s
+finished layer 7: 39739 rows
+columns forced zero: 681 minimum active columns on a matched row: 2
+begin unmatched layer 6
+constructed 40000; 13619 columns encountered; 745 forced zero; CPU 51.5s
+constructed 45000; 17569 columns encountered; 1405 forced zero; CPU 53.3s
+constructed 50000; 21276 columns encountered; 1643 forced zero; CPU 55.2s
+constructed 55000; 23000 columns encountered; 1888 forced zero; CPU 56.8s
+constructed 60000; 23878 columns encountered; 1989 forced zero; CPU 58.8s
+constructed 65000; 24898 columns encountered; 2071 forced zero; CPU 61.6s
+constructed 70000; 25674 columns encountered; 2088 forced zero; CPU 64.0s
+constructed 75000; 25959 columns encountered; 2118 forced zero; CPU 66.4s
+constructed 80000; 26064 columns encountered; 2130 forced zero; CPU 69.1s
+constructed 85000; 26072 columns encountered; 2155 forced zero; CPU 71.5s
+constructed 90000; 26088 columns encountered; 2160 forced zero; CPU 74.3s
+constructed 95000; 26096 columns encountered; 2163 forced zero; CPU 76.6s
+constructed 100000; 26096 columns encountered; 2163 forced zero; CPU 80.3s
+constructed 105000; 26096 columns encountered; 2163 forced zero; CPU 83.6s
+constructed 110000; 26096 columns encountered; 2163 forced zero; CPU 87.2s
+finished layer 6: 72042 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 5
+constructed 115000; 27202 columns encountered; 2163 forced zero; CPU 92.2s
+constructed 120000; 29192 columns encountered; 2163 forced zero; CPU 95.4s
+constructed 125000; 29947 columns encountered; 2163 forced zero; CPU 98.8s
+constructed 130000; 30441 columns encountered; 2163 forced zero; CPU 102.0s
+constructed 135000; 30733 columns encountered; 2163 forced zero; CPU 105.1s
+constructed 140000; 31021 columns encountered; 2163 forced zero; CPU 108.8s
+constructed 145000; 31139 columns encountered; 2163 forced zero; CPU 112.5s
+constructed 150000; 31196 columns encountered; 2163 forced zero; CPU 116.4s
+constructed 155000; 31231 columns encountered; 2163 forced zero; CPU 120.2s
+constructed 160000; 31253 columns encountered; 2163 forced zero; CPU 124.2s
+finished layer 5: 52770 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 4
+constructed 165000; 31532 columns encountered; 2163 forced zero; CPU 130.5s
+constructed 170000; 32458 columns encountered; 2163 forced zero; CPU 134.7s
+constructed 175000; 32732 columns encountered; 2163 forced zero; CPU 140.0s
+constructed 180000; 32907 columns encountered; 2163 forced zero; CPU 145.2s
+finished layer 4: 17656 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+begin unmatched layer 3
+constructed 185000; 33496 columns encountered; 2163 forced zero; CPU 152.8s
+finished layer 3: 4697 rows
+columns forced zero: 2163 minimum active columns on a matched row: 2
+singleton column peeling did not separate
+exact singleton and two-term substitutions: 4681 free column variables: 28815
+mod 1009 matched rows after two-term peeling: 301 x 778; pivot count 301; separating row dependency None
+mod 1013 matched rows after two-term peeling: 301 x 778; pivot count 301; separating row dependency None
+two-term peeling and matched rank screens did not separate

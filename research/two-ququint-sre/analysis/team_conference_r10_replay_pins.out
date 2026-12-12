@@ -1,0 +1,106 @@
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_pins --quad 0 0 0
+degree=(4,2) quadratic=(0, 0, 0) full order=2659
+parity=(1, 1) order=717 independent kernel=24
+parity=(-1, 1) order=660 independent kernel=0
+parity=(1, -1) order=660 independent kernel=0
+parity=(-1, -1) order=622 independent kernel=12
+quotient entries requested=937488 shift groups=90
+ groups checked=10/90 CPU=51.281s
+ groups checked=20/90 CPU=61.484s
+ groups checked=30/90 CPU=67.359s
+ groups checked=40/90 CPU=72.547s
+ groups checked=50/90 CPU=78.250s
+ groups checked=60/90 CPU=84.109s
+ groups checked=70/90 CPU=90.312s
+ groups checked=80/90 CPU=96.109s
+ groups checked=90/90 CPU=101.641s
+parity=(1, 1) quotient=693 diagnostic_min=4.60395595029e-11 certified PD CPU=113.594s
+parity=(-1, 1) quotient=660 diagnostic_min=8.73571925043e-10 certified PD CPU=124.062s
+parity=(1, -1) quotient=660 diagnostic_min=8.73571925043e-10 certified PD CPU=135.125s
+parity=(-1, -1) quotient=610 diagnostic_min=6.81319591167e-11 certified PD CPU=143.531s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_pins --quad 1 0 0
+degree=(4,2) quadratic=(1, 0, 0) full order=1801
+parity=(1, 1) order=478 independent kernel=4
+parity=(-1, 1) order=461 independent kernel=0
+parity=(1, -1) order=438 independent kernel=0
+parity=(-1, -1) order=424 independent kernel=0
+quotient entries requested=428596 shift groups=90
+ groups checked=10/90 CPU=32.359s
+ groups checked=20/90 CPU=43.719s
+ groups checked=30/90 CPU=49.891s
+ groups checked=40/90 CPU=55.531s
+ groups checked=50/90 CPU=61.344s
+ groups checked=60/90 CPU=67.391s
+ groups checked=70/90 CPU=73.688s
+ groups checked=80/90 CPU=79.781s
+ groups checked=90/90 CPU=85.719s
+parity=(1, 1) quotient=474 diagnostic_min=2.08415633031e-10 certified PD CPU=90.016s
+parity=(-1, 1) quotient=461 diagnostic_min=3.79804863002e-10 certified PD CPU=94.109s
+parity=(1, -1) quotient=438 diagnostic_min=3.7802011056e-10 certified PD CPU=97.344s
+parity=(-1, -1) quotient=424 diagnostic_min=7.6766680603e-10 certified PD CPU=100.344s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_pins --quad 2 0 0
+degree=(4,2) quadratic=(2, 0, 0) full order=2457
+parity=(1, 1) order=662 independent kernel=23
+parity=(-1, 1) order=613 independent kernel=0
+parity=(1, -1) order=606 independent kernel=0
+parity=(-1, -1) order=576 independent kernel=12
+quotient entries requested=807907 shift groups=90
+ groups checked=10/90 CPU=52.969s
+ groups checked=20/90 CPU=64.828s
+ groups checked=30/90 CPU=71.562s
+ groups checked=40/90 CPU=77.281s
+ groups checked=50/90 CPU=83.109s
+ groups checked=60/90 CPU=89.438s
+ groups checked=70/90 CPU=95.766s
+ groups checked=80/90 CPU=101.609s
+ groups checked=90/90 CPU=107.406s
+parity=(1, 1) quotient=639 diagnostic_min=7.529179779e-11 certified PD CPU=117.438s
+parity=(-1, 1) quotient=613 diagnostic_min=4.97596950271e-10 certified PD CPU=126.703s
+parity=(1, -1) quotient=606 diagnostic_min=6.92848851328e-10 certified PD CPU=135.438s
+parity=(-1, -1) quotient=564 diagnostic_min=1.10660474139e-10 certified PD CPU=142.750s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_pins --quad 1 0 1
+degree=(4,2) quadratic=(1, 0, 1) full order=2193
+parity=(1, 1) order=562 independent kernel=9
+parity=(-1, 1) order=546 independent kernel=0
+parity=(1, -1) order=546 independent kernel=0
+parity=(-1, -1) order=539 independent kernel=9
+quotient entries requested=617361 shift groups=90
+ groups checked=10/90 CPU=35.656s
+ groups checked=20/90 CPU=47.109s
+ groups checked=30/90 CPU=53.672s
+ groups checked=40/90 CPU=59.438s
+ groups checked=50/90 CPU=65.391s
+ groups checked=60/90 CPU=71.531s
+ groups checked=70/90 CPU=77.812s
+ groups checked=80/90 CPU=83.859s
+ groups checked=90/90 CPU=89.625s
+parity=(1, 1) quotient=553 diagnostic_min=1.20165813264e-10 certified PD CPU=96.359s
+parity=(-1, 1) quotient=546 diagnostic_min=3.94204859947e-10 certified PD CPU=102.828s
+parity=(1, -1) quotient=546 diagnostic_min=3.94204859947e-10 certified PD CPU=109.344s
+parity=(-1, -1) quotient=530 diagnostic_min=1.16356144499e-10 certified PD CPU=115.125s
+exit=0
+> C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\py.exe -u -m analysis.team_sdp_r10_pins --quad 1 0 2
+degree=(4,2) quadratic=(1, 0, 2) full order=2021
+parity=(1, 1) order=530 independent kernel=9
+parity=(-1, 1) order=511 independent kernel=0
+parity=(1, -1) order=495 independent kernel=0
+parity=(-1, -1) order=485 independent kernel=6
+quotient entries requested=535328 shift groups=90
+ groups checked=10/90 CPU=34.250s
+ groups checked=20/90 CPU=46.094s
+ groups checked=30/90 CPU=52.375s
+ groups checked=40/90 CPU=58.109s
+ groups checked=50/90 CPU=64.141s
+ groups checked=60/90 CPU=70.016s
+ groups checked=70/90 CPU=76.188s
+ groups checked=80/90 CPU=82.078s
+ groups checked=90/90 CPU=87.906s
+parity=(1, 1) quotient=521 diagnostic_min=1.15805255096e-10 certified PD CPU=93.609s
+parity=(-1, 1) quotient=511 diagnostic_min=3.63652302677e-10 certified PD CPU=99.344s
+parity=(1, -1) quotient=495 diagnostic_min=3.70162172217e-10 certified PD CPU=104.484s
+parity=(-1, -1) quotient=479 diagnostic_min=1.2705587017e-10 certified PD CPU=109.047s
+exit=0
+PASS

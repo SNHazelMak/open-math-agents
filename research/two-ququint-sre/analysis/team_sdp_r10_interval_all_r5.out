@@ -1,0 +1,75 @@
+degree=(5,1) quadratic=(0, 0, 0) full order=775
+shift quotient groups=90
+ groups checked=10/90 CPU=28.453s
+ groups checked=20/90 CPU=38.750s
+ groups checked=30/90 CPU=43.844s
+ groups checked=40/90 CPU=48.844s
+ groups checked=50/90 CPU=54.047s
+ groups checked=60/90 CPU=59.453s
+ groups checked=70/90 CPU=65.078s
+ groups checked=80/90 CPU=70.156s
+ groups checked=90/90 CPU=75.266s
+parity=(1, 1) order=221 diagnostic_min=6.0658384767e-10 certified PD CPU=78.000s
+parity=(-1, 1) order=192 diagnostic_min=1.10085740028e-09 certified PD CPU=80.078s
+parity=(1, -1) order=192 diagnostic_min=1.10085740028e-09 certified PD CPU=81.938s
+parity=(-1, -1) order=170 diagnostic_min=7.5937375314e-10 certified PD CPU=83.094s
+degree=(5,1) quadratic=(1, 0, 0) full order=1095
+shift quotient groups=90
+ groups checked=10/90 CPU=102.984s
+ groups checked=20/90 CPU=107.281s
+ groups checked=30/90 CPU=110.016s
+ groups checked=40/90 CPU=112.078s
+ groups checked=50/90 CPU=114.453s
+ groups checked=60/90 CPU=116.922s
+ groups checked=70/90 CPU=119.281s
+ groups checked=80/90 CPU=121.312s
+ groups checked=90/90 CPU=123.406s
+parity=(1, 1) order=292 diagnostic_min=8.36352048931e-10 certified PD CPU=129.859s
+parity=(-1, 1) order=283 diagnostic_min=9.77547221275e-10 certified PD CPU=135.812s
+parity=(1, -1) order=264 diagnostic_min=1.00843573136e-09 certified PD CPU=141.031s
+parity=(-1, -1) order=256 diagnostic_min=9.43012839914e-10 certified PD CPU=145.609s
+degree=(5,1) quadratic=(2, 0, 0) full order=845
+shift quotient groups=90
+ groups checked=10/90 CPU=159.922s
+ groups checked=20/90 CPU=164.359s
+ groups checked=30/90 CPU=166.406s
+ groups checked=40/90 CPU=168.328s
+ groups checked=50/90 CPU=170.281s
+ groups checked=60/90 CPU=172.219s
+ groups checked=70/90 CPU=174.422s
+ groups checked=80/90 CPU=176.562s
+ groups checked=90/90 CPU=178.578s
+parity=(1, 1) order=231 diagnostic_min=6.16039686472e-10 certified PD CPU=181.531s
+parity=(-1, 1) order=214 diagnostic_min=1.03633455687e-09 certified PD CPU=183.641s
+parity=(1, -1) order=208 diagnostic_min=1.03028069134e-09 certified PD CPU=185.500s
+parity=(-1, -1) order=192 diagnostic_min=9.95731894592e-10 certified PD CPU=186.875s
+degree=(5,1) quadratic=(1, 0, 1) full order=905
+shift quotient groups=90
+ groups checked=10/90 CPU=198.703s
+ groups checked=20/90 CPU=201.922s
+ groups checked=30/90 CPU=203.688s
+ groups checked=40/90 CPU=205.109s
+ groups checked=50/90 CPU=206.859s
+ groups checked=60/90 CPU=208.562s
+ groups checked=70/90 CPU=210.297s
+ groups checked=80/90 CPU=212.000s
+ groups checked=90/90 CPU=213.734s
+parity=(1, 1) order=235 diagnostic_min=6.28428134304e-10 certified PD CPU=215.703s
+parity=(-1, 1) order=226 diagnostic_min=9.00841852247e-10 certified PD CPU=217.438s
+parity=(1, -1) order=226 diagnostic_min=9.00841852247e-10 certified PD CPU=219.531s
+parity=(-1, -1) order=218 diagnostic_min=9.1671546533e-10 certified PD CPU=221.234s
+degree=(5,1) quadratic=(1, 0, 2) full order=1010
+shift quotient groups=90
+ groups checked=10/90 CPU=234.188s
+ groups checked=20/90 CPU=237.359s
+ groups checked=30/90 CPU=239.109s
+ groups checked=40/90 CPU=240.500s
+ groups checked=50/90 CPU=242.094s
+ groups checked=60/90 CPU=243.812s
+ groups checked=70/90 CPU=245.547s
+ groups checked=80/90 CPU=247.094s
+ groups checked=90/90 CPU=248.812s
+parity=(1, 1) order=265 diagnostic_min=6.40807264618e-10 certified PD CPU=251.500s
+parity=(-1, 1) order=259 diagnostic_min=9.28754235025e-10 certified PD CPU=253.953s
+parity=(1, -1) order=246 diagnostic_min=9.4000724783e-10 certified PD CPU=255.969s
+parity=(-1, -1) order=240 diagnostic_min=9.83173862803e-10 certified PD CPU=257.766s

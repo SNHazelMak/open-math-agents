@@ -1,0 +1,15 @@
+(6,0) charge=(0,0) order=10 float_min=2.98014538e-09 certified PD; entries=17 CPU=11.344s
+(6,0) charge=(0,1) order=8 float_min=6.10321733e-09 certified PD; entries=38 CPU=11.453s
+(6,0) charge=(0,2) order=8 float_min=6.46924895e-09 certified PD; entries=59 CPU=12.500s
+(6,0) charge=(0,3) order=8 float_min=6.46924895e-09 certified PD; entries=59 CPU=12.500s
+(6,0) charge=(0,4) order=8 float_min=6.10321733e-09 certified PD; entries=59 CPU=12.500s
+(5,1) charge=(0,0) order=26 float_min=1.60434999e-09 certified PD; entries=59 CPU=12.531s
+(5,1) charge=(0,1) order=25 float_min=3.06642317e-09 certified PD; entries=59 CPU=12.547s
+(5,1) charge=(0,2) order=25 float_min=1.98477471e-09 certified PD; entries=59 CPU=12.594s
+(5,1) charge=(0,3) order=25 float_min=1.98477471e-09 certified PD; entries=59 CPU=12.625s
+(5,1) charge=(0,4) order=25 float_min=3.06642317e-09 certified PD; entries=59 CPU=12.656s
+(4,2) charge=(0,0) order=44 float_min=1.91330644e-09 certified PD; entries=59 CPU=12.750s
+(4,2) charge=(0,1) order=41 float_min=1.34954572e-09 certified PD; entries=59 CPU=12.797s
+(4,2) charge=(0,2) order=42 float_min=1.46425656e-09 certified PD; entries=59 CPU=12.891s
+(4,2) charge=(0,3) order=42 float_min=1.46425656e-09 certified PD; entries=59 CPU=12.969s
+(4,2) charge=(0,4) order=41 float_min=1.34954572e-09 certified PD; entries=59 CPU=13.078s

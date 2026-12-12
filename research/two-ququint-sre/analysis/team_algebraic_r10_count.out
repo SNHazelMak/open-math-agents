@@ -1,0 +1,8 @@
+Weyl-only compatible pairs before translations: 564110025
+Weyl-only multiplier orbits: 22564425
+Weyl, quadratic and GL candidate columns by residual representative: {((0, 0), (0, 0)): 497, ((0, 0), (0, 1)): 4895, ((0, 1), (0, 0)): 4895, ((0, 1), (0, 1)): 5013, ((0, 1), (0, 2)): 4747, ((0, 1), (1, 0)): 45840}
+total columns before dependencies: 65887
+columns by unmatched multiplier degree: {0: 201, 1: 0, 2: 2094, 3: 8932, 4: 27256, 5: 27404}
+total rows: 187205
+rows by unmatched degree: {0: 301, 1: 0, 2: 0, 3: 4697, 4: 17656, 5: 52770, 6: 72042, 7: 39739}
+including transpose: columns 33496 rows 94518

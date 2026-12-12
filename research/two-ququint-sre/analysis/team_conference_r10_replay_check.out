@@ -1,0 +1,4 @@
+Exact SDP: all affine rows, 15 balanced blocks and 45 full unbalanced blocks/complements
+Exact analytic: invariant ranks and all 378 exact relations reproduced
+Exact algebraic: orbit dimensions, 14 core dependencies and 4,681 substitutions reproduced
+PASS

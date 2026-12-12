@@ -204,3 +204,32 @@
     decide the full double colon $(I_{6,6}:N^2)_{4,4}$, the
     unrestricted Gram ideal, or full lifted positivity.
     See [the rational rank check](teams/conference_9.md#analytic--accept-the-linear-reduction-not-infeasibility).
+
+## Round 10
+
+21. **Standard spherical amplitude SOS through total degree twelve.**
+    The exact global pinned point is PSD on all four degree-six
+    amplitude Gram splits, not just the balanced characteristic
+    Gram cone. It evaluates purity to $1/13$, ruling out stronger
+    bounds from any degree-twelve SOS of squared factors on the unit
+    sphere. Do not retry those same cuts or interpret the near-zero
+    numerical $(4,2)$ eigenvalue as infeasibility. See
+    [the proof audit](teams/conference_10.md#sdp--accept-the-degree-twelve-spherical-sos-cutoff).
+22. **Invariant local double colon and ordinary full single-line
+    six-copy positivity.** The exact double colon adds no linear
+    restriction to the four-copy zero face. In addition, a locally
+    twirled restriction of the global witness has zero variance and
+    passes full $3|3$ and the other six-copy Gram cones. So testing
+    for a lift of *some* point of that face cannot give a positive
+    local gap at this level. No claim about lifting the specific
+    Round 8 witness is needed. See
+    [the local-lift proof](teams/conference_10.md#analytic--accept-the-exact-double-colon-also-a-full-local-lift-exists).
+23. **Degree-fourteen coefficient separation supported only on
+    defect-at-most-four rows.** Exact equal ranks of the coefficient
+    and augmented matrices rule out this support, even over the
+    rationals. Exact one- and two-term substitutions plus the matched
+    rows are also consistent, so those substitutions are useful
+    preprocessing but not a separation test on their own. Retain
+    the other off-diagonal equations; neither full membership nor
+    full nonmembership has been shown. See
+    [the slice audit](teams/conference_10.md#algebraic--accept-the-finite-reduction-and-low-defect-cutoff).

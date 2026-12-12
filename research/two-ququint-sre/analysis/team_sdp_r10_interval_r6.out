@@ -1,0 +1,56 @@
+degree=(6,0) quadratic=(0, 0, 0) full order=159
+shift quotient groups=87
+ groups checked=10/87 CPU=24.219s
+ groups checked=20/87 CPU=34.828s
+ groups checked=30/87 CPU=40.484s
+ groups checked=40/87 CPU=44.859s
+ groups checked=50/87 CPU=49.016s
+ groups checked=60/87 CPU=52.938s
+ groups checked=70/87 CPU=56.891s
+ groups checked=80/87 CPU=61.016s
+order=159 diagnostic_min=1.19687474781e-09 certified PD CPU=64.422s
+degree=(6,0) quadratic=(1, 0, 0) full order=218
+shift quotient groups=89
+ groups checked=10/89 CPU=71.141s
+ groups checked=20/89 CPU=74.031s
+ groups checked=30/89 CPU=75.328s
+ groups checked=40/89 CPU=76.875s
+ groups checked=50/89 CPU=78.656s
+ groups checked=60/89 CPU=80.312s
+ groups checked=70/89 CPU=82.328s
+ groups checked=80/89 CPU=83.984s
+order=218 diagnostic_min=1.20519771518e-09 certified PD CPU=88.109s
+degree=(6,0) quadratic=(2, 0, 0) full order=173
+shift quotient groups=90
+ groups checked=10/90 CPU=97.156s
+ groups checked=20/90 CPU=100.891s
+ groups checked=30/90 CPU=102.672s
+ groups checked=40/90 CPU=104.500s
+ groups checked=50/90 CPU=106.438s
+ groups checked=60/90 CPU=108.344s
+ groups checked=70/90 CPU=110.375s
+ groups checked=80/90 CPU=112.531s
+ groups checked=90/90 CPU=114.141s
+order=173 diagnostic_min=1.59196299805e-09 certified PD CPU=115.016s
+degree=(6,0) quadratic=(1, 0, 1) full order=179
+shift quotient groups=89
+ groups checked=10/89 CPU=123.750s
+ groups checked=20/89 CPU=127.781s
+ groups checked=30/89 CPU=129.688s
+ groups checked=40/89 CPU=131.609s
+ groups checked=50/89 CPU=133.531s
+ groups checked=60/89 CPU=135.359s
+ groups checked=70/89 CPU=137.297s
+ groups checked=80/89 CPU=139.234s
+order=179 diagnostic_min=1.50684164309e-09 certified PD CPU=142.188s
+degree=(6,0) quadratic=(1, 0, 2) full order=204
+shift quotient groups=89
+ groups checked=10/89 CPU=151.859s
+ groups checked=20/89 CPU=155.672s
+ groups checked=30/89 CPU=157.625s
+ groups checked=40/89 CPU=159.438s
+ groups checked=50/89 CPU=161.359s
+ groups checked=60/89 CPU=163.375s
+ groups checked=70/89 CPU=165.391s
+ groups checked=80/89 CPU=167.312s
+order=204 diagnostic_min=1.69054354067e-09 certified PD CPU=171.422s
