@@ -17,12 +17,12 @@ async (ctx) => {
     const dir = path.join(work, "notes", "aletheia", tag);
     await fs.mkdir(dir, {recursive: true});
     const brief = `${common} Objective: ${objective}. Work products only in ${dir}. Record reproducible scripts there. Never infer nonexistence from a timeout, float-only SDP, or a restricted SAT instance. An explicit remaining gap is a useful outcome.`;
-    const agent = async (label, model, prompt) => {
-      const r = await ctx.agent(`${brief}\n${prompt}`, {label, model, reasoningEffort: "high"});
+    const agent = async (label, model, prompt, reasoningEffort = "high") => {
+      const r = await ctx.agent(`${brief}\n${prompt}`, {label, model, reasoningEffort});
       if (!r) throw Error(`${label} produced no result`);
       return r;
     };
-    await agent("generate", "claude-opus-5.5", "Write draft_1.md with a precise claim, hypotheses, evidence and gap. Do not duplicate the active SDP implementation.");
+    await agent("generate", "gpt-6.2-astra", "Write draft_1.md with a precise claim, hypotheses, evidence and gap. Do not duplicate the active SDP implementation.", "xhigh");
     const audit = async k => {
       const r = await ctx.agent(`${brief}\nIndependently referee draft_${k}.md. Re-run its computations, try to falsify each inference and verify scope. Write review_${k}.md. Return 'accept' only for claims as stated; use 'gap' for sound partial progress and 'revise' for errors.`, {label: `verify-${k}`, model: "gpt-6.2-sol", reasoningEffort: "high", schema: {type:"object",properties:{verdict:{type:"string",enum:["accept","gap","revise"]},summary:{type:"string"}},required:["verdict","summary"]}});
       if (!r) throw Error("missing independent review");
