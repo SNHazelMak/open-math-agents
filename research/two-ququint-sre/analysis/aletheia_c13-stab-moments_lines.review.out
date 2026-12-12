@@ -1,0 +1,30 @@
+== Part A (EXACT): Householder / CSS lemma ==
+  t=3 k=(1, 1, 3): q(k)=1, T_k in Sigma, class 1
+  t=3: all 24 admissible k verified; (type, class) counts: [(('householder', 0), 12), (('householder', 1), 12)]
+  t=4 k=(1, 1, 1, 2): q(k)=2, T_k in Sigma, class 2
+  t=4 k=(1, 1, 3, 0): q(k)=1, T_k in Sigma, class 1
+  t=4 k=(1, 1, 4, 4): q(k)=4, T_k in Sigma, class 3
+  t=4 k=(1, 2, 3, 4): q(k)=0, T_k in Sigma, class 4
+  t=4: all 124 admissible k verified; (type, class) counts: [(('CSS', 4), 24), (('householder', 0), 24), (('householder', 1), 48), (('householder', 2), 16), (('householder', 3), 12)]
+Part A CPU 158.1s
+== Part B (float64 diagnostics) ==
+  (i) random Hermitian rho: m3 = 181.713034662118; (1/5) sum_T tr R(T) rho^3 = 181.713034662118
+      class-0 values sum 1211.559245602511 vs (tr)^3 + 3 tr tr2 + 2 tr3 = 1211.559245602511
+      class-1 values (differ for non-pure rho): ['-8.426753+0.000000i', '-56.249741+0.000000i', '-56.249741+0.000000i', '-62.909049-0.000000i', '-62.909049-0.000000i', '-56.249741-0.000000i']
+  (ii) flat Hermitian rho #0 (d = r): tr rho^2 = 1.000000000000, tr rho^3 = 0.101738, m3 - (6/5)(1+Mbar3) = -0.359304687671, (2/5)(tr rho^3 - 1) = -0.359304687671; eigenvalues in [-0.1640, 0.2283]
+  (ii) flat Hermitian rho #1 (random phases): tr rho^2 = 1.000000000000, tr rho^3 = 0.116599, m3 - (6/5)(1+Mbar3) = -0.353360528213, (2/5)(tr rho^3 - 1) = -0.353360528213; eigenvalues in [-0.3273, 0.3962]
+  (ii) flat Hermitian rho #2 (random phases): tr rho^2 = 1.000000000000, tr rho^3 = 0.105599, m3 - (6/5)(1+Mbar3) = -0.357760346292, (2/5)(tr rho^3 - 1) = -0.357760346292; eigenvalues in [-0.3079, 0.3911]
+  (iii) pure psi #0: M3 = (1/25)sum t^3 = 0.080698119404; (1/25)sum d^2 d(3z) = +0.080698119404-4.0e-17i; <R(T)> class 1 = 0.080698119404; (1/3)sum_l ||pi_l||_3^3 - 3 = 0.080698119404
+        sum_l ||pi_l||_4^4 = 2.591246150772; (275 + 300 M3 + 100 Y + 75 P + 150 C)/125 = 2.591246150772
+        Y = +0.035682290123+2.0e-18i; line form = +0.035682290123
+        isotropic triangle sum I = 204.2094358213-2.2e-13i; 180 + 300 M3 = 204.2094358213
+  (iii) pure psi #1: M3 = (1/25)sum t^3 = 0.127598535031; (1/25)sum d^2 d(3z) = +0.127598535031-5.7e-17i; <R(T)> class 1 = 0.127598535031; (1/3)sum_l ||pi_l||_3^3 - 3 = 0.127598535031
+        sum_l ||pi_l||_4^4 = 2.713415523955; (275 + 300 M3 + 100 Y + 75 P + 150 C)/125 = 2.713415523955
+        Y = +0.056459174215-1.6e-17i; line form = +0.056459174215
+        isotropic triangle sum I = 218.2795605093-1.9e-13i; 180 + 300 M3 = 218.2795605093
+  (iv) flat d = r: I = 74880 r^3 = 564.814469 vs 180 + 300 M3_line = 248.481447 (identity fails: not pure)
+Part B CPU 160.8s
+== Part C (mpmath, 50 digits): pseudomoment point in the line region ==
+  sigma = 0.221024088412774, omega = -0.00224390919954253; |sigma| - 1 <= omega <= 1: True (margins 0.776732, 1.00224)
+  SIC line bounds: Y in [1/325, 1/13] = [0.00307692, 0.07692308]; M3 in 1/25 -+ 24/(25 sqrt 26) = [-0.1482714897, 0.2282714897]
+total CPU 160.8s

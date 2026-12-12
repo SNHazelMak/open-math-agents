@@ -1,0 +1,4 @@
+theta = 0 (d = r constant): e3, e4, min p = 0.506133 0.184845 0.032155
+stage 2 (max margin s.t. e3=e4=0): Optimization terminated successfully; e3=-6.14e-08 e4=-1.52e-08 min p=0.000733064  CPU 384s
+saved data json; total CPU 384s
+Search replay matches all saved dyadic coordinates: True

@@ -1,0 +1,15 @@
+== Part A: exact operator identities (single qudit, Z[w]) ==
+  A1: sum = 5 r(T) exactly, T in Sigma_{3,3}, double-coset class 1
+  A2: sum = 25 r(T) exactly, T in Sigma_{3,3}, double-coset class 1
+  A3: sum = 5 r(T) exactly, T in Sigma_{4,4}, double-coset class 3
+  A4: sum = 5 r(T) exactly, T in Sigma_{4,4}, double-coset class 3
+  A5: sum = 5 r(T) exactly, T in Sigma_{4,4}, double-coset class 4
+  A6: sum = 5 r(T) exactly, T in Sigma_{4,4}, double-coset class 2
+  => class values: t=3 class1 = M3; t=4 class1 = M3 (R(O3+1) = R(O3) (x) I), class2 = Y, class3 = P, class4 = C
+Part A CPU 144.1s
+== Part B: exact pseudomoment F (Round 9/10 witness) on the class values ==
+  F(N^2 P) = 1/13 + (0) sqrt5  ~= 0.076923076923
+  F(N^2 C) = 1/13 + (0) sqrt5  ~= 0.076923076923
+  F(N^2 Y) = 313669660355436123624227/7858017827495089635590144 + (0) sqrt5  ~= 0.039917147968
+  F(N^3 M3) = 955633463301359893638247/15716035654990179271180288 + (0) sqrt5  ~= 0.060806267196
+total CPU 149.4s

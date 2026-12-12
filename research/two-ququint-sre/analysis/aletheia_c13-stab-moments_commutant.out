@@ -1,0 +1,48 @@
+== EXACT: Sigma_{t,t}(F_5) ==
+t=3: |Sigma|=12 (expected prod(5^k+1)=12); graphs=12, code types=0
+  class 0: size 6; graph O=((0, 0, 1), (0, 1, 0), (1, 0, 0)) |Fix O|=25; (|U|,|K|) = [(1, 125), (5, 25), (25, 5)]
+  class 1: size 6; graph O=((3, 4, 4), (4, 3, 4), (4, 4, 3)) |Fix O|=5; (|U|,|K|) = [(5, 25), (25, 5)]
+  kernel structure supp kappa_T = U x K^perp, |kappa_T| = |K| exactly: True
+t=4: |Sigma|=312 (expected prod(5^k+1)=312); graphs=240, code types=72
+  class 0: size 24; graph O=((0, 0, 0, 1), (0, 0, 1, 0), (0, 1, 0, 0), (1, 0, 0, 0)) |Fix O|=25; (|U|,|K|) = [(1, 625), (5, 125), (25, 25), (125, 5)]
+  class 1: size 96; graph O=((0, 0, 0, 1), (3, 4, 4, 0), (4, 3, 4, 0), (4, 4, 3, 0)) |Fix O|=5; (|U|,|K|) = [(5, 125), (25, 25), (125, 5)]
+  class 2: size 96; graph O=((0, 3, 4, 4), (3, 2, 3, 3), (4, 3, 0, 4), (4, 3, 4, 0)) |Fix O|=125; (|U|,|K|) = [(5, 125), (25, 25), (125, 5)]
+  class 3: size 24; graph O=((2, 3, 3, 3), (3, 2, 3, 3), (3, 3, 2, 3), (3, 3, 3, 2)) |Fix O|=5; (|U|,|K|) = [(5, 125), (25, 25), (125, 5)]
+  class 4: size 72; code defect N contains (1, 2, 3, 4); (|U|,|K|) = [(5, 125), (25, 25), (125, 5)]
+  kernel structure supp kappa_T = U x K^perp, |kappa_T| = |K| exactly: True
+exact part CPU 142.9s
+== NUMERICAL CHECK (float64): GNW identity and class values ==
+trial 0: sum t_w=25.000000000000 sum t_w^2=25.000000000000 sum t_w^4/25-P=8.33e-17
+  t=3: sum_S |<S|psi>|^6 = 1.335925290385; (3900/Z) sum_T <R(T)> = 1.335925290385 (imag -1.5e-18); 3900/Z = 0.2
+    class 0: value +1.000000000000-1.6e-18i  = ['1']
+    class 1: value +0.113271075321+2.6e-18i  = ['M3']
+    check (6/5)(1+M3) = 1.335925290385
+  t=4: sum_S |<S|psi>|^8 = 0.190299140350; (3900/Z) sum_T <R(T)> = 0.190299140350 (imag -3.5e-19); 3900/Z = 0.004
+    class 0: value +1.000000000000-4.0e-18i  = ['1']
+    class 1: value +0.113271075321+1.1e-19i  = ['M3']
+    class 2: value +0.047265004691+0.0e+00i  = NEW (Y)
+    class 3: value +0.103911488156+6.5e-19i  = ['P']
+    class 4: value +0.078742301259-1.1e-19i  = ['C']
+trial 1: sum t_w=25.000000000000 sum t_w^2=25.000000000000 sum t_w^4/25-P=-9.71e-17
+  t=3: sum_S |<S|psi>|^6 = 1.347418421878; (3900/Z) sum_T <R(T)> = 1.347418421878 (imag -1.4e-17); 3900/Z = 0.2
+    class 0: value +1.000000000000-9.0e-18i  = ['1']
+    class 1: value +0.122848684899-3.3e-19i  = ['M3']
+    check (6/5)(1+M3) = 1.347418421878
+  t=4: sum_S |<S|psi>|^8 = 0.196999934050; (3900/Z) sum_T <R(T)> = 0.196999934050 (imag -2.4e-18); 3900/Z = 0.004
+    class 0: value +1.000000000000-6.6e-18i  = ['1']
+    class 1: value +0.122848684899-1.3e-18i  = ['M3']
+    class 2: value +0.049971746630-1.7e-18i  = NEW (Y)
+    class 3: value +0.106597902053-3.8e-19i  = ['P']
+    class 4: value +0.084734339396-1.4e-18i  = ['C']
+trial 2: sum t_w=25.000000000000 sum t_w^2=25.000000000000 sum t_w^4/25-P=0.00e+00
+  t=3: sum_S |<S|psi>|^6 = 1.317636905401; (3900/Z) sum_T <R(T)> = 1.317636905401 (imag -9.1e-19); 3900/Z = 0.2
+    class 0: value +1.000000000000-6.6e-21i  = ['1']
+    class 1: value +0.098030754501-2.2e-19i  = ['M3']
+    check (6/5)(1+M3) = 1.317636905401
+  t=4: sum_S |<S|psi>|^8 = 0.181767679433; (3900/Z) sum_T <R(T)> = 0.181767679433 (imag -1.2e-19); 3900/Z = 0.004
+    class 0: value +1.000000000000+6.2e-18i  = ['1']
+    class 1: value +0.098030754501+4.3e-19i  = ['M3']
+    class 2: value +0.042014003418-7.0e-19i  = NEW (Y)
+    class 3: value +0.106442077772-4.9e-19i  = ['P']
+    class 4: value +0.075597405992-3.3e-19i  = ['C']
+total CPU 202.5s

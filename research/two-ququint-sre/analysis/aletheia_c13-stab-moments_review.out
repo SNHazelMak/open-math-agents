@@ -1,0 +1,6 @@
+Pseudomoment target is in the open line-region (exact rational comparisons).
+Fixed rational phases: strict Krawczyk inclusion, invertible preconditioner,
+contraction norm < 10^-15, and all probabilities > 0.0060011 (interval).
+Line-marginal target mismatch (inferred value - assigned target): [0.009807459908399341247263937988568836632736376550947539126965169605234424, 0.009807459908399341247264040184492337684626176991351316834606606982837641]
+Line-marginal target mismatch (inferred value - assigned target): [-0.008038488773402981381166302434891469252941565373828696119754007359112361, -0.008038488773402981381166277329956418222453953898503407795643675016601353]
+Class-2 representatives O and PO have respectively 125 and 25 fixed vectors (exact).

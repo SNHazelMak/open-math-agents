@@ -1,0 +1,37 @@
+== Part 1 (EXACT) ==
+  det H(s) = -625*s**2 + 1250*s + 171875/13 ; roots [1 - 12*sqrt(26)/13, 1 + 12*sqrt(26)/13]
+  s = sum t^3 in [1 - 12*sqrt(26)/13, 1 + 12*sqrt(26)/13] ~ [-3.706787, 5.706787]
+  => M3 in [1/25 - 12*sqrt(26)/325, 1/25 + 12*sqrt(26)/325] ~ [-0.148271, 0.228271]
+  per-L Cauchy-Schwarz: m3 >= 156/169 => M3 >= -3/13 ~ -0.230769 (weaker)
+  lam=8/25: p^4 - lam p^3 - (p^2 - 4/25 p + 27/8125)^2 = -262*x**2/8125 + 216*x/203125 - 729/66015625  (quadratic, exact)
+  => sum_k g(p_k) >= gamma_LP = -4471/2640625 ~ -0.0016931598
+  PROVED necessary condition for an F_5^2 SIC: Y >= Y_LP = -24/1625 ~ -0.01476923  (a priori |Y| <= 1/13)
+  general lam (exact): m4 - lam m3 >= 156 (-lam^2/52 + (lam/2-1/13)^2/25)
+    lam=0: gamma_LP=0.0002366864; pseudomoment point satisfies it: True
+    lam=1/5: gamma_LP=-0.0007479290; pseudomoment point satisfies it: True
+    lam=8/25: gamma_LP=-0.0016931598; pseudomoment point satisfies it: True
+    lam=2/5: gamma_LP=-0.0024710059; pseudomoment point satisfies it: True
+    lam=1/2: gamma_LP=-0.0036094675; pseudomoment point satisfies it: True
+  pseudomoment point: M3_F ~ 0.06080627 in window: True; Y_F ~ 0.03991715 >= Y_LP: True
+  per-L targets at the pseudomoment point: a3 = 3334333823658307832963707/408616927029744661050687488 ~ 0.008160048209, a4 = 6720907517374406133387949/6384639484839760328916992000 ~ 0.001052668288
+Part 1 CPU 0.3s
+== Part 2 (RIGOROUS interval/Krawczyk): flat p* hitting the pseudomoment targets exactly ==
+  float proposal found at start 0; min entry 0.006001; flatness check (np.float64(1.1102230246251565e-16), np.float64(8.326672684688674e-17), np.float64(-1.3877787807814457e-17))
+  Newton residuals: ['[0.0, 0.0]', '[0.0, 0.0]']
+  Krawczyk box radius 1e-40: K(X) strictly inside X: True
+  over the whole box: min_x p*(x) >= [0.006001166456658268937167542257964148466067004154097927501804113528, 0.006001166456658268937167542257964148466067004154097927501804113528] > 0: True
+  float flatness/collision check at p*: (np.float64(0.0), np.float64(8.326672684688674e-17), np.float64(0.0))
+  p* sorted values (float): [0.006001, 0.006001, 0.006002, 0.006002, 0.006002, 0.006003, 0.006003, 0.006004, 0.011718, 0.017679, 0.02079, 0.02647, 0.028054, 0.033561, 0.039214, 0.04706, 0.052263, 0.053168, 0.059569, 0.062893, 0.06326, 0.077871, 0.089066, 0.102641, 0.166705]
+  rational phases theta_2..theta_11 (exact Fractions, each = round(theta*10^12)/10^12): ['6656196222031/1000000000000', '-20815350007/50000000000', '570724942761/125000000000', '5272357457907/1000000000000', '-1752825334827/500000000000', '-1369539200197/500000000000', '-8905382499/200000000000', '-3096484173441/1000000000000', '1067048656687/200000000000', '253722211527/250000000000']
+  theta_0, theta_1 (Krawczyk-unique in box) ~ -2.5847371377820665846417900572, -1.42724936475876132684481017174
+  => EXISTS a flat strictly positive p* with sum p*^3, sum p*^4 equal to the pseudomoment targets exactly.
+Part 2 CPU 3.1s
+== Part 3 (NUMERICAL ONLY): min over flat p of sum(p^4 - (8/25) p^3) ==
+  400 feasible local minima; best gamma_flat ~ -0.001644025916; #within 1e-9 of best: 400
+  minimiser: min entry 0.011144, sum p^3 0.0080184790, sum p^4 0.0009218874
+  sorted values: [0.011144, 0.011144, 0.011144, 0.014868, 0.014868, 0.014868, 0.016215, 0.016215, 0.016215, 0.019355, 0.019355, 0.019355, 0.019641, 0.023543, 0.023543, 0.023543, 0.031891, 0.031891, 0.031891, 0.083017, 0.083017, 0.083017, 0.126754, 0.126754, 0.126754]
+  CONDITIONAL (if gamma_flat is the true minimum): a SIC needs Y >= Y_crit ~ 0.00519139
+  all p_L = minimiser gives (M3, Y) ~ (0.042402, 0.005191)
+  min sum p^3 over flat p ~ 0.0060298960  -> M3 = 130 a3 - 1 ~ -0.216114 (if all p_L equal)
+  max sum p^3 over flat p ~ 0.0126926835  -> M3 = 130 a3 - 1 ~ 0.650049 (if all p_L equal)
+total CPU 21.8s
