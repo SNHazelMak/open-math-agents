@@ -15,8 +15,8 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    declined run. Pilot budget (user, 2026-12-11 21:15):
    **11,000 credits in total, counting workflow runs only** (coordination and setup are not counted).
    About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
-   Per-run ceilings: **60 credits per search generation**, **2,500 per proof cycle** and **3,000 per
-   two-session team trial**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot
+   Per-run ceilings: **60 credits per search generation**, **2,500 per proof cycle** and **2,000 per
+   three-session team trial (v2)**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot
    be bounded, pause paid work. A pivot is not a new budget.
 3. Start the new observation window **after** run `8b1a2379-587b-4fb2-99ec-b67fcb4221b4`,
    whose search results were already in at the time of the request. Both flat streaks start at 0; incumbent maximum
@@ -39,7 +39,8 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    `engine.core` and shares only the verified best (`teams/<run>/shared_best.npy`); a moderator digest
    (`conference_s<k>.md`) sits between sessions. **Each team session is one search round**; verified
    states count toward the global best only after your own re-scoring of the `verified_s<k>.npy` snapshot.
-   v2 (since 22:20): agents prepare one job per session; the workflow runs it unattended. Launch with`n   `{work, python, incumbent, sessions: 3, minutes: 45, threads: 3, prior}` and limit 2,000. If a team's
+   v2 (since 22:20): agents prepare one job per session; the workflow runs it unattended. Launch with
+   `{work, python, incumbent, sessions: 3, minutes: 45, threads: 3, prior}` and limit 2,000. If a team's
    verified state beats the incumbent, copy it to `evo/best_state.npy` and `evo/best_state.json`,
    update the incumbent everywhere, and reset both streaks.
    **Proof lane:** `ame84-tier-s` with `lanes = proof`, board-first, without duplicating SAT/SDP work.
