@@ -85,13 +85,26 @@ def cmd_init(_a):
 
 
 def key(r):
-    return (r["fitness"], -(r.get("n_distinct") or 0))
+    # differences below 1e-12 are float noise: quantise so exact ties break on exploration breadth
+    return (round(r["fitness"] / 1e-12), -(r.get("n_distinct") or 0))
 
 
 def scored(db, island=None):
     out = [r for r in db.values() if r.get("status") == "done" and r.get("fitness") is not None
            and (island is None or r["island"] == island)]
     return sorted(out, key=key)
+
+
+FOCI = [
+    "new move type (e.g. symplectic/Clifford-orbit moves, saddle escape along negative-curvature Hessian directions)",
+    "objective shaping (deflation from known 49/625 basins, tempered/smoothed objective, continuation in a parameter)",
+    "new seed family or structured ansatz (phase polynomials over F_25 or F_5^2, Schmidt parametrisation, code states)",
+    "crossover: combine the parent's mechanism with the best idea of an inspiration program",
+    "restriction to an invariant subspace of a Clifford subgroup (symmetric ansatz), then release and polish",
+    "second-order local analysis: Newton/trust-region on the sphere to classify and escape non-minimal critical points",
+    "population method (CMA-ES / differential evolution / particle swarm) on a reduced parametrisation",
+    "homotopy between known optimal states (Alltop orbit, product MUB states) searching the path for lower P",
+]
 
 
 def cmd_next(a):
@@ -101,14 +114,15 @@ def cmd_next(a):
     islands = list(SEEDS)
     counts = {i: sum(1 for r in db.values() if r["island"] == i and r.get("status") in ("pending_write", "queued", "evaluating"))
               for i in islands}
+    foci = rng.sample(FOCI, k=len(FOCI))
     tasks = []
-    for _ in range(a.n):
+    for k in range(a.n):
         island = min(islands, key=lambda i: (counts[i], rng.random()))
         counts[island] += 1
-        pool = [r for r in scored(db, island) if r["fitness"] < 1][:8] or ([db[f"seed-{island}"]] if f"seed-{island}" in db else [])
+        pool = [r for r in scored(db, island) if r["fitness"] < 1][:2] or ([db[f"seed-{island}"]] if f"seed-{island}" in db else [])
         if not pool:
             continue
-        parent = rng.choices(pool, weights=[1 / (i + 1) ** 1.2 for i in range(len(pool))], k=1)[0]
+        parent = pool[k % len(pool)]
         others = [r for r in scored(db) if r["island"] != island and r["fitness"] < 1][:6]
         insp = rng.sample(others, k=min(2, len(others)))
         cid = f"c{time.strftime('%m%d%H%M%S')}{uuid.uuid4().hex[:4]}"
@@ -119,7 +133,7 @@ def cmd_next(a):
         f = lambda r: {"cid": r["cid"], "fitness": r.get("fitness"), "n_distinct": r.get("n_distinct"),
                        "best_values": r.get("best_values"), "idea": r.get("idea", ""), "notes": r.get("why", "")}
         tasks.append({
-            "cid": cid, "island": island, "path": str(out), "parent": f(parent),
+            "cid": cid, "island": island, "path": str(out), "parent": f(parent), "focus": foci[k % len(foci)],
             "inspirations": [{**f(r), "path": str(PROGS / f"{r['cid']}.py"), "island": r["island"]} for r in insp],
             "recent": [f(r) for r in sorted((r for r in db.values() if r["island"] == island and r.get("status") == "done"),
                                             key=lambda r: -r.get("finished", 0))[:4]],

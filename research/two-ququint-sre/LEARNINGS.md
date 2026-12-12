@@ -30,7 +30,13 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
   min P < 49/625 − 1e-12, re-verified at 60 digits (`engine/verify.py`).
 - **Proof metric:** the rigorously proven lower bound L (start L₀ = 1/13) or the size of the remaining case set.
 - **Flat round:** no measurable improvement in the active architecture's metric. After 5 flat rounds, pivot.
-  Stop at 30 rounds or 6,000 credits.
+  Stop at 30 rounds in total.
+- **Budget (updated 2026-12-11 21:15, forwarded user request "get similar budget" to AME(8,4)):** replaces the
+  6,000 cap. Total 11,000 credits counting workflow runs only (coordination/setup not counted). Per-run ceilings:
+  60 credits per search generation, 2,500 per proof cycle (draft, review, revision, review); a combined run's limit
+  is the sum. One search round = one completed generation with 4 mutations per island over 2 islands' worth (8 total),
+  each with a distinct focus, spread over the best two parents (implemented: `engine/evo.py` FOCI + top-2 parents).
+  Reserve unsettled spend; pause paid work if spend cannot be bounded. A pivot is not a new budget.
 
 ## 3. Round 0 — baseline (0 credits)
 - 4000 random L-BFGS starts (`analysis/baseline_scan.py`, 23.5 s on 14 processes). min P = 0.0784 − 8e-17
@@ -45,7 +51,11 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | Round | Arch | What | Credits | Metric | Flat (arch/overall) |
 |---|---|---|---|---|---|
 | 0 | — | baseline multistart scan | 0 | min P = 49/625 | — |
+| 1 | A | sre-evolve, 2 gen × 4 mutations | 44.8 | min P − 49/625 = −1e-16 (noise), 0 hits | 1/1 |
+| 2 | A | sre-evolve, 3 gen × 4 mutations (12; pre-dates the 8-mutation round rule) | 28.6 | 25 programs, 0 hits; best ideas: WH-orbit deflation, finite-radius tunnelling | 2/2 |
 
-## 6. Credit ledger (cap 6,000)
+## 6. Credit ledger (cap 11,000, workflow runs only)
 | Item | Credits | Running total |
 |---|---|---|
+| r1 sre-evolve | 44.8 | 44.8 |
+| r2 sre-evolve (run 95886306) | 28.6 | 73.4 |

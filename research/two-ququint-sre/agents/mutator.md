@@ -22,7 +22,9 @@ engine\core.py: purity, value_and_grad (P/|psi|^8 on R^50 with gradient), local_
 char(psi) (25x25 c[u,v]), random_state, normalize, alltop_f25, SHIFT/OM tables. Budget: 60 s per seed, 2 seeds,
 single thread; respect budget_s (overtime > 1.5x is a failure). Call log(best=..., n_eval=...) occasionally.
 
-Make ONE meaningful change that could plausibly reach a region where P < 49/625 that plain multistart misses: a new
+Make ONE meaningful change that could plausibly reach a region where P < 49/625 that plain multistart misses.
+YOUR ASSIGNED FOCUS for this mutation (other mutators in this round have different foci): {{FOCUS}}
+Examples beyond the focus: a new
 move type (e.g. Clifford-orbit/symplectic moves, saddle escape along negative-curvature directions, homotopy from a
 penalised or deformed objective, tunnelling/deflation away from known minima), objective shaping (e.g. deflation
 term that repels the 49/625 basins, smoothed or tempered objectives, continuation in the phase omega), a new seed

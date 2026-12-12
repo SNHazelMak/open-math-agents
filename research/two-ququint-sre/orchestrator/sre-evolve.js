@@ -36,7 +36,7 @@ async (ctx) => {
         const model = models[(g * batch + i) % models.length];
         const prompt = fill({
           WORK: work, PATH: t.path, CID: t.cid, ISLAND: t.island, PARENT_CID: t.parent.cid,
-          PARENT: JSON.stringify(t.parent), INSPIRATIONS: JSON.stringify(t.inspirations), RECENT: JSON.stringify(t.recent),
+          PARENT: JSON.stringify(t.parent), INSPIRATIONS: JSON.stringify(t.inspirations), RECENT: JSON.stringify(t.recent), FOCUS: t.focus || "any",
         });
         const r = await ctx.agent(prompt, { label: `mut:${t.cid}:${model}`, schema, model, reasoningEffort: "low" });
         await ctx.step(`${tag}-submit-${t.cid}`, async () => (await py(["submit", t.cid])).trim());

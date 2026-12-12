@@ -10,3 +10,84 @@
 {"cid": "seed-multistart", "status": "done", "finished": 1797053633.5990644, "eval_s": 121.6, "rc": 0, "fitness": -9.71445146547012e-17, "best_P": 0.0783999999999999, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.081343917], "n_eval": 4413, "why": "ok"}
 {"cid": "seed-balanced", "status": "done", "finished": 1797053642.095549, "eval_s": 130.3, "rc": 0, "fitness": -9.71445146547012e-17, "best_P": 0.0783999999999999, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 2900, "why": "ok"}
 {"cid": "seed-ansatz", "status": "done", "finished": 1797053642.0761943, "eval_s": 130.3, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 3920, "why": "ok"}
+{"cid": "c121121345689ca", "island": "balanced", "parent": "seed-balanced", "status": "pending_write", "created": 1797053696.6768508, "gen": 1}
+{"cid": "c12112134568ad0", "island": "ansatz", "parent": "seed-ansatz", "status": "pending_write", "created": 1797053696.679847, "gen": 1}
+{"cid": "c12112134561870", "island": "multistart", "parent": "seed-multistart", "status": "pending_write", "created": 1797053696.6828566, "gen": 1}
+{"cid": "c1211213456ebea", "island": "basin", "parent": "seed-basin", "status": "pending_write", "created": 1797053696.6858544, "gen": 1}
+{"cid": "c12112134561870", "status": "queued", "idea": "mix random starts with phase-polynomial (quadratic/cubic over F5) seeds and basin-hopping kicks from best minima", "hash": "c919a77e3a", "submitted": 1797053714.965813}
+{"cid": "c12112134561870", "status": "evaluating", "eval_started": 1797053717.4779034, "worker": 22816}
+{"cid": "c121121345689ca", "status": "queued", "idea": "deflation: after each minimum, add exp(-|<phi_k|psi>|^2/n2 / s) repulsion from found minima (tempered), so starts escape the 49/625 basins", "hash": "64c5e4bf01", "submitted": 1797053724.5389965}
+{"cid": "c121121345689ca", "status": "evaluating", "eval_started": 1797053724.698355, "worker": 21520}
+{"cid": "c12112134568ad0", "status": "queued", "idea": "tunnel out of polished minima with random tangent-space kicks before true-objective polishing", "hash": "6838ee78c5", "submitted": 1797053725.4124663}
+{"cid": "c1211213456ebea", "status": "queued", "idea": "Alternate isotropic kicks with Schmidt-spectrum reshaping in the current minimum's Schmidt bases.", "hash": "1bfc4b5839", "submitted": 1797053725.9348726}
+{"cid": "c12112134568ad0", "status": "evaluating", "eval_started": 1797053727.5826933, "worker": 13140}
+{"cid": "c1211213456ebea", "status": "evaluating", "eval_started": 1797053727.7346718, "worker": 17920}
+{"cid": "c12112134561870", "status": "done", "finished": 1797053839.3504417, "eval_s": 121.9, "rc": 0, "fitness": -9.71445146547012e-17, "best_P": 0.0783999999999999, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 4787, "why": "ok"}
+{"cid": "c1211213456ebea", "status": "done", "finished": 1797053848.772849, "eval_s": 121.0, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 4680, "why": "ok"}
+{"cid": "c121121345689ca", "status": "done", "finished": 1797053849.2211142, "eval_s": 124.5, "rc": 0, "fitness": -8.326672684688674e-17, "best_P": 0.07839999999999991, "n_distinct": 5, "n_states": 400, "best_values": [0.0784, 0.081343917, 0.082875359, 0.082934126, 0.082945907], "n_eval": 1680, "why": "ok"}
+{"cid": "c12112134568ad0", "status": "done", "finished": 1797053851.804239, "eval_s": 124.2, "rc": 0, "fitness": -1.3877787807814457e-16, "best_P": 0.07839999999999986, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 6120, "why": "ok"}
+{"cid": "c12112137378609", "island": "basin", "parent": "seed-basin", "status": "pending_write", "created": 1797053857.6373062, "gen": 1}
+{"cid": "c12112137371770", "island": "multistart", "parent": "seed-multistart", "status": "pending_write", "created": 1797053857.6412985, "gen": 1}
+{"cid": "c12112137371d96", "island": "balanced", "parent": "c121121345689ca", "status": "pending_write", "created": 1797053857.6443186, "gen": 2}
+{"cid": "c121121373785c3", "island": "ansatz", "parent": "seed-ansatz", "status": "pending_write", "created": 1797053857.6483243, "gen": 1}
+{"cid": "c12112137378609", "status": "queued", "idea": "basin hopping with subspace saddle-escape kicks: every other kick is a large perturbation confined to a random 2-dim complex subspace orthogonal-ish to the current minimum, re-polished on the true P", "hash": "cc49e686df", "submitted": 1797053868.9001284}
+{"cid": "c12112137378609", "status": "evaluating", "eval_started": 1797053869.2684705, "worker": 17920}
+{"cid": "c121121373785c3", "status": "queued", "idea": "Optimize in random even or odd Clifford parity eigenspaces, then break parity slightly before full purity polishing.", "hash": "fb16e5732f", "submitted": 1797053874.3094387}
+{"cid": "c121121373785c3", "status": "evaluating", "eval_started": 1797053874.553848, "worker": 19412}
+{"cid": "c12112137371770", "status": "queued", "idea": "tunneling crossover: mix each polished basin with fresh states at several amplitudes before repolishing", "hash": "3c73a0d6aa", "submitted": 1797053874.651938}
+{"cid": "c12112137371770", "status": "evaluating", "eval_started": 1797053875.4386735, "worker": 22816}
+{"cid": "c12112137371d96", "status": "queued", "idea": "deflation extended to the full Weyl-Heisenberg orbit (25 shifts x 5 phase twists) of each found minimum, so equivalent basins are all repelled", "hash": "63f7e86909", "submitted": 1797053879.3396754}
+{"cid": "c12112137371d96", "status": "evaluating", "eval_started": 1797053881.832095, "worker": 13140}
+{"cid": "c12112137378609", "status": "done", "finished": 1797053989.9759939, "eval_s": 120.7, "rc": 0, "fitness": -9.71445146547012e-17, "best_P": 0.0783999999999999, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.081343917], "n_eval": 4560, "why": "ok"}
+{"cid": "c12112137371770", "status": "done", "finished": 1797053996.1189651, "eval_s": 120.7, "rc": 0, "fitness": -8.326672684688674e-17, "best_P": 0.07839999999999991, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 5650, "why": "ok"}
+{"cid": "c121121373785c3", "status": "done", "finished": 1797053996.1411757, "eval_s": 121.6, "rc": 0, "fitness": -1.1102230246251565e-16, "best_P": 0.07839999999999989, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.081343917], "n_eval": 3400, "why": "ok"}
+{"cid": "c12112137371d96", "status": "done", "finished": 1797054005.97626, "eval_s": 124.1, "rc": 0, "fitness": -4.163336342344337e-17, "best_P": 0.07839999999999996, "n_distinct": 28, "n_states": 400, "best_values": [0.0784, 0.081343917, 0.082875359, 0.082934126, 0.082945907], "n_eval": 560, "why": "ok"}
+{"cid": "c1211214032da26", "island": "basin", "parent": "c12112137378609", "status": "pending_write", "created": 1797054032.9816966, "gen": 2}
+{"cid": "c1211214032e212", "island": "multistart", "parent": "c12112137371770", "status": "pending_write", "created": 1797054032.9846933, "gen": 2}
+{"cid": "c12112140320d76", "island": "ansatz", "parent": "c121121373785c3", "status": "pending_write", "created": 1797054032.9886997, "gen": 2}
+{"cid": "c1211214032307d", "island": "balanced", "parent": "c121121345689ca", "status": "pending_write", "created": 1797054032.991702, "gen": 2}
+{"cid": "c1211214032307d", "status": "queued", "idea": "Alternate Haar starts with single-ququint unitary mutations of archived minima, preserving their Schmidt spectra before deflation and true-purity polish.", "hash": "cb4f790273", "submitted": 1797054054.4703496}
+{"cid": "c1211214032307d", "status": "evaluating", "eval_started": 1797054054.7743373, "worker": 21520}
+{"cid": "c1211214032da26", "status": "queued", "idea": "basin hopping where odd kicks multiply the minimum by a random F_5^2 quadratic phase omega^(a x1^2+b x1 x2+c x2^2+...) (Clifford-diagonal move) then re-polish on true P, replacing the 2-dim subspace k", "hash": "857d27f676", "submitted": 1797054055.2128634}
+{"cid": "c1211214032da26", "status": "evaluating", "eval_started": 1797054056.076178, "worker": 13140}
+{"cid": "c1211214032e212", "status": "queued", "idea": "structured phase-polynomial and MUB superposition seeds to probe nonrandom basins", "hash": "9bf57a2d43", "submitted": 1797054061.6667764}
+{"cid": "c1211214032e212", "status": "evaluating", "eval_started": 1797054063.1313918, "worker": 3680}
+{"cid": "c12112140320d76", "status": "queued", "idea": "Add translation-eigenspace ansatz: optimize within random eigenspaces of shift by a random nonzero vector (quasi-periodic states), plus parity sectors, then break symmetry and polish.", "hash": "1c41172a69", "submitted": 1797054072.7381225}
+{"cid": "c12112140320d76", "status": "evaluating", "eval_started": 1797054073.8992503, "worker": 19792}
+{"cid": "c1211214032da26", "status": "done", "finished": 1797054177.0712068, "eval_s": 121.0, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 5440, "why": "ok"}
+{"cid": "c1211214032307d", "status": "done", "finished": 1797054178.8766143, "eval_s": 124.1, "rc": 0, "fitness": -1.1102230246251565e-16, "best_P": 0.07839999999999989, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.081343917], "n_eval": 1910, "why": "ok"}
+{"cid": "c1211214032e212", "status": "done", "finished": 1797054184.4648547, "eval_s": 121.3, "rc": 0, "fitness": -1.1102230246251565e-16, "best_P": 0.07839999999999989, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 5204, "why": "ok"}
+{"cid": "c12112140320d76", "status": "done", "finished": 1797054198.063523, "eval_s": 124.2, "rc": 0, "fitness": -8.326672684688674e-17, "best_P": 0.07839999999999991, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.081343917], "n_eval": 3040, "why": "ok"}
+{"fitness": -1.3877787807814457e-16, "n_distinct": 1, "best_values": [0.0784], "best_P": 0.07839999999999986, "gen": 1, "cid": "m12112143198a64", "island": "multistart", "parent": "c12112134568ad0", "status": "done", "idea": "[migrant] tunnel out of polished minima with random tangent-space kicks before true-objective polishing", "why": "migrated from ansatz", "finished": 1797054199.1084704}
+{"cid": "c121121432449dc", "island": "ansatz", "parent": "seed-ansatz", "status": "pending_write", "created": 1797054204.2662451, "gen": 1}
+{"cid": "c121121432483ed", "island": "multistart", "parent": "c1211214032e212", "status": "pending_write", "created": 1797054204.2702386, "gen": 3}
+{"cid": "c12112143246759", "island": "balanced", "parent": "c121121345689ca", "status": "pending_write", "created": 1797054204.273795, "gen": 2}
+{"cid": "c12112143244c4b", "island": "basin", "parent": "seed-basin", "status": "pending_write", "created": 1797054204.27679, "gen": 1}
+{"cid": "c12112143244c4b", "status": "queued", "idea": "Alternate isotropic kicks with coherent phase defects supported on random affine lines, then polish on true purity.", "hash": "9dc4d275e2", "submitted": 1797054226.120935}
+{"cid": "c12112143244c4b", "status": "evaluating", "eval_started": 1797054226.7269747, "worker": 22816}
+{"cid": "c12112143246759", "status": "queued", "idea": "alternate Haar starts with noisy random cubic/quadratic phase-polynomial states on F_5^2 (support-structured ansatz); then deflation: after each minimum, add exp(-|<phi_k|psi>|^2/n2 / s) repulsion fro", "hash": "302adca9ea", "submitted": 1797054232.7392004}
+{"cid": "c12112143246759", "status": "evaluating", "eval_started": 1797054234.2370417, "worker": 21520}
+{"cid": "c121121432483ed", "status": "queued", "idea": "Schmidt-structured product-state mixtures as a new basin-seeding family", "hash": "2729edbe39", "submitted": 1797054238.6151924}
+{"cid": "c121121432449dc", "status": "queued", "idea": "flat-phase starts with tempered deflation: repel phase optimisation from already-found minima via exp(-k|<phi|psi>|^2) penalty (analytic gradient), then polish on true P", "hash": "43c47aaec1", "submitted": 1797054238.640565}
+{"cid": "c121121432483ed", "status": "evaluating", "eval_started": 1797054239.376135, "worker": 15676}
+{"cid": "c121121432449dc", "status": "evaluating", "eval_started": 1797054239.4091415, "worker": 19792}
+{"cid": "c12112143244c4b", "status": "done", "finished": 1797054349.853184, "eval_s": 123.1, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 5720, "why": "ok"}
+{"cid": "c121121432483ed", "status": "done", "finished": 1797054361.128762, "eval_s": 121.7, "rc": 0, "fitness": -1.1102230246251565e-16, "best_P": 0.07839999999999989, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 6388, "why": "ok"}
+{"cid": "c12112143246759", "status": "done", "finished": 1797054362.3933592, "eval_s": 128.2, "rc": 0, "fitness": -9.71445146547012e-17, "best_P": 0.0783999999999999, "n_distinct": 3, "n_states": 400, "best_values": [0.0784, 0.081343917, 0.082875359], "n_eval": 2520, "why": "ok"}
+{"cid": "c121121432449dc", "status": "done", "finished": 1797054365.8651445, "eval_s": 126.4, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.083390955], "n_eval": 5040, "why": "ok"}
+{"cid": "c1211214610d530", "island": "ansatz", "parent": "c121121373785c3", "status": "pending_write", "created": 1797054370.4830794, "gen": 2}
+{"cid": "c121121461077e0", "island": "basin", "parent": "seed-basin", "status": "pending_write", "created": 1797054370.487082, "gen": 1}
+{"cid": "c1211214610f9a9", "island": "multistart", "parent": "c12112137371770", "status": "pending_write", "created": 1797054370.4900851, "gen": 2}
+{"cid": "c12112146108166", "island": "balanced", "parent": "c12112137371d96", "status": "pending_write", "created": 1797054370.4930847, "gen": 3}
+{"cid": "c1211214610d530", "status": "queued", "idea": "Basin hopping: with prob 0.3 restart from a large (0.08) perturbation of the current best state, polished on true P, to tunnel between minima.", "hash": "1508994253", "submitted": 1797054385.7751398}
+{"cid": "c1211214610d530", "status": "evaluating", "eval_started": 1797054386.0683374, "worker": 19792}
+{"cid": "c12112146108166", "status": "queued", "idea": "Alternate Haar starts with finite-radius tunneling moves that probe random geodesics from archived minima and start from the lowest-purity endpoint.", "hash": "ea9037b9ec", "submitted": 1797054386.6832423}
+{"cid": "c12112146108166", "status": "evaluating", "eval_started": 1797054387.406196, "worker": 19412}
+{"cid": "c1211214610f9a9", "status": "queued", "idea": "quadratic/cubic phase-polynomial seeds with random support amplitudes over F_5^2, noise-perturbed, added to tunneling crossover", "hash": "21ffc61641", "submitted": 1797054393.9288456}
+{"cid": "c1211214610f9a9", "status": "evaluating", "eval_started": 1797054394.6802516, "worker": 15648}
+{"cid": "c121121461077e0", "status": "queued", "idea": "seed local optimization with random finite-field phase-polynomial and amplitude-modulated states before basin hopping", "hash": "b2de42a03e", "submitted": 1797054404.5462775}
+{"cid": "c121121461077e0", "status": "evaluating", "eval_started": 1797054405.0501726, "worker": 20860}
+{"cid": "c1211214610d530", "status": "done", "finished": 1797054511.3525646, "eval_s": 125.3, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 3780, "why": "ok"}
+{"cid": "c12112146108166", "status": "done", "finished": 1797054514.5452862, "eval_s": 127.1, "rc": 0, "fitness": -5.551115123125783e-17, "best_P": 0.07839999999999994, "n_distinct": 30, "n_states": 365, "best_values": [0.0784, 0.081343917, 0.082875359, 0.082934126, 0.082945907], "n_eval": 440, "why": "ok"}
+{"cid": "c1211214610f9a9", "status": "done", "finished": 1797054516.2556982, "eval_s": 121.6, "rc": 0, "fitness": -8.326672684688674e-17, "best_P": 0.07839999999999991, "n_distinct": 2, "n_states": 400, "best_values": [0.0784, 0.081343917], "n_eval": 4157, "why": "ok"}
+{"cid": "c121121461077e0", "status": "done", "finished": 1797054526.866556, "eval_s": 121.8, "rc": 0, "fitness": -1.249000902703301e-16, "best_P": 0.07839999999999987, "n_distinct": 1, "n_states": 400, "best_values": [0.0784], "n_eval": 3820, "why": "ok"}
