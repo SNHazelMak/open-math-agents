@@ -221,3 +221,14 @@ candidates even if a later trial failed. A known-negative gate case must not cra
 mutations per island (default 4) with distinct focus areas, parents drawn from the best two
 programs (`cold_pilot prepare --rank`). The lane stops after `stop_after_flat` generations without
 beating `incumbent`. Ceilings: 60 credits per search generation, 2,500 per proof cycle.
+
+### Quantum Agents-style team trial (2026-12-11 22:00)
+
+`orchestrator/ame84-teams.js` replaces the cold islands as the search approach after they stalled.
+Three teams with distinct mechanisms and models work in `teams/<run>/<team>/`, with notebooks and a
+single best state each. After every session, `engine.teams verify` re-scores each state with
+`engine.core`, snapshots it (`verified_s<k>.npy/.json`) and flags hits; `share` copies the best
+verified snapshot to `shared_best.npy`, the only cross-team state. A moderator writes
+`conference_s<k>.md` between sessions. The proof lane can run concurrently as a separate
+`ame84-tier-s` run (`lanes = proof`, `drafter` selectable): at most one active run per lane, and no
+workflow registration while any run is active.

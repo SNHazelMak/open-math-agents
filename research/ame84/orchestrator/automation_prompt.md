@@ -3,18 +3,21 @@
 Work in this worktree's `research/ame84`. Read the board comparison, latest referee reports,
 `LEARNINGS.md` and `DESIGN.md` before launching anything. Preserve the existing two-hour schedule.
 
-1. Check for candidate hits in the leaderboard, worker notices and `evo/cold/**/HIT-*.json`.
+1. Check for candidate hits in the leaderboard, worker notices, `evo/cold/**/HIT-*.json` and
+   `teams/**/HIT-*.json`.
    Also inspect proof-lane results for a direct proof or refutation. On a plausible full solution,
    pause new search, preserve the evidence, alert the user and independently certify. A numerical
    hit or an exclusion of the 512-word branch alone is not a solution. For an exact full result,
    the coordinator owns the Left to Solve submission procedure below. Report stalls and blockers.
-2. Inspect active and finished workflow runs and their costs. Do not duplicate workers/generations,
-   re-author during a run, or relaunch a declined run. Pilot budget (user, 2026-12-11 21:15):
+2. Inspect active and finished workflow runs and their costs. At most **one active run per lane**
+   (proof: `ame84-tier-s` with `lanes = proof`; search: the current search approach). Never register or
+   re-register any workflow while any run is active: it disconnects that run. Don't relaunch a
+   declined run. Pilot budget (user, 2026-12-11 21:15):
    **11,000 credits in total, counting workflow runs only** (coordination and setup are not counted).
    About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
-   Per-run ceilings: **60 credits per search generation** and **2,500 per proof cycle**. A combined run's
-   limit is the sum. Reserve unsettled spend; if spend cannot be bounded, pause paid work. A pivot is not
-   a new budget.
+   Per-run ceilings: **60 credits per search generation**, **2,500 per proof cycle** and **3,000 per
+   two-session team trial**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot
+   be bounded, pause paid work. A pivot is not a new budget.
 3. Start the new observation window **after** run `8b1a2379-587b-4fb2-99ec-b67fcb4221b4`,
    whose search results were already in at the time of the request. Both flat streaks start at 0; incumbent maximum
    cut error = **0.5059005532295359**. A search round is one workflow search **generation**: from round 3
@@ -28,16 +31,22 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    parent. Track proof progress separately. Before any pivot or new launch, if the overall streak is
    **30 or more consecutive flat search rounds**, pause the entire pilot: checkpoint results and
    lessons, clear the session automation, notify the user, and wait for an explicit restart.
-4. For now use `ame84-tier-s`: distinct cold parents, the existing validation gate and three-seed
-   median for *program selection*; no repeat of the stalled warm mutations. Keep the Aletheia
-   proof track board-first and don't duplicate existing SAT/SDP work. The registered workflow uses
-   GPT-6.2 Astra at xhigh effort for new drafts. Leave the referee, reviser and
-   searchers unchanged. Record the resolved draft model, review findings and credit cost in the journal.
-   Astra has not drafted a proof in this pilot yet; try it first when a draft plus independent
-   review fits the budget. For a second drafting perspective, the next comparison is Gemini 4 Neon
-   on the same bounded lemma, without seeing Astra's draft. Keep the referee, evidence requirements
-   and spending ceiling the same. Compare which claims survive review per credit, not draft length.
-   Defer either trial rather than skipping review or treating this comparison as a budget increase.
+4. **Current search approach (since 2026-12-11 22:00): `ame84-teams`**, a Quantum Agents-style trial.
+   The cold islands (`ame84-tier-s` search lane) stalled after 3 flat rounds and are retired unless new
+   evidence appears: a cold 180-second fitness cannot reach the deep basins. Three independent teams
+   (LU-twisted symmetry ansatz; warm floor test and escape; exact index-4 additive classification)
+   run long, warm-capable computations. `engine.teams` re-scores each team's state with
+   `engine.core` and shares only the verified best (`teams/<run>/shared_best.npy`); a moderator digest
+   (`conference_s<k>.md`) sits between sessions. **Each team session is one search round**; verified
+   states count toward the global best only after your own re-scoring of the `verified_s<k>.npy` snapshot.
+   Launch with `{work, python, incumbent, sessions: 2, minutes: 60}` and limit 3,000. If a team's
+   verified state beats the incumbent, copy it to `evo/best_state.npy` and `evo/best_state.json`,
+   update the incumbent everywhere, and reset both streaks.
+   **Proof lane:** `ame84-tier-s` with `lanes = proof`, board-first, without duplicating SAT/SDP work.
+   GPT-6.2 Astra (xhigh) drafted run `0d0db4b6` (609 credits, verdict gap, no revision needed).
+   The comparison drafter is Gemini 4 Neon (`drafter = gemini-4-neon`, xhigh) on the next lemma, with
+   the same referee and ceiling. Compare claims that survive review per credit, not draft length.
+   It is not blind, so treat it as one data point. Afterwards use the better drafter by default.
 5. After **three consecutive flat search rounds**, pause that search and review what failed. Choose
    and try one materially different, evidence-backed approach within the remaining budget. First
    candidate: a bounded Quantum Agents-style trial with independent teams testing distinct mechanisms,
@@ -45,7 +54,9 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    to a mathematical bottleneck instead, change the construction or exact search method and say why.
    Reset only the per-approach streak at every switch; carry the overall streak, incumbent and
    budget forward. Do not rotate back to failed ideas without new evidence. If no informative trial fits
-   the budget, report and suspend rather than looping.
+   the budget, report and suspend rather than looping. If the team trial also goes 3 flat rounds,
+   candidates for the next switch are an AlphaProof Nexus-style population of partial proofs (proof
+   side) or a mathematical change of construction. Base the choice on what the team notebooks show.
 6. After each round, append a dated entry to `LEARNINGS.md`: run ID, harness, hypothesis, parent
    or starting state, seeds, gate, per-seed errors/median, global best before/after, both flat streaks,
    credits/runtime, conclusions, failures, open gaps and next decision. Cross-reference raw artifacts

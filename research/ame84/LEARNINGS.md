@@ -363,3 +363,20 @@ trials) no cold program returned a state below 0.6043. The earlier finding still
 continuation reached 0.5059. A cold island is therefore unlikely to beat the global best, whatever
 the mutation. Program selection (cold median) and the progress metric (global best) were
 misaligned. The next approach must run long, warm-capable computations.
+
+**2026-12-11 22:00 Pacific, approach switch #1: cold AlphaEvolve islands → Quantum Agents-style teams.**
+Reason: 3 flat rounds, and the evidence above shows cold 180-second fitness cannot reach the
+incumbent's basin. Chosen from the user's Tier S survey: *DeepMind Quantum Agents* (independent teams,
+shared verified notebook, periodic conferences). Mapping to AME(8,4):
+
+| Survey element | Here |
+|---|---|
+| Independent teams | 3 agents, distinct mechanisms and models: LU-twisted symmetry (Claude Opus 5.5), warm floor test/escape (GPT-6.2 Sol), exact index-4 additive classification (GPT-6.2 Astra) |
+| Long local research | Up to 60 min of computation per session, 4 threads each, warm starts allowed (rule W) |
+| Verified shared notebook | `engine.teams verify` re-scores each team's state with `engine.core` (never team code); only the best verified state is shared |
+| Conference every 4 h | A moderator digest (Claude Sonnet 5.5) between two sessions, citing only verified or reproducible findings |
+
+Each team session counts as one search round. The approach streak resets to 0; the overall streak
+stays at 3. Trial limit: 3,000 credits. In parallel, the proof lane tests **Gemini 4 Neon** as
+drafter on the next 512-branch step (same GPT-6.2 Sol referee, limit 2,500), for comparison with Astra's 609-credit
+"gap" draft. Workflows: `orchestrator/ame84-teams.js`, `orchestrator/ame84-tier-s.js` (`drafter` argument).

@@ -1,7 +1,8 @@
 // Register this function as ame84-tier-s before starting a run. Phases: Research.
 // Args: {work, python, objective, lanes: "both" | "proof" | "search", incumbent,
 //        candidates? (per island per generation, default 4), generations? (default 1),
-//        stop_after_flat? (consecutive flat generations before the search lane stops, default 3)}.
+//        stop_after_flat? (consecutive flat generations before the search lane stops, default 3),
+//        drafter? (proof draft model, default gpt-6.2-astra), drafter_effort? (default xhigh)}.
 async (ctx) => {
   const { work, python, objective, lanes } = ctx.args;
   const incumbent = Number(ctx.args.incumbent);
@@ -9,6 +10,8 @@ async (ctx) => {
   const K = Number.isInteger(ctx.args.candidates) ? ctx.args.candidates : 4;
   const G = Number.isInteger(ctx.args.generations) ? ctx.args.generations : 1;
   const stopAfterFlat = Number.isInteger(ctx.args.stop_after_flat) ? ctx.args.stop_after_flat : 3;
+  const drafter = ctx.args.drafter || "gpt-6.2-astra";
+  const drafterEffort = ctx.args.drafter_effort || "xhigh";
   const path = await import("node:path");
   const fs = await import("node:fs/promises");
   const { execFile } = await import("node:child_process");
@@ -31,7 +34,7 @@ async (ctx) => {
       if (!r) throw Error(`${label} produced no result`);
       return r;
     };
-    await agent("generate", "gpt-6.2-astra", "Write draft_1.md with a precise claim, hypotheses, evidence and gap. Do not duplicate the active SDP implementation.", "xhigh");
+    await agent("generate", drafter, "Write draft_1.md with a precise claim, hypotheses, evidence and gap. Do not duplicate the active SDP implementation.", drafterEffort);
     const audit = async k => {
       const r = await ctx.agent(`${brief}\nIndependently referee draft_${k}.md. Re-run its computations, try to falsify each inference and verify scope. Write review_${k}.md. Return 'accept' only for claims as stated; use 'gap' for sound partial progress and 'revise' for errors.`,
         {label: `verify-${k}`, model: "gpt-6.2-sol", reasoningEffort: "high",
@@ -44,7 +47,7 @@ async (ctx) => {
       await agent("revise", "claude-opus-5.5", "Address review_1.md in draft_2.md; retract any unsupported claims.");
       review = await audit(2);
     }
-    return {lane: "proof", dir, review};
+    return {lane: "proof", drafter, dir, review};
   };
 
   const focus = ["a new move type", "objective shaping (smooth-max schedule, barrier, active-set minimax)",
