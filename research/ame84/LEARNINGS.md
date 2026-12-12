@@ -519,3 +519,9 @@ Team trial v3 `55142a4b` (3 sessions × 45 min, limit 2,000), same approach (tea
 Proof run `5be78e46` (Astra drafter, limit 1,500): the 512-word branch, combining Neon's (H_d3) theorem with the
 avoidance residual, then the 70-word star exhaustion under the corrected hypotheses.
 Spend: about 9,433 of 16,000; reserved headroom for active runs 3,500.
+
+**2026-12-12 12:42 Pacific, scheduled review (no completed round).** No hits. Incumbent re-scored
+0.4771070263198716. Team v3 `55142a4b`: session 1 setup cost 299.34; the symmetry and floor jobs are running
+(no verified states yet); the exact job has already exited (see `exact/job_s1.out.json`). Proof run `5be78e46`
+(Astra): 478.77 so far; draft_1 and its star-search scripts are written; awaiting the referee. Spend about 10,211
+of 16,000; headroom on active runs at most about 2,722. No launch.
