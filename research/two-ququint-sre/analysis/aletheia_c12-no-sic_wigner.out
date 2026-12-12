@@ -1,0 +1,11 @@
+max |sum_w R_w - 25 I| = 2.318213734067276e-15
+max |tr R_w - 1| = 1.1326069217818936e-16
+max |tr(R_w R_w') - 25 delta| on 40x40 block = 1.4210854715202004e-14
+alltop  : max|tr(Q R_(a,2b)) - <R_(a,b)>^2| = 1.11e-16;  P = 0.078400000000, (1/25)sum t^4 = 0.078400000000, trQ^2 = 0.078400000000; sum t = 25.000000, sum t^2 = 25.000000, min eig Q = -4.73e-17
+          iterated port Q(Q): trace 1.000000, eigenvalues in [3.8400e-02, 4.1600e-02]
+random0 : max|tr(Q R_(a,2b)) - <R_(a,b)>^2| = 1.67e-16;  P = 0.120069662023, (1/25)sum t^4 = 0.120069662023, trQ^2 = 0.120069662023; sum t = 25.000000, sum t^2 = 25.000000, min eig Q = -3.10e-17
+          iterated port Q(Q): trace 1.000000, eigenvalues in [2.6965e-02, 5.6417e-02]
+random1 : max|tr(Q R_(a,2b)) - <R_(a,b)>^2| = 1.39e-16;  P = 0.115627411963, (1/25)sum t^4 = 0.115627411963, trQ^2 = 0.115627411963; sum t = 25.000000, sum t^2 = 25.000000, min eig Q = -3.48e-17
+          iterated port Q(Q): trace 1.000000, eigenvalues in [2.9415e-02, 5.2911e-02]
+random2 : max|tr(Q R_(a,2b)) - <R_(a,b)>^2| = 1.39e-16;  P = 0.106392764736, (1/25)sum t^4 = 0.106392764736, trQ^2 = 0.106392764736; sum t = 25.000000, sum t^2 = 25.000000, min eig Q = -2.76e-17
+          iterated port Q(Q): trace 1.000000, eigenvalues in [3.1036e-02, 5.1248e-02]

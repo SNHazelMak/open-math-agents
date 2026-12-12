@@ -1,0 +1,13 @@
+=== Part A: exact Z_3 check (exact arithmetic in Q(w), w^2+w+1=0) ===
+q(z) = {(0, 0): '1', (0, 1): '1/4', (0, 2): '1/4', (1, 0): '1/4', (1, 1): '1/4', (1, 2): '1/4', (2, 0): '1/4', (2, 1): '1/4', (2, 2): '1/4'}
+P = 1/2  (2/(d+1) = 1/2 )
+Q = [['1/2', '0', '0'], ['0', '1/4', '1/4'], ['0', '1/4', '1/4']] (all entries rational)
+Pi = 2Q is idempotent; rank = 2 ; trace = (2 + 0 w)
+tr(Q A_{u,v}) = c(u, v/2)^2 for all 9 (u,v): OK (exact)
+Wigner squaring tr(Q R_(a,2b)) = <R_(a,b)>^2 for all 9 points: OK (exact)
+=== Part B: numerical illustration, G = Z_25 (float64; NOT a proof) ===
+Zauner eigenspace dimensions: [9, 8, 8]
+trials used 16; best P = 0.0769230769230769; P - 1/13 = -1.388e-17
+max |q(z) - 1/26| over z != 0: 3.041e-10
+Z_25 sum-port spectrum (13 largest, then max of rest): [0.076923077175, 0.076923077093, 0.076923077077, 0.076923077002, 0.076923076985, 0.076923076942, 0.0769230769, 0.076923076889, 0.076923076874, 0.076923076848, 0.076923076835, 0.076923076697, 0.076923076683] 4.76e-17
+13*Q idempotency error ||(13Q)^2 - 13Q||_max = 7.57e-10
