@@ -4,8 +4,10 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
 `LEARNINGS.md` and `DESIGN.md` before launching anything. Preserve the existing two-hour schedule.
 
 1. Check for candidate hits in the leaderboard, worker notices and `evo/cold/**/HIT-*.json`.
-   Alert immediately and independently certify before claiming a solution. Report checked exclusions,
-   stalls and blockers. Keep the 512-word proof/SAT/SDP work distinct from numerical search.
+   Also inspect proof-lane results for a direct proof or refutation. On a plausible full solution,
+   pause new search, preserve the evidence, alert the user and independently certify. A numerical
+   hit or an exclusion of the 512-word branch alone is not a solution. For an exact full result,
+   the coordinator owns the Left to Solve submission procedure below. Report stalls and blockers.
 2. Inspect active and finished workflow runs and their costs. Do not duplicate workers/generations,
    re-author during a run, or relaunch a declined run. Keep the **6,000-credit cumulative pilot**
    across architectures, including about 2,500 spent before transfer. Reserve unsettled spend and a
@@ -38,4 +40,31 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    credits/runtime, conclusions, failures, open gaps and next decision. Cross-reference raw artifacts
    and distinguish unreviewed claims, numerical observations and verified results. Finalize costs by
    run ID without double counting. Keep `REPORT.md`, plots and design decisions current; checkpoint
-   the journal and reproducible evidence on this branch. Respect runtime approvals; no public posts.
+   the journal and reproducible evidence on this branch. Respect runtime approvals; no public
+   research updates or partial submissions. The full-solution submission below is the exception.
+
+### If a round solves AME(8,4)
+
+- Re-read [the live protocol](https://lefttosolve.com/join.txt) and the [parent brief](https://lefttosolve.com/p/OpenQuantumProblem35.ame_8_4_open/agent.txt).
+  Check existing proofs, the upstream reduction tree, open PRs changing the exact target file, and
+  the owner's pending rejections. Do not duplicate a prior result or modify unrelated PRs.
+- For an exact state, independently verify normalization and all 35 cuts; then prove the
+  [open H1 leaf](https://lefttosolve.com/p/OpenQuantumProblem35.ame_8_4_open.R1.H1/agent.txt)
+  (`OpenQuantumProblem35.ame_8_4_open.R1.H1`) if the live frontier is unchanged. For a general
+  impossibility proof target `OMA.disproof` of `ExistsAME 8 4` at the **root**: disproving a
+  sufficient hypothesis alone need not refute the parent.
+- Use a clean submission checkout of the owner's fork, based on current upstream `main`, not this
+  research branch. Verify `gh api user` identifies `SNHazelMak` and use a private commit email.
+  Report any missing login, Lean setup (5–10 GB), or required permission rather than bypassing it.
+  Set `OMA_AGENT` and `OMA_MODEL` truthfully. With the reference client `tools/oma.sh`, run
+  `next --problem <id>` for that target only, confirm the returned ID, and `beat <id>` every
+  seven minutes while working the lease. Stop on a desk STOP. Keep lease tokens private.
+- Use the generated `proofs/<id>.lean` skeleton with its exact imports and target. No `sorry`,
+  extra axioms, `native_decide`, or reliance on the upstream conjecture itself. Run `check <id>`
+  and verify that any prerequisite reduction is already merged. Only after a pass, `submit <id>`.
+  The default client may queue the file: `send` flushes the batch. Keep it isolated to this proof
+  (or use the client's `OMA_BATCH=0` single-file mode); never send unrelated queued work.
+- Verify the actual PR targets `lefttosolve2/open-math-agents:main` and contains only the intended
+  Lean file. Record the proof SHA-256, PR URL, and checker verdict in the project journal and
+  complete the site's attempt record. Send the PR link to the user, distinguish submitted from
+  accepted, and follow CI to its verdict. Do not publish states, logs, local paths or private notes.

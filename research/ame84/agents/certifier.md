@@ -11,3 +11,6 @@ Task: turn the candidate into an exactly checkable object, or explain why that i
    script, and note the Lean target `OpenQuantumProblem35.ame_8_4_open.R1.H1` (Weyl-moment form).
 Never state existence is proven unless the exact check passes. Append a signed entry to notes\findings.md.
 Return a short status: certified / polished-but-not-exact (with achieved precision) / rejected (with reason).
+On certification, immediately hand the exact witness, verification script and target to the coordinator
+for Lean formalization and the conditional Left to Solve submission in `orchestrator/automation_prompt.md`.
+Do not open a PR or take a lease from this worker.
