@@ -1,0 +1,18 @@
+{
+  "run": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c2",
+  "strategy": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c2",
+  "parent": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "idea": "New cold seed family: a distance-weighted circulant graph (edge weight depends only on cyclic distance, random per class) is added as a population member in the graph search, in place of the cycle-complement seed.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 4,
+  "seed": 779,
+  "budget_s": 180,
+  "elapsed_s": 68.82,
+  "status": "ok",
+  "final_max_err": 0.7298276327918295,
+  "final_mean_err": 0.723641499054191,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

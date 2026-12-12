@@ -1,0 +1,18 @@
+{
+  "run": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c1",
+  "strategy": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c1",
+  "parent": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "idea": "Replace the fixed eighth-power cleanup with a temperature-annealed smooth-max objective and an L2 anchor, progressively emphasizing the active worst cuts without hard switching.",
+  "agent": "tier-s-cold",
+  "n": 6,
+  "d": 4,
+  "seed": 777,
+  "budget_s": 45,
+  "elapsed_s": 10.2,
+  "status": "ok",
+  "final_max_err": 9.225253744993915e-14,
+  "final_mean_err": 6.809109830535429e-14,
+  "hit": true,
+  "init_from": null,
+  "init_err": null
+}

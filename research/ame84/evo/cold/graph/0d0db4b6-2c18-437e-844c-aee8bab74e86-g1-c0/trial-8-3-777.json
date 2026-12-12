@@ -1,0 +1,18 @@
+{
+  "run": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c0",
+  "strategy": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c0",
+  "parent": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "idea": "New basin-hopping move: a trust-stalled descent takes a small pair kick (angle 0.04) from its stalled point and re-descends until the stage deadline, instead of ending the stage.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 3,
+  "seed": 777,
+  "budget_s": 30,
+  "elapsed_s": 7.76,
+  "status": "ok",
+  "final_max_err": 0.7280808594931372,
+  "final_mean_err": 0.7272105283818208,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

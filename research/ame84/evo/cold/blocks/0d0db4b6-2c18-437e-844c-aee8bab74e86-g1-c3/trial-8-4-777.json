@@ -1,0 +1,18 @@
+{
+  "run": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c3",
+  "strategy": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c3",
+  "parent": "baseline",
+  "idea": "Adaptive incumbent-focused restarts: after discovering supports, preferentially spend remaining time on the best observed supports while retaining occasional exploration.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 4,
+  "seed": 777,
+  "budget_s": 180,
+  "elapsed_s": 186.85,
+  "status": "ok",
+  "final_max_err": 0.685869392655572,
+  "final_mean_err": 0.5995011564413066,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

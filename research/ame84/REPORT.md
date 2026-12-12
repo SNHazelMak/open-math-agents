@@ -33,17 +33,20 @@ global best.
 
 **Counted search round 2:** the best new state reached **0.652183** (graph search, seed 778).
 Both mutations worsened their parent's median. The global record remains **0.505901**.
-Flat rounds: **2 for this approach, 2 overall**. In the restart plot below the
+**Counted search round 3** (8 mutations): best returned state **0.604347**; global record unchanged.
+That makes **3 flat rounds** for the cold islands, so the search switches approach. A GPT-6.2 Astra proof draft on the
+512-word case survived review (verdict: gap; partial results confirmed, branch still open).
+Flat rounds: **3 for this approach, 3 overall**. In the restart plot below the
 upper line is the best new mutant state in each run, excluding baseline replays; the lower line
 is the global record.
 
 ```mermaid
 xychart-beta
     title "Restart search: best maximum cut error (lower is better)"
-    x-axis ["Reference", "Round 1", "Round 2"]
+    x-axis ["Reference", "Round 1", "Round 2", "Round 3"]
     y-axis "Error" 0.48 --> 0.72
-    line [0.680496, 0.604347, 0.652183]
-    line [0.505901, 0.505901, 0.505901]
+    line [0.680496, 0.604347, 0.652183, 0.604347]
+    line [0.505901, 0.505901, 0.505901, 0.505901]
 ```
 
 | round | best this round | best so far | min Σerr² | note |

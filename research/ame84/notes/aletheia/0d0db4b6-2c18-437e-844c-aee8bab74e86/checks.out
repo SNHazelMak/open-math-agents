@@ -1,0 +1,26 @@
+=== check_boxes.py ===
+k=2: fibre-compatible triples through 0, by edge count: {}
+k=3: fibre-compatible triples through 0, by edge count: {}
+k=4: fibre-compatible triples through 0, by edge count: {}
+k=5: fibre-compatible triples through 0, by edge count: {}
+k=6: fibre-compatible triples through 0, by edge count: {}
+k=7: fibre-compatible triples through 0, by edge count: {3: 315}
+k=8: fibre-compatible triples through 0, by edge count: {0: 840, 1: 2520, 2: 840, 3: 315}
+unmarked triangle types: 11; violating: 9; survivors: [(7, (1, 2, 2, 2)), (8, (2, 2, 2, 2))]
+eight-word local C4 checked (cap and rectangle closure; distance 2).
+=== check_patch.py ===
+distance histogram: {4: 48, 5: 24, 6: 33, 7: 30, 8: 18}
+all 35 cuts: fibre cap 2; rectangle closure; exactly 9 blocks
+cut sides in row order: 1457, 3456, 2457, 3567, 2346, 1247, 1236, 3467, 2458
+nonisolated diagonal/ordered-transport vertices: 18 72 (each degree 1)
+18 positive and 18 negative terms cancel, one of each sign per word; 9 RHS halves.
+forced (row, word): [(1, 8), (2, 7), (3, 3), (6, 1), (7, 2), (5, 5), (8, 4), (4, 9)]
+unsigned incidence rank = 8 ; smallest seed for this patch alone = 10
+=== half_search.py ===
+trial, accepted bases: 4 1
+generators: [16721, 33442, 37044, 57560, 30697, 39294, 106, 414]
+four-site directions, square cuts: 30 9
+three four-local sign characters with zero XOR: (1192, 2190, 3110)
+integer phase matrix, not SAT (rows, cols): 576 256
+first circuit blocks, words, all blocks on those words: 15 30 16
+extracted nine blocks on the eighteen words in check_patch.py

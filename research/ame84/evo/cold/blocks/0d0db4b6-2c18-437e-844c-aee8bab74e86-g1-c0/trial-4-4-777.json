@@ -1,0 +1,18 @@
+{
+  "run": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c0",
+  "strategy": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c0",
+  "parent": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "idea": "Within-run basin hopping: half of restarts on a support reseed from that support's best state plus Gaussian complex noise and descend in full coordinates, skipping the phase stage.",
+  "agent": "tier-s-cold",
+  "n": 4,
+  "d": 4,
+  "seed": 777,
+  "budget_s": 30,
+  "elapsed_s": 11.65,
+  "status": "ok",
+  "final_max_err": 1.0545213477916424e-15,
+  "final_mean_err": 1.040489299823307e-15,
+  "hit": true,
+  "init_from": null,
+  "init_err": null
+}

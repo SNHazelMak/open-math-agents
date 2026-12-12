@@ -1,0 +1,18 @@
+{
+  "run": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c3",
+  "strategy": "0d0db4b6-2c18-437e-844c-aee8bab74e86-g1-c3",
+  "parent": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "idea": "Cold-only: split refinement across two independent top graph seeds, giving each restart an equal share of the remaining budget.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 4,
+  "seed": 778,
+  "budget_s": 180,
+  "elapsed_s": 68.14,
+  "status": "ok",
+  "final_max_err": 0.9999691101468192,
+  "final_mean_err": 0.773199390685649,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

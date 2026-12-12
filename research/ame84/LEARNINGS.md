@@ -322,3 +322,44 @@ New per-run ceilings: **60 credits per search generation** (8 mutations; expecte
 **2,500 per proof cycle** (Astra at xhigh is untested; expected 1,300–1,800). From round 3 a search
 generation runs 4 mutations per island, each with a distinct focus (move, objective, seed or restart
 policy), spread over the best two parents, with at most 12 single-thread trials at once.
+
+**2026-12-11, counted search round 3** (`0d0db4b6-2c18-437e-844c-aee8bab74e86`, first 8-mutation
+generation; `stop_after_flat = 1`). All candidates that returned states passed the three controls; states were
+rescored on all 35 cuts with `engine.core.Problem(8, 4)`. Errors are for seeds 777, 778, 779.
+
+| Candidate (parent) | Mechanism | Errors | Median |
+|---|---|---|---:|
+| graph c0 (round 1) | basin-hopping kick at trust stalls | 0.637856, 0.731604, 0.674813 | 0.674813 |
+| graph c1 (round 1) | colder active-set softmax blend | 0.743496, 0.678055, 0.714611 | 0.714611 |
+| graph c2 (reference) | distance-weighted circulant seed | 0.734601, 0.734748, 0.729828 | 0.734601 |
+| graph c3 (reference) | split refinement across two seeds | 0.738491, 0.999969, 0.999976 | 0.999969 |
+| blocks c0 (round 1) | in-run basin hopping on best support | 0.604347, 0.691848, 0.703602 | 0.691848 |
+| blocks c1 (round 1) | annealed smooth-max + L2 anchor | **no state**: overran 180 s, killed | — |
+| blocks c2 (baseline) | log-normal moduli on odd restarts | 0.699199, 0.696480, 0.634589 | 0.696480 |
+| blocks c3 (baseline) | incumbent-focused restarts | 0.685869, 0.693878, 0.665923 | 0.685869 |
+
+Blocks c0 reproduced round 1's 0.604347 exactly on seed 777, so its new move did not change that
+trajectory. Blocks c1 logged in-run bests of 0.5897, 0.6516 and 0.6389 but returned no state, so
+nothing is verified. The objective may be worth retrying with time discipline. The cold evaluator
+should also record a timeout as a scored failure, not a crash. Best returned state this round:
+**0.604347**; global best unchanged at **0.5059005532295359**. Flat streaks: approach
+**3**, overall **3**. This triggers the switch.
+
+**Proof lane, same run (first GPT-6.2 Astra draft, xhigh).** Verdict **gap**: all draft claims
+survived independent review and exact reruns, so no revision was needed. It carries forward both
+census corrections; proves a ten-word patch phase certificate (nine signed blocks, rank 8); adds a
+support-only collision test for the two six-word configurations and exact unused-neighbour counts
+(`avoidance_residual.md`); and gives a two-coset intersection bound of 224 (Proposition 3, using the reviewed
+computer-assisted subcase). Still open: whether a full 512-word support can avoid both six-word
+configurations, and whether any survivor admits phases. Cost: **Astra 548.68 + Sol referee 60.44 =
+609.12** credits for a draft and one review. Earlier Opus cycles cost 876–1,343 and needed revision. Treat
+this as one data point, not a controlled comparison.
+
+Run total **623** credits (search: 8 mutations, 14.35). Pilot used about **4,476** of 11,000.
+
+**Why the cold islands stalled.** Across three counted rounds (12 mutations, about 40 target
+trials) no cold program returned a state below 0.6043. The earlier finding still holds: a cold
+180-second fitness cannot reach deep basins. r6s1's program scores about 0.75 cold, while its warm
+continuation reached 0.5059. A cold island is therefore unlikely to beat the global best, whatever
+the mutation. Program selection (cold median) and the progress metric (global best) were
+misaligned. The next approach must run long, warm-capable computations.
