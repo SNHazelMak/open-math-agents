@@ -1,0 +1,18 @@
+{
+  "run": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "strategy": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "parent": "r4s2",
+  "idea": "Cold-only: replace the archive warm-start with the second-best exact-rank graph seed as the alternative starter, so no prior run states are loaded.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 4,
+  "seed": 778,
+  "budget_s": 180,
+  "elapsed_s": 67.51,
+  "status": "ok",
+  "final_max_err": 0.7308960684341094,
+  "final_mean_err": 0.7305827873086975,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

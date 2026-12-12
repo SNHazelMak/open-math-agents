@@ -22,9 +22,8 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    lessons, clear the session automation, notify the user, and wait for an explicit restart.
 4. For now use `ame84-tier-s`: distinct cold parents, the existing validation gate and three-seed
    median for *program selection*; no repeat of the stalled warm mutations. Keep the Aletheia
-   proof track board-first and don't duplicate existing SAT/SDP work. Before the next launch after
-   `8b1a2379-587b-4fb2-99ec-b67fcb4221b4` settles, re-register the updated `ame84-tier-s.js` source
-   once while idle: new drafts use GPT-6.2 Astra at xhigh effort. Leave the referee, reviser and
+   proof track board-first and don't duplicate existing SAT/SDP work. The registered workflow uses
+   GPT-6.2 Astra at xhigh effort for new drafts. Leave the referee, reviser and
    searchers unchanged. Record the resolved draft model, review findings and credit cost in the journal.
 5. After **three consecutive flat search rounds**, pause that search and review what failed. Choose
    and try one materially different, evidence-backed approach within the remaining budget. First

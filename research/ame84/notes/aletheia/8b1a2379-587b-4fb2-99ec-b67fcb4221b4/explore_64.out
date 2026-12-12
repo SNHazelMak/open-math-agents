@@ -1,0 +1,7 @@
+(6,4) supports with 0 in C: first 40 in solver order (NOT exhaustive), 53.8s
+   ('SOLVABLE', 'dist1-pairs=64', 'twin-classes=0', 'all-bipartite') 40
+done 55.3s
+(6,4) supports with 0 in C: first 40 in solver order (NOT exhaustive), dmin=2, 607.6s
+   ('SOLVABLE', 'dist1-pairs=0', 'twin-classes=24', 'all-bipartite') 8
+   ('SOLVABLE', 'dist1-pairs=0', 'twin-classes=8', 'all-bipartite') 32
+done 610.4s

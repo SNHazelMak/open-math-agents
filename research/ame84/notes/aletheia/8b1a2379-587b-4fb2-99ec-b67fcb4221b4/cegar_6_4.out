@@ -1,0 +1,3 @@
+instance: vars=341696 clauses=4505601 (built in 2.7s)
+result: AME_FOUND stats: {'support_models': 1, 'phase_cuts': 0, 'cut_lengths': []}
+support 128 phase denominators [1, 2] float sanity max cut err 2.22e-16

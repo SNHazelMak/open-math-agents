@@ -19,6 +19,10 @@ cutoff, so **time-limited**. The hash passes no-seed validation, but that path d
 _Left: every (8,4) run (coloured by approach family), best per round, best so far; dashed line = best reached on
 AME(8,2), which does not exist. Right: smallest $\sum_\text{cuts}\text{err}^2$. Regenerate with `py -m engine.plot`._
 
+**Restart reference run:** neither cold-search island beat 0.5059. For the 512-word equality
+case, the independent referee upheld two local six-word phase exclusions, but the full branch
+remains open. See the [referee's corrections and exact scope](notes/aletheia/8b1a2379-587b-4fb2-99ec-b67fcb4221b4/review_2.md).
+
 | round | best this round | best so far | min Σerr² | note |
 |---|---|---|---|---|
 | 1 | 0.6527 | 0.6527 | 13.76 | PSL(2,7)-invariant critical point (r1s3) |

@@ -1,0 +1,9 @@
+(4,2) all 10 supports (0.0s)
+    ('INFEASIBLE', 'Delta-ODD', 'Lambda-bip') 2
+    ('INFEASIBLE', 'Delta-bip', 'Lambda-ODD') 8
+(6,2) all 60 supports (0.2s)
+    ('SOLVABLE', 'Delta-bip', 'Lambda-bip') 60
+(4,4) first 20000 with 0 in C (eager solver order; not exhaustive) 20000 supports (30.2s)
+    ('INFEASIBLE', 'Delta-bip', 'Lambda-ODD') 2956
+    ('SOLVABLE', 'Delta-bip', 'Lambda-bip') 17044
+Lemma 5 (feasible => Delta and Lambda bipartite) holds on all; total 73.7s

@@ -1,0 +1,4 @@
+(6,2): support 16, phase cuts 0, signs-only state, exact integer AME check: True (0.0s)
+(4,4): support 32, phase cuts 1, signs-only state, exact integer AME check: True (0.1s)
+(6,4): support 128, phase cuts 0, signs-only state, exact integer AME check: True (41.1s)
+ALL CHECKS PASSED

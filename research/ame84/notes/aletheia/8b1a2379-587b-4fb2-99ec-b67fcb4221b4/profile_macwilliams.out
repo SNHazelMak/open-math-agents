@@ -1,0 +1,9 @@
+(8,4) per-point distance profile A_0..A_8 = [1, 0, 0, r, 70 - 5*r, 10*r + 112, 112 - 10*r, 5*r + 176, 41 - r]
+dual distribution B_0..B_8 (in rbar) = [1, 0, 0, 0, 0, 2*r + 56, 28 - 6*r, 6*r + 24, 19 - 2*r]
+B_j = 0 at rbar = [[-28], [14/3], [-4], [19/2]]
+MacWilliams (B_j >= 0) => mean twin number rbar <= 14/3
+=> number of twin classes <= floor(32*14/3) = 149 (matches the board's 149)
+[(4,4) first 500] per-point profile formula verified on 500 supports (0 skipped: distance <= m-2 present)
+[(6,2) all] per-point profile formula verified on 60 supports (0 skipped: distance <= m-2 present)
+[(4,2) all] per-point profile formula verified on 10 supports (0 skipped: distance <= m-2 present)
+ALL CHECKS PASSED

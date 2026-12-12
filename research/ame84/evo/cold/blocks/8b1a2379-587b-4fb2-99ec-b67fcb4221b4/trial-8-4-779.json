@@ -1,0 +1,18 @@
+{
+  "run": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "strategy": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "parent": "r6s2",
+  "idea": "Seed each support with random quadratic chirp phases over its base-d coordinate digits before L-BFGS, adding an algebraic phase basin to iid starts.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 4,
+  "seed": 779,
+  "budget_s": 180,
+  "elapsed_s": 181.18,
+  "status": "ok",
+  "final_max_err": 0.6928906682862174,
+  "final_mean_err": 0.5685973284610036,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

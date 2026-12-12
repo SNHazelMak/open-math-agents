@@ -1,0 +1,8 @@
+(4,2): brute-force supports 10  SAT supports 10  equal: True
+[(4,2)] supports=10 phase-feasible=0 phase-infeasible=10
+   twin classes (shared contexts, bipartite) -> count: {'feasible': {}, 'infeasible': {(4, False): 8}}
+(6,2): block-generator supports 60  SAT supports 60  equal: True
+[(6,2)] supports=60 phase-feasible=60 phase-infeasible=0
+   twin classes (shared contexts, bipartite) -> count: {'feasible': {(4, True): 360}, 'infeasible': {}}
+(8,2): support-level result: UNSAT
+ALL CHECKS PASSED (15.5s)

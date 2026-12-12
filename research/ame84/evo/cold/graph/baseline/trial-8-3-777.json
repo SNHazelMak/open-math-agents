@@ -1,0 +1,18 @@
+{
+  "run": "baseline",
+  "strategy": "r4s2",
+  "parent": "r3s2",
+  "idea": "Screen graph/stabilizer seeds by exact cut ranks; anneal the smooth max with transported sphere quasi-Newton trust steps.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 3,
+  "seed": 777,
+  "budget_s": 30,
+  "elapsed_s": 7.66,
+  "status": "ok",
+  "final_max_err": 0.7275948749489637,
+  "final_mean_err": 0.726079156472958,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

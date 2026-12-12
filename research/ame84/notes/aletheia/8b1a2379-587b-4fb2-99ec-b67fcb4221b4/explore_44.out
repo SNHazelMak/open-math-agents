@@ -1,0 +1,5 @@
+(4,4) supports with 0 in C (first 20000 in solver order; NOT exhaustive) (43.8s)
+   ('INFEASIBLE', 'has-twins', 'nonbipartite-twin') 2956
+   ('SOLVABLE', 'has-twins', 'all-bipartite') 995
+   ('SOLVABLE', 'twin-free', 'all-bipartite') 16049
+phase-feasible => all twin classes bipartite: verified; total 81.4s

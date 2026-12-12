@@ -1,0 +1,6 @@
+multisets {M1 fixed, M2<=...<=M5} with pair multiplicity <= 2: 2648325
+   components (size, bipartite): ((4, False), (4, False)) -> 141
+   components (size, bipartite): ((8, False),) -> 2629832
+   components (size, bipartite): ((8, True),) -> 18352
+(a) sizes in {4,8}, (b) no bipartite 4-component, (c) bipartite 8-components are 4+4 Latin: verified
+ALL CHECKS PASSED (25.5s)

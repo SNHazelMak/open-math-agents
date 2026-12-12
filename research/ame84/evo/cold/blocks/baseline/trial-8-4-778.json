@@ -1,0 +1,18 @@
+{
+  "run": "baseline",
+  "strategy": "r6s2",
+  "parent": "r5s2",
+  "idea": "Index-d additive supports D=B^perp (B additive, d(B)>=k+1, z=0) drawn by random dives through the frame-normalised DFS tree, deduped by a code invariant, then per-support solve of the K_{d,d} block-unitarity conditions: unimodular (complex Hadamard) phases, released moduli, LM polish, err^8 stage.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 4,
+  "seed": 778,
+  "budget_s": 180,
+  "elapsed_s": 187.13,
+  "status": "ok",
+  "final_max_err": 0.6606355429486043,
+  "final_mean_err": 0.5525671754016797,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}

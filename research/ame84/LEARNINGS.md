@@ -243,7 +243,14 @@ best graph state. The chirp seed worsened the block median. Neither result is ev
 from the incumbent. Global best before and after: **0.5059005532295359**. Per-seed scores and
 programs are under `evo/cold/{graph,blocks}/{baseline,<run ID>}/`. Proof draft 1 in
 `notes/aletheia/<run ID>/` reports small-case SAT controls but no (8,4) solve or exclusion.
-Independent review and settled credits were pending at this checkpoint.
+Final referee verdict on draft 2: **revise**. The independent census found 11 distinct six-word
+configurations (45 only when a root and cuts are marked). Nine already violate the fibre bound;
+the other two admit no phase assignment if embedded in a 512-word support. The seven-active-site
+configuration is not twin-free. Neither local exclusion decides the target. The target SAT problem
+was sized but not solved: the lazy base alone has 36,413,441 clauses. Use `review_2.md` alongside
+the draft, not the draft alone. Settled workflow usage: **1,343.48 credits**, six subagents;
+approximately 2,157 credits remain before other outstanding spend or a safety margin.
+The next proof draft switches to GPT-6.2 Astra at xhigh effort; no new run was needed for registration.
 
 **Decision:** start at zero flat rounds *after* this reference run. After three more completed
 search rounds without a lower verified best, try a materially different approach. Apply the same
