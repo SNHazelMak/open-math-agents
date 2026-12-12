@@ -53,9 +53,15 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | 0 | — | baseline multistart scan | 0 | min P = 49/625 | — |
 | 1 | A | sre-evolve, 2 gen × 4 mutations | 44.8 | min P − 49/625 = −1e-16 (noise), 0 hits | 1/1 |
 | 2 | A | sre-evolve, 3 gen × 4 mutations (12; pre-dates the 8-mutation round rule) | 28.6 | 25 programs, 0 hits; best ideas: WH-orbit deflation, finite-radius tunnelling | 2/2 |
+| 3 | A | sre-evolve, 1 gen × 8 mutations, distinct foci, top-2 parents | 20.5 | 34 programs, 0 hits; min fitness −1.4e-16 (noise); new: DE over flat-magnitude phases (nd=42) | 3/3 |
+| 4 | A | sre-evolve, 1 gen × 8 mutations | 21.1 | 42 programs (2 crashes), 0 hits; new: Clifford-orbit moves, geodesic probes from archived minima (nd=77) | 4/4 |
+| 5 | A | sre-evolve, 1 gen × 8 mutations | 20.8 | 51 programs, 0 hits; new: DE over real amplitudes on ansatz island | 5/5 → pivot |
 
 ## 6. Credit ledger (cap 11,000, workflow runs only)
 | Item | Credits | Running total |
 |---|---|---|
 | r1 sre-evolve | 44.8 | 44.8 |
 | r2 sre-evolve (run 95886306) | 28.6 | 73.4 |
+| r3 sre-evolve (run 79c461d2) | 20.5 | 93.9 |
+| r4 sre-evolve (run 93142a49) | 21.1 | 115.0 |
+| r5 sre-evolve (run d12518cd) | 20.8 | 135.8 |

@@ -1,0 +1,1 @@
+{"cid": "c12112155496b7b", "changed": true, "idea": "After each polished minimum, probe random tangent directions for negative curvature (finite-difference second derivative of P on the sphere) and step along any descent saddle direction before re-polishing."}

@@ -1,7 +1,5 @@
-// Source of the `sre-teams` dynamic workflow: DeepMind "Quantum Algorithm Agents"-style independent research
-// teams + shared verified notebook + periodic conference.  One call = one round (teams work in parallel, then a
-// conference agent verifies their claims, updates notes\notebook.md and assigns next directions).
-// args: { work, round: integer, teams?: [{ name, model, brief }], conference_model? }
+// Registered as dynamic workflow "sre-teams" (architecture B: Quantum Algorithm Agents style).
+// args: { work, round, teams: [{name, model, brief, effort?}], conference_model? }
 async (ctx) => {
   const { work, round } = ctx.args || {};
   if (typeof work !== "string" || !Number.isInteger(round)) throw new Error("args must be { work, round }");
