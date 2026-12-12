@@ -39,7 +39,7 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    `engine.core` and shares only the verified best (`teams/<run>/shared_best.npy`); a moderator digest
    (`conference_s<k>.md`) sits between sessions. **Each team session is one search round**; verified
    states count toward the global best only after your own re-scoring of the `verified_s<k>.npy` snapshot.
-   Launch with `{work, python, incumbent, sessions: 2, minutes: 60}` and limit 3,000. If a team's
+   v2 (since 22:20): agents prepare one job per session; the workflow runs it unattended. Launch with`n   `{work, python, incumbent, sessions: 3, minutes: 45, threads: 3, prior}` and limit 2,000. If a team's
    verified state beats the incumbent, copy it to `evo/best_state.npy` and `evo/best_state.json`,
    update the incumbent everywhere, and reset both streaks.
    **Proof lane:** `ame84-tier-s` with `lanes = proof`, board-first, without duplicating SAT/SDP work.
@@ -90,3 +90,8 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
   Lean file. Record the proof SHA-256, PR URL, and checker verdict in the project journal and
   complete the site's attempt record. Send the PR link to the user, distinguish submitted from
   accepted, and follow CI to its verdict. Do not publish states, logs, local paths or private notes.
+
+### Incumbent history
+- 0.5059005532295359: r6s1 warm continuation, 2026-12-10 (`evo/best_state_prev_0.5059.npy`).
+- **0.4893868541594765**: LU-twisted H6 symmetry team, 2026-12-11 22:01 (`evo/best_state.npy`;
+  verified with engine.core and with independent code over all 70 cut orientations). Both streaks reset to 0.
