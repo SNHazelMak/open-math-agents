@@ -247,5 +247,7 @@ Independent review and settled credits were pending at this checkpoint.
 
 **Decision:** start at zero flat rounds *after* this reference run. After three more completed
 search rounds without a lower verified best, try a materially different approach. Apply the same
-three-round rule after each switch, keeping the global best and budget intact. See
+three-round rule after each switch, keeping the global best and budget intact. Keep a second
+streak across switches: **30 consecutive completed search rounds without a verified new best**
+pauses the entire pilot until the user restarts it. A verified improvement resets both streaks. See
 `orchestrator/automation_prompt.md` for the counting and evidence rules.
