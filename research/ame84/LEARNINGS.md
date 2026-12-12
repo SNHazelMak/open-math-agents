@@ -272,3 +272,18 @@ ongoing charges and reserves. This is a snapshot, not an additional charge per r
 Defer another full proof cycle (prior runs cost 876–1,343 credits). Started search-only
 run `8fde7cb1-5dbd-4532-9026-a83394b69df5`, with a shared 16-credit reservation for
 two mutations. Do not book the reservation as spend or count this round until it finishes.
+
+**2026-12-11, counted search round 1** (`8fde7cb1-5dbd-4532-9026-a83394b69df5`).
+Both cold programs passed the (4,4), (6,4), and negative (8,3) controls. Saved target states
+were rescored on all 35 cuts. In seed order 777, 778, 779:
+
+| Mutation | Parent median | Target errors | Median | Elapsed per target |
+|---|---:|---|---:|---|
+| Race the two graph starts before choosing one (parent: reference graph mutant) | 0.730992 | 0.640991, 0.678454, 0.647152 | 0.647152 | 67.1–67.3 s |
+| Alternate phase starts with lognormal amplitude perturbations (parent: r6s2) | 0.665923 | 0.604347, 0.691848, 0.663753 | 0.663753 | 181.1–181.3 s |
+
+Both medians improved, but only one block seed reached 0.604347. The graph race improved on all
+three paired seeds and returned well before its 180-second budget. Check why before modifying its
+time allocation. Neither program beat **0.5059005532295359**; approach streak **1**, overall **1**.
+No proof lane ran. Settled workflow charge **4.47 credits** (not 16); evidence is in each island's
+`evo/cold/<island>/<run ID>/` directory. No pivot at this checkpoint.

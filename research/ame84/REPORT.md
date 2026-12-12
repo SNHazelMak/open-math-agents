@@ -27,6 +27,21 @@ remains open. See the [referee's corrections and exact scope](notes/aletheia/8b1
 generation is search-only: the remaining pilot allowance, after accounting for coordination,
 is below the measured cost of another full proof cycle. Both stall counters were zero at launch.
 
+**Counted search round 1:** the best new state reached **0.604347** (block search, seed 777).
+The graph search improved its three-seed median from 0.730992 to 0.647152. Neither beat the
+global best. Flat rounds: **1 for this approach, 1 overall**. In the restart plot below the
+upper line is the best new mutant state in each run, excluding baseline replays; the lower line
+is the global record.
+
+```mermaid
+xychart-beta
+    title "Restart search: best maximum cut error (lower is better)"
+    x-axis ["Reference", "Round 1"]
+    y-axis "Error" 0.48 --> 0.72
+    line [0.680496, 0.604347]
+    line [0.505901, 0.505901]
+```
+
 | round | best this round | best so far | min Σerr² | note |
 |---|---|---|---|---|
 | 1 | 0.6527 | 0.6527 | 13.76 | PSL(2,7)-invariant critical point (r1s3) |

@@ -1,0 +1,18 @@
+{
+  "run": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "strategy": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "parent": "8b1a2379-587b-4fb2-99ec-b67fcb4221b4",
+  "idea": "Cold-only seed race: both top-2 exact-rank graph starters descend for equal slices of the middle window and only the lower-max_err run continues, replacing the rng coin flip between starters.",
+  "agent": "tier-s-cold",
+  "n": 6,
+  "d": 4,
+  "seed": 777,
+  "budget_s": 45,
+  "elapsed_s": 0.07,
+  "status": "ok",
+  "final_max_err": 0.0,
+  "final_mean_err": 0.0,
+  "hit": true,
+  "init_from": null,
+  "init_err": null
+}

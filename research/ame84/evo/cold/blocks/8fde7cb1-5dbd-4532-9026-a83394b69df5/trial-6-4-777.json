@@ -1,0 +1,18 @@
+{
+  "run": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "strategy": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "parent": "r6s2",
+  "idea": "Add a scale-free radial kick seed: alternate uniform phase starts with lognormal amplitude profiles before full complex descent, preserving the phase seed for small supports.",
+  "agent": "tier-s-cold",
+  "n": 6,
+  "d": 4,
+  "seed": 777,
+  "budget_s": 45,
+  "elapsed_s": 0.83,
+  "status": "ok",
+  "final_max_err": 9.225253744993915e-14,
+  "final_mean_err": 6.809109830535429e-14,
+  "hit": true,
+  "init_from": null,
+  "init_err": null
+}
