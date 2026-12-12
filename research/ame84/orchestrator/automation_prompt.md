@@ -27,6 +27,11 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    proof track board-first and don't duplicate existing SAT/SDP work. The registered workflow uses
    GPT-6.2 Astra at xhigh effort for new drafts. Leave the referee, reviser and
    searchers unchanged. Record the resolved draft model, review findings and credit cost in the journal.
+   Astra has not drafted a proof in this pilot yet; try it first when a draft plus independent
+   review fits the budget. For a second drafting perspective, the next comparison is Gemini 4 Neon
+   on the same bounded lemma, without seeing Astra's draft. Keep the referee, evidence requirements
+   and spending ceiling the same. Compare which claims survive review per credit, not draft length.
+   Defer either trial rather than skipping review or treating this comparison as a budget increase.
 5. After **three consecutive flat search rounds**, pause that search and review what failed. Choose
    and try one materially different, evidence-backed approach within the remaining budget. First
    candidate: a bounded Quantum Agents-style trial with independent teams testing distinct mechanisms,
