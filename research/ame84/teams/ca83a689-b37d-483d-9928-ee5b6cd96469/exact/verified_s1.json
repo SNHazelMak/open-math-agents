@@ -1,0 +1,11 @@
+{
+  "team": "exact",
+  "session": 1,
+  "incumbent": 0.4893868541594765,
+  "status": "scored",
+  "max_err": 0.48938685415947625,
+  "mean_err": 0.4863301597428299,
+  "sha256": "65d39d4ff210552ac1ad4f4596ed2741a4bb5407a1c9a1b1ee18d2259886d0bc",
+  "beats_incumbent": false,
+  "hit": false
+}

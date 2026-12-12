@@ -1,0 +1,159 @@
+2026-12-11 22:10:16 smoke 81134483020293 (1, 0, True, 100) ('undecided', {'spec': (1, 0, True, 100), 'sat': True, 'vars': 4876, 'clauses': 36180, 'conflicts': 0})
+2026-12-11 22:10:17 smoke 81134483020293 (1, 2, False, 100) ('undecided', {'spec': (1, 2, False, 100), 'sat': None, 'vars': 21436, 'clauses': 117972, 'conflicts': 100})
+2026-12-11 22:10:18 smoke 81134483020293 (1, 2, True, 100) ('undecided', {'spec': (1, 2, True, 100), 'sat': None, 'vars': 29728, 'clauses': 137586, 'conflicts': 101})
+2026-12-11 22:11:00 verified Fourier certificates 1532 of 1579
+2026-12-11 22:11:00 smoke 81134483020293 (1, 0, True, 100) ('undecided', {'spec': (1, 0, True, 100), 'sat': True, 'vars': 5191, 'clauses': 22320, 'conflicts': 0})
+2026-12-11 22:11:01 smoke 81134483020293 (1, 2, False, 100) ('undecided', {'spec': (1, 2, False, 100), 'sat': None, 'vars': 21751, 'clauses': 88992, 'conflicts': 101})
+2026-12-11 22:11:01 smoke 81134483020293 (1, 2, True, 100) ('undecided', {'spec': (1, 2, True, 100), 'sat': None, 'vars': 30043, 'clauses': 108606, 'conflicts': 100})
+2026-12-11 22:13:39 verified Fourier certificates 1532 of 1579
+2026-12-11 22:13:40 smoke 81134483020293 (1, 0, True, 100) ('undecided', {'spec': (1, 0, True, 100), 'sat': True, 'vars': 5191, 'clauses': 22320, 'conflicts': 0})
+2026-12-11 22:13:41 smoke 81134483020293 (1, 2, False, 100) ('undecided', {'spec': (1, 2, False, 100), 'sat': None, 'vars': 21751, 'clauses': 88992, 'conflicts': 101})
+2026-12-11 22:13:42 smoke 81134483020293 (1, 2, True, 100) ('undecided', {'spec': (1, 2, True, 100), 'sat': None, 'vars': 30043, 'clauses': 108606, 'conflicts': 100})
+2026-12-11 22:13:46 best 1.118033988749895
+2026-12-11 22:13:46 smoke exact circle ('undecided', {'blocks': 1, 'free': 15, 'parameters': 43, 'forms': 45, 'equations': 90, 'branches': 1, 'max_err': 1.118033988749895, 'partial_feasible': True})
+2026-12-11 22:14:01 best 0.48938685415947714
+2026-12-11 22:14:23 full smoke 81134483020293 ('undecided', {'blocks': 64, 'free': 15, 'parameters': 43, 'forms': 180, 'equations': 360, 'branches': 133})
+2026-12-11 22:15:32 elimination exhaustive one-finite-variable tests 80
+2026-12-11 22:15:43 pair-sum full smoke 81134483020293 ('certified none', {'blocks': 64, 'free': 15, 'parameters': 43, 'forms': 180, 'equations': 360, 'distinct_blocks': 20, 'branches': 34})
+2026-12-11 22:16:35 probe 81134483020293 certified none {'blocks': 64, 'free': 15, 'parameters': 43, 'forms': 180, 'equations': 360, 'distinct_blocks': 20, 'branches': 34, 'seed': 2}
+2026-12-11 22:16:50 probe 81134483020293 certified none {'blocks': 64, 'free': 15, 'parameters': 43, 'forms': 180, 'equations': 360, 'distinct_blocks': 20, 'branches': 0, 'seed': 2, 'replayed_cores': 34}
+2026-12-11 22:17:55 verified Fourier certificates 1532 of 1579
+2026-12-11 22:17:56 smoke 81134483020293 (1, 0, True, 100) ('undecided', {'spec': (1, 0, True, 100), 'sat': True, 'vars': 5191, 'clauses': 22320, 'conflicts': 0})
+2026-12-11 22:17:57 smoke 81134483020293 (1, 2, False, 100) ('undecided', {'spec': (1, 2, False, 100), 'sat': None, 'vars': 21751, 'clauses': 88992, 'conflicts': 101})
+2026-12-11 22:17:57 smoke 81134483020293 (1, 2, True, 100) ('undecided', {'spec': (1, 2, True, 100), 'sat': None, 'vars': 30043, 'clauses': 108606, 'conflicts': 100})
+2026-12-11 22:18:03 smoke exact circle ('undecided', {'blocks': 1, 'free': 15, 'parameters': 43, 'forms': 45, 'equations': 90, 'distinct_blocks': 5, 'branches': 1, 'seed': 11, 'max_err': 1.118033988749895, 'partial_feasible': True})
+2026-12-11 22:18:17 38804792278382 0 certified none {"spectral_witness": {"empty": 512, "steps": []}}
+2026-12-11 22:18:17 38804815809753 0 certified none {"spectral_witness": {"empty": 512, "steps": [[5, 512, 1]]}}
+2026-12-11 22:18:18 38804865364963 0 certified none {"spectral_witness": {"empty": 512, "steps": [[8, 512, 1]]}}
+2026-12-11 22:18:18 38804865395710 0 certified none {"spectral_witness": {"empty": 512, "steps": [[65, 512, 1], [82, 512, 1]]}}
+2026-12-11 22:18:18 38804911920768 0 certified none {"spectral_witness": {"empty": 512, "steps": []}}
+2026-12-11 22:18:18 38816500349036 0 certified none {"spectral_witness": {"empty": 712, "steps": [[16, 966, 0], [512, 51, 1], [516, 51, 1], [966, 32, 1], [51, 712, 0], [32, 712, 0]]}}
+2026-12-11 22:18:19 38816525911004 0 certified none {"spectral_witness": {"empty": 512, "steps": [[112, 512, 1]]}}
+2026-12-11 22:18:19 38816568317629 0 certified none {"spectral_witness": {"empty": 512, "steps": []}}
+2026-12-11 22:18:20 38824566475687 0 certified none {"spectral_witness": {"empty": 512, "steps": []}}
+2026-12-11 22:18:20 38824601216097 0 certified none {"spectral_witness": {"empty": 512, "steps": []}}
+2026-12-11 22:18:20 38824604268412 0 certified none {"spectral_witness": {"empty": 512, "steps": []}}
+2026-12-11 22:18:20 38830084128548 0 certified none {"spectral_witness": {"empty": 96, "steps": [[5, 96, 1], [10, 96, 1], [15, 96, 1]]}}
+2026-12-11 22:18:20 81134617927868 0 certified none {"spectral_witness": {"empty": 32, "steps": [[5, 32, 1], [10, 32, 1], [15, 32, 1]]}}
+2026-12-11 22:18:21 81134628170282 0 certified none {"spectral_witness": {"empty": 20, "steps": []}}
+2026-12-11 22:18:21 81134628198180 0 certified none {"spectral_witness": {"empty": 33, "steps": [[256, 33, 1], [512, 33, 1], [768, 33, 1]]}}
+2026-12-11 22:18:21 81188291445660 0 certified none {"spectral_witness": {"empty": 177, "steps": [[256, 177, 1], [512, 177, 1], [768, 177, 1]]}}
+2026-12-11 22:18:21 81188302220023 0 certified none {"spectral_witness": {"empty": 256, "steps": [[5, 32, 1], [32, 198, 0], [32, 833, 0], [52, 195, 1], [128, 261, 0], [195, 784, 1], [198, 784, 1], [204, 770, 1], [216, 770, 1], [261, 16, 1], [770, 240, 0], [784, 5, 0], [833, 52, 1], [5, 496, 0], [16, 577, 0], [240, 11, 1], [496, 11, 1], [577, 52, 1], 
+2026-12-11 22:18:21 81188303684335 0 certified none {"spectral_witness": {"empty": 145, "steps": [[256, 145, 1], [512, 145, 1], [768, 145, 1]]}}
+2026-12-11 22:18:22 81188303754413 0 certified none {"spectral_witness": {"empty": 60, "steps": [[28, 195, 1], [32, 195, 1], [195, 60, 0], [770, 60, 1]]}}
+2026-12-11 22:18:22 81189021881086 0 certified none {"spectral_witness": {"empty": 23, "steps": [[256, 23, 1], [512, 23, 1], [768, 23, 1]]}}
+2026-12-11 22:18:22 81189022479524 0 certified none {"spectral_witness": {"empty": 27, "steps": [[256, 27, 1], [512, 27, 1], [768, 27, 1]]}}
+2026-12-11 22:18:23 81189075139256 0 certified none {"spectral_witness": {"empty": 802, "steps": [[12, 802, 1], [76, 802, 1], [204, 802, 1]]}}
+2026-12-11 22:18:23 81189088464029 0 certified none {"spectral_witness": {"empty": 195, "steps": []}}
+2026-12-11 22:18:23 85847972391591 0 certified none {"spectral_witness": {"empty": 522, "steps": [[64, 522, 1], [128, 522, 1], [192, 522, 1]]}}
+2026-12-11 22:18:23 85847972404467 0 certified none {"spectral_witness": {"empty": 795, "steps": [[192, 544, 1], [512, 136, 1], [544, 72, 0], [544, 136, 1], [1008, 10, 1], [136, 305, 1], [136, 563, 0], [72, 305, 1], [10, 192, 1], [305, 192, 0], [563, 64, 1], [192, 795, 0], [64, 795, 0]]}}
+2026-12-11 22:18:23 85848042950665 0 certified none {"spectral_witness": {"empty": 88, "steps": [[256, 88, 1], [512, 88, 1], [768, 88, 1]]}}
+2026-12-11 22:18:24 85848045995839 0 certified none {"spectral_witness": {"empty": 206, "steps": [[12, 19, 1], [19, 268, 0], [68, 51, 1], [264, 51, 1], [268, 97, 1], [386, 32, 1], [51, 332, 0], [97, 256, 0], [332, 32, 1], [256, 206, 1], [32, 206, 0]]}}
+2026-12-11 22:18:24 85848046025883 0 certified none {"spectral_witness": {"empty": 817, "steps": [[64, 817, 1], [128, 817, 1], [192, 817, 1]]}}
+2026-12-11 22:18:24 85848123221573 0 certified none {"spectral_witness": {"empty": 64, "steps": [[17, 256, 1], [128, 263, 1], [192, 263, 1], [256, 30, 0], [263, 64, 0], [30, 64, 1]]}}
+2026-12-11 22:18:24 85859679973919 0 certified none {"spectral_witness": {"empty": 512, "steps": [[32, 7, 1], [128, 7, 1], [264, 81, 0], [7, 512, 0], [81, 512, 1]]}}
+2026-12-11 22:18:25 85859680427946 0 certified none {"spectral_witness": {"empty": 51, "steps": [[16, 776, 1], [35, 776, 1], [64, 51, 1], [776, 51, 0]]}}
+2026-12-11 22:18:25 85859687088871 0 certified none {"spectral_witness": {"empty": 672, "steps": [[51, 832, 0], [210, 12, 1], [496, 6, 0], [832, 10, 1], [12, 672, 1], [6, 672, 1], [10, 672, 1]]}}
+2026-12-11 22:18:26 85859687597917 0 certified none {"spectral_witness": {"empty": 7, "steps": [[3, 196, 1], [196, 528, 0], [256, 47, 1], [512, 138, 1], [528, 138, 1], [531, 128, 1], [768, 47, 1], [47, 128, 1], [138, 544, 0], [128, 7, 0], [544, 7, 1]]}}
+2026-12-11 22:18:26 85859687600063 0 certified none {"spectral_witness": {"empty": 546, "steps": [[12, 19, 1], [19, 640, 1], [48, 68, 1], [257, 68, 1], [512, 40, 1], [640, 40, 1], [768, 68, 1], [68, 546, 0], [40, 128, 0], [128, 546, 0]]}}
+2026-12-11 22:18:26 85859704462665 0 certified none {"spectral_witness": {"empty": 128, "steps": [[512, 9, 1], [640, 9, 1], [817, 128, 1], [9, 128, 0]]}}
+2026-12-11 22:18:26 85859704506991 0 certified none {"spectral_witness": {"empty": 100, "steps": [[256, 100, 1], [512, 100, 1], [768, 100, 1]]}}
+2026-12-11 22:18:26 85859704976003 0 certified none {"spectral_witness": {"empty": 34, "steps": [[32, 267, 0], [267, 128, 1], [512, 34, 1], [640, 34, 1], [128, 34, 1]]}}
+2026-12-11 22:18:26 85859705002495 0 certified none {"spectral_witness": {"empty": 142, "steps": [[76, 512, 1], [194, 32, 1], [512, 142, 0], [32, 142, 0]]}}
+2026-12-11 22:18:26 85859705024658 0 certified none {"spectral_witness": {"empty": 290, "steps": [[68, 290, 1], [128, 290, 1], [196, 290, 1]]}}
+2026-12-11 22:18:26 85859705485123 0 certified none {"spectral_witness": {"empty": 4, "steps": []}}
+2026-12-11 22:18:27 85859706002050 0 certified none {"spectral_witness": {"empty": 816, "steps": [[48, 10, 1], [112, 512, 1], [512, 143, 1], [768, 143, 1], [10, 816, 0], [143, 816, 0]]}}
+2026-12-11 22:18:27 85859726910047 0 certified none {"spectral_witness": {"empty": 128, "steps": [[60, 258, 1], [128, 275, 1], [258, 200, 1], [275, 200, 1], [808, 64, 1], [200, 17, 0], [64, 571, 0], [17, 516, 0], [571, 128, 1], [516, 128, 0]]}}
+2026-12-11 22:18:27 85859748946396 0 certified none {"spectral_witness": {"empty": 32, "steps": [[143, 32, 1], [844, 32, 1], [963, 32, 1]]}}
+2026-12-11 22:18:28 85859757650054 0 certified none {"spectral_witness": {"empty": 165, "steps": [[32, 69, 0], [69, 512, 1], [160, 256, 1], [256, 165, 0], [512, 165, 0]]}}
+2026-12-11 22:18:28 85859760718834 0 certified none {"spectral_witness": {"empty": 61, "steps": [[3, 640, 1], [28, 640, 1], [67, 512, 1], [512, 61, 1], [528, 128, 1], [640, 61, 1], [128, 61, 1]]}}
+2026-12-11 22:18:28 85859761239387 0 certified none {"spectral_witness": {"empty": 577, "steps": [[82, 12, 1], [368, 12, 1], [512, 40, 1], [640, 40, 1], [12, 577, 0], [40, 577, 0]]}}
+2026-12-11 22:18:28 85859793446555 0 certified none {"spectral_witness": {"empty": 3, "steps": [[12, 114, 0], [16, 580, 1], [34, 580, 1], [114, 256, 1], [256, 108, 1], [512, 108, 1], [580, 3, 0], [108, 3, 0]]}}
+2026-12-11 22:18:28 85872481035044 0 certified none {"spectral_witness": {"empty": 5, "steps": [[65, 256, 1], [68, 256, 1], [256, 5, 0], [848, 5, 1]]}}
+2026-12-11 22:18:30 85921924177372 0 certified none {"spectral_witness": {"empty": 576, "steps": [[10, 576, 1], [269, 128, 1], [563, 128, 1], [576, 30, 0], [128, 289, 0], [30, 768, 1], [289, 68, 1], [768, 95, 0], [68, 33, 0], [95, 256, 1], [33, 904, 1], [256, 27, 0], [904, 17, 0], [27, 576, 1], [17, 576, 1]]}}
+2026-12-11 22:18:30 end stage 0 [('certified none', 1533), ('undecided', 46)]
+2026-12-11 22:18:32 38752202064997 1 certified none {"fixed": 348, "lattice": [93, 993, 2048]}
+2026-12-11 22:18:35 38804792266939 1 certified none {"fixed": 355, "lattice": [85, 978, 2048]}
+2026-12-11 22:18:36 38804865377833 1 certified none {"fixed": 348, "lattice": [65, 971, 2048]}
+2026-12-11 22:18:38 38804865397142 1 certified none {"fixed": 360, "lattice": [61, 974, 2048]}
+2026-12-11 22:18:41 81134483008122 1 undecided {"fixed": 54, "lattice": [54, 999, 2048]}
+2026-12-11 22:18:42 81134619976370 1 certified none {"reason": "root_sat"}
+2026-12-11 22:18:44 81134628149547 1 certified none {"fixed": 116, "lattice": [57, 995, 2048]}
+2026-12-11 22:18:47 81134628153095 1 certified none {"fixed": 250, "lattice": [77, 978, 2048]}
+2026-12-11 22:18:48 81134634817634 1 certified none {"reason": "root_sat"}
+2026-12-11 22:18:50 81134634834082 1 certified none {"fixed": 244, "lattice": [64, 975, 2048]}
+2026-12-11 22:18:50 81188289826187 1 certified none {"reason": "root_sat"}
+2026-12-11 22:18:52 81188290335267 1 certified none {"fixed": 336, "lattice": [49, 947, 2048]}
+2026-12-11 22:18:55 81188302094873 1 certified none {"fixed": 336, "lattice": [86, 977, 2048]}
+2026-12-11 22:19:06 81188302165663 1 certified none {"fixed": 175, "lattice": [106, 998, 2048]}
+2026-12-11 22:19:09 81188303121625 1 undecided {"fixed": 36, "lattice": [36, 998, 2048]}
+2026-12-11 22:19:10 81188303243162 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:10 81188303739372 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:13 81188303745092 1 certified none {"fixed": 246, "lattice": [77, 977, 2048]}
+2026-12-11 22:19:13 81188360968687 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:17 81188360987277 1 certified none {"fixed": 295, "lattice": [86, 978, 2048]}
+2026-12-11 22:19:22 81189031227575 1 undecided {"fixed": 54, "lattice": [54, 994, 2048]}
+2026-12-11 22:19:23 85848042902006 1 undecided {"fixed": 24, "lattice": [24, 958, 2048]}
+2026-12-11 22:19:26 85848045493920 1 certified none {"fixed": 340, "lattice": [99, 977, 2048]}
+2026-12-11 22:19:29 85848122702481 1 certified none {"fixed": 117, "lattice": [31, 990, 2048]}
+2026-12-11 22:19:30 85848123220143 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:30 85859687102454 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:33 85859687585771 1 certified none {"fixed": 366, "lattice": [81, 971, 2048]}
+2026-12-11 22:19:33 85859704983903 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:33 85859706042098 1 certified none {"reason": "root_sat"}
+2026-12-11 22:19:35 85859748944232 1 certified none {"fixed": 353, "lattice": [43, 948, 2048]}
+2026-12-11 22:19:39 85859752015891 1 certified none {"fixed": 288, "lattice": [79, 978, 2048]}
+2026-12-11 22:19:44 85859761207892 1 certified none {"fixed": 320, "lattice": [79, 970, 2048]}
+2026-12-11 22:19:46 85872532623697 1 certified none {"fixed": 308, "lattice": [77, 974, 2048]}
+2026-12-11 22:19:50 85872535706083 1 certified none {"fixed": 352, "lattice": [75, 975, 2048]}
+2026-12-11 22:19:52 85872535708917 1 certified none {"fixed": 153, "lattice": [50, 961, 2048]}
+2026-12-11 22:20:05 85872548008370 1 undecided {"fixed": 138, "lattice": [138, 1004, 2048]}
+2026-12-11 22:20:07 85872613446619 1 certified none {"fixed": 297, "lattice": [40, 978, 2048]}
+2026-12-11 22:20:09 85915311435471 1 certified none {"fixed": 328, "lattice": [90, 978, 2048]}
+2026-12-11 22:20:11 85915357971997 1 certified none {"fixed": 208, "lattice": [51, 977, 2048]}
+2026-12-11 22:20:11 85921921062111 1 certified none {"reason": "root_sat"}
+2026-12-11 22:20:14 85921921062114 1 certified none {"fixed": 340, "lattice": [65, 976, 2048]}
+2026-12-11 22:20:15 85921921062118 1 certified none {"reason": "root_sat"}
+2026-12-11 22:20:18 85921924125873 1 certified none {"fixed": 305, "lattice": [92, 977, 2048]}
+2026-12-11 22:20:18 85921934353961 1 certified none {"reason": "root_sat"}
+2026-12-11 22:20:20 85922324455106 1 certified none {"fixed": 297, "lattice": [25, 942, 2048]}
+2026-12-11 22:20:20 85922324455109 1 certified none {"reason": "root_sat"}
+2026-12-11 22:20:20 end stage 1 [('certified none', 1574), ('undecided', 5)]
+2026-12-11 22:20:42 81134483008122 2 certified none {"reason": "no_block_template", "cut": 77, "rounds": 1, "free": 28}
+2026-12-11 22:20:47 81188303121625 2 undecided {"reason": "undecided", "rounds": 1, "free": 28, "opts": {"9": 35}}
+2026-12-11 22:21:02 81189031227575 2 undecided {"reason": "undecided", "rounds": 2, "free": 27, "opts": {"6": 8, "7": 18, "9": 6, "5": 3}}
+2026-12-11 22:21:04 85848042902006 2 undecided {"reason": "undecided", "rounds": 1, "free": 68, "opts": {"9": 35}}
+2026-12-11 22:21:19 85872548008370 2 certified none {"reason": "no_block_template", "cut": 57, "rounds": 0, "free": 25}
+2026-12-11 22:21:19 end stage 2 [('certified none', 1576), ('undecided', 3)]
+2026-12-11 22:21:23 81188303121625 3 certified none {"blocks": 1, "free": 3, "parameters": 40, "forms": 177, "equations": 354, "distinct_blocks": 28, "branches": 0, "seed": 1}
+2026-12-11 22:21:28 81189031227575 3 certified none {"blocks": 1, "free": 8, "parameters": 38, "forms": 141, "equations": 282, "distinct_blocks": 28, "branches": 0, "seed": 1}
+2026-12-11 22:21:33 85848042902006 3 undecided {"blocks": 1, "free": 43, "parameters": 76, "forms": 720, "equations": 1440, "distinct_blocks": 35, "branches": 2, "seed": 1, "max_err": 1.0, "partial_feasible": true}
+2026-12-11 22:21:33 end stage 3 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:23:59 85848042902006 4 undecided {"blocks": 64, "free": 43, "parameters": 76, "forms": 27960, "equations": 55920, "distinct_blocks": 1856, "branches": 751, "seed": 2}
+2026-12-11 22:23:59 end stage 4 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:24:40 85848042902006 5 undecided {"blocks": 4, "free": 43, "parameters": 76, "forms": 2832, "equations": 5664, "distinct_blocks": 139, "branches": 384, "seed": 3}
+2026-12-11 22:24:40 end stage 5 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:28:56 85848042902006 6 undecided {"blocks": 64, "free": 43, "parameters": 76, "forms": 27960, "equations": 55920, "distinct_blocks": 1856, "branches": 1489, "seed": 4}
+2026-12-11 22:28:56 end stage 6 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:28:56 85848042902006 7 undecided {"spec": [1, 0, true, 8000], "sat": true, "vars": 7687, "clauses": 28656, "conflicts": 1004}
+2026-12-11 22:28:56 end stage 7 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:28:58 85848042902006 8 undecided {"spec": [4, 0, true, 12000], "sat": true, "vars": 32129, "clauses": 118349, "conflicts": 1040}
+2026-12-11 22:28:58 end stage 8 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:28:59 85848042902006 9 undecided {"spec": [1, 2, false, 10000], "sat": true, "vars": 27703, "clauses": 105984, "conflicts": 1118, "max_err": 1.2662999743346757}
+2026-12-11 22:28:59 end stage 9 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:29:24 85848042902006 10 undecided {"spec": [16, 0, true, 15000], "sat": null, "vars": 105303, "clauses": 424001, "conflicts": 15003}
+2026-12-11 22:29:24 end stage 10 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:29:41 85848042902006 11 undecided {"spec": [64, 0, true, 22000], "sat": true, "vars": 319873, "clauses": 1428417, "conflicts": 1373}
+2026-12-11 22:29:41 end stage 11 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:30:04 85848042902006 12 undecided {"spec": [4, 3, true, 10000], "sat": null, "vars": 234516, "clauses": 856689, "conflicts": 10001}
+2026-12-11 22:30:04 end stage 12 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:34:16 85848042902006 13 undecided {"spec": [64, 2, false, 30000], "sat": null, "vars": 1067617, "clauses": 4872465, "conflicts": 30000}
+2026-12-11 22:34:16 end stage 13 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:36:12 85848042902006 14 undecided {"spec": [16, 3, true, 20000], "sat": null, "vars": 777915, "clauses": 2980641, "conflicts": 20000}
+2026-12-11 22:36:12 end stage 14 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:42:57 85848042902006 15 undecided {"spec": [64, 3, true, 40000], "sat": null, "vars": 2223484, "clauses": 9018981, "conflicts": 40002}
+2026-12-11 22:42:57 end stage 15 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 22:52:24 85848042902006 16 undecided {"spec": [64, 3, false, 60000], "sat": null, "vars": 1872706, "clauses": 8199891, "conflicts": 60001}
+2026-12-11 22:52:24 end stage 16 [('certified none', 1578), ('undecided', 1)]
+2026-12-11 23:09:56 best 0.4848786671161706
+2026-12-12 00:17:26 best 0.4771342366652218

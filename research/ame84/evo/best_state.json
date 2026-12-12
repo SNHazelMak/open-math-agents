@@ -1,10 +1,10 @@
 {
- "max_err": 0.4893868541594765,
- "from": "teams/94ee27fe-eb79-4799-bfb6-d204e1856096/symmetry/verified_s1.npy",
- "cid": "team-symmetry (halted run 94ee27fe, LU-twisted H6 ansatz)",
- "sha256": "f6ab83b9ad28c70e77d09b2d5f012238fcd1c5f984b086093f5164257e0d2173",
+ "max_err": 0.4771342366652221,
+ "from": "teams/ca83a689-b37d-483d-9928-ee5b6cd96469/symmetry/verified_s2.npy",
+ "cid": "team-symmetry session 2 (team trial v2 ca83a689)",
+ "sha256": "944273697d3cab346dac3fd8a38e311ee5669ebe918cf922d0edca1bd74411d0",
  "previous": {
-  "max_err": 0.5059005532295359,
-  "file": "evo/best_state_prev_0.5059.npy"
+  "max_err": 0.4893868541594765,
+  "file": "evo/best_state_prev_0.4894.npy"
  }
 }

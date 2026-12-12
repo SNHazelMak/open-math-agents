@@ -1,0 +1,9 @@
+{"start_candidate": "best_state.npy", "max_err": 0.48938685415947736, "t": 0.7}
+{"start": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\teams\\ca83a689-b37d-483d-9928-ee5b6cd96469\\symmetry\\..\\..\\..\\evo\\best_state.npy", "max_err": 0.48938685415947736, "t": 0.7}
+{"space": "T2", "dim": 10928, "t": 1.1}
+{"trial": "T2", "eps": 0.03, "proj_weight": 1.0000000000000018, "t": 1.1}
+{"trial": "T2", "seed": "best", "eps": 0.03, "seed_err": 0.4911940606026939, "t": 1.5}
+{"tau": 0.003, "best": 0.4911940606026939, "t": 10.2}
+{"stage": "minimax", "it": 0, "max_err": 0.4895739981059792, "lam": 25.676492927002982, "t": 11.2}
+{"stage": "minimax", "it": 20, "max_err": 0.4893871223285029, "lam": 107695016.98970032, "t": 28.9}
+{"trial_done": "T2", "eps": 0.03, "best": 0.48938712232736614, "global": 0.48938685415947736, "nev": 102, "t": 48.7}

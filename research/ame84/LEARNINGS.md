@@ -417,3 +417,38 @@ only after the workflow's verification snapshot. Proof run `ad81df6b` (resumed, 
 drafter has spent 413.58 in 35 minutes with no file written yet (run total 608.12 including the halted
 attempt). It is within its 2,500 limit; watch it. Spend about 6,179 of 11,000; outstanding headroom on the
 two active runs about 3,532 (fits). No launch: both lanes are active.
+
+**2026-12-12 00:20 Pacific: proof-drafter comparison and two improving team rounds.**
+
+*Proof run `ad81df6b` (Gemini 4 Neon drafter, xhigh), total 2,253.19*: Neon 1,892.52 (including 198.74 in the
+halted attempt), Opus reviser 252.43, Sol referees 108.24. Both reviews returned **revise**. Survived review:
+**Theorem 1 proves (H_d3)** (no support words at distance 1 or 2) **under (S)+(P)**, independently of the board's
+Lean note; it remains conditional under (S) alone. Also exact local phase obstructions with minimal block
+counts (5 and 7), and a support-only twin-class filter that excludes the three printed patches.
+Corrections required: cut-marked versus distinct block counts; the exhaustive 70-word-star target needs the
+avoidance hypotheses; Corollary 1 needs the phase cascade. The full avoidance question remains open.
+
+**Drafter comparison (one data point each, not blind):** Astra 609 credits, verdict gap, no revision;
+Neon 2,253 credits, revise twice. **Astra is the default drafter**, and Neon is not used for drafts.
+
+*Team trial v2 `ca83a689`, sessions 1 and 2 (counted search rounds; approach = Quantum Agents-style teams).*
+Verified by the workflow, then re-scored by us with engine.core and independent code over all 70 cut orientations:
+
+| Session | Symmetry (Opus) | Floor (Sol) | Exact (Astra) | Round best | Global best after |
+|---|---:|---:|---:|---:|---:|
+| 1 | **0.484879** | 0.489385 | 0.489387 (copy of the incumbent) | 0.484879 | 0.484879 |
+| 2 | **0.477134** | 0.483441 | 0.484879 (copy of the shared best) | 0.477134 | **0.4771342366652221** |
+
+Both rounds improved the global best, so the streaks stay at **0 / 0**. The new incumbent `evo/best_state.npy` is
+`teams/ca83a689-…/symmetry/verified_s2.npy` (sha256 944273697d3c…); the previous state is in
+`evo/best_state_prev_0.4894.npy`. How it was reached: full-space polish, then small random kicks
+(eps 0.05–0.12) with re-descent. Kicks inside the twisted subspace (T1–T3) did worse than full-space kicks. The
+floor team independently found the same basin (about 0.4853) from the old incumbent; pinning A_3 = 0 did not help
+(0.5467). The exact team's job reports **all 1,579 index-4 additive classes (z = 0) "certified none"**. This is
+**unreviewed**: two certificate files are 30 bytes with empty theory cores. It is being audited by proof run
+`fde80ef3` (Astra drafter, limit 1,000). The moderator digests (`conference_s1.md`, `conference_s2.md`) were useful:
+they flagged the copied exact-team states and the empty certificates.
+
+Spend: pre-transfer 2,500 + workflow runs 6,180.54 (including team v2 so far, 1,215.64) = **about 8,681 of 11,000**.
+Outstanding headroom: team v2 at most 784 more, proof audit at most 1,000. After both, **at most about 1,335
+remain**, not enough for another full team trial at the current ceiling.

@@ -1,0 +1,1 @@
+{"script": "floor_s2.py", "args": ["--seconds", "210", "--shared-seconds", "380", "--fit-seconds", "65", "--tag", "session2"]}

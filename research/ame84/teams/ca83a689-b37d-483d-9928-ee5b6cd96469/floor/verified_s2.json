@@ -1,0 +1,11 @@
+{
+  "team": "floor",
+  "session": 2,
+  "incumbent": 0.4893868541594765,
+  "status": "scored",
+  "max_err": 0.4834409400840466,
+  "mean_err": 0.48338797957596275,
+  "sha256": "a2f7d3b4d870c918d94b6625f36c535fa73de53291035f4124b274d11fdb503a",
+  "beats_incumbent": true,
+  "hit": false
+}

@@ -1,0 +1,128 @@
+{"event": "best_seen", "cell": "setup", "elapsed": 0.734, "score": 0.4771342366652218, "source": "shared", "saved": true, "A3": null}
+{"event": "cell_best", "cell": "setup", "elapsed": 0.734, "score": 0.4771342366652218, "source": "shared", "A3": null}
+{"event": "seed", "cell": "setup", "elapsed": 0.734, "name": "shared", "score": 0.4771342366652218, "sha256": "944273697d3cab346dac3fd8a38e311ee5669ebe918cf922d0edca1bd74411d0", "A3": [0.22718183886994484, 0.22718183888368287]}
+{"event": "seed", "cell": "setup", "elapsed": 1.125, "name": "evo", "score": 0.48938685415947736, "sha256": "f6ab83b9ad28c70e77d09b2d5f012238fcd1c5f984b086093f5164257e0d2173", "A3": [0.20581868404624876, 0.20581868404624876]}
+{"event": "cell_best", "cell": "evo_witness", "elapsed": 2.125, "score": 0.48938674081649813, "source": "incumbent_witness", "A3": null}
+{"event": "incumbent_witness", "cell": "evo_witness", "elapsed": 2.125, "step": 0.0001, "score": 0.48938674081649813, "delta": -1.1334297922438452e-07, "active": 29, "grad_norm": 0.0013839796830039908, "qp_ok": true}
+{"event": "symmetry_fit_miss", "cell": "evo_witness", "elapsed": 2.234, "attempt": 0, "permutation_order": 6, "als_overlap": 0.04575258362355762}
+{"event": "symmetry_fit", "cell": "evo_witness", "elapsed": 2.328, "attempt": 1, "permutation_order": 2, "order": 4, "sweeps": 2, "als_overlap": 0.9999999999999323, "projection_distance": 1.8715219711357873e-07, "residual": 1.2564382676736102e-16, "cut_orbits": 23}
+{"event": "symmetry_fit", "cell": "evo_witness", "elapsed": 2.609, "attempt": 2, "permutation_order": 6, "order": 12, "sweeps": 4, "als_overlap": 1.0000000000000022, "projection_distance": 1.2508941562395625e-10, "residual": 2.3730242371546543e-16, "cut_orbits": 9}
+{"event": "symmetry_start", "cell": "evo_witness", "elapsed": 2.937, "score": 0.489386854159478, "order": 12, "residual": 2.3730242371546543e-16, "gauge": "local-unitary"}
+{"event": "cell_best", "cell": "evo_full_escape", "elapsed": 3.109, "score": 0.48938685415947736, "source": "cell_start", "A3": null}
+{"event": "cell_start", "cell": "evo_full_escape", "elapsed": 3.109, "score": 0.48938685415947736, "A3": [0.20581868404624876, 0.20581868404624876], "budget": 4, "order": 1}
+{"event": "kick", "cell": "evo_full_escape", "elapsed": 3.328, "trial": 0, "method": "noise", "radius": 0.08, "pairs": [], "overlap_sq": 0.9936000000000018, "score": 0.49959761490183124}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 3.953, "stage": "escape_0_0", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.03, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 4.812, "stage": "escape_0_1", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 4.828, "stage": "escape_0_2", "evaluations": 0, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 5.359, "stage": "escape_0_3", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "evo_full_escape", "elapsed": 5.687, "steps": 0, "rejected": 0, "score": 0.49959761490183124}
+{"event": "kick_end", "cell": "evo_full_escape", "elapsed": 6.109, "trial": 0, "score": 0.49959761490183124, "overlap_sq": 0.9936000000000018, "A3": [0.20379398341676672, 0.2037859371162145]}
+{"event": "kick", "cell": "evo_full_escape", "elapsed": 6.546, "trial": 1, "method": "pair", "radius": 0.18, "pairs": [[0, 5], [3, 5], [2, 3]], "overlap_sq": 0.9676000000000016, "score": 0.535036127566076}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 6.562, "stage": "escape_1_0", "evaluations": 0, "steps": 0, "status": "budget", "tau": 0.03, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 6.625, "stage": "escape_1_1", "evaluations": 0, "steps": 0, "status": "budget", "tau": 0.003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 6.671, "stage": "escape_1_2", "evaluations": 0, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_escape", "elapsed": 7.984, "stage": "escape_1_3", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "evo_full_escape", "elapsed": 8.39, "steps": 0, "rejected": 0, "score": 0.535036127566076}
+{"event": "kick_end", "cell": "evo_full_escape", "elapsed": 8.812, "trial": 1, "score": 0.535036127566076, "overlap_sq": 0.9676000000000016, "A3": [0.2002941152565076, 0.20041342907659582]}
+{"event": "cell_end", "cell": "evo_full_escape", "elapsed": 9.015, "score": 0.48938685415947736, "best": 0.48938685415947736, "delta": 0.0, "optimizer_seconds": 5.703, "overlap_sq": 1.000000000000004, "A3": [0.20581868404624884, 0.2058186840462489], "residual": 0.0, "pin_feasible": null}
+{"event": "cell_best", "cell": "evo_twisted_escape", "elapsed": 9.328, "score": 0.489386854159478, "source": "cell_start", "A3": null}
+{"event": "cell_start", "cell": "evo_twisted_escape", "elapsed": 9.328, "score": 0.489386854159478, "A3": [0.20581868404624945, 0.20581868404624945], "budget": 4, "order": 12}
+{"event": "kick", "cell": "evo_twisted_escape", "elapsed": 9.625, "trial": 0, "method": "noise", "radius": 0.08, "pairs": [], "overlap_sq": 0.9936000000000031, "score": 0.5007809539701453}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 10.281, "stage": "escape_0_0", "evaluations": 3, "steps": 0, "status": "budget", "tau": 0.03, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 10.468, "stage": "escape_0_1", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 11.0, "stage": "escape_0_2", "evaluations": 2, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 11.187, "stage": "escape_0_3", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "evo_twisted_escape", "elapsed": 11.468, "steps": 0, "rejected": 0, "score": 0.5007809539701453}
+{"event": "kick_end", "cell": "evo_twisted_escape", "elapsed": 11.671, "trial": 0, "score": 0.5007809539701453, "overlap_sq": 0.9936000000000031, "A3": [0.20549767610976946, 0.20549767610976952]}
+{"event": "kick", "cell": "evo_twisted_escape", "elapsed": 12.14, "trial": 1, "method": "pair", "radius": 0.18, "pairs": [[0, 5], [3, 5], [2, 3]], "overlap_sq": 0.9676000000000028, "score": 0.5235914550182464}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 12.156, "stage": "escape_1_0", "evaluations": 0, "steps": 0, "status": "budget", "tau": 0.03, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 12.593, "stage": "escape_1_1", "evaluations": 2, "steps": 0, "status": "budget", "tau": 0.003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 13.046, "stage": "escape_1_2", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_escape", "elapsed": 13.187, "stage": "escape_1_3", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "evo_twisted_escape", "elapsed": 13.671, "steps": 0, "rejected": 0, "score": 0.5235914550182464}
+{"event": "kick_end", "cell": "evo_twisted_escape", "elapsed": 13.843, "trial": 1, "score": 0.5235914550182464, "overlap_sq": 0.9676000000000028, "A3": [0.2002480545730336, 0.2002480545730336]}
+{"event": "cell_end", "cell": "evo_twisted_escape", "elapsed": 14.109, "score": 0.489386854159478, "best": 0.489386854159478, "delta": 0.0, "optimizer_seconds": 4.515, "overlap_sq": 1.0000000000000062, "A3": [0.20581868404624945, 0.20581868404624945], "residual": 2.3730242371546543e-16, "pin_feasible": null}
+{"event": "cell_best", "cell": "evo_full_plain", "elapsed": 14.484, "score": 0.48938685415947736, "source": "cell_start", "A3": null}
+{"event": "cell_start", "cell": "evo_full_plain", "elapsed": 14.484, "score": 0.48938685415947736, "A3": [0.20581868404624876, 0.20581868404624876], "budget": 4, "order": 1}
+{"event": "stage_end", "cell": "evo_full_plain", "elapsed": 15.296, "stage": 0, "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_plain", "elapsed": 16.171, "stage": 1, "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0.0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_plain", "elapsed": 17.296, "stage": 2, "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0.0, "rho": null}
+{"event": "stage_end", "cell": "evo_full_plain", "elapsed": 17.296, "stage": 3, "evaluations": 0, "steps": 0, "status": "budget", "tau": 3e-07, "mu": 0, "rho": null}
+{"event": "cell_best", "cell": "evo_full_plain", "elapsed": 18.781, "score": 0.48938668227833665, "source": "bundle_trial", "A3": null}
+{"event": "bundle_step", "cell": "evo_full_plain", "elapsed": 18.781, "iteration": 1, "score": 0.48938668227833665, "actual": 1.682327119278959e-07, "model": 3.7613160528207623e-07, "qp_ok": true}
+{"event": "bundle_end", "cell": "evo_full_plain", "elapsed": 18.781, "steps": 1, "rejected": 0, "score": 0.48938668227833665}
+{"event": "cell_end", "cell": "evo_full_plain", "elapsed": 19.078, "score": 0.48938668227833665, "best": 0.48938668227833665, "delta": -1.718811407092069e-07, "optimizer_seconds": 4.312, "overlap_sq": 0.9999999233840172, "A3": [0.20577648079135225, 0.20577648079135227], "residual": 0.0, "pin_feasible": null}
+{"event": "cell_best", "cell": "evo_twisted_plain", "elapsed": 19.39, "score": 0.489386854159478, "source": "cell_start", "A3": null}
+{"event": "cell_start", "cell": "evo_twisted_plain", "elapsed": 19.39, "score": 0.489386854159478, "A3": [0.20581868404624945, 0.20581868404624945], "budget": 4, "order": 12}
+{"event": "stage_end", "cell": "evo_twisted_plain", "elapsed": 20.203, "stage": 0, "evaluations": 4, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_plain", "elapsed": 20.765, "stage": 1, "evaluations": 3, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0.0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_plain", "elapsed": 21.812, "stage": 2, "evaluations": 4, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0.0, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_plain", "elapsed": 22.156, "stage": 3, "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-07, "mu": 0, "rho": null}
+{"event": "cell_best", "cell": "evo_twisted_plain", "elapsed": 23.718, "score": 0.4893866786418036, "source": "bundle_trial", "A3": null}
+{"event": "bundle_step", "cell": "evo_twisted_plain", "elapsed": 23.718, "iteration": 1, "score": 0.4893866786418036, "actual": 1.7179205430428723e-07, "model": 3.7299376791603597e-07, "qp_ok": true}
+{"event": "bundle_end", "cell": "evo_twisted_plain", "elapsed": 23.718, "steps": 1, "rejected": 0, "score": 0.4893866786418036}
+{"event": "cell_end", "cell": "evo_twisted_plain", "elapsed": 23.937, "score": 0.4893866786418036, "best": 0.4893866786418036, "delta": -1.7551767445000976e-07, "optimizer_seconds": 4.344, "overlap_sq": 0.9999999233840225, "A3": [0.20577647106839725, 0.2057764710683973], "residual": 2.5379012194948233e-16, "pin_feasible": null}
+{"event": "cell_best", "cell": "evo_full_barrier", "elapsed": 24.625, "score": 0.48938685415947736, "source": "cell_start", "A3": null}
+{"event": "cell_start", "cell": "evo_full_barrier", "elapsed": 24.625, "score": 0.48938685415947736, "A3": [0.20581868404624876, 0.20581868404624876], "budget": 4, "order": 1}
+{"event": "stage_end", "cell": "evo_full_barrier", "elapsed": 26.515, "stage": 0, "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0.02625, "rho": null}
+{"event": "stage_end", "cell": "evo_full_barrier", "elapsed": 26.531, "stage": 1, "evaluations": 0, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0.013125, "rho": null}
+{"event": "stage_end", "cell": "evo_full_barrier", "elapsed": 28.14, "stage": 2, "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0.00328125, "rho": null}
+{"event": "stage_end", "cell": "evo_full_barrier", "elapsed": 28.14, "stage": 3, "evaluations": 0, "steps": 0, "status": "budget", "tau": 3e-07, "mu": 0.0, "rho": null}
+{"event": "bundle_end", "cell": "evo_full_barrier", "elapsed": 28.89, "steps": 0, "rejected": 0, "score": 0.48938685415947736}
+{"event": "cell_end", "cell": "evo_full_barrier", "elapsed": 29.078, "score": 0.48938685415947736, "best": 0.48938685415947736, "delta": 0.0, "optimizer_seconds": 4.265, "overlap_sq": 1.0000000000000036, "A3": [0.20581868404624876, 0.20581868404624876], "residual": 0.0, "pin_feasible": null}
+{"event": "cell_best", "cell": "evo_twisted_barrier", "elapsed": 29.593, "score": 0.489386854159478, "source": "cell_start", "A3": null}
+{"event": "cell_start", "cell": "evo_twisted_barrier", "elapsed": 29.593, "score": 0.489386854159478, "A3": [0.20581868404624945, 0.20581868404624945], "budget": 4, "order": 12}
+{"event": "stage_end", "cell": "evo_twisted_barrier", "elapsed": 30.75, "stage": 0, "evaluations": 2, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0.02625, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_barrier", "elapsed": 31.078, "stage": 1, "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0.013125, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_barrier", "elapsed": 32.0, "stage": 2, "evaluations": 2, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0.00328125, "rho": null}
+{"event": "stage_end", "cell": "evo_twisted_barrier", "elapsed": 32.375, "stage": 3, "evaluations": 3, "steps": 0, "status": "budget", "tau": 3e-07, "mu": 0.0, "rho": null}
+{"event": "cell_best", "cell": "evo_twisted_barrier", "elapsed": 33.765, "score": 0.4893866786418036, "source": "bundle_trial", "A3": null}
+{"event": "bundle_step", "cell": "evo_twisted_barrier", "elapsed": 33.765, "iteration": 1, "score": 0.4893866786418036, "actual": 1.7179205430428723e-07, "model": 3.7299376791603597e-07, "qp_ok": true}
+{"event": "bundle_end", "cell": "evo_twisted_barrier", "elapsed": 33.765, "steps": 1, "rejected": 0, "score": 0.4893866786418036}
+{"event": "cell_end", "cell": "evo_twisted_barrier", "elapsed": 34.25, "score": 0.4893866786418036, "best": 0.4893866786418036, "delta": -1.7551767445000976e-07, "optimizer_seconds": 4.172, "overlap_sq": 0.9999999233840225, "A3": [0.20577647106839725, 0.2057764710683973], "residual": 2.5379012194948233e-16, "pin_feasible": null}
+{"event": "cell_start", "cell": "evo_full_pin", "elapsed": 34.796, "score": 0.48938685415947736, "A3": [0.20581868404624876, 0.20581868404624876], "budget": 4, "order": 1}
+{"event": "stage_end", "cell": "evo_full_pin", "elapsed": 35.531, "stage": "pin_0_0", "evaluations": 2, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": 2.0}
+{"event": "stage_end", "cell": "evo_full_pin", "elapsed": 36.093, "stage": "pin_0_1", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": 8.0}
+{"event": "stage_end", "cell": "evo_full_pin", "elapsed": 36.5, "stage": "pin_0_2", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": 32.0}
+{"event": "stage_end", "cell": "evo_full_pin", "elapsed": 37.453, "stage": "pin_0_3", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-07, "mu": 0, "rho": 128.0}
+{"event": "pin_pass_end", "cell": "evo_full_pin", "elapsed": 38.14, "pass_index": 0, "score": 0.48938685415947736, "A3": [0.20581868404624876, 0.20581868404624876], "feasible": false}
+{"event": "stage_end", "cell": "evo_full_pin", "elapsed": 38.156, "stage": "pin_1_0", "evaluations": 0, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": 32.0}
+{"event": "stage_end", "cell": "evo_full_pin", "elapsed": 39.031, "stage": "pin_1_1", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": 128.0}
+{"event": "pin_pass_end", "cell": "evo_full_pin", "elapsed": 39.265, "pass_index": 1, "score": 0.48938685415947736, "A3": [0.20581868404624876, 0.20581868404624876], "feasible": false}
+{"event": "cell_end", "cell": "evo_full_pin", "elapsed": 39.421, "score": 0.48938685415947736, "best": null, "delta": null, "optimizer_seconds": 4.469, "overlap_sq": 1.0000000000000036, "A3": [0.20581868404624876, 0.20581868404624876], "residual": 0.0, "pin_feasible": false}
+{"event": "cell_start", "cell": "evo_twisted_pin", "elapsed": 39.781, "score": 0.489386854159478, "A3": [0.20581868404624945, 0.20581868404624945], "budget": 4, "order": 12}
+{"event": "stage_end", "cell": "evo_twisted_pin", "elapsed": 40.296, "stage": "pin_0_0", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": 2.0}
+{"event": "stage_end", "cell": "evo_twisted_pin", "elapsed": 41.062, "stage": "pin_0_1", "evaluations": 2, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": 8.0}
+{"event": "stage_end", "cell": "evo_twisted_pin", "elapsed": 41.515, "stage": "pin_0_2", "evaluations": 2, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": 32.0}
+{"event": "stage_end", "cell": "evo_twisted_pin", "elapsed": 42.328, "stage": "pin_0_3", "evaluations": 2, "steps": 0, "status": "budget", "tau": 3e-07, "mu": 0, "rho": 128.0}
+{"event": "pin_restore", "cell": "evo_twisted_pin", "elapsed": 43.125, "step": 1, "iteration": 0, "cg_info": 0, "A3": [0.004426362658909194, 0.004426362658909196], "score": 0.7160535961049865}
+{"event": "pin_pass_end", "cell": "evo_twisted_pin", "elapsed": 43.296, "pass_index": 0, "score": 0.7160535961049865, "A3": [0.004426362658909194, 0.004426362658909196], "feasible": false}
+{"event": "stage_end", "cell": "evo_twisted_pin", "elapsed": 43.296, "stage": "pin_1_0", "evaluations": 0, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": 32.0}
+{"event": "stage_end", "cell": "evo_twisted_pin", "elapsed": 43.312, "stage": "pin_1_1", "evaluations": 0, "steps": 0, "status": "budget", "tau": 3e-06, "mu": 0, "rho": 128.0}
+{"event": "pin_restore", "cell": "evo_twisted_pin", "elapsed": 44.062, "step": 1, "iteration": 0, "cg_info": 0, "A3": [2.9534795355687455e-07, 2.9534795355688916e-07], "score": 0.6926836230808378}
+{"event": "pin_pass_end", "cell": "evo_twisted_pin", "elapsed": 44.328, "pass_index": 1, "score": 0.6926836230808378, "A3": [2.9534795355687455e-07, 2.9534795355688916e-07], "feasible": false}
+{"event": "cell_end", "cell": "evo_twisted_pin", "elapsed": 44.859, "score": 0.6926836230808378, "best": null, "delta": null, "optimizer_seconds": 4.562, "overlap_sq": 0.9410205841170577, "A3": [2.9534795355687455e-07, 2.9534795355688916e-07], "residual": 2.5954218197378513e-16, "pin_feasible": false}
+{"event": "primary_end", "cell": "evo_summary", "elapsed": 44.859, "baseline": 0.48938685415947736, "best": 0.4893866786418036, "delta": -1.7551767378387595e-07, "material_drop": false, "all_cells": true, "cells": {"full_escape": 0.48938685415947736, "twisted_escape": 0.489386854159478, "full_plain": 0.48938668227833665, "twisted_plain": 0.4893866786418036, "full_barrier": 0.48938685415947736, "twisted_barrier": 0.4893866786418036, "full_pin": null, "twisted_pin": null}}
+{"event": "cell_best", "cell": "chain_polish", "elapsed": 45.125, "score": 0.4771342366652218, "source": "chain_start", "A3": null}
+{"event": "chain_start", "cell": "chain_polish", "elapsed": 45.125, "score": 0.4771342366652218, "source": "shared", "A3": [0.22718183886994484, 0.22718183888368287]}
+{"event": "stage_end", "cell": "chain_polish", "elapsed": 48.109, "stage": "polish_0", "evaluations": 3, "steps": 0, "status": "budget", "tau": 0.0001, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "chain_polish", "elapsed": 49.859, "stage": "polish_1", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "chain_polish", "elapsed": 50.906, "steps": 0, "rejected": 0, "score": 0.4771342366652218}
+{"event": "polish_end", "cell": "chain_polish", "elapsed": 51.312, "score": 0.4771342366652218, "A3": [0.22718183886994484, 0.22718183888368287]}
+{"event": "cell_best", "cell": "chain_hop_0", "elapsed": 51.937, "score": 0.4771342366652218, "source": "hop_anchor", "A3": null}
+{"event": "hop", "cell": "chain_hop_0", "elapsed": 52.171, "method": "noise", "radius": 0.05, "pairs": [], "budget": 5, "anchor_score": 0.4771342366652218, "score": 0.48166966213186413, "overlap_sq": 0.9974999999999994}
+{"event": "stage_end", "cell": "chain_hop_0", "elapsed": 53.218, "stage": "hop_0", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "chain_hop_0", "elapsed": 54.531, "stage": "hop_1", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "chain_hop_0", "elapsed": 56.046, "stage": "hop_2", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "chain_hop_0", "elapsed": 57.406, "steps": 0, "rejected": 0, "score": 0.48166966213186413}
+{"event": "hop_end", "cell": "chain_hop_0", "elapsed": 58.109, "endpoint": 0.48166966213186413, "best": 0.4771342366652218, "delta": 0.0, "overlap_sq": 0.9999999999999996}
+{"event": "cell_best", "cell": "chain_hop_1", "elapsed": 58.328, "score": 0.4771342366652218, "source": "hop_anchor", "A3": null}
+{"event": "hop", "cell": "chain_hop_1", "elapsed": 58.921, "method": "pair", "radius": 0.08, "pairs": [[2, 7], [5, 7], [2, 4]], "budget": 5, "anchor_score": 0.4771342366652218, "score": 0.48928813521402836, "overlap_sq": 0.9936000000000011}
+{"event": "stage_end", "cell": "chain_hop_1", "elapsed": 60.031, "stage": "hop_0", "evaluations": 1, "steps": 0, "status": "budget", "tau": 0.003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "chain_hop_1", "elapsed": 62.203, "stage": "hop_1", "evaluations": 2, "steps": 0, "status": "budget", "tau": 0.0003, "mu": 0, "rho": null}
+{"event": "stage_end", "cell": "chain_hop_1", "elapsed": 63.406, "stage": "hop_2", "evaluations": 1, "steps": 0, "status": "budget", "tau": 3e-05, "mu": 0, "rho": null}
+{"event": "bundle_end", "cell": "chain_hop_1", "elapsed": 63.656, "steps": 0, "rejected": 0, "score": 0.48928813521402836}
+{"event": "hop_end", "cell": "chain_hop_1", "elapsed": 64.062, "endpoint": 0.48928813521402836, "best": 0.4771342366652218, "delta": 0.0, "overlap_sq": 0.9999999999999996}
+{"event": "cell_best", "cell": "chain_summary", "elapsed": 64.234, "score": 0.4771342366652218, "source": "chain_endpoint", "A3": null}
+{"event": "chain_end", "cell": "chain_summary", "elapsed": 64.25, "source": "shared", "baseline": 0.4771342366652218, "best": 0.4771342366652218, "delta": 0.0, "hops": 2, "A3": [0.22718183886994484, 0.22718183888368287]}
+{"event": "job_end", "cell": "job_summary", "elapsed": 64.25, "best": 0.4771342366652218}

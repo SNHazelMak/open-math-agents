@@ -1,0 +1,99 @@
+=== check_distance_and_minblocks.py ===
+Theorem 1 verified: a1=0 (85 > 64), a2=0 (10 > 9; m=10 gives 156 > 150).
+Calibration on reviewed (6,4) witness: single bipartite C_ab component with (|X|, |Y|) = (16, 16).
+Proposition 1 (a2=1): all 271 local packings verified (a3 <= 4, B_x = 15+5a3, T_x = 3a3+2q).
+  distribution (a3, q, T_x): {(0, 0, 0): 1, (1, 0, 3): 20, (2, 0, 6): 90, (2, 1, 8): 10, (3, 0, 9): 120, (4, 0, 12): 30}
+Theorem 2 (B=4 lower bound): tested 432 Lemma-2-valid 4-block systems; infeasible=96 (all contain a 3-block sub-obstruction), minimal-4-block=0.
+Theorem 3 (twin-free B=5,6 lower bound): all 4^10 T_5 columns checked -> 132 valid, all switch sums in {0,3} (20 != 0 mod 3).
+  All 21 K_5 cycle decompositions (6 of 5+5, 15 of 4+3+3) and all 243 diagonal pairings checked: 15 balanced length-8 realizable, 0 phase-infeasible.
+ALL CHECKS PASSED
+=== check_obstructions.py ===
+=== kappa_10 (K5-tournament, d_min=3) ===
+  words=10, min_d=3, dists={3: 8, 4: 15, 5: 4, 6: 8, 7: 6, 8: 4}
+  4-fibre cap<=2, 0 open rects, 5 distinct blocks (6 cut-realizations)
+  D: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 5})
+  Lambda: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 20})
+  F2_rank=4, min_seed=6 (125 valid seeds, 0 of size 5)
+  canonical seed (0-based): (0, 1, 2, 3, 4, 5) -> forcing chain (block_1based, word): [(1, 8), (2, 7), (3, 6), (4, 9)]
+  row 1: cuts [1234] | +(4,8) -(0,5)
+  row 2: cuts [1236] | +(1,5) -(7,2)
+  row 3: cuts [1237] | +(2,6) -(8,3)
+  row 4: cuts [1247] | +(0,9) -(1,6)
+  row 5: cuts [1257,1258] | +(3,7) -(9,4)
+=== sigma_10 (twin-transport commutator, d_min=3) ===
+  words=10, min_d=3, dists={3: 12, 4: 10, 5: 10, 6: 8, 7: 2, 8: 3}
+  4-fibre cap<=2, 0 open rects, 5 distinct blocks (8 cut-realizations)
+  D: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 5})
+  Lambda: acyclic bipartite, max_deg=2, comps=Counter({(2, 1): 12, (3, 2): 4})
+  F2_rank=4, min_seed=6 (105 valid seeds, 0 of size 5)
+  canonical seed (0-based): (0, 1, 2, 3, 5, 6) -> forcing chain (block_1based, word): [(1, 4), (4, 9), (3, 8), (2, 7)]
+  row 1: cuts [1235,1237] | +(0,4) -(1,3)
+  row 2: cuts [1257,1357] | +(3,8) -(4,7)
+  row 3: cuts [1278,1345] | +(5,9) -(6,8)
+  row 4: cuts [1346] | +(2,6) -(0,9)
+  row 5: cuts [1358] | +(1,7) -(2,5)
+=== tau_tf_14_1 (twin-free K7\C7, d_min=4) ===
+  words=14, min_d=4, dists={4: 29, 5: 6, 6: 13, 7: 24, 8: 19}
+  4-fibre cap<=2, 0 open rects, 7 distinct blocks (7 cut-realizations)
+  D: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 7})
+  Lambda: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 28})
+  F2_rank=6, min_seed=8 (1183 valid seeds, 0 of size 7)
+  canonical seed (0-based): (0, 1, 2, 3, 4, 5, 6, 7) -> forcing chain (block_1based, word): [(1, 11), (2, 10), (3, 13), (4, 8), (5, 12), (6, 9)]
+  row 1: cuts [1234] | +(5,11) -(0,7)
+  row 2: cuts [1247] | +(1,7) -(3,10)
+  row 3: cuts [1267] | +(4,10) -(6,13)
+  row 4: cuts [1348] | +(2,8) -(4,11)
+  row 5: cuts [1358] | +(6,12) -(1,8)
+  row 6: cuts [1567] | +(0,13) -(2,9)
+  row 7: cuts [1568] | +(3,9) -(5,12)
+=== tau_tf_14_2 (twin-free K7\(C3+C4), d_min=4) ===
+  words=14, min_d=4, dists={4: 30, 5: 6, 6: 20, 7: 15, 8: 20}
+  4-fibre cap<=2, 0 open rects, 7 distinct blocks (7 cut-realizations)
+  D: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 7})
+  Lambda: acyclic bipartite, max_deg=1, comps=Counter({(2, 1): 28})
+  F2_rank=6, min_seed=8 (1200 valid seeds, 0 of size 7)
+  canonical seed (0-based): (0, 1, 2, 4, 5, 6, 8, 9) -> forcing chain (block_1based, word): [(1, 3), (2, 12), (5, 10), (6, 7), (4, 13), (3, 11)]
+  row 1: cuts [1234] | +(0,1) -(2,3)
+  row 2: cuts [1256] | +(2,12) -(5,8)
+  row 3: cuts [1345] | +(13,11) -(1,4)
+  row 4: cuts [1346] | +(3,7) -(13,9)
+  row 5: cuts [1378] | +(10,6) -(0,12)
+  row 6: cuts [1456] | +(4,5) -(6,7)
+  row 7: cuts [1478] | +(8,9) -(11,10)
+ALL FOUR OBSTRUCTIONS VERIFIED
+=== check_extensions.py ===
+=== SAT Size Measurements (measured before any solving) ===
+  (0,0) untwinned 106w star (H_d3, eager w4-rect, no 3-way w_S cap): 5600 vars, 242760 clauses (not solved)
+  (0,0) twin-free 106w star (d>=4, Theorem 4 binary norect=1260, no 3-way w_S cap): 6860 vars, 89740 clauses (not solved)
+  Theorem 4 K_6 bound: 28 two-sets x >=6 disjoint matching pairs = >=168 active pairs across 315 four-pair cuts.
+  Local 35-cut star word counts (1 + r + a4 + d6 + d7 + d8 = 106 - 4r - q):
+    (r,q)=(0,0): star=106w (1+0t+70w4+0d6+0d7+35d8), unused_d8= 6
+    (r,q)=(2,1): star= 97w (1+2t+60w4+1d6+6d7+27d8), unused_d8=12
+    (r,q)=(3,2): star= 92w (1+3t+55w4+2d6+7d7+24d8), unused_d8=14
+    (r,q)=(4,2): star= 88w (1+4t+50w4+2d6+12d7+19d8), unused_d8=18
+    (r,q)=(5,3): star= 83w (1+5t+45w4+3d6+13d7+16d8), unused_d8=20
+    (r,q)=(6,3): star= 79w (1+6t+40w4+3d6+18d7+11d8), unused_d8=24
+    (r,q)=(8,4): star= 70w (1+8t+30w4+4d6+24d7+3d8), unused_d8=30
+
+=== Deterministic Construction & Independent Verification of Partial Extensions ===
+  [E1] K=0 (70w) base SAT: 1656 vars, 62056 clauses
+  [E1] Constructed self-closed 70w star at round 162 in 6.27s
+  [E2] K=4 (94w) SAT: 3210 vars, 445426 clauses (eager_all_wt4=True)
+  [E2] Constructed 94w phase-solvable extension at round 1 in 2.48s
+  [E3] K=6 (106w) SAT: 4203 vars, 552647 clauses (eager_all_wt4=False)
+  [E3] Constructed 106w phase-solvable extension at round 1 in 8.26s
+  Saved literal partial witnesses to witnesses_partial.json
+  [AUDIT E1 (70w self-closed)] PASS: 70 words, min_d=3, cap<=2, blocks=35 (EXACT RATIONAL PHASE SOLUTION), open_r=0 (le4=0), complete_twin_classes=0/8, unused_d8=0/30, all 24 symbol bounds OK.
+  [AUDIT E2 (94w K=4)] PASS: 94 words, min_d=3, cap<=2, blocks=95 (EXACT RATIONAL PHASE SOLUTION), open_r=55 (le4=0), complete_twin_classes=4/8, unused_d8=12/30, all 24 symbol bounds OK.
+  [AUDIT E3 (106w K=6)] PASS: 106 words, min_d=3, cap<=2, blocks=125 (EXACT RATIONAL PHASE SOLUTION), open_r=99 (le4=12), complete_twin_classes=6/8, unused_d8=18/30, all 24 symbol bounds OK.
+=== Exhaustive Twin-Class Extension Test on E1 (70w self-closed) ===
+  D_0=(0, 1, 2): 51 valid single contexts -> 16 valid connected Latin A_k triples
+  D_1=(3, 5, 7): 50 valid single contexts -> 14 valid connected Latin A_k triples
+  D_2=(0, 3, 4): 64 valid single contexts -> 29 valid connected Latin A_k triples
+  D_3=(1, 6, 7): 48 valid single contexts -> 10 valid connected Latin A_k triples
+  D_4=(0, 5, 6): 48 valid single contexts -> 16 valid connected Latin A_k triples
+  D_5=(2, 4, 7): 28 valid single contexts -> 0 valid connected Latin A_k triples
+  D_6=(1, 4, 5): 23 valid single contexts -> 2 valid connected Latin A_k triples
+  D_7=(2, 3, 6): 36 valid single contexts -> 3 valid connected Latin A_k triples
+  => E1 has 0 compatible connected Latin halves A_k for twin classes [5]: provably non-extendable to (S)+(P)!
+ALL EXTENSION CHECKS PASSED

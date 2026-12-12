@@ -1,0 +1,89 @@
+2026-12-12 00:15:54 smoke 38752192316687 certified none None
+2026-12-12 00:16:03 smoke 81188303121625 certified none [0, 16, 19, 21, 22, 23, 24, 27]
+2026-12-12 00:16:11 smoke 81189031227575 certified none [4, 17, 21, 26, 27]
+2026-12-12 00:17:25 warm transfer only C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\evo\best_state.npy 0.48938685415947714
+2026-12-12 00:17:26 warm transfer only C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\ca83a689-b37d-483d-9928-ee5b6cd96469\shared_best.npy 0.4771342366652218
+2026-12-12 00:17:30 38752202064997 certified none signed lattice
+2026-12-12 00:17:33 38804792266939 certified none signed lattice
+2026-12-12 00:17:37 38804865377833 certified none signed lattice
+2026-12-12 00:17:38 38804865397142 certified none signed lattice
+2026-12-12 00:17:41 38804883781927 certified none Fourier
+2026-12-12 00:17:42 38816493591576 certified none Fourier
+2026-12-12 00:17:45 38816505961071 certified none Fourier
+2026-12-12 00:17:45 38816506447987 certified none Fourier
+2026-12-12 00:17:46 38816506500180 certified none Fourier
+2026-12-12 00:17:47 38816512126528 certified none Fourier
+2026-12-12 00:17:47 38816512637757 certified none Fourier
+2026-12-12 00:17:48 38824622120499 certified none Fourier
+2026-12-12 00:17:48 38829355596411 certified none Fourier
+2026-12-12 00:18:04 81134483008122 certified none no_block_template
+2026-12-12 00:18:13 81134483020293 certified none [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+2026-12-12 00:18:13 81134617917909 certified none Fourier
+2026-12-12 00:18:14 81134619976370 certified none root_sat
+2026-12-12 00:18:16 81134628149547 certified none signed lattice
+2026-12-12 00:18:16 81134628151714 certified none Fourier
+2026-12-12 00:18:20 81134628153095 certified none signed lattice
+2026-12-12 00:18:21 81134634817634 certified none root_sat
+2026-12-12 00:18:23 81134634834082 certified none signed lattice
+2026-12-12 00:18:23 81188289826187 certified none root_sat
+2026-12-12 00:18:25 81188290335267 certified none signed lattice
+2026-12-12 00:18:29 81188302094873 certified none signed lattice
+2026-12-12 00:18:37 81188302165663 certified none signed lattice
+2026-12-12 00:18:46 81188303121625 certified none [0, 16, 19, 21, 22, 23, 24, 27]
+2026-12-12 00:18:46 81188303243162 certified none root_sat
+2026-12-12 00:18:46 81188303698635 certified none Fourier
+2026-12-12 00:18:46 81188303739372 certified none root_sat
+2026-12-12 00:18:49 81188303745092 certified none signed lattice
+2026-12-12 00:18:49 81188360968687 certified none root_sat
+2026-12-12 00:18:52 81188360987277 certified none signed lattice
+2026-12-12 00:18:53 81189022473120 certified none Fourier
+2026-12-12 00:18:53 81189027139207 certified none Fourier
+2026-12-12 00:18:53 81189031202512 certified none Fourier
+2026-12-12 00:19:02 81189031227575 certified none [4, 17, 21, 26, 27]
+2026-12-12 00:19:03 85847972391601 certified none Fourier
+2026-12-12 00:19:04 85848042902006 undecided needs determinant shadows
+2026-12-12 00:19:06 85848045493920 certified none signed lattice
+2026-12-12 00:19:06 85848045496774 certified none Fourier
+2026-12-12 00:19:06 85848045511083 certified none Fourier
+2026-12-12 00:19:06 85848046006568 certified none Fourier
+2026-12-12 00:19:06 85848046018007 certified none Fourier
+2026-12-12 00:19:06 85848046025879 certified none Fourier
+2026-12-12 00:19:09 85848122702481 certified none signed lattice
+2026-12-12 00:19:09 85848123220143 certified none root_sat
+2026-12-12 00:19:09 85859674327553 certified none Fourier
+2026-12-12 00:19:09 85859679931023 certified none Fourier
+2026-12-12 00:19:09 85859679952466 certified none Fourier
+2026-12-12 00:19:11 85859687102454 certified none root_sat
+2026-12-12 00:19:11 85859687128204 certified none Fourier
+2026-12-12 00:19:13 85859687585771 certified none signed lattice
+2026-12-12 00:19:13 85859687617252 certified none Fourier
+2026-12-12 00:19:14 85859704464808 certified none Fourier
+2026-12-12 00:19:14 85859704983903 certified none root_sat
+2026-12-12 00:19:15 85859706042098 certified none root_sat
+2026-12-12 00:19:15 85859726889348 certified none Fourier
+2026-12-12 00:19:15 85859733036150 certified none Fourier
+2026-12-12 00:19:17 85859748944232 certified none signed lattice
+2026-12-12 00:19:18 85859752013697 certified none Fourier
+2026-12-12 00:19:18 85859752015173 certified none Fourier
+2026-12-12 00:19:20 85859752015891 certified none signed lattice
+2026-12-12 00:19:22 85859761207892 certified none signed lattice
+2026-12-12 00:19:25 85872532623697 certified none signed lattice
+2026-12-12 00:19:25 85872532651572 certified none Fourier
+2026-12-12 00:19:27 85872535706083 certified none signed lattice
+2026-12-12 00:19:28 85872535708917 certified none signed lattice
+2026-12-12 00:19:28 85872536255923 certified none Fourier
+2026-12-12 00:19:29 85872544904545 certified none Fourier
+2026-12-12 00:19:56 85872548008370 certified none no_block_template
+2026-12-12 00:19:57 85872573573918 certified none Fourier
+2026-12-12 00:19:58 85872613446619 certified none signed lattice
+2026-12-12 00:20:01 85915311435471 certified none signed lattice
+2026-12-12 00:20:02 85915357971997 certified none signed lattice
+2026-12-12 00:20:03 85921921062111 certified none root_sat
+2026-12-12 00:20:04 85921921062114 certified none signed lattice
+2026-12-12 00:20:05 85921921062118 certified none root_sat
+2026-12-12 00:20:07 85921924125873 certified none signed lattice
+2026-12-12 00:20:07 85921934353961 certified none root_sat
+2026-12-12 00:20:08 85922324455106 certified none signed lattice
+2026-12-12 00:20:08 85922324455109 certified none root_sat
+2026-12-12 00:20:09 warm shared_best.npy max_err 0.4771342366652218 nonzero 65536 survivor mass 0.01871613687798617
+2026-12-12 00:20:13 model 85848042902006 Walsh 68 active 43 binary rank 6 forms 27896 blocks 1856
