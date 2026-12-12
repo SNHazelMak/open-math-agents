@@ -224,3 +224,28 @@ involution.
 4. **Science question** (from the Tier S survey): compare architectures under equal budgets on solved, masked
    problems. This project's logs (`leaderboard.jsonl`, `evo/db.jsonl`, `notes/rounds.jsonl`) give one prospective
    case study.
+
+## 7. Restart journal: search results and harness decisions
+
+**2026-12-11, pre-window reference.** Run `8b1a2379-587b-4fb2-99ec-b67fcb4221b4`,
+Aletheia + two cold AlphaEvolve islands. All four programs passed the gate; three 180-second
+target trials per program, seeds 777, 778, 779. Lower is better:
+
+| Program / change | Seed 777 | Seed 778 | Seed 779 | Median |
+|---|---:|---:|---:|---:|
+| r4s2 graph baseline | 0.731978 | 0.729627 | 0.731524 | 0.731524 |
+| Graph: second-best graph seed as alternative start | 2.645751 | 0.730896 | 0.730992 | 0.730992 |
+| r6s2 block baseline | 0.685869 | 0.660636 | 0.665923 | 0.665923 |
+| Blocks: quadratic chirp phase seed | 0.680496 | 0.684689 | 0.692891 | 0.684689 |
+
+The graph mutant slightly improved the median but had one much worse seed and did not improve the
+best graph state. The chirp seed worsened the block median. Neither result is evidence of escape
+from the incumbent. Global best before and after: **0.5059005532295359**. Per-seed scores and
+programs are under `evo/cold/{graph,blocks}/{baseline,<run ID>}/`. Proof draft 1 in
+`notes/aletheia/<run ID>/` reports small-case SAT controls but no (8,4) solve or exclusion.
+Independent review and settled credits were pending at this checkpoint.
+
+**Decision:** start at zero flat rounds *after* this reference run. After three more completed
+search rounds without a lower verified best, try a materially different approach. Apply the same
+three-round rule after each switch, keeping the global best and budget intact. See
+`orchestrator/automation_prompt.md` for the counting and evidence rules.

@@ -1,14 +1,36 @@
-# Session automation prompt (2-hourly orchestrator review). Cleared on 2026-12-10 01:44 (disk pause) and not restored.
-# Restore in a new session with save_session_automation(interval="minutes", every_minutes=120, prompt=<text below>),
-# after replacing the work-dir and repo paths. Under architecture v2 (evolution + proof track) step 5 should launch
-# ame84-evolve / ame84-aletheia runs instead of ame84-round; see HANDOFF.md.
+# Two-hour AME(8,4) research review
 
-Periodic AME(8,4) system review. Work dir: <WORK>. Design: DESIGN.md there (mirrored to research/ame84 in the repo worktree). Budget is relaxed (user confirmed: credits and compute are not the constraint); cap 3,000 credits per round, 2-hour cadence.
-0. HIT check first: if notes\HIT_FROM_LONGRUN.txt or notes\HIT_FROM_EVO.txt exists or any (8,4) leaderboard row has hit=true that has not been reviewed, tell the user immediately and run the certifier (agents\certifier.md) before anything else.
-1. Long-run lane: run `py -m engine.longrun status`. Make sure the detached workers are alive (queue\logs\worker-*.log recent; processes `py -m engine.longrun work`); restart missing ones in async detach mode (`py -m engine.longrun work --threads 3 *> queue\logs\worker-N.log` from the work dir). Same for evo evaluators (`py -m engine.evo evalworker --threads 2`). Keep the queue non-empty when the best lineages are time-limited.
-2. Check workflow runs (dynamic_workflows_manage runs / inspect-run). For each newly completed round, append {"round","run_id","credits","agents","cap","status","models"} to notes\rounds.jsonl. Never author/re-author a workflow while any run is active.
-3. Look at the trajectories: `py -m engine.plot`, `py -m engine.progress`, `py -m engine.report`, `py -m engine.similarity`, `py -m engine.evo status`, `py -m engine.evo noise`; skim notes\*.md (literature.md, stall_review_r*.md, prior_work_board.md), REPORT.md and the last run's agent outputs. Keep REPORT.md's Progress section current.
-4. Improve the SYSTEM based on evidence; record changes in notes\meta_reviews.md under "Orchestrator review"; keep DESIGN.md accurate.
-5. Follow the engine.progress recommendation: CONTINUE -> launch the next run; PAUSE & REVIEW (best error < 10% better for 3 rounds since the last stall review) -> do NOT launch, tell the user, run agents\stall_review.md as a task agent, apply changes; STOP SEARCH (hit) / PIVOT / STOP budget -> tell the user immediately.
-6. Sync to the repo (research/ame84), commit with the Co-authored-by trailer, push.
-7. Report to the user in under 80 words.
+Work in this worktree's `research/ame84`. Read the board comparison, latest referee reports,
+`LEARNINGS.md` and `DESIGN.md` before launching anything. Preserve the existing two-hour schedule.
+
+1. Check for candidate hits in the leaderboard, worker notices and `evo/cold/**/HIT-*.json`.
+   Alert immediately and independently certify before claiming a solution. Report checked exclusions,
+   stalls and blockers. Keep the 512-word proof/SAT/SDP work distinct from numerical search.
+2. Inspect active and finished workflow runs and their costs. Do not duplicate workers/generations,
+   re-author during a run, or relaunch a declined run. Keep the **6,000-credit cumulative pilot**
+   across architectures, including about 2,500 spent before transfer. Reserve unsettled spend and a
+   margin for post-paid limits. If spend cannot be bounded, pause paid work. A pivot is not a new budget.
+3. Start the new observation window **after** run `8b1a2379-587b-4fb2-99ec-b67fcb4221b4`,
+   whose search results were already in at the time of the request. Streak = 0; incumbent maximum
+   cut error = **0.5059005532295359**. Count each distinct completed search round with a valid (8,4)
+   target evaluation once, not each island, seed, timer tick, failed run, retry or proof review.
+   Compare the best individual saved state on all 35 cuts using `engine.core.Problem(8, 4)`.
+   Only a reproducibly lower global error resets the streak; don't use rounded displays, program
+   medians, or an improvement on a worse local parent. Track proof progress separately.
+4. For now use `ame84-tier-s`: distinct cold parents, the existing validation gate and three-seed
+   median for *program selection*; no repeat of the stalled warm mutations. Keep the Aletheia
+   proof track board-first and don't duplicate existing SAT/SDP work.
+5. After **three consecutive flat search rounds**, pause that search and review what failed. Choose
+   and try one materially different, evidence-backed approach within the remaining budget. First
+   candidate: a bounded Quantum Agents-style trial with independent teams testing distinct mechanisms,
+   sharing only checked findings. Keep the metric and comparison budget fixed. If the results point
+   to a mathematical bottleneck instead, change the construction or exact search method and say why.
+   Reset the round counter (not the incumbent or budget) at every switch and **apply the same rule
+   again**. Do not rotate back to failed ideas without new evidence. If no informative trial fits
+   the budget, report and suspend rather than looping.
+6. After each round, append a dated entry to `LEARNINGS.md`: run ID, harness, hypothesis, parent
+   or starting state, seeds, gate, per-seed errors/median, global best before/after, flat streak,
+   credits/runtime, conclusions, failures, open gaps and next decision. Cross-reference raw artifacts
+   and distinguish unreviewed claims, numerical observations and verified results. Finalize costs by
+   run ID without double counting. Keep `REPORT.md`, plots and design decisions current; checkpoint
+   the journal and reproducible evidence on this branch. Respect runtime approvals; no public posts.
