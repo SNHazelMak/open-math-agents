@@ -131,3 +131,12 @@ Get-Content "$d\$log" | Select-String '"event": "(hop_end|acceptance|record|job_
 & $py -B -c "import sys,json,numpy as np; from pathlib import Path; from engine.core import Problem; d=Path(sys.argv[1]); p=d/sys.argv[3]; x=np.load(p,allow_pickle=False); r=[json.loads(t) for t in (d/sys.argv[2]).read_text().splitlines()]; s=Problem(8,4).metrics(x)['max_err']; expected=[t['score'] for t in r if t['event']=='record'][-1]; assert x.shape==(4,)*8 and abs(np.linalg.norm(x)-1)<5e-15 and abs(s-expected)<2e-14 and not p.with_suffix('.new.npy').exists(); print(s)" $d $log $checkpoint
 & $py -B -c "import sys; sys.path.insert(0,sys.argv[1]); import structured_hops_s3 as s; print(sum(any(set(t).issubset(a) or set(t).issubset(b) for t in s.TRIPLES) for a,b in s.P.cuts))" $d
 ```
+
+### Session 3 queued outcome
+
+- **Numerical (engine-scored):** Seed `0.46410161513775466`; saved best `0.46410161513775466`, source `seed`. Re-run `job_s3.json` and independently re-score as shown above.
+- **Numerical:** `pair` accepted 6/7 (85.7%), 4 uphill; 0 strict record-lowering hops (0 beyond `2e-12`), best `0.46410164514411667`. Inspect `job_end` or the last `acceptance` in `session3.jsonl`.
+- **Numerical:** `frame` accepted 5/5 (100.0%), 1 uphill; 0 strict record-lowering hops (0 beyond `2e-12`), best `0.46410166023120464`. Inspect `job_end` or the last `acceptance` in `session3.jsonl`.
+- **Numerical:** `schmidt` accepted 3/5 (60.0%), 3 uphill; 0 strict record-lowering hops (0 beyond `2e-12`), best `0.46410173679696276`. Inspect `job_end` or the last `acceptance` in `session3.jsonl`.
+- **Numerical:** `interpolate` accepted 2/4 (50.0%), 2 uphill; 0 strict record-lowering hops (0 beyond `2e-12`), best `0.4771073731645455`. Inspect `job_end` or the last `acceptance` in `session3.jsonl`.
+- **Numerical:** `crossover` accepted 3/4 (75.0%), 2 uphill; 0 strict record-lowering hops (0 beyond `2e-12`), best `0.4771212964776236`. Inspect `job_end` or the last `acceptance` in `session3.jsonl`.

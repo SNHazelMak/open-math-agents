@@ -567,3 +567,23 @@ replayed its z ≥ 1 census (now refereed). Streaks: approach **1**, overall **1
 twisted subspace V1_44. If that is provable, **no AME(8,4) state has this LU-twisted (4,4) symmetry**, which is a
 multi-cut obstruction of the kind Prop 3.3 says a single cut cannot give. Proof run `36426e0b` (Astra, limit 1,500) launched to attempt exactly this.
 Spend about 11,237 of 16,000 (team v3 at 831.51).
+
+**2026-12-12 ~15:30 Pacific: team v3 `55142a4b` complete (863.69 credits).** Session 3 was flat (symmetry and floor both
+returned the 2√3 − 3 state, sha 6880649225bf). Streaks: approach **2**, overall **2**.
+
+**Fingerprint finding (teams, numerical, consistent across all three routes).** The 0.4771 and 0.4641 states share a
+fingerprint: every 1- and 2-party marginal is maximally mixed, 48 of 56 triples are maximally mixed, and the **8 non-maximal
+triples {123, 034, 145, 016, 256, 247, 057, 367} form the Möbius–Kantor 8_3 configuration** (each party in 3 triples;
+automorphism group of order 48, apparently GL(2,3)). Each carries excess (2√3 − 3)², the same as all 70 four-sets. Three
+independent routes (the twisted (4,4) subspace, the twisted (2^4) subspace, the floor team's frame and Schmidt moves)
+reach exactly 2√3 − 3. **Conjecture: 2√3 − 3 is the floor for this fingerprint class; going lower requires a different
+triple-defect pattern.** The 0.4641 state is not close to the 0.4771 state (overlap 0.0013); it is a cleaner state with
+the same fingerprint. The exact team independently re-derived the z ≥ 1 non-existence by shortening (one Fano-type class,
+covering radius 3).
+
+**Next round (one session only, because the approach streak is 2):** team run `9c278e63` (limit 700, 4 threads),
+two teams: symmetry (Opus) seeds other triple-defect configurations and their symmetry subspaces; floor (Sol) uses
+moves that split the equal triple excess. If that session is flat, the approach streak reaches 3, so switch approach.
+Candidate for the switch: a GL(2,3)-equivariant moment/SDP or representation-theory bound (a proof-side
+attack on the fingerprint class), or an AlphaProof Nexus-style proof population, decided from the outcome of proof
+run `36426e0b`. Spend about 11,269 of 16,000, plus reservations of 1,500 (proof) and 700 (team).
