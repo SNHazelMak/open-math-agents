@@ -1,0 +1,18 @@
+{
+  "run": "23ae3cb2-c263-41c7-b857-4d33466aa7db",
+  "strategy": "23ae3cb2-c263-41c7-b857-4d33466aa7db",
+  "parent": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "idea": "Migrant seeding in the seed race: the second graph starter's slot restarts from the first slot's best state with a gentle 0.05-angle kick instead of its own graph state, so the race refines a shared basin.",
+  "agent": "tier-s-cold",
+  "n": 6,
+  "d": 4,
+  "seed": 777,
+  "budget_s": 45,
+  "elapsed_s": 0.12,
+  "status": "ok",
+  "final_max_err": 0.0,
+  "final_mean_err": 0.0,
+  "hit": true,
+  "init_from": null,
+  "init_err": null
+}

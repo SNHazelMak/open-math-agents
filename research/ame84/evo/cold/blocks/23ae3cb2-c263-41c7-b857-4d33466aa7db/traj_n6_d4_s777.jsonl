@@ -1,0 +1,5 @@
+{"t": 1.667, "max_err": NaN, "best_max_err": Infinity, "restart": 0, "class": -1, "stage": "init", "grad_norm": NaN, "n_sub": 51, "rep_orbits": 7, "frame_dead": false, "enum_s": 0.01}
+{"t": 1.679, "max_err": NaN, "best_max_err": Infinity, "restart": 0, "class": 0, "stage": "init", "grad_norm": NaN, "supports": 1, "dives": 1, "new_class": 1}
+{"t": 1.68, "max_err": 1.3481579380349533, "best_max_err": 1.3481579380349533, "restart": 0, "class": 0, "stage": "radial", "grad_norm": NaN, "sum2": 30.192071880764278, "start": 1, "radial_seed": 1}
+{"t": 1.845, "max_err": 9.224889888408744e-14, "best_max_err": 9.224889888408744e-14, "restart": 0, "class": 0, "stage": "lm", "grad_norm": 1.4388135969373479e-09, "sum2": 9.825815964293396e-26, "end": 1}
+{"t": 1.928, "max_err": NaN, "best_max_err": 9.224889888408744e-14, "restart": 1, "class": 0, "stage": "lm", "grad_norm": 1.4388135969373479e-09, "final": 1}

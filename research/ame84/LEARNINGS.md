@@ -287,3 +287,19 @@ three paired seeds and returned well before its 180-second budget. Check why bef
 time allocation. Neither program beat **0.5059005532295359**; approach streak **1**, overall **1**.
 No proof lane ran. Settled workflow charge **4.47 credits** (not 16); evidence is in each island's
 `evo/cold/<island>/<run ID>/` directory. No pivot at this checkpoint.
+
+**2026-12-11, counted search round 2** (`23ae3cb2-c263-41c7-b857-4d33466aa7db`).
+Both islands started from their round-1 program, passed the same three controls and ran cold.
+Independent rescoring of the saved states on all 35 cuts reproduced the results.
+
+| Mutation | Parent median | Target errors (seeds 777, 778, 779) | Median | Elapsed per target |
+|---|---:|---|---:|---|
+| Restart the second graph search near the first search's best state | 0.647152 | 0.731690, 0.652183, 0.732034 | 0.731690 | 67.3 s |
+| Reweight the block descent toward the worst cuts | 0.663753 | 0.720955, 0.706988, 0.719963 | 0.719963 | 182.4–182.6 s |
+
+Neither mutation improved its parent's median. Retain the round-1 parents rather than promoting
+either new program. Best this round: **0.652182583261603**; global best before/after:
+**0.5059005532295359**. Flat streaks: approach **2**, overall **2**. No hit or proof run.
+Settled workflow charge **5.03 credits**. At the accounting check, about **143 credits** remained
+before reserves and ongoing coordination (about 2,500 before transfer; 2,004.41 coordinator/SDP;
+1,352.98 across the three workflows, including this one). Recheck before any next launch.

@@ -1,0 +1,18 @@
+{
+  "run": "23ae3cb2-c263-41c7-b857-4d33466aa7db",
+  "strategy": "23ae3cb2-c263-41c7-b857-4d33466aa7db",
+  "parent": "8fde7cb1-5dbd-4532-9026-a83394b69df5",
+  "idea": "Replace the fixed eighth-power cleanup with an iteratively reweighted smooth-max descent that equalizes the worst cut defects instead of concentrating them.",
+  "agent": "tier-s-cold",
+  "n": 8,
+  "d": 3,
+  "seed": 777,
+  "budget_s": 30,
+  "elapsed_s": 31.4,
+  "status": "ok",
+  "final_max_err": 0.7363085807302837,
+  "final_mean_err": 0.6955756671753873,
+  "hit": false,
+  "init_from": null,
+  "init_err": null
+}
