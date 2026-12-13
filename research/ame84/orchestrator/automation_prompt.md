@@ -105,3 +105,14 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    3 flat rounds after that; retired 2026-12-12 16:30. The record is a strict local minimum mod LU.
 3. **Twisted-code census** (current, since 2026-12-12 16:30): `ame84-teams` with teams census (Astra) and code (Opus);
    approach streak restarted at 0; overall streak 3.
+
+**Next switch candidate (user suggestion, 2026-12-12 16:39): a QED-style proof harness** (An, Ye, Pan, Zhang,
+arXiv 2604.24021; github.com/proofQED/QED, MIT). Pipeline: literature survey → a decomposition agent splits the target
+into lemmas → provers from different model families (Opus, Sol, Astra; optionally Neon) attempt each lemma in parallel → independent
+verifiers from a *different* family check each lemma and then the assembled proof, round by round. Build it as a new workflow
+`ame84-qed` (do not install their CLIs). Register it only while no run is active. Use it if the census approach also
+reaches 3 flat rounds, or earlier for the proof lane when Aletheia keeps returning "gap" on the same target. Targets, in
+order: (a) 2√3 − 3 is a lower bound on all of V = ker(T + iI) (a symmetry no-go; notes/aletheia/36426e0b-…: fixed
+weighted averages provably fail, so decompose into nonlinear or state-dependent lemmas); (b) a 2√3 − 3 floor for the Möbius–Kantor
+fingerprint class; (c) the 512-word branch. QED targets proofs, not cut error, so its rounds count as proof-lane work;
+if search stalls, say so honestly and shift budget toward the proof lane.

@@ -620,3 +620,5 @@ fits to the incumbent only lead back to MK. Two teams in run `427f0a7b`: census 
 eigenspaces over all cycle types, twists and eigenvalues, from random starts inside each; code (Opus), a minimax over the full
 8-dimensional logical space of ψ\*'s code and over neighbouring codes. 2 sessions = 2 rounds; limit 900. The approach streak resets to 0;
 overall stays 3. Spend about 12,092 of 16,000.
+
+**2026-12-12 16:39 Pacific: user suggestion recorded.** Try the QED multi-agent proof harness (arXiv 2604.24021) next if things stall: decomposition, then parallel multi-model provers, then cross-family verification for each lemma. Plan and targets are in `orchestrator/automation_prompt.md` (Approach history).
