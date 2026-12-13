@@ -1,0 +1,24 @@
+exact: T|a,b> = R|a> (x) R|b> for all 65536 basis words
+exact: tr R^k for k=0..7: [256, 0, 0, 0, 0, 0, 0, 0] => dim H_j = 256/8 = 32
+exact: fixed cuts of id, pi, pi^2, pi^3: [35, 3, 11, 3] Burnside orbits: 13
+orbit (size 4): 0123 -> 0125 -> 0257 -> 0237
+orbit (size 4): 0124 -> 0157 -> 0267 -> 0456
+orbit (size 4): 0126 -> 0346 -> 0247 -> 0137
+orbit (size 1): 0127
+orbit (size 2): 0134 -> 0156
+orbit (size 4): 0135 -> 0256 -> 0146 -> 0234
+orbit (size 2): 0136 -> 0347
+orbit (size 2): 0145 -> 0567
+orbit (size 4): 0147 -> 0167 -> 0345 -> 0356
+orbit (size 1): 0235
+orbit (size 4): 0236 -> 0467 -> 0245 -> 0357
+orbit (size 1): 0246
+orbit (size 2): 0367 -> 0457
+exact: orbit minima = L2 list + 0246 (13 orbits, all 35 cuts)
+numerical: |psi| = 0.9999999999999999  |T psi + i psi| = 1.1170962607303598e-15
+numerical: max |one-sided nonidentity expectation| = 1.1102250046436144e-16
+numerical: max |e_C^2 - sum mixed <S>^2| = 8.992806499463768e-15
+numerical: max |<P(x)Q> - tr(U^+ P U Q^T)/256| (sampled) = 1.8215511124249693e-17
+numerical: max |e_C - e_complement| = 2.220446049250313e-16
+numerical: max spread of e_C within a pi-orbit = 1.1102230246251565e-16
+numerical: e_{0246} = 1.3559040829807205e-15  min/max e_C over other cuts: 0.963254868096651 1.006387492390948

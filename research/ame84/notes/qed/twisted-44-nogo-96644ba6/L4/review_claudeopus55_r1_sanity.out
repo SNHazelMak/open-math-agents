@@ -1,0 +1,22 @@
+dim H_j = 32 for all j; T = R(x)R verified numerically
+generic                      mu=zeta^6: eA(psi)=1.0033e+00 ||psi-phi||=5.5268e-01 max e(psi)=1.0092e+00 max e(phi)=1.0054e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.009
+singular blocks 0,3,5        mu=zeta^6: eA(psi)=1.0125e+00 ||psi-phi||=5.9170e-01 max e(psi)=1.0125e+00 max e(phi)=1.0051e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.000
+near-flat eps=0.01           mu=zeta^6: eA(psi)=1.4400e-02 ||psi-phi||=7.1993e-03 max e(psi)=1.0108e+00 max e(phi)=1.0108e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.019
+near-flat eps=0.0001         mu=zeta^6: eA(psi)=1.4363e-04 ||psi-phi||=7.1816e-05 max e(psi)=1.0108e+00 max e(phi)=1.0108e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.005
+generic                      mu=zeta^2: eA(psi)=9.9355e-01 ||psi-phi||=5.4583e-01 max e(psi)=1.0145e+00 max e(phi)=1.0004e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.009
+singular blocks 0,3,5        mu=zeta^2: eA(psi)=1.0279e+00 ||psi-phi||=5.9569e-01 max e(psi)=1.0279e+00 max e(phi)=9.9921e-01 max_C [e_C(phi)-e_C(psi)]/eA=-0.001
+near-flat eps=0.01           mu=zeta^2: eA(psi)=1.4070e-02 ||psi-phi||=7.0358e-03 max e(psi)=1.0100e+00 max e(phi)=1.0100e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.004
+near-flat eps=0.0001         mu=zeta^2: eA(psi)=1.4015e-04 ||psi-phi||=7.0076e-05 max e(psi)=1.0100e+00 max e(phi)=1.0100e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.012
+generic                      mu=zeta^0: eA(psi)=9.9701e-01 ||psi-phi||=5.4845e-01 max e(psi)=1.0118e+00 max e(phi)=1.0046e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.008
+singular blocks 0,3,5        mu=zeta^0: eA(psi)=1.0290e+00 ||psi-phi||=5.9708e-01 max e(psi)=1.0290e+00 max e(phi)=1.0069e+00 max_C [e_C(phi)-e_C(psi)]/eA=-0.000
+near-flat eps=0.01           mu=zeta^0: eA(psi)=1.4154e-02 ||psi-phi||=7.0778e-03 max e(psi)=9.9843e-01 max e(phi)=9.9839e-01 max_C [e_C(phi)-e_C(psi)]/eA=0.010
+near-flat eps=0.0001         mu=zeta^0: eA(psi)=1.4206e-04 ||psi-phi||=7.1032e-05 max e(psi)=9.9838e-01 max e(phi)=9.9838e-01 max_C [e_C(phi)-e_C(psi)]/eA=0.004
+generic                      mu=zeta^4: eA(psi)=1.0039e+00 ||psi-phi||=5.4887e-01 max e(psi)=1.0054e+00 max e(phi)=1.0099e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.006
+singular blocks 0,3,5        mu=zeta^4: eA(psi)=1.0138e+00 ||psi-phi||=5.9292e-01 max e(psi)=1.0138e+00 max e(phi)=1.0005e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.004
+near-flat eps=0.01           mu=zeta^4: eA(psi)=1.4073e-02 ||psi-phi||=7.0363e-03 max e(psi)=1.0031e+00 max e(phi)=1.0031e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.009
+near-flat eps=0.0001         mu=zeta^4: eA(psi)=1.4335e-04 ||psi-phi||=7.1675e-05 max e(psi)=1.0031e+00 max e(phi)=1.0031e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.006
+generic                      mu=zeta^1: eA(psi)=1.0086e+00 ||psi-phi||=5.5462e-01 max e(psi)=1.0086e+00 max e(phi)=1.0030e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.001
+singular blocks 0,3,5        mu=zeta^1: eA(psi)=1.0195e+00 ||psi-phi||=5.9076e-01 max e(psi)=1.0195e+00 max e(phi)=1.0022e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.002
+near-flat eps=0.01           mu=zeta^1: eA(psi)=1.4126e-02 ||psi-phi||=7.0633e-03 max e(psi)=1.0041e+00 max e(phi)=1.0041e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.009
+near-flat eps=0.0001         mu=zeta^1: eA(psi)=1.4146e-04 ||psi-phi||=7.0728e-05 max e(psi)=1.0042e+00 max e(phi)=1.0042e+00 max_C [e_C(phi)-e_C(psi)]/eA=0.005
+All L4 inequalities hold on every test (numerical).

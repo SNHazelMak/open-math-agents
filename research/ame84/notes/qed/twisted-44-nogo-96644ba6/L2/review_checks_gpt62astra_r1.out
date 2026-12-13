@@ -1,0 +1,44 @@
+||F(T psi) - R F R^T|| = 0.00e+00
+R^4 == D^x4: True; R^8 == I: True
+dim H_j = [32, 32, 32, 32, 32, 32, 32, 32]
+m=6: ||U U^dag - I|| = 1.8e-14, |psi| = 1.000000000000, ||T psi - mu psi|| = 9.9e-16, e_0246 = 1.1e-15
+   off-block norm of recovered U = 1.7e-15
+   max |e_C - e_(C^c)|, |e_C - e_(pi C)| over 35 cuts (flat & nonflat) = 3.3e-16
+   0123: e_C^2 = 0.9970630839  mixed sum = 0.9970630839  one-sided sum = 1.6e-32
+   0124: e_C^2 = 0.9380879234  mixed sum = 0.9380879234  one-sided sum = 1.0e-31
+   0126: e_C^2 = 0.9305183190  mixed sum = 0.9305183190  one-sided sum = 1.0e-31
+   0127: e_C^2 = 1.0058878498  mixed sum = 1.0058878498  one-sided sum = 1.8e-32
+   0134: e_C^2 = 0.9892441703  mixed sum = 0.9892441703  one-sided sum = 1.7e-32
+   0135: e_C^2 = 0.9459496215  mixed sum = 0.9459496215  one-sided sum = 1.1e-31
+   0136: e_C^2 = 0.9932606466  mixed sum = 0.9932606466  one-sided sum = 1.7e-32
+   0145: e_C^2 = 0.9892737268  mixed sum = 0.9892737268  one-sided sum = 1.2e-32
+   0147: e_C^2 = 1.0023939292  mixed sum = 1.0023939292  one-sided sum = 1.9e-32
+   0235: e_C^2 = 0.9923708722  mixed sum = 0.9923708722  one-sided sum = 1.3e-32
+   0236: e_C^2 = 0.9307331429  mixed sum = 0.9307331429  one-sided sum = 1.0e-31
+   0367: e_C^2 = 0.9869654087  mixed sum = 0.9869654087  one-sided sum = 1.7e-32
+   max |e_C^2 - mixed sum| = 1.1e-15; max one-sided = 1.1e-31
+m=2: ||U U^dag - I|| = 1.8e-14, |psi| = 1.000000000000, ||T psi - mu psi|| = 7.6e-16, e_0246 = 1.2e-15
+   off-block norm of recovered U = 1.7e-15
+   max |e_C - e_(C^c)|, |e_C - e_(pi C)| over 35 cuts (flat & nonflat) = 2.2e-16
+m=0: ||U U^dag - I|| = 1.8e-14, |psi| = 1.000000000000, ||T psi - mu psi|| = 7.3e-16, e_0246 = 1.1e-15
+   off-block norm of recovered U = 1.8e-15
+   max |e_C - e_(C^c)|, |e_C - e_(pi C)| over 35 cuts (flat & nonflat) = 2.2e-16
+   0123: e_C^2 = 0.9775854129  mixed sum = 0.9775854129  one-sided sum = 2.4e-32
+   0124: e_C^2 = 0.9150682182  mixed sum = 0.9150682182  one-sided sum = 1.0e-31
+   0126: e_C^2 = 0.9450067472  mixed sum = 0.9450067472  one-sided sum = 9.7e-32
+   0127: e_C^2 = 0.9782009464  mixed sum = 0.9782009464  one-sided sum = 2.2e-32
+   0134: e_C^2 = 0.9874759960  mixed sum = 0.9874759960  one-sided sum = 2.5e-32
+   0135: e_C^2 = 0.9340325321  mixed sum = 0.9340325321  one-sided sum = 1.1e-31
+   0136: e_C^2 = 1.0025276561  mixed sum = 1.0025276561  one-sided sum = 2.5e-32
+   0145: e_C^2 = 0.9832120788  mixed sum = 0.9832120788  one-sided sum = 1.9e-32
+   0147: e_C^2 = 0.9960235957  mixed sum = 0.9960235957  one-sided sum = 2.3e-32
+   0235: e_C^2 = 0.9928144782  mixed sum = 0.9928144782  one-sided sum = 1.7e-32
+   0236: e_C^2 = 0.9495062679  mixed sum = 0.9495062679  one-sided sum = 9.5e-32
+   0367: e_C^2 = 0.9967804545  mixed sum = 0.9967804545  one-sided sum = 1.8e-32
+   max |e_C^2 - mixed sum| = 5.6e-16; max one-sided = 1.1e-31
+m=1: ||U U^dag - I|| = 1.9e-14, |psi| = 1.000000000000, ||T psi - mu psi|| = 7.3e-16, e_0246 = 1.2e-15
+   off-block norm of recovered U = 1.8e-15
+   max |e_C - e_(C^c)|, |e_C - e_(pi C)| over 35 cuts (flat & nonflat) = 2.2e-16
+cuts = 35, orbits = 13, Burnside = 52/4 (fixed counts [35, 3, 11, 3])
+min-lex reps = 0123 0124 0126 0127 0134 0135 0136 0145 0147 0235 0236 0246 0367
+reps match L2 list (+0246): True

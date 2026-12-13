@@ -1,0 +1,28 @@
+mu=i^3 bad=0123 pauli-twist resid=0.0e+00 literal-T resid=2.5e-19 nonflat={'0123': np.float64(1.732050808), '0125': np.float64(1.732050808), '0237': np.float64(1.732050808), '0257': np.float64(1.732050808)}
+mu=i^0 bad=0123 pauli-twist resid=0.0e+00 literal-T resid=1.5e-18 nonflat={'0123': np.float64(1.732050808), '0125': np.float64(1.732050808), '0237': np.float64(1.732050808), '0257': np.float64(1.732050808)}
+mu=i^3 bad=0124 pauli-twist resid=0.0e+00 literal-T resid=3.1e-19 nonflat={'0124': np.float64(1.732050808), '0157': np.float64(1.732050808), '0267': np.float64(1.732050808), '0456': np.float64(1.732050808)}
+mu=i^0 bad=0124 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0124': np.float64(1.732050808), '0157': np.float64(1.732050808), '0267': np.float64(1.732050808), '0456': np.float64(1.732050808)}
+mu=i^3 bad=0126 pauli-twist resid=0.0e+00 literal-T resid=7.3e-19 nonflat={'0126': np.float64(1.732050808), '0137': np.float64(1.732050808), '0247': np.float64(1.732050808), '0346': np.float64(1.732050808)}
+mu=i^0 bad=0126 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0126': np.float64(1.732050808), '0137': np.float64(1.732050808), '0247': np.float64(1.732050808), '0346': np.float64(1.732050808)}
+mu=i^3 bad=0127 pauli-twist resid=0.0e+00 literal-T resid=7.3e-19 nonflat={'0127': np.float64(3.872983346)}
+mu=i^0 bad=0127 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0127': np.float64(3.872983346)}
+mu=i^3 bad=0135 pauli-twist resid=0.0e+00 literal-T resid=1.4e-18 nonflat={'0135': np.float64(1.732050808), '0146': np.float64(1.732050808), '0234': np.float64(1.732050808), '0256': np.float64(1.732050808)}
+mu=i^0 bad=0135 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0135': np.float64(1.732050808), '0146': np.float64(1.732050808), '0234': np.float64(1.732050808), '0256': np.float64(1.732050808)}
+mu=i^3 bad=0147 pauli-twist resid=0.0e+00 literal-T resid=1.3e-19 nonflat={'0147': np.float64(1.732050808), '0167': np.float64(1.732050808), '0345': np.float64(1.732050808), '0356': np.float64(1.732050808)}
+mu=i^0 bad=0147 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0147': np.float64(1.732050808), '0167': np.float64(1.732050808), '0345': np.float64(1.732050808), '0356': np.float64(1.732050808)}
+mu=i^3 bad=0235 pauli-twist resid=0.0e+00 literal-T resid=3.1e-19 nonflat={'0235': np.float64(3.872983346)}
+mu=i^0 bad=0235 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0235': np.float64(3.872983346)}
+mu=i^3 bad=0236 pauli-twist resid=0.0e+00 literal-T resid=3.6e-19 nonflat={'0236': np.float64(1.732050808), '0245': np.float64(1.732050808), '0357': np.float64(1.732050808), '0467': np.float64(1.732050808)}
+mu=i^0 bad=0236 pauli-twist resid=0.0e+00 literal-T resid=0.0e+00 nonflat={'0236': np.float64(1.732050808), '0245': np.float64(1.732050808), '0357': np.float64(1.732050808), '0467': np.float64(1.732050808)}
+mu=i^3 bad=0134,0145 pauli-twist resid=0.0e+00 literal-T resid=3.1e-19 nonflat={'0134': np.float64(1.732050808), '0145': np.float64(1.732050808), '0156': np.float64(1.732050808), '0567': np.float64(1.732050808)}
+mu=i^0 bad=0134,0145 pauli-twist resid=0.0e+00 literal-T resid=1.5e-18 nonflat={'0134': np.float64(1.732050808), '0145': np.float64(1.732050808), '0156': np.float64(1.732050808), '0567': np.float64(1.732050808)}
+mu=i^3 bad=0145,0367 pauli-twist resid=0.0e+00 literal-T resid=2.5e-19 nonflat={'0145': np.float64(1.732050808), '0367': np.float64(1.732050808), '0457': np.float64(1.732050808), '0567': np.float64(1.732050808)}
+mu=i^0 bad=0145,0367 pauli-twist resid=0.0e+00 literal-T resid=1.1e-18 nonflat={'0145': np.float64(1.732050808), '0367': np.float64(1.732050808), '0457': np.float64(1.732050808), '0567': np.float64(1.732050808)}
+mu=i^3 bad=0134,0136 pauli-twist resid=0.0e+00 literal-T resid=2.5e-19 nonflat={'0134': np.float64(1.732050808), '0136': np.float64(1.732050808), '0156': np.float64(1.732050808), '0347': np.float64(1.732050808)}
+mu=i^0 bad=0134,0136 pauli-twist resid=0.0e+00 literal-T resid=1.1e-18 nonflat={'0134': np.float64(1.732050808), '0136': np.float64(1.732050808), '0156': np.float64(1.732050808), '0347': np.float64(1.732050808)}
+mu=i^3 bad=0136,0367 pauli-twist resid=0.0e+00 literal-T resid=2.5e-19 nonflat={'0136': np.float64(1.732050808), '0347': np.float64(1.732050808), '0367': np.float64(1.732050808), '0457': np.float64(1.732050808)}
+mu=i^0 bad=0136,0367 pauli-twist resid=0.0e+00 literal-T resid=1.5e-18 nonflat={'0136': np.float64(1.732050808), '0347': np.float64(1.732050808), '0367': np.float64(1.732050808), '0457': np.float64(1.732050808)}
+max eigen-residual 1.480679104661753e-18
+J orthogonality max error (20000 random states): 1.3322676295501878e-15
+min over samples of best subgroup min |<P>|: 0.3859071105797431 >= 1/3: True
+optimal example a,b,C: [0.57735 0.57735 0.57735] [0.57735 0.57735 0.57735] [[0.333333, 0.333333, 0.333333], [0.333333, 0.333333, 0.333333], [0.333333, 0.333333, 0.333333]] best: 0.33333333333333337

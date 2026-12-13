@@ -1,0 +1,5 @@
+multiplicity : (squared errors of the three exact vectors)
+16 (Fraction(0, 1), Fraction(16, 81), Fraction(9, 25))
+16 (Fraction(0, 1), Fraction(8, 27), Fraction(0, 1))
+3 (Fraction(1, 1), Fraction(1, 81), Fraction(9, 25))
+Every ensemble-averaged squared cut error = 27/133 < (2 sqrt(3)-3)^2.

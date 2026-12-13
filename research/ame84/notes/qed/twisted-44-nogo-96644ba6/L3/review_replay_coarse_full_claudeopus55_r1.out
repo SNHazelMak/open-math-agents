@@ -1,0 +1,2 @@
+mu=-i seed 0: sum f = 9.430514e-02  errors(0246,0127,0235) = [0.176708 0.1788   0.17638 ]  its=1161
+mu=-i: min sum f over 1 seeds = 9.430514e-02  (42s)

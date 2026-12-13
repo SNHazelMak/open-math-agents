@@ -1,0 +1,5 @@
+class of each rep (A=f_0123, B=f_0126, C=f_0127): {'0246': 'C', '0123': 'A', '0124': 'A', '0126': 'B', '0127': 'C', '0134': 'B', '0135': 'B', '0136': 'B', '0145': 'A', '0147': 'B', '0235': 'C', '0236': 'A', '0367': 'A'}
+exact identities (unit-norm chart, numerators over ||y||^4 = 1):
+  C = (e-o)^2 + 2(|a|^2-|d|^2)^2 + 2(|b|^2-|c'|^2)^2,  A+B = 2eo + (X-Y)^2 + ... + (S^2+L^2)/2
+0246 is of class C, so f_0246 = 0 on the unit chart forces e = o = 1/2, hence A + B >= 1/2:
+  on (flat slice) meet (encoded chart), max(f_0123, f_0126) >= 1/4, i.e. max cut error >= 1/2.

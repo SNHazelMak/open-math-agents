@@ -1,0 +1,19 @@
+tr T^k, k=0..8: [65536, 0, 0, 0, 0, 0, 0, 0, 65536]
+dim V_m: [8192. 8192. 8192. 8192. 8192. 8192. 8192. 8192.]
+T^4 == D^x8: True
+R orthogonal: True
+R^4 == D^x4: True  R^8 == I: True
+tr R^k: [256, 0, 0, 0, 0, 0, 0, 0]
+flat(Tv) == R M R^T: True
+dim H_j: [32, 32, 32, 32, 32, 32, 32, 32] rank: [np.int64(32), np.int64(32), np.int64(32), np.int64(32), np.int64(32), np.int64(32), np.int64(32), np.int64(32)]
+S D S^-1 == -D: True
+m=0: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0061
+m=1: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0184
+m=2: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0073
+m=3: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0127
+m=4: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0083
+m=5: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0141
+m=6: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0092
+m=7: Tpsi=z^m psi True, RM=z^m MR True, M H_j in H_(j+m) True, L:V_m->V_m+4 True, K:V_m->V_-m True, e_C(L) same True, e_C(K) same True, max e=1.0065
+converse (m=3): block-built M gives T-eigenvector: True
+tr T^k other convention: [65536, 0, 0, 0, 0, 0, 0, 0, 65536]

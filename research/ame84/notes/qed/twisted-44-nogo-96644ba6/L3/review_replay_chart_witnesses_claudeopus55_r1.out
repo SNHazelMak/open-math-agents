@@ -1,0 +1,8 @@
+exact: imported sym() equals independently built T = D_0 D_1 P_pi on a random Gaussian-integer vector
+distinct flat-sets among chart points flat on 0246: 3; maximal: 2
+  y=(1, 1, 1, (-0-1j)): flat cuts 19/35; non-flat reps ['0123', '0124', '0145', '0236', '0367']; T psi = -i psi exact
+    physical Gram check: 19 of 35 cuts exactly flat; ||psi||^2 = 16384
+  y=(1, 1, 1j, 1): flat cuts 19/35; non-flat reps ['0126', '0134', '0135', '0136', '0147']; T psi = -i psi exact
+    physical Gram check: 19 of 35 cuts exactly flat; ||psi||^2 = 16384
+Each witness above lies in the flat slice of V_{-i} and satisfies the L2 equations for all its flat reps;
+so any L3 certificate must use at least one non-flat rep of EACH witness (hitting-set condition).

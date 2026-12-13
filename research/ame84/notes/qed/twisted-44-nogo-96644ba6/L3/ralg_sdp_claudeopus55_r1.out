@@ -1,0 +1,8 @@
+m=0 mu=zeta^0: status=optimal, max min-eigenvalue slack t=-5.143421107578192e-10
+m=1 mu=zeta^1: status=optimal, max min-eigenvalue slack t=-3.7041919241924667e-10
+m=2 mu=zeta^2: status=optimal, max min-eigenvalue slack t=-3.972485579087219e-10
+m=3 mu=zeta^3: status=optimal, max min-eigenvalue slack t=-3.3461041061037783e-10
+m=4 mu=zeta^4: status=optimal, max min-eigenvalue slack t=-3.923148033318188e-10
+m=5 mu=zeta^5: status=optimal, max min-eigenvalue slack t=-3.545200791792119e-10
+m=6 mu=zeta^6: status=optimal, max min-eigenvalue slack t=-3.9145421775340207e-10
+m=7 mu=zeta^7: status=optimal, max min-eigenvalue slack t=-3.331407396591117e-10

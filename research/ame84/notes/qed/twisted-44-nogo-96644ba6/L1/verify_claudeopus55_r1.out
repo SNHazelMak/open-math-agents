@@ -1,0 +1,5 @@
+exact: R orbit counts (length, holonomy exponent): [((1, 0), 2), ((1, 4), 2), ((2, 0), 2), ((2, 4), 4), ((4, 0), 28), ((4, 4), 32)]
+exact: all eight R eigenspaces have 32 orbit basis vectors
+exact: factorization, frame.sym convention, and W anticommutation on all words
+exact: T eigenphases on all 65,536 vec(u v^*) basis elements; 8192 per phase
+numerical: deviation of replay-style eig columns from orthonormality: 1.2964893710324117e-15

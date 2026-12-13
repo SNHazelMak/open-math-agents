@@ -1,0 +1,6 @@
+  coarse: 0246,0127,0235 seed 0: sum f = 9.372e-02 (1253 its)
+  coarse: 0246,0127,0235 seed 1: sum f = 9.388e-02 (1932 its)
+mu=-i [coarse: 0246,0127,0235] best sum f=9.372e-02; max error on selected cuts 1.776e-01; max over all 35 0.9971; time 96s
+  all 35 seed 0: sum f = 1.850e+01 (1985 its)
+  all 35 seed 1: sum f = 1.852e+01 (1635 its)
+mu=-i [all 35] best sum f=1.850e+01; max error on selected cuts 7.355e-01; max over all 35 0.7355; time 848s

@@ -1,0 +1,4 @@
+exact: the stated representatives cover all 35 cuts once by orbit
+exact: constructed M=4U with M M^dagger=16I and R M R^T=z^m M for all eight m
+exact: antisymmetric Pauli example has direct expectation -1, trace/256
+       -1 with the transpose and +1 without it

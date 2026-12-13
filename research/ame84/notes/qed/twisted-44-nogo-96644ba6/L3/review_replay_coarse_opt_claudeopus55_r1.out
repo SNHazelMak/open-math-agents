@@ -1,0 +1,14 @@
+NUMERICAL: objective and gradient agree; directional residual 2.71e-13
+NUMERICAL: original coarse_opt driver, iteration cap 250, args ['1,zeta,-i', '3']
+mu=1 seed 0: sum f = 9.993735e-02  errors(0246,0127,0235) = [0.181351 0.183351 0.182843]  its=250
+mu=1 seed 1: sum f = 9.952854e-02  errors(0246,0127,0235) = [0.182277 0.181007 0.18314 ]  its=250
+mu=1 seed 2: sum f = 9.876739e-02  errors(0246,0127,0235) = [0.182558 0.181493 0.180278]  its=250
+mu=1: min sum f over 3 seeds = 9.876739e-02  (31s)
+mu=zeta seed 0: sum f = 9.945317e-02  errors(0246,0127,0235) = [0.182299 0.181817 0.182106]  its=250
+mu=zeta seed 1: sum f = 9.837065e-02  errors(0246,0127,0235) = [0.181964 0.181815 0.179452]  its=250
+mu=zeta seed 2: sum f = 9.953976e-02  errors(0246,0127,0235) = [0.181116 0.184929 0.180384]  its=250
+mu=zeta: min sum f over 3 seeds = 9.837065e-02  (28s)
+mu=-i seed 0: sum f = 9.897682e-02  errors(0246,0127,0235) = [0.183726 0.180616 0.180553]  its=250
+mu=-i seed 1: sum f = 9.921478e-02  errors(0246,0127,0235) = [0.181099 0.183112 0.181351]  its=250
+mu=-i seed 2: sum f = 9.930555e-02  errors(0246,0127,0235) = [0.183656 0.181092 0.181058]  its=250
+mu=-i: min sum f over 3 seeds = 9.897682e-02  (27s)

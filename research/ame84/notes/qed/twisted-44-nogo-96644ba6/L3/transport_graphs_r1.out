@@ -1,0 +1,16 @@
+Flat cycle-cut imaginary-character graphs: 46080
+Number of maximal masks: 11
+bad orbits 0235 flat cuts 34 graph 01101112
+bad orbits 0127 flat cuts 34 graph 01101121
+bad orbits 0126 flat cuts 31 graph 10110223
+bad orbits 0124 flat cuts 31 graph 10110233
+bad orbits 0135 flat cuts 31 graph 10110112
+bad orbits 0236 flat cuts 31 graph 10111102
+bad orbits 0134,0145 flat cuts 31 graph 01011022
+bad orbits 0145,0367 flat cuts 31 graph 01010221
+bad orbits 0134,0136 flat cuts 31 graph 01011220
+bad orbits 0136,0367 flat cuts 31 graph 01010122
+bad orbits 0123,0147 flat cuts 27 graph 01010023
+Single bad-orbit possibilities: ['0124', '0126', '0127', '0135', '0235', '0236']
+2:2 reps ['0123', '0127', '0134', '0136', '0145', '0147', '0235', '0367']
+All 2:2 simultaneously possible? True

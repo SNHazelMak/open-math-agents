@@ -1,0 +1,6 @@
+NUMERICAL: objective and gradient agree; directional residual 2.71e-13
+NUMERICAL: original pair_opt driver, iteration cap 1700, args []
+mu=-i [0246+0127] sum f = 5.058e-08, errors [0.000159 0.000159], its 1700, 49s
+mu=-i [0246+0235] sum f = 7.693e-08, errors [0.000196 0.000196], its 1700, 44s
+mu=-i [0127+0235] sum f = 3.524e-08, errors [0.000133 0.000133], its 1700, 41s
+mu=-i [0246+0123] sum f = 1.964e-01, errors [0.121258 0.426313], its 1700, 39s

@@ -1,0 +1,11 @@
+NUMERICAL: objective and gradient agree; directional residual 2.71e-13
+NUMERICAL: original cutsubset_opt driver, iteration cap 100, args ['-i']
+  coarse: 0246,0127,0235 seed 0: sum f = 1.091e-01 (100 its)
+  coarse: 0246,0127,0235 seed 1: sum f = 1.089e-01 (100 its)
+mu=-i [coarse: 0246,0127,0235] best sum f=1.089e-01; max error on selected cuts 1.922e-01; max over all 35 1.0007; time 9s
+  all 35 seed 0: sum f = 1.878e+01 (100 its)
+  all 35 seed 1: sum f = 1.879e+01 (100 its)
+mu=-i [all 35] best sum f=1.878e+01; max error on selected cuts 7.373e-01; max over all 35 0.7373; time 77s
+  all except 0235 seed 0: sum f = 1.801e+01 (100 its)
+  all except 0235 seed 1: sum f = 1.800e+01 (100 its)
+mu=-i [all except 0235] best sum f=1.800e+01; max error on selected cuts 7.357e-01; max over all 35 1.0966; time 67s

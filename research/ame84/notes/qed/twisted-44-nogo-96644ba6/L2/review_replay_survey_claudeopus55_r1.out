@@ -1,0 +1,16 @@
+0123 orbit size 4
+0124 orbit size 4
+0126 orbit size 4
+0127 orbit size 1
+0134 orbit size 2
+0135 orbit size 4
+0136 orbit size 2
+0145 orbit size 2
+0147 orbit size 4
+0235 orbit size 1
+0236 orbit size 4
+0246 orbit size 1
+0367 orbit size 2
+Trace zero for all 266 distinct nonidentity weight<=4 commuting Pauli labels.
+Other such labels anticommute with a generator.
+Verified: normalized rank-four projector in T=-i has flat four-site marginals.

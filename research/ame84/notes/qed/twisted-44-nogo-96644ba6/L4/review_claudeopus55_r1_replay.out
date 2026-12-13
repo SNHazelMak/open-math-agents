@@ -1,0 +1,11 @@
+verified_s1.npy 6880649225bf4b18169d462abe08c1e53883e286d2ea35cd931cfa74a1da698e
+shared_best.npy 6880649225bf4b18169d462abe08c1e53883e286d2ea35cd931cfa74a1da698e
+best_state.npy 6880649225bf4b18169d462abe08c1e53883e286d2ea35cd931cfa74a1da698e
+cand_V1_44.npy bcab358ce780771a2cc67a5bb4aa86919b1e6bf56b021c422b515dea582cc271
+candidate distance 2.3672616087207213e-16
+signed orbits [((1, -1), 8), ((1, 1), 8), ((2, -1), 64), ((2, 1), 56), ((4, -1), 8192), ((4, 1), 8128)] dim 8192 nonzero coefficients 8192
+support 32640 including zero, 9-decimal modulus bins 8159
+T residual 1.285239034094037e-16 orbit reconstruction residual 9.74790514091755e-17
+fixed two-gate LU residual (phase removed) 3.297685765691467e-08
+archive cut range 0.4641016151377543 0.46410161513775516 max abs delta 7.771561172376096e-16
+radical cut range 0.4641016151377532 0.464101615137755 max abs delta 1.1657341758564144e-15

@@ -1,0 +1,6 @@
+EXACT: independent integer partial traces and inclusion-exclusion reproduce the Gram data.
+EXACT: normalized G_4 >= 383/512 I; hence G_4 + M*G_4 M - I >= 127/256 I for all characters.
+EXACT: literal T on the eight stabilizer columns has four two-cycles with square -1.
+EXACT: physical Gaussian-integer witness flat cuts: 0126 0127 0134 0135 0136 0137 0146 0147 0156 0167 0234 0235 0246 0247 0256 0345 0346 0347 0356
+EXACT: physical Gaussian-integer witness flat cuts: 0123 0124 0125 0127 0145 0157 0235 0236 0237 0245 0246 0257 0267 0357 0367 0456 0457 0467 0567
+EXACT: all three quartic classes and both identities verified from physical cut matrices.

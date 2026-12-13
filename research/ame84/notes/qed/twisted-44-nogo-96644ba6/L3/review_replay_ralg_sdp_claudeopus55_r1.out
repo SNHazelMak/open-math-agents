@@ -1,0 +1,10 @@
+C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\site-packages\cvxpy\problems\problem.py:1504: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+m=0 mu=zeta^0: status=optimal, max min-eigenvalue slack t=-4.028499580298351e-10
+m=1 mu=zeta^1: status=optimal, max min-eigenvalue slack t=-3.7746210886679104e-10
+m=2 mu=zeta^2: status=optimal, max min-eigenvalue slack t=-3.9145787066758395e-10
+m=3 mu=zeta^3: status=optimal, max min-eigenvalue slack t=-3.424952119751755e-10
+m=4 mu=zeta^4: status=optimal, max min-eigenvalue slack t=-3.9973571432349855e-10
+m=5 mu=zeta^5: status=optimal, max min-eigenvalue slack t=-3.188477613659656e-10
+m=6 mu=zeta^6: status=optimal, max min-eigenvalue slack t=-2.0269609675796002e-10
+m=7 mu=zeta^7: status=optimal_inaccurate, max min-eigenvalue slack t=-2.480767753662289e-09

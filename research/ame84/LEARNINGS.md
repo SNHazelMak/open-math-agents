@@ -654,3 +654,20 @@ with a saved counterexample. Outputs go to `notes/qed/<slug>-<run>/`. Run `96644
 no AME(8,4) state lies in V = ker(T + iI), T = D_0 D_1 P_(0 4 2 6)(1 3 7 5); stretch goal: the sharp bound 2√3 − 3.
 **The search lane is paused on purpose** (census floors ≈ 0.74 and code neighbours ≥ 0.4641, so a third census round is very likely
 flat) to keep budget for the proof. Spend about 12,635 of 16,000; QED reserve 2,000.
+
+**2026-12-12 ~19:00 Pacific: QED run `96644ba6` stopped at its 2,000 limit (2,026 credits, 19 agents), in round 2 on L3.**
+Decomposition (Sol) gave four lemmas (`notes/qed/twisted-44-nogo-96644ba6/plan.md`). Round 1: both provers (Opus, Astra) on every
+lemma, each checked by the other family:
+- **L1 (proved, accepted by both verifiers):** equal spectral blocks and equivalent characters for the T-action.
+- **L2 (proved, with an exact orbit census):** a unit vector of V_μ that is flat on the cycle cut 0246|1357 corresponds to
+  U = 16 F_A(ψ) with **eight unitary blocks** U_j : H_j → H_{j+m}, and it is AME iff tr(U† P U Q^T) = 0 for all the
+  required non-identity Pauli strings (a coupled quadratic system). Covers all eight characters μ, including μ = −i.
+- **L4 (proved):** stability. Any certified positive margin on the flat slice transfers to all of V_μ (factor δ/33),
+  including singular cycle flattenings.
+- **L3 (OPEN, the riskiest step):** for μ = −i, no block unitary U satisfies every trace equation of L2. Both provers produced
+  only partial results: exact witnesses for proper subsets of the equations, a positive bound on a 4-dimensional stabiliser
+  chart, and a transport SDP that is only a relaxation. Both verifiers: gap, no errors, no counterexample.
+**Status: the twisted (4,4) symmetry no-go is reduced to one clean algebraic lemma (L3).** If L3 holds (for example via an
+exact SOS or Gröbner certificate, or a rigorous positive margin on the compact unitary slice), L1 + L2 + L4 give the no-go
+for V. Lesson: L3 is a finite polynomial system over a compact unitary group, better suited to an exact or certified
+computation than to another free-form prover round. Spend about **14,661 of 16,000**; about 1,339 remain.

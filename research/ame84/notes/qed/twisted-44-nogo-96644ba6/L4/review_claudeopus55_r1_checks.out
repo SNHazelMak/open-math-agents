@@ -1,0 +1,12 @@
+Exact: signed half-shift traces [256, 0, 0, 0, 0, 0, 0, 0]
+Exact: T = R tensor R on all 65,536 computational words
+Exact: all cut-orbit representatives, including 0246
+Exact: signed-orbit eigenvector phases and eight multiplicities of 32
+Numerical: zeta^0, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^1, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^2, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^3, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^4, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^5, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^6, ranks 1, 255, 256; all 70 oriented cuts pass
+Numerical: zeta^7, ranks 1, 255, 256; all 70 oriented cuts pass

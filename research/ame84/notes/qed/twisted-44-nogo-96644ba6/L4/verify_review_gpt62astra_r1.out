@@ -1,0 +1,71 @@
+conv 1: T == R (x) R in ordered halves: True
+conv 1: R^4 == D^(x)4: True
+conv 1: R^8 == I: True
+conv 1: tr R^k, k=0..8: [256, 0, 0, 0, 0, 0, 0, 0, 256]
+conv 2: T == R (x) R in ordered halves: True
+conv 2: R^4 == D^(x)4: True
+conv 2: R^8 == I: True
+conv 2: tr R^k, k=0..8: [256, 0, 0, 0, 0, 0, 0, 0, 256]
+numerical: orthonormal eigenbasis error 1.4432946653674277e-15
+m=0 random               eA=9.9462e-01 |psi-phi|/eA=0.5535 E(psi)=1.0059e+00 E(phi)=9.9846e-01 E(phi)/E(psi)=0.993 eA(phi)=2.2e-15
+m=0 three zero blocks    eA=1.5093e+00 |psi-phi|/eA=0.5391 E(psi)=1.5093e+00 E(phi)=1.0105e+00 E(phi)/E(psi)=0.670 eA(phi)=2.1e-15
+m=0 one nonzero block    eA=3.8431e+00 |psi-phi|/eA=0.3078 E(psi)=3.8431e+00 E(phi)=1.0124e+00 E(phi)/E(psi)=0.263 eA(phi)=2.0e-15
+m=0 rank-5 blocks        eA=2.6934e+00 |psi-phi|/eA=0.4132 E(psi)=2.6934e+00 E(phi)=1.0048e+00 E(phi)/E(psi)=0.373 eA(phi)=1.4e-15
+m=0 flat + 1e-3          eA=1.1367e-02 |psi-phi|/eA=0.5000 E(psi)=1.0050e+00 E(phi)=1.0050e+00 E(phi)/E(psi)=1.000 eA(phi)=2.2e-15
+m=0 flat + 1e-1          eA=7.9602e-01 |psi-phi|/eA=0.5500 E(psi)=1.0058e+00 E(phi)=1.0070e+00 E(phi)/E(psi)=1.001 eA(phi)=2.3e-15
+m=0 one dominant block   eA=3.8753e+00 |psi-phi|/eA=0.2902 E(psi)=3.8753e+00 E(phi)=1.0005e+00 E(phi)/E(psi)=0.258 eA(phi)=2.1e-15
+m=1 random               eA=9.9069e-01 |psi-phi|/eA=0.5512 E(psi)=1.0118e+00 E(phi)=9.9994e-01 E(phi)/E(psi)=0.988 eA(phi)=2.1e-15
+m=1 three zero blocks    eA=1.4623e+00 |psi-phi|/eA=0.5533 E(psi)=1.4623e+00 E(phi)=1.0064e+00 E(phi)/E(psi)=0.688 eA(phi)=2.1e-15
+m=1 one nonzero block    eA=3.9548e+00 |psi-phi|/eA=0.2994 E(psi)=3.9548e+00 E(phi)=1.0058e+00 E(phi)/E(psi)=0.254 eA(phi)=2.0e-15
+m=1 rank-5 blocks        eA=2.6474e+00 |psi-phi|/eA=0.4198 E(psi)=2.6474e+00 E(phi)=1.0079e+00 E(phi)/E(psi)=0.381 eA(phi)=1.4e-15
+m=1 flat + 1e-3          eA=1.1302e-02 |psi-phi|/eA=0.5000 E(psi)=1.0234e+00 E(phi)=1.0232e+00 E(phi)/E(psi)=1.000 eA(phi)=2.2e-15
+m=1 flat + 1e-1          eA=7.9181e-01 |psi-phi|/eA=0.5462 E(psi)=1.0051e+00 E(phi)=1.0048e+00 E(phi)/E(psi)=1.000 eA(phi)=2.2e-15
+m=1 one dominant block   eA=3.8890e+00 |psi-phi|/eA=0.2886 E(psi)=3.8890e+00 E(phi)=1.0057e+00 E(phi)/E(psi)=0.259 eA(phi)=2.2e-15
+m=2 random               eA=9.9649e-01 |psi-phi|/eA=0.5500 E(psi)=1.0020e+00 E(phi)=9.9887e-01 E(phi)/E(psi)=0.997 eA(phi)=2.1e-15
+m=2 three zero blocks    eA=1.4746e+00 |psi-phi|/eA=0.5484 E(psi)=1.4746e+00 E(phi)=1.0066e+00 E(phi)/E(psi)=0.683 eA(phi)=2.2e-15
+m=2 one nonzero block    eA=3.9257e+00 |psi-phi|/eA=0.3016 E(psi)=3.9257e+00 E(phi)=1.0011e+00 E(phi)/E(psi)=0.255 eA(phi)=2.0e-15
+m=2 rank-5 blocks        eA=2.6650e+00 |psi-phi|/eA=0.4172 E(psi)=2.6650e+00 E(phi)=1.0070e+00 E(phi)/E(psi)=0.378 eA(phi)=1.4e-15
+m=2 flat + 1e-3          eA=1.1363e-02 |psi-phi|/eA=0.5000 E(psi)=1.0010e+00 E(phi)=1.0010e+00 E(phi)/E(psi)=1.000 eA(phi)=2.2e-15
+m=2 flat + 1e-1          eA=7.9001e-01 |psi-phi|/eA=0.5482 E(psi)=1.0081e+00 E(phi)=1.0063e+00 E(phi)/E(psi)=0.998 eA(phi)=2.3e-15
+m=2 one dominant block   eA=3.8113e+00 |psi-phi|/eA=0.2942 E(psi)=3.8113e+00 E(phi)=1.0063e+00 E(phi)/E(psi)=0.264 eA(phi)=2.2e-15
+m=3 random               eA=9.9397e-01 |psi-phi|/eA=0.5479 E(psi)=1.0084e+00 E(phi)=1.0027e+00 E(phi)/E(psi)=0.994 eA(phi)=2.3e-15
+m=3 three zero blocks    eA=1.4654e+00 |psi-phi|/eA=0.5511 E(psi)=1.4654e+00 E(phi)=1.0000e+00 E(phi)/E(psi)=0.682 eA(phi)=2.2e-15
+m=3 one nonzero block    eA=3.8703e+00 |psi-phi|/eA=0.3051 E(psi)=3.8703e+00 E(phi)=1.0013e+00 E(phi)/E(psi)=0.259 eA(phi)=2.1e-15
+m=3 rank-5 blocks        eA=2.6903e+00 |psi-phi|/eA=0.4137 E(psi)=2.6903e+00 E(phi)=1.0010e+00 E(phi)/E(psi)=0.372 eA(phi)=1.4e-15
+m=3 flat + 1e-3          eA=1.1321e-02 |psi-phi|/eA=0.5000 E(psi)=1.0021e+00 E(phi)=1.0021e+00 E(phi)/E(psi)=1.000 eA(phi)=2.2e-15
+m=3 flat + 1e-1          eA=8.0146e-01 |psi-phi|/eA=0.5473 E(psi)=1.0054e+00 E(phi)=1.0039e+00 E(phi)/E(psi)=0.998 eA(phi)=2.1e-15
+m=3 one dominant block   eA=3.8325e+00 |psi-phi|/eA=0.2929 E(psi)=3.8325e+00 E(phi)=1.0078e+00 E(phi)/E(psi)=0.263 eA(phi)=2.1e-15
+m=4 random               eA=9.9817e-01 |psi-phi|/eA=0.5518 E(psi)=1.0085e+00 E(phi)=1.0069e+00 E(phi)/E(psi)=0.998 eA(phi)=2.1e-15
+m=4 three zero blocks    eA=1.4949e+00 |psi-phi|/eA=0.5428 E(psi)=1.4949e+00 E(phi)=1.0012e+00 E(phi)/E(psi)=0.670 eA(phi)=2.2e-15
+m=4 one nonzero block    eA=3.8677e+00 |psi-phi|/eA=0.3059 E(psi)=3.8677e+00 E(phi)=1.0048e+00 E(phi)/E(psi)=0.260 eA(phi)=2.0e-15
+m=4 rank-5 blocks        eA=2.7399e+00 |psi-phi|/eA=0.4071 E(psi)=2.7399e+00 E(phi)=1.0066e+00 E(phi)/E(psi)=0.367 eA(phi)=1.4e-15
+m=4 flat + 1e-3          eA=1.1156e-02 |psi-phi|/eA=0.5000 E(psi)=1.0028e+00 E(phi)=1.0029e+00 E(phi)/E(psi)=1.000 eA(phi)=2.3e-15
+m=4 flat + 1e-1          eA=7.8639e-01 |psi-phi|/eA=0.5499 E(psi)=1.0067e+00 E(phi)=1.0046e+00 E(phi)/E(psi)=0.998 eA(phi)=2.1e-15
+m=4 one dominant block   eA=3.9099e+00 |psi-phi|/eA=0.2880 E(psi)=3.9099e+00 E(phi)=1.0003e+00 E(phi)/E(psi)=0.256 eA(phi)=2.2e-15
+m=5 random               eA=9.7970e-01 |psi-phi|/eA=0.5595 E(psi)=1.0066e+00 E(phi)=9.9800e-01 E(phi)/E(psi)=0.992 eA(phi)=2.2e-15
+m=5 three zero blocks    eA=1.4884e+00 |psi-phi|/eA=0.5443 E(psi)=1.4884e+00 E(phi)=1.0028e+00 E(phi)/E(psi)=0.674 eA(phi)=2.0e-15
+m=5 one nonzero block    eA=3.9281e+00 |psi-phi|/eA=0.3011 E(psi)=3.9281e+00 E(phi)=1.0044e+00 E(phi)/E(psi)=0.256 eA(phi)=2.1e-15
+m=5 rank-5 blocks        eA=2.7123e+00 |psi-phi|/eA=0.4103 E(psi)=2.7123e+00 E(phi)=1.0031e+00 E(phi)/E(psi)=0.370 eA(phi)=1.4e-15
+m=5 flat + 1e-3          eA=1.1478e-02 |psi-phi|/eA=0.5000 E(psi)=1.0123e+00 E(phi)=1.0124e+00 E(phi)/E(psi)=1.000 eA(phi)=2.2e-15
+m=5 flat + 1e-1          eA=7.9244e-01 |psi-phi|/eA=0.5474 E(psi)=1.0106e+00 E(phi)=1.0054e+00 E(phi)/E(psi)=0.995 eA(phi)=2.2e-15
+m=5 one dominant block   eA=3.8802e+00 |psi-phi|/eA=0.2901 E(psi)=3.8802e+00 E(phi)=1.0010e+00 E(phi)/E(psi)=0.258 eA(phi)=2.1e-15
+m=6 random               eA=1.0074e+00 |psi-phi|/eA=0.5474 E(psi)=1.0099e+00 E(phi)=9.9954e-01 E(phi)/E(psi)=0.990 eA(phi)=2.2e-15
+m=6 three zero blocks    eA=1.4901e+00 |psi-phi|/eA=0.5446 E(psi)=1.4901e+00 E(phi)=1.0020e+00 E(phi)/E(psi)=0.672 eA(phi)=2.1e-15
+m=6 one nonzero block    eA=3.9278e+00 |psi-phi|/eA=0.3018 E(psi)=3.9278e+00 E(phi)=1.0097e+00 E(phi)/E(psi)=0.257 eA(phi)=2.1e-15
+m=6 rank-5 blocks        eA=2.6973e+00 |psi-phi|/eA=0.4126 E(psi)=2.6973e+00 E(phi)=1.0071e+00 E(phi)/E(psi)=0.373 eA(phi)=1.4e-15
+m=6 flat + 1e-3          eA=1.1380e-02 |psi-phi|/eA=0.5001 E(psi)=1.0064e+00 E(phi)=1.0064e+00 E(phi)/E(psi)=1.000 eA(phi)=2.3e-15
+m=6 flat + 1e-1          eA=8.0438e-01 |psi-phi|/eA=0.5467 E(psi)=1.0131e+00 E(phi)=1.0085e+00 E(phi)/E(psi)=0.996 eA(phi)=2.3e-15
+m=6 one dominant block   eA=3.8926e+00 |psi-phi|/eA=0.2890 E(psi)=3.8926e+00 E(phi)=1.0072e+00 E(phi)/E(psi)=0.259 eA(phi)=2.1e-15
+m=7 random               eA=9.9385e-01 |psi-phi|/eA=0.5500 E(psi)=1.0050e+00 E(phi)=1.0081e+00 E(phi)/E(psi)=1.003 eA(phi)=2.1e-15
+m=7 three zero blocks    eA=1.4971e+00 |psi-phi|/eA=0.5434 E(psi)=1.4971e+00 E(phi)=1.0024e+00 E(phi)/E(psi)=0.670 eA(phi)=2.1e-15
+m=7 one nonzero block    eA=3.9528e+00 |psi-phi|/eA=0.2998 E(psi)=3.9528e+00 E(phi)=1.0101e+00 E(phi)/E(psi)=0.256 eA(phi)=1.9e-15
+m=7 rank-5 blocks        eA=2.7771e+00 |psi-phi|/eA=0.4016 E(psi)=2.7771e+00 E(phi)=1.0055e+00 E(phi)/E(psi)=0.362 eA(phi)=1.4e-15
+m=7 flat + 1e-3          eA=1.1435e-02 |psi-phi|/eA=0.5000 E(psi)=9.9917e-01 E(phi)=9.9919e-01 E(phi)/E(psi)=1.000 eA(phi)=2.3e-15
+m=7 flat + 1e-1          eA=7.8290e-01 |psi-phi|/eA=0.5487 E(psi)=1.0064e+00 E(phi)=1.0072e+00 E(phi)/E(psi)=1.001 eA(phi)=2.2e-15
+m=7 one dominant block   eA=3.7871e+00 |psi-phi|/eA=0.2965 E(psi)=3.7871e+00 E(phi)=1.0035e+00 E(phi)/E(psi)=0.265 eA(phi)=2.1e-15
+max sector residual |T v - mu v|: 1.0577180892498354e-15
+max flatness residual of U and unit-norm residual of phi: 2.2204601845832047e-15
+max |psi-phi| / e_A(psi) (claim <= 1): 0.5594747075342036
+max over cuts of e_C(phi)-e_C(psi)-32|psi-phi| and -32 e_A(psi) (claim <= 0): -0.17844827387250933
+max E(phi)/E(psi) (claim <= 33): 1.0031088513454864
+max |e_C - e_pi(C)| on sector vectors: 4.440892098500626e-16
