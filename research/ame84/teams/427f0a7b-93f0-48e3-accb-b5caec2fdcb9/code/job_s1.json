@@ -1,0 +1,1 @@
+{"script": "code_slice.py", "args": ["--minutes", "43.5", "--seed", "1", "--restarts0", "400", "--restarts", "30"]}

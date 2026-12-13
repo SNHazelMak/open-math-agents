@@ -1,0 +1,23 @@
+{
+ "best_state_err": 0.46410161513775494,
+ "best_src": "evo/best_state.npy",
+ "classes": 34,
+ "evaluated": 2,
+ "below_c": 0,
+ "best_logical": 0.4641016151377481,
+ "best_fs": [
+  3582
+ ],
+ "idx4": 0,
+ "endpoint_values_low": [
+  [
+   0.464102,
+   8
+  ],
+  [
+   0.492168,
+   6
+  ]
+ ],
+ "seconds": 97.85001635551453
+}

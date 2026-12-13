@@ -1,0 +1,56 @@
+{"stage": "support_audit", "support_automorphisms": {"(1, 1, 1, 1, 1, 1, 1, 1)": 1, "(2, 2, 2, 1, 1)": 12, "(3, 3, 1, 1)": 8, "(4, 4)": 6, "(8,)": 12, "(6, 2)": 8, "(2, 2, 2, 2)": 1}, "weight_le4": 0, "power_veto_by_s1_cap": {"128": 93, "64": 49}}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restart": 0, "initial": 1.1422429241004837, "graph_rank_cost": 12}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restart": 1, "initial": 1.161548618581691, "graph_rank_cost": 12}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restart": 2, "initial": 1.170891793101049, "graph_rank_cost": 12}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restricted": 0.7425420616724736, "released": 0.7399352410433667, "drop": 0.0026068206291068874, "seconds": 25.452999999994063}
+{"cycles": "(6, 2)", "twists": "AA", "mu_turns": "0", "dimension": 5504, "restart": 0, "initial": 1.4708235754143213, "graph_rank_cost": 9}
+{"cycles": "(6, 2)", "twists": "AA", "mu_turns": "0", "dimension": 5504, "restart": 1, "initial": 1.1423359401706763, "graph_rank_cost": 9}
+{"cycles": "(6, 2)", "twists": "AA", "mu_turns": "0", "dimension": 5504, "restart": 2, "initial": 1.3343645999700149, "graph_rank_cost": 9}
+{"cycles": "(6, 2)", "twists": "AA", "mu_turns": "0", "dimension": 5504, "restricted": 0.748731907065749, "released": 0.7430616969264655, "drop": 0.0056702101392834825, "seconds": 47.530999999988126}
+{"cycles": "(4, 4)", "twists": "AA", "mu_turns": "0", "dimension": 8192, "restart": 0, "initial": 1.6065319155133007, "graph_rank_cost": 8}
+{"cycles": "(4, 4)", "twists": "AA", "mu_turns": "0", "dimension": 8192, "restart": 1, "initial": 1.1108828398779915, "graph_rank_cost": 11}
+{"cycles": "(4, 4)", "twists": "AA", "mu_turns": "0", "dimension": 8192, "restart": 2, "initial": 1.3535240389899352, "graph_rank_cost": 12}
+{"cycles": "(4, 4)", "twists": "AA", "mu_turns": "0", "dimension": 8192, "restricted": 0.7484211819060319, "released": 0.7433133866374247, "drop": 0.005107795268607163, "seconds": 75.65599999998813}
+{"cycles": "(3, 3, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 11008, "restart": 0, "initial": 1.2156823945577264, "graph_rank_cost": 13}
+{"cycles": "(3, 3, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 11008, "restart": 1, "initial": 1.1115712605027526, "graph_rank_cost": 13}
+{"cycles": "(3, 3, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 11008, "restart": 2, "initial": 1.158476370867613, "graph_rank_cost": 14}
+{"cycles": "(3, 3, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 11008, "restricted": 0.7393101495933136, "released": 0.7299323313188252, "drop": 0.00937781827448847, "seconds": 98.98399999999674}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAA", "mu_turns": "0", "dimension": 16384, "restart": 0, "initial": 1.6375378731721242, "graph_rank_cost": 11}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAA", "mu_turns": "0", "dimension": 16384, "restart": 1, "initial": 1.7889122927315808, "graph_rank_cost": 14}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAA", "mu_turns": "0", "dimension": 16384, "restart": 2, "initial": 1.0853194145944012, "graph_rank_cost": 15}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAA", "mu_turns": "0", "dimension": 16384, "restricted": 0.7323961908788217, "released": 0.6962538949234502, "drop": 0.03614229595537144, "seconds": 132.625}
+{"cycles": "(7, 1)", "twists": "AI", "mu_turns": "0", "dimension": 4688, "restart": 0, "initial": 1.238347926175019, "graph_rank_cost": 21}
+{"cycles": "(7, 1)", "twists": "AI", "mu_turns": "0", "dimension": 4688, "restart": 1, "initial": 1.2620527326748032, "graph_rank_cost": 21}
+{"cycles": "(7, 1)", "twists": "AI", "mu_turns": "0", "dimension": 4688, "restart": 2, "initial": 1.0686778939310961, "graph_rank_cost": 21}
+{"cycles": "(7, 1)", "twists": "AI", "mu_turns": "0", "dimension": 4688, "restricted": 0.7434536681971676, "released": 0.7406882837999876, "drop": 0.002765384397179993, "seconds": 155.1409999999887}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 6656, "restart": 0, "initial": 3.0745890693102274, "graph_rank_cost": 75}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 6656, "restart": 1, "initial": 2.041777546321579, "graph_rank_cost": 75}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 6656, "restart": 2, "initial": 1.9512855683554553, "graph_rank_cost": 75}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAAA", "mu_turns": "0", "dimension": 6656, "restricted": 0.7562655075113449, "released": 0.7543180642578945, "drop": 0.0019474432534504205, "seconds": 175.70299999999406}
+{"cycles": "(8,)", "twists": "I", "mu_turns": "0", "dimension": 8230, "restart": 0, "initial": 1.0651414970991608, "graph_rank_cost": 12}
+{"cycles": "(8,)", "twists": "I", "mu_turns": "0", "dimension": 8230, "restart": 1, "initial": 1.0161036068677018, "graph_rank_cost": 12}
+{"cycles": "(8,)", "twists": "I", "mu_turns": "0", "dimension": 8230, "restart": 2, "initial": 1.0865277900619277, "graph_rank_cost": 12}
+{"cycles": "(8,)", "twists": "I", "mu_turns": "0", "dimension": 8230, "restricted": 0.7430594996035769, "released": 0.7396662006725612, "drop": 0.003393298931015698, "seconds": 198.125}
+{"cycles": "(6, 2)", "twists": "AI", "mu_turns": "0", "dimension": 5504, "restart": 0, "initial": 1.4521978615807638, "graph_rank_cost": 9}
+{"cycles": "(6, 2)", "twists": "AI", "mu_turns": "0", "dimension": 5504, "restart": 1, "initial": 1.1614651979722388, "graph_rank_cost": 9}
+{"cycles": "(6, 2)", "twists": "AI", "mu_turns": "0", "dimension": 5504, "restart": 2, "initial": 1.3180798881946156, "graph_rank_cost": 9}
+{"cycles": "(6, 2)", "twists": "AI", "mu_turns": "0", "dimension": 5504, "restricted": 0.748562483241956, "released": 0.7427323426945044, "drop": 0.005830140547451568, "seconds": 218.46899999999732}
+{"cycles": "(4, 4)", "twists": "II", "mu_turns": "0", "dimension": 16456, "restart": 0, "initial": 1.5255953975933543, "graph_rank_cost": 11}
+{"cycles": "(4, 4)", "twists": "II", "mu_turns": "0", "dimension": 16456, "restart": 1, "initial": 1.2453246018187452, "graph_rank_cost": 12}
+{"cycles": "(4, 4)", "twists": "II", "mu_turns": "0", "dimension": 16456, "restart": 2, "initial": 1.1668863217666736, "graph_rank_cost": 11}
+{"cycles": "(4, 4)", "twists": "II", "mu_turns": "0", "dimension": 16456, "restricted": 0.7487077806517297, "released": 0.7426341554777518, "drop": 0.006073625173977915, "seconds": 260.10899999999674}
+{"cycles": "(3, 3, 1, 1)", "twists": "AIAA", "mu_turns": "0", "dimension": 11008, "restart": 0, "initial": 1.9142235833583887, "graph_rank_cost": 14}
+{"cycles": "(3, 3, 1, 1)", "twists": "AIAA", "mu_turns": "0", "dimension": 11008, "restart": 1, "initial": 1.2378593848818755, "graph_rank_cost": 13}
+{"cycles": "(3, 3, 1, 1)", "twists": "AIAA", "mu_turns": "0", "dimension": 11008, "restart": 2, "initial": 1.128768848718161, "graph_rank_cost": 13}
+{"cycles": "(3, 3, 1, 1)", "twists": "AIAA", "mu_turns": "0", "dimension": 11008, "restricted": 0.7450936001357558, "released": 0.7395841674487245, "drop": 0.0055094326870313015, "seconds": 291.4059999999881}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAI", "mu_turns": "0", "dimension": 16384, "restart": 0, "initial": 1.681001890406608, "graph_rank_cost": 14}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAI", "mu_turns": "0", "dimension": 16384, "restart": 1, "initial": 1.6316428957282323, "graph_rank_cost": 15}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAI", "mu_turns": "0", "dimension": 16384, "restart": 2, "initial": 1.1028007598702196, "graph_rank_cost": 15}
+{"cycles": "(2, 2, 2, 2)", "twists": "AAAI", "mu_turns": "0", "dimension": 16384, "restricted": 0.7477856015302647, "released": 0.7429304379514692, "drop": 0.004855163578795563, "seconds": 329.48399999999674}
+{"cycles": "(7, 1)", "twists": "AA", "mu_turns": "0", "dimension": 4688, "restart": 0, "initial": 1.0765916528723682, "graph_rank_cost": 21}
+{"cycles": "(7, 1)", "twists": "AA", "mu_turns": "0", "dimension": 4688, "restart": 1, "initial": 1.43432338975683, "graph_rank_cost": 21}
+{"cycles": "(7, 1)", "twists": "AA", "mu_turns": "0", "dimension": 4688, "restart": 2, "initial": 1.1878356131004861, "graph_rank_cost": 21}
+{"cycles": "(7, 1)", "twists": "AA", "mu_turns": "0", "dimension": 4688, "restricted": 0.7433498045983497, "released": 0.7402235464861253, "drop": 0.003126258112224334, "seconds": 348.2189999999973}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAII", "mu_turns": "0", "dimension": 6656, "restart": 0, "initial": 3.3323007816506225, "graph_rank_cost": 75}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAII", "mu_turns": "0", "dimension": 6656, "restart": 1, "initial": 2.868389796284947, "graph_rank_cost": 75}
+{"cycles": "(5, 1, 1, 1)", "twists": "AAII", "mu_turns": "0", "dimension": 6656, "restart": 2, "initial": 1.9691529937125802, "graph_rank_cost": 75}

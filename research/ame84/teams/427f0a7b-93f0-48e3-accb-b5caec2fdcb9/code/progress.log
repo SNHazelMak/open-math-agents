@@ -1,0 +1,46 @@
+[     0.3s] SAVED best_state max_err=0.4641016151377549 from evo/best_state.npy
+[     0.3s] incumbent 0.4641016151377549; target c=0.4641016151377544
+[    81.5s] PHASE1 code0: min stab weight 5, 48 logical ops, logical minimax 0.4641016151377415 (engine 0.4641016151377564); endpoint histogram [(0.464102, 270), (0.464103, 1), (0.492168, 128), (0.499935, 1)]
+[   178.3s] step 36: evaluated 10, fatal 26, below c 0, cur 0.4641016151, best code 0.464101615138, best state 0.46410161513775
+[   276.2s] step 78: evaluated 20, fatal 58, below c 0, cur 0.4921677799, best code 0.464101615138, best state 0.46410161513775
+[   384.7s] step 123: evaluated 30, fatal 93, below c 0, cur 0.4921677799, best code 0.464101615138, best state 0.46410161513775
+[   430.8s] step 200: evaluated 35, fatal 165, cur 0.4921677799, best code 0.4641016151
+[   469.8s] step 222: evaluated 40, fatal 182, below c 0, cur 0.4921677799, best code 0.464101615138, best state 0.46410161513775
+[   569.8s] step 327: evaluated 50, fatal 277, below c 0, cur 0.4921677799, best code 0.464101615138, best state 0.46410161513775
+[   659.1s] step 400: evaluated 59, fatal 341, cur 0.4921677799, best code 0.4641016151
+[   671.3s] step 412: evaluated 60, fatal 352, below c 0, cur 0.4921677799, best code 0.464101615138, best state 0.46410161513775
+[   757.1s] step 509: evaluated 70, fatal 439, below c 0, cur 0.4921677799, best code 0.464101615138, best state 0.46410161513775
+[   849.5s] step 600: evaluated 80, fatal 520, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[   962.0s] step 749: evaluated 90, fatal 659, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[   982.9s] step 800: evaluated 92, fatal 708, cur 0.5773502692, best code 0.4641016151
+[  1064.9s] step 963: evaluated 100, fatal 863, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1065.9s] step 1000: evaluated 100, fatal 900, cur 0.5773502692, best code 0.4641016151
+[  1169.3s] step 1159: evaluated 110, fatal 1049, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1189.0s] step 1200: evaluated 112, fatal 1088, cur 0.5773502692, best code 0.4641016151
+[  1274.1s] step 1347: evaluated 120, fatal 1227, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1308.1s] step 1400: evaluated 123, fatal 1277, cur 0.5773502692, best code 0.4641016151
+[  1387.8s] step 1540: evaluated 130, fatal 1410, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1449.3s] step 1600: evaluated 136, fatal 1464, cur 0.5773502692, best code 0.4641016151
+[  1489.2s] step 1686: evaluated 140, fatal 1546, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1575.9s] step 1800: evaluated 146, fatal 1654, cur 0.5773502692, best code 0.4641016151
+[  1631.2s] step 1878: evaluated 150, fatal 1728, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1663.2s] step 2000: evaluated 153, fatal 1847, cur 0.5773502692, best code 0.4641016151
+[  1747.3s] step 2117: evaluated 160, fatal 1957, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1824.7s] step 2200: evaluated 167, fatal 2033, cur 0.5773502692, best code 0.4641016151
+[  1851.7s] step 2215: evaluated 170, fatal 2045, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1950.1s] step 2356: evaluated 180, fatal 2176, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  1972.5s] step 2400: evaluated 182, fatal 2218, cur 0.5773502692, best code 0.4641016151
+[  2015.1s] late release of best non-c code state (logical 0.492167779929, step 28)
+[  2018.9s] release beta=200.0 -> max_err 0.496032207051
+[  2026.3s] release beta=800.0 -> max_err 0.493156041822
+[  2031.2s] release beta=3000.0 -> max_err 0.492433359565
+[  2078.2s] step 2571: evaluated 190, fatal 2380, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  2078.8s] step 2600: evaluated 190, fatal 2409, cur 0.5773502692, best code 0.4641016151
+[  2165.0s] step 2800: evaluated 198, fatal 2601, cur 0.5773502692, best code 0.4641016151
+[  2185.1s] step 2830: evaluated 200, fatal 2629, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  2244.2s] step 3000: evaluated 206, fatal 2793, cur 0.5773502692, best code 0.4641016151
+[  2294.4s] step 3062: evaluated 210, fatal 2851, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  2335.8s] step 3200: evaluated 213, fatal 2986, cur 0.5773502692, best code 0.4641016151
+[  2417.5s] step 3318: evaluated 220, fatal 3097, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  2512.6s] step 3440: evaluated 230, fatal 3209, below c 0, cur 0.5773502692, best code 0.464101615138, best state 0.46410161513775
+[  2555.2s] DONE {'best_state_err': 0.46410161513775494, 'best_src': 'evo/best_state.npy', 'code0_logical': np.float64(0.46410161513774145), 'best_code_err': np.float64(0.46410161513774145), 'best_code': [(0, 12699, 2), (0, 39729, 2), (4097, 2430, 2), (68, 18224, 2), (10, 7217, 2), (49155, 217, 3), (43010, 6647, 2), (33795, 261, 3), (41474, 6180, 2), (41220, 22053, 1), (8320, 18480, 0), (32800, 135, 2), (40980, 2214, 3)], 'evaluated': 234, 'fatal': 3279, 'below_c': 0, 'seconds': 2555.197146177292}

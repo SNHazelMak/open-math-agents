@@ -1,0 +1,5 @@
+{"stage": "support_audit", "support_automorphisms": {"(1, 1, 1, 1, 1, 1, 1, 1)": 1, "(2, 2, 2, 1, 1)": 12, "(3, 3, 1, 1)": 8, "(4, 4)": 6, "(8,)": 12, "(6, 2)": 8, "(2, 2, 2, 2)": 1}, "weight_le4": 0}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restart": 0, "initial": 1.5152935162534615, "graph_rank_cost": 20}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restart": 1, "initial": 1.088165624272377, "graph_rank_cost": 16}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restart": 2, "initial": 1.1014329279937558, "graph_rank_cost": 23}
+{"cycles": "(8,)", "twists": "A", "mu_turns": "0", "dimension": 4096, "restricted": 0.8772520181323487, "released": 0.8313507980327733, "drop": 0.04590122009957531, "seconds": 3.610000000000582}

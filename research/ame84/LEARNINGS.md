@@ -622,3 +622,20 @@ eigenspaces over all cycle types, twists and eigenvalues, from random starts ins
 overall stays 3. Spend about 12,092 of 16,000.
 
 **2026-12-12 16:39 Pacific: user suggestion recorded.** Try the QED multi-agent proof harness (arXiv 2604.24021) next if things stall: decomposition, then parallel multi-model provers, then cross-family verification for each lemma. Plan and targets are in `orchestrator/automation_prompt.md` (Approach history).
+
+**2026-12-12 ~16:55 Pacific: census run `427f0a7b`, session 1 (counted round) flat.** Both teams returned the incumbent
+(sha bf4139a1). Census (Astra): 9,447 labelled twisted sectors reduce to 297 representatives. **Exact claim (unrefereed):
+174 representatives cannot contain an AME(8,4) state** (Schmidt-rank caps per cut), 142 cannot beat the incumbent (error ≥ 1),
+123 are unexcluded. The lowest restricted floor is about 0.762 ((8) sector), and release to the full space gives about 0.756: far from 0.4641.
+Code (Opus): the logical minimax over the **full 8-dimensional** logical space of ψ\*'s code is 2√3 − 3 (270 of 400 restarts;
+other endpoints 0.4922). 234 neighbouring codes were evaluated and 3,279 rejected (a stabiliser of weight ≤ 4 forces error ≥ 1);
+none went below c. Streaks: approach (census) **1**, overall **4**.
+
+**Prior-work check for the sector bound (user question).** Board notes cover only *plain* permutation symmetry (14/21 cycle
+types excluded by isospectrality; (4,4) survives), plus numerical (4,4)-symmetric simulated annealing and timed-out SAT on
+(4,4)-symmetric 2-local phase states. Nothing covers LU-twisted symmetries. The wiki failure list is empty. The newest upstream
+reference (Bevins & Bidav, arXiv:2608.05781) constructs AME(12,5), (17,11), (17,13), (18,11) and (18,13), not (8,4), so the
+problem is still open. A proof of the 2√3 − 3 floor on V would appear to be new: the first multi-cut symmetry obstruction for a
+surviving cycle type (Prop 3.3 shows single cuts cannot give it). It is a partial result, not a Left to Solve solution.
+Plan: when `427f0a7b` finishes, register `ame84-qed` and run it on (a) the sector bound, then an audit of the census's
+174-sector exclusion claim.
