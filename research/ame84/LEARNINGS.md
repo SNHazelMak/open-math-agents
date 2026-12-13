@@ -639,3 +639,18 @@ problem is still open. A proof of the 2√3 − 3 floor on V would appear to be 
 surviving cycle type (Prop 3.3 shows single cuts cannot give it). It is a partial result, not a Left to Solve solution.
 Plan: when `427f0a7b` finishes, register `ame84-qed` and run it on (a) the sector bound, then an audit of the census's
 174-sector exclusion claim.
+
+**2026-12-12 ~17:15 Pacific: census run `427f0a7b` complete (543.32 credits); QED harness built and launched.**
+Census session 2 (counted round) was flat. Census (Astra) searched the 123 unexcluded sectors from blind graph-based starts:
+best 0.7425 restricted and 0.7399 released. Verified: (7,1) and (5,1^3) cannot preserve ψ\*'s code projector even with arbitrary local unitaries.
+Code (Opus): super-codes of ψ\*'s code (8,191 index-2 subgroups fall into a small number of invariant classes) still end only at 0.464102 or
+0.492168; `evo/best_state.npy` is LU-equivalent to ψ\*, not literally in the generator-built code. Streaks: approach (census)
+**2**, overall **5**.
+
+**QED-style harness `ame84-qed`** (`orchestrator/ame84-qed.js`, after arXiv 2604.24021): decomposition (GPT-6.2 Sol) into at most 4
+lemmas; provers Claude Opus 5.5 and GPT-6.2 Astra in parallel for every open lemma; each proof checked by a *different-family* verifier
+(an Opus proof by Sol, an Astra proof by Opus); 2 rounds with review feedback; assembly (Astra) plus final verification (Sol). Provers may refute a lemma
+with a saved counterexample. Outputs go to `notes/qed/<slug>-<run>/`. Run `96644ba6` (limit 2,000): target = **symmetry no-go**:
+no AME(8,4) state lies in V = ker(T + iI), T = D_0 D_1 P_(0 4 2 6)(1 3 7 5); stretch goal: the sharp bound 2√3 − 3.
+**The search lane is paused on purpose** (census floors ≈ 0.74 and code neighbours ≥ 0.4641, so a third census round is very likely
+flat) to keep budget for the proof. Spend about 12,635 of 16,000; QED reserve 2,000.
