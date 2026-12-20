@@ -677,3 +677,17 @@ computation than to another free-form prover round. Spend about **14,661 of 16,0
 **2026-12-20 ~11:05 Pacific: user extended the budget by 5,000 (total 21,000) and chose a certified-computation attack on L3, then a resumed search cycle.** Launched proof run `d92ee5fb` (Astra xhigh drafter, Sol referee, limit 2,000): an exact Gröbner/SOS certificate or a rigorous interval branch-and-bound for L3 on the symmetry-reduced system, with controls. If certified, it assembles the twisted (4,4) no-go for V = ker(T + iI). Spend about 14,661 of 21,000 before this run.
 
 **2026-12-20 11:02 Pacific: user asked for higher limits so runs do not stop midway.** A running run's limit cannot be changed. Policy: if `d92ee5fb` (limit 2,000) stops at its limit, resume it immediately with a total limit of 4,000 (completed agent results replay from the journal). Future proof cycles launch at 4,000.
+
+**2026-12-20 ~11:30 Pacific: L3 run `d92ee5fb` (Astra drafter, Sol referee), verdict gap, 478 credits.** Survived review:
+- **Lossless reduction of L3** (for μ = −i, in the literal sector) to **299,140 real polynomial zero tests in 8,177 real variables** (a
+  compact rational Cayley gauge; degree ≤ 512), on the shell 3840/17 ≤ tr H² ≤ 65,280. Any common real zero there reconstructs an
+  exact AME(8,4) state; conversely every AME state in V maps to one. An equivalent lower-degree bilinear formulation is recorded.
+- **Certified excluded region:** for tr H² ≤ 128, the single mixed cut 0127 has error ≥ 247/(9√255). Any AME state in V needs
+  tr H² ≥ 3840/17 (far from the reference product state U_0).
+- Control: the four-qubit analogue closes with an exact two-polynomial Bézout identity.
+- Open: feasibility on the shell. A certificate at this size (about 3e5 equations, 8e3 variables) is not a single-run job.
+Lessons: Astra again drafted cheaply (478). L3 is now a well-posed, very large real algebraic feasibility problem.
+**Search resumed (user decision):** team round `8809551f` (1 session, limit 900, counted as census-approach round 3): sector
+(Astra) runs a multi-start search over the L3 shell inside V (numerical evidence for or against L3 and the 2√3 − 3 sector floor);
+census (Opus) searches the top 15 of the 123 unexcluded sectors more deeply. If it is flat, the census approach reaches 3, so switch.
+Spend about 15,139 of 21,000 before this round.
