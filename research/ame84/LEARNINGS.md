@@ -693,3 +693,18 @@ census (Opus) searches the top 15 of the 123 unexcluded sectors more deeply. If 
 Spend about 15,139 of 21,000 before this round.
 
 **2026-12-20 ~12:15 Pacific: team round `8809551f` halted (provider disconnect) during the Jobs phase, 240 credits so far; resumed once by run ID per policy.** The census team's job had already **crashed after 41 s** (`deep.py` `relabel_for` asserts a single full cycle, but the MK automorphism group also contains (2,2,2,1,1) elements). That failed step is journaled, so only the sector job reruns. Useful verified finding from the census agent before the crash: the **complex conjugate** of the record state, after relabelling, lies entirely (weight 1.0000) in census sector (4,4) AA μ = 1/4, yet blind starts in that sector ended at about 0.74–0.78. So the census floors of about 0.74 reflect weak starts, not sector minima. Lesson: start structure matters more than which sector is searched; future census runs must seed from symmetrised known states, including complex conjugates.
+
+**2026-12-20 ~13:30 Pacific: team round `8809551f` complete (510 credits total over both attempts), flat.** The sector team (Astra)
+ran 282 blind starts over the L3 shell inside V for 45 minutes: 155 completed restarts, **all between 0.7299 and 0.7376**, independent of
+radius (231 to 61,280). The census job had crashed (see above). Combined with the census finding that the record's conjugate lies in sector
+(4,4) AA μ=1/4, where blind starts also reach only about 0.74: **blind descent has a universal floor of about 0.73 in these sectors and never
+finds the 2√3 − 3 basin**, which needs structured seeds. This is numerical, not a statement about L3. Streaks: census approach
+**3**, overall **6**, so **switch #3**.
+
+**Approach #4: Co-Scientist-style hypothesis tournament** (Google Co-Scientist, Tier A of the user's survey), new workflow
+`ame84-cosci` (`orchestrator/ame84-cosci.js`): three generators from different families (Opus on codes and algebra, Astra on symmetry and
+representations, Sol on numerical-analytic ideas) each propose 3 untried, testable constructions; a reflection agent (Sol) screens
+them against dead ends and refereed no-gos; a ranking agent (Opus) runs a pairwise Elo-style tournament and writes the top 2 as
+team briefs. The winners then run as one `ame84-teams` session (the testing round counts as round 1 of approach #4). Run `ebd56bba`
+(limit 1,200). Rationale: every search failure so far came from choosing *what* to search, not *how*; a tournament over
+constructions targets exactly that. Spend about 15,650 of 21,000 before this run.

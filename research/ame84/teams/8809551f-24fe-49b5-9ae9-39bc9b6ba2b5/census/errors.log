@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\8809551f-24fe-49b5-9ae9-39bc9b6ba2b5\census\deep.py", line 343, in <module>
+    main()
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\8809551f-24fe-49b5-9ae9-39bc9b6ba2b5\census\deep.py", line 224, in main
+    sigma = relabel_for(p, t)
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\8809551f-24fe-49b5-9ae9-39bc9b6ba2b5\census\deep.py", line 96, in relabel_for
+    assert len(cyc) == n
+           ^^^^^^^^^^^^^
+AssertionError

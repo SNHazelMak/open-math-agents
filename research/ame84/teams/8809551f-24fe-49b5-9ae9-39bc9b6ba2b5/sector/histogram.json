@@ -1,0 +1,1281 @@
+{
+  "completed": 155,
+  "counts": {
+    "0.7358": 9,
+    "0.7362": 9,
+    "0.7372": 2,
+    "0.7303": 5,
+    "0.7361": 13,
+    "0.7366": 9,
+    "0.7364": 13,
+    "0.7304": 6,
+    "0.7367": 3,
+    "0.7301": 7,
+    "0.7359": 10,
+    "0.7376": 1,
+    "0.7355": 3,
+    "0.7302": 8,
+    "0.7354": 1,
+    "0.7357": 3,
+    "0.7373": 3,
+    "0.7363": 11,
+    "0.7299": 7,
+    "0.7353": 2,
+    "0.7351": 1,
+    "0.7369": 3,
+    "0.7365": 4,
+    "0.7375": 1,
+    "0.7350": 1,
+    "0.7300": 4,
+    "0.7356": 7,
+    "0.7368": 5,
+    "0.7370": 2,
+    "0.7360": 1,
+    "0.7305": 1
+  },
+  "endpoints": [
+    {
+      "index": 0,
+      "radius": 265.39088867645063,
+      "error": 0.7357663809593394,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7357663809593394
+    },
+    {
+      "index": 1,
+      "radius": 2738.6859009052782,
+      "error": 0.736190783776628,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736190783776628
+    },
+    {
+      "index": 2,
+      "radius": 29955.359647036006,
+      "error": 0.7371897120046114,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7371897120046114
+    },
+    {
+      "index": 3,
+      "radius": 517.2004296478657,
+      "error": 0.730349974027113,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.730349974027113
+    },
+    {
+      "index": 4,
+      "radius": 5599.830210994001,
+      "error": 0.7360678528660346,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7360678528660346
+    },
+    {
+      "index": 5,
+      "radius": 39881.185710431004,
+      "error": 0.7366185413217476,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366185413217476
+    },
+    {
+      "index": 6,
+      "radius": 1639.5606315268706,
+      "error": 0.7363604224103937,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363604224103937
+    },
+    {
+      "index": 7,
+      "radius": 11756.400557650612,
+      "error": 0.7303783726899961,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7303783726899961
+    },
+    {
+      "index": 8,
+      "radius": 251.69727917275657,
+      "error": 0.736401104344465,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736401104344465
+    },
+    {
+      "index": 9,
+      "radius": 2360.738086198328,
+      "error": 0.7361914719668752,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361914719668752
+    },
+    {
+      "index": 10,
+      "radius": 23775.795051827172,
+      "error": 0.7366853626015815,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366853626015815
+    },
+    {
+      "index": 11,
+      "radius": 589.4595052827449,
+      "error": 0.7300948590902211,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7300948590902211
+    },
+    {
+      "index": 12,
+      "radius": 5146.087539392706,
+      "error": 0.7358576895125916,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358576895125916
+    },
+    {
+      "index": 13,
+      "radius": 33335.29471458675,
+      "error": 0.737625370338944,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.737625370338944
+    },
+    {
+      "index": 14,
+      "radius": 1860.514133442171,
+      "error": 0.7354594363174682,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7354594363174682
+    },
+    {
+      "index": 15,
+      "radius": 10340.407695238777,
+      "error": 0.7302226783787329,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302226783787329
+    },
+    {
+      "index": 16,
+      "radius": 278.2259536855053,
+      "error": 0.7353573051741413,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7353573051741413
+    },
+    {
+      "index": 17,
+      "radius": 2887.7657771699483,
+      "error": 0.7360828224639784,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7360828224639784
+    },
+    {
+      "index": 18,
+      "radius": 17071.090374009484,
+      "error": 0.7363865318491647,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363865318491647
+    },
+    {
+      "index": 19,
+      "radius": 665.6163743344473,
+      "error": 0.7301540605777126,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7301540605777126
+    },
+    {
+      "index": 20,
+      "radius": 5048.5454769505195,
+      "error": 0.735710199476681,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.735710199476681
+    },
+    {
+      "index": 21,
+      "radius": 61279.766912026826,
+      "error": 0.7372515980775944,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7372515980775944
+    },
+    {
+      "index": 22,
+      "radius": 1741.1409071896398,
+      "error": 0.736320311944738,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736320311944738
+    },
+    {
+      "index": 23,
+      "radius": 15439.71168221618,
+      "error": 0.7302533518588347,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302533518588347
+    },
+    {
+      "index": 24,
+      "radius": 231.63431074169688,
+      "error": 0.736393797279618,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736393797279618
+    },
+    {
+      "index": 25,
+      "radius": 2406.4075602695852,
+      "error": 0.7358322574306096,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358322574306096
+    },
+    {
+      "index": 26,
+      "radius": 30226.590102992097,
+      "error": 0.7361292960985925,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361292960985925
+    },
+    {
+      "index": 27,
+      "radius": 858.910137885872,
+      "error": 0.729947727655198,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.729947727655198
+    },
+    {
+      "index": 28,
+      "radius": 7006.916576108581,
+      "error": 0.7358995794688413,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358995794688413
+    },
+    {
+      "index": 29,
+      "radius": 34014.61403927111,
+      "error": 0.7367260307802532,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7367260307802532
+    },
+    {
+      "index": 30,
+      "radius": 1751.9599233225142,
+      "error": 0.7353365628826737,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7353365628826737
+    },
+    {
+      "index": 31,
+      "radius": 7846.03417891517,
+      "error": 0.7301379346463643,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7301379346463643
+    },
+    {
+      "index": 32,
+      "radius": 326.55011646868616,
+      "error": 0.7350632458479963,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7350632458479963
+    },
+    {
+      "index": 33,
+      "radius": 3203.8975518759635,
+      "error": 0.7359004426230408,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7359004426230408
+    },
+    {
+      "index": 34,
+      "radius": 27205.05521848823,
+      "error": 0.736857022916011,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736857022916011
+    },
+    {
+      "index": 35,
+      "radius": 596.0200278534901,
+      "error": 0.7302254940309074,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302254940309074
+    },
+    {
+      "index": 36,
+      "radius": 4144.372344310997,
+      "error": 0.7362508209321037,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362508209321037
+    },
+    {
+      "index": 37,
+      "radius": 53179.36607187688,
+      "error": 0.7365260626182167,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7365260626182167
+    },
+    {
+      "index": 38,
+      "radius": 1890.3978657137889,
+      "error": 0.7358212270763173,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358212270763173
+    },
+    {
+      "index": 39,
+      "radius": 15215.34708489444,
+      "error": 0.730377995321811,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.730377995321811
+    },
+    {
+      "index": 40,
+      "radius": 235.54410362403698,
+      "error": 0.7364882484482537,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7364882484482537
+    },
+    {
+      "index": 41,
+      "radius": 2534.648987952038,
+      "error": 0.7366446316713997,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366446316713997
+    },
+    {
+      "index": 42,
+      "radius": 17834.099627403863,
+      "error": 0.7358152654801727,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358152654801727
+    },
+    {
+      "index": 43,
+      "radius": 626.1576064956176,
+      "error": 0.7303171347923916,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7303171347923916
+    },
+    {
+      "index": 44,
+      "radius": 6635.815781615321,
+      "error": 0.7372471002692118,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7372471002692118
+    },
+    {
+      "index": 45,
+      "radius": 41402.065623766,
+      "error": 0.7375092219998014,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7375092219998014
+    },
+    {
+      "index": 46,
+      "radius": 1884.8783151777593,
+      "error": 0.7361042189526095,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361042189526095
+    },
+    {
+      "index": 47,
+      "radius": 10986.705805426142,
+      "error": 0.7302336265593548,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302336265593548
+    },
+    {
+      "index": 48,
+      "radius": 241.13258206038512,
+      "error": 0.7362839888319695,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362839888319695
+    },
+    {
+      "index": 49,
+      "radius": 2465.6693161464477,
+      "error": 0.7361068827047956,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361068827047956
+    },
+    {
+      "index": 50,
+      "radius": 18549.175776530563,
+      "error": 0.7365607915585821,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7365607915585821
+    },
+    {
+      "index": 51,
+      "radius": 797.0530884215752,
+      "error": 0.729931809274576,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.729931809274576
+    },
+    {
+      "index": 52,
+      "radius": 4604.569230577631,
+      "error": 0.7359413585215261,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7359413585215261
+    },
+    {
+      "index": 53,
+      "radius": 49230.743334178565,
+      "error": 0.736897893743383,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736897893743383
+    },
+    {
+      "index": 54,
+      "radius": 1111.4134909106344,
+      "error": 0.7350428028547829,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7350428028547829
+    },
+    {
+      "index": 55,
+      "radius": 12101.146870701812,
+      "error": 0.7301280894503427,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7301280894503427
+    },
+    {
+      "index": 56,
+      "radius": 451.54305899306974,
+      "error": 0.7353249361648617,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7353249361648617
+    },
+    {
+      "index": 57,
+      "radius": 2846.920921483293,
+      "error": 0.7363080790721828,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363080790721828
+    },
+    {
+      "index": 58,
+      "radius": 22683.06101904263,
+      "error": 0.7361171349148203,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361171349148203
+    },
+    {
+      "index": 59,
+      "radius": 512.5202472187749,
+      "error": 0.7300135309986312,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7300135309986312
+    },
+    {
+      "index": 60,
+      "radius": 6064.777154525086,
+      "error": 0.7364055763009142,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7364055763009142
+    },
+    {
+      "index": 61,
+      "radius": 38138.547981526186,
+      "error": 0.7373097418983434,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7373097418983434
+    },
+    {
+      "index": 62,
+      "radius": 1779.4819091111685,
+      "error": 0.7356326494643424,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7356326494643424
+    },
+    {
+      "index": 63,
+      "radius": 9761.254196952228,
+      "error": 0.7303908972932437,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7303908972932437
+    },
+    {
+      "index": 64,
+      "radius": 235.60774151079596,
+      "error": 0.7358317352234539,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358317352234539
+    },
+    {
+      "index": 65,
+      "radius": 3804.3675038709957,
+      "error": 0.7363174817661011,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363174817661011
+    },
+    {
+      "index": 66,
+      "radius": 19897.491594953764,
+      "error": 0.7368363542206107,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7368363542206107
+    },
+    {
+      "index": 67,
+      "radius": 693.3223899512312,
+      "error": 0.7303592362545616,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7303592362545616
+    },
+    {
+      "index": 68,
+      "radius": 6256.65482655454,
+      "error": 0.736230700269872,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736230700269872
+    },
+    {
+      "index": 69,
+      "radius": 34003.90188000908,
+      "error": 0.7361230448001755,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361230448001755
+    },
+    {
+      "index": 70,
+      "radius": 1386.4072136813277,
+      "error": 0.7365211581566039,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7365211581566039
+    },
+    {
+      "index": 71,
+      "radius": 12070.957807369978,
+      "error": 0.7302086074854566,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302086074854566
+    },
+    {
+      "index": 72,
+      "radius": 295.36666756347444,
+      "error": 0.7356702321772506,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7356702321772506
+    },
+    {
+      "index": 73,
+      "radius": 3548.132278055111,
+      "error": 0.7361568871181267,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361568871181267
+    },
+    {
+      "index": 74,
+      "radius": 28352.55929313967,
+      "error": 0.7361534650682168,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361534650682168
+    },
+    {
+      "index": 75,
+      "radius": 560.0083226537427,
+      "error": 0.7302164085208033,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302164085208033
+    },
+    {
+      "index": 76,
+      "radius": 4901.552113910701,
+      "error": 0.7363513945266426,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363513945266426
+    },
+    {
+      "index": 77,
+      "radius": 39171.209791959256,
+      "error": 0.7361684363452878,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361684363452878
+    },
+    {
+      "index": 78,
+      "radius": 1167.0617489012352,
+      "error": 0.7355551398364142,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7355551398364142
+    },
+    {
+      "index": 79,
+      "radius": 11856.023190063292,
+      "error": 0.730341830750245,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.730341830750245
+    },
+    {
+      "index": 80,
+      "radius": 301.16065410032076,
+      "error": 0.7360739389177107,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7360739389177107
+    },
+    {
+      "index": 81,
+      "radius": 2930.256976928521,
+      "error": 0.7367692042089122,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7367692042089122
+    },
+    {
+      "index": 82,
+      "radius": 16796.61361154431,
+      "error": 0.7368035475357595,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7368035475357595
+    },
+    {
+      "index": 83,
+      "radius": 677.1751064152763,
+      "error": 0.730114924802454,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.730114924802454
+    },
+    {
+      "index": 84,
+      "radius": 4160.761437651195,
+      "error": 0.7365842611736607,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7365842611736607
+    },
+    {
+      "index": 85,
+      "radius": 33927.514005308294,
+      "error": 0.7364039294422922,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7364039294422922
+    },
+    {
+      "index": 86,
+      "radius": 1396.3176940230999,
+      "error": 0.7364141014967553,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7364141014967553
+    },
+    {
+      "index": 87,
+      "radius": 15348.47871446417,
+      "error": 0.730360829352898,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.730360829352898
+    },
+    {
+      "index": 88,
+      "radius": 266.36519357291945,
+      "error": 0.735887754566877,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.735887754566877
+    },
+    {
+      "index": 89,
+      "radius": 3301.6459884469277,
+      "error": 0.7358937933065662,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358937933065662
+    },
+    {
+      "index": 90,
+      "radius": 32044.453823055817,
+      "error": 0.7366350518824453,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366350518824453
+    },
+    {
+      "index": 91,
+      "radius": 862.2605258296481,
+      "error": 0.7302890532653481,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302890532653481
+    },
+    {
+      "index": 92,
+      "radius": 4193.914411963435,
+      "error": 0.7362719388299404,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362719388299404
+    },
+    {
+      "index": 93,
+      "radius": 45389.6883735134,
+      "error": 0.7372683868758612,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7372683868758612
+    },
+    {
+      "index": 94,
+      "radius": 950.4441141672565,
+      "error": 0.7357505897596186,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7357505897596186
+    },
+    {
+      "index": 95,
+      "radius": 15309.222455729898,
+      "error": 0.7299695912016264,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7299695912016264
+    },
+    {
+      "index": 96,
+      "radius": 384.639987311288,
+      "error": 0.7354960682901603,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7354960682901603
+    },
+    {
+      "index": 97,
+      "radius": 2575.0370713881307,
+      "error": 0.7358112499940578,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358112499940578
+    },
+    {
+      "index": 98,
+      "radius": 21081.237626118906,
+      "error": 0.7363817213027134,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363817213027134
+    },
+    {
+      "index": 99,
+      "radius": 923.9099169860947,
+      "error": 0.7301630283316527,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7301630283316527
+    },
+    {
+      "index": 100,
+      "radius": 7341.857667357942,
+      "error": 0.7370085363397189,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7370085363397189
+    },
+    {
+      "index": 101,
+      "radius": 57906.2759254774,
+      "error": 0.7365318341447563,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7365318341447563
+    },
+    {
+      "index": 102,
+      "radius": 1643.8463938054874,
+      "error": 0.7354843290479919,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7354843290479919
+    },
+    {
+      "index": 103,
+      "radius": 10930.62326352876,
+      "error": 0.7299137671892021,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7299137671892021
+    },
+    {
+      "index": 104,
+      "radius": 305.116915941207,
+      "error": 0.735866647746009,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.735866647746009
+    },
+    {
+      "index": 105,
+      "radius": 3223.528559864236,
+      "error": 0.7359463015874234,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7359463015874234
+    },
+    {
+      "index": 106,
+      "radius": 21769.831597260116,
+      "error": 0.7368861836153815,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7368861836153815
+    },
+    {
+      "index": 107,
+      "radius": 834.0566345260498,
+      "error": 0.7300119563051571,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7300119563051571
+    },
+    {
+      "index": 108,
+      "radius": 4817.949272059387,
+      "error": 0.7359162779460122,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7359162779460122
+    },
+    {
+      "index": 109,
+      "radius": 32745.822070117825,
+      "error": 0.7369663347865908,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7369663347865908
+    },
+    {
+      "index": 110,
+      "radius": 1622.4827765862367,
+      "error": 0.7358474890091466,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358474890091466
+    },
+    {
+      "index": 111,
+      "radius": 11117.512218091884,
+      "error": 0.7300599246478429,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7300599246478429
+    },
+    {
+      "index": 112,
+      "radius": 412.20647378956374,
+      "error": 0.735574907255283,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.735574907255283
+    },
+    {
+      "index": 113,
+      "radius": 2286.636804053111,
+      "error": 0.7362067330651129,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362067330651129
+    },
+    {
+      "index": 114,
+      "radius": 30205.922617933335,
+      "error": 0.7361248215095025,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361248215095025
+    },
+    {
+      "index": 115,
+      "radius": 526.6965081503073,
+      "error": 0.7300647902708192,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7300647902708192
+    },
+    {
+      "index": 116,
+      "radius": 5084.932030584686,
+      "error": 0.7363546654822257,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363546654822257
+    },
+    {
+      "index": 117,
+      "radius": 35941.812540238934,
+      "error": 0.7365731306071882,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7365731306071882
+    },
+    {
+      "index": 118,
+      "radius": 1615.264491849061,
+      "error": 0.735627488919933,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.735627488919933
+    },
+    {
+      "index": 119,
+      "radius": 13869.980646297183,
+      "error": 0.7298599086549201,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7298599086549201
+    },
+    {
+      "index": 120,
+      "radius": 368.37802957677155,
+      "error": 0.7363504435394661,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363504435394661
+    },
+    {
+      "index": 121,
+      "radius": 3298.661211586713,
+      "error": 0.7359340753895847,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7359340753895847
+    },
+    {
+      "index": 122,
+      "radius": 18161.950987262506,
+      "error": 0.7367514657423686,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7367514657423686
+    },
+    {
+      "index": 123,
+      "radius": 645.2394054036488,
+      "error": 0.7303505908493179,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7303505908493179
+    },
+    {
+      "index": 124,
+      "radius": 4546.600750051545,
+      "error": 0.7362718043702497,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362718043702497
+    },
+    {
+      "index": 125,
+      "radius": 41483.22161810077,
+      "error": 0.7362964432191246,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362964432191246
+    },
+    {
+      "index": 126,
+      "radius": 1882.1240120102887,
+      "error": 0.7357333761269786,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7357333761269786
+    },
+    {
+      "index": 127,
+      "radius": 9899.278687056292,
+      "error": 0.7299454253898126,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7299454253898126
+    },
+    {
+      "index": 128,
+      "radius": 268.5404694600155,
+      "error": 0.7359749323236771,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7359749323236771
+    },
+    {
+      "index": 129,
+      "radius": 3371.5627181294094,
+      "error": 0.7362849061283345,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362849061283345
+    },
+    {
+      "index": 130,
+      "radius": 16383.931382575027,
+      "error": 0.7361051467878957,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361051467878957
+    },
+    {
+      "index": 131,
+      "radius": 603.822340600665,
+      "error": 0.7305088202898665,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7305088202898665
+    },
+    {
+      "index": 132,
+      "radius": 7160.030930058651,
+      "error": 0.7355945620525987,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7355945620525987
+    },
+    {
+      "index": 133,
+      "radius": 33985.85209910151,
+      "error": 0.7366143862796846,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366143862796846
+    },
+    {
+      "index": 134,
+      "radius": 1210.0275698262758,
+      "error": 0.7355659141973854,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7355659141973854
+    },
+    {
+      "index": 135,
+      "radius": 11357.983096051215,
+      "error": 0.7299328050603933,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7299328050603933
+    },
+    {
+      "index": 136,
+      "radius": 254.3006711710612,
+      "error": 0.7364014105134993,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7364014105134993
+    },
+    {
+      "index": 137,
+      "radius": 2319.842417770307,
+      "error": 0.7360939802129919,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7360939802129919
+    },
+    {
+      "index": 138,
+      "radius": 19331.42692116334,
+      "error": 0.7362051467239382,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362051467239382
+    },
+    {
+      "index": 139,
+      "radius": 585.003790714683,
+      "error": 0.729901659316309,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.729901659316309
+    },
+    {
+      "index": 140,
+      "radius": 4049.645591409968,
+      "error": 0.7363170288302043,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7363170288302043
+    },
+    {
+      "index": 141,
+      "radius": 32370.831265153585,
+      "error": 0.7364050787227976,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7364050787227976
+    },
+    {
+      "index": 142,
+      "radius": 1354.2370431459287,
+      "error": 0.7356458176906469,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7356458176906469
+    },
+    {
+      "index": 143,
+      "radius": 8847.972106676283,
+      "error": 0.7302108252905015,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7302108252905015
+    },
+    {
+      "index": 144,
+      "radius": 235.1663424929518,
+      "error": 0.7362442147185132,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362442147185132
+    },
+    {
+      "index": 145,
+      "radius": 3667.1409312960363,
+      "error": 0.7362996953733617,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7362996953733617
+    },
+    {
+      "index": 146,
+      "radius": 23087.340496274148,
+      "error": 0.7366041167778514,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366041167778514
+    },
+    {
+      "index": 147,
+      "radius": 555.7508882957798,
+      "error": 0.7299638848529808,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7299638848529808
+    },
+    {
+      "index": 148,
+      "radius": 7494.038231571236,
+      "error": 0.7366181349026425,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7366181349026425
+    },
+    {
+      "index": 149,
+      "radius": 32758.32553904649,
+      "error": 0.7368369952534494,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7368369952534494
+    },
+    {
+      "index": 150,
+      "radius": 1567.7842659331277,
+      "error": 0.7361003973184553,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7361003973184553
+    },
+    {
+      "index": 151,
+      "radius": 12625.695867483313,
+      "error": 0.7300845317816627,
+      "status": "budget",
+      "long": true,
+      "lowest_rescored": 0.7300845317816627
+    },
+    {
+      "index": 152,
+      "radius": 303.73942804114483,
+      "error": 0.7358487368228331,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7358487368228331
+    },
+    {
+      "index": 153,
+      "radius": 2194.60741310133,
+      "error": 0.736138824821089,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.736138824821089
+    },
+    {
+      "index": 154,
+      "radius": 27348.514233286547,
+      "error": 0.7367321562659441,
+      "status": "budget",
+      "long": false,
+      "lowest_rescored": 0.7367321562659441
+    }
+  ],
+  "lowest_endpoint": 0.7298599086549201,
+  "lowest_rescored": 0.7298599086549201,
+  "floor_tolerance": 1e-08
+}

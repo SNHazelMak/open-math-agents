@@ -1,0 +1,22 @@
+[
+ {
+  "cycles": "(4, 4)",
+  "twists": "AA",
+  "mu_turns": "1/4",
+  "dim": 8192,
+  "lu_weight": 1.0000001192092896,
+  "rank_weight": 0,
+  "rank_dim": 1,
+  "selected": true
+ },
+ {
+  "cycles": "(4, 4)",
+  "twists": "II",
+  "mu_turns": "0",
+  "dim": 16456,
+  "lu_weight": 0.26149019598960876,
+  "rank_weight": 1,
+  "rank_dim": 0,
+  "selected": true
+ }
+]
