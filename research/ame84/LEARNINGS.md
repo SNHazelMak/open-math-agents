@@ -708,3 +708,5 @@ them against dead ends and refereed no-gos; a ranking agent (Opus) runs a pairwi
 team briefs. The winners then run as one `ame84-teams` session (the testing round counts as round 1 of approach #4). Run `ebd56bba`
 (limit 1,200). Rationale: every search failure so far came from choosing *what* to search, not *how*; a tournament over
 constructions targets exactly that. Spend about 15,650 of 21,000 before this run.
+
+**2026-12-20 12:58 Pacific, scheduled review (no completed round).** No hits or counterexamples. Incumbent re-scored 0.46410161513775405. Co-Scientist run `ebd56bba` is in the Rank phase at 536.60 credits (hypotheses, reflection and tournament files written; top.json pending). Spend about 16,190 of 21,000. No launch: the team test starts when top.json is ready.
