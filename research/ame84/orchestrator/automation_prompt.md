@@ -117,3 +117,4 @@ weighted averages provably fail, so decompose into nonlinear or state-dependent 
 fingerprint class; (c) the 512-word branch. QED targets proofs, not cut error, so its rounds count as proof-lane work;
 if search stalls, say so honestly and shift budget toward the proof lane.
 4. **Co-Scientist-style tournament + team test** (current, since 2026-12-20 13:30): `ame84-cosci` picks the top-2 untried constructions, then `ame84-teams` tests them (one session = one round). The census approach was retired after 3 flat rounds (blind floors of about 0.73 everywhere). Approach streak 0; overall 6.
+   Retired 2026-12-20 16:00 after 3 flat rounds (H11, H13, H22, H23, H32 all ≥ 2√3 − 3). Overall streak 9. Next approach: pending the user's decision.

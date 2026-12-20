@@ -32,6 +32,9 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 (computer-assisted). Whether 2√3 − 3 bounds the whole twisted eigenspace is open ([draft](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/draft_1.md),
 [review](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/review_1.md)).
 
+**Search status (2026-12-20):** four search approaches (cold islands, Quantum Agents-style teams, twisted-sector census, Co-Scientist tournament
+with 6 tested constructions) all stall at or above 2√3 − 3; see LEARNINGS.md §7 and notes/dead_ends.md.
+
 **Twisted (4,4) symmetry no-go, partial (2026-12-12, QED harness):** lemmas L1, L2, L4 proved and cross-verified; the no-go now
 reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). L3 is now reduced exactly to`n299,140 polynomial tests in 8,177 real variables on a shell, with a certified excluded inner region ([d92ee5fb](notes/aletheia/d92ee5fb-323e-4e01-afa9-c546b27d9322/review_1.md)). See
 [plan](notes/qed/twisted-44-nogo-96644ba6/plan.md).

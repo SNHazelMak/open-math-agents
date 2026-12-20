@@ -1,0 +1,11 @@
+{
+  "team": "h23-perfect-tensor-split",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.5369312047023526,
+  "mean_err": 0.5356461910795975,
+  "sha256": "ce9b1b6e98b012a616ed1eb76100df87ea9daae4efad6081e7e48fa794a6af1a",
+  "beats_incumbent": false,
+  "hit": false
+}

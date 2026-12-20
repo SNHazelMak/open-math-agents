@@ -1,0 +1,467 @@
+{"event": "control", "seconds": 4.61, "engine": 1.0068579459685256, "protected": [1.4081046697197636e-15, 1.4026317290282314e-15, 1.4067654459463923e-15], "svd_discrepancy": 1.7763568394002505e-15, "directional_discrepancy": 6.324898807821833e-11}
+{"event": "best", "seconds": 5.03, "label": "seed-0", "engine": 1.1281852156778553}
+{"event": "best", "seconds": 5.42, "label": "family-0", "engine": 1.101726277184129}
+{"event": "best", "seconds": 5.66, "label": "family-0", "engine": 0.9963270729530784}
+{"event": "best", "seconds": 5.84, "label": "family-0", "engine": 0.9781015010656147}
+{"event": "best", "seconds": 6.34, "label": "family-0", "engine": 0.970828700016668}
+{"event": "best", "seconds": 6.53, "label": "family-0", "engine": 0.9676538150017892}
+{"event": "best", "seconds": 7.01, "label": "family-0", "engine": 0.9600028824686144}
+{"event": "best", "seconds": 7.36, "label": "family-0", "engine": 0.956035601001443}
+{"event": "best", "seconds": 9.78, "label": "family-0", "engine": 0.9476550517763472}
+{"event": "best", "seconds": 10.81, "label": "family-0", "engine": 0.9470569027719301}
+{"event": "best", "seconds": 11.41, "label": "family-0", "engine": 0.945742490595042}
+{"event": "best", "seconds": 11.73, "label": "family-0", "engine": 0.9432690070636117}
+{"event": "best", "seconds": 11.94, "label": "family-0", "engine": 0.9405827121312447}
+{"event": "best", "seconds": 12.34, "label": "family-0", "engine": 0.9281716355793195}
+{"event": "best", "seconds": 12.95, "label": "family-0", "engine": 0.9185246828488441}
+{"event": "best", "seconds": 13.25, "label": "family-0", "engine": 0.9182854456160019}
+{"event": "best", "seconds": 13.45, "label": "family-0", "engine": 0.9178117306328067}
+{"event": "best", "seconds": 13.92, "label": "family-0", "engine": 0.9120377948090852}
+{"event": "best", "seconds": 14.16, "label": "family-0", "engine": 0.9093866317386388}
+{"event": "best", "seconds": 14.48, "label": "family-0", "engine": 0.9093327266185993}
+{"event": "best", "seconds": 14.86, "label": "family-0", "engine": 0.9082284258445918}
+{"event": "best", "seconds": 15.12, "label": "family-0", "engine": 0.902740561815258}
+{"event": "best", "seconds": 15.34, "label": "family-0", "engine": 0.9014471663963766}
+{"event": "best", "seconds": 15.55, "label": "family-0", "engine": 0.8928660006822413}
+{"event": "best", "seconds": 16.08, "label": "family-0", "engine": 0.8882330364298968}
+{"event": "best", "seconds": 16.33, "label": "family-0", "engine": 0.886816902785693}
+{"event": "best", "seconds": 16.81, "label": "family-0", "engine": 0.8859519418926823}
+{"event": "best", "seconds": 17.53, "label": "family-0", "engine": 0.8817101830650796}
+{"event": "best", "seconds": 18.33, "label": "family-0", "engine": 0.878510061913536}
+{"event": "best", "seconds": 18.58, "label": "family-0", "engine": 0.8771487661540399}
+{"event": "best", "seconds": 18.98, "label": "family-0", "engine": 0.8769594101086527}
+{"event": "best", "seconds": 19.22, "label": "family-0", "engine": 0.8707108485040226}
+{"event": "best", "seconds": 19.8, "label": "family-0", "engine": 0.8705465605950072}
+{"event": "best", "seconds": 20.31, "label": "family-0", "engine": 0.8703820343165973}
+{"event": "best", "seconds": 20.69, "label": "family-0", "engine": 0.8691034966516081}
+{"event": "best", "seconds": 20.86, "label": "family-0", "engine": 0.8686136061076967}
+{"event": "best", "seconds": 21.12, "label": "family-0", "engine": 0.8670148122010366}
+{"event": "best", "seconds": 21.91, "label": "family-0", "engine": 0.8645251790671105}
+{"event": "stage", "seconds": 26.33, "label": "family-0", "stage": 0, "status": "time slice", "elapsed": 21.29699999999866}
+{"event": "best", "seconds": 26.92, "label": "family-0", "engine": 0.8636548955162731}
+{"event": "best", "seconds": 27.09, "label": "family-0", "engine": 0.8568670190093404}
+{"event": "best", "seconds": 27.41, "label": "family-0", "engine": 0.8553749721493333}
+{"event": "best", "seconds": 27.72, "label": "family-0", "engine": 0.8519759797290952}
+{"event": "best", "seconds": 28.05, "label": "family-0", "engine": 0.8495697585909081}
+{"event": "best", "seconds": 28.34, "label": "family-0", "engine": 0.8473716882705715}
+{"event": "best", "seconds": 28.97, "label": "family-0", "engine": 0.8470671120815002}
+{"event": "best", "seconds": 29.3, "label": "family-0", "engine": 0.8468544917162549}
+{"event": "best", "seconds": 29.95, "label": "family-0", "engine": 0.846749463271911}
+{"event": "best", "seconds": 30.14, "label": "family-0", "engine": 0.8462975593742347}
+{"event": "best", "seconds": 30.48, "label": "family-0", "engine": 0.8462359172018278}
+{"event": "best", "seconds": 30.86, "label": "family-0", "engine": 0.8456833166981347}
+{"event": "best", "seconds": 31.69, "label": "family-0", "engine": 0.8456756085520649}
+{"event": "best", "seconds": 32.19, "label": "family-0", "engine": 0.8453077647695031}
+{"event": "best", "seconds": 33.45, "label": "family-0", "engine": 0.84526784621329}
+{"event": "best", "seconds": 36.69, "label": "family-0", "engine": 0.8452211797228356}
+{"event": "stage", "seconds": 44.76, "label": "family-0", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 39.734000000004016}
+{"event": "best", "seconds": 45.31, "label": "family-0", "engine": 0.8449816235060115}
+{"event": "best", "seconds": 45.56, "label": "family-0", "engine": 0.8447095386469456}
+{"event": "best", "seconds": 45.76, "label": "family-0", "engine": 0.8440796439434597}
+{"event": "best", "seconds": 46.03, "label": "family-0", "engine": 0.8429310773965322}
+{"event": "best", "seconds": 46.42, "label": "family-0", "engine": 0.8421604265807687}
+{"event": "best", "seconds": 46.62, "label": "family-0", "engine": 0.8421567631938055}
+{"event": "best", "seconds": 47.0, "label": "family-0", "engine": 0.8421048474142876}
+{"event": "best", "seconds": 47.26, "label": "family-0", "engine": 0.8419528379751375}
+{"event": "best", "seconds": 48.64, "label": "family-0", "engine": 0.8419051763262566}
+{"event": "best", "seconds": 48.94, "label": "family-0", "engine": 0.84189078939847}
+{"event": "best", "seconds": 49.17, "label": "family-0", "engine": 0.8418772712767818}
+{"event": "stage", "seconds": 63.17, "label": "family-0", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 58.14100000000326}
+{"event": "best", "seconds": 63.59, "label": "family-0", "engine": 0.8418019061870817}
+{"event": "best", "seconds": 64.09, "label": "family-0", "engine": 0.8416605836822675}
+{"event": "best", "seconds": 64.25, "label": "family-0", "engine": 0.8415877279101847}
+{"event": "best", "seconds": 64.89, "label": "family-0", "engine": 0.8414979629811612}
+{"event": "best", "seconds": 65.28, "label": "family-0", "engine": 0.8412792206218471}
+{"event": "best", "seconds": 65.97, "label": "family-0", "engine": 0.841160585380885}
+{"event": "best", "seconds": 66.39, "label": "family-0", "engine": 0.841070179039624}
+{"event": "best", "seconds": 66.55, "label": "family-0", "engine": 0.8410511855610965}
+{"event": "best", "seconds": 66.69, "label": "family-0", "engine": 0.8410322046226296}
+{"event": "best", "seconds": 66.92, "label": "family-0", "engine": 0.8409839125153126}
+{"event": "best", "seconds": 68.62, "label": "family-0", "engine": 0.8409774079649445}
+{"event": "best", "seconds": 69.03, "label": "family-0", "engine": 0.8409748802498487}
+{"event": "best", "seconds": 69.62, "label": "family-0", "engine": 0.8409747808060932}
+{"event": "best", "seconds": 70.08, "label": "family-0", "engine": 0.8409736027419371}
+{"event": "best", "seconds": 70.58, "label": "family-0", "engine": 0.8409672506803673}
+{"event": "best", "seconds": 71.45, "label": "family-0", "engine": 0.8409643767922834}
+{"event": "best", "seconds": 72.09, "label": "family-0", "engine": 0.8409613736738338}
+{"event": "best", "seconds": 72.62, "label": "family-0", "engine": 0.8409560990876936}
+{"event": "best", "seconds": 76.97, "label": "family-0", "engine": 0.8409553718344971}
+{"event": "best", "seconds": 80.05, "label": "family-0", "engine": 0.8409516673483739}
+{"event": "best", "seconds": 87.2, "label": "family-0", "engine": 0.8409516177296978}
+{"event": "stage", "seconds": 88.36, "label": "family-0", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 83.32800000000134}
+{"event": "best", "seconds": 89.22, "label": "family-0", "engine": 0.8409468798932532}
+{"event": "best", "seconds": 89.55, "label": "family-0", "engine": 0.8409462582701969}
+{"event": "best", "seconds": 89.88, "label": "family-0", "engine": 0.8409444388228939}
+{"event": "best", "seconds": 90.48, "label": "family-0", "engine": 0.8409413352625248}
+{"event": "best", "seconds": 91.2, "label": "family-0", "engine": 0.8409390954133052}
+{"event": "best", "seconds": 91.45, "label": "family-0", "engine": 0.8409379542443268}
+{"event": "best", "seconds": 91.88, "label": "family-0", "engine": 0.8409379320750787}
+{"event": "best", "seconds": 92.23, "label": "family-0", "engine": 0.8409374988096409}
+{"event": "best", "seconds": 93.38, "label": "family-0", "engine": 0.8409374005073108}
+{"event": "best", "seconds": 93.86, "label": "family-0", "engine": 0.8409366885713772}
+{"event": "best", "seconds": 94.22, "label": "family-0", "engine": 0.8409363840770896}
+{"event": "best", "seconds": 97.2, "label": "family-0", "engine": 0.8409360799714126}
+{"event": "best", "seconds": 99.06, "label": "family-0", "engine": 0.8409358523021325}
+{"event": "best", "seconds": 99.51, "label": "family-0", "engine": 0.8409357632826154}
+{"event": "best", "seconds": 105.61, "label": "family-0", "engine": 0.840935418339528}
+{"event": "best", "seconds": 106.2, "label": "family-0", "engine": 0.8409349412325425}
+{"event": "best", "seconds": 106.67, "label": "family-0", "engine": 0.8409349302403948}
+{"event": "best", "seconds": 108.45, "label": "family-0", "engine": 0.8409339536249005}
+{"event": "best", "seconds": 108.94, "label": "family-0", "engine": 0.8409337309261232}
+{"event": "stage", "seconds": 111.95, "label": "family-0", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 106.92199999999866}
+{"event": "endpoint", "seconds": 112.59, "phase": "family", "start": 0, "count": 1, "engine": 0.8409337309261232, "observed_minimum": 0.8409337309261232, "within_1e_4": 1, "nonmaximal_triples": {"024": 5.1236781947645676e-06, "025": 4.445664931704724e-06, "026": 0.00048269220377504215, "027": 0.000605135862381869, "034": 3.163186017725917e-06, "035": 5.0953043366130085e-06, "036": 0.00042638705041221127, "037": 0.0004077885231631293, "046": 0.0015945258301316594, "047": 0.0012953559640222177, "056": 0.0016683490918198752, "057": 0.001654040808214478, "124": 3.888085179690472e-06, "125": 5.711119154003954e-06, "126": 0.0004839893119672297, "127": 0.0007433568574433424, "134": 1.7256285555145445e-06, "135": 6.220680583653673e-06, "136": 0.0003991135402103384, "137": 0.0004293579995134561, "146": 0.0004104126326413387, "147": 0.0004111528436630101, "156": 0.0006070302323483161, "157": 0.0003904750948261919, "246": 0.0005330348662654831, "247": 0.0005316333762985563, "256": 0.001748559167077704, "257": 0.002126836576925625, "346": 0.0019105678474941707, "347": 0.002045263127602677, "356": 0.0018181871173633762, "357": 0.002142630258761752}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 131.56, "label": "family-1", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 18.82800000000134}
+{"event": "stage", "seconds": 154.76, "label": "family-1", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 42.03100000000268}
+{"event": "stage", "seconds": 174.81, "label": "family-1", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 62.07800000000134}
+{"event": "stage", "seconds": 196.53, "label": "family-1", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 83.79699999999866}
+{"event": "stage", "seconds": 224.76, "label": "family-1", "stage": 4, "status": "time slice", "elapsed": 112.03100000000268}
+{"event": "endpoint", "seconds": 225.41, "phase": "family", "start": 1, "count": 2, "engine": 0.8463059736231949, "observed_minimum": 0.8409337309261232, "within_1e_4": 1, "nonmaximal_triples": {"024": 8.280558219693896e-05, "025": 0.00012200716957582165, "026": 0.0011724558954803298, "027": 0.0011514489885614736, "034": 0.0008521161207141267, "035": 0.000351108230010719, "036": 0.0007640499848367037, "037": 0.001046828288550241, "046": 0.0010100027326829864, "047": 0.0011128481207196687, "056": 0.0008534170699174616, "057": 0.0006952165096414597, "124": 0.0012767788547969855, "125": 0.0001006157160214144, "126": 0.0009648848590263303, "127": 0.0007375388872390944, "134": 0.00012202566092774267, "135": 0.0001220531363765866, "136": 0.0011540815688437156, "137": 0.0008562706472682764, "146": 0.0018650283695193005, "147": 0.0015551324326718045, "156": 0.0016421764954668496, "157": 0.0022309250698625193, "246": 0.001516071146854697, "247": 0.0016732045540313717, "256": 0.0016731205420366412, "257": 0.001503706127600327, "346": 0.00047442786762024873, "347": 0.00040050104964284983, "356": 0.00117533976723597, "357": 0.001369212812248485}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 246.88, "label": "family-2", "stage": 0, "status": "time slice", "elapsed": 21.281000000002678}
+{"event": "best", "seconds": 250.26, "label": "family-2", "engine": 0.8408997694059319}
+{"event": "best", "seconds": 251.61, "label": "family-2", "engine": 0.8405846783780332}
+{"event": "best", "seconds": 251.97, "label": "family-2", "engine": 0.8405408252485229}
+{"event": "best", "seconds": 252.5, "label": "family-2", "engine": 0.8396445605791589}
+{"event": "best", "seconds": 253.0, "label": "family-2", "engine": 0.8395155276962365}
+{"event": "best", "seconds": 253.2, "label": "family-2", "engine": 0.8381698354945067}
+{"event": "best", "seconds": 253.58, "label": "family-2", "engine": 0.837013559968256}
+{"event": "best", "seconds": 253.84, "label": "family-2", "engine": 0.8349808668305483}
+{"event": "best", "seconds": 254.26, "label": "family-2", "engine": 0.8347815958926436}
+{"event": "best", "seconds": 254.48, "label": "family-2", "engine": 0.8340417631020403}
+{"event": "best", "seconds": 254.64, "label": "family-2", "engine": 0.833335343954112}
+{"event": "best", "seconds": 254.8, "label": "family-2", "engine": 0.8324742795793242}
+{"event": "best", "seconds": 254.97, "label": "family-2", "engine": 0.8292594832494966}
+{"event": "best", "seconds": 255.2, "label": "family-2", "engine": 0.8286406666007827}
+{"event": "best", "seconds": 255.51, "label": "family-2", "engine": 0.8267040918219503}
+{"event": "best", "seconds": 255.7, "label": "family-2", "engine": 0.8262900802227082}
+{"event": "best", "seconds": 255.86, "label": "family-2", "engine": 0.8260988438984834}
+{"event": "best", "seconds": 256.12, "label": "family-2", "engine": 0.8254697109567374}
+{"event": "best", "seconds": 256.28, "label": "family-2", "engine": 0.8236415024922624}
+{"event": "stage", "seconds": 256.34, "label": "family-2", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 30.75}
+{"event": "best", "seconds": 256.72, "label": "family-2", "engine": 0.8213978754181566}
+{"event": "best", "seconds": 256.91, "label": "family-2", "engine": 0.8201754427832977}
+{"event": "best", "seconds": 257.25, "label": "family-2", "engine": 0.8200317795274471}
+{"event": "best", "seconds": 257.41, "label": "family-2", "engine": 0.8198208924442558}
+{"event": "best", "seconds": 257.59, "label": "family-2", "engine": 0.8195826965286231}
+{"event": "best", "seconds": 257.75, "label": "family-2", "engine": 0.8195160208921289}
+{"event": "best", "seconds": 258.08, "label": "family-2", "engine": 0.8189929785340279}
+{"event": "best", "seconds": 258.28, "label": "family-2", "engine": 0.8181191505141471}
+{"event": "best", "seconds": 259.11, "label": "family-2", "engine": 0.8179328040181478}
+{"event": "best", "seconds": 259.3, "label": "family-2", "engine": 0.8173160361852719}
+{"event": "best", "seconds": 259.94, "label": "family-2", "engine": 0.8173039579872798}
+{"event": "best", "seconds": 260.08, "label": "family-2", "engine": 0.817020328110111}
+{"event": "best", "seconds": 260.38, "label": "family-2", "engine": 0.8169078913319899}
+{"event": "best", "seconds": 260.61, "label": "family-2", "engine": 0.8168296592727894}
+{"event": "best", "seconds": 261.06, "label": "family-2", "engine": 0.8164660499542348}
+{"event": "best", "seconds": 261.34, "label": "family-2", "engine": 0.8163026948933472}
+{"event": "best", "seconds": 261.81, "label": "family-2", "engine": 0.8161584455050015}
+{"event": "best", "seconds": 262.39, "label": "family-2", "engine": 0.816108397766168}
+{"event": "best", "seconds": 262.56, "label": "family-2", "engine": 0.8158990519566932}
+{"event": "best", "seconds": 262.86, "label": "family-2", "engine": 0.8158665818591203}
+{"event": "best", "seconds": 263.23, "label": "family-2", "engine": 0.8158311966286071}
+{"event": "best", "seconds": 263.51, "label": "family-2", "engine": 0.8158309524208075}
+{"event": "best", "seconds": 263.76, "label": "family-2", "engine": 0.8157853725501448}
+{"event": "best", "seconds": 264.25, "label": "family-2", "engine": 0.8155576162232178}
+{"event": "best", "seconds": 264.48, "label": "family-2", "engine": 0.8151690111979624}
+{"event": "best", "seconds": 264.95, "label": "family-2", "engine": 0.8151004172683673}
+{"event": "best", "seconds": 265.31, "label": "family-2", "engine": 0.8150001265452129}
+{"event": "best", "seconds": 265.67, "label": "family-2", "engine": 0.8147454289459352}
+{"event": "best", "seconds": 265.91, "label": "family-2", "engine": 0.8144232980742209}
+{"event": "best", "seconds": 266.16, "label": "family-2", "engine": 0.8141634917421217}
+{"event": "best", "seconds": 266.55, "label": "family-2", "engine": 0.8140680296770931}
+{"event": "best", "seconds": 268.38, "label": "family-2", "engine": 0.8140530538231857}
+{"event": "best", "seconds": 268.8, "label": "family-2", "engine": 0.8139012712984472}
+{"event": "best", "seconds": 269.45, "label": "family-2", "engine": 0.8136534646385495}
+{"event": "best", "seconds": 269.89, "label": "family-2", "engine": 0.813622389549067}
+{"event": "best", "seconds": 270.22, "label": "family-2", "engine": 0.8134733842839256}
+{"event": "best", "seconds": 270.48, "label": "family-2", "engine": 0.8134172411383477}
+{"event": "best", "seconds": 271.14, "label": "family-2", "engine": 0.8131373613415414}
+{"event": "best", "seconds": 271.73, "label": "family-2", "engine": 0.8130104580253507}
+{"event": "best", "seconds": 272.51, "label": "family-2", "engine": 0.8126635681587869}
+{"event": "stage", "seconds": 273.66, "label": "family-2", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 48.06199999999808}
+{"event": "best", "seconds": 274.06, "label": "family-2", "engine": 0.8121461261307863}
+{"event": "best", "seconds": 274.33, "label": "family-2", "engine": 0.8118250621158651}
+{"event": "best", "seconds": 274.48, "label": "family-2", "engine": 0.8117836500227297}
+{"event": "best", "seconds": 274.73, "label": "family-2", "engine": 0.8115442225625943}
+{"event": "best", "seconds": 275.0, "label": "family-2", "engine": 0.8114817982645842}
+{"event": "best", "seconds": 275.3, "label": "family-2", "engine": 0.81137820981183}
+{"event": "best", "seconds": 275.75, "label": "family-2", "engine": 0.8113121143801193}
+{"event": "best", "seconds": 276.09, "label": "family-2", "engine": 0.811222882500471}
+{"event": "best", "seconds": 276.26, "label": "family-2", "engine": 0.8112024094052798}
+{"event": "best", "seconds": 276.58, "label": "family-2", "engine": 0.8111766953826315}
+{"event": "best", "seconds": 279.0, "label": "family-2", "engine": 0.8111107482960472}
+{"event": "best", "seconds": 279.23, "label": "family-2", "engine": 0.8110889676639571}
+{"event": "best", "seconds": 279.44, "label": "family-2", "engine": 0.811088484209497}
+{"event": "best", "seconds": 280.61, "label": "family-2", "engine": 0.8110659097035597}
+{"event": "best", "seconds": 281.08, "label": "family-2", "engine": 0.8110394853509367}
+{"event": "best", "seconds": 282.62, "label": "family-2", "engine": 0.8110291305853431}
+{"event": "best", "seconds": 283.19, "label": "family-2", "engine": 0.8109864765774798}
+{"event": "best", "seconds": 283.39, "label": "family-2", "engine": 0.8109788767579288}
+{"event": "best", "seconds": 285.11, "label": "family-2", "engine": 0.8109705133363405}
+{"event": "best", "seconds": 285.94, "label": "family-2", "engine": 0.8109407591155682}
+{"event": "best", "seconds": 286.11, "label": "family-2", "engine": 0.8109044916952781}
+{"event": "best", "seconds": 287.09, "label": "family-2", "engine": 0.8108957091256355}
+{"event": "best", "seconds": 287.45, "label": "family-2", "engine": 0.8108909766112191}
+{"event": "best", "seconds": 287.73, "label": "family-2", "engine": 0.8108760836105073}
+{"event": "best", "seconds": 288.03, "label": "family-2", "engine": 0.8108753609520672}
+{"event": "best", "seconds": 289.42, "label": "family-2", "engine": 0.8108490308836961}
+{"event": "best", "seconds": 290.38, "label": "family-2", "engine": 0.8108456454109747}
+{"event": "best", "seconds": 291.14, "label": "family-2", "engine": 0.8108230166463584}
+{"event": "best", "seconds": 291.44, "label": "family-2", "engine": 0.8107749262967051}
+{"event": "best", "seconds": 291.91, "label": "family-2", "engine": 0.8107444635013794}
+{"event": "best", "seconds": 292.25, "label": "family-2", "engine": 0.8107227865668127}
+{"event": "best", "seconds": 292.55, "label": "family-2", "engine": 0.8107179731452218}
+{"event": "best", "seconds": 294.03, "label": "family-2", "engine": 0.8107142695912817}
+{"event": "best", "seconds": 294.28, "label": "family-2", "engine": 0.8107040958243766}
+{"event": "best", "seconds": 295.06, "label": "family-2", "engine": 0.8106921316805342}
+{"event": "stage", "seconds": 295.17, "label": "family-2", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 69.57800000000134}
+{"event": "best", "seconds": 295.76, "label": "family-2", "engine": 0.8106885982140218}
+{"event": "best", "seconds": 296.08, "label": "family-2", "engine": 0.8106691977360208}
+{"event": "best", "seconds": 296.39, "label": "family-2", "engine": 0.8106691841246939}
+{"event": "best", "seconds": 296.67, "label": "family-2", "engine": 0.8106619144914455}
+{"event": "best", "seconds": 297.33, "label": "family-2", "engine": 0.8106618878229163}
+{"event": "best", "seconds": 297.67, "label": "family-2", "engine": 0.8106603091708977}
+{"event": "best", "seconds": 299.09, "label": "family-2", "engine": 0.8106535957119104}
+{"event": "best", "seconds": 299.41, "label": "family-2", "engine": 0.8106489045364276}
+{"event": "best", "seconds": 300.12, "label": "family-2", "engine": 0.8106480631513904}
+{"event": "best", "seconds": 300.3, "label": "family-2", "engine": 0.8106449860025143}
+{"event": "best", "seconds": 300.69, "label": "family-2", "engine": 0.8106442147549646}
+{"event": "best", "seconds": 300.97, "label": "family-2", "engine": 0.8106437570226549}
+{"event": "best", "seconds": 301.33, "label": "family-2", "engine": 0.8106435774268437}
+{"event": "best", "seconds": 301.67, "label": "family-2", "engine": 0.8106390318312227}
+{"event": "best", "seconds": 302.23, "label": "family-2", "engine": 0.8106386529143054}
+{"event": "best", "seconds": 302.56, "label": "family-2", "engine": 0.8106365814814218}
+{"event": "best", "seconds": 302.83, "label": "family-2", "engine": 0.8106362273506492}
+{"event": "best", "seconds": 303.03, "label": "family-2", "engine": 0.810634477033943}
+{"event": "best", "seconds": 303.33, "label": "family-2", "engine": 0.8106297249362973}
+{"event": "best", "seconds": 303.83, "label": "family-2", "engine": 0.8106291727813968}
+{"event": "best", "seconds": 304.28, "label": "family-2", "engine": 0.8106229448773298}
+{"event": "best", "seconds": 304.92, "label": "family-2", "engine": 0.8106123423655213}
+{"event": "best", "seconds": 305.2, "label": "family-2", "engine": 0.8106108146531453}
+{"event": "best", "seconds": 305.61, "label": "family-2", "engine": 0.8106103580298845}
+{"event": "best", "seconds": 306.09, "label": "family-2", "engine": 0.810610036445065}
+{"event": "best", "seconds": 307.84, "label": "family-2", "engine": 0.8106026826686746}
+{"event": "best", "seconds": 308.14, "label": "family-2", "engine": 0.810591955667302}
+{"event": "best", "seconds": 308.39, "label": "family-2", "engine": 0.8105910972065359}
+{"event": "best", "seconds": 308.75, "label": "family-2", "engine": 0.8105900619792692}
+{"event": "best", "seconds": 309.16, "label": "family-2", "engine": 0.810589073021451}
+{"event": "best", "seconds": 310.31, "label": "family-2", "engine": 0.810580723954045}
+{"event": "best", "seconds": 310.61, "label": "family-2", "engine": 0.8105691986205295}
+{"event": "best", "seconds": 310.84, "label": "family-2", "engine": 0.8105670640889732}
+{"event": "best", "seconds": 311.09, "label": "family-2", "engine": 0.8105657502302624}
+{"event": "best", "seconds": 311.44, "label": "family-2", "engine": 0.8105648646418261}
+{"event": "best", "seconds": 311.72, "label": "family-2", "engine": 0.8105647122193564}
+{"event": "best", "seconds": 312.01, "label": "family-2", "engine": 0.8105644922901531}
+{"event": "best", "seconds": 313.51, "label": "family-2", "engine": 0.8105544969564962}
+{"event": "best", "seconds": 313.73, "label": "family-2", "engine": 0.8105530777246098}
+{"event": "best", "seconds": 315.01, "label": "family-2", "engine": 0.8105331744870768}
+{"event": "best", "seconds": 316.41, "label": "family-2", "engine": 0.8105309961079614}
+{"event": "best", "seconds": 317.78, "label": "family-2", "engine": 0.8105309836519444}
+{"event": "best", "seconds": 318.11, "label": "family-2", "engine": 0.81052779212311}
+{"event": "best", "seconds": 318.36, "label": "family-2", "engine": 0.8105210486932591}
+{"event": "stage", "seconds": 318.42, "label": "family-2", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 92.82800000000134}
+{"event": "endpoint", "seconds": 318.97, "phase": "family", "start": 2, "count": 3, "engine": 0.8105210486932591, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.00043079719599949866, "025": 0.0003190578029242425, "026": 0.00531979684074383, "027": 0.0042480065939205025, "034": 0.00010424386976779251, "035": 0.0005006422256688509, "036": 0.004962199444741263, "037": 0.004736716532905362, "046": 0.0011192191047466524, "047": 0.0010834012820432927, "056": 0.0010660675040343622, "057": 0.001119494485865714, "124": 0.0002450250098303814, "125": 0.00010466472570344218, "126": 0.0052513158131542, "127": 0.005098319652696108, "134": 0.00015313810791709592, "135": 0.0006309212625634152, "136": 0.005428811517107463, "137": 0.005640998153111456, "146": 0.0010640998271669302, "147": 0.001300313702623718, "156": 0.0010255463233585483, "157": 0.0009694021082243519, "246": 0.005449078410267745, "247": 0.0058661543678079735, "256": 0.00425168016134182, "257": 0.0049889257226307425, "346": 0.005287446449400518, "347": 0.004817628070029632, "356": 0.004323960061679018, "357": 0.00395213875151618}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 339.3, "label": "family-3", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 20.156999999999243}
+{"event": "stage", "seconds": 363.09, "label": "family-3", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 43.953999999997905}
+{"event": "stage", "seconds": 382.12, "label": "family-3", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 62.98500000000058}
+{"event": "stage", "seconds": 400.0, "label": "family-3", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 80.86000000000058}
+{"event": "stage", "seconds": 417.88, "label": "family-3", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 98.73500000000058}
+{"event": "endpoint", "seconds": 418.31, "phase": "family", "start": 3, "count": 4, "engine": 0.8113358212062224, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 1.931985234185233e-05, "025": 7.165077136665601e-05, "026": 7.702763744867718e-05, "027": 0.00010374305021995917, "034": 6.262609970917779e-06, "035": 6.980950125777974e-05, "036": 0.00011551827728434864, "037": 0.0001000324385967547, "046": 6.185450231385481e-05, "047": 8.11222165602704e-05, "056": 6.300635419009579e-05, "057": 7.844923961732238e-05, "124": 3.162171915143622e-05, "125": 6.019596779549663e-06, "126": 8.265878931604556e-05, "127": 8.898605414423339e-05, "134": 3.402827434637018e-05, "135": 1.931985186009635e-05, "136": 6.839512245092948e-05, "137": 9.999821999106657e-05, "146": 7.078304752755015e-05, "147": 8.298456257486018e-05, "156": 6.109075131411879e-05, "157": 7.970753776644837e-05, "246": 6.856199659579879e-05, "247": 9.836357780146946e-05, "256": 0.00011548466863845285, "257": 9.989692953702524e-05, "346": 8.262234074087297e-05, "347": 8.965280673975704e-05, "356": 7.738850356740807e-05, "357": 0.00010413032973317705}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 438.42, "label": "family-4", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 20.110000000000582}
+{"event": "stage", "seconds": 462.33, "label": "family-4", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 44.015999999995984}
+{"event": "stage", "seconds": 485.01, "label": "family-4", "stage": 2, "status": "time slice", "elapsed": 66.70300000000134}
+{"event": "stage", "seconds": 507.05, "label": "family-4", "stage": 3, "status": "time slice", "elapsed": 88.71899999999732}
+{"event": "stage", "seconds": 527.58, "label": "family-4", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 109.26599999999598}
+{"event": "endpoint", "seconds": 527.78, "phase": "family", "start": 4, "count": 5, "engine": 0.8721010458375542, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.15946227983868158, "025": 0.17882204189820866, "026": 0.10717437890804493, "027": 0.11669118259635124, "034": 0.1761475383675455, "035": 0.16027351438127088, "036": 0.11731716725038535, "037": 0.11018682375044762, "046": 0.16230588241403496, "047": 0.16786157894946205, "056": 0.17299798584592974, "057": 0.18227117748060248, "124": 0.1592444158474253, "125": 0.17658306977605895, "126": 0.09943455290336548, "127": 0.11880327760882098, "134": 0.1740593443721958, "135": 0.16100091281174178, "136": 0.12346781230003503, "137": 0.11274131068286793, "146": 0.16419688121726042, "147": 0.16646848566691336, "156": 0.17272418066016615, "157": 0.1810455268318913, "246": 0.1310775581686542, "247": 0.14064550655668082, "256": 0.11706757318636461, "257": 0.1239195216640612, "346": 0.1265517170029846, "347": 0.14656593316072564, "356": 0.17152569414949792, "357": 0.13991778731918567}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 535.22, "label": "family-5", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 7.438000000001921}
+{"event": "stage", "seconds": 545.88, "label": "family-5", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 18.0940000000046}
+{"event": "stage", "seconds": 558.5, "label": "family-5", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 30.7190000000046}
+{"event": "stage", "seconds": 574.88, "label": "family-5", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 47.0940000000046}
+{"event": "stage", "seconds": 589.16, "label": "family-5", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 61.375}
+{"event": "endpoint", "seconds": 589.51, "phase": "family", "start": 5, "count": 6, "engine": 0.9114399080456896, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.1575437322251758, "025": 0.16390667973663092, "026": 0.16966679372891347, "027": 0.161093901950594, "034": 0.1440538349882007, "035": 0.14330727394509427, "036": 0.17685038904871897, "037": 0.17156635120146338, "046": 0.1760461750865157, "047": 0.18436186969626334, "056": 0.16867978416979054, "057": 0.17799829031557293, "124": 0.15743266326889502, "125": 0.15329520834029, "126": 0.16899575352340374, "127": 0.1630022135588494, "134": 0.143881371967867, "135": 0.14444055955766455, "136": 0.17275450654098948, "137": 0.1709563118696838, "146": 0.17882898829081215, "147": 0.1876556007291143, "156": 0.1769420967577046, "157": 0.17402086547111617, "246": 0.17939279681310563, "247": 0.1760548214361489, "256": 0.1760122179202268, "257": 0.1748557386567281, "346": 0.19097964232097642, "347": 0.18732920101584016, "356": 0.18009635474870767, "357": 0.17633482364233852}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 606.69, "label": "family-6", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 17.17199999999866}
+{"event": "stage", "seconds": 616.19, "label": "family-6", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 26.67199999999866}
+{"event": "stage", "seconds": 623.97, "label": "family-6", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 34.453999999997905}
+{"event": "stage", "seconds": 633.73, "label": "family-6", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 44.21899999999732}
+{"event": "stage", "seconds": 642.3, "label": "family-6", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 52.78199999999924}
+{"event": "endpoint", "seconds": 642.5, "phase": "family", "start": 6, "count": 7, "engine": 0.8965480838320645, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.14418707527722072, "025": 0.14298422613285688, "026": 0.18941310188812358, "027": 0.19175759989382135, "034": 0.14832993845302928, "035": 0.14213545534749814, "036": 0.19343107043900445, "037": 0.19260334153550132, "046": 0.12962354785415883, "047": 0.1257967368117812, "056": 0.132150953468118, "057": 0.12507014655050921, "124": 0.14227852360016002, "125": 0.14422481841156937, "126": 0.20080982574197753, "127": 0.18460538667768248, "134": 0.15658471408249247, "135": 0.12410098175201621, "136": 0.17473481484283543, "137": 0.18731418385726933, "146": 0.11217692675079109, "147": 0.10787545755842172, "156": 0.14792504953871644, "157": 0.1545586169051415, "246": 0.19437712139803434, "247": 0.1950013730717835, "256": 0.19241385420954643, "257": 0.19026390149709282, "346": 0.19027420320483585, "347": 0.1810791700775236, "356": 0.18854353906193003, "357": 0.18779213995411007}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 650.36, "label": "family-7", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 7.85899999999674}
+{"event": "stage", "seconds": 658.64, "label": "family-7", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 16.139999999999418}
+{"event": "stage", "seconds": 667.17, "label": "family-7", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 24.67199999999866}
+{"event": "stage", "seconds": 677.23, "label": "family-7", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 34.73399999999674}
+{"event": "stage", "seconds": 686.39, "label": "family-7", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 43.88999999999942}
+{"event": "endpoint", "seconds": 686.59, "phase": "family", "start": 7, "count": 8, "engine": 0.8389125616113625, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.13243335727601696, "025": 0.16193994986379423, "026": 0.17156491171759888, "027": 0.1279462523313551, "034": 0.13474484680845494, "035": 0.15913359525104973, "036": 0.1359930599927444, "037": 0.15454216490572806, "046": 0.15860914400856377, "047": 0.15467546182314584, "056": 0.16532928289825188, "057": 0.1721109027381594, "124": 0.20375261230239752, "125": 0.15963229338948015, "126": 0.15606429277292103, "127": 0.1413371317737178, "134": 0.14328388215403726, "135": 0.11936239816773979, "136": 0.16270319646257342, "137": 0.1690985960120058, "146": 0.1947833770942021, "147": 0.14979003093195642, "156": 0.17689667481657392, "157": 0.15699983302086112, "246": 0.04283276666474398, "247": 0.06047441312955554, "256": 0.020859351927476545, "257": 0.08650722872681671, "346": 0.04731368024737936, "347": 0.027734453132517267, "356": 0.0449835240554566, "357": 0.03037491181256813}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 695.78, "label": "family-8", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 9.171999999998661}
+{"event": "stage", "seconds": 705.47, "label": "family-8", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 18.860000000000582}
+{"event": "stage", "seconds": 713.86, "label": "family-8", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 27.25}
+{"event": "stage", "seconds": 724.26, "label": "family-8", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 37.65600000000268}
+{"event": "stage", "seconds": 733.97, "label": "family-8", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 47.36000000000058}
+{"event": "endpoint", "seconds": 734.16, "phase": "family", "start": 8, "count": 9, "engine": 0.8317670776026613, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.0398896732826829, "025": 0.0479575384779523, "026": 0.15769805699294884, "027": 0.13430510564561063, "034": 0.05592809298729206, "035": 0.0819926944775193, "036": 0.11884811250843645, "037": 0.1809407845734791, "046": 0.14934847349735694, "047": 0.14914032100296162, "056": 0.16063856934608522, "057": 0.16194592273740446, "124": 0.025177303675856133, "125": 0.06846457067626907, "126": 0.1267907944253172, "127": 0.14208424960963198, "134": 0.07630459493649838, "135": 0.06480185432459679, "136": 0.1619871250495696, "137": 0.1982880824286248, "146": 0.14633354721520206, "147": 0.1559596298536911, "156": 0.13721052707666334, "157": 0.16229951142539123, "246": 0.09329724186616523, "247": 0.1590778616195102, "256": 0.1641399230380312, "257": 0.13586098541453429, "346": 0.15953961377855427, "347": 0.13144627594582853, "356": 0.11354439042657968, "357": 0.1347141932768203}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 743.41, "label": "family-9", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 9.25}
+{"event": "stage", "seconds": 753.66, "label": "family-9", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 19.5}
+{"event": "stage", "seconds": 760.12, "label": "family-9", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 25.9690000000046}
+{"event": "stage", "seconds": 767.05, "label": "family-9", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 32.89100000000326}
+{"event": "stage", "seconds": 775.09, "label": "family-9", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 40.93800000000192}
+{"event": "endpoint", "seconds": 775.3, "phase": "family", "start": 9, "count": 10, "engine": 0.9175420971128991, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.17957876925097768, "025": 0.17322741840185138, "026": 0.17807932416174688, "027": 0.18927795030195507, "034": 0.19015211823534622, "035": 0.16989088043058406, "036": 0.1777795640677788, "037": 0.18126769937731174, "046": 0.1988879776716195, "047": 0.19220077384585668, "056": 0.1992216501204569, "057": 0.19456257110561345, "124": 0.1798515603286894, "125": 0.1779963423420354, "126": 0.17941227123382658, "127": 0.1850098712727921, "134": 0.18100504262680944, "135": 0.17814699419276447, "136": 0.17823863891173705, "137": 0.17947167265251074, "146": 0.19982141776420234, "147": 0.1960342270456876, "156": 0.1929709594871924, "157": 0.18908130662122394, "246": 0.18609779541708324, "247": 0.1811981183998147, "256": 0.18160581027879133, "257": 0.1672579795952868, "346": 0.18628211080274965, "347": 0.17975740648684962, "356": 0.17975983900808717, "357": 0.1889933843316266}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 785.42, "label": "family-10", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 10.125}
+{"event": "stage", "seconds": 794.88, "label": "family-10", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 19.56199999999808}
+{"event": "stage", "seconds": 804.22, "label": "family-10", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 28.92199999999866}
+{"event": "stage", "seconds": 813.22, "label": "family-10", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 37.92199999999866}
+{"event": "stage", "seconds": 820.8, "label": "family-10", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 45.5}
+{"event": "endpoint", "seconds": 820.97, "phase": "family", "start": 10, "count": 11, "engine": 0.8419538718725704, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.16381801236257934, "025": 0.1958538754831655, "026": 0.11169242605007686, "027": 0.15541587071791024, "034": 0.15634092162636623, "035": 0.15578492407601804, "036": 0.13695895215775958, "037": 0.15872457914140817, "046": 0.056483110262022296, "047": 0.04413010627542552, "056": 0.047533245200014104, "057": 0.07075469317914004, "124": 0.16744755817341442, "125": 0.17987317436472072, "126": 0.15641780759976331, "127": 0.18245209814073632, "134": 0.16144162493008, "135": 0.15069680295480195, "136": 0.14658909457954775, "137": 0.1696083960155047, "146": 0.042814646224531, "147": 0.12395783615278817, "156": 0.0440677489434331, "157": 0.058063099570045365, "246": 0.1681119682100736, "247": 0.18888853302541758, "256": 0.16743473435210454, "257": 0.13142514695574464, "346": 0.1389629363412579, "347": 0.1575079717072859, "356": 0.1742864759156811, "357": 0.17828711814641507}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 828.3, "label": "family-11", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 7.328000000001339}
+{"event": "stage", "seconds": 836.34, "label": "family-11", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 15.375}
+{"event": "stage", "seconds": 846.26, "label": "family-11", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 25.296000000002095}
+{"event": "stage", "seconds": 855.11, "label": "family-11", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 34.13999999999942}
+{"event": "stage", "seconds": 863.86, "label": "family-11", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 42.88999999999942}
+{"event": "endpoint", "seconds": 864.08, "phase": "family", "start": 11, "count": 12, "engine": 0.8444423007641257, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.02715811300259985, "025": 0.05462135607400719, "026": 0.1471068635370971, "027": 0.1612417323913349, "034": 0.04183805457727628, "035": 0.008338005720823148, "036": 0.14313211711613086, "037": 0.18588244136657128, "046": 0.14241347161469334, "047": 0.1554231594703277, "056": 0.1243411890225679, "057": 0.1281011858600977, "124": 0.037402955236386405, "125": 0.1125046223519379, "126": 0.14946294041627095, "127": 0.17956814725757841, "134": 0.09844406659257016, "135": 0.05236856299651089, "136": 0.13359906781663972, "137": 0.14562606691551655, "146": 0.14794605153387883, "147": 0.15191445175034088, "156": 0.17350493979804682, "157": 0.16385937449078414, "246": 0.13033882244507322, "247": 0.1205594591429152, "256": 0.16281303597607816, "257": 0.12336783199899604, "346": 0.17826833526583122, "347": 0.18033118246518426, "356": 0.1529659184825312, "357": 0.16382914247254135}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 880.01, "label": "polish-2", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 15.937000000005355}
+{"event": "stage", "seconds": 896.8, "label": "polish-2", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 32.7190000000046}
+{"event": "stage", "seconds": 910.8, "label": "polish-2", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 46.7190000000046}
+{"event": "stage", "seconds": 925.31, "label": "polish-2", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 61.234000000004016}
+{"event": "stage", "seconds": 938.66, "label": "polish-2", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 74.57800000000134}
+{"event": "endpoint", "seconds": 938.97, "phase": "polished", "start": 2, "count": 1, "engine": 0.8105210486932591, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.00043079719599949866, "025": 0.0003190578029242425, "026": 0.00531979684074383, "027": 0.0042480065939205025, "034": 0.00010424386976779251, "035": 0.0005006422256688509, "036": 0.004962199444741263, "037": 0.004736716532905362, "046": 0.0011192191047466524, "047": 0.0010834012820432927, "056": 0.0010660675040343622, "057": 0.001119494485865714, "124": 0.0002450250098303814, "125": 0.00010466472570344218, "126": 0.0052513158131542, "127": 0.005098319652696108, "134": 0.00015313810791709592, "135": 0.0006309212625634152, "136": 0.005428811517107463, "137": 0.005640998153111456, "146": 0.0010640998271669302, "147": 0.001300313702623718, "156": 0.0010255463233585483, "157": 0.0009694021082243519, "246": 0.005449078410267745, "247": 0.0058661543678079735, "256": 0.00425168016134182, "257": 0.0049889257226307425, "346": 0.005287446449400518, "347": 0.004817628070029632, "356": 0.004323960061679018, "357": 0.00395213875151618}, "fingerprint_tol": 1e-06}
+{"event": "best", "seconds": 940.51, "label": "released-2", "engine": 0.8087273101749014}
+{"event": "best", "seconds": 940.86, "label": "released-2", "engine": 0.8050550724145931}
+{"event": "best", "seconds": 941.19, "label": "released-2", "engine": 0.8034999146572697}
+{"event": "best", "seconds": 941.5, "label": "released-2", "engine": 0.7861955366389698}
+{"event": "best", "seconds": 942.19, "label": "released-2", "engine": 0.7848336402771777}
+{"event": "best", "seconds": 942.67, "label": "released-2", "engine": 0.7812583900654726}
+{"event": "best", "seconds": 942.98, "label": "released-2", "engine": 0.780495522257802}
+{"event": "best", "seconds": 943.3, "label": "released-2", "engine": 0.7759791781187989}
+{"event": "best", "seconds": 944.5, "label": "released-2", "engine": 0.7701376063503865}
+{"event": "best", "seconds": 944.78, "label": "released-2", "engine": 0.7683445741071698}
+{"event": "best", "seconds": 945.09, "label": "released-2", "engine": 0.7578555328551789}
+{"event": "best", "seconds": 945.8, "label": "released-2", "engine": 0.7564440923174385}
+{"event": "best", "seconds": 946.08, "label": "released-2", "engine": 0.7547192461671304}
+{"event": "best", "seconds": 946.36, "label": "released-2", "engine": 0.754616656938514}
+{"event": "best", "seconds": 946.66, "label": "released-2", "engine": 0.7501222356355141}
+{"event": "best", "seconds": 947.28, "label": "released-2", "engine": 0.7478545108516047}
+{"event": "best", "seconds": 948.89, "label": "released-2", "engine": 0.7478328905529501}
+{"event": "best", "seconds": 949.89, "label": "released-2", "engine": 0.7473730073135798}
+{"event": "best", "seconds": 951.89, "label": "released-2", "engine": 0.7467850458160147}
+{"event": "best", "seconds": 956.53, "label": "released-2", "engine": 0.7456008089068029}
+{"event": "best", "seconds": 957.06, "label": "released-2", "engine": 0.7436757859470751}
+{"event": "best", "seconds": 957.51, "label": "released-2", "engine": 0.7242476632600422}
+{"event": "best", "seconds": 958.19, "label": "released-2", "engine": 0.7140016197478477}
+{"event": "best", "seconds": 958.48, "label": "released-2", "engine": 0.7068686287070586}
+{"event": "best", "seconds": 958.75, "label": "released-2", "engine": 0.6958372591321484}
+{"event": "best", "seconds": 959.01, "label": "released-2", "engine": 0.6891305282018765}
+{"event": "best", "seconds": 959.26, "label": "released-2", "engine": 0.6769948714926572}
+{"event": "best", "seconds": 959.53, "label": "released-2", "engine": 0.6603008547582652}
+{"event": "best", "seconds": 959.8, "label": "released-2", "engine": 0.650543227448247}
+{"event": "best", "seconds": 960.06, "label": "released-2", "engine": 0.6438187567402047}
+{"event": "best", "seconds": 960.33, "label": "released-2", "engine": 0.636976393941837}
+{"event": "best", "seconds": 960.61, "label": "released-2", "engine": 0.6177555759287641}
+{"event": "best", "seconds": 961.06, "label": "released-2", "engine": 0.5917751519154142}
+{"event": "stage", "seconds": 979.28, "label": "released-2", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 40.31199999999808}
+{"event": "best", "seconds": 979.83, "label": "released-2", "engine": 0.588019463697807}
+{"event": "best", "seconds": 980.09, "label": "released-2", "engine": 0.5784682537039452}
+{"event": "best", "seconds": 980.88, "label": "released-2", "engine": 0.5771144850848152}
+{"event": "best", "seconds": 981.17, "label": "released-2", "engine": 0.5752715722048675}
+{"event": "best", "seconds": 981.56, "label": "released-2", "engine": 0.573752202861848}
+{"event": "best", "seconds": 981.94, "label": "released-2", "engine": 0.5721101245657089}
+{"event": "best", "seconds": 982.33, "label": "released-2", "engine": 0.569346268385878}
+{"event": "best", "seconds": 982.72, "label": "released-2", "engine": 0.5682065380404691}
+{"event": "best", "seconds": 982.95, "label": "released-2", "engine": 0.5681489183626002}
+{"event": "best", "seconds": 983.19, "label": "released-2", "engine": 0.5678788692887514}
+{"event": "best", "seconds": 983.41, "label": "released-2", "engine": 0.5672117691241148}
+{"event": "best", "seconds": 983.66, "label": "released-2", "engine": 0.5657995838626321}
+{"event": "best", "seconds": 983.89, "label": "released-2", "engine": 0.5653020718986379}
+{"event": "best", "seconds": 984.14, "label": "released-2", "engine": 0.5650147656270653}
+{"event": "best", "seconds": 984.58, "label": "released-2", "engine": 0.563513874778518}
+{"event": "best", "seconds": 985.58, "label": "released-2", "engine": 0.5630286965675546}
+{"event": "best", "seconds": 987.05, "label": "released-2", "engine": 0.5629522505793}
+{"event": "best", "seconds": 987.33, "label": "released-2", "engine": 0.5625632970874277}
+{"event": "best", "seconds": 988.19, "label": "released-2", "engine": 0.5622359049381715}
+{"event": "best", "seconds": 988.7, "label": "released-2", "engine": 0.5621721100836041}
+{"event": "best", "seconds": 988.94, "label": "released-2", "engine": 0.562158970644894}
+{"event": "best", "seconds": 989.17, "label": "released-2", "engine": 0.5620035515985512}
+{"event": "best", "seconds": 989.98, "label": "released-2", "engine": 0.5609766275540568}
+{"event": "best", "seconds": 993.03, "label": "released-2", "engine": 0.560661091235372}
+{"event": "best", "seconds": 994.51, "label": "released-2", "engine": 0.5575041009862658}
+{"event": "best", "seconds": 995.76, "label": "released-2", "engine": 0.5571430561919618}
+{"event": "best", "seconds": 996.09, "label": "released-2", "engine": 0.5554651786690211}
+{"event": "best", "seconds": 996.67, "label": "released-2", "engine": 0.5551390492527076}
+{"event": "best", "seconds": 996.95, "label": "released-2", "engine": 0.5545566934606548}
+{"event": "best", "seconds": 999.53, "label": "released-2", "engine": 0.5523864571387218}
+{"event": "best", "seconds": 999.8, "label": "released-2", "engine": 0.5501715535204282}
+{"event": "best", "seconds": 1000.17, "label": "released-2", "engine": 0.5497680302842857}
+{"event": "best", "seconds": 1000.42, "label": "released-2", "engine": 0.5486835441131218}
+{"event": "best", "seconds": 1000.69, "label": "released-2", "engine": 0.5483467315045168}
+{"event": "best", "seconds": 1000.92, "label": "released-2", "engine": 0.5481637241823768}
+{"event": "best", "seconds": 1001.64, "label": "released-2", "engine": 0.546655095348184}
+{"event": "stage", "seconds": 1019.58, "label": "released-2", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 80.60899999999674}
+{"event": "best", "seconds": 1020.17, "label": "released-2", "engine": 0.5440032957690839}
+{"event": "best", "seconds": 1020.42, "label": "released-2", "engine": 0.5427105046662626}
+{"event": "best", "seconds": 1020.75, "label": "released-2", "engine": 0.5418448262695768}
+{"event": "best", "seconds": 1020.98, "label": "released-2", "engine": 0.5408583702447894}
+{"event": "best", "seconds": 1021.61, "label": "released-2", "engine": 0.5399014973107402}
+{"event": "best", "seconds": 1021.88, "label": "released-2", "engine": 0.5386330171484403}
+{"event": "stage", "seconds": 1051.97, "label": "released-2", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 113.0}
+{"event": "best", "seconds": 1052.69, "label": "released-2", "engine": 0.5384459952659615}
+{"event": "best", "seconds": 1052.95, "label": "released-2", "engine": 0.5384337902902286}
+{"event": "best", "seconds": 1053.22, "label": "released-2", "engine": 0.5384218420111158}
+{"event": "best", "seconds": 1053.48, "label": "released-2", "engine": 0.5384113743809799}
+{"event": "best", "seconds": 1053.75, "label": "released-2", "engine": 0.5381068561830096}
+{"event": "best", "seconds": 1054.05, "label": "released-2", "engine": 0.5378346848520871}
+{"event": "best", "seconds": 1054.47, "label": "released-2", "engine": 0.5377795533490474}
+{"event": "best", "seconds": 1055.5, "label": "released-2", "engine": 0.5377546879813659}
+{"event": "best", "seconds": 1055.91, "label": "released-2", "engine": 0.5375617546392621}
+{"event": "best", "seconds": 1056.55, "label": "released-2", "engine": 0.5375275821799572}
+{"event": "best", "seconds": 1056.83, "label": "released-2", "engine": 0.5373309393190255}
+{"event": "best", "seconds": 1058.84, "label": "released-2", "engine": 0.5372652776937932}
+{"event": "best", "seconds": 1059.44, "label": "released-2", "engine": 0.5372471809312854}
+{"event": "best", "seconds": 1061.03, "label": "released-2", "engine": 0.5372464967387149}
+{"event": "best", "seconds": 1061.34, "label": "released-2", "engine": 0.5372175172254838}
+{"event": "best", "seconds": 1063.14, "label": "released-2", "engine": 0.5372170864008728}
+{"event": "stage", "seconds": 1091.44, "label": "released-2", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 152.46800000000076}
+{"event": "best", "seconds": 1092.26, "label": "released-2", "engine": 0.5372033819623051}
+{"event": "best", "seconds": 1092.56, "label": "released-2", "engine": 0.5371350086620474}
+{"event": "best", "seconds": 1092.83, "label": "released-2", "engine": 0.537036355189393}
+{"event": "best", "seconds": 1093.34, "label": "released-2", "engine": 0.5370220923127692}
+{"event": "best", "seconds": 1093.59, "label": "released-2", "engine": 0.5369940033637605}
+{"event": "best", "seconds": 1093.95, "label": "released-2", "engine": 0.5369667341536722}
+{"event": "best", "seconds": 1095.34, "label": "released-2", "engine": 0.5369630606033285}
+{"event": "best", "seconds": 1095.61, "label": "released-2", "engine": 0.5369599760957886}
+{"event": "best", "seconds": 1095.88, "label": "released-2", "engine": 0.536955006366034}
+{"event": "best", "seconds": 1096.12, "label": "released-2", "engine": 0.5369535597273318}
+{"event": "best", "seconds": 1096.36, "label": "released-2", "engine": 0.5369493606685087}
+{"event": "best", "seconds": 1096.61, "label": "released-2", "engine": 0.5369458504229303}
+{"event": "best", "seconds": 1096.98, "label": "released-2", "engine": 0.5369456940403805}
+{"event": "best", "seconds": 1098.16, "label": "released-2", "engine": 0.5369447745966127}
+{"event": "best", "seconds": 1100.23, "label": "released-2", "engine": 0.5369447631884351}
+{"event": "best", "seconds": 1100.5, "label": "released-2", "engine": 0.536940929429202}
+{"event": "best", "seconds": 1102.01, "label": "released-2", "engine": 0.536936935924337}
+{"event": "best", "seconds": 1103.73, "label": "released-2", "engine": 0.5369350281182148}
+{"event": "best", "seconds": 1109.17, "label": "released-2", "engine": 0.5369338492413563}
+{"event": "best", "seconds": 1121.45, "label": "released-2", "engine": 0.536933845374931}
+{"event": "best", "seconds": 1121.72, "label": "released-2", "engine": 0.5369328844136136}
+{"event": "best", "seconds": 1122.14, "label": "released-2", "engine": 0.5369323503474719}
+{"event": "best", "seconds": 1122.41, "label": "released-2", "engine": 0.5369322628513394}
+{"event": "best", "seconds": 1123.51, "label": "released-2", "engine": 0.5369312047023527}
+{"event": "stage", "seconds": 1128.81, "label": "released-2", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 189.84300000000076}
+{"event": "endpoint", "seconds": 1129.08, "phase": "released", "start": 2, "count": 1, "engine": 0.5369312047023527, "observed_minimum": 0.5369312047023527, "within_1e_4": 1, "nonmaximal_triples": {"012": 0.02879130872545959, "013": 0.28735680813601144, "014": 0.03395610359165318, "015": 0.016450533110734362, "016": 0.016973066079080893, "017": 0.03675368904750434, "023": 0.01644854548469588, "024": 0.032296366062179394, "025": 0.03164129664166812, "026": 0.010196531664865895, "027": 0.009177022617740843, "034": 0.028794343668340213, "035": 0.033957018865140076, "036": 0.016971592992352343, "037": 0.03676023736395671, "045": 0.03451105906723358, "046": 0.021176123690909567, "047": 0.021596116097093873, "056": 0.027857107517525345, "057": 0.02785654631900752, "067": 0.033441450467639744, "123": 0.03395912074080308, "124": 0.034509333319247736, "125": 0.03229187157251446, "126": 0.021177292661257792, "127": 0.021594864428619787, "134": 0.016450214688153147, "135": 0.028793070221327703, "136": 0.01697599914891143, "137": 0.036759136256507924, "145": 0.03163451260398596, "146": 0.027856700791397616, "147": 0.02785366582340069, "156": 0.010200527936733927, "157": 0.009178818435977875, "167": 0.03344667376831835, "234": 0.03163347275091235, "235": 0.03451489756780368, "236": 0.027859634650245813, "237": 0.027856791800742933, "245": 0.2882959850630268, "246": 0.02968206667773523, "247": 0.02116300119569223, "256": 0.029684781940074664, "257": 0.021165541283383695, "267": 0.0429024372384679, "345": 0.03229607053857338, "346": 0.010195550792400606, "347": 0.009178186155189547, "356": 0.021181618912484493, "357": 0.021595603592552966, "367": 0.03344286911537488, "456": 0.02968452699636966, "457": 0.02116180952128883, "467": 0.0428988831195461, "567": 0.042908006792441625}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 1140.64, "label": "polish-3", "stage": 0, "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "elapsed": 11.562000000005355}
+{"event": "stage", "seconds": 1156.69, "label": "polish-3", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 27.609000000004016}
+{"event": "stage", "seconds": 1168.88, "label": "polish-3", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 39.78100000000268}
+{"event": "stage", "seconds": 1182.64, "label": "polish-3", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 53.562000000005355}
+{"event": "stage", "seconds": 1197.16, "label": "polish-3", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 68.07800000000134}
+{"event": "endpoint", "seconds": 1197.34, "phase": "polished", "start": 3, "count": 2, "engine": 0.8113358212062224, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 1.931985234185233e-05, "025": 7.165077136665601e-05, "026": 7.702763744867718e-05, "027": 0.00010374305021995917, "034": 6.262609970917779e-06, "035": 6.980950125777974e-05, "036": 0.00011551827728434864, "037": 0.0001000324385967547, "046": 6.185450231385481e-05, "047": 8.11222165602704e-05, "056": 6.300635419009579e-05, "057": 7.844923961732238e-05, "124": 3.162171915143622e-05, "125": 6.019596779549663e-06, "126": 8.265878931604556e-05, "127": 8.898605414423339e-05, "134": 3.402827434637018e-05, "135": 1.931985186009635e-05, "136": 6.839512245092948e-05, "137": 9.999821999106657e-05, "146": 7.078304752755015e-05, "147": 8.298456257486018e-05, "156": 6.109075131411879e-05, "157": 7.970753776644837e-05, "246": 6.856199659579879e-05, "247": 9.836357780146946e-05, "256": 0.00011548466863845285, "257": 9.989692953702524e-05, "346": 8.262234074087297e-05, "347": 8.965280673975704e-05, "356": 7.738850356740807e-05, "357": 0.00010413032973317705}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 1230.61, "label": "released-3", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 33.26499999999942}
+{"event": "stage", "seconds": 1266.38, "label": "released-3", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 69.03100000000268}
+{"event": "stage", "seconds": 1297.51, "label": "released-3", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 100.1710000000021}
+{"event": "stage", "seconds": 1330.73, "label": "released-3", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 133.38999999999942}
+{"event": "stage", "seconds": 1362.75, "label": "released-3", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 165.40600000000268}
+{"event": "endpoint", "seconds": 1362.92, "phase": "released", "start": 3, "count": 2, "engine": 0.5914838543576719, "observed_minimum": 0.5369312047023527, "within_1e_4": 1, "nonmaximal_triples": {"012": 0.05723822995989438, "013": 0.04884867321253761, "014": 0.03488806479482585, "015": 0.06910184529076716, "016": 0.055266408630591735, "017": 0.06063502308038579, "023": 0.05602166965871385, "024": 0.02981105724945374, "025": 0.11951042780664839, "026": 0.03295141133360311, "027": 0.0379594249194655, "034": 0.047206691084378784, "035": 0.03902365633307652, "036": 0.04947168412308502, "037": 0.02861421134926889, "045": 0.03143619201715865, "046": 0.07652133534239348, "047": 0.055768273602146576, "056": 0.03072173793658862, "057": 0.07040992920029228, "067": 0.026137142446410955, "123": 0.04945440330125763, "124": 0.08268729448290268, "125": 0.044914873614345166, "126": 0.06678584960080045, "127": 0.038325813937232375, "134": 0.0636430662353732, "135": 0.052944279477482696, "136": 0.07226422530630526, "137": 0.0307056778268985, "145": 0.03385755257286578, "146": 0.03209375027982382, "147": 0.05780161260848896, "156": 0.07250076099510518, "157": 0.08043562130964911, "167": 0.037472960051315424, "234": 0.052266204097190336, "235": 0.04217917500588413, "236": 0.05104959093507909, "237": 0.049251321219578766, "245": 0.040694149186522546, "246": 0.0629476838255848, "247": 0.04586667796512084, "256": 0.06442190199074876, "257": 0.04370237352993867, "267": 0.05344757354586936, "345": 0.0438762474126213, "346": 0.03966742118104406, "347": 0.03739296879389874, "356": 0.04000145376086104, "357": 0.048988717213679416, "367": 0.09395018669497922, "456": 0.03994351248547067, "457": 0.06597083166712203, "467": 0.04356296087413917, "567": 0.12340141563368277}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 1371.75, "label": "polish-8", "stage": 0, "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "elapsed": 8.828000000001339}
+{"event": "stage", "seconds": 1383.2, "label": "polish-8", "stage": 1, "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "elapsed": 20.2809999999954}
+{"event": "stage", "seconds": 1396.31, "label": "polish-8", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 33.38999999999942}
+{"event": "stage", "seconds": 1413.88, "label": "polish-8", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 50.95300000000134}
+{"event": "stage", "seconds": 1431.17, "label": "polish-8", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 68.25}
+{"event": "endpoint", "seconds": 1431.81, "phase": "polished", "start": 8, "count": 3, "engine": 0.8317670776026613, "observed_minimum": 0.8105210486932591, "within_1e_4": 1, "nonmaximal_triples": {"024": 0.0398896732826829, "025": 0.0479575384779523, "026": 0.15769805699294884, "027": 0.13430510564561063, "034": 0.05592809298729206, "035": 0.0819926944775193, "036": 0.11884811250843645, "037": 0.1809407845734791, "046": 0.14934847349735694, "047": 0.14914032100296162, "056": 0.16063856934608522, "057": 0.16194592273740446, "124": 0.025177303675856133, "125": 0.06846457067626907, "126": 0.1267907944253172, "127": 0.14208424960963198, "134": 0.07630459493649838, "135": 0.06480185432459679, "136": 0.1619871250495696, "137": 0.1982880824286248, "146": 0.14633354721520206, "147": 0.1559596298536911, "156": 0.13721052707666334, "157": 0.16229951142539123, "246": 0.09329724186616523, "247": 0.1590778616195102, "256": 0.1641399230380312, "257": 0.13586098541453429, "346": 0.15953961377855427, "347": 0.13144627594582853, "356": 0.11354439042657968, "357": 0.1347141932768203}, "fingerprint_tol": 1e-06}
+{"event": "stage", "seconds": 1464.64, "label": "released-8", "stage": 0, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 32.82800000000134}
+{"event": "stage", "seconds": 1498.58, "label": "released-8", "stage": 1, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 66.76599999999598}
+{"event": "stage", "seconds": 1531.62, "label": "released-8", "stage": 2, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 99.81300000000192}
+{"event": "stage", "seconds": 1565.88, "label": "released-8", "stage": 3, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 134.06300000000192}
+{"event": "stage", "seconds": 1603.47, "label": "released-8", "stage": 4, "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "elapsed": 171.65699999999924}
+{"event": "endpoint", "seconds": 1603.62, "phase": "released", "start": 8, "count": 3, "engine": 0.7282246819009155, "observed_minimum": 0.5369312047023527, "within_1e_4": 1, "nonmaximal_triples": {"012": 0.08760379327000005, "013": 0.08509136486928945, "014": 0.08462940402250647, "015": 0.08522308804847357, "016": 0.0863584210312784, "017": 0.08694532356789375, "023": 0.08556493943574076, "024": 0.08580185285499169, "025": 0.08600261273042954, "026": 0.08508828030709066, "027": 0.08439253477953526, "034": 0.08542583975711804, "035": 0.08463660907333903, "036": 0.08495623111140024, "037": 0.083002726742611, "045": 0.08430520529999826, "046": 0.0833477766694339, "047": 0.08627655258460587, "056": 0.08712751436861518, "057": 0.08504804241488303, "067": 0.08449967319472389, "123": 0.08587374175520451, "124": 0.08469166264699436, "125": 0.08498081680872963, "126": 0.08627878630203856, "127": 0.08533623685506679, "134": 0.08447826494520953, "135": 0.08806554735772751, "136": 0.08511381482848299, "137": 0.08574912612587118, "145": 0.08473900275442244, "146": 0.08554146461218401, "147": 0.08622502559550495, "156": 0.08675063730192634, "157": 0.08638539369212793, "167": 0.08382792149624574, "234": 0.08502302179217514, "235": 0.08674700970888695, "236": 0.08506245332477734, "237": 0.08634115956114308, "245": 0.08479996889406881, "246": 0.08515247356361778, "247": 0.0846218591827013, "256": 0.08525248470704928, "257": 0.08405709780832923, "267": 0.08567702971901078, "345": 0.08335121734129897, "346": 0.086022771413353, "347": 0.08589629185247588, "356": 0.08373876637773264, "357": 0.08480850505406798, "367": 0.08450018181237669, "456": 0.08494597894968257, "457": 0.08522302494161403, "467": 0.0841123101223925, "567": 0.08500772623384031}, "fingerprint_tol": 1e-06}

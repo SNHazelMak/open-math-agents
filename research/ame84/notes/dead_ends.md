@@ -367,3 +367,5 @@
 - [cosci H11, team run 9a05acc1, 2026-12-20, finite search, not a theorem] Union span W (96-dimensional) of the record's code and its complex conjugate under the 6 lexicographic coset representatives of D8 in GL(2,3): about 4,000 exact seeds plus 51 descents. Nothing below 2√3 − 3; most endpoints return to the record images; non-MK endpoints at 0.48–0.50 (`teams/9a05acc1-…/h11-mk-union/`).
 - [cosci H13, team run 9040c550, 2026-12-20, finite sample] Symmetric 16-qubit stabilizer codes (D8, Q8, Z8, GL(2,3) with uniform and site-dependent Sp(4,2) lifts; k = 3–6) with optimised logical states: 1,265 codes, best ≥ 2√3 − 3 in every cell (only record-derived codes reach it).
 - [cosci H22, team run 9040c550, 2026-12-20, numerical] GL(2,3)-invariant sectors (parties = F_3^2 \ 0, digits = P^1(F_3)), plain and det-twisted: floor about 0.7248.
+- [cosci H23, team run 6c5d9742, 2026-12-20, numerical] Charge-split AME(4,16) perfect tensor on 8 sites (about 260 parameters): floor 0.5369.
+- [cosci H32, team run 6c5d9742, 2026-12-20, numerical] Six 2-unitary gates around the 34/35-flat Clifford seed: floor 0.6753 (lifting the bad cut destroys the others).

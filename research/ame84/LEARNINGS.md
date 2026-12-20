@@ -738,3 +738,16 @@ next-ranked hypotheses **H23** (perfect-tensor split, about 260 parameters, 3 cu
 34/35-flat graph seed). Spend about 16,856 of 21,000 before round 3.
 
 **2026-12-20 14:59 Pacific, scheduled review (no completed round).** No new hits. The only HIT.md (`teams/9040c550-…/h13-symmetric-codes`) is a non-material re-score of the record (0.464101615137746; already reviewed). Incumbent re-scored 0.46410161513775405. Round 3 (`6c5d9742`: H23, H32) is in its job phase at 245.40 credits. Spend about 17,100 of 21,000. No launch.
+
+**2026-12-20 ~16:00 Pacific: team test `6c5d9742` complete (274 credits), round 3 of approach #4, flat. Approach #4 retired.**
+- **H23 (Astra):** perfect-tensor split. The 3 protected cuts are exactly flat (defect 1.4e-15), and all 24 triples containing a complete pair
+  are necessarily flat. **Family floor 0.5369** (12 starts, polished and released).
+- **H32 (Opus):** six 2-unitary gates around the Clifford seed with 34/35 flat cuts (the bad cut 0257|1346 has error √15, Schmidt rank 16).
+  Lifting the bad cut needs large non-Clifford rotations that push every other cut to about 1.0. **Floor 0.6753.**
+Streaks: approach #4 **3**, overall **9**. The tournament approach tested its top 6 hypotheses (H11, H13, H22, H23, H32 plus H13's fix);
+none beat 2√3 − 3; the closest new structures were non-MK states at 0.48–0.50 (H11) and code cells at 0.497 (H13).
+
+**Overall picture after four search approaches (cold islands, teams, census, Co-Scientist):** every route that reaches 2√3 − 3 lands on the
+same exact state (a strict local minimum mod LU), and every independent family floors at or above it (0.497–0.73). The search is
+saturated at the current level of ideas; the remaining leverage is on the proof side (L3) or a genuinely new construction idea.
+Spend about **17,130 of 21,000**; about 3,870 remain. Report and ask the user before the next launch.

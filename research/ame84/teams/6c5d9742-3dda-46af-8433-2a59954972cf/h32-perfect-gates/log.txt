@@ -1,0 +1,121 @@
+[    0.2s] === H32 job start, args={'budget': 2580.0, 'family_frac': 0.62, 'seed': 32, 'tag': '', 'iters': 80, 'rel_iters': 150}, record=0.464101615138
+[    0.4s] VERIFY seed: flat cuts=34 bad=[[0, 2, 5, 7]] bad_err=3.872983 (rank-16 value sqrt(15)=3.872983)
+[    0.4s] VERIFY 2-unitary with random phases: [True, True, True, True, True, True]
+[   10.6s] screen dir=4 t=1.20 max_err=1.020280 badcut min_sv*16=0.005455 rank=256
+[   10.6s] screen dir=0 t=1.20 max_err=1.022520 badcut min_sv*16=0.002883 rank=256
+[   10.6s] screen dir=2 t=1.20 max_err=1.027065 badcut min_sv*16=0.0007677 rank=256
+[   10.6s] screen dir=3 t=1.20 max_err=1.044299 badcut min_sv*16=0.001319 rank=256
+[   10.6s] screen dir=5 t=1.20 max_err=1.054684 badcut min_sv*16=0.003329 rank=256
+[   10.6s] screen dir=1 t=1.20 max_err=1.071680 badcut min_sv*16=0.003578 rank=256
+[   10.6s] screen dir=5 t=0.80 max_err=1.313713 badcut min_sv*16=0.003117 rank=256
+[   10.6s] screen dir=3 t=0.80 max_err=1.333741 badcut min_sv*16=0.008123 rank=256
+[   10.9s] warm record max_err=0.464101615138
+[   53.2s] record-frame record_c0_0 inputs=[0, 1, 6, 7] polar-fit fidelity |tr(R^+U)|^2/65536=0.0043
+[   93.5s] record-frame record_c0_1 inputs=[np.int64(6), np.int64(7), np.int64(1), np.int64(0)] polar-fit fidelity |tr(R^+U)|^2/65536=0.0042
+[  140.1s] record-frame record_c1_0 inputs=[0, 3, 4, 5] polar-fit fidelity |tr(R^+U)|^2/65536=0.0042
+[  201.8s] record-frame record_c1_1 inputs=[np.int64(0), np.int64(5), np.int64(4), np.int64(3)] polar-fit fidelity |tr(R^+U)|^2/65536=0.0044
+[  201.8s] start screen_d4_t1.20
+[  253.6s] NEW BEST 0.811198322424 (screen_d4_t1.20/fam)
+[  253.6s]   screen_d4_t1.20 tau=0.03 nit=80 max_err=0.8111983224
+[  286.9s] NEW BEST 0.801630503334 (screen_d4_t1.20/fam)
+[  286.9s]   screen_d4_t1.20 tau=0.006 nit=80 max_err=0.8016305033
+[  324.4s] NEW BEST 0.799933610328 (screen_d4_t1.20/fam)
+[  324.4s]   screen_d4_t1.20 tau=0.0015 nit=80 max_err=0.7999336103
+[  368.6s] NEW BEST 0.799468721707 (screen_d4_t1.20/fam)
+[  368.6s]   screen_d4_t1.20 tau=0.0004 nit=80 max_err=0.7994687217
+[  368.8s] ENDPOINT family screen_d4_t1.20 {"max_err": 0.7994687217074105, "n_active_1e-4": 6, "n_flat_1e-8": 3, "min_err": 1.1749226513328072e-14, "mean_err": 0.6802305917449687, "sorted_top6": [0.799469, 0.799466, 0.799441, 0.799427, 0.799378, 0.799371], "worst_cut": [0, 4, 5, 7], "label": "screen_d4_t1.20", "stage": "family", "phase_spread": 0.1230748601954075}
+[  368.8s] start screen_d0_t1.20
+[  418.3s]   screen_d0_t1.20 tau=0.03 nit=80 max_err=0.8195336729
+[  468.4s]   screen_d0_t1.20 tau=0.006 nit=80 max_err=0.8058241103
+[  525.2s]   screen_d0_t1.20 tau=0.0015 nit=80 max_err=0.8039473348
+[  551.7s]   screen_d0_t1.20 tau=0.0004 nit=80 max_err=0.8034753766
+[  551.9s] ENDPOINT family screen_d0_t1.20 {"max_err": 0.8034753766224173, "n_active_1e-4": 2, "n_flat_1e-8": 3, "min_err": 1.169284187697654e-14, "mean_err": 0.7031516267885058, "sorted_top6": [0.803475, 0.803413, 0.803358, 0.803352, 0.803311, 0.803293], "worst_cut": [0, 1, 2, 4], "label": "screen_d0_t1.20", "stage": "family", "phase_spread": 0.1586037296163598}
+[  551.9s] start record_c1_1
+[  598.0s]   record_c1_1 tau=0.03 nit=80 max_err=0.8600833284
+[  627.7s]   record_c1_1 tau=0.006 nit=80 max_err=0.8433948051
+[  652.3s]   record_c1_1 tau=0.0015 nit=80 max_err=0.8402039533
+[  677.9s]   record_c1_1 tau=0.0004 nit=80 max_err=0.8396481947
+[  678.0s] ENDPOINT family record_c1_1 {"max_err": 0.8396481947168793, "n_active_1e-4": 6, "n_flat_1e-8": 3, "min_err": 1.1758018408568549e-14, "mean_err": 0.7598283063380793, "sorted_top6": [0.839648, 0.839647, 0.839644, 0.839604, 0.839577, 0.839555], "worst_cut": [0, 2, 4, 6], "label": "record_c1_1", "stage": "family", "phase_spread": 0.6251513941158444}
+[  678.0s] start record_c0_1
+[  707.9s]   record_c0_1 tau=0.03 nit=80 max_err=0.8481519767
+[  735.5s]   record_c0_1 tau=0.006 nit=80 max_err=0.8371930437
+[  761.6s]   record_c0_1 tau=0.0015 nit=80 max_err=0.8355127340
+[  786.8s]   record_c0_1 tau=0.0004 nit=80 max_err=0.8350840064
+[  787.0s] ENDPOINT family record_c0_1 {"max_err": 0.8350840063782237, "n_active_1e-4": 4, "n_flat_1e-8": 3, "min_err": 1.1684992890186816e-14, "mean_err": 0.7423772896431489, "sorted_top6": [0.835084, 0.835081, 0.835043, 0.83501, 0.834966, 0.834965], "worst_cut": [0, 3, 4, 6], "label": "record_c0_1", "stage": "family", "phase_spread": 0.8220837043605471}
+[  787.0s] start record_c0_0
+[  815.7s]   record_c0_0 tau=0.03 nit=80 max_err=0.8744961060
+[  839.8s]   record_c0_0 tau=0.006 nit=80 max_err=0.8605410513
+[  866.1s]   record_c0_0 tau=0.0015 nit=80 max_err=0.8501920367
+[  891.1s]   record_c0_0 tau=0.0004 nit=80 max_err=0.8477942025
+[  891.3s] ENDPOINT family record_c0_0 {"max_err": 0.8477942024937913, "n_active_1e-4": 3, "n_flat_1e-8": 3, "min_err": 1.1524039389768227e-14, "mean_err": 0.7523584493637486, "sorted_top6": [0.847794, 0.847756, 0.847751, 0.847675, 0.847672, 0.847623], "worst_cut": [0, 2, 4, 6], "label": "record_c0_0", "stage": "family", "phase_spread": 0.7963778809348379}
+[  891.3s] start screen_d2_t1.20
+[  920.7s]   screen_d2_t1.20 tau=0.03 nit=80 max_err=0.8206306601
+[  946.5s]   screen_d2_t1.20 tau=0.006 nit=80 max_err=0.8077603697
+[  972.8s]   screen_d2_t1.20 tau=0.0015 nit=80 max_err=0.8058583632
+[  993.6s]   screen_d2_t1.20 tau=0.0004 nit=80 max_err=0.8053913396
+[  993.8s] ENDPOINT family screen_d2_t1.20 {"max_err": 0.8053913396418726, "n_active_1e-4": 3, "n_flat_1e-8": 3, "min_err": 1.1658181723365929e-14, "mean_err": 0.6978019355963091, "sorted_top6": [0.805391, 0.805345, 0.805315, 0.805253, 0.80516, 0.805109], "worst_cut": [0, 2, 5, 7], "label": "screen_d2_t1.20", "stage": "family", "phase_spread": 0.11644219105998509}
+[  993.8s] start seed_pert0.05
+[ 1022.2s]   seed_pert0.05 tau=0.03 nit=80 max_err=0.8627012266
+[ 1048.8s]   seed_pert0.05 tau=0.006 nit=80 max_err=0.8512508812
+[ 1077.3s]   seed_pert0.05 tau=0.0015 nit=80 max_err=0.8491804397
+[ 1105.4s]   seed_pert0.05 tau=0.0004 nit=80 max_err=0.8486685801
+[ 1105.5s] ENDPOINT family seed_pert0.05 {"max_err": 0.8486685800778979, "n_active_1e-4": 3, "n_flat_1e-8": 3, "min_err": 1.1786111318868555e-14, "mean_err": 0.7539510069291526, "sorted_top6": [0.848669, 0.848614, 0.848597, 0.848528, 0.848512, 0.848495], "worst_cut": [0, 3, 4, 5], "label": "seed_pert0.05", "stage": "family", "phase_spread": 0.3874108281243078}
+[ 1105.5s] start seed_pert0.30
+[ 1137.0s]   seed_pert0.30 tau=0.03 nit=80 max_err=0.8537772960
+[ 1161.7s]   seed_pert0.30 tau=0.006 nit=80 max_err=0.8329135331
+[ 1186.1s]   seed_pert0.30 tau=0.0015 nit=80 max_err=0.8281994211
+[ 1211.9s]   seed_pert0.30 tau=0.0004 nit=80 max_err=0.8273700063
+[ 1212.0s] ENDPOINT family seed_pert0.30 {"max_err": 0.8273700063130647, "n_active_1e-4": 4, "n_flat_1e-8": 3, "min_err": 1.1681121241530866e-14, "mean_err": 0.7001187460762145, "sorted_top6": [0.82737, 0.82732, 0.827315, 0.827309, 0.827222, 0.827205], "worst_cut": [0, 2, 4, 5], "label": "seed_pert0.30", "stage": "family", "phase_spread": 0.2622553946792874}
+[ 1212.0s] start rand8_s3.0
+[ 1240.2s]   rand8_s3.0 tau=0.03 nit=80 max_err=0.8694107391
+[ 1270.2s]   rand8_s3.0 tau=0.006 nit=80 max_err=0.8294006992
+[ 1295.5s]   rand8_s3.0 tau=0.0015 nit=80 max_err=0.8252312151
+[ 1322.5s]   rand8_s3.0 tau=0.0004 nit=80 max_err=0.8248567455
+[ 1322.6s] ENDPOINT family rand8_s3.0 {"max_err": 0.8248567454815375, "n_active_1e-4": 6, "n_flat_1e-8": 3, "min_err": 1.2264672705421506e-14, "mean_err": 0.6999306877915026, "sorted_top6": [0.824857, 0.824825, 0.824799, 0.824795, 0.824788, 0.824783], "worst_cut": [0, 1, 2, 6], "label": "rand8_s3.0", "stage": "family", "phase_spread": 1.845038718295902}
+[ 1322.6s] start rand9_s0.6
+[ 1350.3s]   rand9_s0.6 tau=0.03 nit=80 max_err=0.8651627113
+[ 1378.7s]   rand9_s0.6 tau=0.006 nit=80 max_err=0.8400633276
+[ 1403.1s]   rand9_s0.6 tau=0.0015 nit=80 max_err=0.8306016617
+[ 1426.5s]   rand9_s0.6 tau=0.0004 nit=80 max_err=0.8294211404
+[ 1426.6s] ENDPOINT family rand9_s0.6 {"max_err": 0.8294211403560136, "n_active_1e-4": 3, "n_flat_1e-8": 3, "min_err": 1.1683384251703069e-14, "mean_err": 0.7312175443901724, "sorted_top6": [0.829421, 0.829409, 0.829377, 0.829296, 0.829272, 0.829248], "worst_cut": [0, 3, 4, 7], "label": "rand9_s0.6", "stage": "family", "phase_spread": 1.8941783114498485}
+[ 1426.6s] start rand10_s1.5
+[ 1453.7s]   rand10_s1.5 tau=0.03 nit=80 max_err=0.8564155094
+[ 1481.2s]   rand10_s1.5 tau=0.006 nit=80 max_err=0.8362562966
+[ 1506.0s]   rand10_s1.5 tau=0.0015 nit=80 max_err=0.8333466986
+[ 1531.4s]   rand10_s1.5 tau=0.0004 nit=80 max_err=0.8325563537
+[ 1531.6s] ENDPOINT family rand10_s1.5 {"max_err": 0.8325563536627626, "n_active_1e-4": 4, "n_flat_1e-8": 3, "min_err": 1.1609391986303662e-14, "mean_err": 0.7443916050666749, "sorted_top6": [0.832556, 0.83254, 0.832493, 0.832464, 0.832445, 0.832434], "worst_cut": [0, 3, 4, 5], "label": "rand10_s1.5", "stage": "family", "phase_spread": 1.987570789853299}
+[ 1531.6s] start rand11_s3.0
+[ 1559.1s]   rand11_s3.0 tau=0.03 nit=80 max_err=0.8395273119
+[ 1587.1s] NEW BEST 0.798821798762 (rand11_s3.0/fam)
+[ 1587.1s]   rand11_s3.0 tau=0.006 nit=80 max_err=0.7988217988
+[ 1612.3s] NEW BEST 0.789829213842 (rand11_s3.0/fam)
+[ 1612.3s]   rand11_s3.0 tau=0.0015 nit=80 max_err=0.7898292138
+[ 1636.5s] NEW BEST 0.787302155570 (rand11_s3.0/fam)
+[ 1636.5s]   rand11_s3.0 tau=0.0004 nit=80 max_err=0.7873021556
+[ 1636.6s] ENDPOINT family rand11_s3.0 {"max_err": 0.787302155569736, "n_active_1e-4": 3, "n_flat_1e-8": 3, "min_err": 1.1906940705528956e-14, "mean_err": 0.6953621268054666, "sorted_top6": [0.787302, 0.787256, 0.78723, 0.787107, 0.786985, 0.786947], "worst_cut": [0, 1, 2, 6], "label": "rand11_s3.0", "stage": "family", "phase_spread": 2.0303705924668423}
+[ 1636.6s] FAMILY FLOOR 0.7873021556 over 12 starts; below record: 0; within 1e-3 of floor: 1; sorted=[0.7873, 0.79947, 0.80348, 0.80539, 0.82486, 0.82737, 0.82942, 0.83256, 0.83508, 0.83965, 0.84779, 0.84867]
+[ 1636.6s] release start from rand11_s3.0 (family 0.78730216)
+[ 1662.2s] NEW BEST 0.707523588445 (rand11_s3.0/release)
+[ 1662.2s]   release rand11_s3.0 tau=0.003 nit=150 max_err=0.7075235884
+[ 1688.8s] NEW BEST 0.682475315625 (rand11_s3.0/release)
+[ 1688.8s]   release rand11_s3.0 tau=0.0008 nit=150 max_err=0.6824753156
+[ 1718.7s] NEW BEST 0.675312492069 (rand11_s3.0/release)
+[ 1718.7s]   release rand11_s3.0 tau=0.0002 nit=150 max_err=0.6753124921
+[ 1718.8s] ENDPOINT release rand11_s3.0 {"max_err": 0.6753124920685771, "n_active_1e-4": 5, "n_flat_1e-8": 0, "min_err": 0.588544513246163, "mean_err": 0.6712675707144287, "sorted_top6": [0.675312, 0.67526, 0.675259, 0.675254, 0.675216, 0.675211], "worst_cut": [0, 4, 6, 7], "label": "rand11_s3.0", "stage": "release", "family_err": 0.787302155569736}
+[ 1718.8s] release start from screen_d4_t1.20 (family 0.79946872)
+[ 1744.3s]   release screen_d4_t1.20 tau=0.003 nit=150 max_err=0.7190952896
+[ 1771.5s]   release screen_d4_t1.20 tau=0.0008 nit=150 max_err=0.7064377300
+[ 1804.0s]   release screen_d4_t1.20 tau=0.0002 nit=150 max_err=0.6995509464
+[ 1804.1s] ENDPOINT release screen_d4_t1.20 {"max_err": 0.6995509464211447, "n_active_1e-4": 2, "n_flat_1e-8": 0, "min_err": 0.6887438435322355, "mean_err": 0.6984547604405862, "sorted_top6": [0.699551, 0.699487, 0.699415, 0.699391, 0.699377, 0.699365], "worst_cut": [0, 4, 5, 7], "label": "screen_d4_t1.20", "stage": "release", "family_err": 0.7994687217074105}
+[ 1804.1s] release start from screen_d0_t1.20 (family 0.80347538)
+[ 1829.0s]   release screen_d0_t1.20 tau=0.003 nit=150 max_err=0.7107988066
+[ 1856.7s]   release screen_d0_t1.20 tau=0.0008 nit=150 max_err=0.6984984853
+[ 1888.0s]   release screen_d0_t1.20 tau=0.0002 nit=150 max_err=0.6917965798
+[ 1888.1s] ENDPOINT release screen_d0_t1.20 {"max_err": 0.6917965797978153, "n_active_1e-4": 5, "n_flat_1e-8": 0, "min_err": 0.6770178834315943, "mean_err": 0.6909792908654064, "sorted_top6": [0.691797, 0.691762, 0.691746, 0.69173, 0.691711, 0.691695], "worst_cut": [0, 1, 6, 7], "label": "screen_d0_t1.20", "stage": "release", "family_err": 0.8034753766224173}
+[ 1888.1s] release start from screen_d2_t1.20 (family 0.80539134)
+[ 1916.2s]   release screen_d2_t1.20 tau=0.003 nit=150 max_err=0.7088464114
+[ 1941.7s]   release screen_d2_t1.20 tau=0.0008 nit=150 max_err=0.6947125168
+[ 1970.8s]   release screen_d2_t1.20 tau=0.0002 nit=150 max_err=0.6877136571
+[ 1970.9s] ENDPOINT release screen_d2_t1.20 {"max_err": 0.687713657149591, "n_active_1e-4": 1, "n_flat_1e-8": 0, "min_err": 0.644075783011131, "mean_err": 0.6846324972489266, "sorted_top6": [0.687714, 0.687609, 0.68751, 0.687477, 0.687465, 0.687454], "worst_cut": [0, 3, 4, 5], "label": "screen_d2_t1.20", "stage": "release", "family_err": 0.8053913396418726}
+[ 1970.9s] RESCORE saved best: shape=(4, 4, 4, 4, 4, 4, 4, 4) norm=1.000000000000000 Problem(8,4).max_err=0.675312492069 (record 0.464101615138)
+[ 1971.0s] === done

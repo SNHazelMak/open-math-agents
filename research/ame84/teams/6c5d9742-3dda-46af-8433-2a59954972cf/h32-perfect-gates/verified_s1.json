@@ -1,0 +1,11 @@
+{
+  "team": "h32-perfect-gates",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.6753124920685775,
+  "mean_err": 0.6712675707144289,
+  "sha256": "5bf0be68c2a7b718298b50809d6e5a85d05edd109ce2b6f8f66a7b3a9b4272c4",
+  "beats_incumbent": false,
+  "hit": false
+}
