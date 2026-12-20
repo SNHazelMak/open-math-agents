@@ -1,0 +1,72 @@
+[  0.000 min] H11 start; budget 42.0 deadlines(min) {'W': 6.0, 'P1': 16.0, 'P2L': 32.0, 'P2': 36.0, 'P3': 41.0, 'FIN': 42.0} smoke False
+[  0.012 min] controls psi* {'psi_star_engine_max': 0.464101615137753, 'psi_star_spread': 8.326672684688674e-16, 'incumbent_evo_engine_max': 0.46410161513775494, 'T_residual': 0.0, 'perm_convention': 'argsort'}
+[  0.017 min] G 48 reps [(0, 1, 2, 3, 4, 5, 6, 7), (0, 4, 2, 7, 5, 1, 3, 6), (0, 5, 2, 6, 1, 4, 7, 3), (1, 0, 7, 5, 4, 3, 6, 2), (1, 2, 7, 4, 5, 6, 3, 0), (3, 0, 5, 7, 6, 1, 4, 2)]
+[  0.022 min] singular values of W (96 cols): [1.1311536134, 1.0847933883, 1.0606601718, 1.0606601718, 1.0606601718, 1.0606601718, 1.0606601718, 1.0606601718, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9354143467, 0.9354143467, 0.9354143467, 0.9354143467, 0.9354143467, 0.9354143467, 0.9073165405, 0.8488177088]
+[  0.045 min] rank 96 BtB-I 3.774758283725532e-14 ||BB^+psi*-psi*|| 2.371717501584384e-14
+[  0.101 min] controls {"psi_star_engine_max": 0.464101615137753, "psi_star_spread": 8.326672684688674e-16, "incumbent_evo_engine_max": 0.46410161513775494, "T_residual": 0.0, "perm_convention": "argsort", "G_order": 48, "D8_order": 8, "D8_in_G": true, "coset_reps": [[0, 1, 2, 3, 4, 5, 6, 7], [0, 4, 2, 7, 5, 1, 3, 6], [0, 5, 2, 6, 1, 4, 7, 3], [1, 0, 7, 5, 4, 3, 6, 2], [1, 2, 7, 4, 5, 6, 3, 0], [3, 0, 5, 7, 6, 1, 4, 2]], "sv_max": 1.1311536134351838, "sv_min": 0.8488177088235884, "BtB_minus_I": 3.774758283725532e-14, "proj_psi_star_res": 2.371717501584384e-14, "psi0_flat_cuts": 19, "psiinf_flat_cuts": 16, "evaluator_vs_engine": 6.661338147750939e-15, "sec_per_value_grad": 0.2898826599121094, "sec_per_value": 0.09277558326721191, "fd_grad_relerr": 7.691426764593382e-09, "psi_star_fingerprint_mk": true, "psi_star_fingerprint": [[0, 1, 6], [0, 3, 4], [0, 5, 7], [1, 2, 3], [1, 4, 5], [2, 4, 7], [2, 5, 6], [3, 6, 7]]}
+[  9.152 min] phase 1 scored 3996 kept-candidates 3952
+[  9.602 min] blind calibration {'start': 1.0081619191072932, 'end': 0.4643268924573917}
+[  9.603 min] top seeds [(0.666667, 'colour'), (0.781652, 'pair_conj'), (0.787372, 'pair_conj'), (0.787372, 'pair_plain'), (0.787802, 'pair_plain'), (0.790216, 'pair_plain'), (0.792292, 'pair_conj'), (0.79321, 'pair_conj'), (0.796731, 'pair_plain'), (0.802243, 'pair_conj'), (0.802243, 'pair_conj'), (0.802243, 'pair_plain'), (0.802243, 'pair_plain'), (0.807717, 'pair_plain'), (0.845807, 'pair_conj'), (0.845807, 'pair_conj'), (0.857143, 'colour'), (0.866025, 'colour'), (0.895527, 'pair_plain'), (0.913163, 'colour'), (0.916515, 'colour'), (0.916515, 'colour'), (0.918131, 'colour'), (0.919705, 'colour'), (0.92024, 'colour'), (0.92024, 'colour'), (0.922489, 'colour'), (0.923784, 'colour'), (0.929095, 'colour'), (0.93399, 'six_conj'), (0.934627, 'six_plain'), (0.935911, 'six_plain'), (0.936019, 'six_alt'), (0.936062, 'six_plain'), (0.936107, 'six_plain'), (0.936199, 'six_conj'), (0.936234, 'six_conj'), (0.936417, 'six_alt'), (0.936478, 'six_conj'), (0.936837, 'six_conj')]
+[ 10.171 min] endpoint colour:[0, 0, 0, '-1', 2.0] lbfgs max 0.4655186286588327 active 3 mk True record False
+[ 10.736 min] endpoint pair_conj:[4, '1'] lbfgs max 0.46551862979125924 active 3 mk True record True
+[ 11.307 min] endpoint pair_conj:[4, '1j'] lbfgs max 0.4651000951531961 active 3 mk True record True
+[ 11.878 min] endpoint pair_plain:[4, '1j'] lbfgs max 0.48426736428998407 active 3 mk True record True
+[ 12.441 min] endpoint pair_plain:[3, '1j'] lbfgs max 0.46551862875109823 active 3 mk True record True
+[ 13.004 min] endpoint pair_plain:[4, '-1'] lbfgs max 0.46429347426970924 active 3 mk True record True
+[ 13.566 min] endpoint pair_conj:[2, '1'] lbfgs max 0.46432689291825036 active 3 mk True record False
+[ 14.132 min] endpoint pair_conj:[2, '(-0-1j)'] lbfgs max 0.464293756519324 active 3 mk True record False
+[ 14.700 min] census saved 1 {'max_err': 0.49466324635122705, 'mean_err': 0.45824756128504845, 'min_err': 0.4435098309686771}
+[ 14.700 min] endpoint pair_plain:[1, '-1'] lbfgs max 0.4946632463512255 active 1 mk False record False
+[ 15.277 min] census saved 2 {'max_err': 0.49244671415476066, 'mean_err': 0.46032222167176723, 'min_err': 0.4509246712633824}
+[ 15.277 min] endpoint pair_conj:[5, '1j'] lbfgs max 0.492446714154758 active 1 mk False record False
+[ 15.836 min] endpoint pair_conj:[5, '1'] lbfgs max 0.4841006482259403 active 2 mk True record False
+[ 16.274 min] endpoint pair_plain:[5, '-1'] lbfgs max 0.46432689290985685 active 3 mk True record False
+[ 16.841 min] endpoint pair_plain:[5, '1j'] lbfgs max 0.46429375747113144 active 3 mk True record False
+[ 17.410 min] endpoint pair_plain:[2, '1j'] lbfgs max 0.46551862918752623 active 3 mk True record False
+[ 17.978 min] endpoint pair_conj:[3, '1'] lbfgs max 0.4655186286081332 active 3 mk True record True
+[ 18.549 min] endpoint pair_conj:[3, '1j'] lbfgs max 0.4655186296465709 active 3 mk True record True
+[ 19.119 min] endpoint colour:[2, 2, 1, '1', 2.0] lbfgs max 0.4843925964562538 active 3 mk True record True
+[ 19.694 min] endpoint colour:[3, 3, 0, '-1', 1.0] lbfgs max 0.46551862882864686 active 3 mk True record False
+[ 20.272 min] census saved 3 {'max_err': 0.4905674807010784, 'mean_err': 0.470731640192408, 'min_err': 0.45674643263825826}
+[ 20.272 min] endpoint pair_plain:[3, '1'] lbfgs max 0.4905674807010781 active 1 mk False record False
+[ 20.682 min] endpoint colour:[0, 3, 1, '(-0-1j)', 0.5] lbfgs max 0.4642936452690989 active 3 mk True record True
+[ 21.253 min] endpoint colour:[5, 0, 0, '-1', 0.5] lbfgs max 0.465518628508894 active 3 mk True record True
+[ 21.826 min] endpoint colour:[5, 2, 0, '1', 0.5] lbfgs max 0.4655186255250873 active 3 mk True record True
+[ 22.402 min] endpoint colour:[3, 1, 0, '(-0-1j)', 0.5] lbfgs max 0.4655186288803652 active 3 mk True record True
+[ 22.970 min] endpoint colour:[0, 3, 0, '(-0-1j)', 0.5] lbfgs max 0.4645310295915605 active 3 mk True record True
+[ 23.539 min] endpoint colour:[3, 1, 0, '1', 0.5] lbfgs max 0.4655186289585075 active 3 mk True record True
+[ 24.114 min] endpoint colour:[1, 3, 0, '(-0-1j)', 0.5] lbfgs max 0.46551863032681273 active 3 mk True record True
+[ 24.687 min] endpoint colour:[3, 0, 1, '-1', 0.5] lbfgs max 0.475141017703529 active 16 mk True record True
+[ 25.254 min] endpoint colour:[0, 3, 1, '1', 0.5] lbfgs max 0.46551862943636985 active 3 mk True record True
+[ 25.821 min] endpoint colour:[1, 3, 0, '-1', 0.5] lbfgs max 0.46510009496137555 active 3 mk True record True
+[ 26.393 min] census saved 4 {'max_err': 0.48076676048407985, 'mean_err': 0.4649241901495579, 'min_err': 0.4544040152650691}
+[ 26.393 min] endpoint six_conj:['1', '1j', '1j', '1j', '-1', '-1'] lbfgs max 0.48076676048407735 active 1 mk False record True
+[ 26.960 min] endpoint six_plain:['1', '1j', '-1', '(-0-1j)', '(-0-1j)', '1'] lbfgs max 0.46429375909898996 active 3 mk True record True
+[ 27.531 min] census saved 5 {'max_err': 0.49555946939955636, 'mean_err': 0.4547020762228651, 'min_err': 0.4442171224930229}
+[ 27.531 min] endpoint six_plain:['1', '(-0-1j)', '(-0-1j)', '(-0-1j)', '(-0-1j)', '-1'] lbfgs max 0.49555946939956375 active 1 mk False record False
+[ 28.035 min] endpoint six_alt:['1', '1j', '-1', '-1', '-1', '-1'] lbfgs max 0.46429366745648826 active 3 mk True record True
+[ 28.479 min] endpoint six_plain:['1', '(-0-1j)', '-1', '1j', '1j', '-1'] lbfgs max 0.4642937606383742 active 3 mk True record False
+[ 28.924 min] endpoint six_plain:['1', '1', '1j', '1', '1j', '1j'] lbfgs max 0.4643268929024896 active 3 mk True record False
+[ 29.451 min] endpoint six_conj:['1', '1j', '(-0-1j)', '(-0-1j)', '1', '(-0-1j)'] lbfgs max 0.46429375562025027 active 3 mk True record True
+[ 29.886 min] endpoint six_conj:['1', '(-0-1j)', '1', '1', '1j', '1j'] lbfgs max 0.46429375980943294 active 3 mk True record True
+[ 30.408 min] endpoint six_alt:['1', '-1', '1j', '1', '-1', '1'] lbfgs max 0.4642937594708713 active 3 mk True record False
+[ 31.017 min] endpoint six_conj:['1', '(-0-1j)', '1', '(-0-1j)', '-1', '1'] lbfgs max 0.46432689291408996 active 3 mk True record False
+[ 31.937 min] endpoint six_conj:['1', '(-0-1j)', '-1', '1j', '1', '1'] lbfgs max 0.492406400028672 active 3 mk True record False
+[ 31.983 min] endpoint pair_plain:[4, '-1'] slsqp max 0.46410161513774967 active 35 mk True record True
+[ 32.033 min] endpoint colour:[0, 3, 1, '(-0-1j)', 0.5] slsqp max 0.46410161513775466 active 35 mk True record True
+[ 32.697 min] endpoint six_alt:['1', '1j', '-1', '-1', '-1', '-1'] slsqp max 0.464101615137753 active 35 mk True record True
+[ 32.779 min] endpoint six_conj:['1', '1j', '(-0-1j)', '(-0-1j)', '1', '(-0-1j)'] slsqp max 0.46410161513773984 active 35 mk True record True
+[ 32.814 min] endpoint pair_conj:[2, '(-0-1j)'] slsqp max 0.4641016151377578 active 35 mk True record True
+[ 33.881 min] endpoint pair_plain:[5, '1j'] slsqp max 0.46410161513775755 active 35 mk True record True
+[ 34.945 min] endpoint six_plain:['1', '1j', '-1', '(-0-1j)', '(-0-1j)', '1'] slsqp max 0.4641016151377511 active 35 mk True record True
+[ 35.195 min] endpoint six_alt:['1', '-1', '1j', '1', '-1', '1'] slsqp max 0.46410161513775827 active 35 mk True record True
+[ 35.195 min] phase2 lbfgs finished at 31.937374087174735 free RAM GB 38.30890655517578
+[ 35.309 min] endpoint pair_conj:[2, '(-0-1j)'] full max 0.46429375650872395 active 3 mk True record False
+[ 35.484 min] endpoint six_plain:['1', '1', '1j', '1', '1j', '1j'] full max 0.4643268929024896 active 3 mk True record False
+[ 35.813 min] endpoint colour:[0, 0, 0, '-1', 2.0] full max 0.4642936376899382 active 3 mk True record False
+[ 35.815 min] rescore census_1.npy {'max_err': 0.49466324635122705, 'mean_err': 0.45824756128504845, 'min_err': 0.4435098309686771}
+[ 35.816 min] rescore census_2.npy {'max_err': 0.4924467141547605, 'mean_err': 0.46032222167176706, 'min_err': 0.4509246712633822}
+[ 35.818 min] rescore census_3.npy {'max_err': 0.4905674807010784, 'mean_err': 0.470731640192408, 'min_err': 0.45674643263825826}
+[ 35.819 min] rescore census_4.npy {'max_err': 0.48076676048407985, 'mean_err': 0.4649241901495579, 'min_err': 0.4544040152650691}
+[ 35.821 min] rescore census_5.npy {'max_err': 0.49555946939955636, 'mean_err': 0.4547020762228651, 'min_err': 0.4442171224930229}
+[ 35.821 min] done

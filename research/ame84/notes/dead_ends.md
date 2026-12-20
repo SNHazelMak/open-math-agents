@@ -363,3 +363,5 @@
   cyclic Z_4 or mixed): cyclic or mixed index-4 additive supports do not exist (independent enumeration found zero order-64
   dual codes of distance at least 5; counting arguments refereed). Combined theorem: no AME(8,4) state is supported inside any
   coset of an order-1,024 subgroup, for any such site groups. Refereed (accept): `notes/aletheia/ed2a015d-…/`.
+
+- [cosci H11, team run 9a05acc1, 2026-12-20, finite search, not a theorem] Union span W (96-dimensional) of the record's code and its complex conjugate under the 6 lexicographic coset representatives of D8 in GL(2,3): about 4,000 exact seeds plus 51 descents. Nothing below 2√3 − 3; most endpoints return to the record images; non-MK endpoints at 0.48–0.50 (`teams/9a05acc1-…/h11-mk-union/`).

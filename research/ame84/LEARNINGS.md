@@ -712,3 +712,16 @@ constructions targets exactly that. Spend about 15,650 of 21,000 before this run
 **2026-12-20 12:58 Pacific, scheduled review (no completed round).** No hits or counterexamples. Incumbent re-scored 0.46410161513775405. Co-Scientist run `ebd56bba` is in the Rank phase at 536.60 credits (hypotheses, reflection and tournament files written; top.json pending). Spend about 16,190 of 21,000. No launch: the team test starts when top.json is ready.
 
 **2026-12-20 ~13:20 Pacific: Co-Scientist tournament `ebd56bba` complete (609.97 credits).** Nine hypotheses were generated (`notes/cosci/ebd56bba/hypotheses.json`), screened (`reflection.md`) and ranked pairwise (`tournament.md`). Top two: **H13** (Astra generator): symmetric 16-qubit stabilizer *codes* (D8, Q8, Z8 and GL(2,3) invariant; k = 3–6 logical qubits) carrying an optimised non-stabilizer logical state, with an exact encoded minimax per code. **H11** (Opus generator): the non-additive union of ψ\*'s code with its six GL(2,3) Möbius–Kantor coset images (and their conjugates), a 96-dimensional span, with exact seed sweeps then in-span minimax. Both briefs carry mandatory controls (reproduce 2√3 − 3 on ψ\*'s code). Testing session: team run launched (1 session, 45 minutes, 4 threads, limit 900); it counts as **round 1 of approach #4**. Spend about 16,260 of 21,000 before this run.
+
+**2026-12-20 ~14:15 Pacific: team test `9a05acc1` complete (241 credits), round 1 of approach #4, flat.**
+- **H13 (Astra): no job.** The team withheld it correctly: the brief's mandatory control required a *uniform* Sp(4,2) lift of the
+  reflection r = (1 3)(4 6)(5 7) preserving ψ\*'s code, and the team proved exactly that none of the 720 uniform maps works.
+  The unique lift is **site-dependent** (even sites (1,2,4,8) → (8,4,2,1); odd sites (1,2,4,8) → (10,4,2,5)). The brief's flaw was caught by its
+  own control, which is a good property of the harness.
+- **H11 (Opus): ran 36 minutes.** All controls passed (W has rank 96; evaluator equals engine.core to 7e-15). 51 endpoints: 41 in the 0.46 bin (back to
+  2√3 − 3 or its images), 1 at 0.47, 4 at 0.48, 5 at 0.49. Best non-image endpoint 0.4642936 (MK fingerprint, 3 active cuts): it slides
+  back to c under polish. **New: five states with max error 0.481–0.496 whose fingerprint is not MK (all 56 triples non-maximal)**,
+  the first sub-0.50 non-MK states (`census_*.npy`). Also, a random start inside W reaches about 0.531 in 20 s, against 0.73 blind in the full
+  space: W is a good search space but pulls back to the record. Null result recorded as a finite-search dead end.
+Streaks: approach (#4) **1**, overall **7**. Round 2 launched (run `9040c550`, limit 900): H13 with site-dependent lifts, plus H22
+(the GL(2,3)-invariant sector with 3 cut orbits; ranked third). Spend about 16,501 of 21,000 before round 2.
