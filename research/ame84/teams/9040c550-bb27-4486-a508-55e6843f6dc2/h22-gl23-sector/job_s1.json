@@ -1,0 +1,1 @@
+{"script": "h22_job.py", "args": ["--minutes", "42.5", "--seed", "2212", "--release", "6"]}

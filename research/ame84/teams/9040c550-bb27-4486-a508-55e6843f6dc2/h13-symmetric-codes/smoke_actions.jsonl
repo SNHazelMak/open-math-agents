@@ -1,0 +1,8 @@
+{"group": "D8", "generators": [[4, 3, 6, 7, 2, 1, 0, 5], [0, 3, 2, 1, 6, 7, 4, 5]], "hom_conjugacy_classes": 32, "selected": [[8, [9, 1]]]}
+{"group": "Q8", "generators": [[1, 2, 7, 4, 5, 6, 3, 0], [3, 6, 5, 2, 1, 0, 7, 4]], "hom_conjugacy_classes": 24, "selected": [[4, [1, 2]], [4, [1, 3]]]}
+{"group": "Z8", "generators": [[1, 3, 7, 6, 0, 4, 2, 5]], "hom_conjugacy_classes": 6, "selected": [[4, [9]], [4, [11]]]}
+{"group": "GL23", "generators": [[1, 3, 7, 6, 0, 4, 2, 5], [0, 3, 2, 1, 6, 7, 4, 5]], "hom_conjugacy_classes": 12, "selected": [[24, [9, 18]], [24, [9, 50]]]}
+{"group": "D8", "lift": "trivial", "record_invariant_core_dimension": 4}
+{"group": "D8", "lift": "record", "record_invariant_core_dimension": 13}
+{"group": "D8", "lift": "uniform-9-1", "record_invariant_core_dimension": 0}
+{"group": "D8", "lift": "site-frame", "record_invariant_core_dimension": 0}

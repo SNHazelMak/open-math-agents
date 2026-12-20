@@ -1,0 +1,12 @@
+{
+  "team": "h13-symmetric-codes",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.46410161513775494,
+  "mean_err": 0.46410161513775483,
+  "sha256": "729847fd73b119b7019d838c2d5d34329029f997c2a36c1c739d342086bd5d58",
+  "beats_incumbent": false,
+  "hit": false,
+  "source": "h13-symmetric-codes/verified_s1.npy"
+}

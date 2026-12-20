@@ -1,0 +1,6 @@
+{"distance": 5, "size": 8192, "bare_pi": true, "group_order": 720, "uniform_reflection_lifts": [], "preserved_generator_histogram": [692, 4, 22, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "even_odd_lifts": [[[8, 4, 2, 1], [10, 4, 2, 5]]]}
+{"distance": 5, "size": 8192, "bare_pi": true, "group_order": 720, "uniform_reflection_lifts": [], "preserved_generator_histogram": [692, 4, 22, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "even_odd_lifts": [[[8, 4, 2, 1], [10, 4, 2, 5]]]}
+{"distance": 5, "size": 8192, "bare_pi": true, "group_order": 720, "uniform_reflection_lifts": [], "preserved_generator_histogram": [692, 4, 22, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "even_odd_lifts": [[[8, 4, 2, 1], [10, 4, 2, 5]]]}
+{"distance": 5, "size": 8192, "bare_pi": true, "group_order": 720, "uniform_reflection_lifts": [], "preserved_generator_histogram": [692, 4, 22, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "even_odd_lifts": [[[8, 4, 2, 1], [10, 4, 2, 5]]]}
+{"distance": 5, "size": 8192, "bare_pi": true, "group_order": 720, "uniform_reflection_lifts": [], "preserved_generator_histogram": [692, 4, 22, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "even_odd_lifts": [[[8, 4, 2, 1], [10, 4, 2, 5]]]}
+{"split": {"0.0": 19, "0.75": 16}, "encoded": 0.4641016151377557, "full": 0.4641016151377532, "optimized": 0.4641016151377557, "verified_d8": 8}

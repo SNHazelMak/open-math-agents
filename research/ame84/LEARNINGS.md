@@ -725,3 +725,14 @@ constructions targets exactly that. Spend about 15,650 of 21,000 before this run
   space: W is a good search space but pulls back to the record. Null result recorded as a finite-search dead end.
 Streaks: approach (#4) **1**, overall **7**. Round 2 launched (run `9040c550`, limit 900): H13 with site-dependent lifts, plus H22
 (the GL(2,3)-invariant sector with 3 cut orbits; ranked third). Spend about 16,501 of 21,000 before round 2.
+
+**2026-12-20 ~15:10 Pacific: team test `9040c550` complete (355 credits), round 2 of approach #4, flat.**
+- **H13 (Astra), with site-dependent lifts:** controls passed (the encoded solver reproduces 2√3 − 3 and the 19/16 split; encoded and full-state
+  maxima agree to 3e-15). It screened 1,265 symmetric codes in 45 of 66 cells (D8, Q8, Z8 and GL(2,3); k = 3–6). The best in every cell is
+  **≥ 2√3 − 3**; the cells that reach exactly 2√3 − 3 are record-derived (D8 subcodes k = 5, 6; GL(2,3) induced-S3 k = 3, 4). Other
+  values: 0.497 (D8 k = 4, Z8 k = 4), 0.5, 0.5774 = 1/√3 (many cells). A finite sample, not a theorem.
+- **H22 (Opus):** the GL(2,3)-invariant sectors (1,441 and 1,311 coordinates; 3 cut orbits, 24/3/8) are verified exactly. The record has
+  only chance-level weight there. **Sector floor about 0.7248** (endpoints 0.72480–0.72519); release to the full space gives 0.7248 (non-MK).
+Both recorded as finite-search dead ends. Streaks: approach (#4) **2**, overall **8**. Round 3 launched (run `6c5d9742`, limit 900): the
+next-ranked hypotheses **H23** (perfect-tensor split, about 260 parameters, 3 cuts exactly flat) and **H32** (six perfect gates around a
+34/35-flat graph seed). Spend about 16,856 of 21,000 before round 3.

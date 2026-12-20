@@ -1,0 +1,51 @@
+[     0.5s] sector triv: {'word_orbits_total': 1441, 'coords': 1441, 'cut_orbit_sizes': [24, 3, 8], 'rep_cuts': [[0, 1, 2, 3], [0, 1, 2, 5], [0, 2, 3, 4]], 'random_state_residual': np.float64(0.0), 'max_within_orbit_spread': 2.220446049250313e-16}
+[     0.8s] sector det: {'word_orbits_total': 1441, 'coords': 1311, 'cut_orbit_sizes': [24, 3, 8], 'rep_cuts': [[0, 1, 2, 3], [0, 1, 2, 5], [0, 2, 3, 4]], 'random_state_residual': np.float64(0.0), 'max_within_orbit_spread': 2.220446049250313e-16}
+[     0.9s] record max_err 0.4641016151377555
+[     1.3s] |Aut(MK)| = 48; MK-compatible bijections = 48
+[     6.7s] projection screen truncated by time at phi 3
+[     6.7s] projection screen n=288 best by err: [(1.005683328719427, 0.02003993320386667, 'record', 0, 4, 'det'), (1.005683328719427, 0.02003993320386667, 'record', 1, 16, 'det'), (1.005683328719427, 0.02003993320386667, 'record', 2, 11, 'det'), (1.005683328719427, 0.02003993320386667, 'record_conj', 0, 4, 'det'), (1.005683328719427, 0.02003993320386667, 'record_conj', 1, 16, 'det')]
+[     6.7s] best by weight: [(1.0485207793254894, 0.023457012939027196, 'record', 0, 19, 'triv'), (1.0485207793254894, 0.023457012939027196, 'record', 1, 7, 'triv'), (1.0485207793254894, 0.023457012939027196, 'record', 2, 12, 'triv'), (1.0485207793254894, 0.023457012939027196, 'record_conj', 0, 19, 'triv'), (1.0485207793254894, 0.023457012939027196, 'record_conj', 1, 7, 'triv')]
+[     6.8s] seed record phi0 dp4 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0097
+[     6.8s] seed record phi1 dp16 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0103
+[     6.9s] seed record phi2 dp11 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0100
+[     7.0s] seed record_conj phi0 dp4 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0097
+[     7.0s] seed record_conj phi1 dp16 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0103
+[     7.1s] seed record_conj phi2 dp11 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0100
+[     7.2s] seed record phi0 dp19 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0269 err 1.0359
+[     7.2s] seed record phi1 dp7 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0269 err 1.0362
+[     7.3s] seed record phi2 dp12 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0270 err 1.0356
+[     7.4s] seed record_conj phi0 dp19 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0269 err 1.0359
+[     7.5s] seed record_conj phi1 dp7 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0269 err 1.0362
+[     7.5s] seed record_conj phi2 dp12 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0270 err 1.0356
+[     8.4s] end #1 triv proj:record:phi0:dp19: max 0.8117922935 orbit errs [0.81179229, 0.81178408, 0.81178623] nfev 57 0.9s
+[     8.5s] SAVED best_state.npy max_err=0.8117922934519 (sector triv proj:record:phi0:dp19)
+[     9.6s] end #2 triv lualign:record:phi0:dp19: max 0.8073937538 orbit errs [0.80739375, 0.80738553, 0.80739058] nfev 71 1.1s
+[     9.7s] SAVED best_state.npy max_err=0.8073937537869 (sector triv lualign:record:phi0:dp19)
+[    10.7s] end #3 triv proj:record:phi1:dp7: max 0.8117922935 orbit errs [0.81179229, 0.81178408, 0.81178623] nfev 57 1.0s
+[    10.7s] SECTOR FLOOR: {'triv': {'n': 3, 'min': 0.8073937537869302, 'n_within_1e-6_of_min': 1, 'n_within_1e-3_of_min': 1, 'quantiles_10_50_90': [0.8082734617199111, 0.8117922934518345, 0.8117922934518618], 'by_kind': {'proj': 0.8117922934518345, 'lualign': 0.8073937537869302}}}
+[    11.0s] distinct #0 triv lualign:record:phi0:dp19 sector max 0.8073937538 fp {'max_err': 0.8073937537869303, 'n_active_1e-6': 24, 'cut_err_levels': [0.807386, 0.807391, 0.807394], 'n_nonmax_triples': 56, 'triple_excess_levels': [0.000202, 0.000208, 0.000212], 'max_pair_excess': 1.5794468253949034e-05, 'nonmax_triples': 'many', 'residual': np.float64(0.0)}
+[    23.9s] SAVED best_state.npy max_err=0.7843734019486 (release of triv lualign:record:phi0:dp19)
+[    24.2s]   released -> 0.7843734019 fp {'max_err': 0.7843734019485691, 'n_active_1e-6': 34, 'cut_err_levels': [0.784372, 0.784373], 'n_nonmax_triples': 56, 'triple_excess_levels': [0.000171, 0.000172, 0.000174], 'max_pair_excess': 1.0994526911223268e-05, 'nonmax_triples': 'many', 'residual_after_release': np.float64(5.295490010717062e-07)}
+[    24.4s] DONE {'max_err_engine': 0.7843734019485691, 'shape': [4, 4, 4, 4, 4, 4, 4, 4], 'norm': 1.0000000000000002, 'below_incumbent': False}
+[     0.5s] sector triv: {'word_orbits_total': 1441, 'coords': 1441, 'cut_orbit_sizes': [24, 3, 8], 'rep_cuts': [[0, 1, 2, 3], [0, 1, 2, 5], [0, 2, 3, 4]], 'random_state_residual': np.float64(0.0), 'max_within_orbit_spread': 2.220446049250313e-16}
+[     1.0s] sector det: {'word_orbits_total': 1441, 'coords': 1311, 'cut_orbit_sizes': [24, 3, 8], 'rep_cuts': [[0, 1, 2, 3], [0, 1, 2, 5], [0, 2, 3, 4]], 'random_state_residual': np.float64(0.0), 'max_within_orbit_spread': 2.220446049250313e-16}
+[     1.1s] record max_err 0.4641016151377555
+[     1.7s] |Aut(MK)| = 48; MK-compatible bijections = 48
+[     3.8s] projection screen truncated by time at phi 1
+[     3.8s] projection screen n=96 best by err: [(1.005683328719427, 0.02003993320386667, 'record', 0, 4, 'det'), (1.005683328719427, 0.02003993320386667, 'record_conj', 0, 4, 'det'), (1.0159398341756392, 0.019419247100397597, 'record', 0, 3, 'det'), (1.0159398341756392, 0.019419247100397597, 'record_conj', 0, 3, 'det'), (1.016048476019128, 0.021726836745696178, 'record', 0, 12, 'triv')]
+[     3.8s] best by weight: [(1.0485207793254894, 0.023457012939027196, 'record', 0, 19, 'triv'), (1.0485207793254894, 0.023457012939027196, 'record_conj', 0, 19, 'triv'), (1.0426696038527699, 0.022913882429990852, 'record', 0, 23, 'triv'), (1.0426696038527699, 0.022913882429990852, 'record_conj', 0, 23, 'triv'), (1.046663859628089, 0.022869341804638645, 'record', 0, 2, 'triv')]
+[     3.9s] seed record phi0 dp4 det: proj err 1.0057 w 0.0200 -> LU-aligned w 0.0229 err 1.0097
+[     4.0s] seed record phi0 dp3 det: proj err 1.0159 w 0.0194 -> LU-aligned w 0.0235 err 1.0114
+[     4.1s] seed record phi0 dp12 triv: proj err 1.0160 w 0.0217 -> LU-aligned w 0.0251 err 1.0069
+[     4.2s] seed record phi0 dp19 triv: proj err 1.0485 w 0.0235 -> LU-aligned w 0.0269 err 1.0359
+[     4.3s] seed record phi0 dp23 triv: proj err 1.0427 w 0.0229 -> LU-aligned w 0.0257 err 1.0380
+[     4.4s] seed record phi0 dp2 triv: proj err 1.0467 w 0.0229 -> LU-aligned w 0.0257 err 1.0592
+[     4.5s] random-LU align triv #0: weight 0.0255 err 1.0278 (generic weight 0.0220)
+[     4.6s] random-LU align det #0: weight 0.0226 err 1.0104 (generic weight 0.0200)
+[     5.8s] end #1 triv proj:record:phi0:dp12: max 0.8057763115 orbit errs [0.80576992, 0.80577604, 0.80577631] nfev 64 1.3s
+[     6.0s] SAVED best_state.npy max_err=0.8057763114937 (sector triv proj:record:phi0:dp12)
+[     6.8s] end #2 triv lualign:record:phi0:dp12: max 0.7979411940 orbit errs [0.79794119, 0.79792009, 0.79791556] nfev 54 0.9s
+[     6.9s] SAVED best_state.npy max_err=0.7979411939948 (sector triv lualign:record:phi0:dp12)
+[     7.8s] end #3 triv proj:record:phi0:dp19: max 0.8117922935 orbit errs [0.81179229, 0.81178408, 0.81178623] nfev 57 0.9s
+[     7.8s] SECTOR FLOOR: {'triv': {'n': 3, 'min': 0.7979411939948129, 'n_within_1e-6_of_min': 1, 'n_within_1e-3_of_min': 1, 'quantiles_10_50_90': [0.7995082174945867, 0.805776311493682, 0.8105890970602312], 'by_kind': {'lualign': 0.7979411939948129, 'proj': 0.805776311493682}}}
+[     8.0s] DONE {'max_err_engine': 0.7979411939948129, 'shape': [4, 4, 4, 4, 4, 4, 4, 4], 'norm': 0.9999999999999999, 'below_incumbent': False}

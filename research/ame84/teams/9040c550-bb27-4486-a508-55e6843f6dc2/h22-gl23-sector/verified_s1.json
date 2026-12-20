@@ -1,0 +1,11 @@
+{
+  "team": "h22-gl23-sector",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.724798759779608,
+  "mean_err": 0.7247984393831878,
+  "sha256": "66ef44b3a94cedf36b004ab3208dbdc093d70ec78736c0b236de6cd1da170bd9",
+  "beats_incumbent": false,
+  "hit": false
+}
