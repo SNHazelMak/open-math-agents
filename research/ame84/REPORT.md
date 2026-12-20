@@ -32,6 +32,10 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 (computer-assisted). Whether 2√3 − 3 bounds the whole twisted eigenspace is open ([draft](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/draft_1.md),
 [review](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/review_1.md)).
 
+**Twisted (4,4) symmetry no-go, partial (2026-12-12, QED harness):** lemmas L1, L2, L4 proved and cross-verified; the no-go now
+reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). See
+[plan](notes/qed/twisted-44-nogo-96644ba6/plan.md).
+
 **Extended (2026-12-12, refereed):** cyclic or mixed index-4 additive supports do not exist ([audit](notes/aletheia/ed2a015d-fec5-448b-83c5-8207eeb2955e/review_1.md)),
 so no AME(8,4) state is supported inside any coset of an order-1,024 subgroup for any abelian order-4 site groups.
 With the earlier index-1 and index-2 results, all subgroup-coset supports of size 256, 512 or 1,024 are excluded.
