@@ -673,3 +673,5 @@ for V. Lesson: L3 is a finite polynomial system over a compact unitary group, be
 computation than to another free-form prover round. Spend about **14,661 of 16,000**; about 1,339 remain.
 
 **2026-12-20 10:58 Pacific, scheduled review.** No active runs, no hits, no QED counterexamples. Incumbent re-scored 0.46410161513775405. Budget: about 14,661 of 16,000 used (about 1,339 left), below a safe margin for the next informative run, so nothing launched. The decision question to the user (extend vs. L3 vs. search vs. pause) was interrupted on 12-12; asking again.
+
+**2026-12-20 ~11:05 Pacific: user extended the budget by 5,000 (total 21,000) and chose a certified-computation attack on L3, then a resumed search cycle.** Launched proof run `d92ee5fb` (Astra xhigh drafter, Sol referee, limit 2,000): an exact Gröbner/SOS certificate or a rigorous interval branch-and-bound for L3 on the symmetry-reduced system, with controls. If certified, it assembles the twisted (4,4) no-go for V = ker(T + iI). Spend about 14,661 of 21,000 before this run.
