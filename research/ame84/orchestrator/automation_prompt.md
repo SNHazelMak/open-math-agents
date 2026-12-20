@@ -15,7 +15,7 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    declined run. Pilot budget (user, 2026-12-11 21:15):
    **21,000 credits in total, counting workflow runs only** (11,000; +5,000 on 2026-12-12; +5,000 on 2026-12-20) (coordination and setup are not counted).
    About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
-   Per-run ceilings: **60 credits per search generation**, **2,500 per proof cycle** and **2,000 per
+   Per-run ceilings: **60 credits per search generation**, **4,000 per proof cycle** (raised 2026-12-20 at the user's request so proof runs are not cut off midway; on a limit stop, resume the same run ID once with a total limit of 4,000) and **2,000 per
    three-session team trial (v2)**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot
    be bounded, pause paid work. A pivot is not a new budget.
 3. Start the new observation window **after** run `8b1a2379-587b-4fb2-99ec-b67fcb4221b4`,
