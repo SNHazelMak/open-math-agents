@@ -55,3 +55,13 @@ symmetry that makes the third G isomorphic as well.
    and a witness needs every involution of P inside M ∩ N. At order ≤ 128, whenever M ≅ N the odd overgroup almost
    always contains all involutions of P (17,124 of 17,132 cases) and the abelianization separates it (16,946 of
    17,132). Design P so that involutions are scarce (ideally Ω₁(P) ⊆ M ∩ N) and the G's have equal abelianizations.
+8. **Plateau diagnosis (gens 3–4, all MN = 1 candidates stall at 87.14 or 89.29).** In g3_B1 ((Z/16)²⋊C4), M ≅ N
+   exactly (IdGroup), but the odd overgroup is K_M with 7 involutions against 5, abelianization [4,8,8] against
+   [2,8,16], and a different centre and Frattini. Tweaking (Z/2^k)^n ⋊ C4 actions or UT₃ quotients does not move this.
+   Promising steers:
+   (a) choose N ⊄ K_M, so that K_M is not one of the three G's (then involutions must spread evenly over the three
+       cosets of K_M ∩ N in K_M);
+   (b) island A: N = Φ(P) ⊆ K_M, so a witness needs **Ω₁(P) ⊆ Φ(P) ∩ M**. Pick σ-closed relators that kill
+       involutions outside Φ(P), for example by making a and b of large order with a^(2^k) central;
+   (c) build P with Ω₁(P) small and central (for example cyclic centre of order 2) before tuning M ≅ N.
+   Do not resubmit (Z/16)²⋊C4, C2⁸⋊C4 or UT₃(Z/2^k) central quotients: they are saturated.
