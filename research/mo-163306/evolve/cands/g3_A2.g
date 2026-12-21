@@ -2,7 +2,7 @@ Candidate := function()
   local g3F, g3a, g3b, g3s, g3s2, g3c, g3u, g3v, g3w,
         g3bases, g3classes, g3best, g3score, g3i, g3j, g3rels,
         g3P, g3Ms, g3phi, g3invphi, g3m, g3q, g3ai, g3bestscore,
-        g3scorex;
+        g3scorex, g3t, g3r;
   g3F := FreeGroup("a", "b");
   g3a := g3F.1; g3b := g3F.2;
   g3s := g3x -> MappedWord(g3x, [g3a, g3b],
@@ -12,6 +12,8 @@ Candidate := function()
   g3u := Comm(g3a,g3c);
   g3v := Comm(g3b,g3c);
   g3w := Comm(g3a,g3u);
+  g3t := (g3a^4*g3b^4)^2;
+  g3r := (g3a^2*g3b^2)^4;
   g3bases := [
     [g3a^16,g3c^2], [g3a^16,g3c^4], [g3a^16,g3u],
     [g3a^16,g3v], [g3a^16,g3u^2], [g3a^16,g3v^2],
@@ -36,8 +38,14 @@ Candidate := function()
     [g3a^8,g3c^4,g3u^2], [g3a^8,g3c^4,g3v^2],
     [g3a^8,g3u^2,g3v^2], [g3a^8,g3u^2,g3w^2],
     [g3a^8,g3v^2,g3w^2], [g3a^8,g3u*g3v,g3w]
+    ,[g3a^16,g3c^2,g3t], [g3a^16,g3c^4,g3t],
+    [g3a^16,g3c^2,g3r], [g3a^16,g3u,g3t],
+    [g3a^16,g3v,g3t], [g3a^8,g3c^2,g3t],
+    [g3a^8,g3c^4,g3t], [g3a^8,g3u,g3t],
+    [g3a^8,g3v,g3t], [g3a^4,g3c^2,g3t],
+    [g3a^4,g3c^4,g3t], [g3a^4,g3u,g3t]
   ];
-  g3classes := [3,4,5];
+  g3classes := [4,5,6];
   g3best := fail; g3bestscore := -1;
   for g3i in [1..Length(g3bases)] do
     g3rels := Concatenation(g3bases[g3i], List(g3bases[g3i], g3s),

@@ -1,16 +1,17 @@
-# UT_4 over Z/4, order 4^6=4096.
+# UT_3 over Z/64 modulo a central subgroup.
 Candidate := function()
-  local R, I, gens, i, j, T, G;
-  R := Integers mod 4;
-  I := IdentityMat(4, R);
+  local R, I, gens, i, j, T, G, N;
+  R := Integers mod 64;
+  I := IdentityMat(3, R);
   gens := [];
-  for i in [1..3] do
-    for j in [i+1..4] do
+  for i in [1..2] do
+    for j in [i+1..3] do
       T := List(I, ShallowCopy);
       T[i][j] := One(R);
       Add(gens, T);
     od;
   od;
   G := Group(gens);
-  return Image(IsomorphismPcGroup(G));
+  N := Subgroup(G, [gens[2]^2]);
+  return Image(IsomorphismPcGroup(G/N));
 end;

@@ -1,8 +1,8 @@
-# g3_B3 variant: blocks [4,4]. Island B1 (g2 copy of parent, 74.29): P = C2^8 : C4, where the generator of C4 acts on C2^8 by J4 + J4 (two Jordan blocks of size 4).
+# g3_B3: island B1 family, C4 acts on C2^8 by Jordan blocks (3,3,2) (parent used (4,2,2)); scored 74.29, no gain.
 # d(P) = 3, |P| = 1024, and the C4-kernel N is not Phi(P) (Phi(P) = [A,c] A^2 has index 8 in P).
 Candidate := function()
   local blocks, n, J, X, gens, G, i, T, M, Q, b, off, k;
-  blocks := [4, 4];
+  blocks := [3, 3, 2];
   n := Sum(blocks) + 1;
   J := IdentityMat(n, GF(2));
   off := 0;

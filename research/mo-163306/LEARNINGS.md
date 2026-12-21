@@ -75,10 +75,11 @@ verified).
 | Round | Run | Credits | Best A | Best B | Notes |
 |---|---|---|---|---|---|
 | 1 | bbbe2d43 | 33.4 (incl. a provider disconnect and resume) | 74.29 (σ-quotient of ⟨a,b ∣ a⁸,[a,b]²⟩, class 4, \|P\| = 4096) | 91.43 raw (SmallGroup(256,125)) | Raw B gains came from \|P\| ≤ 256, which the exhaustive search excludes. The evaluator now caps \|P\| ≤ 256 at 20 and the population was rescored. The effective best is 74.29 (A: 4096, B: C2⁸⋊C4 with Jordan blocks [4,2,2], \|P\| = 1024, MN = 1, G = 0.43), up from 64.64 for seed A. This counts as a measurable improvement. |
+| 2 | eef80c89 | 24.6 (errored: one mutator hit the 2,400 s agent deadline, which killed the run before saving; candidates scored manually, at no cost) | 74.29 | **80.71** (UT₃(ℤ/16)/⟨I+8E₁₃⟩, \|P\| = 2048, d = 2, MN = 0.57, G = 1) | Improvement. Workflow hardened: try/catch around each agent, 1,800 s timeout, 20-minute instruction, \|P\| ≥ 512 in the prompt, no-kill rule. |
+| 3 | 50de8928 | 17.3 (completed; 1 mutator cancelled at 1,800 s and caught) | **87.14** (g3_A3: UT₃(ℤ/32)/⟨I+16E₁₃, I+16E₂₃⟩, \|P\| = 8192, d = 2, MN = 1, G = 0.71) | **89.29** (g3_B1: (ℤ/16)²⋊C4 with C4 acting by I+4E₁₂, \|P\| = 1024, d = 3, MN = 1, G = 0.76) | Improvement on both islands. The hardened workflow worked: the timeout was caught and the run still saved. Unitriangular and (ℤ/2ᵏ)ⁿ⋊C4 families now lead. Gmatch is still ≤ 0.76 whenever MN = 1, so it is not clear whether the trade-off can close. |
 
 Lesson: a graded invariant-match score rewards small groups where the invariants agree by coincidence. Once the
 exhaustive search has excluded a size range, cap that range in the evaluator.
-| 2 | eef80c89 | 24.6 (errored: one mutator hit the 2,400 s agent deadline, which killed the run before saving; candidates scored manually, at no cost) | 74.29 | **80.71** (UT₃(ℤ/16)/⟨I+8E₁₃⟩, \|P\| = 2048, d = 2, MN = 0.57, G = 1) | Improvement. Workflow hardened: try/catch around each agent, 1,800 s timeout, 20-minute instruction, \|P\| ≥ 512 in the prompt, no-kill rule. |
 
 ## 2026-12-21 Structure of M ≅ N cases at order ≤ 128 (`search/analyze.g`, free compute)
 

@@ -1,8 +1,18 @@
-# Sylow 2-subgroup of GL_3(Z/4): kernel of reduction to GL_3(F_2) gives d(P)=3 structure.
+# (Z/16)^2 semidirect C4 with C4 acting by M = I + 4*E12 (order 4); d(P)=3 since A/2A has rank 2.
 Candidate := function()
-  local R, G, S;
-  R := ZmodnZ(4);
-  G := GL(3, R);
-  S := SylowSubgroup(G, 2);
-  return Image(IsomorphismPcGroup(S));
+  local R, I3, gens, i, T, M, G, P;
+  R := ZmodnZ(16);
+  I3 := IdentityMat(3, R);
+  gens := [];
+  for i in [1..2] do
+    T := List(I3, ShallowCopy);
+    T[i][3] := One(R);
+    Add(gens, T);
+  od;
+  M := IdentityMat(3, R);
+  M[1][2] := 4*One(R);
+  Add(gens, M);
+  G := Group(gens);
+  P := Image(IsomorphismPcGroup(G));
+  return P;
 end;
