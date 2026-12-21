@@ -128,6 +128,21 @@ Inn = G/Z is much smaller than G and Out is small.
   structural closeness. Track the F_A-graph certificate as well.
 
 | 3 | Evolve g3 (islands FX non-cyclic A / FL large K twisted / FT theory-guided / MB mutate best twisted) | ef7c151a | 621 | 0.6 → 0.6 (best new: M(3^6) under F_2, D = 0.67) | 511 | 0 | flat | 1/1 |
+| 4 | Evolve g4 (Z0 Z(Aut) filter / S1 stem centres / M2 mixed direct products / S3 same-order chains) | 4b2ea557 | 426 | 0.6 → **0.5** (C18 × PSL(2,8)) | 511 | 0 | improved on the metric (structurally still decays) | 0/0 |
+
+**Round 4 notes.**
+- (S3) The balance φ(N)·|Out F| = N gives C18 × PSL(2,8), with 3 levels at order 9072 (D = 0.5). The centre decays 18 → 6 → 1, so the tower
+  dies (the same mechanism as F56 × C_{3^k}).
+- (S3) **New: the stretched group H = C2^3:(C7:C27), order 1512.** It has |Aut H| = |H| but Aut H = (1512,438) ≇ H. C2 × H gives
+  3024 → 1512 → 3024 → 6048, the **first genuine order drop** seen. It is not a cycle, since Aut² ≇ C2 × H (Aut³ has order 6048).
+- (M2) Mixed direct products K1 × K2 with cross Hom terms in both directions: no exactly balanced pair (orders ≤ 100, plus partial
+  data to 160). Near-balanced pairs blow up because the unipotent cross-Hom 2-subgroup has a huge Aut.
+- (S1) If Z(K) ≤ K' and Hom(K/K', Z) = C_p, then Aut K = (centreless) × C_p and the tower dies or fixes. The Jacobi group 3^{1+2}:SL(2,3) reaches
+  D = 0.915 at a fixed point (864,4661).
+- (Z0) 3.A6∘C27 repeats the 9/8 near-return (12960 → 8640 → 11520). 2.A7∘C4 → complete group of order 10080. The three 729-groups with Aut a 3-group
+  blow up.
+- **Upstream check 14:47:** no proof (git fetch), API `solution: null` (no pending, claimed or live agents), no mo-27861 branches; only
+  #11654 (statement). The F_m search is partial (90 chunks): no nontrivial cycles for any m.
 
 **Round 3 notes (first rounds using the F_A eval mode `FA := [...]`).**
 - (FX) All about 4,000 non-cyclic K ≤ 192 with non-cyclic centre were scanned against 6 non-cyclic A (20,819 pairs). The minimum of
