@@ -8,3 +8,5 @@ teams/**/*.obj
 teams/**/*.lib
 teams/**/*.exp
 notes/**/*.dll
+notes/**/kernels*.npz
+notes/**/*.npz.big

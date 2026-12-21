@@ -122,3 +122,13 @@ if search stalls, say so honestly and shift budget toward the proof lane.
 5. **Fresh Co-Scientist tournament** (since 2026-12-20 16:15), informed by all dead ends: `ame84-cosci` run `b1ff2c77` (top 3), then a team test. It runs in parallel with the L3 QED proof run `53689d8c`.
    Retired 2026-12-21 01:10 after 3 flat rounds (H34, H14, H11b, H31, H32b, H12, H22b, H24, H23b all ≥ 2√3 − 3). Overall streak 12.
 6. **Symmetry-free code census** (since 2026-12-21 01:10): `ame84-teams` run `95618e7d` (1 team, 2 sessions × 120 minutes; each session = one round).
+   Round 1 (95618e7d s2) flat; round 2 `da99054c` (binary F2-pair structured census, ~99.7k proposals) flat (ties only, subcodes of the
+   reference). Round 3 `a6acfa24` (Z4-qudit stabilizer + non-additive CWS codes) running since 2026-12-21 04:13. Approach streak 2; overall 14.
+   If round 3 is flat: approach #6 retired at 3 flat, overall 15; pick a materially different approach (e.g. QED-style search harness or a
+   Tier S harness not yet tried) and record it here.
+
+## Proof lane state (2026-12-21 05:05)
+C3 of the twisted (4,4) no-go is open. Closed for C3: interval slices (10/12 tori), unsymmetrised moment/Walsh SDP windows (d864d0e9), and
+the sector-refined diagonal LP (b6f17083: exact feasible rational point, so no Farkas certificate). Running: `84ec098c` (Opus 5.5 drafter,
+joint sector-imposed PSD moment certificate; minimum target is to exclude the b6f17083 witness). If it returns gap twice on this target, change target.
+Large intermediate files (for example kernels.npz) stay ignored by git.

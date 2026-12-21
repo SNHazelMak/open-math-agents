@@ -845,3 +845,5 @@ k=2 and k=3 bests are 0.577 and 0.492. **Streaks: approach #6 = 2, overall = 14.
 through codes that contain the reference.
 **Round 3** `a6acfa24` (Astra team, 120 minutes, limit 700) tests the two families round 2 skipped: genuinely Z4-qudit stabilizer codes (order-4
 generators, odd Z4 phases) and non-additive CWS codes. Spend about 28,180 of 41,000.
+
+**2026-12-21 05:05 Pacific, scheduled review.** No hits; incumbent 2√3−3 (sha 6880649225bf) unchanged. Round 3 `a6acfa24` at 47 of 120 minutes: Z4 family 1,651 codes, CWS 1,843 codes, best 0.46410161513775516 (tie). Proof run `84ec098c` drafting (Opus, 75 minutes so far; it wrote orbit/kernel data, and kernels.npz at 657 MB is git-ignored). Streaks: approach #6 = 2, overall 14. Spend about 28,200 + in-flight of 41,000.
