@@ -13,6 +13,41 @@ end;
 
 TSame := function(a, b) return a{[1..8]} = b{[1..8]}; end;
 
+# Twisted map for G = H x K with H complete, H/H' = A (abelian invariants FA):
+#   Aut(H x K) = H x FAMap(K),  FAMap(K) = Hom(A, Z(K)) : Aut(K)  (diagonal action).
+# Built inside the holomorph K^r : Aut(K), r = Length(FA).
+FAMap := function(K, inv)
+  local r, D, emb, gensD, AK, iso, P, hom, S, gens, i, Z, Om;
+  r := Length(inv);
+  D := CallFuncList(DirectProduct, List([1 .. r], i -> K));
+  emb := List([1 .. r], i -> Embedding(D, i));
+  gensD := Concatenation(List(emb, e -> List(GeneratorsOfGroup(K), x -> Image(e, x))));
+  AK := AutomorphismGroup(K);
+  iso := IsomorphismPermGroup(AK);
+  P := Image(iso);
+  hom := GroupHomomorphismByImages(P, AutomorphismGroup(D), GeneratorsOfGroup(P),
+    List(GeneratorsOfGroup(P), function(p)
+      local a;
+      a := PreImagesRepresentative(iso, p);
+      return GroupHomomorphismByImages(D, D, gensD,
+        Concatenation(List(emb, e -> List(GeneratorsOfGroup(K), x -> Image(e, Image(a, x))))));
+    end));
+  S := SemidirectProduct(P, hom, D);
+  gens := List(GeneratorsOfGroup(P), x -> Image(Embedding(S, 1), x));
+  Z := Centre(K);
+  for i in [1 .. r] do
+    Om := Filtered(AsList(Z), z -> IsOne(z^inv[i]));
+    Append(gens, List(Om, z -> Image(Embedding(S, 2), Image(emb[i], z))));
+  od;
+  if gens = [] then return TrivialGroup(IsPermGroup); fi;
+  return Subgroup(S, gens);
+end;
+
+TStep := function(K)
+  if IsBound(FA) then return FAMap(K, FA); fi;
+  return AutomorphismGroup(K);
+end;
+
 TPr := function(k, v)
   AppendTo(TOUT, "L ", k, " ", v[1], " ", v[2], " ", v[3], " ", v[4], " ", v[5], " ",
     ReplacedString(String(v[6]), " ", ""), " ", ReplacedString(String(v[7]), " ", ""), " ",
@@ -26,7 +61,7 @@ TRun := function()
   inv := [TInv(tw[1])];
   TPr(0, inv[1]);
   for k in [1 .. DEPTH] do
-    A := AutomorphismGroup(tw[k]);
+    A := TStep(tw[k]);
     if Size(A) > CAP then AppendTo(TOUT, "END cap ", Size(A), "\n"); return; fi;
     A := Image(IsomorphismPermGroup(A));
     A := Image(SmallerDegreePermutationRepresentation(A));

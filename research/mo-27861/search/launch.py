@@ -1,5 +1,8 @@
 """Launch parallel GAP Aut-graph workers.
 
+Each worker records its Cygwin PID in out/w_<tag>_<k>.g.pid (exec keeps it = gap's PID).
+Stop ONLY recorded workers:  bash --login -c "kill -9 $(cat .../w_<tag>_<k>.g.pid)"
+
 Usage: py launch.py NMIN NMAX WORKERS [LIMIT] [EXCLUDE,...]
 Splits all SmallGroups of order NMIN..NMAX (minus excluded orders) into chunks
 (<= CHUNK groups each) and distributes them over WORKERS GAP processes.
@@ -62,7 +65,7 @@ for k, (_, tasks) in enumerate(loads):
     log = open(os.path.join(OUT, f"w_{tag}_{k}.log"), "w")
     subprocess.Popen(
         [os.path.join(GAPRT, "bin", "bash.exe"), "--login", "-c",
-         f"/opt/gap-4.16.1/gap -q -b -o 8g {cyg(g)} < /dev/null"],
+         f"echo $$ > {cyg(g)}.pid; exec /opt/gap-4.16.1/gap -q -b -o 8g {cyg(g)} < /dev/null"],
         env=env, stdout=log, stderr=subprocess.STDOUT,
         creationflags=subprocess.CREATE_NEW_PROCESS_GROUP | subprocess.DETACHED_PROCESS)
     print(f"worker {k}: {len(tasks)} chunks")

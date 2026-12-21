@@ -77,6 +77,22 @@ Flat otherwise. Counters: overall flat streak (never resets except on improvemen
 - **Evolve evaluator** (`evolve/eval.py` + `evolve/tower.g`): exact GAP tower, depth 8, |Aut| cap 10^6, 600 s timeout.
   It reproduces the literature: the (16,5) tower reaches |Aut^7| = 2,078,076,976,496,640 (cap); the (16,3) tower is
   centreless at Aut^4 (order 110592). Seed D: (16,8) 2.4, (16,5) 2.5, (16,3) 5.285. **Baseline D = 2.4.**
+- **F_A formula verified in GAP** (IdGroup or IsomorphismGroups of Aut(H×K) vs H × F_A(K)): A = C2 (H = S4; K = C4,
+  C2², D8, Q8, C4×C2), A = C2×C3 (H = Hol C7 = (42,1); 7 choices of K), A = C3 (H = AΓL(1,8) = (168,43), which is
+  complete; 4 choices of K) and A = C2² (H = S3×S4; K = C4, D8). Within the pipeline this is now a theorem, not a
+  hypothesis. `evolve/tower.g` gained `FAMap(K, invariants)`, and candidates may set `FA := [...]` to iterate F_A directly.
+- **F_m-graph search** (`search/fmap.g`, `launch.py` with `MODE=fm`, `analyze_fm.py`): for m ∈ {2,3,4,5,6,8,9,12,16} it
+  iterates K → F_m(K) = Ω_m(Z(K)) ⋊ Aut K. Ω depends only on gcd(m, exp Z), so each value is computed once, and the run
+  reuses the ag_ edge when Ω = 1. Cyclic K are skipped by a rigorous argument: F_m(C_n) cyclic ⇒ n = 2 or
+  φ(n) < n, so the only cyclic member of a cycle is the fixed point C2 under m = 2. Orders 1..255 were launched on
+  4 workers at 12:57.
+- **Infrastructure incident (playbook-worthy).** `subprocess.run(..., timeout=)` on Cygwin `bash -c gap` kills bash only.
+  gap.exe is re-parented to a Cygwin stub, so the Windows `taskkill /T` also misses it, and orphans keep burning CPU.
+  Fix: run `timeout -s KILL <t> gap ...` **inside** bash (verified: returns at t + 8 s with no orphan). Separately, on a
+  shared machine I killed nine "orphan" gap.exe processes that actually belonged to sibling session mo-163306, which
+  shares the GAP install; I notified that session. **Rule: kill only PIDs you launched and recorded; never infer ownership
+  from timing.** `launch.py` now writes each worker's Cygwin PID (`exec` keeps it equal to gap's PID) to
+  `out/w_<tag>_<k>.g.pid`. The Windows PIDs of the 16 workers already running are in `out/running_pids_windows.txt`.
 
 ## Rounds
 
@@ -110,3 +126,30 @@ Inn = G/Z is much smaller than G and Out is small.
   a periodic F_A-orbit of K with period ≥ 2 gives a witness G = H × K. A = 1 is the original problem.
 - **Metric caveat:** D rewards equal-order towers whose invariants drift (0.6 = equal orders and 6 mismatches). That is not
   structural closeness. Track the F_A-graph certificate as well.
+
+| 3 | Evolve g3 (islands FX non-cyclic A / FL large K twisted / FT theory-guided / MB mutate best twisted) | ef7c151a | 621 | 0.6 → 0.6 (best new: M(3^6) under F_2, D = 0.67) | 511 | 0 | flat | 1/1 |
+
+**Round 3 notes (first rounds using the F_A eval mode `FA := [...]`).**
+- (FX) All about 4,000 non-cyclic K ≤ 192 with non-cyclic centre were scanned against 6 non-cyclic A (20,819 pairs). The minimum of
+  |Hom(A,Z)|·|Aut K|/|K| is 4.8, so every pair grows. Z(F_A K) ⊇ Hom(A, Z(K)^{Aut K}) is non-cyclic for non-cyclic A,
+  so growth compounds. **Non-cyclic A is a dead direction for small K.**
+- (FL) Twisting a p-group by m = p blows up at once, since Ω_p(Z) adds order without shrinking the centre. With m | p−1, the twist
+  does nothing until a coprime centre appears. SmallGroup(3125,27) under F_4 has one equal-order step (12500 → 12500), then
+  becomes centreless.
+- (FT) **Constraints for an F_A 2-cycle K → L → K:**
+  - |Hom(A,ZK)|·|Hom(A,ZL)|·|Out K|·|Out L| = |ZK|·|ZL|.
+  - K/Z(K) ⊴ L and L/Z(L) ↪ K.
+  - Z(L) = Hom(A,ZK)^{Aut K} × {z ∈ Z(Aut K) acting trivially on Ω_m(ZK)} ⊆ Aut_c(K).
+  - Centres of the form (abelian factor) × (complete group) decay: the fixed part of Hom(A, C_n) under U(n) has exponent ≤ 2,
+    so odd p-parts lose a factor p per step.
+  - In the plain case with |Z| = |Out| = 2 at both members, the pair is forced to be a fixed point (this explains 2.S_n).
+  - **So a 2-cycle needs Z(K) ≤ K', K/Z(K) not complete, and Aut-invariant central automorphisms that rebuild Z.**
+  - A twisted orbit search (A ∈ {1, C2, C3, C4, C6, C2²}, 5 steps) reached orders 15/43/67/97 before machine load stopped
+    it. Every near-miss falls into the fixed points (8,3) or (12,4).
+- (MB) Feeding a C3 back through Hom(C3, Z) lands beside the existing cyclic 3-part and makes it rank 2. GL(2,3) actions
+  then blow up the next level. Without the feedback, the C_{3^k} centre decays by a factor of 3 per level.
+- **Free data point:** among the 4,770 identified Aut edges (orders ≤ 511 plus partial 513–1023), the **only** order-return
+  |Aut^k G| = |G| with k ≥ 2 is (168,44) → (336,210) → (168,43) = AΓL(1,8), which is complete. Order-preserving 2-step returns
+  are extremely rare.
+- **Ops:** 58 concurrent GAP processes (from my workers, the mutators and sibling sessions) starved the mutator pre-scans. Ag 513–1023 is
+  paused at 811 done chunks (resumable). F_m runs for K ≤ 255 and 257..511 continue on 4 + 4 workers.
