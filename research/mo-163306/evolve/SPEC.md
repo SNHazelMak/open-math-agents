@@ -25,8 +25,11 @@ P/N ≅ C2² and computes conjugacy classes of every subgroup involved, so keep 
   witness, so report it immediately.
 
 ## Known facts (use them)
-1. **No witness of order ≤ 128** (verret's Magma, re-verified here). Orders 256 and 512 are being searched
-   exhaustively from the SmallGroups library, so **aim for |P| ≥ 1024**.
+1. **No witness of order ≤ 256** (verret's Magma ≤ 128; exhaustive GAP search here over all 56,092 groups of order
+   256, both modes, 2026-12-21). Candidates with |P| ≤ 256 are capped at score 20. Order 512 is being searched
+   exhaustively, so **aim for |P| ≥ 1024** (512 is allowed but is probably redundant).
+4. When M ≅ N occurs in groups of order ≤ 256, exactly two of the three G's are isomorphic, never all three. A
+   high "Gmatch" at small order is a false lead: the invariants agree but the groups are not isomorphic.
 2. **Symmetry trick (island A).** If d(P) = 2 and some automorphism of order 3 permutes the three maximal
    subgroups, then N = Φ(P) and G1 ≅ G2 ≅ G3 hold automatically. Construction: F = <a,b>, σ: a↦b, b↦(ab)⁻¹ has order
    3. For any σ-closed relator set R (R ∪ σR ∪ σ²R), every 2-quotient P = EpimorphismPGroup(F/R, 2, c) inherits σ.
@@ -35,10 +38,11 @@ P/N ≅ C2² and computes conjugacy classes of every subgroup involved, so keep 
    invariants of M versus Φ(P) (abelianization, centre, exponent).
 3. Rickard: if the isomorphism M → N were induced by an automorphism of P, then P/M ≅ P/N. So the isomorphism must be
    "exotic" (not induced by Aut(P)). M and N are not conjugate under Aut(P).
-4. When M ≅ N occurs in groups of order ≤ 128, exactly two of the three G's are isomorphic, never all three.
 5. Unverified claims by earlier agents: class(P) ≥ 3 for any witness; 64 divides [P : Z2(P)]; P/N acts
    faithfully on N/N²; d(N/N²) ≥ 3. A witness that violates these would refute them (still welcome!).
 6. Direct products P = X × C_{2^k} reduce to X (Krull–Schmidt), so avoid gratuitous cyclic factors.
+
+**Rules:** never stop or kill processes (other GAP jobs share this machine). Keep a single evaluation under 300 s.
 
 ## Construction ideas (island B, d ≥ 2 general)
 Semidirect products A ⋊ C_{2^k} with A abelian or class 2, central products, wreath-like products, Sylow 2-subgroups

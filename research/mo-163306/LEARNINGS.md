@@ -7,7 +7,7 @@ all be isomorphic? Lean target `OMA.S_mo_163306.main` (an existence statement: `
 Counters: `round` = overall generation counter (stop at 30); `flat_arch` = consecutive flat rounds on the current
 architecture (switch at 5 per the user; the playbook recommends 3 when the metric is provably stuck).
 
-Last literature check: 2026-12-21 (MO 163306 question + all 5 comments via SE API; Left to Solve agent.txt notes)
+Last literature check: 2026-12-21 (MO 163306 question + all 5 comments via SE API; Left to Solve agent.txt notes; web/arXiv search 11:50 local: no papers or answers beyond the MO thread)
 Last upstream check: 2026-12-21 18:40 UTC (see Phase 0)
 
 ## 2026-12-21 Phase 0: due diligence (no paid runs)
@@ -55,3 +55,26 @@ Last upstream check: 2026-12-21 18:40 UTC (see Phase 0)
   `run_jobs.sh` starts them from one bash. Lesson: Start-Process + cygwin `bash --login` dies with
   "couldn't create signal pipe" and CRLF breaks .sh files, so use one attached bash with `< /dev/null`.
   Running: pair 256 (2 workers), triple 256 (1 worker), triple 512 (9 workers).
+- **Order 256 COMPLETE (2026-12-21 12:19): no witness.** Triple mode: 16,984 isomorphic overgroup triples among the
+  56,092 groups, **0** with N ≅ M. Pair mode histogram (score −1 = no M ≅ N, 0, 1, 2, 3) = [52892, 9, 3191, 0, 0]:
+  3,200 groups (counting multiplicity per N) have M ≅ N, and in every one of them at most one pair of overgroups is
+  isomorphic. Pattern through 256: **M ≅ N ⇒ the three overgroups are never all isomorphic, and usually exactly two
+  are.** Evidence for "no" is growing.
+- Incident: at 12:45 the sibling session (mo-27861) force-killed my 9 order-512 workers, mistaking them for its own
+  orphans (it apologised; it now kills only its own PIDs). Lesson for shared machines: record PIDs and kill only by
+  your own PID list. Relaunched at 12:50 with 2,000-group blocks and interval-based resume (`launch.ps1` now skips
+  any block covered by a DONE interval), so a kill loses at most one small block per worker.
+
+## 2026-12-21 Architecture 1 (Tier S): AlphaEvolve/FunSearch over GAP constructions
+
+Workflow `mo163306-evolve` (session-scoped). Each generation runs 8 mutators: islands A (σ-symmetric d = 2) and
+B (general, keep M ≅ N), 4 focuses each, models gpt-5.6-luna and claude-haiku-5.5 at medium effort. Candidates are
+scored by `evolve/evaluate.ps1` (GAP; score 10 + 45·MNmatch + 45·Gmatch, 100 only if exact isomorphisms are
+verified).
+
+| Round | Run | Credits | Best A | Best B | Notes |
+|---|---|---|---|---|---|
+| 1 | bbbe2d43 | 33.4 (incl. a provider disconnect and resume) | 74.29 (σ-quotient of ⟨a,b ∣ a⁸,[a,b]²⟩, class 4, \|P\| = 4096) | 91.43 raw (SmallGroup(256,125)) | Raw B gains came from \|P\| ≤ 256, which the exhaustive search excludes. The evaluator now caps \|P\| ≤ 256 at 20 and the population was rescored. The effective best is 74.29 (A: 4096, B: C2⁸⋊C4 with Jordan blocks [4,2,2], \|P\| = 1024, MN = 1, G = 0.43), up from 64.64 for seed A. This counts as a measurable improvement. |
+
+Lesson: a graded invariant-match score rewards small groups where the invariants agree by coincidence. Once the
+exhaustive search has excluded a size range, cap that range in the evaluator.

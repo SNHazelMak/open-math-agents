@@ -8,11 +8,11 @@ $rt = "C:\Users\hazelmak\AppData\Local\GAP-4.16.1\runtime"
 $total = @{5=51; 6=267; 7=2328; 8=56092; 9=10494213}[$N]
 $tag = if ($Mode -eq 'pair') { 'PDONE' } else { 'DONE' }
 $fn = if ($Mode -eq 'pair') { 'MOPairRange' } else { 'MORange' }
-$done = @{}
+$ivs = @()
 Get-ChildItem "$d\out\${Mode}_${N}_w*.txt" -ErrorAction SilentlyContinue | ForEach-Object {
-  Select-String $_.FullName -Pattern "^$tag $N (\d+) " | ForEach-Object { $done[[int]$_.Matches[0].Groups[1].Value] = 1 }
+  Select-String $_.FullName -Pattern "^$tag $N (\d+) (\d+)" | ForEach-Object { $ivs += ,@([int]$_.Matches[0].Groups[1].Value, [int]$_.Matches[0].Groups[2].Value) }
 }
-$starts = @(); for ($s = 1; $s -le $total; $s += $Block) { if (-not $done.ContainsKey($s)) { $starts += $s } }
+$starts = @(); for ($s = 1; $s -le $total; $s += $Block) { $e = [Math]::Min($s + $Block - 1, $total); if (-not ($ivs | Where-Object { $_[0] -le $s -and $_[1] -ge $e })) { $starts += $s } }
 $sg = & "$rt\bin\cygpath.exe" -u "$d\search.g"
 $od = & "$rt\bin\cygpath.exe" -u "$d\out"
 for ($k = 0; $k -lt $Workers; $k++) {
@@ -22,3 +22,4 @@ for ($k = 0; $k -lt $Workers; $k++) {
   $gfile = "$d\out\job_${Mode}_${N}_w$k.g"
   Set-Content -Path $gfile -Value ("Read(`"$sg`");;`n" + $code + "`nQUIT;") -Encoding ascii
 }
+

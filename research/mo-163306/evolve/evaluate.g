@@ -85,6 +85,7 @@ EvEvaluate := function(P)
   if Length(ab) < 2 or not ForAny(ab, x -> x mod 4 = 0) then return [0, false, "d(P)<2 or no C4 quotient"]; fi;
   if Length(ab) > 5 then return [10, false, "d(P)>5 too many N"]; fi;
   if IsAbelian(P) then return [10, false, "abelian P is impossible (LR argument)"]; fi;
+  if Size(P) <= 256 then return [20, false, "|P|<=256 is excluded by the exhaustive SmallGroups search; need |P|>=512"]; fi;
   Ms := EvKernelsToC4(P);
   invMs := List(Ms, EvInv);
   tt := EvTriples(P);
