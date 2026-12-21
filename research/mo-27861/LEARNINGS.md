@@ -94,3 +94,19 @@ Flat otherwise. Counters: overall flat streak (never resets except on improvemen
 
 Lesson: the only route to a **decrease** found so far is large centre plus big inner part, with a shrink happening where
 Inn = G/Z is much smaller than G and Out is small.
+
+| 2 | Evolve g2 (islands P shrinkers / M mutate / B balance / I isoclinism) | b5efcab1 | 447 | 1.43 → **0.6** (C18 × (C2^3:C7) = SmallGroup(1008,501): the order is constant for 3 levels, but invariants drift) | 511 | 0 | **improved** | 0/0 |
+
+**Round 2 notes.**
+- (P) 729,94 is the modular group M(3^6). Every M(p^n) with n ≥ 4 shrinks for a few levels: the cyclic centre loses a factor
+  p per level. This is one-way decay, so it cannot close a cycle. M(5^4) and M(5^5) give D = 0.956.
+- (B) C_{2·3^k} × AΓL(1,8) keeps |A_k| constant for up to 3 levels. φ(3^k) shrinkage balances the new central
+  automorphisms, but the centre loses a factor 3 each level and then becomes trivial. Q8:C_{3^k} shrinks 1944 → 1944 → 1296 → 864,
+  then blows up.
+- (I) 2.S_n has |Aut| = |G|, but Aut = S_n × C2 is a fixed point.
+- (M) **Structural reduction (key insight).** From level 2 on, the 729,94 tower is H × K with H = SmallGroup(432,734)
+  complete with abelianisation C2. By Bidwell–Curran–McCaughan, for complete H with H/H' = A and no common direct
+  factor with K, **Aut(H × K) ≅ H × F_A(K), where F_A(K) := Hom(A, Z(K)) ⋊ Aut K.** By Krull–Schmidt cancellation,
+  a periodic F_A-orbit of K with period ≥ 2 gives a witness G = H × K. A = 1 is the original problem.
+- **Metric caveat:** D rewards equal-order towers whose invariants drift (0.6 = equal orders and 6 mismatches). That is not
+  structural closeness. Track the F_A-graph certificate as well.

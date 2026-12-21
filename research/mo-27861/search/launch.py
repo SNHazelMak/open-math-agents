@@ -14,6 +14,10 @@ OUT = os.path.join(HERE, "out")
 GAPRT = os.path.join(os.environ["LOCALAPPDATA"], "GAP-4.16.1", "runtime")
 NRFILE = r"C:\Users\hazelmak\tools\nr.txt"
 CHUNK = 400
+MODE = os.environ.get("MODE", "ag")  # ag = Aut graph, fm = twisted F_m graph
+PREFIX = "fm" if MODE == "fm" else "ag"
+SCRIPT = "fmap.g" if MODE == "fm" else "autgraph.g"
+MS = os.environ.get("MS", "2,3,4,5,6,8,9,12,16")
 
 
 def cyg(p):
@@ -34,7 +38,7 @@ for n in range(nmin, nmax + 1):
     c = nr[n - 1]
     for lo in range(1, c + 1, CHUNK):
         hi = min(c, lo + CHUNK - 1)
-        if not os.path.exists(os.path.join(OUT, f"ag_{n}_{lo}.txt.done")):
+        if not os.path.exists(os.path.join(OUT, f"{PREFIX}_{n}_{lo}.txt.done")):
             chunks.append((n, lo, hi))
 
 # weight: p-power / smooth orders are costlier; approximate by chunk size * log(n)
@@ -46,15 +50,15 @@ for t in chunks:
     w[1].append(t)
 
 env = dict(os.environ, TERM="xterm")
-tag = f"{nmin}_{nmax}"
+tag = f"{PREFIX}{nmin}_{nmax}"
 for k, (_, tasks) in enumerate(loads):
     if not tasks:
         continue
     g = os.path.join(OUT, f"w_{tag}_{k}.g")
     with open(g, "w") as f:
-        f.write(f'OUTDIR := "{cyg(OUT)}";\nLIMIT := {limit};\n')
+        f.write(f'OUTDIR := "{cyg(OUT)}";\nLIMIT := {limit};\nMS := [{MS}];\n')
         f.write("TASKS := [" + ",".join(f"[{a},{b},{c}]" for a, b, c in tasks) + "];\n")
-        f.write(f'Read("{cyg(os.path.join(HERE, "autgraph.g"))}");\n')
+        f.write(f'Read("{cyg(os.path.join(HERE, SCRIPT))}");\n')
     log = open(os.path.join(OUT, f"w_{tag}_{k}.log"), "w")
     subprocess.Popen(
         [os.path.join(GAPRT, "bin", "bash.exe"), "--login", "-c",

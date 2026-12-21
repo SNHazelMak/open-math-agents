@@ -38,13 +38,17 @@ def run(cand, depth, cap, timeout):
         f.write(f'TOUT := "{cyg(tout)}";\nDEPTH := {depth};\nCAP := {cap};\n')
         f.write(f'Read("{cyg(cand)}");\nRead("{cyg(os.path.join(HERE, "tower.g"))}");\n')
     status = "ok"
+    p = subprocess.Popen([os.path.join(GAPRT, "bin", "bash.exe"), "--login", "-c",
+                          f"/opt/gap-4.16.1/gap -q -b -o 16g {cyg(drv)} < /dev/null"],
+                         env=dict(os.environ, TERM="xterm"), stdout=subprocess.PIPE,
+                         stderr=subprocess.PIPE, text=True)
     try:
-        r = subprocess.run([os.path.join(GAPRT, "bin", "bash.exe"), "--login", "-c",
-                            f"/opt/gap-4.16.1/gap -q -b -o 16g {cyg(drv)} < /dev/null"],
-                           env=dict(os.environ, TERM="xterm"), capture_output=True,
-                           text=True, timeout=timeout)
-        err = (r.stdout + r.stderr)[-600:]
+        out, er = p.communicate(timeout=timeout)
+        err = (out + er)[-600:]
     except subprocess.TimeoutExpired:
+        # kill the whole tree: killing bash alone orphans gap.exe
+        subprocess.run(["taskkill", "/F", "/T", "/PID", str(p.pid)], capture_output=True)
+        p.communicate()
         status, err = "timeout", ""
     lines = open(tout).read().splitlines() if os.path.exists(tout) else []
     return status, err, lines
