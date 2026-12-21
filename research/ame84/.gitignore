@@ -10,3 +10,5 @@ teams/**/*.exp
 notes/**/*.dll
 notes/**/kernels*.npz
 notes/**/*.npz.big
+notes/**/*.pkl
+notes/aletheia/84ec098c-3f1c-47ee-aa57-9c0af6386df9/gamma_TP.npy

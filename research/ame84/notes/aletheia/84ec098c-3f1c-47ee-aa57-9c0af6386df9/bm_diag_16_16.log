@@ -1,0 +1,3 @@
+symmetry orbits on orbit states 24
+grad check -261674.24186860444 -261674.2039057646
+readout residual 5.611729395734814e-09 diag-coupling residual 3.1231496791860288e-15 iters 3000 time 2842.5325520038605

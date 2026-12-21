@@ -1,0 +1,2 @@
+grad check 343.9117051016183 342.0067098929174
+weights {'aL': 1.0, 'aG': 1.0, 'bL': 1.0, 'bG': 1.0} r 16 final weighted f 9.701929849030542e-05 all-table residual 9.701929849030542e-05 iters 4000 time 2680.5178031921387

@@ -858,3 +858,13 @@ Rationale: every prior search was blind descent or structured generation. Mappin
 Spend about 28,350 of 41,000 plus in-flight.
 
 **2026-12-21 07:05 Pacific, scheduled review.** No hits; incumbent 2√3−3 (sha 6880649225bf) unchanged. `acdc02d6` at about 42 of 120 minutes: saddle-map has 475 passes and 240 endpoints (best endpoint is psi* again); path-map strings from psi* to Mobius–Kantor images have barriers ≥0.50, and descents return to psi*. Proof `84ec098c` still drafting (Opus, about 195 active minutes; trying alternating projections and Kelley cutting planes on V). Streaks: approach #7 = 0, overall 15. Spend about 28,350 plus in-flight.
+
+**2026-12-21 ~07:15 Pacific: proof run `84ec098c` stopped at its credit limit (4,024 credits, Opus 5.5 xhigh drafter, about 206 active minutes, no draft).**
+Artifacts on disk: Burer–Monteiro and alternating-projection attempts on the joint PSD system (no exclusion; AP gap about 21 not closing; Kelley
+cutting planes t* rising toward 0, suggesting feasibility). At the end it produced `cert_first_moment.json`, an exact-rational first-moment
+certificate meant to exclude the b6f17083 witness (zero pattern plus Cauchy–Schwarz bounds). It is **unverified**: cert_verify.py was never written.
+**Decision:** do not resume the Opus drafter (it would restart from scratch). New Astra cycle `882ce4b8` (limit 3,000) verifies the
+certificate exactly, states its scope, summarises the other experiments, and tries to extend it to the whole LP.
+**Lesson:** Opus xhigh as a long-running drafter costs about 20 credits per active minute, roughly 6× an Astra cycle, with no draft at the limit. Use Astra
+for drafting; keep Opus for revision. Large pickles and npy files are git-ignored.
+Spend about 32,400 plus in-flight (`acdc02d6` ≤2,000, `882ce4b8` ≤3,000) of 41,000.
