@@ -902,3 +902,5 @@ is about 33,230 workflow credits. The session automation is cleared, and nothing
   need an explicit state, which we don't have. A twisted no-go would not close any board step (it is a special case), so it is not submittable.
 
 **2026-12-21 ~10:10 Pacific: proof lane resumed (user: proof only, up to the full 41,000 cap).** Literature related to C3: Angles Munne–Nemec–Huber Terwilliger-algebra SDP (arXiv:2408.10323) with exact rational certificates (arXiv:2603.19901, which proves non-additive ((13,1,6))_2 and ((19,1,8))_2 do not exist); arXiv:2603.18193 (no graph AME for N=4n with even d); arXiv:2603.13442 (stabilizer reduction to prime-power factors). Launched `a777450f` (Astra, limit 4,000): a Terwilliger SDP for ((8,1,5))_4 with twisted-sector constraints added, targeting an exact certificate. The automation is re-created (proof only) with the new standing **step 0 upstream check** (sibling session's lesson: ~23k credits lost on a result already merged upstream). Spend about 33,230 plus a777450f.
+
+Last literature check: 2026-12-21 (Fan et al.; Jung, Zenodo 24978729; arXiv 2603.18193, 2603.13442, 2603.19901, 2408.10323; Palomar has no (8,4) entry).
