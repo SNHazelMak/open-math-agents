@@ -378,3 +378,5 @@
 - [cosci b1ff2c77 H22, team 34c60a2d] Twisted PSL(2,7) sector (432 coordinates): about 0.731.
 - [cosci b1ff2c77 H24, team 34c60a2d] Collective-A5 commutant (1,093 parameters): about 0.82-0.86 (at most 5 simple singular values per cut, exact).
 - [cosci b1ff2c77 H23, team 34c60a2d] PK-symmetric seam family from the 34-flat graph: 0.7345.
+
+- **Sector-refined diagonal LP for C3** (b6f17083): feasible with an exact rational point; no Farkas certificate exists for T-orbit-refined weight/shadow/Bell enumerators + translated coset tests. Do not retry linear diagonal tests.

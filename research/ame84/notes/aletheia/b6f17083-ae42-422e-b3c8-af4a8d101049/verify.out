@@ -1,0 +1,13 @@
+control (8,2): A_6=-84, S_0=-13/8
+control (8,3): A_6=896, S_0=-32/81
+control (8,4): A_6=4620, S_0=3/128
+incidence automorphisms 48 normalizing pi with exponents +1/-1: 8 8 plain commuting with literal T: 1
+signed collisions, ordinary/bilinear: 65792 65792 (classes: 23 28 )
+inconsistent signed orbits for each table: 16512
+target: exact coordinatewise transforms, anchors, orbit zeros, AME weights, Bell normalization PASS
+target subset shadows (all 256 patterns): 3/128,0,525/32,0,6825/64,0,3885/32,0,1475/128
+ordinary, T^1, 256 cosets: least positive-source Cauchy ratio floor 1310542/10000, squared triangle ratio at least 1187185/10000
+ordinary, T^2, 65536 cosets: least positive-source Cauchy ratio floor 46900/10000, squared triangle ratio at least 38390/10000
+bilinear, T^1, 256 cosets: least positive-source Cauchy ratio floor 839859318/10000, squared triangle ratio at least 779952976/10000
+bilinear, T^2, 65536 cosets: least positive-source Cauchy ratio floor 15206853/10000, squared triangle ratio at least 12078399/10000
+PASS

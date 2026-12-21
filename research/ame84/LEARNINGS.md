@@ -828,3 +828,12 @@ slice (Opus). Both are validated on known feasible and infeasible controls. Spen
 Lesson: slice-based interval certificates scale (7-dimensional is fine) but cannot cover an 8,177-dimensional set; low-order moment SDPs have no
 separating dual. **Next proof step:** a sector-refined *linear-programming* obstruction (weight and shadow enumerators refined by T-orbits of Pauli
 strings, exact rational Farkas certificate), proof run `b6f17083` (Astra drafter, Sol referee, limit 4,000). Spend about 27,500 of 41,000.
+
+**2026-12-21 ~06:00 Pacific: proof run `b6f17083` complete (548 credits). Verdict: gap. C3 still open.**
+- Astra built the sector-refined diagonal LP: T-orbit-refined weight, shadow and Bell enumerators, the 256 swap-pattern tests, and translated
+  coset/weighted-Cauchy tests. It found an **exact rational feasible point** (FLINT lift, `primal.json.gz`). Sol replayed it exactly and added
+  eight signed-cancellation spot tests, which also pass. The controls behave (unrestricted (8,4) feasible; (8,2) A_6=-84, (8,3) S_0=-32/81).
+- **Lesson:** no diagonal linear test of this family (Farkas certificate) can prove C3. The referee's remaining gap is a *common* PSD moment
+  object with the sector equations on both indices plus AME/purity, which couples the ordinary and Bell overlap tables.
+- **Next:** proof run `84ec098c` (Opus 5.5 xhigh drafter for model diversity, Sol referee, limit 4,000). It targets that symmetry-reduced
+  joint PSD system. The minimum useful outcome is excluding the b6f17083 witness; the full goal is an exact rational dual. Spend about 28,050 of 41,000.
