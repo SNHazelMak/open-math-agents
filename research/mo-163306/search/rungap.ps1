@@ -7,7 +7,8 @@ $rt = "C:\Users\hazelmak\AppData\Local\GAP-4.16.1\runtime"
 New-Item -ItemType Directory -Force "$d\out" | Out-Null
 $sg = & "$rt\bin\cygpath.exe" -u "$d\search.g"
 $o = & "$rt\bin\cygpath.exe" -u "$d\out"
-$body = $Code.Replace('$SG', $sg).Replace('$OUT', $o)
+$dd = & "$rt\bin\cygpath.exe" -u $d
+$body = $Code.Replace('$SG', $sg).Replace('$OUT', $o).Replace('$DIR', $dd)
 $gfile = "$d\out\job_$Name.g"
 Set-Content -Path $gfile -Value "Read(`"$sg`");;`n$body`nQUIT;" -Encoding ascii
 $p = & "$rt\bin\cygpath.exe" -u $gfile

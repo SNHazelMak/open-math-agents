@@ -1,0 +1,48 @@
+# mo-163306 evolve SPEC (AlphaEvolve/FunSearch-style search)
+
+## Problem
+Find a finite 2-group P with normal subgroups M, N such that M ≅ N, P/M ≅ C4, P/N ≅ C2×C2, and the three subgroups
+G1, G2, G3 strictly between N and P are pairwise isomorphic. (MathOverflow 163306, open since 2014.)
+
+## Candidate format
+A GAP file defining a zero-argument function `Candidate()` that returns P (pc group preferred; permutation and
+matrix groups are converted). Use only local variables or names that start with your candidate id; never redefine
+anything whose name starts with `Ev`. GAP 4.16.1 with the default packages (smallgrp, autpgrp, polycyclic and so on).
+`EpimorphismPGroup(fpgroup, 2, class)` is available (built-in p-quotient); ANUPQ is NOT.
+
+Evaluate: `pwsh -File <evolve>\evaluate.ps1 <cand.g>` prints one JSON line with score, summary and size.
+Hard limits: |P| ≤ 2^14, total evaluation < 300 s on a loaded machine (the evaluator inspects every N with
+P/N ≅ C2² and computes conjugacy classes of every subgroup involved, so keep d(P) ≤ 4 and |P| ≤ 2^13 for speed).
+
+## Score (max 100)
+- 10 if P is a nonabelian 2-group with d(P) ≥ 2 and a C4 quotient (abelian P is capped at 10: impossible by an
+  LR-coefficient argument).
+- Otherwise 10 + max over N of [45·match(M*, N) + 45·mean pairwise match(G1, G2, G3)]. Here `match` is the fraction
+  of 14 isomorphism invariants that agree (order, abelian invariants, centre, lower/upper central and derived
+  series sizes, exponent, rank, derived subgroup, Frattini, Omega/Agemo sizes, C(G'), class-size/element-order
+  statistics), and M* is the best C4-kernel.
+- A score of 99 means all invariants agree but exact isomorphism failed. 100 = exact isomorphism confirmed, a full
+  witness, so report it immediately.
+
+## Known facts (use them)
+1. **No witness of order ≤ 128** (verret's Magma, re-verified here). Orders 256 and 512 are being searched
+   exhaustively from the SmallGroups library, so **aim for |P| ≥ 1024**.
+2. **Symmetry trick (island A).** If d(P) = 2 and some automorphism of order 3 permutes the three maximal
+   subgroups, then N = Φ(P) and G1 ≅ G2 ≅ G3 hold automatically. Construction: F = <a,b>, σ: a↦b, b↦(ab)⁻¹ has order
+   3. For any σ-closed relator set R (R ∪ σR ∪ σ²R), every 2-quotient P = EpimorphismPGroup(F/R, 2, c) inherits σ.
+   Then only M ≅ Φ(P) is needed, for some M with P/M ≅ C4, which requires P^ab ≅ C_{2^a}×C_{2^a} with a ≥ 2. Seed
+   `seedA.g` scores ≈ 64.6. Random σ-closed relators found nothing so far. Think about which relators control the
+   invariants of M versus Φ(P) (abelianization, centre, exponent).
+3. Rickard: if the isomorphism M → N were induced by an automorphism of P, then P/M ≅ P/N. So the isomorphism must be
+   "exotic" (not induced by Aut(P)). M and N are not conjugate under Aut(P).
+4. When M ≅ N occurs in groups of order ≤ 128, exactly two of the three G's are isomorphic, never all three.
+5. Unverified claims by earlier agents: class(P) ≥ 3 for any witness; 64 divides [P : Z2(P)]; P/N acts
+   faithfully on N/N²; d(N/N²) ≥ 3. A witness that violates these would refute them (still welcome!).
+6. Direct products P = X × C_{2^k} reduce to X (Krull–Schmidt), so avoid gratuitous cyclic factors.
+
+## Construction ideas (island B, d ≥ 2 general)
+Semidirect products A ⋊ C_{2^k} with A abelian or class 2, central products, wreath-like products, Sylow 2-subgroups
+of GL_n(Z/4), GL_n(Z/8), UT_n(Z/2^k) and their quotients, groups given by power-commutator presentations
+(`PcGroupFpGroup`, or a collector via `SingleCollector`), and quotients of large groups by normal subgroups chosen to
+equalise invariants. Combine the "two G's already isomorphic + M ≅ N" behaviour seen at order ≤ 128 with an extra
+symmetry that makes the third G isomorphic as well.

@@ -1,0 +1,18 @@
+TRIPLE 9 71061 [ 128, 2 ] [ 256, 551 ] false
+TRIPLE 9 71072 [ 128, 3 ] [ 256, 552 ] false
+TRIPLE 9 71087 [ 128, 4 ] [ 256, 551 ] false
+TRIPLE 9 71333 [ 128, 2 ] [ 256, 553 ] false
+TRIPLE 9 71335 [ 128, 2 ] [ 256, 553 ] false
+TRIPLE 9 71348 [ 128, 3 ] [ 256, 554 ] false
+TRIPLE 9 71363 [ 128, 4 ] [ 256, 554 ] false
+TRIPLE 9 71365 [ 128, 4 ] [ 256, 554 ] false
+TRIPLE 9 71378 [ 128, 3 ] [ 256, 553 ] false
+TRIPLE 9 71535 [ 128, 2 ] [ 256, 555 ] false
+TRIPLE 9 71549 [ 128, 3 ] [ 256, 556 ] false
+TRIPLE 9 71561 [ 128, 4 ] [ 256, 555 ] false
+TRIPLE 9 72090 [ 128, 2 ] [ 256, 557 ] false
+TRIPLE 9 72105 [ 128, 3 ] [ 256, 558 ] false
+TRIPLE 9 72116 [ 128, 4 ] [ 256, 559 ] false
+DONE 9 70001 80000 15
+DONE 9 160001 170000 0
+DONE 9 250001 260000 0

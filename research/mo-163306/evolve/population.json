@@ -1,0 +1,24 @@
+[
+  {
+    "cid": "seedA",
+    "island": "A",
+    "gen": 0,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\seedA.g",
+    "ok": true,
+    "score": 64.64,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=512 d=2 MNmatch=0.214 Gmatch=1 (sigma-symmetric)"
+  },
+  {
+    "cid": "seedB",
+    "island": "B",
+    "gen": 0,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\seedB.g",
+    "ok": true,
+    "score": 78.57,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=128 d=2 MNmatch=1 Gmatch=0.524 (SmallGroup(128,48))"
+  }
+]
