@@ -913,3 +913,5 @@ zero-fill extension to the full section fails PSD. A different signed completion
 as quadratic constraints, plus the sector Gram blocks, in a level-two relaxation. Spend about 33,916 of 41,000, plus in-flight ≤ 3,500.
 
 **2026-12-21 ~11:10 Pacific, upstream check:** upstream/main 1b7c7e3 (2026-12-21 18:48 UTC) has only these ame_8_4 files: proofs R1.H2 and R2.H2; reductions R1, R1.H1.R1 and R2. There is no proof of ame_8_4_open, R1.H1 or R2.H1. A shallow fetch (--depth=1 --filter=blob:none) takes about 6 minutes; a full fetch hangs.
+
+**2026-12-21 11:05 Pacific, scheduled review.** Step 0: board unchanged (solution null; R1.H1 and R2.H1 open; 0 live agents); the open AME(8,4) PRs are the known ones (#315516, #328230, #328235, #329107); upstream main was checked at 11:00 (no new files). Literature was checked today. No hits. Proof `9d65f5cb` is drafting (Astra, about 20 minutes). Spend about 33,916 plus in-flight ≤3,500.
