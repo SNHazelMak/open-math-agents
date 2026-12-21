@@ -386,3 +386,4 @@
 - **Saddle/path landscape mapping from psi*** (acdc02d6, round 1): no index-1 exit saddle found; all descents and string-interior descents return to psi*; barriers ≥ ~0.50 toward Möbius–Kantor images.
 - **Sector Terwilliger/physical-Gram SDP for C3** (a777450f): excludes only the archived nonnegative and zero-fill points; signed completions remain possible. It needs quadratic (5-party projector) constraints.
 - **5/6/7-site projector rows against fixed completions** (9d65f5cb): kill the archived completions only. Next cycles must solve the full relaxation with free moments rather than re-testing fixed points.
+- **Full joint sector SDP for C3** (7faffc0a): after exact reductions there are still ~7.34M top directions, so it can't be solved on one machine. A softened version (24 variance zeros released) is exactly feasible. Don't retry without a new structural reduction.

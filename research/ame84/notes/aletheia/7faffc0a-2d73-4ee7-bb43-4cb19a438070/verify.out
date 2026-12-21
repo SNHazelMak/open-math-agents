@@ -1,0 +1,33 @@
+hard18
+objective 1 positive atoms 1
+float min eig M/joint/K-G/Omega: 0.0 -7.992379853817464e-16 -2.111016718042128e-15 -5.5398923374639453e-17
+float swap max residual 0.0
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 3 18 nonzero physical exceptions 18
+A4, H low mass, cycle mean squared defect 18 18 3
+nonzero C1 representative variances, max 5 1 ; nonflat balanced cuts/35, worst mean squared defect 3 3
+nonzero nonanchor logical means / nonanchor offdiag M 1 3
+hard24-H
+objective 1 positive atoms 1
+float min eig M/joint/K-G/Omega: 0.0 -4.904711206929503e-16 -2.700144443001012e-15 -3.469446951953614e-18
+float swap max residual 6.938893903907228e-18
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 5 24 nonzero physical exceptions 24
+A4, H low mass, cycle mean squared defect 24 0 0
+nonzero C1 representative variances, max 3 1 ; nonflat balanced cuts/35, worst mean squared defect 4 3
+nonzero nonanchor logical means / nonanchor offdiag M 1 3
+balanced48-H
+objective 1/2 positive atoms 2
+float min eig M/joint/K-G/Omega: -1.3866695599588104e-32 -4.817360550796477e-16 -2.561967608761103e-15 -4.2598358158113414e-17
+float swap max residual 1.3877787807814457e-17
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 10 48 nonzero physical exceptions 48
+A4, H low mass, cycle mean squared defect 24 0 0
+nonzero C1 representative variances, max 6 1/2 ; nonflat balanced cuts/35, worst mean squared defect 8 3/2
+nonzero nonanchor logical means / nonanchor offdiag M 2 6
+uniform-H
+objective 1/7 positive atoms 20
+float min eig M/joint/K-G/Omega: -9.534654444279152e-17 -7.055575892535922e-16 -8.942365163674824e-16 -1.8421936533960204e-17
+float swap max residual 6.938893903907228e-18
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 37 284 nonzero physical exceptions 284
+A4, H low mass, cycle mean squared defect 228/7 0 0
+nonzero C1 representative variances, max 43 1/7 ; nonflat balanced cuts/35, worst mean squared defect 32 11/14
+nonzero nonanchor logical means / nonanchor offdiag M 9 53
+All four exact primal / chart-dual checks pass.

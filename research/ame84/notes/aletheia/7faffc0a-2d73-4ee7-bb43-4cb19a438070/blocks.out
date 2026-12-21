@@ -1,0 +1,10 @@
+H, all physically indexed rows prior to zero-diagonal deletion
+signed X nonempty complex irrep blocks 409 max 52 sum squares 93696 sum dimensions 65536
+unsigned Y nonempty complex irrep blocks 369 max 172 sum squares 292348 sum dimensions 65536
+X+Y nonempty complex irrep blocks 505 max 208 sum squares 573436 sum dimensions 131072
+dimension of signed-to-unsigned intertwiners 93696
+Global even quotient, trivial repeated-Pauli signed top / all unsigned bottom
+signed X nonempty complex irrep blocks 790 max 7800 sum squares 2392692864 sum dimensions 16777216
+unsigned Y nonempty complex irrep blocks 790 max 371808 sum squares 8265806778076 sum dimensions 1073741824
+X+Y nonempty complex irrep blocks 790 max 379608 sum squares 8541298654812 sum dimensions 1090519040
+dimension of signed-to-unsigned intertwiners 136549591936

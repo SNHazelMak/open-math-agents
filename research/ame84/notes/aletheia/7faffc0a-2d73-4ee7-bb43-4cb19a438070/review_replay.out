@@ -1,0 +1,91 @@
+individual ordinary MacWilliams and ququart bilinear shadow: PASS
+Gamma orbit histograms 1287 PSDs 95 order/rank/multiplicity [(1, 0, 13), (1, 1, 12), (2, 0, 2), (2, 1, 18), (3, 0, 2), (3, 1, 8), (3, 2, 6), (4, 0, 2), (4, 1, 4), (4, 2, 6), (5, 0, 3), (5, 1, 3), (5, 2, 3), (6, 0, 2), (6, 1, 4), (7, 0, 2), (7, 1, 2), (8, 0, 2), (9, 1, 1)]
+difference companion orbit histograms 1287 PSDs 95 order/rank/multiplicity [(1, 0, 1), (1, 1, 24), (2, 1, 2), (2, 2, 18), (3, 1, 1), (3, 2, 3), (3, 3, 12), (4, 2, 2), (4, 3, 4), (4, 4, 6), (5, 2, 1), (5, 3, 3), (5, 4, 5), (6, 3, 2), (6, 4, 4), (7, 3, 1), (7, 4, 3), (8, 4, 2), (9, 4, 1)]
+exact point coordinates ['701/1000000000000', '267/200000000000', '919/500000000000'] weight enumerator [1, 0, 0, 0, 0, 840, 4620, 21000, 39075]
+all full row sums, exact affine chart and rational PSD: PASS
+Unrestricted common extension: diagonal M, B only nonzero at w=0; all raw and translated projector rows pass. h: [1, 0, 0, 0, 0, 15, 165, 2625, 39075]
+AME(7,2) five-site sum Gamma[wt5,wt5]: 4 versus 12
+AME(8,3) unnormalized all-antisymmetric shadow: -32/81
+V repeated-Pauli character dimensions [(0, 64), (128, 64)]
+Herm(V) real scalar M cone dimensions [(0, 64), (1048576, 64)]
+symmetric two-copy complex Omega cone dimensions [(0, 64), (524288, 63), (528384, 1)]
+40 nonzero direct Pauli/turn traces and 90 Hermitian projector-entry tests pass
+group normal-form count 147456 (a kernel on a representation is harmless)
+global unsigned label and ordered-pair orbits 25430 8265806778076
+section unsigned label and ordered-pair orbits 124 292348
+H identity quotient rows 65536
+full identity quotient rows 1073741824
+H, all physically indexed rows prior to zero-diagonal deletion
+signed X nonempty complex irrep blocks 409 max 52 sum squares 93696 sum dimensions 65536
+unsigned Y nonempty complex irrep blocks 369 max 172 sum squares 292348 sum dimensions 65536
+X+Y nonempty complex irrep blocks 505 max 208 sum squares 573436 sum dimensions 131072
+dimension of signed-to-unsigned intertwiners 93696
+Global even quotient, trivial repeated-Pauli signed top / all unsigned bottom
+signed X nonempty complex irrep blocks 790 max 7800 sum squares 2392692864 sum dimensions 16777216
+unsigned Y nonempty complex irrep blocks 790 max 371808 sum squares 8265806778076 sum dimensions 1073741824
+X+Y nonempty complex irrep blocks 790 max 379608 sum squares 8541298654812 sum dimensions 1090519040
+dimension of signed-to-unsigned intertwiners 136549591936
+universally active Gamma row dimension 31945 nonempty blocks 338 largest 81 sum squares 73192
+crossed X+active row dimension 97481 nonempty blocks 474 largest 133 sum squares 269352
+companion uses all 65536 signed-quotient label representatives, largest unsigned block 172
+hard18
+objective 1 positive atoms 1
+float min eig M/joint/K-G/Omega: 0.0 -7.992379853817464e-16 -2.111016718042128e-15 -5.5398923374639453e-17
+float swap max residual 0.0
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 3 18 nonzero physical exceptions 18
+A4, H low mass, cycle mean squared defect 18 18 3
+nonzero C1 representative variances, max 5 1 ; nonflat balanced cuts/35, worst mean squared defect 3 3
+nonzero nonanchor logical means / nonanchor offdiag M 1 3
+hard24-H
+objective 1 positive atoms 1
+float min eig M/joint/K-G/Omega: 0.0 -4.904711206929503e-16 -2.700144443001012e-15 -3.469446951953614e-18
+float swap max residual 6.938893903907228e-18
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 5 24 nonzero physical exceptions 24
+A4, H low mass, cycle mean squared defect 24 0 0
+nonzero C1 representative variances, max 3 1 ; nonflat balanced cuts/35, worst mean squared defect 4 3
+nonzero nonanchor logical means / nonanchor offdiag M 1 3
+balanced48-H
+objective 1/2 positive atoms 2
+float min eig M/joint/K-G/Omega: -1.3866695599588104e-32 -4.817360550796477e-16 -2.561967608761103e-15 -4.2598358158113414e-17
+float swap max residual 1.3877787807814457e-17
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 10 48 nonzero physical exceptions 48
+A4, H low mass, cycle mean squared defect 24 0 0
+nonzero C1 representative variances, max 6 1/2 ; nonflat balanced cuts/35, worst mean squared defect 8 3/2
+nonzero nonanchor logical means / nonanchor offdiag M 2 6
+uniform-H
+objective 1/7 positive atoms 20
+float min eig M/joint/K-G/Omega: -9.534654444279152e-17 -7.055575892535922e-16 -8.942365163674824e-16 -1.8421936533960204e-17
+float swap max residual 6.938893903907228e-18
+exact: normalizer cut equations 5312 max residual 0; classes/physical exceptions 37 284 nonzero physical exceptions 284
+A4, H low mass, cycle mean squared defect 228/7 0 0
+nonzero C1 representative variances, max 43 1/7 ; nonflat balanced cuts/35, worst mean squared defect 32 11/14
+nonzero nonanchor logical means / nonanchor offdiag M 9 53
+All four exact primal / chart-dual checks pass.
+distinct orbit columns/union of low-label orbits 69 40
+positive columns / physically occupied four-label orbits / labels 18 38 506112
+exact maximum per-physical-label variance 121/1653760 A4 150047/4845
+full LP dual only for the chosen positive-column hull; exact factor ensemble gives global upper bound.
+full 65536 x 8 isometry; twist and orthonormality max residuals 1.4090945153550204e-18 1.1102230246251565e-16
+large-cut unscaled projector Frobenius residual max via direct Schmidt spectra 6.869154506741511e-17
+35 balanced direct squared defects (rounded) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3]
+('0123',) MW least A4 22.0 best stabilizer atom (22, [0, 1, 18, 19, 32, 33, 50, 51])
+('0124',) MW least A4 18.0 best stabilizer atom (18, [0, 2, 4, 6, 9, 11, 13, 15])
+('0126',) bad scalar 4
+('0127',) bad scalar 30
+('0135',) MW least A4 17.99999999999999 best stabilizer atom (18, [0, 1, 4, 5, 16, 17, 20, 21])
+('0147',) MW least A4 22.000000000000004 best stabilizer atom (22, [0, 1, 20, 21, 38, 39, 50, 51])
+('0235',) bad scalar 30
+('0236',) bad scalar 4
+('0134', '0145') MW least A4 17.999999999999975 best stabilizer atom (18, [0, 1, 4, 5, 16, 17, 20, 21])
+('0145', '0367') MW least A4 17.999999999999975 best stabilizer atom (18, [0, 1, 4, 5, 16, 17, 20, 21])
+('0134', '0136') MW least A4 17.999999999999975 best stabilizer atom (18, [0, 1, 4, 5, 16, 17, 20, 21])
+('0136', '0367') MW least A4 17.999999999999975 best stabilizer atom (18, [0, 1, 4, 5, 16, 17, 20, 21])
+LP outer, inner, gap 1.0 1.0 0.0 outer max affine residual 5.329070518200751e-15 inner max affine residual 0.0
+LP outer, inner, gap 1.0 1.0 0.0 outer max affine residual 0.0 inner max affine residual 0.0
+LP outer, inner, gap 0.49999999999999994 0.5 5.551115123125783e-17 outer max affine residual 9.094947017729282e-13 inner max affine residual 0.0
+LP outer, inner, gap 0.14285714285714302 0.14285714285714263 -3.885780586188048e-16 outer max affine residual 3.637978807091713e-12 inner max affine residual 0.0
+numerical LP 7.316660216718266e-05 max primal violation 0
+distinct orbit columns/union of low-label orbits 69 40
+positive columns / physically occupied four-label orbits / labels 18 38 506112
+exact maximum per-physical-label variance 121/1653760 A4 150047/4845
+full LP dual only for the chosen positive-column hull; exact factor ensemble gives global upper bound.

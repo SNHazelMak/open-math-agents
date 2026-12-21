@@ -1,0 +1,8 @@
+Nine full-Hilbert-space coefficient projector probes, including nonzero offdiagonals: [524288, 524288, 0, 0, 0, 131072, 131072, 131072, 0]
+hard18 independent physical exception count 18 A4 18
+hard24-H failing physical 4|4 cuts (one side each, original numbering): ['0124', '0157', '0267', '0456']
+hard24-H size of true-group orbit closure 101376
+hard24-H independent physical exception count 24 A4 24
+balanced48-H independent physical exception count 48 A4 24
+uniform-H independent physical exception count 284 A4 228/7
+Independent transported moments: max 121/1653760 A4 150047/4845 occupied orbits 38 labels 506112

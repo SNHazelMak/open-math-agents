@@ -1,0 +1,4 @@
+V repeated-Pauli character dimensions [(0, 64), (128, 64)]
+Herm(V) real scalar M cone dimensions [(0, 64), (1048576, 64)]
+symmetric two-copy complex Omega cone dimensions [(0, 64), (524288, 63), (528384, 1)]
+40 nonzero direct Pauli/turn traces and 90 Hermitian projector-entry tests pass

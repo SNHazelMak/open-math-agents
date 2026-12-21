@@ -923,3 +923,10 @@ relaxation with free first and second moments, full sector support, crossed bloc
 **Lesson:** four proof cycles in a row excluded specific archived points rather than the relaxation. Next `7faffc0a` (Astra, limit 3,000) solves the
 full joint relaxation on the reduced blocks (≤11,360) with controls, extracting an exact certificate if it is infeasible.
 Spend about 34,573 of 41,000, plus ≤3,000 in flight.
+
+**2026-12-21 ~13:00 Pacific: proof `7faffc0a` complete (717 credits, Astra). Verdict: gap.** Controls and block counts are verified. One exact sector-supported primal is found
+*after releasing 24 weight-four variance zeros* (a softened relaxation). The chart-only duals do not extend to the full sector. The full zero-variance joint SDP was neither
+assembled nor solved: after a new exact top-kernel reduction, 7,340,032 top directions remain (the raw large-cut rows number 2.68e9). That is beyond this machine.
+**Assessment:** five consecutive C3 cycles (b6f17083, 882ce4b8, a777450f, 9d65f5cb, 7faffc0a) give gaps; each excludes specific points or charts, not
+the relaxation. The full moment relaxation at the needed level is computationally out of reach here, so C3 likely needs a structural (algebraic) idea rather than a bigger SDP.
+Spend about 35,290 of 41,000. Checkpointed and asked the user how to use the remaining ~5,700.

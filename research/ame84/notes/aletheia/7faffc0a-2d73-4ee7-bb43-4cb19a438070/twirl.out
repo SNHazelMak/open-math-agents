@@ -1,0 +1,5 @@
+numerical LP 7.316660216718266e-05 max primal violation 0
+distinct orbit columns/union of low-label orbits 69 40
+positive columns / physically occupied four-label orbits / labels 18 38 506112
+exact maximum per-physical-label variance 121/1653760 A4 150047/4845
+full LP dual only for the chosen positive-column hull; exact factor ensemble gives global upper bound.
