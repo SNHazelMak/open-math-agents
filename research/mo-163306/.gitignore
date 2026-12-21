@@ -1,0 +1,5 @@
+search/out/job_*
+search/out/log_*
+search/out/err_*
+search/out/time9.txt
+search/test_small.g

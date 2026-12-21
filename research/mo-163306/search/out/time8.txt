@@ -1,0 +1,11 @@
+TRIPLE 8 2 [ 64, 55 ] [ 128, 476 ] false
+TRIPLE 8 35 [ 64, 260 ] [ 128, 511 ] false
+TRIPLE 8 36 [ 64, 55 ] [ 128, 477 ] false
+TRIPLE 8 38 [ 64, 55 ] [ 128, 574 ] false
+TRIPLE 8 39 [ 64, 2 ] [ 128, 42 ] false
+TRIPLE 8 40 [ 64, 2 ] [ 128, 42 ] false
+TRIPLE 8 298 [ 64, 261 ] [ 128, 513 ] false
+TRIPLE 8 303 [ 64, 262 ] [ 128, 516 ] false
+TRIPLE 8 305 [ 64, 262 ] [ 128, 516 ] false
+TRIPLE 8 306 [ 64, 263 ] [ 128, 514 ] false
+DONE 8 1 500 10
