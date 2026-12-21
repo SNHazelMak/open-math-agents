@@ -153,5 +153,101 @@
     "summary": "|P|=128 d=2 MNmatch=1. Gmatch=0.52380952380952384",
     "size": 128,
     "rawScore": 78.57142857142857
+  },
+  {
+    "cid": "g2_B3",
+    "island": "B",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_B3.g",
+    "ok": true,
+    "score": 61.43,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=1024 d=2 MNmatch=0.143 Gmatch=1",
+    "size": 1024
+  },
+  {
+    "cid": "g2_A1",
+    "island": "A",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_A1.g",
+    "ok": true,
+    "score": 74.29,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=4096 d=2 MNmatch=0.429 Gmatch=1 (a^16,[a,b]^2,(a^4b^4)^2 class 4)",
+    "size": 4096
+  },
+  {
+    "cid": "g2_A2",
+    "island": "A",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_A2.g",
+    "ok": true,
+    "score": 74.29,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=8192 d=2 MNmatch=0.429 Gmatch=1",
+    "size": 8192
+  },
+  {
+    "cid": "g2_A0",
+    "island": "A",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_A0.g",
+    "ok": true,
+    "score": 71.07,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=262144 d=2 MNmatch=0.357 Gmatch=1",
+    "size": 262144
+  },
+  {
+    "cid": "g2_A3",
+    "island": "A",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_A3.g",
+    "ok": true,
+    "score": 74.29,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=4096 d=2 MNmatch=0.429 Gmatch=1",
+    "size": 4096
+  },
+  {
+    "cid": "g2_B1",
+    "island": "B",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_B1.g",
+    "ok": true,
+    "score": 74.29,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=1024 d=4 MNmatch=1 Gmatch=0.429",
+    "size": 1024
+  },
+  {
+    "cid": "g2_B2",
+    "island": "B",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_B2.g",
+    "ok": true,
+    "score": 80.71,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=2048 d=2 MNmatch=0.571 Gmatch=1 (UT_3(Z/16)/<I+8E13>)",
+    "size": 2048
+  },
+  {
+    "cid": "g2_B0",
+    "island": "B",
+    "gen": 2,
+    "path": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\evolve\\cands\\g2_B0.g",
+    "ok": true,
+    "score": 74.29,
+    "max": 100,
+    "valid": false,
+    "summary": "|P|=2048 d=5 MNmatch=1 Gmatch=0.429 (central ext of C2^8:C4 [4,2,2,1])",
+    "size": 2048
   }
 ]

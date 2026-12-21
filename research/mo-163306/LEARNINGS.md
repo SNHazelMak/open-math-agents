@@ -78,3 +78,24 @@ verified).
 
 Lesson: a graded invariant-match score rewards small groups where the invariants agree by coincidence. Once the
 exhaustive search has excluded a size range, cap that range in the evaluator.
+| 2 | eef80c89 | 24.6 (errored: one mutator hit the 2,400 s agent deadline, which killed the run before saving; candidates scored manually, at no cost) | 74.29 | **80.71** (UT₃(ℤ/16)/⟨I+8E₁₃⟩, \|P\| = 2048, d = 2, MN = 0.57, G = 1) | Improvement. Workflow hardened: try/catch around each agent, 1,800 s timeout, 20-minute instruction, \|P\| ≥ 512 in the prompt, no-kill rule. |
+
+## 2026-12-21 Structure of M ≅ N cases at order ≤ 128 (`search/analyze.g`, free compute)
+
+Over 17,787 (P, N, M) cases with M ≅ N at orders 8–128:
+- 0 hits. In 655 cases all three overgroups are pairwise non-isomorphic; otherwise exactly one is the odd one out.
+- Let K_M = MΦ(P), the unique maximal subgroup containing M. If N ⊆ K_M (11,136 cases), the odd overgroup is
+  **always K_M**. Otherwise (5,996 cases) K_M is not an overgroup of N.
+- The abelianization separates the odd overgroup in 16,946 of 17,132 cases. Otherwise the separator is the
+  involution count (176), exponent and centre-abelianization (6), or centre, involutions and class (4).
+- The odd overgroup contains **every** involution of P in 17,124 of 17,132 cases. The only exceptions are
+  SmallGroup(128,696), with involution counts 16 (odd), 24 and 24 (pair), 32 (P) and 16 (N).
+- **Lemma A (proved, elementary).** Every involution of P lies in K_M: if x ∉ K_M, then xM generates P/M ≅ C4,
+  so x² ∉ M and x ≠ 1. Since P = G₁ ∪ G₂ ∪ G₃ with pairwise intersections N, every class function counting
+  solutions satisfies Σ c(G_j) = c(P) + 2c(N). **Consequence:** if N ⊆ K_M, then K_M = G_j for some j, and the
+  other two overgroups meet K_M exactly in N. So all three overgroups isomorphic ⇒ i(P) = i(N) (every involution of
+  P lies in N), and then also in M because i(M) = i(N). Witnesses with N ⊆ MΦ(P) must have Ω₁-elements inside
+  M ∩ N. In the other case (N ⊄ K_M), all involutions lie in K_M, which cuts each G_j in a distinct index-2 subgroup
+  over K_M ∩ N.
+- Implication for search: a witness needs involutions spread so that no overgroup holds all of them (or all of
+  them lie in M ∩ N). Groups of order ≤ 128 almost never achieve this together with M ≅ N.

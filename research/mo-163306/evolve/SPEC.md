@@ -50,3 +50,8 @@ of GL_n(Z/4), GL_n(Z/8), UT_n(Z/2^k) and their quotients, groups given by power-
 (`PcGroupFpGroup`, or a collector via `SingleCollector`), and quotients of large groups by normal subgroups chosen to
 equalise invariants. Combine the "two G's already isomorphic + M ≅ N" behaviour seen at order ≤ 128 with an extra
 symmetry that makes the third G isomorphic as well.
+
+7. **Lemma A (proved).** All involutions of P lie in K_M = MΦ(P). If N ⊆ K_M, then K_M is one of the three overgroups
+   and a witness needs every involution of P inside M ∩ N. At order ≤ 128, whenever M ≅ N the odd overgroup almost
+   always contains all involutions of P (17,124 of 17,132 cases) and the abelianization separates it (16,946 of
+   17,132). Design P so that involutions are scarce (ideally Ω₁(P) ⊆ M ∩ N) and the G's have equal abelianizations.
