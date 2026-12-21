@@ -1,0 +1,2 @@
+C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\d864d0e9-fa93-4f0b-9511-88587025e4b4\c3-sdp-certificate\fourier.py:340: OptimizeWarning: Unrecognized options detected: {'threads': 3}. These will be passed to HiGHS verbatim.
+  lp = linprog(np.r_[np.zeros(m),-1.], A_ub=csr_matrix((np.concatenate(dat),ind,ptr),shape=(len(rhs),m+1)),

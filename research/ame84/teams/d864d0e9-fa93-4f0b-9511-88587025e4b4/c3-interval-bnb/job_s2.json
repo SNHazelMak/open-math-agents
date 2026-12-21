@@ -1,0 +1,1 @@
+{"script": "bnb7_job.py", "args": ["--budget", "5150", "--s1check", "660", "--checktime", "30", "--nsample", "400", "--cuts", "all"]}

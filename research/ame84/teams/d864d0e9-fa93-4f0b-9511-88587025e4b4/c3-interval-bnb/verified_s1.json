@@ -1,0 +1,11 @@
+{
+  "team": "c3-interval-bnb",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.8166513220846526,
+  "mean_err": 0.5639265315157361,
+  "sha256": "84432c5ff7f866b7891ed14c793c5883af8319cc9d94dbf0efce12569d0b5166",
+  "beats_incumbent": false,
+  "hit": false
+}

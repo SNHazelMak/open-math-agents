@@ -1,0 +1,1 @@
+{"script": "bnb_job.py", "args": ["--budget", "5100", "--maxlevel", "14", "--maxd", "3"]}

@@ -1,0 +1,19 @@
+C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\site-packages\cvxpy\problems\problem.py:1504: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+Failure:error in project_cones
+Traceback (most recent call last):
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\d864d0e9-fa93-4f0b-9511-88587025e4b4\c3-sdp-certificate\moments.py", line 501, in <module>
+    main()
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\d864d0e9-fa93-4f0b-9511-88587025e4b4\c3-sdp-certificate\moments.py", line 487, in main
+    if joint_trial(model,windows,seed):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\teams\d864d0e9-fa93-4f0b-9511-88587025e4b4\c3-sdp-certificate\moments.py", line 411, in joint_trial
+    problem.solve(solver="SCS",eps=3e-6,max_iters=6000,verbose=False)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\site-packages\cvxpy\problems\problem.py", line 600, in solve
+    return solve_func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\site-packages\cvxpy\problems\problem.py", line 1187, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\site-packages\cvxpy\problems\problem.py", line 1512, in unpack_results
+    raise error.SolverError(
+cvxpy.error.SolverError: Solver 'SCS' failed. Try another solver, or solve with verbose=True for more information.
