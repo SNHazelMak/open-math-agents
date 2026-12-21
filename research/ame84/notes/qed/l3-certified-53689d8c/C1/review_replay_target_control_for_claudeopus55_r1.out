@@ -1,0 +1,31 @@
+0123 oriented/complement rows 32513 32513
+0124 oriented/complement rows 30713 30713
+0126 oriented/complement rows 30713 30713
+0127 oriented/complement rows 16257 16257
+0134 oriented/complement rows 32400 32400
+0135 oriented/complement rows 30713 30713
+0136 oriented/complement rows 32400 32400
+0145 oriented/complement rows 32400 32400
+0147 oriented/complement rows 32513 32513
+0235 oriented/complement rows 16257 16257
+0236 oriented/complement rows 30713 30713
+0367 oriented/complement rows 32400 32400
+summed original occurrences: raw, commuting, also not one-sided after G, signed survivors 765900 382956 382956 382732
+union of all orientations: 451012 ; membership patterns: 40
+original reps: 299140 ; 4096-orientation min, max: 299140 299140
+lexicographically first by mask integer: 0 ; complement []
+all equally minimizing masks: 4096
+nonzero reduced rows for the 34/35 target witness: 15
+control 0123 nonzero representative forms: 0
+control 0124 nonzero representative forms: 0
+control 0126 nonzero representative forms: 0
+control 0127 nonzero representative forms: 15
+control 0134 nonzero representative forms: 0
+control 0135 nonzero representative forms: 0
+control 0136 nonzero representative forms: 0
+control 0145 nonzero representative forms: 0
+control 0147 nonzero representative forms: 0
+control 0235 nonzero representative forms: 0
+control 0236 nonzero representative forms: 0
+control 0367 nonzero representative forms: 0
+direct cross ranks: 34 rank 8, 0127 rank 4; squared defects 0 and 15

@@ -1,0 +1,15 @@
+0123: 32513 retained rows
+0124: 30713 retained rows
+0126: 30713 retained rows
+0127: 16257 retained rows
+0134: 32400 retained rows
+0135: 30713 retained rows
+0136: 32400 retained rows
+0145: 32400 retained rows
+0147: 32513 retained rows
+0235: 16257 retained rows
+0236: 30713 retained rows
+0367: 32400 retained rows
+Counts [765900, 382956, 382732]; all 299140 labels match the archive exactly.
+Exact gauged E1 point H=16 R_H^4: tr(H^2)=65536, above upper shell.
+Complexified gauged E1 point H=2i R_H^4: V is not unitary.

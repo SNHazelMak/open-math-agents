@@ -1,0 +1,27 @@
+[1] physical R, Hadamard frame, reference U0 (exact)
+    R^4 = D^{x4}; W R W/16 is the draft permutation with 32 orbits of length 8;
+    U0 is a Gaussian monomial unitary with R U0 R^-1 = -i U0: pass
+[2] complex centralizer of R in orbit coordinates (exact)
+    8192 shift orbits of index pairs -> 8192 complex = 16384 real coordinates v_abd;
+    V_{(a,t),(b,t+d)} = v_abd commutes with R: pass
+[3] the fifteen gauge functionals tr(H G), built independently (exact)
+sites per half, bits per site: 4 2 ; orbit grid: 32 x 8
+Hermitian coordinates, gauge rank, remaining: 8192 15 8177
+pivot columns: [0, 1, 8, 9, 22, 23, 24, 38, 39, 42, 43, 130, 504, 512, 992] ; determinant: 65536 ; nonzero gauge entries: 840
+    our 15 x 8192 matrix of tr(H_l G) equals 8 x cayley.gauge exactly;
+    pivot minor determinant (cayley.out) 65536 -> 8192 - 15 = 8177 free coordinates: pass
+[4] lower/upper shell constants (exact Fractions)
+    (1-r)/(1+r)=1/16 at r=15/17; 256 r = 3840/17; n^2 - n = 65280: pass
+[5] reference product across cut 0127 = A positions {0,2} + B positions {0,2} (exact)
+    support 16 x 16 full rectangle and all phase minors factor: Schmidt rank one: pass
+[6] signed-orbit reduction of all L2 tests, independent site-matrix phases (exact)
+    per-cut retained sets equal pauli_rows.cut_rows for each of the 12 cuts; sizes: [32513, 30713, 30713, 16257, 32400, 30713, 32400, 32400, 32513, 16257, 30713, 32400]
+    raw mixed, commuting with Z^g, signed survivors: 765900 382956 382732
+    distinct retained representatives: 299140 ; equal to pauli_rows set: True
+[7] NUMERICAL sanity replay at random real chart points (not a proof step)
+    trial 0: tr H^2 = 12939.22; cayley 4.0e-14; unitary 7.1e-15; commute 6.3e-15; gauge 2.2e-14; twist_phys 5.5e-15; q_vs_phys 3.8e-15; q_imag 1.6e-15; q_max 3.4e+01
+    trial 1: tr H^2 = 136744.15; cayley 2.2e-13; unitary 1.0e-14; commute 1.1e-14; gauge 7.5e-14; twist_phys 9.2e-15; q_vs_phys 1.3e-14; q_imag 4.4e-15; q_max 5.8e+01
+    trial 2: tr H^2 = 1330803.19; cayley 1.1e-12; unitary 2.4e-14; commute 2.2e-14; gauge 1.8e-13; twist_phys 1.7e-14; q_vs_phys 1.5e-14; q_imag 1.8e-15; q_max 6.2e+01
+[8] trigonometric identity for the phase circle, symbolic in small size (exact)
+    p'(0) = -tr H/2 and p''(0) = -(n + tr H^2)/4 + (tr H)^2/4 (n = 6 symbolic): pass
+ALL CHECKS PASSED

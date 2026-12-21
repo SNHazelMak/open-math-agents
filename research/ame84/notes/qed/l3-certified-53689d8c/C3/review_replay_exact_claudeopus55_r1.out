@@ -1,0 +1,177 @@
+Python 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]; NumPy 2.5.5; one BLAS thread
+=== survey_checks.py 
+0123 orbit size 4
+0124 orbit size 4
+0126 orbit size 4
+0127 orbit size 1
+0134 orbit size 2
+0135 orbit size 4
+0136 orbit size 2
+0145 orbit size 2
+0147 orbit size 4
+0235 orbit size 1
+0236 orbit size 4
+0246 orbit size 1
+0367 orbit size 2
+Trace zero for all 266 distinct nonidentity weight<=4 commuting Pauli labels.
+Other such labels anticommute with a generator.
+Verified: normalized rank-four projector in T=-i has flat four-site marginals.
+=== transport_verify_r1.py 
+bad orbits 0123 bad cut:binary-rank {'0123': 6, '0125': 6, '0237': 6, '0257': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 2, 1, 0, 5656, 2) (1, 1, 2, 2, 11268, 0)
+bad orbits 0124 bad cut:binary-rank {'0124': 6, '0157': 6, '0267': 6, '0456': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 1, 1, 0, 3095, 0) (1, 3, 3, 2, 5655, 2)
+bad orbits 0126 bad cut:binary-rank {'0126': 6, '0137': 6, '0247': 6, '0346': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 1, 2, 1, 1792, 0) (1, 2, 3, 3, 10550, 0)
+bad orbits 0127 bad cut:binary-rank {'0127': 4} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 1, 0, 3, 13076, 0) (1, 3, 3, 1, 14637, 2)
+bad orbits 0135 bad cut:binary-rank {'0135': 6, '0146': 6, '0234': 6, '0256': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 1, 0, 3, 8729, 2) (1, 2, 1, 2, 16157, 2)
+bad orbits 0147 bad cut:binary-rank {'0147': 6, '0167': 6, '0345': 6, '0356': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 1, 2, 1, 1802, 0) (2, 1, 3, 3, 13591, 2)
+bad orbits 0235 bad cut:binary-rank {'0235': 4} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 1, 3, 2, 1567, 0) (1, 2, 1, 3, 16137, 2)
+bad orbits 0236 bad cut:binary-rank {'0236': 6, '0245': 6, '0357': 6, '0467': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 2, 1, 0, 3644, 2) (1, 1, 3, 1, 9023, 2)
+bad orbits 0134,0145 bad cut:binary-rank {'0134': 6, '0145': 6, '0156': 6, '0567': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 2, 1, 1, 16142, 2) (1, 1, 0, 0, 14854, 0)
+bad orbits 0145,0367 bad cut:binary-rank {'0145': 6, '0367': 6, '0457': 6, '0567': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 2, 1, 1, 10521, 0) (1, 1, 0, 0, 11320, 0)
+bad orbits 0134,0136 bad cut:binary-rank {'0134': 6, '0136': 6, '0156': 6, '0347': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 2, 1, 1, 794, 2) (1, 1, 0, 0, 1594, 0)
+bad orbits 0136,0367 bad cut:binary-rank {'0136': 6, '0347': 6, '0367': 6, '0457': 6} i^3 and i^0 twists (gA,gB,hA,hB,v,sign exponent) (1, 2, 1, 1, 15665, 0) (1, 1, 0, 0, 14380, 0)
+Inclusion-minimal hitting sets of displayed failures:
+10 0123,0124,0126,0127,0134,0135,0147,0235,0236,0367
+10 0123,0124,0126,0127,0135,0136,0145,0147,0235,0236
+PASS: normalized graph tensors have a full twist witness for both characters.
+=== model.py 
+Both integer basis vectors satisfy T=-i.
+norm 8*u**2 + 8*u + 8
+19 64*u**2*(u + 1)**2 / norm^2
+16 48 / norm^2
+Exact cut equality verified for the radical parameter.
+nonzero triples {(0, 1, 6): (48, 0, 0, 0, 0), (0, 3, 4): (48, 0, 0, 0, 0), (0, 5, 7): (0, 0, 64, 128, 64), (1, 2, 3): (0, 0, 64, 128, 64), (1, 4, 5): (0, 0, 64, 128, 64), (2, 4, 7): (48, 0, 0, 0, 0), (2, 5, 6): (48, 0, 0, 0, 0), (3, 6, 7): (0, 0, 64, 128, 64)}
+proper one/two polynomial all zero True
+example cut (0, 1, 2, 3) 64*u**2*(u + 1)**2
+example cut (0, 1, 2, 6) 48
+=== chart_witnesses_claudeopus55_r1.py 
+exact: imported sym() equals independently built T = D_0 D_1 P_pi on a random Gaussian-integer vector
+distinct flat-sets among chart points flat on 0246: 3; maximal: 2
+  y=(1, 1, 1, (-0-1j)): flat cuts 19/35; non-flat reps ['0123', '0124', '0145', '0236', '0367']; T psi = -i psi exact
+    physical Gram check: 19 of 35 cuts exactly flat; ||psi||^2 = 16384
+  y=(1, 1, 1j, 1): flat cuts 19/35; non-flat reps ['0126', '0134', '0135', '0136', '0147']; T psi = -i psi exact
+    physical Gram check: 19 of 35 cuts exactly flat; ||psi||^2 = 16384
+Each witness above lies in the flat slice of V_{-i} and satisfies the L2 equations for all its flat reps;
+so any L3 certificate must use at least one non-flat rep of EACH witness (hitting-set condition).
+=== cutsubset_opt_claudeopus55_r1.py 
+Referenced legacy cut-convention code also matches direct cut-error evaluation.
+=== c3_common_claudeopus55_r1.py 
+=== validate_claudeopus55_r1.py 
+check: T psi corresponds to R U R^T in the A|B flattening (random vector)
+check: random blocks give unitary U and T psi = -i psi
+check: chart witness y=(1, 1, 1, (-0-1j)): literal -i eigenvector, flat on 0246, blocks unitary; nonflat reps ['0123', '0124', '0145', '0236', '0367']; squared errors there [np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75)]
+check: chart witness y=(1, 1, 1j, 1): literal -i eigenvector, flat on 0246, blocks unitary; nonflat reps ['0126', '0134', '0135', '0136', '0147']; squared errors there [np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75)]
+fd check h=0.0001: directional 1.3584334364 vs analytic 1.3584378250
+fd check h=1e-05: directional 1.3584377810 vs analytic 1.3584378250
+fd check h=1e-06: directional 1.3584378236 vs analytic 1.3584378250
+check: objective equals direct cut-error evaluation
+random Haar point: sum over I0 of e_C^2 = 9.7894 ; all 35 cuts: 33.1044
+=== witnesses_claudeopus55_r1.py 
+witness failing 0123: 2 twist Pauli pairs (first (1, 1, 3, -1)); |T psi + i psi| = 1.7e-16; e_0246^2 = 9.1e-32; block unitarity err 8.0e-15; reconstruction 2.7e-14; nonflat reps ['0123'] with e^2 [np.float64(3.0)]
+witness failing 0124: 1 twist Pauli pairs (first (1, 1, 0, 1)); |T psi + i psi| = 1.7e-16; e_0246^2 = 9.3e-32; block unitarity err 8.0e-15; reconstruction 2.7e-14; nonflat reps ['0124'] with e^2 [np.float64(3.0)]
+witness failing 0126: 1 twist Pauli pairs (first (12, 1, 1, 1)); |T psi + i psi| = 6.4e-17; e_0246^2 = 5.7e-32; block unitarity err 7.1e-15; reconstruction 2.7e-14; nonflat reps ['0126'] with e^2 [np.float64(3.0)]
+witness failing 0127: 1 twist Pauli pairs (first (0, 1, 13, 1)); |T psi + i psi| = 6.9e-17; e_0246^2 = 5.7e-32; block unitarity err 7.0e-15; reconstruction 2.7e-14; nonflat reps ['0127'] with e^2 [np.float64(15.0)]
+witness failing 0135: 2 twist Pauli pairs (first (0, 1, 13, -1)); |T psi + i psi| = 8.1e-17; e_0246^2 = 2.1e-31; block unitarity err 7.2e-15; reconstruction 2.7e-14; nonflat reps ['0135'] with e^2 [np.float64(3.0)]
+witness failing 0147: 1 twist Pauli pairs (first (12, 1, 1, 1)); |T psi + i psi| = 4.5e-17; e_0246^2 = 1.6e-32; block unitarity err 7.2e-15; reconstruction 2.7e-14; nonflat reps ['0147'] with e^2 [np.float64(3.0)]
+witness failing 0235: 1 twist Pauli pairs (first (13, 1, 12, 1)); |T psi + i psi| = 2.0e-16; e_0246^2 = 7.6e-32; block unitarity err 7.4e-15; reconstruction 2.7e-14; nonflat reps ['0235'] with e^2 [np.float64(15.0)]
+witness failing 0236: 2 twist Pauli pairs (first (1, 1, 3, -1)); |T psi + i psi| = 2.0e-16; e_0246^2 = 1.0e-31; block unitarity err 7.7e-15; reconstruction 2.7e-14; nonflat reps ['0236'] with e^2 [np.float64(3.0)]
+witness failing 0134,0145: 2 twist Pauli pairs (first (1, 1, 6, -1)); |T psi + i psi| = 2.0e-16; e_0246^2 = 7.6e-32; block unitarity err 7.4e-15; reconstruction 2.7e-14; nonflat reps ['0134', '0145'] with e^2 [np.float64(3.0), np.float64(3.0)]
+witness failing 0145,0367: 1 twist Pauli pairs (first (1, 1, 6, 1)); |T psi + i psi| = 2.0e-16; e_0246^2 = 7.2e-32; block unitarity err 7.9e-15; reconstruction 2.7e-14; nonflat reps ['0145', '0367'] with e^2 [np.float64(3.0), np.float64(3.0)]
+witness failing 0134,0136: 2 twist Pauli pairs (first (1, 1, 6, -1)); |T psi + i psi| = 1.7e-16; e_0246^2 = 9.0e-32; block unitarity err 7.9e-15; reconstruction 2.7e-14; nonflat reps ['0134', '0136'] with e^2 [np.float64(3.0), np.float64(3.0)]
+witness failing 0136,0367: 1 twist Pauli pairs (first (1, 1, 6, 1)); |T psi + i psi| = 2.0e-16; e_0246^2 = 1.0e-31; block unitarity err 7.8e-15; reconstruction 2.7e-14; nonflat reps ['0136', '0367'] with e^2 [np.float64(3.0), np.float64(3.0)]
+saved 12 literal witnesses
+=== structure_claudeopus55_r1.py 
+exact: T^2 = D_0 D_4 D_1 D_3 o Pi^2 (checked on an integer vector with all 65536 coordinates nonzero-generic)
+cut 0134: A positions [0, 1], B positions [0, 1], delta = 0, Pi-orbit rep 0134
+cut 0136: A positions [0, 3], B positions [0, 1], delta = 1, Pi-orbit rep 0136
+cut 0145: A positions [0, 1], B positions [0, 3], delta = 3, Pi-orbit rep 0145
+cut 0156: A positions [0, 3], B positions [0, 3], delta = 0, Pi-orbit rep 0134
+cut 0347: A positions [0, 1], B positions [1, 2], delta = 1, Pi-orbit rep 0136
+cut 0367: A positions [0, 3], B positions [1, 2], delta = 2, Pi-orbit rep 0367
+cut 0457: A positions [0, 1], B positions [2, 3], delta = 2, Pi-orbit rep 0367
+cut 0567: A positions [0, 3], B positions [2, 3], delta = 3, Pi-orbit rep 0145
+orbit rep -> delta: {'0134': 0, '0136': 1, '0145': 3, '0367': 2}
+witness failing ('0134', '0145'): flat extras ['0136', '0367'] with deltas [1, 2] (adjacent: True)
+witness failing ('0145', '0367'): flat extras ['0134', '0136'] with deltas [0, 1] (adjacent: True)
+witness failing ('0134', '0136'): flat extras ['0145', '0367'] with deltas [3, 2] (adjacent: True)
+witness failing ('0136', '0367'): flat extras ['0134', '0145'] with deltas [0, 3] (adjacent: True)
+witness 0123       cut 0134: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0136: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0145: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0156: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0347: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0367: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0457: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0123       cut 0567: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0124       cut 0134: off-block 4.1e-15, |Y+ + Y+^T| 1.5e-15, |Y- - Y-^T| 1.3e-15
+witness 0124       cut 0136: off-block 4.1e-15, |Y+ + Y+^T| 1.5e-15, |Y- - Y-^T| 1.3e-15
+witness 0124       cut 0145: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.5e-15
+witness 0124       cut 0156: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.5e-15
+witness 0124       cut 0347: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.5e-15
+witness 0124       cut 0367: off-block 4.1e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.5e-15
+witness 0124       cut 0457: off-block 4.1e-15, |Y+ + Y+^T| 1.5e-15, |Y- - Y-^T| 1.3e-15
+witness 0124       cut 0567: off-block 4.1e-15, |Y+ + Y+^T| 1.5e-15, |Y- - Y-^T| 1.3e-15
+witness 0126       cut 0134: off-block 4.7e-15, |Y+ + Y+^T| 1.6e-15, |Y- - Y-^T| 1.4e-15
+witness 0126       cut 0136: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.6e-15
+witness 0126       cut 0145: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.6e-15
+witness 0126       cut 0156: off-block 4.7e-15, |Y+ + Y+^T| 1.6e-15, |Y- - Y-^T| 1.4e-15
+witness 0126       cut 0347: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.6e-15
+witness 0126       cut 0367: off-block 4.7e-15, |Y+ + Y+^T| 1.6e-15, |Y- - Y-^T| 1.4e-15
+witness 0126       cut 0457: off-block 4.7e-15, |Y+ + Y+^T| 1.6e-15, |Y- - Y-^T| 1.4e-15
+witness 0126       cut 0567: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.6e-15
+witness 0127       cut 0134: off-block 3.9e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.2e-15
+witness 0127       cut 0136: off-block 3.9e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.1e-15
+witness 0127       cut 0145: off-block 3.9e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.2e-15
+witness 0127       cut 0156: off-block 3.9e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.1e-15
+witness 0127       cut 0347: off-block 3.9e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.2e-15
+witness 0127       cut 0367: off-block 3.9e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.1e-15
+witness 0127       cut 0457: off-block 3.9e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.2e-15
+witness 0127       cut 0567: off-block 3.9e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.1e-15
+witness 0135       cut 0134: off-block 3.6e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.2e-15
+witness 0135       cut 0136: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.4e-15
+witness 0135       cut 0145: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.4e-15
+witness 0135       cut 0156: off-block 3.6e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 1.4e-15
+witness 0135       cut 0347: off-block 3.6e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.4e-15
+witness 0135       cut 0367: off-block 4.7e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 1.4e-15
+witness 0135       cut 0457: off-block 4.7e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.2e-15
+witness 0135       cut 0567: off-block 3.6e-15, |Y+ + Y+^T| 1.4e-15, |Y- - Y-^T| 1.4e-15
+witness 0147       cut 0134: off-block 4.3e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.3e-15
+witness 0147       cut 0136: off-block 4.3e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.2e-15
+witness 0147       cut 0145: off-block 4.3e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.2e-15
+witness 0147       cut 0156: off-block 4.3e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.3e-15
+witness 0147       cut 0347: off-block 4.3e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.2e-15
+witness 0147       cut 0367: off-block 4.3e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.3e-15
+witness 0147       cut 0457: off-block 4.3e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.3e-15
+witness 0147       cut 0567: off-block 4.3e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.2e-15
+witness 0235       cut 0134: off-block 3.0e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 9.0e-16
+witness 0235       cut 0136: off-block 3.0e-15, |Y+ + Y+^T| 9.5e-16, |Y- - Y-^T| 1.0e-15
+witness 0235       cut 0145: off-block 3.0e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 9.5e-16
+witness 0235       cut 0156: off-block 3.0e-15, |Y+ + Y+^T| 9.0e-16, |Y- - Y-^T| 1.0e-15
+witness 0235       cut 0347: off-block 3.0e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 9.5e-16
+witness 0235       cut 0367: off-block 3.0e-15, |Y+ + Y+^T| 9.0e-16, |Y- - Y-^T| 1.0e-15
+witness 0235       cut 0457: off-block 3.0e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 9.0e-16
+witness 0235       cut 0567: off-block 3.0e-15, |Y+ + Y+^T| 9.5e-16, |Y- - Y-^T| 1.0e-15
+witness 0236       cut 0134: off-block 4.7e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.7e-15
+witness 0236       cut 0136: off-block 4.7e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.7e-15
+witness 0236       cut 0145: off-block 4.7e-15, |Y+ + Y+^T| 1.7e-15, |Y- - Y-^T| 1.3e-15
+witness 0236       cut 0156: off-block 4.7e-15, |Y+ + Y+^T| 1.7e-15, |Y- - Y-^T| 1.3e-15
+witness 0236       cut 0347: off-block 4.7e-15, |Y+ + Y+^T| 1.7e-15, |Y- - Y-^T| 1.3e-15
+witness 0236       cut 0367: off-block 4.7e-15, |Y+ + Y+^T| 1.7e-15, |Y- - Y-^T| 1.3e-15
+witness 0236       cut 0457: off-block 4.7e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.7e-15
+witness 0236       cut 0567: off-block 4.7e-15, |Y+ + Y+^T| 1.1e-15, |Y- - Y-^T| 1.7e-15
+witness 0134+0145  cut 0136: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.2e-15
+witness 0134+0145  cut 0347: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.2e-15
+witness 0134+0145  cut 0367: off-block 4.2e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.3e-15
+witness 0134+0145  cut 0457: off-block 4.2e-15, |Y+ + Y+^T| 1.2e-15, |Y- - Y-^T| 1.3e-15
+witness 0145+0367  cut 0134: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0145+0367  cut 0136: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0145+0367  cut 0156: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0145+0367  cut 0347: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0134+0136  cut 0145: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0134+0136  cut 0367: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0134+0136  cut 0457: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0134+0136  cut 0567: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.3e-15
+witness 0136+0367  cut 0134: off-block 4.2e-15, |Y+ + Y+^T| 1.5e-15, |Y- - Y-^T| 1.3e-15
+witness 0136+0367  cut 0145: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.5e-15
+witness 0136+0367  cut 0156: off-block 4.2e-15, |Y+ + Y+^T| 1.5e-15, |Y- - Y-^T| 1.3e-15
+witness 0136+0367  cut 0567: off-block 4.2e-15, |Y+ + Y+^T| 1.3e-15, |Y- - Y-^T| 1.5e-15
+Lemma 2 block structure holds on every flat side-exchanging cut of every witness

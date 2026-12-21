@@ -1,0 +1,18 @@
+0123: identical label sets, 32513 distinct
+0124: identical label sets, 30713 distinct
+0126: identical label sets, 30713 distinct
+0127: identical label sets, 16257 distinct
+0134: identical label sets, 32400 distinct
+0135: identical label sets, 30713 distinct
+0136: identical label sets, 32400 distinct
+0145: identical label sets, 32400 distinct
+0147: identical label sets, 32513 distinct
+0235: identical label sets, 16257 distinct
+0236: identical label sets, 30713 distinct
+0367: identical label sets, 32400 distinct
+Raw, commuting, signed survivors: [765900, 382956, 382732]; retained union: 299140
+sites per half, bits per site: 4 2 ; orbit grid: 32 x 8
+Hermitian coordinates, gauge rank, remaining: 8192 15 8177
+pivot columns: [0, 1, 8, 9, 22, 23, 24, 38, 39, 42, 43, 130, 504, 512, 992] ; determinant: 65536 ; nonzero gauge entries: 840
+Reference covariance, reflection, rank-one cut and 15 independent gauge rows verified.
+C1 finite data: PASS (integer and rational arithmetic)

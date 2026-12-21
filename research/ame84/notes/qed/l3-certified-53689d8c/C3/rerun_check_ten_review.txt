@@ -1,0 +1,18 @@
+Controls: four-qubit Bezout constant 4; literal-character graph flat on 34/35, sole fail 0127
+Normalized cross configurations 4096 x intra configurations 16384
+Recovering all graphs with multiplicity 6:
+0246 402653184
+0127 176160768
+0235 75497472
+0134 33030144
+0367 14155776
+0123 4709376
+0124 1506816
+0126 446976
+0135 135936
+0147 20736
+0236 3456
+Extras 0136,0145 invertible among passing I0: {(0, 0): 0, (0, 1): 1728, (1, 0): 1728, (1, 1): 0}
+Normalized passing graph example (cross nibbles, intra data) ([7, 0, 0, 14], 905)
+PASS: every I0-passing graph has both opposite blocks alternating
++1-character I0 graph control (physical bit-pair order): g,h,v,optional sign exponent 5 5 1310 2

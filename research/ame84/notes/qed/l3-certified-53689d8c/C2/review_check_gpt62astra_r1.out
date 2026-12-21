@@ -1,0 +1,14 @@
+exact: R = D0 P, J R J^T = R^-1, R^8 = I
+exact data: R U0 R^-1 = -i U0, U0 unitary (Gaussian monomial)
+character residuals U, S(U), F(U), S^3F(U): ['1.8e-15', '1.8e-15', '1.8e-15', '1.8e-15']
+S^8-1, F^2-1, FSF-S^-1: 0.0e+00 0.0e+00 0.0e+00
+S: max |Schmidt spectrum of image cut pi(C) - spectrum of C| over 70 cuts = 8.6e-16
+F: max |Schmidt spectrum of image cut pi(C) - spectrum of C| over 70 cuts = 6.0e-16
+non-flatness of random U (max over cuts of max|s-1/16|): 0.701
+first variation, right/left, relative error: 4.8e-09
+phase orbit |det(I+e^{it}V)|/|det(I+V)| = |prod(cos(t/2)-h sin(t/2))| checked
+sites per half, bits per site: 4 2 ; orbit grid: 32 x 8
+Hermitian coordinates, gauge rank, remaining: 8192 15 8177
+pivot columns: [0, 1, 8, 9, 22, 23, 24, 38, 39, 42, 43, 130, 504, 512, 992] ; determinant: 65536 ; nonzero gauge entries: 840
+gauge rows (cayley.py) vs tr(HK)/8 for I, K_i, U0^+ K_i U0: max diff 6.7e-16, rows 15
+U0^+ g(U0 V) commutes with R for all 16 words S^k F^e (images stay in the centralizer)

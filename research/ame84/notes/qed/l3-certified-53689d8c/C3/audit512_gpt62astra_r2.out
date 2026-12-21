@@ -1,0 +1,19 @@
+Fixed-word exhaustion: verified RUP contradiction on 12208 initial clauses; 208 derived.
+16-word phase identity: zero coefficient vector, RHS 2 mod 4.
+Independent opposite domains [4, 4, 12, 12, 4, 4] survivors 16
+Case 0 verified 20 rows on 1024 free orbits: 0 = 1 mod 3.
+Case 1 verified 32 rows on 896 free orbits: 0 = 1 mod 3.
+Case 2 verified 291 rows on 1152 free orbits: 0 = 1 mod 3.
+Case 3 verified 20 rows on 896 free orbits: 0 = 1 mod 3.
+Case 4 verified 181 rows on 896 free orbits: 0 = 1 mod 3.
+Case 5 verified 20 rows on 1024 free orbits: 0 = 1 mod 3.
+Case 6 verified 20 rows on 1024 free orbits: 0 = 1 mod 3.
+Case 7 verified 12 rows on 1152 free orbits: 0 = 1 mod 3.
+Case 8 verified 12 rows on 1152 free orbits: 0 = 1 mod 3.
+Case 9 verified 20 rows on 1024 free orbits: 0 = 1 mod 3.
+Case 10 verified 20 rows on 1024 free orbits: 0 = 1 mod 3.
+Case 11 verified 181 rows on 896 free orbits: 0 = 1 mod 3.
+Case 12 verified 20 rows on 896 free orbits: 0 = 1 mod 3.
+Case 13 verified 287 rows on 1152 free orbits: 0 = 1 mod 3.
+Case 14 verified 32 rows on 896 free orbits: 0 = 1 mod 3.
+Case 15 verified 20 rows on 1024 free orbits: 0 = 1 mod 3.

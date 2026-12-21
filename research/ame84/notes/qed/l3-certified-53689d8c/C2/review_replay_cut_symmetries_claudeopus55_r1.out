@@ -1,0 +1,15 @@
+cut   shift(A)  reflection
+0123  0123      0123
+0124  0236      0126
+0126  0135      0124
+0127  0235      0127
+0134  0145      0134
+0135  0124      0135
+0136  0134      0145
+0145  0367      0136
+0147  0147      0147
+0235  0127      0235
+0236  0126      0236
+0246  0246      0246
+0367  0136      0367
+Verified all 70 oriented cuts; A-shift exchanges I0 and I1; reflection preserves each.

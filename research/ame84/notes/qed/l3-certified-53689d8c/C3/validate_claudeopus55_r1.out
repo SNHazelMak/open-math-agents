@@ -1,0 +1,9 @@
+check: T psi corresponds to R U R^T in the A|B flattening (random vector)
+check: random blocks give unitary U and T psi = -i psi
+check: chart witness y=(1, 1, 1, (-0-1j)): literal -i eigenvector, flat on 0246, blocks unitary; nonflat reps ['0123', '0124', '0145', '0236', '0367']; squared errors there [np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75)]
+check: chart witness y=(1, 1, 1j, 1): literal -i eigenvector, flat on 0246, blocks unitary; nonflat reps ['0126', '0134', '0135', '0136', '0147']; squared errors there [np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75), np.float64(0.75)]
+fd check h=0.0001: directional -0.8992997073 vs analytic -0.8993008105
+fd check h=1e-05: directional -0.8993007995 vs analytic -0.8993008105
+fd check h=1e-06: directional -0.8993008125 vs analytic -0.8993008105
+check: objective equals direct cut-error evaluation
+random Haar point: sum over I0 of e_C^2 = 9.7524 ; all 35 cuts: 32.9685

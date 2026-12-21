@@ -1,0 +1,95 @@
+exact: T^2 = D_0 D_4 D_1 D_3 o Pi^2 (checked on an integer vector with all 65536 coordinates nonzero-generic)
+cut 0134: A positions [0, 1], B positions [0, 1], delta = 0, Pi-orbit rep 0134
+cut 0136: A positions [0, 3], B positions [0, 1], delta = 1, Pi-orbit rep 0136
+cut 0145: A positions [0, 1], B positions [0, 3], delta = 3, Pi-orbit rep 0145
+cut 0156: A positions [0, 3], B positions [0, 3], delta = 0, Pi-orbit rep 0134
+cut 0347: A positions [0, 1], B positions [1, 2], delta = 1, Pi-orbit rep 0136
+cut 0367: A positions [0, 3], B positions [1, 2], delta = 2, Pi-orbit rep 0367
+cut 0457: A positions [0, 1], B positions [2, 3], delta = 2, Pi-orbit rep 0367
+cut 0567: A positions [0, 3], B positions [2, 3], delta = 3, Pi-orbit rep 0145
+orbit rep -> delta: {'0134': 0, '0136': 1, '0145': 3, '0367': 2}
+witness failing ('0134', '0145'): flat extras ['0136', '0367'] with deltas [1, 2] (adjacent: True)
+witness failing ('0145', '0367'): flat extras ['0134', '0136'] with deltas [0, 1] (adjacent: True)
+witness failing ('0134', '0136'): flat extras ['0145', '0367'] with deltas [3, 2] (adjacent: True)
+witness failing ('0136', '0367'): flat extras ['0134', '0145'] with deltas [0, 3] (adjacent: True)
+witness 0123       cut 0134: off-block 7.8e-16, |Y+ + Y+^T| 4.3e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0136: off-block 8.3e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0145: off-block 7.8e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0156: off-block 8.3e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0347: off-block 7.8e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0367: off-block 8.3e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0457: off-block 7.8e-16, |Y+ + Y+^T| 4.3e-16, |Y- - Y-^T| 4.7e-16
+witness 0123       cut 0567: off-block 8.3e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 4.7e-16
+witness 0124       cut 0134: off-block 6.3e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 4.7e-16
+witness 0124       cut 0136: off-block 6.4e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 4.7e-16
+witness 0124       cut 0145: off-block 6.3e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.6e-16
+witness 0124       cut 0156: off-block 6.4e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.6e-16
+witness 0124       cut 0347: off-block 6.3e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.6e-16
+witness 0124       cut 0367: off-block 6.4e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.6e-16
+witness 0124       cut 0457: off-block 6.3e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 4.7e-16
+witness 0124       cut 0567: off-block 6.4e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 4.7e-16
+witness 0126       cut 0134: off-block 1.1e-15, |Y+ + Y+^T| 4.9e-16, |Y- - Y-^T| 5.2e-16
+witness 0126       cut 0136: off-block 1.1e-15, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 5.0e-16
+witness 0126       cut 0145: off-block 1.1e-15, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 4.9e-16
+witness 0126       cut 0156: off-block 1.1e-15, |Y+ + Y+^T| 5.0e-16, |Y- - Y-^T| 5.2e-16
+witness 0126       cut 0347: off-block 1.1e-15, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 4.7e-16
+witness 0126       cut 0367: off-block 1.1e-15, |Y+ + Y+^T| 5.0e-16, |Y- - Y-^T| 5.2e-16
+witness 0126       cut 0457: off-block 1.1e-15, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 5.2e-16
+witness 0126       cut 0567: off-block 1.1e-15, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 5.0e-16
+witness 0127       cut 0134: off-block 1.1e-15, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 5.8e-16
+witness 0127       cut 0136: off-block 1.1e-15, |Y+ + Y+^T| 5.8e-16, |Y- - Y-^T| 4.6e-16
+witness 0127       cut 0145: off-block 1.1e-15, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 5.8e-16
+witness 0127       cut 0156: off-block 1.1e-15, |Y+ + Y+^T| 5.8e-16, |Y- - Y-^T| 4.7e-16
+witness 0127       cut 0347: off-block 1.1e-15, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 5.8e-16
+witness 0127       cut 0367: off-block 1.1e-15, |Y+ + Y+^T| 5.8e-16, |Y- - Y-^T| 4.7e-16
+witness 0127       cut 0457: off-block 1.1e-15, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 5.8e-16
+witness 0127       cut 0567: off-block 1.1e-15, |Y+ + Y+^T| 5.8e-16, |Y- - Y-^T| 4.6e-16
+witness 0135       cut 0134: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 4.2e-16
+witness 0135       cut 0136: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 6.1e-16
+witness 0135       cut 0145: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 6.2e-16
+witness 0135       cut 0156: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 6.2e-16
+witness 0135       cut 0347: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 6.2e-16
+witness 0135       cut 0367: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 6.2e-16
+witness 0135       cut 0457: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 5.1e-16
+witness 0135       cut 0567: off-block 1.1e-15, |Y+ + Y+^T| 1.0e-15, |Y- - Y-^T| 6.1e-16
+witness 0147       cut 0134: off-block 6.4e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 5.2e-16
+witness 0147       cut 0136: off-block 6.4e-16, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 4.6e-16
+witness 0147       cut 0145: off-block 6.4e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 5.2e-16
+witness 0147       cut 0156: off-block 6.4e-16, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 4.7e-16
+witness 0147       cut 0347: off-block 6.4e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 5.2e-16
+witness 0147       cut 0367: off-block 6.4e-16, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 4.7e-16
+witness 0147       cut 0457: off-block 6.4e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 5.2e-16
+witness 0147       cut 0567: off-block 6.4e-16, |Y+ + Y+^T| 5.2e-16, |Y- - Y-^T| 4.6e-16
+witness 0235       cut 0134: off-block 6.4e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 5.3e-16
+witness 0235       cut 0136: off-block 6.5e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 5.3e-16
+witness 0235       cut 0145: off-block 6.4e-16, |Y+ + Y+^T| 5.3e-16, |Y- - Y-^T| 4.6e-16
+witness 0235       cut 0156: off-block 6.5e-16, |Y+ + Y+^T| 5.3e-16, |Y- - Y-^T| 4.4e-16
+witness 0235       cut 0347: off-block 6.3e-16, |Y+ + Y+^T| 5.3e-16, |Y- - Y-^T| 4.6e-16
+witness 0235       cut 0367: off-block 6.5e-16, |Y+ + Y+^T| 5.3e-16, |Y- - Y-^T| 4.4e-16
+witness 0235       cut 0457: off-block 6.3e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 5.3e-16
+witness 0235       cut 0567: off-block 6.5e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 5.3e-16
+witness 0236       cut 0134: off-block 6.7e-16, |Y+ + Y+^T| 7.4e-16, |Y- - Y-^T| 5.0e-16
+witness 0236       cut 0136: off-block 6.7e-16, |Y+ + Y+^T| 7.4e-16, |Y- - Y-^T| 5.0e-16
+witness 0236       cut 0145: off-block 7.0e-16, |Y+ + Y+^T| 6.2e-16, |Y- - Y-^T| 7.4e-16
+witness 0236       cut 0156: off-block 7.0e-16, |Y+ + Y+^T| 6.2e-16, |Y- - Y-^T| 7.4e-16
+witness 0236       cut 0347: off-block 7.0e-16, |Y+ + Y+^T| 6.2e-16, |Y- - Y-^T| 7.4e-16
+witness 0236       cut 0367: off-block 7.0e-16, |Y+ + Y+^T| 6.2e-16, |Y- - Y-^T| 7.4e-16
+witness 0236       cut 0457: off-block 7.0e-16, |Y+ + Y+^T| 7.4e-16, |Y- - Y-^T| 5.0e-16
+witness 0236       cut 0567: off-block 7.0e-16, |Y+ + Y+^T| 7.4e-16, |Y- - Y-^T| 5.0e-16
+witness 0134+0145  cut 0136: off-block 6.9e-16, |Y+ + Y+^T| 4.9e-16, |Y- - Y-^T| 5.0e-16
+witness 0134+0145  cut 0347: off-block 6.9e-16, |Y+ + Y+^T| 5.0e-16, |Y- - Y-^T| 4.7e-16
+witness 0134+0145  cut 0367: off-block 6.9e-16, |Y+ + Y+^T| 5.0e-16, |Y- - Y-^T| 4.9e-16
+witness 0134+0145  cut 0457: off-block 6.9e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 5.0e-16
+witness 0145+0367  cut 0134: off-block 8.6e-16, |Y+ + Y+^T| 4.7e-16, |Y- - Y-^T| 4.9e-16
+witness 0145+0367  cut 0136: off-block 8.6e-16, |Y+ + Y+^T| 4.9e-16, |Y- - Y-^T| 4.9e-16
+witness 0145+0367  cut 0156: off-block 8.2e-16, |Y+ + Y+^T| 4.9e-16, |Y- - Y-^T| 4.9e-16
+witness 0145+0367  cut 0347: off-block 8.0e-16, |Y+ + Y+^T| 4.9e-16, |Y- - Y-^T| 4.4e-16
+witness 0134+0136  cut 0145: off-block 6.8e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 4.4e-16
+witness 0134+0136  cut 0367: off-block 6.8e-16, |Y+ + Y+^T| 4.5e-16, |Y- - Y-^T| 4.6e-16
+witness 0134+0136  cut 0457: off-block 6.8e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 4.5e-16
+witness 0134+0136  cut 0567: off-block 6.8e-16, |Y+ + Y+^T| 4.4e-16, |Y- - Y-^T| 4.6e-16
+witness 0136+0367  cut 0134: off-block 7.9e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 5.0e-16
+witness 0136+0367  cut 0145: off-block 7.9e-16, |Y+ + Y+^T| 4.6e-16, |Y- - Y-^T| 5.0e-16
+witness 0136+0367  cut 0156: off-block 7.9e-16, |Y+ + Y+^T| 5.0e-16, |Y- - Y-^T| 4.6e-16
+witness 0136+0367  cut 0567: off-block 7.8e-16, |Y+ + Y+^T| 5.0e-16, |Y- - Y-^T| 4.6e-16
+Lemma 2 block structure holds on every flat side-exchanging cut of every witness

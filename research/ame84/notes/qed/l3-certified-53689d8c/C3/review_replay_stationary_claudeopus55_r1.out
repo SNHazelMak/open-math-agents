@@ -1,0 +1,4 @@
+Python 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]; NumPy 2.5.5; one BLAS thread
+=== stationary_claudeopus55_r1.py 
+I0: F start 3.016829 |grad| 1.318e-01 -> F 2.4874816405, |grad| at endpoint (fresh chart) 1.086e-08; 76 its; CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+E+0134+0136: F start 3.016800 |grad| 1.318e-01 -> F 2.6436993870, |grad| at endpoint (fresh chart) 2.291e-08; 89 its; CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH

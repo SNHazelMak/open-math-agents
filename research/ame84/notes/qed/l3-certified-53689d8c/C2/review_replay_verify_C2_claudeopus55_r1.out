@@ -1,0 +1,20 @@
+1. R^8=I, R^4=X_high^(x4), J^2=I, JRJ=R^-1, R U0 R^-1 = -i U0: exact
+2. S^8=F^2=(FS)^2=id on random Gaussian matrices; all 16 words keep U0 unitary with character -i; distinct images of U0: 16
+   U0^dag g(U0 V) = L_g V^(e) J^e with L_g Gaussian monomial, commuting with R for V in the centraliser: exact, 16 words x 2 test V
+   numerical: H-form of both determinant moduli agrees for 16 words, max |log difference| = 7.1e-13
+3. U0: P_SX(SHIFT C)=P_X(C), P_FX(REFLECT C)=P_X(C) on 70 cuts; distinct purities 5; product cuts (containing 0) ['0127']
+3. mono0: P_SX(SHIFT C)=P_X(C), P_FX(REFLECT C)=P_X(C) on 70 cuts; distinct purities 29; product cuts (containing 0) []
+3. mono1: P_SX(SHIFT C)=P_X(C), P_FX(REFLECT C)=P_X(C) on 70 cuts; distinct purities 28; product cuts (containing 0) []
+3. mono2: P_SX(SHIFT C)=P_X(C), P_FX(REFLECT C)=P_X(C) on 70 cuts; distinct purities 31; product cuts (containing 0) []
+3. dense0: P_SX(SHIFT C)=P_X(C), P_FX(REFLECT C)=P_X(C) on 70 cuts; distinct purities 35; product cuts (containing 0) []
+3. dense1: P_SX(SHIFT C)=P_X(C), P_FX(REFLECT C)=P_X(C) on 70 cuts; distinct purities 35; product cuts (containing 0) []
+   SHIFT^-1 in place of SHIFT is refuted by 6 of 6 test matrices
+   on the sector the B-shift X -> X R^T equals -i S^{-1}: exact on U0 (and in general since X R^-1 = R^-1 (R X R^-1))
+4. induced orbit permutation group has order 8 (S^4 acts trivially on sites)
+   words stabilising I0: 8: S^0F^0 S^0F^1 S^2F^0 S^2F^1 S^4F^0 S^4F^1 S^6F^0 S^6F^1
+   words stabilising I1: 8: S^0F^0 S^0F^1 S^2F^0 S^2F^1 S^4F^0 S^4F^1 S^6F^0 S^6F^1
+   words stabilising MIXED: 16: S^0F^0 S^0F^1 S^1F^0 S^1F^1 S^2F^0 S^2F^1 S^3F^0 S^3F^1 S^4F^0 S^4F^1 S^5F^0 S^5F^1 S^6F^0 S^6F^1 S^7F^0 S^7F^1
+   words stabilising 0127 fixed: 8: S^0F^0 S^0F^1 S^2F^0 S^2F^1 S^4F^0 S^4F^1 S^6F^0 S^6F^1
+   s = {'0124': '0236', '0126': '0135', '0127': '0235', '0134': '0145', '0135': '0124', '0136': '0134', '0145': '0367', '0235': '0127', '0236': '0126', '0367': '0136'}
+   f = {'0124': '0126', '0126': '0124', '0136': '0145', '0145': '0136'}
+All C2 checks passed.

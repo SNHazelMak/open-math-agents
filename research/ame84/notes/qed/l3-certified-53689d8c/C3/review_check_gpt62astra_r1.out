@@ -1,0 +1,18 @@
+orbit facts: 8 untested 4-sets = orbits of 0136,0145; none contains {0,2} or {1,7}; all 3:1 sets tested; counting bound fails for r=1,2
+cycle-flat cross words 24576 of 65536
+after 0246 402653184
+after 0127 176160768
+after 0235 75497472
+after 0134 33030144
+after 0367 14155776
+after 0123 4709376
+after 0124 1506816
+after 0126 446976
+after 0135 135936
+after 0147 20736
+after 0236 3456
+survivors 3456 with nonzero opposite-block diagonal 0
+extras (0136 flat, 0145 flat) counts: {(0, 0): 0, (0, 1): 1728, (1, 0): 1728, (1, 1): 0}
+state-vector Schmidt ranks for survivor 1753991 {'0246': 256, '0127': 256, '0235': 256, '0134': 256, '0367': 256, '0123': 256, '0124': 256, '0126': 256, '0135': 256, '0147': 256, '0236': 256, '0136': 256, '0145': 16}
+state-vector Schmidt ranks for survivor 1068942986 {'0246': 256, '0127': 256, '0235': 256, '0134': 256, '0367': 256, '0123': 256, '0124': 256, '0126': 256, '0135': 256, '0147': 256, '0236': 256, '0136': 256, '0145': 16}
+PASS

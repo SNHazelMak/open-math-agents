@@ -1,0 +1,2 @@
+I0: F start 3.017252 |grad| 1.342e-01 -> F 2.4874816405, |grad| at endpoint (fresh chart) 1.576e-08; 83 its; CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+E+0134+0136: F start 3.017230 |grad| 1.343e-01 -> F 2.6436993870, |grad| at endpoint (fresh chart) 1.055e-08; 76 its; CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH

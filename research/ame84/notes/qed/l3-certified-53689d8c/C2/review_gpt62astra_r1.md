@@ -1,0 +1,31 @@
+# Review of `proof_gpt62astra_r1.md` (lemma C2)
+
+**Verdict: accept.** The proof shows exactly what C2 claims: the C1 lifted system (all 299,140 tests, the 8,177 gauged coordinates, the auxiliary centralizer $V$, $V(I-iH)=I+iH$, and the shell $3840/17\le\operatorname{tr}H^2\le65280$) is feasible iff it remains feasible after adding
+$b_g(V)=|\det(I+V)|^2-|\det(I+U_0^\dagger g(U_0V))|^2\ge0$ for all $g\in G=\langle S,F\rangle$. Here $S(U)=RU$ is the independent A-half twisted shift, and $F(U)=J\bar UJ^{\mathsf T}$ is the simultaneous half reversal with conjugation. The proof assumes only C1 as previously stated, the reviewed Cayley draft §§2 and 4, and L1–L2. It does not prove L3 and says so.
+
+## Step-by-step audit
+
+1. **Group action on the sector (proved; exact check).** In the high-bit Hadamard basis, `cayley.frame` defines $R$ as $w\mapsto((w\ll2)\bmod256\,|\,w\gg6)\oplus2$. I checked with integer permutation matrices that $R=D_0P$, $R^8=I$ and $JRJ^{\mathsf T}=R^{-1}$, where $J$ reverses the four positions. The identity depends on the twist being at destination 0. That is the convention here, so the claim holds as stated. Given $RUR^{-1}=\mu U$, we get $R(RU)R^{-1}=\mu RU$. Since $R$ is real, $RF(U)R^{-1}=J\,\overline{R^{-1}UR}\,J^{\mathsf T}=\bar\mu^{-1}F(U)=\mu F(U)$. I verified $S^8=F^2=1$ and $FSF=S^{-1}$ by hand and numerically, so $|G|\le16$ with words $S^kF^\epsilon$. The relation $R\,U_0^\dagger g(U_0V)\,R^{-1}=U_0^\dagger g(U_0V)$ holds for all 16 words, so every determinant in $b_g$ lives in the same centralizer.
+2. **$G$ preserves the physical solution set (proved).** $S$ is a site permutation of $A$ composed with an on-site flip. $F$ is a site permutation preserving $\{A,B\}$ composed with entrywise conjugation in a real basis. Both preserve unitarity (the cycle cut) and the character, and they map AME states to AME states. **Numerical sanity check:** for a random non-flat sector unitary, all 70 cut Schmidt spectra of $S(U)$ and $F(U)$ match those of $U$ on the transported cuts to within $10^{-15}$. I re-ran `../verify_cut_symmetries.py`, and its output is byte-identical to `../verify_cut_symmetries.out`. This exact orbit-label action is used only for the subsystem remarks, not for the full lemma.
+3. **Maximizer exists and is nonsingular (proved).** $X$ is closed in $U(256)$, so it is compact. It is nonempty iff L2, and hence C1, is feasible. $X$ is invariant under global phases. $\det(I+zU_0^\dagger U)$ has constant term $1$, so some unit $z$ avoids its roots and the maximum of $d$ is positive. $V_*$ commutes with $R$ and has no eigenvalue $-1$. $H_*$ is Hermitian, commutes with $R$, and satisfies $V_*(I-iH_*)=I+iH_*$. $U_*$ is AME, so every retained test vanishes: each retained test equals, up to sign on the sector, an original test of weight at most four, or is identically zero.
+4. **Gauge and upper shell at the same point (proved; numerical sanity check).** The local left/right collective orbit lies in $X$, so $U_*$ is also a local maximum there. The first-variation formula $-\tfrac12\operatorname{tr}(HK)$, together with $(I+V)^{-1}V=(I+iH)/2$, is correct. My finite-difference check agrees to $5\cdot10^{-9}$ on both sides. I also checked that the 15 gauge rows of `cayley.gauge(4,2)` are exactly $\operatorname{tr}(HK)/8$ for $K\in\{I,K_i,U_0^\dagger K_iU_0\}$, with discrepancy $7\cdot10^{-16}$. So "precisely the C1 orthogonality equations" is accurate. The phase-orbit factorization $|p(t)|=d(e^{it}U_*)/d(U_*)$ is correct, and I checked it numerically. $p$ is a real trigonometric polynomial of degree $128$ in $t$. The identity generator gives $\operatorname{tr}H=0$, so $p'(0)=0$ and $-p''(0)=(n+\operatorname{tr}H^2)/4$. The proof uses this implicitly. Bernstein's inequality (or the Chebyshev argument of Cayley §2) gives $\le128^2$, hence $\operatorname{tr}H^2\le65280$.
+5. **Lower shell (proved, inherited).** Cayley §4 uses only $\operatorname{tr}V/256$ and flatness of $0127$. It needs neither the gauge nor maximality, so it applies at $H_*$.
+6. **Comparisons (proved).** Each $g(U_*)$ lies in $X$, so $d(g(U_*))\le d(U_*)=|\det(I+V_*)|$. Squaring gives $b_g(V_*)\ge0$ for all $g$ simultaneously. The converse just drops constraints. Degree: the entries of $U_0^\dagger g(U_0V)$ are real-affine in $(\operatorname{Re}v,\operatorname{Im}v)$ with Gaussian-rational coefficients. A $256\times256$ determinant then has degree at most $256$, and $P^2+Q^2$ has degree at most $512$ with rational coefficients.
+
+## Falsification attempts and minor remarks
+
+- My first numerical run used a random $H$ whose eigenphases lay near $\pi$. The phase-orbit assertion failed there because the matrices were ill-conditioned near the Cayley pole. After I bounded the eigenphases by $1.5$, every check passed. This is floating-point conditioning, not a mathematical error: the identity $|1+e^{i(t+\theta)}|/|1+e^{i\theta}|=|\cos(t/2)-\tan(\theta/2)\sin(t/2)|$ is exact.
+- $p'(0)=0$ is used without being stated explicitly. It follows from the listed identity generator, so this is not a gap.
+- The subsystem extensions ($G_I$, the stabilizer $\langle S^2,F\rangle$ of $I_0$) are extra. They rely on C1's subsystem clause and on the exact cut-orbit action, which I re-ran. They are correct as conditional remarks, and the requested lemma does not need them.
+- No hidden hypotheses: the argument assumes neither a fixed point, uniqueness, nor that $S$ and $F$ act on the gauge coordinates, and it explicitly avoids those claims.
+
+## Reproduction
+
+```powershell
+$py = 'C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\python.exe'
+$env:OPENBLAS_NUM_THREADS = '1'
+& $py ..\verify_cut_symmetries.py > rerun_cut_symmetries_check.txt   # identical to ..\verify_cut_symmetries.out
+& $py -B .\review_check_gpt62astra_r1.py                             # output: review_check_gpt62astra_r1.out
+```
+
+`review_check_gpt62astra_r1.py` contains two kinds of check. Exact integer checks: $R=D_0P$, $JRJ^{\mathsf T}=R^{-1}$, $R^8=I$, and $RU_0R^{-1}=-iU_0$. Floating-point sanity checks: the character and group relations, transport of all 70 cut spectra, the first variation, the phase orbit, gauge rows equal to $\operatorname{tr}(HK)/8$, and the centralizer property of all 16 images. The proof itself uses no numerics.

@@ -1,0 +1,9 @@
+1. random slice unitary: unitary and R U R^-1 = -i U in the literal basis
+2. coordinate form of V(I-iH)=I+iH: max error 2.5e-15 on sampled triples
+3. q_w(V) = +-256 <w> on 40 random retained labels
+4. 720 sampled original tests: {'killed': 0, 'kept': 370, 'maxkilled': np.float64(5.51881073771188e-17), 'maxmod': np.float64(9.107298248878237e-17), 'kept_in_W': 370}
+sites per half, bits per site: 4 2 ; orbit grid: 32 x 8
+Hermitian coordinates, gauge rank, remaining: 8192 15 8177
+pivot columns: [0, 1, 8, 9, 22, 23, 24, 38, 39, 42, 43, 130, 504, 512, 992] ; determinant: 65536 ; nonzero gauge entries: 840
+5. 15 gauge rows equal first variations -tr(HG)/2 (max discrepancy 8.9e-08)
+C1 referee probes: PASS (numerical sanity checks only)

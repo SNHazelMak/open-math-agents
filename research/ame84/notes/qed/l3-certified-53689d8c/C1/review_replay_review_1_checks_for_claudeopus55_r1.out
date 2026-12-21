@@ -1,0 +1,3 @@
+Signed Pauli census: 299140 for every orientation; relative shift verified.
+Reference covariance, reflection, rank-one cut and 15 independent gauge rows verified.
+Independent four-qubit residuals and Bezout identity verified over QQ.

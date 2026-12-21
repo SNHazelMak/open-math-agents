@@ -1,0 +1,19 @@
+0123 oriented/complement rows 32513 32513
+0124 oriented/complement rows 30713 30713
+0126 oriented/complement rows 30713 30713
+0127 oriented/complement rows 16257 16257
+0134 oriented/complement rows 32400 32400
+0135 oriented/complement rows 30713 30713
+0136 oriented/complement rows 32400 32400
+0145 oriented/complement rows 32400 32400
+0147 oriented/complement rows 32513 32513
+0235 oriented/complement rows 16257 16257
+0236 oriented/complement rows 30713 30713
+0367 oriented/complement rows 32400 32400
+summed original occurrences: raw, commuting, also not one-sided after G, signed survivors 765900 382956 382956 382732
+union of all orientations: 451012 ; membership patterns: 40
+original reps: 299140 ; 4096-orientation min, max: 299140 299140
+lexicographically first by mask integer: 0 ; complement []
+all equally minimizing masks: 4096
+independent scalar signed-orbit checks on three cuts and 70-side coverage: pass
+relative rotation sends the first round-1 ten-orbit candidate to the second
