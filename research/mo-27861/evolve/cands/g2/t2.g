@@ -1,0 +1,13 @@
+SLp := q -> Image(IsomorphismPermGroup(SL(2,q)));
+rep := function(name, G) local A; A := AutomorphismGroup(G); Print(name, " ", Size(G), " Z=", Size(Centre(G)), " ab=", AbelianInvariants(G), " |Aut|=", Size(A), " ratio=", Size(A)/Size(G)); A := Image(IsomorphismPermGroup(A)); Print(" ZA=", Size(Centre(A)), "\n"); return A; end;
+W3 := WreathProduct(SLp(3), CyclicGroup(IsPermGroup,3));
+ZW := Centre(W3); Print("Z(SL23wrC3)=", Size(ZW), "\n");
+B := Image(Embedding(W3,1)); zs := List([1..3], i -> First(Centre(Image(Embedding(W3,i))), x->Order(x)=2));
+aug := Subgroup(W3, [zs[1]*zs[2], zs[2]*zs[3]]);
+rep("sl23cp3:C3", Image(NaturalHomomorphismByNormalSubgroup(W3, aug)));
+W5 := WreathProduct(SLp(5), Group((1,2)));
+A := rep("sl25wr2", W5);
+A2 := rep("Aut(sl25wr2)", A);
+W7 := WreathProduct(SLp(7), Group((1,2)));
+rep("sl27wr2", W7);
+QUIT;

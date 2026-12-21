@@ -1,0 +1,1 @@
+G0 := DirectProduct(SmallGroup(48,48), SmallGroup(108,26));; CAND := Image(NaturalHomomorphismByNormalSubgroup(G0, Subgroup(G0,[Product(List([1,2],i->Image(Embedding(G0,i), First(Elements(Centre(Source(Embedding(G0,i)))), x->Order(x)=2))))])));

@@ -65,7 +65,15 @@ Flat otherwise. Counters: overall flat streak (never resets except on improvemen
   and |Aut C_n| = φ(n) < n for n > 2, so no cycle. The centreless skip is justified by the Phase 0 argument.
 - **Orders 1..130 (8 workers, about 3 min):** every order done; **no cycle of length ≥ 2 ⇒ R = 130** (up from 15). The stable
   groups with nontrivial centre found are exactly (8,3), (12,4), (40,12), (48,48), (84,7) and (108,26), matching the
-  literature list, which is a sanity check. Orders 131..511 are running on 14 workers (587 chunks of ≤ 400 groups).
+  literature list, which is a sanity check.
+- **Orders 131..511 (14 workers, about 2.5 h, 92,804 groups in total ≤ 511):** every order done. **No cycle of length ≥ 2 ⇒
+  R = 511 certified.** Stable groups with centre ≤ 511: (8,3), (12,4), (40,12), (48,48), (84,7), (108,26), (220,7),
+  (240,189), (312,45), (432,533). Of the 87,473 "big" nodes, the 2,220 with |Aut| ≤ 2000 all have |Aut| ∈ {512, 1024, 1536}
+  (no IdGroup), which lies outside the region, so the certificate is complete. 721 nodes are centreless.
+  Statement: *every finite group on a nontrivial periodic automorphism tower has a cycle member of order ≥ 512.*
+- **Orders 513..1023 except 768** were launched next on 12 workers (692 chunks). They extend the certificate "no cycle with all
+  members ≤ N and no member of order 512 or 768". Order 768 (1,090,235 groups) comes later. Order 512 is not
+  identifiable in GAP, so a full R beyond 511 would need a different isomorphism test for 2-groups.
 - **Evolve evaluator** (`evolve/eval.py` + `evolve/tower.g`): exact GAP tower, depth 8, |Aut| cap 10^6, 600 s timeout.
   It reproduces the literature: the (16,5) tower reaches |Aut^7| = 2,078,076,976,496,640 (cap); the (16,3) tower is
   centreless at Aut^4 (order 110592). Seed D: (16,8) 2.4, (16,5) 2.5, (16,3) 5.285. **Baseline D = 2.4.**
@@ -74,4 +82,15 @@ Flat otherwise. Counters: overall flat streak (never resets except on improvemen
 
 | # | Arch | Run id | Credits | D before → after | R | N_acc | Verdict | Streak (all/arch) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Evolve g1 (4 islands P/S/L/M) | a1834431 | (pending) | 2.4 → … | 130 | 0 | running | |
+| 1 | Evolve g1 (4 islands P/S/L/M) | a1834431 | 353 (one provider disconnect; resumed) | 2.4 → **1.4301** (SmallGroup(729,94); exact re-run matches) | 130 | 0 | **improved** | 0/0 |
+
+**Round 1 notes.** The tower of SmallGroup(729,94) (orders/|Z|) is 729/81 → 1458/81 → 11664/27 → **7776/18 → 5184/12** →
+20736/2 → 41472/4 → 995328/1 (centreless). This is the first observed tower that **shrinks for two consecutive levels**
+(|Aut A| < |A| twice): large-centre 3-groups and their Aut groups lose order. Among other results:
+- SL(2,3) ≀ C2 (order 1152) has Aut a *different* group of the same order (1152,155468 → 1152,157478), then grows ×4 per level.
+- Central/direct products with stable groups roughly double the order per level (Hom(G/G', Z) adds automorphisms) and
+  then go centreless.
+- Rank ≥ 2 abelian factors bring GL actions and blow up.
+
+Lesson: the only route to a **decrease** found so far is large centre plus big inner part, with a shrink happening where
+Inn = G/Z is much smaller than G and Out is small.

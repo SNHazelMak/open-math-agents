@@ -1,0 +1,1 @@
+G0 := DirectProduct(SL(2,5), CyclicGroup(4));; z := Image(Embedding(G0,1), -One(SL(2,5)));; c := Image(Embedding(G0,2), MinimalGeneratingSet(CyclicGroup(4))[1]^2);; CAND := Image(NaturalHomomorphismByNormalSubgroup(G0, Subgroup(G0,[z*c])));

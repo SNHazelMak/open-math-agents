@@ -1,0 +1,16 @@
+SLp := q -> Image(IsomorphismPermGroup(SL(2,q)));
+CentQ := function(W, elts) return Image(NaturalHomomorphismByNormalSubgroup(W, Subgroup(W, elts))); end;
+wr := function(H, n) local W, e, zs, z; W := WreathProduct(H, CyclicGroup(IsPermGroup, n)); return W; end;
+rep := function(name, G) local A; A := AutomorphismGroup(G); Print(name, " ", Size(G), " Z=", Size(Centre(G)), " ab=", AbelianInvariants(G), " |Aut|=", Size(A), " ratio=", Size(A)/Size(G)); A := Image(IsomorphismPermGroup(A)); Print(" ZA=", Size(Centre(A)), "\n"); end;
+W := WreathProduct(SLp(3), Group((1,2)));
+zz := Filtered(Centre(W), x -> Order(x) = 2);
+Print(List(zz, x->x), "\n");
+rep("sl23wr2", W);
+for x in zz do rep("sl23wr2/z", Image(NaturalHomomorphismByNormalSubgroup(W, Subgroup(W,[x])))); od;
+W5 := WreathProduct(SLp(5), Group((1,2)));
+rep("sl25wr2", W5);
+for x in Filtered(Centre(W5), x -> Order(x) = 2) do rep("sl25wr2/z", Image(NaturalHomomorphismByNormalSubgroup(W5, Subgroup(W5,[x])))); od;
+D := DirectProduct(SLp(5), SLp(3));
+c := Product(List([1,2], i -> Image(Embedding(D,i), First(Centre(Image(Embedding(D,i))), x->Order(x)=2))));
+rep("sl25cpsl23", Image(NaturalHomomorphismByNormalSubgroup(D, Subgroup(D,[c]))));
+QUIT;
