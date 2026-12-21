@@ -13,8 +13,13 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
      `"OpenQuantumProblem35 ame_8_4_open"` (unauthenticated REST works; github.com `gh` is not logged in here). Known as of
      2026-12-21: #315516 (R2.H1 reduction), #328230/#328235/#329107 (R1.H1.R1.H1 translation lemma). Anything new that claims
      existence, a disproof, or a result overlapping the twisted no-go: **pause paid runs and tell the user.**
-   - Literature scan every few reviews (arXiv/Zenodo/Palomar for "AME(8,4)"); known: Fan et al. Nov 2026 (no qubit-pair
-     stabilizer AME(8,4)), Jung 2026 Zenodo 24978729, arXiv 2603.18193, 2603.13442, Angles Munne-Huber 2603.19901.
+   - **Literature scan every review** (user, 2026-12-21): arXiv new submissions mentioning AME(8,4), absolutely maximally
+     entangled states of 8 ququarts, or 4-uniform states with n=8, d=4 (e.g. arXiv listing/search API, quant-ph and math.CO);
+     MathOverflow, Math StackExchange and Quantum Computing SE threads; Zenodo and the Palomar registry; the problem's references
+     (OQP 35 page, Huber–Wyderka AME table, the board links). Log any new paper or post that answers the question or
+     materially helps in LEARNINGS.md; if one settles AME(8,4) or the twisted no-go, pause paid runs and tell the user.
+     Known as of 2026-12-21: Fan et al. Nov 2026 (no qubit-pair stabilizer AME(8,4)), Jung 2026 Zenodo 24978729,
+     arXiv 2603.18193, 2603.13442, Angles Munne–Huber 2603.19901 (and 2408.10323).
 
 1. Check for candidate hits in the leaderboard, worker notices, `evo/cold/**/HIT-*.json` and
    `teams/**/HIT-*.json`.
