@@ -847,3 +847,12 @@ through codes that contain the reference.
 generators, odd Z4 phases) and non-additive CWS codes. Spend about 28,180 of 41,000.
 
 **2026-12-21 05:05 Pacific, scheduled review.** No hits; incumbent 2√3−3 (sha 6880649225bf) unchanged. Round 3 `a6acfa24` at 47 of 120 minutes: Z4 family 1,651 codes, CWS 1,843 codes, best 0.46410161513775516 (tie). Proof run `84ec098c` drafting (Opus, 75 minutes so far; it wrote orbit/kernel data, and kernels.npz at 657 MB is git-ignored). Streaks: approach #6 = 2, overall 14. Spend about 28,200 + in-flight of 41,000.
+
+**2026-12-21 ~06:20 Pacific: approach #6 round 3 `a6acfa24` complete (142 credits). Flat.** Z4-qudit stabilizer codes: 4,353 codes (1,484 with no
+stabilizer of site weight below 5), best about 0.65–0.70. Non-additive CWS: 4,830 codes, best about 0.80–0.85. The verified state was the re-scored
+incumbent (tie, not new). **Approach #6 retired after 3 flat rounds; overall streak 15.** Lesson: removing low-weight stabilizers is
+not enough; these generic codes sit far above the record (≥0.2 worse). Generation by random walk plus greedy cover has no gradient toward 0.464.
+**Approach #7: landscape mapping**, `acdc02d6` (limit 2,000, 120 minutes, 4 threads per team): saddle-map (Astra) runs Hessian and dimer saddle
+searches out of psi*'s basin; path-map (Opus) runs LU-aligned NEB paths between the stored deep minima and psi*'s automorphism images.
+Rationale: every prior search was blind descent or structured generation. Mapping passes out of the strict local minimum is untried.
+Spend about 28,350 of 41,000 plus in-flight.

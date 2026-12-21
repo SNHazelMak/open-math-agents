@@ -381,3 +381,4 @@
 
 - **Sector-refined diagonal LP for C3** (b6f17083): feasible with an exact rational point; no Farkas certificate exists for T-orbit-refined weight/shadow/Bell enumerators + translated coset tests. Do not retry linear diagonal tests.
 - **Binary F2-pair stabilizer census** (da99054c, ~99.7k proposals, k=2..5): best only ties 2√3−3 via sub/supercodes of the reference; stop random/perturbed-graph/walk proposals in this family.
+- **Z4-qudit stabilizer + non-additive CWS census** (a6acfa24, ~9.2k codes): best Z4 ~0.65–0.70, CWS ~0.80–0.85; far above 2√3−3. Do not repeat random-walk/greedy-cover code generation.
