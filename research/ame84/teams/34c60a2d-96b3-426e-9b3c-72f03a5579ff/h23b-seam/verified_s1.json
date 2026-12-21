@@ -1,0 +1,11 @@
+{
+  "team": "h23b-seam",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.7345443488480841,
+  "mean_err": 0.73435758287281,
+  "sha256": "24aab0900e42eb6c546fb350e8659d70a8d858300e60f1669cc1691107aaa70e",
+  "beats_incumbent": false,
+  "hit": false
+}

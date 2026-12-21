@@ -785,3 +785,16 @@ Round 2 of approach #5 launched: H31 (AME(8,5) continuation, Sol), H32b (closed 
   confined to one site; split-site deletions remain open. Best 0.7457.
 Dead ends recorded. Streaks: approach #5 **2**, overall **11**. Round 3 launched with the tournament's remaining survivors (H22b, H24, H23b) to close
 out its list; if it is flat, switch approach.
+
+**2026-12-21 ~01:10 Pacific: team test `34c60a2d` complete (324 credits), round 3 of approach #5, flat. Approach #5 retired.**
+- **H22b (Opus):** twisted PSL(2,7) sector (432 coordinates, 96 forced zeros, cut orbits 21/7/7): best about 0.7309; no state saved.
+- **H24 (Sol):** collective-A5 commutant (1,093 parameters, one protected cut). Exact: every balanced cut of an H24 state has at most five
+  singular values of multiplicity one. Smoke 0.8645 restricted / 0.8155 released; the saved state is the record copy (no gain).
+- **H23b (Astra):** PK-symmetric seam family from the 34-flat graph: best 0.7345. Verified lesson: with a symmetry-invariant objective, plain
+  descent from a symmetric state never leaves the symmetric set, so add an explicit kick before releasing.
+Streaks: approach #5 **3**, overall **12**, so switch.
+
+**Approach #6: large-scale symmetry-free code census** (run `95618e7d`, 1 team, 2 sessions × 120 minutes, 6 threads, limit 900). Evidence:
+the record is a non-stabilizer logical state of a [[16,3]] stabilizer code; H13's encoded minimax costs microseconds per code, but only
+1,265 symmetric codes and ψ\*'s neighbours or supercodes were ever sampled. CPU is free, so this run samples tens of thousands of random
+codes (k = 2–5, site distance ≥ 5) for very few credits. Each session = one round.

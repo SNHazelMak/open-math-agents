@@ -1,0 +1,32 @@
+# H24 — collective A5 with one protected cut
+
+## Session 1 plan
+
+Build the zero-sum permutation representation and its four-site isotypic bases using character projectors and real group-algebra intertwiners. Construct the protected flattening as `16 M = Q (direct sum of I_d tensor U_m) Q^T`. Test the Bell identity, finite-group twirl, synthetic 34-flat graph, and directional derivatives. Screen the record, optional allowed shared state, and the synthesized H21 graph across all 35 protected cuts; also screen Haar, real orthogonal, near-Bell, site-permutation, and gauged warm starts. Select starts across source classes, then optimize with annealed smooth-max Riemannian CG and polar retraction, branching from promising endpoints. Release the best and several runners-up to unrestricted sphere CG. Record official scores, per-cut SVD diagnostics, and stage counts in `progress.jsonl`; save best-of-stage, plus the best overall in `best_state.npy`, atomically. The unrestricted clock includes both the floor study and release, stops taking steps after 42 minutes, and leaves time for final diagnostics before the 45-minute kill.
+
+Run from `research\ame84` (PowerShell):
+
+```powershell
+$py = 'C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\python.exe'
+$team = 'teams\34c60a2d-96b3-426e-9b3c-72f03a5579ff\h24-a5-commutant'
+& $py -B "$team\h24.py" --seed 2401093
+& $py -B "$team\h24.py" --smoke
+& $py -B "$team\h24.py" --controls-only
+& $py -B -c 'import sys,numpy as np; from engine.core import Problem; a=np.load(sys.argv[1],allow_pickle=False); print(a.shape,np.linalg.norm(a),Problem(8,4).metrics(a)["max_err"])' "$team\best_state.npy"
+```
+
+The smoke and controls-only commands write under `smoke\`; to rescore their artifacts, substitute e.g. `"$team\smoke\best_family.npy"` in the last command. Smoke iteration counts depend on machine speed; the control assertions do not. The SVD fingerprint hashes the lexicographically sorted array of cut spectra after rounding the scaled singular values to seven decimal places. It is a diagnostic, not a certificate of local-unitary equivalence.
+
+## Findings before unattended execution
+
+- **Verified (exact):** The five conjugacy classes have sizes `(1,15,20,12,12)` and the fourth tensor power has characters `(256,0,1,1,1)`. Character inner products in integer arithmetic over `Z[phi]` give `(5,13,13,17,21)`, so the dimensions sum to 256 and the unitary parameter count is 1093. A real orthogonal action on each side means the state is invariant exactly when its flattening commutes with that action. For a protected cut the five unitary blocks give `256 M M† = I`; an invariant singleton density commutes with the irreducible four-dimensional action, hence is `I/4`. Reproduce the character and generator assertions with `--controls-only`.
+- **Verified (exact):** The same decomposition applies to *every* balanced cut, even the unprotected cuts, after reordering parties: each singular value from a multiplicity block is repeated by the dimension of that irrep. In particular, at most five distinct singular values in any cut can have multiplicity one. Also the pre-polar twirl norm cannot depend on the protected cut: the matrix conjugation twirl is the same eight-site collective-action average in any flattening, and flattening preserves Frobenius norm. Distinct cut scores after polar projection are not contradictory. Reproduce the matrix twirl check with `--controls-only`, and compare the `screen` records under `--smoke`.
+- **Verified (re-scored):** `--smoke` passed twice. Identity blocks reconstruct four Bell pairs and score `15.968719422671315`; the procedural graph scores `3.872983346207417` with 34 SVD-flat cuts. On the arbitrary-block control, the Frobenius commutator and protected Gram residuals are `1.29e-14` and `3.21e-15` (both scaled by 1/16). The block projection matches the direct 60-term twirl to `2.23e-15` Frobenius norm. Analytic directional derivatives in the family and in the full space agree with centered finite differences to `2.2e-10` or better. Reproduce with `--controls-only` or `--smoke`; see `controls`.
+- **Verified (re-scored):** `--smoke` re-scores the record as `0.46410161513775494`. Its raw projections onto protected cuts 0, 16, and 34 score `1.04024`, `1.03141`, and `1.06949` after block polar projection, with pre-polar norm `0.128129` for all three. The score ordering is not captured by the common twirl norm. Reproduce with `--smoke`; see `warm` and `screen`.
+- **Numerical:** The final bounded smoke screened 10 starts, completed two restricted endpoints (17 steps), then one release (9 steps). It landed at `0.8644769854836037` in H24 and `0.8155335384205786` released; neither beat the record. Both stage files and the overall file were independently re-scored after verifying shape and unit norm. The best restricted smoke endpoint has generator and protected Gram defects `1.27e-14` and `3.29e-15`, with all-cut SVD max differing from the official score by `8.9e-16`. Reproduce with `--smoke`, the rescore command, and the `family_final` / `release_final` events. These short endpoints are controls, not estimates of the H24 floor.
+
+- **Verified (exact / re-scored):** job controls passed; character multiplicities `(5, 13, 13, 17, 21)`, dimension 1093; Bell control `15.9687194227`; graph control `3.87298334621`. Reproduce with `--smoke`; see the `controls` record.
+
+- **Numerical floor study:** family minimum 0.784198295315 with {'screen_record': 35, 'screen_graph': 35, 'screen_haar': 8, 'screen_orthogonal': 8, 'screen_near-bell': 8, 'screen_mixed-gauge': 8, 'screen_shared-gauge': 8, 'screen_permutation': 8, 'family_endpoints': 29, 'family_steps': 1578, 'family_branches': 10}; this is a sampled minimum, not a lower bound. Reproduce with the job command; see `floor_study` and `family_final`.
+
+- **Verified (re-scored):** final minima `{'overall': 0.46410161513775494, 'family': 0.784198295314578, 'release': 0.7300150478318467}`; counts `{'screen_record': 35, 'screen_graph': 35, 'screen_haar': 8, 'screen_orthogonal': 8, 'screen_near-bell': 8, 'screen_mixed-gauge': 8, 'screen_shared-gauge': 8, 'screen_permutation': 8, 'family_endpoints': 29, 'family_steps': 1578, 'family_branches': 10, 'release_endpoints': 9, 'release_steps': 1355}`. Reproduce with the job command and rescore the saved artifacts. Final SVD cross-checks and cut fingerprints are in `progress.jsonl`.

@@ -1,0 +1,225 @@
+23:08:20 === SMOKE ===
+23:08:20 control incumbent engine=0.4641016151378 mine=0.4641016151378 ok=True
+23:08:20 <G|P|G> = -1.000000 (need +-1)
+23:08:24 FP smoke_seed: max=3.872983 engine=3.872983 prot=0.0e+00 bad=3.8730 rank=16 kr=0.0e+00 pair=1.9e-16 flat=34 atmax=1 hash=88abf8b7b47c
+23:08:27 FP smoke_swap15: max=3.872983 engine=3.872983 prot=0.0e+00 bad=0.0000 rank=256 kr=0.0e+00 pair=1.9e-16 flat=34 atmax=1 hash=88abf8b7b47c
+23:08:31 FP smoke_blend12: max=3.449638 engine=3.449638 prot=2.1e-15 bad=0.7071 rank=256 kr=3.1e-15 pair=2.8e-17 flat=1 atmax=1 hash=a415cb8a61da
+23:08:34 FP smoke_blend21: max=3.449638 engine=3.449638 prot=2.1e-15 bad=3.4496 rank=160 kr=2.8e-15 pair=4.9e-17 flat=1 atmax=1 hash=a415cb8a61da
+23:08:35 grad check fd=0.00630786 analytic=0.00630786
+23:08:35 retraction: kramers=3.4e-15 prot=3.3e-15
+23:08:40 FP smoke_randsym: max=3.447988 engine=3.447988 prot=3.3e-15 bad=0.7072 rank=256 kr=3.4e-15 pair=2.6e-16 flat=1 atmax=1 hash=3b3882a9ef3c
+23:08:44 FP smoke_phase_seed: max=1.275751 engine=1.275751 prot=2.0e-15 bad=1.0863 rank=256 kr=2.4e-15 pair=2.5e-16 flat=1 atmax=1 hash=bf8eb0166ff4
+23:09:15   [smoke-constrained] it=61 max=1.848023 best=1.848021 t=1.50e-02 eta=6.4e-03
+23:09:20   [smoke-constrained] done it=71 best=1.84802150 t=1.5e-02
+23:09:50   [smoke-free] it=88 max=1.080436 best=1.076514 t=3.00e-02 eta=5.8e-02
+23:09:55   [smoke-free] done it=104 best=1.01077689 t=3.0e-02
+23:09:55 smoke 35s: constrained=1.848021 free=1.010777
+23:09:57 FP smoke_constrained_blend12: max=1.848021 engine=1.848021 prot=7.0e-15 bad=1.8480 rank=256 kr=3.0e-15 pair=5.3e-17 flat=1 atmax=1 hash=2ea2a3803a49
+23:09:57 SAVED best_state.npy engine max_err=1.8480214985 smoke
+23:09:57 smoke total 97.7s
+--- pipeline test (--minutes 0.6) ---
+23:11:46 === RUN minutes=0.6 seed=1 ===
+23:11:46 <G|P|G>=-1.0000
+23:11:49 FP start_blend12: max=3.449638 engine=3.449638 prot=1.5e-15 bad=0.7071 rank=256 kr=0.0e+00 pair=2.8e-17 flat=1 atmax=1 hash=a415cb8a61da
+23:11:54 FP start_blend21: max=3.449638 engine=3.449638 prot=1.5e-15 bad=3.4496 rank=160 kr=0.0e+00 pair=2.8e-17 flat=1 atmax=1 hash=a415cb8a61da
+23:11:59 FP start_seed_ph0: max=1.310079 engine=1.310079 prot=3.5e-16 bad=0.9730 rank=256 kr=0.0e+00 pair=2.1e-16 flat=1 atmax=1 hash=fd2b2e1e2996
+23:12:04 FP start_swap15_ph1: max=1.205818 engine=1.205818 prot=3.5e-16 bad=1.1078 rank=256 kr=0.0e+00 pair=1.8e-16 flat=1 atmax=1 hash=52975ea67dfe
+23:12:09 FP start_blend12_ph2: max=1.201199 engine=1.201199 prot=2.7e-15 bad=1.1724 rank=256 kr=0.0e+00 pair=1.9e-16 flat=1 atmax=1 hash=c0cae938b00e
+23:12:13 FP start_blend21_ph3: max=1.246216 engine=1.246216 prot=1.5e-15 bad=1.0178 rank=256 kr=0.0e+00 pair=2.7e-16 flat=1 atmax=1 hash=7fc68ab0ad2e
+23:12:17 FP start_seed_ph4: max=1.315669 engine=1.315669 prot=2.8e-16 bad=1.0163 rank=256 kr=0.0e+00 pair=2.2e-16 flat=1 atmax=1 hash=5ab283cfb47a
+23:12:21 FP start_swap15_ph5: max=1.206433 engine=1.206433 prot=2.7e-16 bad=1.1315 rank=256 kr=0.0e+00 pair=1.9e-16 flat=1 atmax=1 hash=6f371f549301
+23:12:21 SAVED best_state.npy engine max_err=3.2543958593 S1 blend12
+23:12:22   [S1 blend12] done it=6 best=1.92546856 t=3.0e-02
+23:12:23 SAVED best_state.npy engine max_err=1.9254685755 S1 blend12
+23:12:26 FP S1_blend12: max=1.925469 engine=1.925469 prot=5.6e-07 bad=1.9255 rank=256 kr=5.6e-07 pair=1.4e-09 flat=0 atmax=1 hash=419330b7c0d7
+23:12:28   [S1 blend21] done it=6 best=1.92546868 t=3.0e-02
+23:12:32 FP S1_blend21: max=1.925469 engine=1.925469 prot=5.6e-07 bad=1.6838 rank=160 kr=5.6e-07 pair=1.3e-09 flat=0 atmax=1 hash=419330b7c0d7
+23:12:34   [S1 seed_ph0] done it=4 best=1.13922274 t=3.0e-02
+23:12:34 SAVED best_state.npy engine max_err=1.1392227419 S1 seed_ph0
+23:12:39 FP S1_seed_ph0: max=1.139223 engine=1.139223 prot=5.6e-07 bad=0.9744 rank=256 kr=5.7e-07 pair=1.2e-09 flat=0 atmax=1 hash=a270bcde3d93
+23:12:41   [S1 swap15_ph1] done it=4 best=1.03682470 t=3.0e-02
+23:12:41 SAVED best_state.npy engine max_err=1.0368247529 S1 swap15_ph1
+23:12:45 FP S1_swap15_ph1: max=1.036825 engine=1.036825 prot=5.6e-07 bad=1.0219 rank=256 kr=5.6e-07 pair=1.2e-09 flat=0 atmax=1 hash=a27ed4a39981
+23:12:47   [S1 blend12_ph2] done it=4 best=1.03860974 t=3.0e-02
+23:12:50 FP S1_blend12_ph2: max=1.038610 engine=1.038610 prot=5.7e-07 bad=1.0253 rank=256 kr=5.7e-07 pair=1.7e-09 flat=0 atmax=1 hash=c6b14a40aefb
+23:12:52   [S1 blend21_ph3] done it=5 best=1.04519916 t=3.0e-02
+23:12:56 FP S1_blend21_ph3: max=1.045199 engine=1.045199 prot=5.7e-07 bad=1.0242 rank=256 kr=5.7e-07 pair=1.2e-09 flat=0 atmax=1 hash=4706c77a09ef
+23:12:57   [S1 seed_ph4] done it=4 best=1.13665199 t=3.0e-02
+23:13:01 FP S1_seed_ph4: max=1.136652 engine=1.136652 prot=5.7e-07 bad=1.0077 rank=256 kr=5.7e-07 pair=1.2e-09 flat=0 atmax=1 hash=8023e4361f0e
+23:13:03 SAVED best_state.npy engine max_err=1.0137305455 S1 swap15_ph5
+23:13:03   [S1 swap15_ph5] done it=5 best=1.01373053 t=3.0e-02
+23:13:07 FP S1_swap15_ph5: max=1.013731 engine=1.013731 prot=5.7e-07 bad=0.9894 rank=256 kr=5.6e-07 pair=1.2e-09 flat=0 atmax=1 hash=331308ccd5a5
+23:13:07 S1 ranking: swap15_ph5=1.01373, swap15_ph1=1.03682, blend12_ph2=1.03861, blend21_ph3=1.04520, seed_ph4=1.13665, seed_ph0=1.13922, blend12=1.92547, blend21=1.92547
+23:13:07 S1 floor histogram edges [0.0, 0.4641, 0.5, 0.55, 0.6, 0.65, 0.7, 0.8, 1.0, 2.0, 10.0] counts [0, 0, 0, 0, 0, 0, 0, 0, 8, 0]
+23:13:07   [S2 swap15_ph5] done it=0 best=1.01373053 t=1.0e-02
+23:13:11 FP S2_swap15_ph5: max=1.013731 engine=1.013731 prot=4.0e-07 bad=0.9894 rank=256 kr=0.0e+00 pair=2.1e-16 flat=0 atmax=1 hash=331308ccd5a5
+23:13:11   [S2 swap15_ph1] done it=0 best=1.03682470 t=1.0e-02
+23:13:16 FP S2_swap15_ph1: max=1.036825 engine=1.036825 prot=4.0e-07 bad=1.0219 rank=256 kr=0.0e+00 pair=2.1e-16 flat=0 atmax=1 hash=a27ed4a39981
+23:13:16   [S2 blend12_ph2] done it=0 best=1.03860974 t=1.0e-02
+23:13:20 FP S2_blend12_ph2: max=1.038610 engine=1.038610 prot=4.0e-07 bad=1.0253 rank=256 kr=0.0e+00 pair=2.1e-16 flat=0 atmax=1 hash=c6b14a40aefb
+23:13:23 SAVED best_state.npy engine max_err=0.8413316671 S3 swap15_ph5
+23:13:24   [S3 release swap15_ph5] done it=21 best=0.82986808 t=5.0e-03
+23:13:24 SAVED best_state.npy engine max_err=0.8298680550 S3 swap15_ph5
+23:13:29 FP S3_release_swap15_ph5: max=0.829868 engine=0.829868 prot=6.2e-01 bad=0.8110 rank=256 kr=4.1e-07 pair=6.1e-10 flat=0 atmax=1 hash=1a958fc0c69a
+23:13:32   [S3 release swap15_ph1] done it=23 best=0.83503145 t=5.0e-03
+23:13:36 FP S3_release_swap15_ph1: max=0.835032 engine=0.835032 prot=6.2e-01 bad=0.8283 rank=256 kr=4.3e-07 pair=7.3e-10 flat=0 atmax=1 hash=9c700e47bc48
+23:13:40   [S3 release blend12_ph2] done it=23 best=0.83819270 t=5.0e-03
+23:13:45 FP S3_release_blend12_ph2: max=0.838193 engine=0.838193 prot=6.9e-01 bad=0.7695 rank=256 kr=5.0e-07 pair=9.8e-10 flat=0 atmax=1 hash=38956dcadd9d
+23:13:45 === END best engine max_err=0.8298680550 below_record=False elapsed=119s ===
+--- end of pre-job tests; the 45-min job starts below ===
+23:14:35 === RUN minutes=43.0 seed=23 ===
+23:14:36 <G|P|G>=-1.0000
+23:14:42 FP start_blend12: max=3.449638 engine=3.449638 prot=1.5e-15 bad=0.7071 rank=256 kr=0.0e+00 pair=2.8e-17 flat=1 atmax=1 hash=a415cb8a61da
+23:14:50 FP start_blend21: max=3.449638 engine=3.449638 prot=1.5e-15 bad=3.4496 rank=160 kr=0.0e+00 pair=2.8e-17 flat=1 atmax=1 hash=a415cb8a61da
+23:14:56 FP start_seed_ph0: max=1.342873 engine=1.342873 prot=3.9e-16 bad=1.0175 rank=256 kr=0.0e+00 pair=1.9e-16 flat=1 atmax=1 hash=80e7298980bd
+23:15:01 FP start_swap15_ph1: max=1.240976 engine=1.240976 prot=2.7e-16 bad=1.0991 rank=256 kr=0.0e+00 pair=2.7e-16 flat=1 atmax=1 hash=c9a114d328d4
+23:15:06 FP start_blend12_ph2: max=1.292820 engine=1.292820 prot=6.5e-15 bad=1.1019 rank=256 kr=0.0e+00 pair=2.3e-16 flat=1 atmax=1 hash=c366842222ee
+23:15:08 FP start_blend21_ph3: max=1.202062 engine=1.202062 prot=5.7e-15 bad=0.9967 rank=256 kr=0.0e+00 pair=2.5e-16 flat=1 atmax=1 hash=f23d5433df9d
+23:15:10 FP start_seed_ph4: max=1.290772 engine=1.290772 prot=2.8e-16 bad=1.0416 rank=256 kr=0.0e+00 pair=2.2e-16 flat=1 atmax=1 hash=ec9265fa3852
+23:15:12 FP start_swap15_ph5: max=1.261777 engine=1.261777 prot=5.6e-16 bad=1.1434 rank=256 kr=0.0e+00 pair=2.1e-16 flat=1 atmax=1 hash=e637c3921b0c
+23:15:13 SAVED best_state.npy engine max_err=3.2543958593 S1 blend12
+23:15:30   [S1 blend12] done it=221 best=1.84467876 t=1.2e-04
+23:15:30 SAVED best_state.npy engine max_err=1.8446780157 S1 blend12
+23:15:33 FP S1_blend12: max=1.844678 engine=1.844678 prot=2.4e-07 bad=1.8447 rank=256 kr=1.0e-07 pair=4.9e-10 flat=0 atmax=2 hash=9ade3898a356
+23:16:01   [S1 blend21] done it=223 best=1.84467900 t=1.2e-04
+23:16:04 FP S1_blend21: max=1.844678 engine=1.844678 prot=2.8e-07 bad=1.8446 rank=160 kr=1.1e-07 pair=5.9e-10 flat=0 atmax=2 hash=9ade3898a356
+23:16:05 SAVED best_state.npy engine max_err=1.2771076344 S1 seed_ph0
+23:16:25 SAVED best_state.npy engine max_err=0.7973383047 S1 seed_ph0
+23:16:35   [S1 seed_ph0] it=81 max=0.792686 best=0.792686 t=3.00e-02 eta=1.2e+00
+23:16:46 SAVED best_state.npy engine max_err=0.7893182589 S1 seed_ph0
+23:17:05   [S1 seed_ph0] it=154 max=0.789992 best=0.787359 t=3.00e-02 eta=1.1e+00
+23:17:06 SAVED best_state.npy engine max_err=0.7872500457 S1 seed_ph0
+23:17:26 SAVED best_state.npy engine max_err=0.7847868306 S1 seed_ph0
+23:17:35   [S1 seed_ph0] it=226 max=0.784026 best=0.784026 t=3.00e-02 eta=7.1e-01
+23:17:50 SAVED best_state.npy engine max_err=0.7834867153 S1 seed_ph0
+23:17:58   [S1 seed_ph0] done it=276 best=0.78316659 t=3.0e-02
+23:17:58 SAVED best_state.npy engine max_err=0.7831665704 S1 seed_ph0
+23:18:03 FP S1_seed_ph0: max=0.783167 engine=0.783167 prot=5.7e-07 bad=0.7818 rank=256 kr=5.7e-07 pair=1.2e-09 flat=0 atmax=1 hash=0b86c5969b04
+23:18:34   [S1 swap15_ph1] it=54 max=0.799300 best=0.797828 t=3.00e-02 eta=1.2e+00
+23:19:04   [S1 swap15_ph1] it=110 max=0.789268 best=0.789268 t=3.00e-02 eta=8.7e-01
+23:19:34   [S1 swap15_ph1] it=161 max=0.788952 best=0.786920 t=3.00e-02 eta=7.1e-01
+23:19:57   [S1 swap15_ph1] done it=197 best=0.78512806 t=3.0e-02
+23:20:03 FP S1_swap15_ph1: max=0.785128 engine=0.785128 prot=5.7e-07 bad=0.7830 rank=256 kr=5.6e-07 pair=1.0e-09 flat=0 atmax=2 hash=841f69793f31
+23:20:33   [S1 blend12_ph2] it=48 max=0.798813 best=0.798813 t=3.00e-02 eta=9.9e-01
+23:21:05   [S1 blend12_ph2] it=96 max=0.792141 best=0.790371 t=3.00e-02 eta=7.2e-01
+23:21:35   [S1 blend12_ph2] it=171 max=0.786529 best=0.786123 t=3.00e-02 eta=5.1e-01
+23:21:56   [S1 blend12_ph2] done it=256 best=0.78374803 t=3.0e-02
+23:22:01 FP S1_blend12_ph2: max=0.783748 engine=0.783748 prot=5.7e-07 bad=0.7829 rank=256 kr=5.6e-07 pair=1.2e-09 flat=0 atmax=2 hash=193721247908
+23:22:32   [S1 blend21_ph3] it=64 max=0.795085 best=0.795085 t=3.00e-02 eta=8.9e-01
+23:23:02   [S1 blend21_ph3] it=121 max=0.789220 best=0.788965 t=3.00e-02 eta=9.3e-01
+23:23:32   [S1 blend21_ph3] it=170 max=0.785824 best=0.785824 t=3.00e-02 eta=1.0e+00
+23:23:54   [S1 blend21_ph3] done it=194 best=0.78454071 t=3.0e-02
+23:23:59 FP S1_blend21_ph3: max=0.784541 engine=0.784541 prot=5.7e-07 bad=0.7842 rank=256 kr=5.6e-07 pair=1.4e-09 flat=0 atmax=4 hash=702b3af4a04a
+23:24:29   [S1 seed_ph4] it=49 max=0.808076 best=0.801027 t=3.00e-02 eta=1.5e+00
+23:24:59   [S1 seed_ph4] it=74 max=0.793773 best=0.793644 t=3.00e-02 eta=6.3e-01
+23:25:29   [S1 seed_ph4] it=108 max=0.790326 best=0.790138 t=3.00e-02 eta=1.2e+00
+23:25:52   [S1 seed_ph4] done it=141 best=0.78793359 t=3.0e-02
+23:26:00 FP S1_seed_ph4: max=0.787934 engine=0.787934 prot=5.7e-07 bad=0.7873 rank=256 kr=5.7e-07 pair=1.2e-09 flat=0 atmax=1 hash=7215cfbe764d
+23:26:30   [S1 swap15_ph5] it=31 max=0.808241 best=0.808241 t=3.00e-02 eta=7.3e-01
+23:27:01   [S1 swap15_ph5] it=56 max=0.800143 best=0.799750 t=3.00e-02 eta=9.4e-01
+23:27:31   [S1 swap15_ph5] it=87 max=0.793629 best=0.792428 t=3.00e-02 eta=5.1e-01
+23:27:54   [S1 swap15_ph5] done it=107 best=0.78992498 t=3.0e-02
+23:28:08 FP S1_swap15_ph5: max=0.789925 engine=0.789925 prot=5.7e-07 bad=0.7892 rank=256 kr=5.6e-07 pair=1.2e-09 flat=0 atmax=1 hash=58415e936d4e
+23:28:08 S1 ranking: seed_ph0=0.78317, blend12_ph2=0.78375, blend21_ph3=0.78454, swap15_ph1=0.78513, seed_ph4=0.78793, swap15_ph5=0.78992, blend12=1.84468, blend21=1.84468
+23:28:08 S1 floor histogram edges [0.0, 0.4641, 0.5, 0.55, 0.6, 0.65, 0.7, 0.8, 1.0, 2.0, 10.0] counts [0, 0, 0, 0, 0, 0, 6, 0, 2, 0]
+23:28:09 SAVED best_state.npy engine max_err=0.7830917065 S2 seed_ph0
+23:28:40   [S2 seed_ph0] it=30 max=0.782932 best=0.782278 t=1.00e-02 eta=1.5e+00
+23:28:48 SAVED best_state.npy engine max_err=0.7822581419 S2 seed_ph0
+23:29:11   [S2 seed_ph0] it=52 max=0.782419 best=0.782179 t=1.00e-02 eta=5.6e-01
+23:29:14 SAVED best_state.npy engine max_err=0.7821409014 S2 seed_ph0
+23:29:34 SAVED best_state.npy engine max_err=0.7820627676 S2 seed_ph0
+23:29:41   [S2 seed_ph0] it=74 max=0.783197 best=0.782063 t=1.00e-02 eta=6.3e-01
+23:29:56 SAVED best_state.npy engine max_err=0.7819447082 S2 seed_ph0
+23:30:12   [S2 seed_ph0] it=99 max=0.782684 best=0.781868 t=1.00e-02 eta=8.1e-01
+23:30:21 SAVED best_state.npy engine max_err=0.7817977434 S2 seed_ph0
+23:30:43   [S2 seed_ph0] it=135 max=0.781788 best=0.781652 t=1.00e-02 eta=3.7e-01
+23:30:44 SAVED best_state.npy engine max_err=0.7816417375 S2 seed_ph0
+23:31:04 SAVED best_state.npy engine max_err=0.7814500284 S2 seed_ph0
+23:31:13   [S2 seed_ph0] it=163 max=0.781834 best=0.781450 t=1.00e-02 eta=5.4e-01
+23:31:37 SAVED best_state.npy engine max_err=0.7813015081 S2 seed_ph0
+23:31:44   [S2 seed_ph0] it=195 max=0.781437 best=0.781301 t=1.00e-02 eta=4.3e-01
+23:32:10 SAVED best_state.npy engine max_err=0.7812684858 S2 seed_ph0
+23:32:14   [S2 seed_ph0] it=218 max=0.781782 best=0.781268 t=1.00e-02 eta=7.4e-01
+23:32:34 SAVED best_state.npy engine max_err=0.7811419323 S2 seed_ph0
+23:32:44   [S2 seed_ph0] it=247 max=0.781489 best=0.781074 t=1.00e-02 eta=5.4e-01
+23:32:54 SAVED best_state.npy engine max_err=0.7810082494 S2 seed_ph0
+23:33:15   [S2 seed_ph0] it=272 max=0.781452 best=0.780993 t=1.00e-02 eta=6.9e-01
+23:33:19 SAVED best_state.npy engine max_err=0.7809762580 S2 seed_ph0
+23:33:33   [S2 seed_ph0] done it=287 best=0.78093988 t=1.0e-02
+23:33:34 SAVED best_state.npy engine max_err=0.7809398595 S2 seed_ph0
+23:33:43 FP S2_seed_ph0: max=0.780940 engine=0.780940 prot=5.6e-07 bad=0.7804 rank=256 kr=5.6e-07 pair=1.0e-09 flat=0 atmax=1 hash=17b2dbd4eb59
+23:34:14   [S2 blend12_ph2] it=28 max=0.782647 best=0.782622 t=1.00e-02 eta=6.5e-01
+23:34:45   [S2 blend12_ph2] it=54 max=0.782564 best=0.782525 t=1.00e-02 eta=4.2e-01
+23:35:15   [S2 blend12_ph2] it=77 max=0.785854 best=0.782357 t=1.00e-02 eta=7.1e-01
+23:35:46   [S2 blend12_ph2] it=103 max=0.782185 best=0.782118 t=1.00e-02 eta=4.6e-01
+23:36:17   [S2 blend12_ph2] it=133 max=0.782352 best=0.781903 t=1.00e-02 eta=1.5e+00
+23:36:47   [S2 blend12_ph2] it=173 max=0.783826 best=0.781546 t=1.00e-02 eta=1.1e+00
+23:37:18   [S2 blend12_ph2] it=199 max=0.781430 best=0.781430 t=1.00e-02 eta=7.3e-01
+23:37:49   [S2 blend12_ph2] it=221 max=0.781832 best=0.781299 t=1.00e-02 eta=8.4e-01
+23:38:20   [S2 blend12_ph2] it=250 max=0.781401 best=0.781102 t=1.00e-02 eta=6.0e-01
+23:38:50   [S2 blend12_ph2] it=277 max=0.781090 best=0.781059 t=1.00e-02 eta=5.8e-01
+23:39:04 SAVED best_state.npy engine max_err=0.7809161427 S2 blend12_ph2
+23:39:08   [S2 blend12_ph2] done it=296 best=0.78091615 t=1.0e-02
+23:39:20 FP S2_blend12_ph2: max=0.780916 engine=0.780916 prot=5.6e-07 bad=0.7806 rank=256 kr=5.6e-07 pair=1.3e-09 flat=0 atmax=4 hash=9562257318b8
+23:39:50   [S2 blend21_ph3] it=26 max=0.784239 best=0.783827 t=1.00e-02 eta=8.7e-01
+23:40:21   [S2 blend21_ph3] it=53 max=0.784454 best=0.783657 t=1.00e-02 eta=8.3e-01
+23:40:51   [S2 blend21_ph3] it=163 max=0.782785 best=0.782592 t=1.00e-02 eta=5.4e-01
+23:41:21   [S2 blend21_ph3] it=263 max=0.783719 best=0.781992 t=1.00e-02 eta=1.5e+00
+23:41:51   [S2 blend21_ph3] it=322 max=0.782142 best=0.781529 t=1.00e-02 eta=1.1e+00
+23:42:21   [S2 blend21_ph3] it=383 max=0.781291 best=0.781124 t=1.00e-02 eta=6.6e-01
+23:42:50 SAVED best_state.npy engine max_err=0.7809054393 S2 blend21_ph3
+23:42:52   [S2 blend21_ph3] it=434 max=0.781238 best=0.780905 t=1.00e-02 eta=5.5e-01
+23:43:20 SAVED best_state.npy engine max_err=0.7807317947 S2 blend21_ph3
+23:43:22   [S2 blend21_ph3] it=476 max=0.780715 best=0.780715 t=1.00e-02 eta=9.5e-01
+23:43:53   [S2 blend21_ph3] it=519 max=0.781023 best=0.780556 t=1.00e-02 eta=8.2e-01
+23:43:58 SAVED best_state.npy engine max_err=0.7805028972 S2 blend21_ph3
+23:44:23 SAVED best_state.npy engine max_err=0.7804068795 S2 blend21_ph3
+23:44:23   [S2 blend21_ph3] it=559 max=0.780390 best=0.780390 t=1.00e-02 eta=6.3e-01
+23:44:44   [S2 blend21_ph3] done it=597 best=0.78033048 t=1.0e-02
+23:44:44 SAVED best_state.npy engine max_err=0.7803305099 S2 blend21_ph3
+23:44:54 FP S2_blend21_ph3: max=0.780331 engine=0.780331 prot=5.7e-07 bad=0.7802 rank=256 kr=5.7e-07 pair=1.2e-09 flat=0 atmax=4 hash=239b4ad72318
+23:45:04 SAVED best_state.npy engine max_err=0.7535962643 S3 blend21_ph3
+23:45:24   [S3 release blend21_ph3] it=124 max=0.748439 best=0.747526 t=5.00e-03 eta=1.2e-01
+23:45:25 SAVED best_state.npy engine max_err=0.7469611245 S3 blend21_ph3
+23:45:46 SAVED best_state.npy engine max_err=0.7434774660 S3 blend21_ph3
+23:45:55   [S3 release blend21_ph3] it=238 max=0.742860 best=0.742735 t=5.00e-03 eta=1.3e-01
+23:46:07 SAVED best_state.npy engine max_err=0.7412476557 S3 blend21_ph3
+23:46:25   [S3 release blend21_ph3] it=352 max=0.740736 best=0.740358 t=5.00e-03 eta=1.4e-01
+23:46:30 SAVED best_state.npy engine max_err=0.7400163503 S3 blend21_ph3
+23:46:51 SAVED best_state.npy engine max_err=0.7389546694 S3 blend21_ph3
+23:46:55   [S3 release blend21_ph3] it=473 max=0.739337 best=0.738955 t=5.00e-03 eta=2.8e-01
+23:47:14 SAVED best_state.npy engine max_err=0.7380578496 S3 blend21_ph3
+23:47:25   [S3 release blend21_ph3] it=603 max=0.738240 best=0.737705 t=5.00e-03 eta=2.7e-01
+23:47:34 SAVED best_state.npy engine max_err=0.7368714275 S3 blend21_ph3
+23:47:55 SAVED best_state.npy engine max_err=0.7358999209 S3 blend21_ph3
+23:47:55   [S3 release blend21_ph3] it=898 max=0.736189 best=0.735900 t=5.00e-03 eta=2.4e-01
+23:48:15 SAVED best_state.npy engine max_err=0.7354662364 S3 blend21_ph3
+23:48:25   [S3 release blend21_ph3] it=1064 max=0.735348 best=0.735286 t=5.00e-03 eta=3.2e-01
+23:48:36 SAVED best_state.npy engine max_err=0.7350399754 S3 blend21_ph3
+23:48:56   [S3 release blend21_ph3] it=1245 max=0.734941 best=0.734762 t=5.00e-03 eta=2.6e-01
+23:48:56 SAVED best_state.npy engine max_err=0.7347133689 S3 blend21_ph3
+23:48:58   [S3 release blend21_ph3] done it=1257 best=0.73471332 t=5.0e-03
+23:49:04 FP S3_release_blend21_ph3: max=0.734713 engine=0.734713 prot=7.3e-01 bad=0.7345 rank=256 kr=3.3e-02 pair=3.7e-05 flat=0 atmax=6 hash=db4cd311aa34
+23:49:34   [S3 release blend12_ph2] it=147 max=0.747786 best=0.746960 t=5.00e-03 eta=2.0e-01
+23:50:04   [S3 release blend12_ph2] it=265 max=0.743885 best=0.742705 t=5.00e-03 eta=3.6e-01
+23:50:35   [S3 release blend12_ph2] it=386 max=0.740529 best=0.740342 t=5.00e-03 eta=2.5e-01
+23:51:05   [S3 release blend12_ph2] it=494 max=0.739150 best=0.739018 t=5.00e-03 eta=2.1e-01
+23:51:35   [S3 release blend12_ph2] it=617 max=0.738059 best=0.737998 t=5.00e-03 eta=3.3e-01
+23:52:05   [S3 release blend12_ph2] it=738 max=0.737296 best=0.737099 t=5.00e-03 eta=2.3e-01
+23:52:35   [S3 release blend12_ph2] it=864 max=0.736283 best=0.736244 t=5.00e-03 eta=3.9e-01
+23:53:05   [S3 release blend12_ph2] it=990 max=0.736004 best=0.735702 t=5.00e-03 eta=2.3e-01
+23:53:08   [S3 release blend12_ph2] done it=997 best=0.73564404 t=5.0e-03
+23:53:15 FP S3_release_blend12_ph2: max=0.735644 engine=0.735644 prot=7.3e-01 bad=0.7355 rank=256 kr=2.6e-02 pair=3.1e-05 flat=0 atmax=6 hash=fdfc64743780
+23:53:45   [S3 release seed_ph0] it=121 max=0.748617 best=0.748361 t=5.00e-03 eta=3.1e-01
+23:54:15   [S3 release seed_ph0] it=236 max=0.743070 best=0.743070 t=5.00e-03 eta=1.7e-01
+23:54:46   [S3 release seed_ph0] it=362 max=0.740780 best=0.740627 t=5.00e-03 eta=2.9e-01
+23:55:16   [S3 release seed_ph0] it=475 max=0.739296 best=0.739121 t=5.00e-03 eta=2.1e-01
+23:55:46   [S3 release seed_ph0] it=698 max=0.737941 best=0.737177 t=5.00e-03 eta=2.9e-01
+23:56:16   [S3 release seed_ph0] it=925 max=0.736236 best=0.735891 t=5.00e-03 eta=2.3e-01
+23:56:46   [S3 release seed_ph0] it=1079 max=0.735160 best=0.735160 t=5.00e-03 eta=1.9e-01
+23:57:12 SAVED best_state.npy engine max_err=0.7347019520 S3 seed_ph0
+23:57:16   [S3 release seed_ph0] it=1234 max=0.734765 best=0.734643 t=5.00e-03 eta=2.4e-01
+23:57:19   [S3 release seed_ph0] done it=1247 best=0.73454428 t=5.0e-03
+23:57:19 SAVED best_state.npy engine max_err=0.7345443488 S3 seed_ph0
+23:57:24 FP S3_release_seed_ph0: max=0.734544 engine=0.734544 prot=7.3e-01 bad=0.7344 rank=256 kr=3.6e-02 pair=4.3e-05 flat=0 atmax=5 hash=245f4f20c380
+23:57:24 === END best engine max_err=0.7345443488 below_record=False elapsed=2569s ===

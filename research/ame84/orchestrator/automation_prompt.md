@@ -120,3 +120,5 @@ if search stalls, say so honestly and shift budget toward the proof lane.
    Retired 2026-12-20 16:00 after 3 flat rounds (H11, H13, H22, H23, H32 all ≥ 2√3 − 3). Overall streak 9. Next approach: pending the user's decision.
 
 5. **Fresh Co-Scientist tournament** (since 2026-12-20 16:15), informed by all dead ends: `ame84-cosci` run `b1ff2c77` (top 3), then a team test. It runs in parallel with the L3 QED proof run `53689d8c`.
+   Retired 2026-12-21 01:10 after 3 flat rounds (H34, H14, H11b, H31, H32b, H12, H22b, H24, H23b all ≥ 2√3 − 3). Overall streak 12.
+6. **Symmetry-free code census** (since 2026-12-21 01:10): `ame84-teams` run `95618e7d` (1 team, 2 sessions × 120 minutes; each session = one round).

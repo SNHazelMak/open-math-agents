@@ -375,3 +375,6 @@
 - [cosci b1ff2c77 H31, team d143c3b2, numerical] Continuation or compression from an exact AME(8,5) tensor: floor 0.7041 (dropping one level at sites 0, 1 already forces 0.5 on cut 0245|1367).
 - [cosci b1ff2c77 H32, team d143c3b2, numerical] Closed cube network of eight AME(4,4) tensors with U(4) bonds: released best 0.6256.
 - [cosci b1ff2c77 H12, team d143c3b2] Generalised CWS (k' >= 1): single-site deletions on graph 38 cannot give AME (verified spanning obstruction); split-site best 0.7457.
+- [cosci b1ff2c77 H22, team 34c60a2d] Twisted PSL(2,7) sector (432 coordinates): about 0.731.
+- [cosci b1ff2c77 H24, team 34c60a2d] Collective-A5 commutant (1,093 parameters): about 0.82-0.86 (at most 5 simple singular values per cut, exact).
+- [cosci b1ff2c77 H23, team 34c60a2d] PK-symmetric seam family from the 34-flat graph: 0.7345.
