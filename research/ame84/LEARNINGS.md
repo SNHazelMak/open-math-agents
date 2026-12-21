@@ -911,3 +911,5 @@ Exact section certificates exclude the archived nonnegative moments (3,168 force
 zero-fill extension to the full section fails PSD. A different signed completion remains possible, so C3 is open.
 **Next:** `9d65f5cb` (Astra, limit 3,500) uses literature trick C3 #2: the five-party projector identities ρ_A² = ρ_A/64 (and the 6- and 7-party analogues)
 as quadratic constraints, plus the sector Gram blocks, in a level-two relaxation. Spend about 33,916 of 41,000, plus in-flight ≤ 3,500.
+
+**2026-12-21 ~11:10 Pacific, upstream check:** upstream/main 1b7c7e3 (2026-12-21 18:48 UTC) has only these ame_8_4 files: proofs R1.H2 and R2.H2; reductions R1, R1.H1.R1 and R2. There is no proof of ame_8_4_open, R1.H1 or R2.H1. A shallow fetch (--depth=1 --filter=blob:none) takes about 6 minutes; a full fetch hangs.
