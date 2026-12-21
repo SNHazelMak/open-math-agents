@@ -20,6 +20,10 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
      (OQP 35 page, Huber–Wyderka AME table, the board links). Log any new paper or post that answers the question or
      materially helps in LEARNINGS.md and update the "Last literature check" date; if one settles AME(8,4) or the twisted no-go, pause paid runs and tell the user.
      The upstream merge, branch and PR checks above stay at every review (two hours).
+   - **Learn from the literature** (user, 2026-12-21): for each new relevant paper, extract reusable techniques (reductions,
+     certificates, constructions, search methods) into `notes/literature_tricks.md` ("Tricks to try" for C3 and for search, plus
+     what is redundant with our work). Before launching a new proof or search cycle, read that file and prefer an untried,
+     well-motivated trick; cite it in the run objective.
      Known as of 2026-12-21: Fan et al. Nov 2026 (no qubit-pair stabilizer AME(8,4)), Jung 2026 Zenodo 24978729,
      arXiv 2603.18193, 2603.13442, Angles Munne–Huber 2603.19901 (and 2408.10323).
 
