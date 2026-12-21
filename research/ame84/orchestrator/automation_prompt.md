@@ -3,6 +3,19 @@
 Work in this worktree's `research/ame84`. Read the board comparison, latest referee reports,
 `LEARNINGS.md` and `DESIGN.md` before launching anything. Preserve the existing two-hour schedule.
 
+0. **Upstream check first (standing step, added 2026-12-21 after a sibling session lost ~23k credits on a result already
+   merged upstream).** Before any paid launch:
+   - `git fetch upstream main --filter=blob:none --no-tags` (upstream = lefttosolve2/open-math-agents), then
+     `git ls-tree -r --name-only upstream/main | Select-String ame_8_4` and `git log upstream/main --since=<last review> -- '*ame_8_4*'`:
+     no new `proofs/OpenQuantumProblem35.ame_8_4_open*.lean` (other than the known R1.H2, R2.H2 steps and sub-reductions).
+   - `https://lefttosolve.com/api/problems/OpenQuantumProblem35.ame_8_4_open`: `solution` is null and no step is newly solved/refuted.
+   - Open upstream PRs and branches touching the problem: GitHub search `repo:lefttosolve2/open-math-agents "AME(8, 4)"` and
+     `"OpenQuantumProblem35 ame_8_4_open"` (unauthenticated REST works; github.com `gh` is not logged in here). Known as of
+     2026-12-21: #315516 (R2.H1 reduction), #328230/#328235/#329107 (R1.H1.R1.H1 translation lemma). Anything new that claims
+     existence, a disproof, or a result overlapping the twisted no-go: **pause paid runs and tell the user.**
+   - Literature scan every few reviews (arXiv/Zenodo/Palomar for "AME(8,4)"); known: Fan et al. Nov 2026 (no qubit-pair
+     stabilizer AME(8,4)), Jung 2026 Zenodo 24978729, arXiv 2603.18193, 2603.13442, Angles Munne-Huber 2603.19901.
+
 1. Check for candidate hits in the leaderboard, worker notices, `evo/cold/**/HIT-*.json` and
    `teams/**/HIT-*.json`.
    Also inspect proof-lane results for a direct proof or refutation. On a plausible full solution,
