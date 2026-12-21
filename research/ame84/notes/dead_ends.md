@@ -380,3 +380,4 @@
 - [cosci b1ff2c77 H23, team 34c60a2d] PK-symmetric seam family from the 34-flat graph: 0.7345.
 
 - **Sector-refined diagonal LP for C3** (b6f17083): feasible with an exact rational point; no Farkas certificate exists for T-orbit-refined weight/shadow/Bell enumerators + translated coset tests. Do not retry linear diagonal tests.
+- **Binary F2-pair stabilizer census** (da99054c, ~99.7k proposals, k=2..5): best only ties 2√3−3 via sub/supercodes of the reference; stop random/perturbed-graph/walk proposals in this family.

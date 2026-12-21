@@ -837,3 +837,11 @@ strings, exact rational Farkas certificate), proof run `b6f17083` (Astra drafter
   object with the sector equations on both indices plus AME/purity, which couples the ordinary and Bell overlap tables.
 - **Next:** proof run `84ec098c` (Opus 5.5 xhigh drafter for model diversity, Sol referee, limit 4,000). It targets that symmetry-reduced
   joint PSD system. The minimum useful outcome is excluding the b6f17083 witness; the full goal is an exact rational dual. Spend about 28,050 of 41,000.
+
+**2026-12-21 ~06:15 Pacific: approach #6 round 2 `da99054c` complete (127 credits). Flat.** The structured census made about 99.7k proposals
+(graph deletion, generator replacement, subcode/supercode moves, stabilizer walk). Best engine re-score 0.4641016151377329, a tie at roundoff.
+The three record ties (ids 3 and 11 with k=4, id 24080 with k=5) are subspace relatives of the reference (stabilizer intersection dimension 11–12).
+k=2 and k=3 bests are 0.577 and 0.492. **Streaks: approach #6 = 2, overall = 14.** Lesson: binary F2-pair stabilizer codes reach the record only
+through codes that contain the reference.
+**Round 3** `a6acfa24` (Astra team, 120 minutes, limit 700) tests the two families round 2 skipped: genuinely Z4-qudit stabilizer codes (order-4
+generators, odd Z4 phases) and non-additive CWS codes. Spend about 28,180 of 41,000.

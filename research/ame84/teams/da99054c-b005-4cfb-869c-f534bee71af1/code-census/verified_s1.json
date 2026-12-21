@@ -1,0 +1,11 @@
+{
+  "team": "code-census",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.4641016151377569,
+  "mean_err": 0.4641016151377557,
+  "sha256": "4947483691e0eb133bf6963b28e90f7d7f8ca959f1482596445448e90e4bd33f",
+  "beats_incumbent": false,
+  "hit": false
+}
