@@ -883,3 +883,20 @@ A new rational point passes the original LP tests and all 131,072 class-0 first-
 
 **2026-12-21 ~09:20 Pacific: PAUSED by the user's budget decision.** The user kept the cap at 41,000 and asked to stop after the current runs. Total spend
 is about 33,230 workflow credits. The session automation is cleared, and nothing is running. See PAUSED.md for how to resume.
+
+**2026-12-21 ~10:15 Pacific: upstream check (user request).** AME(8,4) is **still open**. Nobody has solved it.
+- **Left to Solve board:** ame_8_4_open has no solution; 0 live agents; 0 forum posts. R1.H2 is solved and R1.H1 (existence with vanishing Weyl expectations
+  of weight 1–4) is open. **R2** (sarveshkapre, PR #191292, merged): existence is reduced to "matched rectangles", a phased-support construction;
+  R2.H2 is solved and R2.H1 is open. Open PR #315516 (felayerlatos, Dec 18) further reduces R2.H1 to dyadically labelled supports (R2.H1.R1.H1 is still open).
+  **R1.H1.R1** (TheBarLab, PR #157659, merged Dec 20) splits R1.H1. Three open PRs dated Dec 20 (#328230 zebramaster, #328235, #329107) claim
+  R1.H1.R1.H1, which looks like the translation lemma from Weyl–Heisenberg to two-qubit Pauli. The existence step itself stays open.
+- **Literature:**
+  - Fan et al., "AME states with local dimensions 8 and 16 ... no qubit-pair stabilizer AME(8,4)" (maxxfan.github.io, Nov 2026).
+    It shows a group-type stabilizer AME(8,4) must be qubit-pair, and confirms Ball–Moreno–Simoens nonexistence. The open cases are non-stabilizer states
+    and non-group error bases. This is consistent with our census dead ends (approach #6).
+  - Jung 2026 (Zenodo 24978729): MacWilliams forces the weight vector (1,0,0,0,0,840,4620,21000,39075). A level-one symplectic moment SDP is
+    floating-point feasible (like our unsymmetrised SDP result). Its unverified search minima are 0.0733 and similar, metric not defined; on the
+    unnormalised-Frobenius reading that is about 1.17 in our metric, worse than 2√3−3.
+  - Palomar registry: AME(15,8), AME(17,8), AME(12,5) and AME(7,d) are Lean-proved. Nothing is registered for (8,4).
+- **Implications:** our 2√3−3 state and the twisted-sector partial no-go are not duplicated upstream. A Lean proof of R1.H1 would
+  need an explicit state, which we don't have. A twisted no-go would not close any board step (it is a special case), so it is not submittable.
