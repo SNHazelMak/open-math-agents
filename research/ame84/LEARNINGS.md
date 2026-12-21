@@ -856,3 +856,5 @@ not enough; these generic codes sit far above the record (≥0.2 worse). Generat
 searches out of psi*'s basin; path-map (Opus) runs LU-aligned NEB paths between the stored deep minima and psi*'s automorphism images.
 Rationale: every prior search was blind descent or structured generation. Mapping passes out of the strict local minimum is untried.
 Spend about 28,350 of 41,000 plus in-flight.
+
+**2026-12-21 07:05 Pacific, scheduled review.** No hits; incumbent 2√3−3 (sha 6880649225bf) unchanged. `acdc02d6` at about 42 of 120 minutes: saddle-map has 475 passes and 240 endpoints (best endpoint is psi* again); path-map strings from psi* to Mobius–Kantor images have barriers ≥0.50, and descents return to psi*. Proof `84ec098c` still drafting (Opus, about 195 active minutes; trying alternating projections and Kelley cutting planes on V). Streaks: approach #7 = 0, overall 15. Spend about 28,350 plus in-flight.
