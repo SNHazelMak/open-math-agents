@@ -751,3 +751,5 @@ none beat 2√3 − 3; the closest new structures were non-MK states at 0.48–0
 same exact state (a strict local minimum mod LU), and every independent family floors at or above it (0.497–0.73). The search is
 saturated at the current level of ideas; the remaining leverage is on the proof side (L3) or a genuinely new construction idea.
 Spend about **17,130 of 21,000**; about 3,870 remain. Report and ask the user before the next launch.
+
+**2026-12-20 ~16:10 Pacific: user chose to spend the remaining budget on L3.** Launched QED run `ame84-qed` (slug `l3-certified`; limit 3,500; provers Opus and Astra with cross-family verifiers; 2 rounds). Target: a *certified* infeasibility of the reduced L3 system (or of a well-chosen subsystem coupling many cuts), via an exact Gröbner/SOS/Nullstellensatz certificate or a rigorous interval/SDP bound, which would complete the twisted (4,4) no-go. The search lane is paused (overall streak 9). If the run stops at its limit, resume it once only up to the remaining budget (about 3,850 total).
