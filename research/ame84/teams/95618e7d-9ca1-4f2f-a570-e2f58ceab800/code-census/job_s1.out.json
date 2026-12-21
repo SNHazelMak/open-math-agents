@@ -1,0 +1,5 @@
+{
+ "status": "exit 1",
+ "seconds": 10,
+ "tail": "Traceback (most recent call last):\r\n  File \"C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\teams\\95618e7d-9ca1-4f2f-a570-e2f58ceab800\\code-census\\census.py\", line 457, in <module>\r\n    main()\r\n  File \"C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\teams\\95618e7d-9ca1-4f2f-a570-e2f58ceab800\\code-census\\census.py\", line 422, in main\r\n    if a.attempts is not None and attempts>=a.attempts:\r\n       ^^^^^^^^^^\r\nAttributeError: 'int' object has no attribute 'attempts'\r\n"
+}
