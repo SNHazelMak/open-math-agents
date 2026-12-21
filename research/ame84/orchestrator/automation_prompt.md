@@ -134,3 +134,5 @@ C3 of the twisted (4,4) no-go is open. Closed for C3: interval slices (10/12 tor
 the sector-refined diagonal LP (b6f17083: exact feasible rational point, so no Farkas certificate). Running: `84ec098c` (Opus 5.5 drafter,
 joint sector-imposed PSD moment certificate; minimum target is to exclude the b6f17083 witness). If it returns gap twice on this target, change target.
 Large intermediate files (for example kernels.npz) stay ignored by git.
+
+## PAUSED 2026-12-21 ~09:20 (user kept the cap at 41,000; stopped after the current runs). Approach #7 streak 1, overall 16. See PAUSED.md.

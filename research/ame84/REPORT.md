@@ -32,11 +32,17 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 (computer-assisted). Whether 2√3 − 3 bounds the whole twisted eigenspace is open ([draft](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/draft_1.md),
 [review](notes/aletheia/36426e0b-0034-4477-afa5-8711502fdc9b/review_1.md)).
 
-**Search status (2026-12-20):** four search approaches (cold islands, Quantum Agents-style teams, twisted-sector census, Co-Scientist tournament
-with 6 tested constructions) all stall at or above 2√3 − 3; see LEARNINGS.md §7 and notes/dead_ends.md.
+**Search status (2026-12-21, paused):** seven search approaches (cold islands, Quantum Agents-style teams, twisted-sector census, two Co-Scientist
+tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code censuses, saddle and path landscape mapping) all stall at or above
+2√3 − 3; the record's passes lead back to it and its conjugate sits at aligned overlap √3 − 1 (numerical). See LEARNINGS.md §7 and notes/dead_ends.md.
+
+**C3 attempts (2026-12-21):** the sector-refined diagonal LP is feasible with an exact rational point (b6f17083); an exact first-moment separator
+excludes that point but a new rational point satisfies the LP plus all 131,072 class-0 first-moment bounds (882ce4b8); joint PSD attempts
+(84ec098c) gave no exclusion. C3 remains open.
 
 **Twisted (4,4) symmetry no-go, partial (2026-12-12, QED harness):** lemmas L1, L2, L4 proved and cross-verified; the no-go now
-reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). L3 is now reduced exactly to`n299,140 polynomial tests in 8,177 real variables on a shell, with a certified excluded inner region ([d92ee5fb](notes/aletheia/d92ee5fb-323e-4e01-afa9-c546b27d9322/review_1.md)). A second QED run
+reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). L3 is now reduced exactly to
+299,140 polynomial tests in 8,177 real variables on a shell, with a certified excluded inner region ([d92ee5fb](notes/aletheia/d92ee5fb-323e-4e01-afa9-c546b27d9322/review_1.md)). A second QED run
 proved the lift (C1) and symmetry reduction (C2); the final exclusion (C3) is open, with sound partial results (support at least 516 in
 this sector; local exclusions near graph witnesses) ([plan](notes/qed/l3-certified-53689d8c/plan.md)). See
 [plan](notes/qed/twisted-44-nogo-96644ba6/plan.md).

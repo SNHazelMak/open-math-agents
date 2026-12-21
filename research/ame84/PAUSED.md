@@ -1,3 +1,21 @@
+# PAUSED 2026-12-21 ~09:20 Pacific (user: keep the 41,000 cap, stop after the current runs)
+
+State at pause
+- Best (8,4) max_err **0.4641016151377557 = 2√3 − 3** (evo/best_state.npy, sha 6880649225bf...; exact, strict local minimum mod LU). No hits.
+- Total workflow spend: about 33,230 of 41,000 credits. No workflow runs active; no session automation; no background jobs.
+- Search: approaches #1–#6 retired (3 flat rounds each). #7 landscape mapping has 1 flat round (acdc02d6). Overall flat streak 16 of 30.
+- Proof: twisted (4,4) no-go has L1, L2, L4, C1 and C2 proved; **C3 is open**. Closed C3 routes: interval slices (partial), unsymmetrised SDP windows,
+  sector-refined diagonal LP (exact feasible point), first-moment orbit constraints (exact feasible point, 882ce4b8), joint PSD numerics (84ec098c).
+- Nothing has been posted or submitted.
+
+To resume
+1. Raise the budget in chat. Re-create the two-hour session automation from the last prompt (orchestrator/automation_prompt.md plus the
+   automation text recorded in LEARNINGS §7).
+2. Search: continue approach #7 (ame84-teams, `prior` = teams/acdc02d6-...; for example, test whether the conjugate class at overlap √3−1 is a separate
+   minimum and map paths from it), or switch.
+3. Proof: next C3 idea is second-moment (two-copy) orbit constraints on top of the 882ce4b8 point, with Astra drafting (not Opus).
+
+---
 # PAUSED 2026-12-10 13:25 (user: machine low on CPU)
 
 State at pause

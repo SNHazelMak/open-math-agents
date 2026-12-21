@@ -868,3 +868,18 @@ certificate exactly, states its scope, summarises the other experiments, and tri
 **Lesson:** Opus xhigh as a long-running drafter costs about 20 credits per active minute, roughly 6× an Astra cycle, with no draft at the limit. Use Astra
 for drafting; keep Opus for revision. Large pickles and npy files are git-ignored.
 Spend about 32,400 plus in-flight (`acdc02d6` ≤2,000, `882ce4b8` ≤3,000) of 41,000.
+
+**2026-12-21 ~09:20 Pacific: proof `882ce4b8` complete (541 credits, Astra drafter, Sol referee). Verdict: gap.** The exact first-moment separator
+from 84ec098c (`cert_first_moment.json`) is verified independently. It excludes the old b6f17083 diagonal witness only, not the twisted sector.
+A new rational point passes the original LP tests and all 131,072 class-0 first-moment bounds with one shared orbit distribution. C3 is still open.
+
+**2026-12-21 ~09:20 Pacific: approach #7 round 1 `acdc02d6` complete (289 credits). Flat.**
+- **saddle-map:** followed 30 soft Hessian modes both ways. The candidate saddles are higher-index in the full LU quotient (for example 0.5195 has at least 2
+  unstable directions), and no unrestricted index-1 saddle was found. Every descent returns to psi*.
+- **path-map:** strings to the 48 Möbius–Kantor relabellings and to conjugates. The conjugate of psi* aligns at overlap √3−1 (to 1.2e-15), which
+  suggests a distinct LU class (conjecture). Other relabellings align at overlap 0.66–0.78 (lower bounds). The path barrier to the conjugate is at most about 0.62,
+  and interior descents return to psi*'s class.
+- **Streaks:** approach #7 = 1, overall 16.
+
+**2026-12-21 ~09:20 Pacific: PAUSED by the user's budget decision.** The user kept the cap at 41,000 and asked to stop after the current runs. Total spend
+is about 33,230 workflow credits. The session automation is cleared, and nothing is running. See PAUSED.md for how to resume.

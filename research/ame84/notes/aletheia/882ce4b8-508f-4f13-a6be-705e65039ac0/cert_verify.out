@@ -1,0 +1,6 @@
+consistent 4-cycles: 8192 of 16384
+compressed eigenvalue census: {'-81': 128, '-33': 72, '-1': 7992}
+L: a=0, labels=95, sum |d|=167
+G: a=81747/50000000000, labels=576, sum |d|=324
+counts by family and minimum translated weight: {('G', 6): 144, ('G', 7): 432, ('L', 2): 14, ('L', 4): 81}
+squared box cost: 536342067/3125000000 < 1; PASS

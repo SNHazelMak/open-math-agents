@@ -1,0 +1,1 @@
+{"script": "pathmap.py", "args": ["--minutes", "115", "--out", "run1", "--images", "16", "--string-iters", "60", "--seed", "1"]}

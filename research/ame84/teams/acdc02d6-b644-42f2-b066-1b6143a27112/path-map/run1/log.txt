@@ -1,0 +1,322 @@
+[     0.0s] start {'minutes': 115.0, 'out': 'run1', 'images': 16, 'string_iters': 60, 'seed': 1, 'dry': False}
+[     0.3s] NEW BEST 0.464101615137755 from warm
+[     0.7s] psi* max_err 0.46410161513775494
+[     0.9s] grad eval seconds 0.237
+[     1.9s] gradcheck fd 0.16754893389370196 analytic 0.1675489338689739
+[     2.6s] MK automorphisms 48
+[     9.6s] perm [0, 3, 2, 1, 6, 7, 4, 5] overlap 0.732051 dup False
+[    18.9s] perm [0, 4, 2, 7, 5, 1, 3, 6] overlap 0.783067 dup False
+[    29.3s] perm [0, 5, 2, 6, 1, 4, 7, 3] overlap 0.70809 dup False
+[    39.1s] perm [0, 6, 2, 5, 7, 3, 1, 4] overlap 0.70809 dup False
+[    56.1s] perm [0, 7, 2, 4, 3, 6, 5, 1] overlap 0.659136 dup False
+[    73.7s] perm [1, 0, 7, 5, 4, 3, 6, 2] overlap 0.783067 dup False
+[    90.2s] perm [1, 2, 7, 4, 5, 6, 3, 0] overlap 0.70809 dup False
+[   110.6s] perm [1, 3, 7, 6, 0, 4, 2, 5] overlap 0.783067 dup False
+[   141.0s] perm [1, 4, 7, 2, 3, 0, 5, 6] overlap 0.800635 dup False
+[   168.7s] perm [1, 5, 7, 0, 6, 2, 4, 3] overlap 0.70809 dup True
+[   189.2s] perm [1, 6, 7, 3, 2, 5, 0, 4] overlap 0.70809 dup False
+[   200.4s] perm [2, 1, 0, 6, 5, 4, 3, 7] overlap 0.70809 dup False
+[   211.8s] perm [2, 3, 0, 4, 7, 6, 1, 5] overlap 0.783067 dup False
+[   219.4s] perm [2, 4, 0, 3, 1, 5, 7, 6] overlap 0.783067 dup True
+[   245.0s] perm [2, 5, 0, 7, 4, 1, 6, 3] overlap 0.732051 dup False
+[   270.8s] perm [2, 6, 0, 1, 3, 7, 5, 4] overlap 0.607613 dup False
+[   304.7s] perm [2, 7, 0, 5, 6, 3, 4, 1] overlap 0.732051 dup False
+[   344.2s] perm [3, 0, 5, 7, 6, 1, 4, 2] overlap 0.70809 dup False
+[   366.8s] perm [3, 1, 5, 4, 0, 6, 2, 7] overlap 0.783067 dup True
+[   400.6s] perm [3, 2, 5, 6, 7, 4, 1, 0] overlap 0.800635 dup False
+[   420.6s] perm [3, 4, 5, 1, 2, 7, 0, 6] overlap 0.70809 dup True
+[   440.8s] perm [3, 6, 5, 2, 1, 0, 7, 4] overlap 0.70809 dup True
+[   464.2s] perm [3, 7, 5, 0, 4, 2, 6, 1] overlap 0.600054 dup True
+[   481.4s] perm [4, 0, 6, 1, 5, 7, 3, 2] overlap 0.526923 dup True
+[   495.8s] perm [4, 1, 6, 0, 3, 2, 5, 7] overlap 0.70809 dup True
+[   549.6s] perm [4, 2, 6, 5, 1, 3, 7, 0] overlap 0.783067 dup False
+[   565.9s] perm [4, 3, 6, 7, 2, 1, 0, 5] overlap 0.600054 dup True
+[   577.4s] perm [4, 5, 6, 2, 7, 0, 1, 3] overlap 0.659136 dup True
+[   604.1s] perm [4, 7, 6, 3, 0, 5, 2, 1] overlap 0.732051 dup False
+[   624.5s] perm [5, 0, 3, 4, 1, 6, 7, 2] overlap 0.800635 dup True
+[   642.2s] perm [5, 1, 3, 2, 6, 0, 4, 7] overlap 0.70809 dup True
+[   664.9s] perm [5, 2, 3, 1, 4, 7, 6, 0] overlap 0.783067 dup True
+[   681.5s] perm [5, 4, 3, 0, 7, 2, 1, 6] overlap 0.70809 dup True
+[   696.6s] perm [5, 6, 3, 7, 0, 1, 2, 4] overlap 0.659136 dup True
+[   750.6s] perm [5, 7, 3, 6, 2, 4, 0, 1] overlap 0.649093 dup False
+[   761.8s] perm [6, 0, 4, 3, 7, 5, 1, 2] overlap 0.70809 dup True
+[   765.5s] perm [6, 1, 4, 5, 2, 3, 0, 7] overlap 0.600054 dup True
+[   779.6s] perm [6, 2, 4, 7, 3, 1, 5, 0] overlap 0.70809 dup True
+[   797.3s] perm [6, 3, 4, 0, 1, 2, 7, 5] overlap 0.783067 dup True
+[   809.3s] perm [6, 7, 4, 2, 5, 0, 3, 1] overlap 0.659136 dup True
+[   858.5s] perm [7, 0, 1, 6, 3, 4, 5, 2] overlap 0.70809 dup True
+[   908.7s] perm [7, 2, 1, 3, 6, 5, 4, 0] overlap 0.783067 dup False
+[   938.1s] perm [7, 3, 1, 2, 4, 0, 6, 5] overlap 0.649093 dup True
+[   973.4s] perm [7, 4, 1, 5, 0, 3, 2, 6] overlap 0.526923 dup False
+[  1009.7s] perm [7, 5, 1, 4, 2, 6, 0, 3] overlap 0.783067 dup False
+[  1042.4s] perm [7, 6, 1, 0, 5, 2, 3, 4] overlap 0.800635 dup True
+[  1042.4s] lifting perms found 2 distinct non-lifting images 23
+[  1132.1s] best conj alignment conj[4, 7, 6, 3, 0, 5, 2, 1] 1.0000000000000075
+[  1142.0s]   string psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] it 0 max-image 0.50745 at 6
+[  1206.6s]   string psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] it 10 max-image 0.51788 at 8
+[  1262.0s]   string psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] it 20 max-image 0.51592 at 7
+[  1306.6s]   string psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] it 30 max-image 0.51420 at 7
+[  1353.4s]   string psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] it 40 max-image 0.51283 at 8
+[  1387.9s]   string psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] it 50 max-image 0.51182 at 6
+[  1422.1s] PATH psi*->mk[3, 2, 5, 6, 7, 4, 1, 0] saddle 0.511366 barrier 0.047264 E=[0.4641, 0.492, 0.5002, 0.5057, 0.5091, 0.5108, 0.5099, 0.5111, 0.5111, 0.5114, 0.5108, 0.5091, 0.5057, 0.5002, 0.492, 0.4641]
+[  1435.7s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img6 img short=True -> 0.465910 same_as=psi*
+[  1449.3s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img6 pert short=True -> 0.465909 same_as=psi*
+[  1460.0s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img5 img short=True -> 0.465909 same_as=psi*
+[  1473.1s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img5 pert short=True -> 0.465910 same_as=psi*
+[  1488.3s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img7 img short=True -> 0.465904 same_as=psi*
+[  1504.2s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img7 pert short=True -> 0.465910 same_as=psi*
+[  1514.3s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img4 img short=True -> 0.465909 same_as=psi*
+[  1527.7s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img4 pert short=True -> 0.465909 same_as=psi*
+[  1544.3s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img8 img short=True -> 0.465904 same_as=psi*
+[  1564.0s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img8 pert short=True -> 0.465908 same_as=psi*
+[  1572.7s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img3 img short=True -> 0.465909 same_as=psi*
+[  1584.0s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img3 pert short=True -> 0.465909 same_as=psi*
+[  1595.9s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img9 img short=True -> 0.465909 same_as=psi*
+[  1608.8s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img9 pert short=True -> 0.465910 same_as=psi*
+[  1616.7s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img2 img short=True -> 0.465909 same_as=psi*
+[  1626.1s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img2 pert short=True -> 0.465911 same_as=psi*
+[  1637.2s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img8 img long short=False -> 0.464370 same_as=psi*
+[  1647.9s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img7 img long short=False -> 0.464369 same_as=psi*
+[  1660.8s] descent mk[3, 2, 5, 6, 7, 4, 1, 0] img8 pert long short=False -> 0.464369 same_as=psi*
+[  1666.3s]   string psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] it 0 max-image 0.50745 at 9
+[  1701.7s]   string psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] it 10 max-image 0.51788 at 8
+[  1736.5s]   string psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] it 20 max-image 0.51592 at 8
+[  1772.2s]   string psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] it 30 max-image 0.51420 at 8
+[  1807.1s]   string psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] it 40 max-image 0.51283 at 8
+[  1841.3s]   string psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] it 50 max-image 0.51182 at 6
+[  1874.7s] PATH psi*->mk[1, 4, 7, 2, 3, 0, 5, 6] saddle 0.511366 barrier 0.047264 E=[0.4641, 0.492, 0.5002, 0.5057, 0.5091, 0.5108, 0.5114, 0.5111, 0.5111, 0.5099, 0.5108, 0.5091, 0.5057, 0.5002, 0.492, 0.4641]
+[  1888.2s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img9 img short=True -> 0.465910 same_as=psi*
+[  1902.4s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img9 pert short=True -> 0.465910 same_as=psi*
+[  1919.8s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img8 img short=True -> 0.465904 same_as=psi*
+[  1938.6s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img8 pert short=True -> 0.465912 same_as=psi*
+[  1947.8s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img10 img short=True -> 0.465909 same_as=psi*
+[  1961.1s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img10 pert short=True -> 0.465909 same_as=psi*
+[  1977.2s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img7 img short=True -> 0.465904 same_as=psi*
+[  1998.3s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img7 pert short=True -> 0.465911 same_as=psi*
+[  2007.7s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img11 img short=True -> 0.465909 same_as=psi*
+[  2020.4s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img11 pert short=True -> 0.465909 same_as=psi*
+[  2032.1s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img6 img short=True -> 0.465909 same_as=psi*
+[  2043.6s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img6 pert short=True -> 0.465910 same_as=psi*
+[  2051.9s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img12 img short=True -> 0.465909 same_as=psi*
+[  2063.0s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img12 pert short=True -> 0.465910 same_as=psi*
+[  2071.9s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img5 img short=True -> 0.465909 same_as=psi*
+[  2084.1s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img5 pert short=True -> 0.465905 same_as=psi*
+[  2095.0s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img7 img long short=False -> 0.464370 same_as=psi*
+[  2108.9s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img8 img long short=False -> 0.464369 same_as=psi*
+[  2124.9s] descent mk[1, 4, 7, 2, 3, 0, 5, 6] img5 pert long short=False -> 0.464370 same_as=psi*
+[  2134.4s]   string psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] it 0 max-image 0.58869 at 7
+[  2186.4s]   string psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] it 10 max-image 0.52169 at 8
+[  2250.6s]   string psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] it 20 max-image 0.50981 at 8
+[  2312.2s]   string psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] it 30 max-image 0.50479 at 7
+[  2379.8s]   string psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] it 40 max-image 0.50037 at 4
+[  2436.1s]   string psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] it 50 max-image 0.50374 at 10
+[  2488.8s] PATH psi*->mk[7, 5, 1, 4, 2, 6, 0, 3] saddle 0.499154 barrier 0.035052 E=[0.4641, 0.4895, 0.4825, 0.4884, 0.4913, 0.4932, 0.4972, 0.4971, 0.4992, 0.4972, 0.4932, 0.4913, 0.4884, 0.4825, 0.4895, 0.4641]
+[  2524.0s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img7 img short=True -> 0.482795 same_as=None
+[  2564.7s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img7 pert short=True -> 0.479996 same_as=None
+[  2598.7s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img6 img short=True -> 0.465911 same_as=psi*
+[  2628.1s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img6 pert short=True -> 0.465909 same_as=psi*
+[  2668.2s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img8 img short=True -> 0.482740 same_as=None
+[  2710.1s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img8 pert short=True -> 0.479716 same_as=None
+[  2737.5s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img5 img short=True -> 0.465909 same_as=psi*
+[  2764.7s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img5 pert short=True -> 0.465905 same_as=psi*
+[  2780.4s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img9 img short=True -> 0.465911 same_as=psi*
+[  2802.9s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img9 pert short=True -> 0.465910 same_as=psi*
+[  2821.2s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img4 img short=True -> 0.465909 same_as=psi*
+[  2837.0s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img4 pert short=True -> 0.465910 same_as=psi*
+[  2856.9s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img10 img short=True -> 0.465909 same_as=psi*
+[  2880.0s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img10 pert short=True -> 0.465910 same_as=psi*
+[  2896.6s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img3 img short=True -> 0.465909 same_as=psi*
+[  2915.1s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img3 pert short=True -> 0.465909 same_as=psi*
+[  2935.0s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img5 pert long short=False -> 0.464370 same_as=psi*
+[  2955.0s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img3 img long short=False -> 0.464370 same_as=psi*
+[  2973.8s] descent mk[7, 5, 1, 4, 2, 6, 0, 3] img4 img long short=False -> 0.464369 same_as=psi*
+[  2983.9s]   string psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] it 0 max-image 0.58937 at 8
+[  3040.4s]   string psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] it 10 max-image 0.53095 at 8
+[  3109.8s]   string psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] it 20 max-image 0.52305 at 7
+[  3136.2s]   string psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] it 30 max-image 0.51691 at 8
+[  3166.9s]   string psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] it 40 max-image 0.51517 at 8
+[  3194.8s]   string psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] it 50 max-image 0.51384 at 5
+[  3227.7s] PATH psi*->mk[2, 3, 0, 4, 7, 6, 1, 5] saddle 0.498880 barrier 0.034778 E=[0.4641, 0.4913, 0.4953, 0.4984, 0.4913, 0.4957, 0.4939, 0.4982, 0.4982, 0.4939, 0.4957, 0.4914, 0.4989, 0.4875, 0.4913, 0.4641]
+[  3236.9s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img2 img short=True -> 0.465910 same_as=psi*
+[  3245.9s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img2 pert short=True -> 0.465906 same_as=psi*
+[  3254.3s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img1 img short=True -> 0.465909 same_as=psi*
+[  3262.7s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img1 pert short=True -> 0.465909 same_as=psi*
+[  3272.0s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img3 img short=True -> 0.465910 same_as=psi*
+[  3280.3s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img3 pert short=True -> 0.465910 same_as=psi*
+[  3290.0s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img4 img short=True -> 0.465909 same_as=psi*
+[  3301.4s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img4 pert short=True -> 0.465909 same_as=psi*
+[  3310.9s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img5 img short=True -> 0.465910 same_as=psi*
+[  3320.9s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img5 pert short=True -> 0.465909 same_as=psi*
+[  3341.1s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img6 img short=True -> 0.465912 same_as=psi*
+[  3360.8s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img6 pert short=True -> 0.465907 same_as=psi*
+[  3379.0s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img7 img short=True -> 0.484387 same_as=None
+[  3398.0s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img7 pert short=True -> 0.480366 same_as=None
+[  3416.6s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img8 img short=True -> 0.484387 same_as=None
+[  3435.6s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img8 pert short=True -> 0.481071 same_as=None
+[  3444.5s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img2 pert long short=False -> 0.464369 same_as=psi*
+[  3454.9s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img6 pert long short=False -> 0.464369 same_as=psi*
+[  3463.8s] descent mk[2, 3, 0, 4, 7, 6, 1, 5] img4 img long short=False -> 0.464369 same_as=psi*
+[  3468.5s]   string psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] it 0 max-image 0.58937 at 7
+[  3498.7s]   string psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] it 10 max-image 0.53095 at 7
+[  3524.6s]   string psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] it 20 max-image 0.52305 at 7
+[  3553.6s]   string psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] it 30 max-image 0.51691 at 8
+[  3580.2s]   string psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] it 40 max-image 0.51517 at 8
+[  3609.6s]   string psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] it 50 max-image 0.51384 at 5
+[  3638.7s] PATH psi*->mk[1, 0, 7, 5, 4, 3, 6, 2] saddle 0.498244 barrier 0.034142 E=[0.4641, 0.4891, 0.4971, 0.4982, 0.4913, 0.4957, 0.4939, 0.4982, 0.4982, 0.4939, 0.4957, 0.4913, 0.4883, 0.4971, 0.4891, 0.4641]
+[  3649.7s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img12 img short=True -> 0.465909 same_as=psi*
+[  3660.8s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img12 pert short=True -> 0.465910 same_as=psi*
+[  3671.9s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img11 img short=True -> 0.465909 same_as=psi*
+[  3680.3s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img11 pert short=True -> 0.465909 same_as=psi*
+[  3687.4s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img13 img short=True -> 0.465909 same_as=psi*
+[  3694.0s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img13 pert short=True -> 0.465909 same_as=psi*
+[  3703.6s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img10 img short=True -> 0.465909 same_as=psi*
+[  3715.3s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img10 pert short=True -> 0.465905 same_as=psi*
+[  3723.8s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img14 img short=True -> 0.465909 same_as=psi*
+[  3731.2s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img14 pert short=True -> 0.465909 same_as=psi*
+[  3751.0s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img9 img short=True -> 0.465910 same_as=psi*
+[  3771.0s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img9 pert short=True -> 0.465903 same_as=psi*
+[  3789.4s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img8 img short=True -> 0.484377 same_as=None
+[  3806.9s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img8 pert short=True -> 0.480425 same_as=None
+[  3825.2s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img7 img short=True -> 0.484376 same_as=None
+[  3844.7s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img7 pert short=True -> 0.480411 same_as=None
+[  3855.7s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img9 pert long short=False -> 0.464370 same_as=psi*
+[  3865.5s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img10 pert long short=False -> 0.464370 same_as=psi*
+[  3875.0s] descent mk[1, 0, 7, 5, 4, 3, 6, 2] img10 img long short=False -> 0.464370 same_as=psi*
+[  3878.7s]   string psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] it 0 max-image 0.58937 at 7
+[  3907.6s]   string psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] it 10 max-image 0.53095 at 8
+[  3935.7s]   string psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] it 20 max-image 0.52305 at 7
+[  3968.5s]   string psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] it 30 max-image 0.51691 at 8
+[  3999.9s]   string psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] it 40 max-image 0.51517 at 8
+[  4030.6s]   string psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] it 50 max-image 0.51384 at 5
+[  4062.3s] PATH psi*->mk[1, 3, 7, 6, 0, 4, 2, 5] saddle 0.499134 barrier 0.035033 E=[0.4641, 0.491, 0.4837, 0.4991, 0.4915, 0.4956, 0.4939, 0.4982, 0.4982, 0.4939, 0.4956, 0.4915, 0.4988, 0.4837, 0.491, 0.4641]
+[  4071.1s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img3 img short=True -> 0.465909 same_as=psi*
+[  4080.8s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img3 pert short=True -> 0.465909 same_as=psi*
+[  4090.6s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img2 img short=True -> 0.465909 same_as=psi*
+[  4099.5s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img2 pert short=True -> 0.465909 same_as=psi*
+[  4109.4s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img4 img short=True -> 0.465910 same_as=psi*
+[  4120.6s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img4 pert short=True -> 0.465909 same_as=psi*
+[  4128.8s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img1 img short=True -> 0.465909 same_as=psi*
+[  4136.4s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img1 pert short=True -> 0.465909 same_as=psi*
+[  4148.2s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img5 img short=True -> 0.465909 same_as=psi*
+[  4159.2s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img5 pert short=True -> 0.465909 same_as=psi*
+[  4181.0s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img6 img short=True -> 0.465908 same_as=psi*
+[  4199.1s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img6 pert short=True -> 0.465909 same_as=psi*
+[  4215.7s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img7 img short=True -> 0.484385 same_as=None
+[  4234.9s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img7 pert short=True -> 0.480451 same_as=None
+[  4248.8s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img8 img short=True -> 0.484385 same_as=None
+[  4264.8s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img8 pert short=True -> 0.480491 same_as=None
+[  4274.9s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img6 img long short=False -> 0.464370 same_as=psi*
+[  4284.4s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img6 pert long short=False -> 0.464370 same_as=psi*
+[  4293.8s] descent mk[1, 3, 7, 6, 0, 4, 2, 5] img3 img long short=False -> 0.464370 same_as=psi*
+[  4297.9s]   string psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] it 0 max-image 0.58869 at 8
+[  4324.7s]   string psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] it 10 max-image 0.52169 at 8
+[  4352.6s]   string psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] it 20 max-image 0.50981 at 8
+[  4380.7s]   string psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] it 30 max-image 0.50479 at 7
+[  4409.2s]   string psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] it 40 max-image 0.50037 at 4
+[  4437.2s]   string psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] it 50 max-image 0.50382 at 10
+[  4469.7s] PATH psi*->mk[0, 4, 2, 7, 5, 1, 3, 6] saddle 0.499230 barrier 0.035128 E=[0.4641, 0.4895, 0.4977, 0.4885, 0.4913, 0.4929, 0.4971, 0.4992, 0.4971, 0.4971, 0.4934, 0.4914, 0.4882, 0.4872, 0.4966, 0.4641]
+[  4489.0s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img8 img short=True -> 0.482756 same_as=None
+[  4505.1s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img8 pert short=True -> 0.479824 same_as=None
+[  4525.5s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img7 img short=True -> 0.482786 same_as=None
+[  4545.7s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img7 pert short=True -> 0.479679 same_as=None
+[  4562.5s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img9 img short=True -> 0.465908 same_as=psi*
+[  4579.1s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img9 pert short=True -> 0.465908 same_as=psi*
+[  4593.7s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img6 img short=True -> 0.465909 same_as=psi*
+[  4610.4s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img6 pert short=True -> 0.465908 same_as=psi*
+[  4620.4s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img10 img short=True -> 0.465909 same_as=psi*
+[  4630.4s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img10 pert short=True -> 0.465910 same_as=psi*
+[  4642.8s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img5 img short=True -> 0.465910 same_as=psi*
+[  4654.0s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img5 pert short=True -> 0.465910 same_as=psi*
+[  4664.6s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img11 img short=True -> 0.465909 same_as=psi*
+[  4673.5s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img11 pert short=True -> 0.465910 same_as=psi*
+[  4682.3s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img4 img short=True -> 0.465909 same_as=psi*
+[  4692.5s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img4 pert short=True -> 0.465909 same_as=psi*
+[  4702.4s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img6 pert long short=False -> 0.464370 same_as=psi*
+[  4712.3s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img9 pert long short=False -> 0.464370 same_as=psi*
+[  4722.6s] descent mk[0, 4, 2, 7, 5, 1, 3, 6] img9 img long short=False -> 0.464370 same_as=psi*
+[  4726.9s]   string psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] it 0 max-image 0.58937 at 7
+[  4753.5s]   string psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] it 10 max-image 0.53095 at 7
+[  4782.6s]   string psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] it 20 max-image 0.52305 at 8
+[  4807.9s]   string psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] it 30 max-image 0.51691 at 7
+[  4850.8s]   string psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] it 40 max-image 0.51517 at 7
+[  4891.5s]   string psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] it 50 max-image 0.51384 at 10
+[  4946.3s] PATH psi*->mk[4, 2, 6, 5, 1, 3, 7, 0] saddle 0.498880 barrier 0.034778 E=[0.4641, 0.4913, 0.4875, 0.4989, 0.4914, 0.4957, 0.4939, 0.4982, 0.4982, 0.4939, 0.4957, 0.4913, 0.4984, 0.4953, 0.4913, 0.4641]
+[  4960.6s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img13 img short=True -> 0.465910 same_as=psi*
+[  4978.4s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img13 pert short=True -> 0.465909 same_as=psi*
+[  4994.3s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img12 img short=True -> 0.465910 same_as=psi*
+[  5009.3s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img12 pert short=True -> 0.465909 same_as=psi*
+[  5024.7s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img14 img short=True -> 0.465909 same_as=psi*
+[  5040.8s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img14 pert short=True -> 0.465909 same_as=psi*
+[  5063.6s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img11 img short=True -> 0.465909 same_as=psi*
+[  5085.2s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img11 pert short=True -> 0.465910 same_as=psi*
+[  5093.5s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img10 img short=True -> 0.465910 same_as=psi*
+[  5104.9s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img10 pert short=True -> 0.465910 same_as=psi*
+[  5133.2s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img9 img short=True -> 0.465909 same_as=psi*
+[  5161.5s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img9 pert short=True -> 0.465911 same_as=psi*
+[  5188.3s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img8 img short=True -> 0.484387 same_as=None
+[  5222.5s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img8 pert short=True -> 0.480427 same_as=None
+[  5255.8s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img7 img short=True -> 0.484387 same_as=None
+[  5291.6s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img7 pert short=True -> 0.480306 same_as=None
+[  5310.4s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img9 img long short=False -> 0.464370 same_as=psi*
+[  5330.4s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img11 img long short=False -> 0.464369 same_as=psi*
+[  5352.0s] descent mk[4, 2, 6, 5, 1, 3, 7, 0] img14 img long short=False -> 0.464369 same_as=psi*
+[  5362.0s]   string psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] it 0 max-image 0.58869 at 8
+[  5400.6s]   string psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] it 10 max-image 0.52169 at 7
+[  5444.5s]   string psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] it 20 max-image 0.50981 at 7
+[  5491.4s]   string psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] it 30 max-image 0.50479 at 7
+[  5544.8s]   string psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] it 40 max-image 0.50037 at 4
+[  5594.5s]   string psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] it 50 max-image 0.50371 at 10
+[  5655.6s] PATH psi*->mk[7, 2, 1, 3, 6, 5, 4, 0] saddle 0.499173 barrier 0.035071 E=[0.4641, 0.4911, 0.4828, 0.4887, 0.4913, 0.4933, 0.4973, 0.4992, 0.4971, 0.4973, 0.4933, 0.4913, 0.4887, 0.4828, 0.4911, 0.4641]
+[  5695.4s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img8 img short=True -> 0.482764 same_as=None
+[  5713.7s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img8 pert short=True -> 0.479734 same_as=None
+[  5738.7s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img7 img short=True -> 0.482729 same_as=None
+[  5769.7s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img7 pert short=True -> 0.479623 same_as=None
+[  5792.3s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img9 img short=True -> 0.465909 same_as=psi*
+[  5825.3s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img9 pert short=True -> 0.465912 same_as=psi*
+[  5852.7s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img6 img short=True -> 0.465909 same_as=psi*
+[  5885.0s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img6 pert short=True -> 0.465905 same_as=psi*
+[  5903.8s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img10 img short=True -> 0.465910 same_as=psi*
+[  5925.5s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img10 pert short=True -> 0.465910 same_as=psi*
+[  5946.2s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img5 img short=True -> 0.465910 same_as=psi*
+[  5969.4s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img5 pert short=True -> 0.465909 same_as=psi*
+[  5989.0s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img11 img short=True -> 0.465909 same_as=psi*
+[  6001.9s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img11 pert short=True -> 0.465909 same_as=psi*
+[  6010.3s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img4 img short=True -> 0.465909 same_as=psi*
+[  6021.8s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img4 pert short=True -> 0.465906 same_as=psi*
+[  6035.0s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img6 pert long short=False -> 0.464370 same_as=psi*
+[  6050.9s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img4 pert long short=False -> 0.464370 same_as=psi*
+[  6065.0s] descent mk[7, 2, 1, 3, 6, 5, 4, 0] img11 pert long short=False -> 0.464370 same_as=psi*
+[  6071.2s]   string psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] it 0 max-image 0.66361 at 8
+[  6118.0s]   string psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] it 10 max-image 0.50608 at 11
+[  6166.3s]   string psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] it 20 max-image 0.50684 at 11
+[  6217.4s]   string psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] it 30 max-image 0.50685 at 4
+[  6275.1s]   string psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] it 40 max-image 0.50685 at 11
+[  6306.3s]   string psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] it 50 max-image 0.50686 at 11
+[  6351.2s] PATH psi*->mk[2, 7, 0, 5, 6, 3, 4, 1] saddle 0.507079 barrier 0.042977 E=[0.4641, 0.4939, 0.5012, 0.5043, 0.5071, 0.5038, 0.5, 0.5, 0.5, 0.5001, 0.5038, 0.5044, 0.5043, 0.5011, 0.4934, 0.4641]
+[  6362.2s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img11 img short=True -> 0.465909 same_as=psi*
+[  6377.4s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img11 pert short=True -> 0.465909 same_as=psi*
+[  6392.1s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img10 img short=True -> 0.465909 same_as=psi*
+[  6411.8s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img10 pert short=True -> 0.465909 same_as=psi*
+[  6423.5s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img12 img short=True -> 0.465909 same_as=psi*
+[  6439.3s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img12 pert short=True -> 0.465905 same_as=psi*
+[  6453.3s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img9 img short=True -> 0.465904 same_as=psi*
+[  6478.1s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img9 pert short=True -> 0.465910 same_as=psi*
+[  6489.7s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img13 img short=True -> 0.465909 same_as=psi*
+[  6504.1s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img13 pert short=True -> 0.465904 same_as=psi*
+[  6506.5s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img8 img short=True -> 0.499999 same_as=None
+[  6512.4s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img8 pert short=True -> 0.499999 same_as=None
+[  6527.5s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img14 img short=True -> 0.465909 same_as=psi*
+[  6544.1s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img14 pert short=True -> 0.465905 same_as=psi*
+[  6546.3s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img7 img short=True -> 0.499999 same_as=None
+[  6557.6s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img7 pert short=True -> 0.499999 same_as=None
+[  6579.0s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img9 img long short=False -> 0.464369 same_as=psi*
+[  6590.2s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img13 pert long short=False -> 0.464369 same_as=psi*
+[  6598.8s] descent mk[2, 7, 0, 5, 6, 3, 4, 1] img12 pert long short=False -> 0.464369 same_as=psi*
+[  6602.9s]   string psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] it 0 max-image 0.66361 at 8
+[  6635.3s]   string psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] it 10 max-image 0.50608 at 11
+[  6682.3s]   string psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] it 20 max-image 0.50684 at 11
+[  6730.7s]   string psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] it 30 max-image 0.50685 at 4
+[  6782.6s]   string psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] it 40 max-image 0.50685 at 4
+[  6842.7s]   string psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] it 50 max-image 0.50686 at 4
+[  6851.3s] PATH psi*->mk[4, 7, 6, 3, 0, 5, 2, 1] saddle 0.506855 barrier 0.042754 E=[0.4641, 0.488, 0.5031, 0.5056, 0.5069, 0.5037, 0.5, 0.5, 0.5, 0.5, 0.5037, 0.5069, 0.5056, 0.5031, 0.488, 0.4641]
+[  6851.3s] done. best 0.46410161513775494 pool [('psi*', 0.464102)]

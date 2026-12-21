@@ -1,0 +1,5 @@
+L: all 65536 boxes verified, 3458 nonzero moments
+G: all 65536 boxes verified, 31472 nonzero moments
+exact spectrum: {'-81': 128, '-33': 72, '-1': 7992}
+saved float aL/aG match the rational table rounded by its exporter; even the archived binary bounds give strict separation
+outside-family diagonal example: -1/4608 ; compression also has nonzero off-diagonal entries on occupied orbits

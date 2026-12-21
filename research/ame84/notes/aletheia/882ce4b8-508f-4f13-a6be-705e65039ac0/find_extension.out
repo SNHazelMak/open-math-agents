@@ -1,0 +1,29 @@
+first LP: objective 3.1604938271604928 per-orbit denominator 2985984
+types 16 x 1 histograms 3876 cols 1175 signed-zero quantities (types) 23 28
+columns with positive lower bounds: 12
+T^2: active real/imaginary coefficients 32752 of 65536
+T^1: active real/imaginary coefficients 8374784 of 16777216
+rank 611 dim 563 resid 3.3214610316454273e-19
+second LP: Optimization terminated successfully. (HiGHS Status 7: Optimal) common scaled margin 0.10714729957280936
+rational lift: denominator digits 20
+T^2 Cauchy ratio floor to 1/10000: 88002 / 10000
+T^1 Cauchy ratio floor to 1/10000: 1390279 / 10000
+non-anchor ordinary and shadow maxima, per 10000 (floors): 102 21
+ordinary, T^1, 256 cosets: least positive-source Cauchy ratio floor 1390279/10000, squared triangle ratio at least 1257673/10000
+ordinary, T^2, 65536 cosets: least positive-source Cauchy ratio floor 88002/10000, squared triangle ratio at least 75650/10000
+bilinear, T^1, 256 cosets: least positive-source Cauchy ratio floor 1219021724/10000, squared triangle ratio at least 1134311605/10000
+bilinear, T^2, 65536 cosets: least positive-source Cauchy ratio floor 14928728/10000, squared triangle ratio at least 12535493/10000
+PASS exact signed ordinary and bilinear zeros, individual MacWilliams and shadows, moment cuts
+target subset shadows (all 256 patterns): 3/128,0,525/32,0,6825/64,0,3885/32,0,1475/128
+ordinary, T^1, 256 cosets: least positive-source Cauchy ratio floor 1390279/10000, squared triangle ratio at least 1257673/10000
+ordinary, T^2, 65536 cosets: least positive-source Cauchy ratio floor 88002/10000, squared triangle ratio at least 75650/10000
+bilinear, T^1, 256 cosets: least positive-source Cauchy ratio floor 1219021724/10000, squared triangle ratio at least 1134311605/10000
+bilinear, T^2, 65536 cosets: least positive-source Cauchy ratio floor 14928728/10000, squared triangle ratio at least 12535493/10000
+original LP, caps, weight sums, subset shadows, translated rows: PASS
+ordinary denominator: 19110297600000000000 orbit denominator: 2985984 occupied: 7492
+L: all 65536 boxes PASS; 3458 nonzero first moments, 4 attained table values; least non-anchor slack at nonzero readout 536340619/328050000000000
+G: all 65536 boxes PASS; 31472 nonzero first moments, 7 attained table values; least non-anchor slack at nonzero readout 268169903/164025000000000
+separator G labels: all first moments -1/324; squared bounds {'49146369/20000000000': 144, '279023/25000000000': 432}
+outside L/G, this diagonal mixture has moment -1/4608 at (0, 4, 0, 0, 0, 5, 0, 1) (AME requires zero)
+PASS
+rediscovered primal byte-for-byte identical: True

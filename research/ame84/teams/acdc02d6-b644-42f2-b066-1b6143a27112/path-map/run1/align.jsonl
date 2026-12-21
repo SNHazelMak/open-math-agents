@@ -1,0 +1,94 @@
+{"perm": [0, 3, 2, 1, 6, 7, 4, 5], "overlap_to_psi": 0.7320508075688772, "dup": false}
+{"perm": [0, 4, 2, 7, 5, 1, 3, 6], "overlap_to_psi": 0.7830671632708238, "dup": false}
+{"perm": [0, 5, 2, 6, 1, 4, 7, 3], "overlap_to_psi": 0.7080897119954204, "dup": false}
+{"perm": [0, 6, 2, 5, 7, 3, 1, 4], "overlap_to_psi": 0.7080897151122543, "dup": false}
+{"perm": [0, 7, 2, 4, 3, 6, 5, 1], "overlap_to_psi": 0.659136472991097, "dup": false}
+{"perm": [1, 0, 7, 5, 4, 3, 6, 2], "overlap_to_psi": 0.7830671632708288, "dup": false}
+{"perm": [1, 2, 7, 4, 5, 6, 3, 0], "overlap_to_psi": 0.7080897200879022, "dup": false}
+{"perm": [1, 3, 7, 6, 0, 4, 2, 5], "overlap_to_psi": 0.7830671632708255, "dup": false}
+{"perm": [1, 4, 7, 2, 3, 0, 5, 6], "overlap_to_psi": 0.8006348370998013, "dup": false}
+{"perm": [1, 5, 7, 0, 6, 2, 4, 3], "overlap_to_psi": 0.7080897065467374, "dup": true}
+{"perm": [1, 6, 7, 3, 2, 5, 0, 4], "overlap_to_psi": 0.7080897065467312, "dup": false}
+{"perm": [2, 1, 0, 6, 5, 4, 3, 7], "overlap_to_psi": 0.708089708897763, "dup": false}
+{"perm": [2, 3, 0, 4, 7, 6, 1, 5], "overlap_to_psi": 0.7830671632708303, "dup": false}
+{"perm": [2, 4, 0, 3, 1, 5, 7, 6], "overlap_to_psi": 0.7830671632708217, "dup": true}
+{"perm": [2, 5, 0, 7, 4, 1, 6, 3], "overlap_to_psi": 0.7320508075688753, "dup": false}
+{"perm": [2, 6, 0, 1, 3, 7, 5, 4], "overlap_to_psi": 0.6076134417414016, "dup": false}
+{"perm": [2, 7, 0, 5, 6, 3, 4, 1], "overlap_to_psi": 0.7320508075688785, "dup": false}
+{"perm": [3, 0, 5, 7, 6, 1, 4, 2], "overlap_to_psi": 0.708089717463281, "dup": false}
+{"perm": [3, 1, 5, 4, 0, 6, 2, 7], "overlap_to_psi": 0.7830671632708243, "dup": true}
+{"perm": [3, 2, 5, 6, 7, 4, 1, 0], "overlap_to_psi": 0.8006348483405267, "dup": false}
+{"perm": [3, 4, 5, 1, 2, 7, 0, 6], "overlap_to_psi": 0.7080897088977562, "dup": true}
+{"perm": [3, 6, 5, 2, 1, 0, 7, 4], "overlap_to_psi": 0.7080897200878982, "dup": true}
+{"perm": [3, 7, 5, 0, 4, 2, 6, 1], "overlap_to_psi": 0.6000544543975466, "dup": true}
+{"perm": [4, 0, 6, 1, 5, 7, 3, 2], "overlap_to_psi": 0.5269230247347491, "dup": true}
+{"perm": [4, 1, 6, 0, 3, 2, 5, 7], "overlap_to_psi": 0.7080897065467311, "dup": true}
+{"perm": [4, 2, 6, 5, 1, 3, 7, 0], "overlap_to_psi": 0.783067163270822, "dup": false}
+{"perm": [4, 3, 6, 7, 2, 1, 0, 5], "overlap_to_psi": 0.6000544629537731, "dup": true}
+{"perm": [4, 5, 6, 2, 7, 0, 1, 3], "overlap_to_psi": 0.6591364729910969, "dup": true}
+{"perm": [4, 7, 6, 3, 0, 5, 2, 1], "overlap_to_psi": 0.7320508075688784, "dup": false}
+{"perm": [5, 0, 3, 4, 1, 6, 7, 2], "overlap_to_psi": 0.8006348370998015, "dup": true}
+{"perm": [5, 1, 3, 2, 6, 0, 4, 7], "overlap_to_psi": 0.7080897151122506, "dup": true}
+{"perm": [5, 2, 3, 1, 4, 7, 6, 0], "overlap_to_psi": 0.7830671632708253, "dup": true}
+{"perm": [5, 4, 3, 0, 7, 2, 1, 6], "overlap_to_psi": 0.7080897200879017, "dup": true}
+{"perm": [5, 6, 3, 7, 0, 1, 2, 4], "overlap_to_psi": 0.659136474237629, "dup": true}
+{"perm": [5, 7, 3, 6, 2, 4, 0, 1], "overlap_to_psi": 0.6490925574813168, "dup": false}
+{"perm": [6, 0, 4, 3, 7, 5, 1, 2], "overlap_to_psi": 0.7080897148974956, "dup": true}
+{"perm": [6, 1, 4, 5, 2, 3, 0, 7], "overlap_to_psi": 0.6000544649443844, "dup": true}
+{"perm": [6, 2, 4, 7, 3, 1, 5, 0], "overlap_to_psi": 0.7080897151122454, "dup": true}
+{"perm": [6, 3, 4, 0, 1, 2, 7, 5], "overlap_to_psi": 0.7830671632708202, "dup": true}
+{"perm": [6, 7, 4, 2, 5, 0, 3, 1], "overlap_to_psi": 0.6591364586875764, "dup": true}
+{"perm": [7, 0, 1, 6, 3, 4, 5, 2], "overlap_to_psi": 0.7080897053635568, "dup": true}
+{"perm": [7, 2, 1, 3, 6, 5, 4, 0], "overlap_to_psi": 0.7830671584838567, "dup": false}
+{"perm": [7, 3, 1, 2, 4, 0, 6, 5], "overlap_to_psi": 0.6490925622682925, "dup": true}
+{"perm": [7, 4, 1, 5, 0, 3, 2, 6], "overlap_to_psi": 0.5269230288906163, "dup": false}
+{"perm": [7, 5, 1, 4, 2, 6, 0, 3], "overlap_to_psi": 0.7830671680577965, "dup": false}
+{"perm": [7, 6, 1, 0, 5, 2, 3, 4], "overlap_to_psi": 0.800634837099805, "dup": true}
+{"conj_perm": [0, 1, 2, 3, 4, 5, 6, 7], "overlap_to_psi": 0.7320508075688734}
+{"conj_perm": [0, 3, 2, 1, 6, 7, 4, 5], "overlap_to_psi": 0.4401677945394988}
+{"conj_perm": [0, 4, 2, 7, 5, 1, 3, 6], "overlap_to_psi": 0.5423757841052862}
+{"conj_perm": [0, 5, 2, 6, 1, 4, 7, 3], "overlap_to_psi": 0.6591364729910897}
+{"conj_perm": [0, 6, 2, 5, 7, 3, 1, 4], "overlap_to_psi": 0.4999999960258026}
+{"conj_perm": [0, 7, 2, 4, 3, 6, 5, 1], "overlap_to_psi": 0.7080897070917529}
+{"conj_perm": [1, 0, 7, 5, 4, 3, 6, 2], "overlap_to_psi": 0.7080897105446774}
+{"conj_perm": [1, 2, 7, 4, 5, 6, 3, 0], "overlap_to_psi": 0.5388584314590261}
+{"conj_perm": [1, 3, 7, 6, 0, 4, 2, 5], "overlap_to_psi": 0.5924954735652697}
+{"conj_perm": [1, 4, 7, 2, 3, 0, 5, 6], "overlap_to_psi": 0.6196568393432667}
+{"conj_perm": [1, 5, 7, 0, 6, 2, 4, 3], "overlap_to_psi": 0.6591364586875712}
+{"conj_perm": [1, 6, 7, 3, 2, 5, 0, 4], "overlap_to_psi": 0.6000544571801821}
+{"conj_perm": [2, 1, 0, 6, 5, 4, 3, 7], "overlap_to_psi": 0.7830671584838527}
+{"conj_perm": [2, 3, 0, 4, 7, 6, 1, 5], "overlap_to_psi": 0.4645412169109259}
+{"conj_perm": [2, 4, 0, 3, 1, 5, 7, 6], "overlap_to_psi": 0.450183454581939}
+{"conj_perm": [2, 5, 0, 7, 4, 1, 6, 3], "overlap_to_psi": 0.5388584379350547}
+{"conj_perm": [2, 6, 0, 1, 3, 7, 5, 4], "overlap_to_psi": 0.510599056087671}
+{"conj_perm": [2, 7, 0, 5, 6, 3, 4, 1], "overlap_to_psi": 0.6000544640531651}
+{"conj_perm": [3, 0, 5, 7, 6, 1, 4, 2], "overlap_to_psi": 0.5661343285287459}
+{"conj_perm": [3, 1, 5, 4, 0, 6, 2, 7], "overlap_to_psi": 0.40967095533137937}
+{"conj_perm": [3, 2, 5, 6, 7, 4, 1, 0], "overlap_to_psi": 0.7080897131692974}
+{"conj_perm": [3, 4, 5, 1, 2, 7, 0, 6], "overlap_to_psi": 0.4645412248728385}
+{"conj_perm": [3, 6, 5, 2, 1, 0, 7, 4], "overlap_to_psi": 0.6490925670552643}
+{"conj_perm": [3, 7, 5, 0, 4, 2, 6, 1], "overlap_to_psi": 0.6490925670552672}
+{"conj_perm": [4, 0, 6, 1, 5, 7, 3, 2], "overlap_to_psi": 0.472003805480263}
+{"conj_perm": [4, 1, 6, 0, 3, 2, 5, 7], "overlap_to_psi": 0.6490925718422368}
+{"conj_perm": [4, 2, 6, 5, 1, 3, 7, 0], "overlap_to_psi": 0.6591364729910977}
+{"conj_perm": [4, 3, 6, 7, 2, 1, 0, 5], "overlap_to_psi": 0.5661343073937658}
+{"conj_perm": [4, 5, 6, 2, 7, 0, 1, 3], "overlap_to_psi": 0.508555639819629}
+{"conj_perm": [4, 7, 6, 3, 0, 5, 2, 1], "overlap_to_psi": 1.0000000000000075}
+{"conj_perm": [5, 0, 3, 4, 1, 6, 7, 2], "overlap_to_psi": 0.7080897122821662}
+{"conj_perm": [5, 1, 3, 2, 6, 0, 4, 7], "overlap_to_psi": 0.5515363676398648}
+{"conj_perm": [5, 2, 3, 1, 4, 7, 6, 0], "overlap_to_psi": 0.7830671632708358}
+{"conj_perm": [5, 4, 3, 0, 7, 2, 1, 6], "overlap_to_psi": 0.5151179708397048}
+{"conj_perm": [5, 6, 3, 7, 0, 1, 2, 4], "overlap_to_psi": 0.5423757881690945}
+{"conj_perm": [5, 7, 3, 6, 2, 4, 0, 1], "overlap_to_psi": 0.783067163270822}
+{"conj_perm": [6, 0, 4, 3, 7, 5, 1, 2], "overlap_to_psi": 0.47986784248745085}
+{"conj_perm": [6, 1, 4, 5, 2, 3, 0, 7], "overlap_to_psi": 0.551536353227126}
+{"conj_perm": [6, 2, 4, 7, 3, 1, 5, 0], "overlap_to_psi": 0.5105990511268599}
+{"conj_perm": [6, 3, 4, 0, 1, 2, 7, 5], "overlap_to_psi": 0.6490925670552651}
+{"conj_perm": [6, 5, 4, 1, 0, 7, 2, 3], "overlap_to_psi": 0.5661343169677101}
+{"conj_perm": [6, 7, 4, 2, 5, 0, 3, 1], "overlap_to_psi": 0.5192001407140049}
+{"conj_perm": [7, 0, 1, 6, 3, 4, 5, 2], "overlap_to_psi": 0.6490925718422358}
+{"conj_perm": [7, 2, 1, 3, 6, 5, 4, 0], "overlap_to_psi": 0.4798678501334104}
+{"conj_perm": [7, 3, 1, 2, 4, 0, 6, 5], "overlap_to_psi": 0.6591364586875766}
+{"conj_perm": [7, 4, 1, 5, 0, 3, 2, 6], "overlap_to_psi": 0.49999999821040414}
+{"conj_perm": [7, 5, 1, 4, 2, 6, 0, 3], "overlap_to_psi": 0.5151179660527314}
+{"conj_perm": [7, 6, 1, 0, 5, 2, 3, 4], "overlap_to_psi": 0.6196568355842071}
