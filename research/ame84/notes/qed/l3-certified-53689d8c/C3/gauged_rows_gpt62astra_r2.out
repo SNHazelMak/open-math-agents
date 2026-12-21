@@ -1,0 +1,16 @@
+full full-C2 shell
+different failure supersets 18 row types 150 packing 5
+   ('000100010100110110010011011001', 13, 3, 0) superset size 11 weight 1
+   ('000100010100110110010011011001', 14, 15, 1) superset size 10 weight 1
+   ('101001011001110011001000101010', 11, 6, 0) superset size 14 weight 1
+   ('101001011001110011001000101010', 11, 6, 1) superset size 18 weight 1
+   ('01011022', 5, 6, 1) superset size 36 weight 1
+smallest full-W omitted superset 10128 retained simultaneous zeros 289012 for graph/twists/swap ('000100010100110110010011011001', 5, 2, 0)
+omitted canonical row types: ['01020120', '01020210', '01021002', '01022001', '02030230', '02030320', '02032003', '02033002', '03030120', '03030210']
+I0 full-C2 shell
+different failure supersets 18 row types 122 packing 5
+   ('000100010100110110010011011001', 13, 3, 0) superset size 11 weight 1
+   ('000100010100110110010011011001', 14, 15, 1) superset size 10 weight 1
+   ('101001011001110011001000101010', 11, 6, 0) superset size 14 weight 1
+   ('101001011001110011001000101010', 11, 6, 1) superset size 18 weight 1
+   ('01011022', 5, 6, 1) superset size 18 weight 1

@@ -798,3 +798,16 @@ Streaks: approach #5 **3**, overall **12**, so switch.
 the record is a non-stabilizer logical state of a [[16,3]] stabilizer code; H13's encoded minimax costs microseconds per code, but only
 1,265 symmetric codes and ψ\*'s neighbours or supercodes were ever sampled. CPU is free, so this run samples tens of thousands of random
 codes (k = 2–5, site distance ≥ 5) for very few credits. Each session = one round.
+
+**2026-12-21 ~02:30 Pacific: QED L3 run `53689d8c` complete (4,993 credits total). C1 and C2 proved; C3 still open after two rounds.**
+Round-2 partial results on C3, all verified by the cross-family referees (no errors found):
+- **Block-trace bound** (proved): a quantitative lower bound on the cut error from Choi overlaps.
+- **Support ≥ 516 in this sector** (computer-assisted exact, CNF with mod-3 certificate): AME vectors with exactly 512 or 514 nonzero
+  amplitudes are impossible here.
+- **Theorem R** (Opus): local exclusion in neighbourhoods of twelve exact graph witnesses (the neighbourhoods do not cover the shell).
+- **Diagonal relaxation** (computer-assisted exact, majorant LP in exact fractions), plus the earlier result that I_0 ∪ {0246} is infeasible on binary
+  stabilizer rays.
+Lesson: free-form provers keep producing sound *partial* exclusions but cannot close a 3e5-equation real system; closing it needs long,
+unattended certified computation. **Next proof step:** a proof-lane computation run (`ame84-teams`, run `d864d0e9`, 2 sessions × 90 minutes, limit
+1,500) with two teams: an SDP / moment relaxation with an exact rational dual certificate (Astra), and rigorous interval branch-and-bound on a decisive
+slice (Opus). Both are validated on known feasible and infeasible controls. Spend about 24,950 of 41,000.

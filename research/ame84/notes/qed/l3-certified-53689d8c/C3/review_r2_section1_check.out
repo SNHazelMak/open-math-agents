@@ -1,0 +1,6 @@
+U0 R == i R U0: True
+Schmidt ranks (0127-cut, 0235-cut) of U0 R^k, k=0..7: [(1, 256), (256, 1), (1, 256), (256, 1), (1, 256), (256, 1), (1, 256), (256, 1)]
+scale 0.0: max(e0127,e0235)=15.968719 >= bound 1.941295: True
+scale 0.05: max(e0127,e0235)=11.622568 >= bound 1.393511: True
+scale 0.2: max(e0127,e0235)=1.013791 >= bound 0.000000: True
+scale 1.0: max(e0127,e0235)=0.988643 >= bound 0.000000: True

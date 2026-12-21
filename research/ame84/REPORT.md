@@ -36,7 +36,9 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 with 6 tested constructions) all stall at or above 2√3 − 3; see LEARNINGS.md §7 and notes/dead_ends.md.
 
 **Twisted (4,4) symmetry no-go, partial (2026-12-12, QED harness):** lemmas L1, L2, L4 proved and cross-verified; the no-go now
-reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). L3 is now reduced exactly to`n299,140 polynomial tests in 8,177 real variables on a shell, with a certified excluded inner region ([d92ee5fb](notes/aletheia/d92ee5fb-323e-4e01-afa9-c546b27d9322/review_1.md)). See
+reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). L3 is now reduced exactly to`n299,140 polynomial tests in 8,177 real variables on a shell, with a certified excluded inner region ([d92ee5fb](notes/aletheia/d92ee5fb-323e-4e01-afa9-c546b27d9322/review_1.md)). A second QED run
+proved the lift (C1) and symmetry reduction (C2); the final exclusion (C3) is open, with sound partial results (support at least 516 in
+this sector; local exclusions near graph witnesses) ([plan](notes/qed/l3-certified-53689d8c/plan.md)). See
 [plan](notes/qed/twisted-44-nogo-96644ba6/plan.md).
 
 **Extended (2026-12-12, refereed):** cyclic or mixed index-4 additive supports do not exist ([audit](notes/aletheia/ed2a015d-fec5-448b-83c5-8207eeb2955e/review_1.md)),

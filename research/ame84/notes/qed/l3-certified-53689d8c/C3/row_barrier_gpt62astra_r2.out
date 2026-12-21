@@ -1,0 +1,20 @@
+failed orbit(s) ('0123',) full incidences 6912 full labels 1296 max multiplicity 16 with all physical four-site diagonals flat 2048
+failed orbit(s) ('0124',) full incidences 6912 full labels 912 max multiplicity 16 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0126',) full incidences 6912 full labels 864 max multiplicity 12 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0127',) full incidences 34560 full labels 101 max multiplicity 2304 with all physical four-site diagonals flat 0
+failed orbit(s) ('0135',) full incidences 6912 full labels 864 max multiplicity 12 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0147',) full incidences 6912 full labels 1296 max multiplicity 16 with all physical four-site diagonals flat 2048
+failed orbit(s) ('0235',) full incidences 34560 full labels 101 max multiplicity 2304 with all physical four-site diagonals flat 0
+failed orbit(s) ('0236',) full incidences 6912 full labels 312 max multiplicity 96 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0134', '0145') full incidences 13824 full labels 2640 max multiplicity 16 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0145', '0367') full incidences 13824 full labels 2640 max multiplicity 16 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0134', '0136') full incidences 13824 full labels 2640 max multiplicity 16 with all physical four-site diagonals flat 2304
+failed orbit(s) ('0136', '0367') full incidences 13824 full labels 2640 max multiplicity 16 with all physical four-site diagonals flat 2304
+All 12 oriented representative cuts:
+distinct target labels occurring: 54634 ; multiplicity vectors: 170
+dual weight per transformed witness: ['1/16', '0', '1/64', '1/64', '1/64', '1/64', '1/16', '0', '0', '1/16', '1/64', '1/64', '1/64', '1/64', '0', '1/16', '1/16', '1/12', '1/16', '1/12', '1/16', '1/16', '1/12', '1/12', '1/16', '1/12', '1/16', '1/12', '1/12', '1/12', '1/16', '1/16', '1/12', '1/96', '1/12', '1/96', '1/96', '1/96', '1/12', '1/12', '1/12', '1/12', '1/12', '1/12', '1/2304', '1/2304', '1/96', '1/96', '1/96', '1/96', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16', '1/16']
+certified lower bound on rows: 7586 ; integer ceiling: 7586
+Ten-orbit I0 (drop 0136 and 0145):
+distinct target labels occurring: 42730 ; multiplicity vectors: 146
+dual weight per transformed witness: ['1/16', '0', '1/64', '1/64', '1/64', '1/64', '1/16', '0', '0', '1/16', '1/64', '1/64', '1/64', '1/64', '0', '1/16', '1/16', '1/12', '1/16', '1/12', '1/16', '1/16', '1/12', '1/12', '1/16', '1/12', '1/16', '1/12', '1/12', '1/12', '1/16', '1/16', '1/12', '1/96', '1/12', '1/96', '1/96', '1/96', '1/12', '1/12', '1/12', '1/12', '1/12', '1/12', '1/2304', '1/2304', '1/96', '1/96', '1/96', '1/96', '1/12', '1/12', '1/12', '1/12', '1/16', '1/16', '1/16', '1/16', '1/12', '1/12', '1/12', '1/12', '1/16', '1/16', '1/16', '1/16']
+certified lower bound on rows: 7970 ; integer ceiling: 7970

@@ -1,0 +1,21 @@
+point 0127: block unitarity err 2.2e-15; e^2 per orbit: 0123:1.8e-30 0124:1.8e-30 0126:1.8e-30 0127:1.5e+01 0134:1.8e-30 0135:1.8e-30 0136:1.8e-30 0145:1.8e-30 0147:1.8e-30 0235:1.9e-30 0236:1.8e-30 0367:1.8e-30
+linearising flatness of 11 orbits: ['0123', '0124', '0126', '0134', '0135', '0136', '0145', '0147', '0235', '0236', '0367']; max e^2 there 1.9e-30
+  block 0 done, 114s
+  block 1 done, 232s
+  block 2 done, 345s
+  block 3 done, 432s
+  block 4 done, 519s
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\subprocess.py", line 1228, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\subprocess.py", line 1593, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\hazelmak\\AppData\\Local\\Programs\\PythonNuget312\\tools\\python.exe', '-B', 'review_r2_opus_gram_replay.py', '0127', 'flat']' timed out after 570.0 seconds

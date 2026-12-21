@@ -1,0 +1,13 @@
+point 0127: block unitarity err 2.2e-15; e^2 per orbit: 0123:1.0e+00 0124:9.5e-01 0126:9.4e-01 0127:1.0e+00 0134:1.0e+00 0135:9.5e-01 0136:1.0e+00 0145:1.0e+00 0147:1.0e+00 0235:1.0e+00 0236:9.4e-01 0367:9.8e-01
+Traceback (most recent call last):
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\notes\qed\l3-certified-53689d8c\C3\review_r2_opus_gram_replay.py", line 23, in <module>
+    runpy.run_path(sys.argv[0], run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\notes\qed\l3-certified-53689d8c\C3\rigidity_claudeopus55_r2.py", line 125, in <module>
+    main()
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\snhazelmak-ideal-waffle\research\ame84\notes\qed\l3-certified-53689d8c\C3\rigidity_claudeopus55_r2.py", line 58, in main
+    print(f"linearising flatness of {len(cuts)} orbits: {cuts}; max e^2 there {max(e[c] for c in cuts):.1e}")
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty

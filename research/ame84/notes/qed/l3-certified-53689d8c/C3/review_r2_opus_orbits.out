@@ -1,0 +1,8 @@
+1. 12 mixed orbits; sizes: {'0123': 4, '0124': 4, '0126': 4, '0127': 1, '0134': 2, '0135': 4, '0136': 2, '0145': 2, '0147': 4, '0235': 1, '0236': 4, '0367': 2}
+2. orbit kinds: {'0123': ('oppxadj', None), '0124': ('3:1', None), '0126': ('3:1', None), '0127': ('oppxopp', None), '0134': ('adjxadj', 0), '0135': ('3:1', None), '0136': ('adjxadj', 1), '0145': ('adjxadj', 3), '0147': ('adjxopp', None), '0235': ('oppxopp', None), '0236': ('3:1', None), '0367': ('adjxadj', 2)}
+3. same-pairing 2:2 orbits: ['0127', '0134', '0235', '0367'] ; I0 = these + 0123, 0147 + four 3:1 orbits
+4. pi S = S^c exactly for ['0127', '0235'] ; pi^2-invariant cuts: ['0127', '0235', '0246']
+5. T^2 = prod_p D_a SWAP_ab on all 65536 words, pairs {0,2},{4,6},{1,7},{3,5}; charpoly(G) = (lam - 1)**4*(lam + 1)**4*(lam**2 + 1)**4
+6. cut 0127: S [0, 1, 2, 7], S^c [4, 3, 6, 5], sigma [2, 3, 0, 1]; index rule verified on 65536 words; Q'^2 = K_S; det Q' = 1; eigenvalue multiplicities of Q' {'1': 64, '-1': 64, 'i': 64, '-i': 64}
+6. cut 0235: S [0, 2, 3, 5], S^c [4, 6, 7, 1], sigma [1, 0, 3, 2]; index rule verified on 65536 words; Q'^2 = K_S; det Q' = 1; eigenvalue multiplicities of Q' {'1': 64, '-1': 64, 'i': 64, '-i': 64}
+all exact checks passed

@@ -1,0 +1,5 @@
+sites per half, bits per site: 4 2 ; orbit grid: 32 x 8
+Hermitian coordinates, gauge rank, remaining: 8192 15 8177
+pivot columns: [0, 1, 8, 9, 22, 23, 24, 38, 39, 42, 43, 130, 504, 512, 992] ; determinant: 65536 ; nonzero gauge entries: 840
+gauge rows (15, 8192) residuals [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+tr H^2 = 256

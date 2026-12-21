@@ -1,0 +1,5 @@
+columns 8192 distinct marginal rows 1885
+mod 2 unit-pivot ranks by valuation [1489] zero rows 396 necessary index multiple 2
+mod 4 unit-pivot ranks by valuation [1489, 320] zero rows 76 necessary index multiple 2
+mod 8 unit-pivot ranks by valuation [1489, 320, 12] zero rows 64 necessary index multiple 2
+mod 16 unit-pivot ranks by valuation [1489, 320, 12, 52] zero rows 12 necessary index multiple 2

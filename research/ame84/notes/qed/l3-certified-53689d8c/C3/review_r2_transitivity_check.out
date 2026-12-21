@@ -1,0 +1,16 @@
+classes 14
+(0, 0, 0) 128 orbits 1
+(0, 0, 1) 128 orbits 1
+(0, 1, 0) 512 orbits 1
+(0, 1, 1) 512 orbits 1
+(0, 2, 0) 768 orbits 1
+(0, 2, 1) 768 orbits 1
+(0, 3, 0) 512 orbits 1
+(0, 3, 1) 512 orbits 1
+(0, 4, 0) 128 orbits 1
+(0, 4, 1) 128 orbits 1
+(2, 0, -1) 6144 orbits 1
+(2, 1, -1) 12288 orbits 1
+(2, 2, -1) 6144 orbits 1
+(4, 0, -1) 4096 orbits 1
+all transitive: True

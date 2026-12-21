@@ -1,0 +1,16 @@
+0123 rank 8177 first rigid size/count 4 65 I0/I1 nullity 15 15
+0124 rank 8177 first rigid size/count 4 52 I0/I1 nullity 15 15
+0126 rank 8177 first rigid size/count 4 52 I0/I1 nullity 15 15
+0127 rank 8177 first rigid size/count 4 8 I0/I1 nullity 18 17
+0127 exact circle: e_C^2 = A + B*cos(2t)^2 + C*sin(2t)^2; {'0123': (0, 0, 0), '0124': (0, 0, 0), '0126': (0, 0, 0), '0127': (15, 0, 0), '0134': (0, 0, 0), '0135': (0, 0, 0), '0136': (0, 0, 1), '0145': (0, 0, 1), '0147': (0, 0, 0), '0235': (0, 0, 0), '0236': (0, 0, 0), '0367': (0, 0, 0), '0246': (0, 0, 0)}
+0135 rank 8177 first rigid size/count 4 52 I0/I1 nullity 15 15
+0147 rank 8177 first rigid size/count 4 65 I0/I1 nullity 15 15
+0235 rank 8177 first rigid size/count 4 8 I0/I1 nullity 17 18
+0235 extra orbit representatives (X, Z, phase): [((19, 50, 2), (76, 200, 2), (49, 35, 2), (196, 140, 2)), ((2, 69, 0), (8, 21, 2), (32, 84, 2), (128, 81, 0))]
+0235 Hessian on exact zero rows, (u^2,uv,v^2) -> first cut/row: {(8, 0, -8): ('0134', '0x1050d03'), (0, 0, -8): ('0134', '0x5040606'), (0, 8, 0): ('0134', '0x50a0005'), (8, 0, 0): ('0134', '0x70e000d'), (0, -8, 0): ('0134', '0xd050604'), (0, 0, 8): ('0367', '0x1c830043'), (-8, 0, 0): ('0367', '0x34c200c1')}
+0235: subtraction of the two zero-Jacobian rows gives projected Hessian 8*(u^2+v^2)
+0236 rank 8177 first rigid size/count 4 50 I0/I1 nullity 15 15
+0134 0145 rank 8177 first rigid size/count 4 24 I0/I1 nullity 15 15
+0145 0367 rank 8177 first rigid size/count 4 24 I0/I1 nullity 15 15
+0134 0136 rank 8177 first rigid size/count 4 24 I0/I1 nullity 15 15
+0136 0367 rank 8177 first rigid size/count 4 24 I0/I1 nullity 15 15
