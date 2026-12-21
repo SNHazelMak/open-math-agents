@@ -385,3 +385,4 @@
 - **First-moment orbit-state constraints for C3** (84ec098c/882ce4b8): the exact separator kills only the b6f17083 witness; a new rational point satisfies the LP and all 131,072 class-0 first-moment bounds. Joint PSD by Burer–Monteiro, alternating projections or Kelley cuts gave no exclusion (Kelley t* rising toward 0).
 - **Saddle/path landscape mapping from psi*** (acdc02d6, round 1): no index-1 exit saddle found; all descents and string-interior descents return to psi*; barriers ≥ ~0.50 toward Möbius–Kantor images.
 - **Sector Terwilliger/physical-Gram SDP for C3** (a777450f): excludes only the archived nonnegative and zero-fill points; signed completions remain possible. It needs quadratic (5-party projector) constraints.
+- **5/6/7-site projector rows against fixed completions** (9d65f5cb): kill the archived completions only. Next cycles must solve the full relaxation with free moments rather than re-testing fixed points.

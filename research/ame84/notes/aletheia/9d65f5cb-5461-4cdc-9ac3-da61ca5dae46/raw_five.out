@@ -1,0 +1,7 @@
+Physical output and sites (cycle positions): (4, 4, 0, 0, 4, 6, 0, 2) [0, 1, 4, 5, 7] mean -1/27
+Unordered commuting double-full pairs: 134448 same signed-label orbit ignoring sign: 0 both in H: 0
+Orbit-independent baseline non-anchor coefficient: 0 required: -14/27
+Fresh unordered disjoint-orbit edges: 54848 capacity: 21198060037151/4800000000000
+Common signed covariance scale: -22400000000000/190782540334359
+All physical summands and the rotated rows pass; normalized raw convolution: -16/27
+PASS

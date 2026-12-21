@@ -1,0 +1,13 @@
+Nonturn non-anchor unordered triangles separated by the 1,19 bound: {-1: 128}
+Explicit i,j,k and archive (mean, second moment):
+(2, 2, 2, 2, 2, 2, 2, 2) -4/81 122014379/50000000000
+(6, 6, 2, 2, 6, 4, 2, 0) -1/324 279023/25000000000
+(4, 4, 0, 0, 4, 6, 0, 2) -1/27 98824417/50000000000
+Archived signed J has Gamma_ij=0; joint PSD forces Gamma_ij <= -297890081933/126217237500000000
+Sector-profile masses: {(0,): '55/432', (1,): '53/432', (2, 4): '65/324', (3, 5): '85/324', (6,): '191/1296', (7,): '181/1296'}
+Grouped basis masses can be reweighted within each profile, preserving all 8192 means.
+Rational repair scales: ['1/500', '1/40', '1/500', '7/100', '7/100'] minimum character probability: 26749/324000
+Repaired common Gamma_ij: -1/177147 on the 8 quotient rows (16 physical)
+All 64 entries of M on the subgroup coincide with the all-five global lift.
+Companion after adjoining all full aggregate columns: lower bound 283962346431373/327675000000000
+PASS

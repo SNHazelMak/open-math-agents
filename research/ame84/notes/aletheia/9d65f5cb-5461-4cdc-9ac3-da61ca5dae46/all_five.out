@@ -1,0 +1,16 @@
+01234 related pairs 0 raw rows needing repair 0 certified load ceil/10000 0
+01245 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01246 related pairs 100 raw rows needing repair 44 certified load ceil/10000 13
+01247 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01256 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01257 related pairs 100 raw rows needing repair 44 certified load ceil/10000 13
+01267 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01456 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01457 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01467 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+01567 related pairs 43 raw rows needing repair 13 certified load ceil/10000 7148
+02456 related pairs 100 raw rows needing repair 44 certified load ceil/10000 13
+02457 related pairs 100 raw rows needing repair 44 certified load ceil/10000 13
+04567 related pairs 0 raw rows needing repair 0 certified load ceil/10000 0
+Unresolved cuts: []
+All 56 cuts pass; nonzero correction scales across 14 representatives: 280

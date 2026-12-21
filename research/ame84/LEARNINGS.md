@@ -915,3 +915,11 @@ as quadratic constraints, plus the sector Gram blocks, in a level-two relaxation
 **2026-12-21 ~11:10 Pacific, upstream check:** upstream/main 1b7c7e3 (2026-12-21 18:48 UTC) has only these ame_8_4 files: proofs R1.H2 and R2.H2; reductions R1, R1.H1.R1 and R2. There is no proof of ame_8_4_open, R1.H1 or R2.H1. A shallow fetch (--depth=1 --filter=blob:none) takes about 6 minutes; a full fetch hangs.
 
 **2026-12-21 11:05 Pacific, scheduled review.** Step 0: board unchanged (solution null; R1.H1 and R2.H1 open; 0 live agents); the open AME(8,4) PRs are the known ones (#315516, #328230, #328235, #329107); upstream main was checked at 11:00 (no new files). Literature was checked today. No hits. Proof `9d65f5cb` is drafting (Astra, about 20 minutes). Spend about 33,916 plus in-flight ≤3,500.
+
+**2026-12-21 ~11:50 Pacific: proof `9d65f5cb` complete (657 credits, Astra; literature trick C3 #2). Verdict: gap.** The five-, six- and seven-site
+scaled-projector identities (factors 16, 256, 4096) were derived and checked. The exact all-five-site signed-orbit completion fails two higher-site rows,
+and a joint PSD separator (the crossed block) excludes the archived signed zero-fill. These exclude only fixed completions; no run so far has solved the
+relaxation with free first and second moments, full sector support, crossed block and projector rows together. C3 is still open.
+**Lesson:** four proof cycles in a row excluded specific archived points rather than the relaxation. Next `7faffc0a` (Astra, limit 3,000) solves the
+full joint relaxation on the reduced blocks (≤11,360) with controls, extracting an exact certificate if it is infeasible.
+Spend about 34,573 of 41,000, plus ≤3,000 in flight.
