@@ -13,7 +13,7 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    (proof: `ame84-tier-s` with `lanes = proof`; search: the current search approach). Never register or
    re-register any workflow while any run is active: it disconnects that run. Don't relaunch a
    declined run. Pilot budget (user, 2026-12-11 21:15):
-   **21,000 credits in total, counting workflow runs only** (11,000; +5,000 on 2026-12-12; +5,000 on 2026-12-20) (coordination and setup are not counted).
+   **41,000 credits in total, counting workflow runs only** (11,000; +5,000 on 2026-12-12; +5,000 and then +20,000 on 2026-12-20, when the user said to spend more as needed to reach the goal) (coordination and setup are not counted).
    About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
    Per-run ceilings: **60 credits per search generation**, **4,000 per proof cycle** (raised 2026-12-20 at the user's request so proof runs are not cut off midway; on a limit stop, resume the same run ID once with a total limit of 4,000) and **2,000 per
    three-session team trial (v2)**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot
@@ -118,3 +118,5 @@ fingerprint class; (c) the 512-word branch. QED targets proofs, not cut error, s
 if search stalls, say so honestly and shift budget toward the proof lane.
 4. **Co-Scientist-style tournament + team test** (current, since 2026-12-20 13:30): `ame84-cosci` picks the top-2 untried constructions, then `ame84-teams` tests them (one session = one round). The census approach was retired after 3 flat rounds (blind floors of about 0.73 everywhere). Approach streak 0; overall 6.
    Retired 2026-12-20 16:00 after 3 flat rounds (H11, H13, H22, H23, H32 all ≥ 2√3 − 3). Overall streak 9. Next approach: pending the user's decision.
+
+5. **Fresh Co-Scientist tournament** (since 2026-12-20 16:15), informed by all dead ends: `ame84-cosci` run `b1ff2c77` (top 3), then a team test. It runs in parallel with the L3 QED proof run `53689d8c`.
