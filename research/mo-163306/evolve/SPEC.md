@@ -65,3 +65,12 @@ symmetry that makes the third G isomorphic as well.
        involutions outside Φ(P), for example by making a and b of large order with a^(2^k) central;
    (c) build P with Ω₁(P) small and central (for example cyclic centre of order 2) before tuning M ≅ N.
    Do not resubmit (Z/16)²⋊C4, C2⁸⋊C4 or UT₃(Z/2^k) central quotients: they are saturated.
+9. **Case split (proved).** Let D = M ∩ N. Since M ≠ N have equal order, [MN : N] ∈ {2, 4}.
+   - **Case 1:** |P : D| = 8. Then P/D ≅ C4×C2, N/D = Φ(P/D), and MN = K_M is one of the three G's. A witness
+     needs MN ≅ G₂ ≅ G₃, where G₂ and G₃ contain N but not M, and all involutions lie in D. Every candidate so far
+     is Case 1, and the odd overgroup is always MN.
+   - **Case 2:** |P : D| = 16. Then P/D ≅ C4×C2², MN = P, **M/D ≅ C2², N/D ≅ C4**, and K_M is not among the G's.
+     The G's are the preimages of C4×L for the three lines L of C2². This case is unexplored; target it. Design
+     sketch: choose D, then a 2-group P ⊇ D with P/D ≅ C4×C2² such that the preimage of 0×C2² (that is M) is
+     isomorphic to the preimage of C4×0 (that is N). The three G's then share the normal subgroup N with
+     G_j/N ≅ C2.
