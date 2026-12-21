@@ -1,0 +1,9 @@
+full pre-zero quotient
+order 1073741824 ordered pair orbits 36032121996845056
+multiplicity-space block orders by irrep dimension: [(1, [33253920, 33302496, 33302496, 33318432, 34252320, 34334688, 34334688, 34449952]), (2, [66588672, 66588672, 67072512, 67072512, 67137024, 67137024])]
+L/G quotient
+order 65536 ordered pair orbits 471900160
+multiplicity-space block orders by irrep dimension: [(1, [2016, 2016, 2080, 2080, 9312, 10144, 10144, 11360]), (2, [0, 0, 0, 0, 4096, 4096])]
+L/G active face
+order 24761 ordered pair orbits 51665497
+multiplicity-space block orders by irrep dimension: [(1, [992, 992, 1055, 1055, 2910, 3060, 3060, 3449]), (2, [0, 0, 0, 0, 2047, 2047])]

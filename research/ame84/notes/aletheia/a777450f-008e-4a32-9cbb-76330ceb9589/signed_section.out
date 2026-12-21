@@ -1,0 +1,6 @@
+verified sufficient tests by quotient size: {256: 1, 1024: 2}
+chosen local nibble sets: [0, 2, 4, 6] [0, 2, 4, 6, 9, 11, 13, 15]
+raw order 2048 quotient 1024 active Gamma rows 377 nonfixed quotient pairs 496 negative triangles 56
+strict final Gamma Schur pivot: 41516207725135336300525911711754138322532040162779683558890104791/121325235123805229395885581800245947127554424522199950200000000000 (> 171/500 )
+companion diagonal-dominance lower bound: 620767452113/1620000000000
+PASS

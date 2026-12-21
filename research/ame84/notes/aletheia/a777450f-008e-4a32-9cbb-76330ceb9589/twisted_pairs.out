@@ -1,0 +1,11 @@
+first-mean signed symmetry mismatches, relative shift and antiunitary reflection: [0, 0]
+commuting nonfixed oriented raw labels tested: 130560 forced negative: 3168 forced positive: 0
+u (0, 2, 0, 2, 2, 4, 2, 4)
+pi u (2, 0, 2, 0, 4, 2, 4, 2)
+d (2, 2, 2, 2, 6, 6, 6, 6)
+sigma eps 1
+a_u 256337797/25000000000
+a_d 122014379/50000000000
+m_d -4/81
+squared gap 49165386059972624541248436371/205031250000000000000000000000000000
+this cubic entry is strictly below -3/8000; every signed 4x4 + 3x3 local LMI admits t=s*a_u*m_d

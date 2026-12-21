@@ -384,3 +384,4 @@
 - **Z4-qudit stabilizer + non-additive CWS census** (a6acfa24, ~9.2k codes): best Z4 ~0.65–0.70, CWS ~0.80–0.85; far above 2√3−3. Do not repeat random-walk/greedy-cover code generation.
 - **First-moment orbit-state constraints for C3** (84ec098c/882ce4b8): the exact separator kills only the b6f17083 witness; a new rational point satisfies the LP and all 131,072 class-0 first-moment bounds. Joint PSD by Burer–Monteiro, alternating projections or Kelley cuts gave no exclusion (Kelley t* rising toward 0).
 - **Saddle/path landscape mapping from psi*** (acdc02d6, round 1): no index-1 exit saddle found; all descents and string-interior descents return to psi*; barriers ≥ ~0.50 toward Möbius–Kantor images.
+- **Sector Terwilliger/physical-Gram SDP for C3** (a777450f): excludes only the archived nonnegative and zero-fill points; signed completions remain possible. It needs quadratic (5-party projector) constraints.

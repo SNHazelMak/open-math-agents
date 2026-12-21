@@ -1,0 +1,11 @@
+sampling 0 profiles 13 cost 16.60915571
+sampling 100 profiles 243 cost 3.47860347
+sampling 200 profiles 440 cost 1.02812485
+sampling 300 profiles 536 cost 1.0
+final globally averaged packing cost 1 1.0
+orbit count 13 non-anchor positive classes by label 24760 atom counts by dimension {3: 2, 4: 8, 5: 3}
+total mass 1 unused 0 cost 1.0
+every atom meets the G coset: all L-minus-G restricted projector rows vanish
+quotient order, fixed, turn +/- multiplicities: 65536 256 32896 32640
+quotient order, fixed, turn +/- multiplicities: 24761 113 12437 12324
+same archived spans and weights True

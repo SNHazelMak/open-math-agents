@@ -904,3 +904,10 @@ is about 33,230 workflow credits. The session automation is cleared, and nothing
 **2026-12-21 ~10:10 Pacific: proof lane resumed (user: proof only, up to the full 41,000 cap).** Literature related to C3: Angles Munne–Nemec–Huber Terwilliger-algebra SDP (arXiv:2408.10323) with exact rational certificates (arXiv:2603.19901, which proves non-additive ((13,1,6))_2 and ((19,1,8))_2 do not exist); arXiv:2603.18193 (no graph AME for N=4n with even d); arXiv:2603.13442 (stabilizer reduction to prime-power factors). Launched `a777450f` (Astra, limit 4,000): a Terwilliger SDP for ((8,1,5))_4 with twisted-sector constraints added, targeting an exact certificate. The automation is re-created (proof only) with the new standing **step 0 upstream check** (sibling session's lesson: ~23k credits lost on a result already merged upstream). Spend about 33,230 plus a777450f.
 
 Last literature check: 2026-12-21 (Fan et al.; Jung, Zenodo 24978729; arXiv 2603.18193, 2603.13442, 2603.19901, 2408.10323; Palomar has no (8,4) entry).
+
+**2026-12-21 ~11:00 Pacific: proof `a777450f` complete (686 credits, Astra). Verdict: gap.** It ran a sector-aware physical-Gram / Terwilliger-type SDP
+(after Anglès Munné–Nemec–Huber). The exact control passes: unsectored (8,4) gives 95 rational PSD blocks per family, and the qubit control is inconsistent.
+Exact section certificates exclude the archived nonnegative moments (3,168 forced negative entries). The smaller signed primal passes, but its
+zero-fill extension to the full section fails PSD. A different signed completion remains possible, so C3 is open.
+**Next:** `9d65f5cb` (Astra, limit 3,500) uses literature trick C3 #2: the five-party projector identities ρ_A² = ρ_A/64 (and the 6- and 7-party analogues)
+as quadratic constraints, plus the sector Gram blocks, in a level-two relaxation. Spend about 33,916 of 41,000, plus in-flight ≤ 3,500.

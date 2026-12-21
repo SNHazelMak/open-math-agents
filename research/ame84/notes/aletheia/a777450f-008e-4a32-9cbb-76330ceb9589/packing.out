@@ -1,0 +1,6 @@
+orbit count 13 non-anchor positive classes by label 24760 atom counts by dimension {3: 2, 4: 8, 5: 3}
+total mass 1 unused 0 cost 1.0
+every atom meets the G coset: all L-minus-G restricted projector rows vanish
+quotient order, fixed, turn +/- multiplicities: 65536 256 32896 32640
+quotient order, fixed, turn +/- multiplicities: 24761 113 12437 12324
+PASS

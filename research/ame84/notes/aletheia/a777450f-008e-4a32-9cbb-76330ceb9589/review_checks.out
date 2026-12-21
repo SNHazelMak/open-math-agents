@@ -1,0 +1,6 @@
+Independent incidence replay: 13 atoms, 14 occupied orbits including the anchor
+Independent covariance replay: 3168 forced negatives, displayed strict bound, fixed cases
+Signed J exact sparse LDL matches anchor: 41516207725135336300525911711754138322532040162779683558890104791/121325235123805229395885581800245947127554424522199950200000000000
+Signed J exact companion diagonal-dominance margin: 621996511313/1620000000000
+Full-H zero-fill recipe fails: upper bound on full nonfixed anchor Schur pivot: -189976982171/15000000000
+PASS
