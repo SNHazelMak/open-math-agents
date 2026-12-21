@@ -1,0 +1,33 @@
+{
+  "max_error_discrepancy": 2.220446049250313e-16,
+  "directional_derivative_residual": 6.064021507157236e-11,
+  "generic_sparse_crosscheck": 4.440892098500626e-16,
+  "generic_gradient_crosscheck": 3.342213888644167e-16,
+  "value_and_gradient_ms": 8.868999997503124,
+  "AME44_sparse_error_sq": 0.0,
+  "CLS0_diagnostic": {
+    "affine_binary_11": true,
+    "rank_kernel": [
+      11,
+      11
+    ],
+    "distance": 2,
+    "dual_distance": 4,
+    "weight8_dual_words": [
+      12495,
+      12699,
+      21845,
+      25806,
+      26010,
+      39525,
+      39729,
+      43690,
+      52836,
+      53040
+    ],
+    "natural_pairing_oa": false,
+    "nonzero_w8_on_natural_cut_masks": 1,
+    "model_score": 0.46410161513775233,
+    "restricted_score": 2.64575131106459
+  }
+}

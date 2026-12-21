@@ -1,0 +1,10 @@
+[     7.0s] start budget=175.0 smoke=True existing best_state=9.0
+[    12.1s] controls {'vals_parallel': 0.0, 'record_eval_minus_c': 2.220446049250313e-16, 'record_engine_minus_c': 3.219646771412954e-15, 'record_eval_vs_engine': 3.83026943495679e-15, 'random_eval_vs_engine': 1.887379141862766e-14, 'isometry': 5.861977570020827e-14, 'grad_rel': 1.1897751265933147e-10, 'jac_rel': 2.3250309508484695e-10, 'pass': True}
+[    12.1s] H3 zeros among nonzero syndromes: 0; H3 min 10 H4 min 162
+[    12.4s] residual Paulis 39; ranked pairs 8746; top5 [(160, 1040, (30, 750, 25)), (3828, 5460, (30, 750, 17)), (160, 2304, (30, 770, 27)), (1040, 6212, (30, 770, 26)), (3828, 6212, (30, 770, 23))]
+[    18.4s] new best non-record 0.492168052 (engine 0.492168052) MK-other sigma=[0, 1096, 1054] rec_r2
+[    18.4s] stage2 sigmas 4
+[    29.5s] new best non-record 0.492168018 (engine 0.492168018) MK-other sigma=[0, 3828, 5460] rec_r2
+[    36.5s] new best non-record 0.492168008 (engine 0.492168008) MK-other sigma=[0, 1096, 1054, 86] rec_r1
+[    72.2s] stage4 rescored 9
+[    72.2s] done

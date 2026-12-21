@@ -1,0 +1,84 @@
+{
+ "n_endpoints": 99,
+ "n_record": 80,
+ "best_nonrec_err": 0.49216800823584506,
+ "hits": 0,
+ "stage_counts": {
+  "s2": 18,
+  "s3a": 50,
+  "s3b": 31
+ },
+ "per_sigma": {
+  "0-160-1040": {
+   "family": "3coset-ranked",
+   "best_nonrec": 0.49216802396253356,
+   "best": 0.4641016151377554,
+   "n": 18
+  },
+  "0-3828-5460": {
+   "family": "3coset-ranked",
+   "best_nonrec": 0.49216801760160067,
+   "best": 0.4641016151377553,
+   "n": 17
+  },
+  "0-160-2304": {
+   "family": "3coset-ranked",
+   "best_nonrec": 0.4921680760296721,
+   "best": 0.46410161513775505,
+   "n": 17
+  },
+  "0-1096-1054": {
+   "family": "3coset-random",
+   "best_nonrec": 0.4921680519108155,
+   "best": 0.4641016151377553,
+   "n": 16
+  },
+  "0-1096-1054-86": {
+   "family": "4coset-affine",
+   "best_nonrec": 0.49216800823584506,
+   "best": 0.46410161513775566,
+   "n": 5
+  },
+  "0-160-1040-1200": {
+   "family": "4coset-affine",
+   "best_nonrec": 0.49999999897217623,
+   "best": 0.46410161513775605,
+   "n": 5
+  },
+  "0-1096-1054-1256": {
+   "family": "4coset-nonaffine",
+   "best_nonrec": 0.5000000041353758,
+   "best": 0.46410161513775594,
+   "n": 5
+  },
+  "0-160-1040-7252": {
+   "family": "4coset-nonaffine",
+   "best_nonrec": 0.4921681037168669,
+   "best": 0.4641016151377553,
+   "n": 5
+  },
+  "0-1096-1054-160": {
+   "family": "4coset-nonaffine",
+   "best_nonrec": 0.49216812557135303,
+   "best": 0.46410161513775566,
+   "n": 5
+  },
+  "0-160-1040-2304": {
+   "family": "4coset-nonaffine",
+   "best_nonrec": 0.49216807080230385,
+   "best": 0.4641016151377553,
+   "n": 5
+  },
+  "0-1096-1054-1214": {
+   "family": "4coset-nonaffine",
+   "best_nonrec": 9.0,
+   "best": 0.4641016151377579,
+   "n": 1
+  }
+ },
+ "n_record-return": 45,
+ "n_lt050": 98,
+ "n_record-translate": 35,
+ "n_low": 98,
+ "elapsed": 72.23801708221436
+}

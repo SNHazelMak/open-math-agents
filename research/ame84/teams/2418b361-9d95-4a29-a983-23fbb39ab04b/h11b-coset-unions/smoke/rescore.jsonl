@@ -1,0 +1,9 @@
+{"sigma": [0, 1096, 1054, 86], "evaluator": 0.49216800823584506, "engine": 0.4921680082358513, "eig": 0.4921680082358717, "class": "MK-other", "family": "4coset-affine", "start": "rec_r1"}
+{"sigma": [0, 3828, 5460], "evaluator": 0.49216801760160067, "engine": 0.49216801760160345, "eig": 0.49216801760161194, "class": "MK-other", "family": "3coset-escalated", "start": "rec_r2"}
+{"sigma": [0, 160, 1040], "evaluator": 0.49216802396253356, "engine": 0.4921680239625341, "eig": 0.49216802396251436, "class": "MK-other", "family": "3coset-escalated", "start": "allrand"}
+{"sigma": [0, 3828, 5460], "evaluator": 0.49216804144520465, "engine": 0.4921680414452078, "eig": 0.49216804144522114, "class": "MK-other", "family": "3coset-escalated", "start": "v0"}
+{"sigma": [0, 3828, 5460], "evaluator": 0.4921680503333421, "engine": 0.492168050333341, "eig": 0.4921680503333374, "class": "MK-other", "family": "3coset-escalated", "start": "v1"}
+{"sigma": [0, 1096, 1054], "evaluator": 0.4921680519108155, "engine": 0.4921680519108213, "eig": 0.49216805191084045, "class": "MK-other", "family": "3coset-random", "start": "rec_r2"}
+{"sigma": [0, 3828, 5460], "evaluator": 0.4921680538050354, "engine": 0.4921680538050359, "eig": 0.492168053805033, "class": "MK-other", "family": "3coset-escalated", "start": "allrand"}
+{"sigma": [0, 3828, 5460], "evaluator": 0.4921680569081291, "engine": 0.4921680569081314, "eig": 0.49216805690813537, "class": "MK-other", "family": "3coset-escalated", "start": "allrand"}
+{"sigma": [0, 3828, 5460], "evaluator": 0.49216805886174236, "engine": 0.49216805886174425, "eig": 0.4921680588617623, "class": "MK-other", "family": "3coset-escalated", "start": "rec_r1"}

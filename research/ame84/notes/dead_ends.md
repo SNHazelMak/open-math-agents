@@ -369,3 +369,6 @@
 - [cosci H22, team run 9040c550, 2026-12-20, numerical] GL(2,3)-invariant sectors (parties = F_3^2 \ 0, digits = P^1(F_3)), plain and det-twisted: floor about 0.7248.
 - [cosci H23, team run 6c5d9742, 2026-12-20, numerical] Charge-split AME(4,16) perfect tensor on 8 sites (about 260 parameters): floor 0.5369.
 - [cosci H32, team run 6c5d9742, 2026-12-20, numerical] Six 2-unitary gates around the 34/35-flat Clifford seed: floor 0.6753 (lifting the bad cut destroys the others).
+- [cosci b1ff2c77 H34, team 2418b361, 2026-12-20] Cube-face triple-defect quartets with graph-syndrome cliques: certified floor √(3/5) for quartets with opposite coherence signs on 0123/0124; best 0.7777.
+- [cosci b1ff2c77 H14, team 2418b361, numerical] Index-8 supports (2,048 words) from extended 1-perfect length-16 binary codes (Hamming and Vasil'ev pairings): best 0.6857.
+- [cosci b1ff2c77 H11, team 2418b361, numerical] Non-additive unions of 3-4 syndrome cosets of ψ\*'s [[16,3]] code: 3,527 endpoints all collapse to a single coset; nothing below 2√3 − 3.

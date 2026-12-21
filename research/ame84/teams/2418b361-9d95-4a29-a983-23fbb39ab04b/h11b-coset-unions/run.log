@@ -1,0 +1,25 @@
+[     3.7s] start budget=2520.0 smoke=False existing best_state=9.0
+[     6.0s] controls {'vals_parallel': 0.0, 'record_eval_minus_c': 2.220446049250313e-16, 'record_engine_minus_c': 3.219646771412954e-15, 'record_eval_vs_engine': 3.83026943495679e-15, 'random_eval_vs_engine': 1.887379141862766e-14, 'isometry': 5.861977570020827e-14, 'grad_rel': 1.1897751265933147e-10, 'jac_rel': 2.3250309508484695e-10, 'pass': True}
+[     6.0s] H3 zeros among nonzero syndromes: 0; H3 min 10 H4 min 162
+[     6.9s] residual Paulis 39; ranked pairs 6969; top5 [(160, 1040, (30, 750, 25)), (3828, 5460, (30, 750, 17)), (160, 2304, (30, 770, 27)), (1040, 6212, (30, 770, 26)), (3828, 6212, (30, 770, 23))]
+[    12.5s] new best non-record 0.492168052 (engine 0.492168052) MK-other sigma=[0, 1096, 1054] rec_r2
+[    20.0s] new best non-record 0.492168037 (engine 0.492168037) MK-other sigma=[0, 7072, 4608] allrand
+[    24.8s] new best non-record 0.492168030 (engine 0.492168030) MK-other sigma=[0, 160, 3828] allrand
+[    26.1s] new best non-record 0.492168019 (engine 0.492168019) MK-other sigma=[0, 1040, 7072] rec_r2
+[    29.7s] new best non-record 0.492168001 (engine 0.492168001) MK-other sigma=[0, 1200, 5460] v1
+[    44.3s] new best non-record 0.492167857 (engine 0.492167857) MK-other sigma=[0, 160, 4608] rec_r2
+[   127.3s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 2849, 6455] rec_r0.5
+[   127.6s] new best mixed (max block weight < 0.99) 0.464101615 MK-other sigma=[0, 2849, 6455] w=[0.786, 0.214, 0.0]
+[   127.8s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 2849, 6455] rec_r1
+[   430.1s] new best mixed (max block weight < 0.99) 0.464101615 MK-other sigma=[0, 600, 4816] w=[0.68, 0.32, 0.0]
+[   430.3s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 600, 4816] allrand
+[   751.2s] stage2 sigmas 400
+[   752.5s] new best mixed (max block weight < 0.99) 0.464101615 MK-other sigma=[0, 2849, 6455] w=[0.986, 0.014, 0.0]
+[   752.8s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 2849, 6455] rec_r0.5
+[   796.3s] new best mixed (max block weight < 0.99) 0.464101615 MK-other sigma=[0, 600, 4816] w=[0.814, 0.186, 0.0]
+[   796.5s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 600, 4816] allrand
+[  1069.7s] new best mixed (max block weight < 0.99) 0.464101615 MK-other sigma=[0, 2849, 6455] w=[0.283, 0.717, 0.0]
+[  1070.4s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 2849, 6455] v0
+[  1727.4s] new best non-record 0.464101615 (engine 0.464101615) MK-other sigma=[0, 7104, 7338, 5428] rec_r0.5
+[  2449.5s] stage4 rescored 64
+[  2449.8s] done

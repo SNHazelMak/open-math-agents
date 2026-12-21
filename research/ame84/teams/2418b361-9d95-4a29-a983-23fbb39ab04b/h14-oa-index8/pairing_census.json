@@ -1,0 +1,4565 @@
+[
+  {
+    "id": 0,
+    "family": "extended-Hamming",
+    "rank_kernel": [
+      11,
+      11
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1867200,
+    "surjective_only": 0,
+    "not_surjective": 159825
+  },
+  {
+    "id": 1,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 2,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 3,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 4,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 5,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1271168,
+    "surjective_only": 679808,
+    "not_surjective": 76049
+  },
+  {
+    "id": 6,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 7,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 8,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 9,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1271168,
+    "surjective_only": 679808,
+    "not_surjective": 76049
+  },
+  {
+    "id": 10,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 11,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1377920,
+    "surjective_only": 573056,
+    "not_surjective": 76049
+  },
+  {
+    "id": 12,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 13,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1377920,
+    "surjective_only": 573056,
+    "not_surjective": 76049
+  },
+  {
+    "id": 14,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1633664,
+    "surjective_only": 317312,
+    "not_surjective": 76049
+  },
+  {
+    "id": 15,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 16,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 17,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1377920,
+    "surjective_only": 573056,
+    "not_surjective": 76049
+  },
+  {
+    "id": 18,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 19,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 20,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1271168,
+    "surjective_only": 679808,
+    "not_surjective": 76049
+  },
+  {
+    "id": 21,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 22,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 23,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 24,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 25,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 26,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 27,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 28,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 993152,
+    "surjective_only": 957824,
+    "not_surjective": 76049
+  },
+  {
+    "id": 29,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1271168,
+    "surjective_only": 679808,
+    "not_surjective": 76049
+  },
+  {
+    "id": 30,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "all",
+    "tested": 2027025,
+    "oa": 1265024,
+    "surjective_only": 685952,
+    "not_surjective": 76049
+  },
+  {
+    "id": 31,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31108,
+    "surjective_only": 16993,
+    "not_surjective": 1899
+  },
+  {
+    "id": 32,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24518,
+    "surjective_only": 23618,
+    "not_surjective": 1864
+  },
+  {
+    "id": 33,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24544,
+    "surjective_only": 23582,
+    "not_surjective": 1874
+  },
+  {
+    "id": 34,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24388,
+    "surjective_only": 23786,
+    "not_surjective": 1826
+  },
+  {
+    "id": 35,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31291,
+    "surjective_only": 16910,
+    "not_surjective": 1799
+  },
+  {
+    "id": 36,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24437,
+    "surjective_only": 23655,
+    "not_surjective": 1908
+  },
+  {
+    "id": 37,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31309,
+    "surjective_only": 16803,
+    "not_surjective": 1888
+  },
+  {
+    "id": 38,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31415,
+    "surjective_only": 16759,
+    "not_surjective": 1826
+  },
+  {
+    "id": 39,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31415,
+    "surjective_only": 16693,
+    "not_surjective": 1892
+  },
+  {
+    "id": 40,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31433,
+    "surjective_only": 16639,
+    "not_surjective": 1928
+  },
+  {
+    "id": 41,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31186,
+    "surjective_only": 16931,
+    "not_surjective": 1883
+  },
+  {
+    "id": 42,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24578,
+    "surjective_only": 23525,
+    "not_surjective": 1897
+  },
+  {
+    "id": 43,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24487,
+    "surjective_only": 23633,
+    "not_surjective": 1880
+  },
+  {
+    "id": 44,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24523,
+    "surjective_only": 23661,
+    "not_surjective": 1816
+  },
+  {
+    "id": 45,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24566,
+    "surjective_only": 23517,
+    "not_surjective": 1917
+  },
+  {
+    "id": 46,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24436,
+    "surjective_only": 23674,
+    "not_surjective": 1890
+  },
+  {
+    "id": 47,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31174,
+    "surjective_only": 16986,
+    "not_surjective": 1840
+  },
+  {
+    "id": 48,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31324,
+    "surjective_only": 16761,
+    "not_surjective": 1915
+  },
+  {
+    "id": 49,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24581,
+    "surjective_only": 23569,
+    "not_surjective": 1850
+  },
+  {
+    "id": 50,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24490,
+    "surjective_only": 23614,
+    "not_surjective": 1896
+  },
+  {
+    "id": 51,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31241,
+    "surjective_only": 16858,
+    "not_surjective": 1901
+  },
+  {
+    "id": 52,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31223,
+    "surjective_only": 16922,
+    "not_surjective": 1855
+  },
+  {
+    "id": 53,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31309,
+    "surjective_only": 16819,
+    "not_surjective": 1872
+  },
+  {
+    "id": 54,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24687,
+    "surjective_only": 23440,
+    "not_surjective": 1873
+  },
+  {
+    "id": 55,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31406,
+    "surjective_only": 16716,
+    "not_surjective": 1878
+  },
+  {
+    "id": 56,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34156,
+    "surjective_only": 13989,
+    "not_surjective": 1855
+  },
+  {
+    "id": 57,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31246,
+    "surjective_only": 16921,
+    "not_surjective": 1833
+  },
+  {
+    "id": 58,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32293,
+    "surjective_only": 15812,
+    "not_surjective": 1895
+  },
+  {
+    "id": 59,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24489,
+    "surjective_only": 23597,
+    "not_surjective": 1914
+  },
+  {
+    "id": 60,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31197,
+    "surjective_only": 16954,
+    "not_surjective": 1849
+  },
+  {
+    "id": 61,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24607,
+    "surjective_only": 23583,
+    "not_surjective": 1810
+  },
+  {
+    "id": 62,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24480,
+    "surjective_only": 23619,
+    "not_surjective": 1901
+  },
+  {
+    "id": 63,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24607,
+    "surjective_only": 23449,
+    "not_surjective": 1944
+  },
+  {
+    "id": 64,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24591,
+    "surjective_only": 23551,
+    "not_surjective": 1858
+  },
+  {
+    "id": 65,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31312,
+    "surjective_only": 16827,
+    "not_surjective": 1861
+  },
+  {
+    "id": 66,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31254,
+    "surjective_only": 16883,
+    "not_surjective": 1863
+  },
+  {
+    "id": 67,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34256,
+    "surjective_only": 13906,
+    "not_surjective": 1838
+  },
+  {
+    "id": 68,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31150,
+    "surjective_only": 17000,
+    "not_surjective": 1850
+  },
+  {
+    "id": 69,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24588,
+    "surjective_only": 23522,
+    "not_surjective": 1890
+  },
+  {
+    "id": 70,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31477,
+    "surjective_only": 16646,
+    "not_surjective": 1877
+  },
+  {
+    "id": 71,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24555,
+    "surjective_only": 23549,
+    "not_surjective": 1896
+  },
+  {
+    "id": 72,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31180,
+    "surjective_only": 16956,
+    "not_surjective": 1864
+  },
+  {
+    "id": 73,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34160,
+    "surjective_only": 14004,
+    "not_surjective": 1836
+  },
+  {
+    "id": 74,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24393,
+    "surjective_only": 23718,
+    "not_surjective": 1889
+  },
+  {
+    "id": 75,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24512,
+    "surjective_only": 23645,
+    "not_surjective": 1843
+  },
+  {
+    "id": 76,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24326,
+    "surjective_only": 23798,
+    "not_surjective": 1876
+  },
+  {
+    "id": 77,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31489,
+    "surjective_only": 16681,
+    "not_surjective": 1830
+  },
+  {
+    "id": 78,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31062,
+    "surjective_only": 17041,
+    "not_surjective": 1897
+  },
+  {
+    "id": 79,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24578,
+    "surjective_only": 23518,
+    "not_surjective": 1904
+  },
+  {
+    "id": 80,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24423,
+    "surjective_only": 23697,
+    "not_surjective": 1880
+  },
+  {
+    "id": 81,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24516,
+    "surjective_only": 23617,
+    "not_surjective": 1867
+  },
+  {
+    "id": 82,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40417,
+    "surjective_only": 7754,
+    "not_surjective": 1829
+  },
+  {
+    "id": 83,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31447,
+    "surjective_only": 16720,
+    "not_surjective": 1833
+  },
+  {
+    "id": 84,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31399,
+    "surjective_only": 16689,
+    "not_surjective": 1912
+  },
+  {
+    "id": 85,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24536,
+    "surjective_only": 23585,
+    "not_surjective": 1879
+  },
+  {
+    "id": 86,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24343,
+    "surjective_only": 23751,
+    "not_surjective": 1906
+  },
+  {
+    "id": 87,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24601,
+    "surjective_only": 23503,
+    "not_surjective": 1896
+  },
+  {
+    "id": 88,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31333,
+    "surjective_only": 16789,
+    "not_surjective": 1878
+  },
+  {
+    "id": 89,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24551,
+    "surjective_only": 23518,
+    "not_surjective": 1931
+  },
+  {
+    "id": 90,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24562,
+    "surjective_only": 23539,
+    "not_surjective": 1899
+  },
+  {
+    "id": 91,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24490,
+    "surjective_only": 23600,
+    "not_surjective": 1910
+  },
+  {
+    "id": 92,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24386,
+    "surjective_only": 23701,
+    "not_surjective": 1913
+  },
+  {
+    "id": 93,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24382,
+    "surjective_only": 23778,
+    "not_surjective": 1840
+  },
+  {
+    "id": 94,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31377,
+    "surjective_only": 16761,
+    "not_surjective": 1862
+  },
+  {
+    "id": 95,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24315,
+    "surjective_only": 23830,
+    "not_surjective": 1855
+  },
+  {
+    "id": 96,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32244,
+    "surjective_only": 15841,
+    "not_surjective": 1915
+  },
+  {
+    "id": 97,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24609,
+    "surjective_only": 23598,
+    "not_surjective": 1793
+  },
+  {
+    "id": 98,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40330,
+    "surjective_only": 7775,
+    "not_surjective": 1895
+  },
+  {
+    "id": 99,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31389,
+    "surjective_only": 16753,
+    "not_surjective": 1858
+  },
+  {
+    "id": 100,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31360,
+    "surjective_only": 16770,
+    "not_surjective": 1870
+  },
+  {
+    "id": 101,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24400,
+    "surjective_only": 23740,
+    "not_surjective": 1860
+  },
+  {
+    "id": 102,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31477,
+    "surjective_only": 16710,
+    "not_surjective": 1813
+  },
+  {
+    "id": 103,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24800,
+    "surjective_only": 23353,
+    "not_surjective": 1847
+  },
+  {
+    "id": 104,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31112,
+    "surjective_only": 16969,
+    "not_surjective": 1919
+  },
+  {
+    "id": 105,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24594,
+    "surjective_only": 23529,
+    "not_surjective": 1877
+  },
+  {
+    "id": 106,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24534,
+    "surjective_only": 23527,
+    "not_surjective": 1939
+  },
+  {
+    "id": 107,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31301,
+    "surjective_only": 16802,
+    "not_surjective": 1897
+  },
+  {
+    "id": 108,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32275,
+    "surjective_only": 15798,
+    "not_surjective": 1927
+  },
+  {
+    "id": 109,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31380,
+    "surjective_only": 16727,
+    "not_surjective": 1893
+  },
+  {
+    "id": 110,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24488,
+    "surjective_only": 23646,
+    "not_surjective": 1866
+  },
+  {
+    "id": 111,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32585,
+    "surjective_only": 15535,
+    "not_surjective": 1880
+  },
+  {
+    "id": 112,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24536,
+    "surjective_only": 23529,
+    "not_surjective": 1935
+  },
+  {
+    "id": 113,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31120,
+    "surjective_only": 16989,
+    "not_surjective": 1891
+  },
+  {
+    "id": 114,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24510,
+    "surjective_only": 23618,
+    "not_surjective": 1872
+  },
+  {
+    "id": 115,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24445,
+    "surjective_only": 23720,
+    "not_surjective": 1835
+  },
+  {
+    "id": 116,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34112,
+    "surjective_only": 14036,
+    "not_surjective": 1852
+  },
+  {
+    "id": 117,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24500,
+    "surjective_only": 23583,
+    "not_surjective": 1917
+  },
+  {
+    "id": 118,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34083,
+    "surjective_only": 13993,
+    "not_surjective": 1924
+  },
+  {
+    "id": 119,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24506,
+    "surjective_only": 23621,
+    "not_surjective": 1873
+  },
+  {
+    "id": 120,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31129,
+    "surjective_only": 17043,
+    "not_surjective": 1828
+  },
+  {
+    "id": 121,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31322,
+    "surjective_only": 16856,
+    "not_surjective": 1822
+  },
+  {
+    "id": 122,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34021,
+    "surjective_only": 14090,
+    "not_surjective": 1889
+  },
+  {
+    "id": 123,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24625,
+    "surjective_only": 23449,
+    "not_surjective": 1926
+  },
+  {
+    "id": 124,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34109,
+    "surjective_only": 14010,
+    "not_surjective": 1881
+  },
+  {
+    "id": 125,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31230,
+    "surjective_only": 16919,
+    "not_surjective": 1851
+  },
+  {
+    "id": 126,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31192,
+    "surjective_only": 16911,
+    "not_surjective": 1897
+  },
+  {
+    "id": 127,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34098,
+    "surjective_only": 14053,
+    "not_surjective": 1849
+  },
+  {
+    "id": 128,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24446,
+    "surjective_only": 23598,
+    "not_surjective": 1956
+  },
+  {
+    "id": 129,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31192,
+    "surjective_only": 16953,
+    "not_surjective": 1855
+  },
+  {
+    "id": 130,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31479,
+    "surjective_only": 16648,
+    "not_surjective": 1873
+  },
+  {
+    "id": 131,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24345,
+    "surjective_only": 23776,
+    "not_surjective": 1879
+  },
+  {
+    "id": 132,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24509,
+    "surjective_only": 23701,
+    "not_surjective": 1790
+  },
+  {
+    "id": 133,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31313,
+    "surjective_only": 16809,
+    "not_surjective": 1878
+  },
+  {
+    "id": 134,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24435,
+    "surjective_only": 23737,
+    "not_surjective": 1828
+  },
+  {
+    "id": 135,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32418,
+    "surjective_only": 15680,
+    "not_surjective": 1902
+  },
+  {
+    "id": 136,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24587,
+    "surjective_only": 23536,
+    "not_surjective": 1877
+  },
+  {
+    "id": 137,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24595,
+    "surjective_only": 23572,
+    "not_surjective": 1833
+  },
+  {
+    "id": 138,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24566,
+    "surjective_only": 23537,
+    "not_surjective": 1897
+  },
+  {
+    "id": 139,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24484,
+    "surjective_only": 23709,
+    "not_surjective": 1807
+  },
+  {
+    "id": 140,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31505,
+    "surjective_only": 16695,
+    "not_surjective": 1800
+  },
+  {
+    "id": 141,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24342,
+    "surjective_only": 23773,
+    "not_surjective": 1885
+  },
+  {
+    "id": 142,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31283,
+    "surjective_only": 16821,
+    "not_surjective": 1896
+  },
+  {
+    "id": 143,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24407,
+    "surjective_only": 23733,
+    "not_surjective": 1860
+  },
+  {
+    "id": 144,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31235,
+    "surjective_only": 16873,
+    "not_surjective": 1892
+  },
+  {
+    "id": 145,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24308,
+    "surjective_only": 23849,
+    "not_surjective": 1843
+  },
+  {
+    "id": 146,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24569,
+    "surjective_only": 23592,
+    "not_surjective": 1839
+  },
+  {
+    "id": 147,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24398,
+    "surjective_only": 23734,
+    "not_surjective": 1868
+  },
+  {
+    "id": 148,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31494,
+    "surjective_only": 16618,
+    "not_surjective": 1888
+  },
+  {
+    "id": 149,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24619,
+    "surjective_only": 23479,
+    "not_surjective": 1902
+  },
+  {
+    "id": 150,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31355,
+    "surjective_only": 16768,
+    "not_surjective": 1877
+  },
+  {
+    "id": 151,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31303,
+    "surjective_only": 16812,
+    "not_surjective": 1885
+  },
+  {
+    "id": 152,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31539,
+    "surjective_only": 16593,
+    "not_surjective": 1868
+  },
+  {
+    "id": 153,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31201,
+    "surjective_only": 16894,
+    "not_surjective": 1905
+  },
+  {
+    "id": 154,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24633,
+    "surjective_only": 23521,
+    "not_surjective": 1846
+  },
+  {
+    "id": 155,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24541,
+    "surjective_only": 23603,
+    "not_surjective": 1856
+  },
+  {
+    "id": 156,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31276,
+    "surjective_only": 16792,
+    "not_surjective": 1932
+  },
+  {
+    "id": 157,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24547,
+    "surjective_only": 23516,
+    "not_surjective": 1937
+  },
+  {
+    "id": 158,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24667,
+    "surjective_only": 23456,
+    "not_surjective": 1877
+  },
+  {
+    "id": 159,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31295,
+    "surjective_only": 16911,
+    "not_surjective": 1794
+  },
+  {
+    "id": 160,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31069,
+    "surjective_only": 17023,
+    "not_surjective": 1908
+  },
+  {
+    "id": 161,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24331,
+    "surjective_only": 23796,
+    "not_surjective": 1873
+  },
+  {
+    "id": 162,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24316,
+    "surjective_only": 23754,
+    "not_surjective": 1930
+  },
+  {
+    "id": 163,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24410,
+    "surjective_only": 23744,
+    "not_surjective": 1846
+  },
+  {
+    "id": 164,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24478,
+    "surjective_only": 23680,
+    "not_surjective": 1842
+  },
+  {
+    "id": 165,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32526,
+    "surjective_only": 15622,
+    "not_surjective": 1852
+  },
+  {
+    "id": 166,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24358,
+    "surjective_only": 23738,
+    "not_surjective": 1904
+  },
+  {
+    "id": 167,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31113,
+    "surjective_only": 16952,
+    "not_surjective": 1935
+  },
+  {
+    "id": 168,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31514,
+    "surjective_only": 16543,
+    "not_surjective": 1943
+  },
+  {
+    "id": 169,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24535,
+    "surjective_only": 23600,
+    "not_surjective": 1865
+  },
+  {
+    "id": 170,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31179,
+    "surjective_only": 16959,
+    "not_surjective": 1862
+  },
+  {
+    "id": 171,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31371,
+    "surjective_only": 16758,
+    "not_surjective": 1871
+  },
+  {
+    "id": 172,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24435,
+    "surjective_only": 23643,
+    "not_surjective": 1922
+  },
+  {
+    "id": 173,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24509,
+    "surjective_only": 23718,
+    "not_surjective": 1773
+  },
+  {
+    "id": 174,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 36250,
+    "surjective_only": 11831,
+    "not_surjective": 1919
+  },
+  {
+    "id": 175,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31342,
+    "surjective_only": 16743,
+    "not_surjective": 1915
+  },
+  {
+    "id": 176,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31338,
+    "surjective_only": 16795,
+    "not_surjective": 1867
+  },
+  {
+    "id": 177,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24493,
+    "surjective_only": 23647,
+    "not_surjective": 1860
+  },
+  {
+    "id": 178,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31073,
+    "surjective_only": 17123,
+    "not_surjective": 1804
+  },
+  {
+    "id": 179,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24615,
+    "surjective_only": 23491,
+    "not_surjective": 1894
+  },
+  {
+    "id": 180,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31417,
+    "surjective_only": 16664,
+    "not_surjective": 1919
+  },
+  {
+    "id": 181,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31183,
+    "surjective_only": 16961,
+    "not_surjective": 1856
+  },
+  {
+    "id": 182,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31175,
+    "surjective_only": 16951,
+    "not_surjective": 1874
+  },
+  {
+    "id": 183,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24539,
+    "surjective_only": 23606,
+    "not_surjective": 1855
+  },
+  {
+    "id": 184,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31161,
+    "surjective_only": 16940,
+    "not_surjective": 1899
+  },
+  {
+    "id": 185,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24411,
+    "surjective_only": 23682,
+    "not_surjective": 1907
+  },
+  {
+    "id": 186,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24512,
+    "surjective_only": 23609,
+    "not_surjective": 1879
+  },
+  {
+    "id": 187,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24477,
+    "surjective_only": 23655,
+    "not_surjective": 1868
+  },
+  {
+    "id": 188,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24554,
+    "surjective_only": 23506,
+    "not_surjective": 1940
+  },
+  {
+    "id": 189,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24522,
+    "surjective_only": 23610,
+    "not_surjective": 1868
+  },
+  {
+    "id": 190,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31246,
+    "surjective_only": 16817,
+    "not_surjective": 1937
+  },
+  {
+    "id": 191,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24674,
+    "surjective_only": 23406,
+    "not_surjective": 1920
+  },
+  {
+    "id": 192,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24416,
+    "surjective_only": 23697,
+    "not_surjective": 1887
+  },
+  {
+    "id": 193,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24559,
+    "surjective_only": 23537,
+    "not_surjective": 1904
+  },
+  {
+    "id": 194,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24410,
+    "surjective_only": 23701,
+    "not_surjective": 1889
+  },
+  {
+    "id": 195,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31234,
+    "surjective_only": 16844,
+    "not_surjective": 1922
+  },
+  {
+    "id": 196,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31395,
+    "surjective_only": 16790,
+    "not_surjective": 1815
+  },
+  {
+    "id": 197,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31272,
+    "surjective_only": 16838,
+    "not_surjective": 1890
+  },
+  {
+    "id": 198,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31182,
+    "surjective_only": 16881,
+    "not_surjective": 1937
+  },
+  {
+    "id": 199,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 33882,
+    "surjective_only": 14206,
+    "not_surjective": 1912
+  },
+  {
+    "id": 200,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31264,
+    "surjective_only": 16825,
+    "not_surjective": 1911
+  },
+  {
+    "id": 201,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24517,
+    "surjective_only": 23577,
+    "not_surjective": 1906
+  },
+  {
+    "id": 202,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24579,
+    "surjective_only": 23607,
+    "not_surjective": 1814
+  },
+  {
+    "id": 203,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24487,
+    "surjective_only": 23639,
+    "not_surjective": 1874
+  },
+  {
+    "id": 204,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24630,
+    "surjective_only": 23576,
+    "not_surjective": 1794
+  },
+  {
+    "id": 205,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31445,
+    "surjective_only": 16710,
+    "not_surjective": 1845
+  },
+  {
+    "id": 206,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24483,
+    "surjective_only": 23728,
+    "not_surjective": 1789
+  },
+  {
+    "id": 207,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24467,
+    "surjective_only": 23653,
+    "not_surjective": 1880
+  },
+  {
+    "id": 208,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31423,
+    "surjective_only": 16690,
+    "not_surjective": 1887
+  },
+  {
+    "id": 209,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32324,
+    "surjective_only": 15791,
+    "not_surjective": 1885
+  },
+  {
+    "id": 210,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24407,
+    "surjective_only": 23774,
+    "not_surjective": 1819
+  },
+  {
+    "id": 211,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24513,
+    "surjective_only": 23646,
+    "not_surjective": 1841
+  },
+  {
+    "id": 212,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24387,
+    "surjective_only": 23661,
+    "not_surjective": 1952
+  },
+  {
+    "id": 213,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31382,
+    "surjective_only": 16714,
+    "not_surjective": 1904
+  },
+  {
+    "id": 214,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31355,
+    "surjective_only": 16810,
+    "not_surjective": 1835
+  },
+  {
+    "id": 215,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31398,
+    "surjective_only": 16783,
+    "not_surjective": 1819
+  },
+  {
+    "id": 216,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31105,
+    "surjective_only": 17028,
+    "not_surjective": 1867
+  },
+  {
+    "id": 217,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24545,
+    "surjective_only": 23580,
+    "not_surjective": 1875
+  },
+  {
+    "id": 218,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24685,
+    "surjective_only": 23440,
+    "not_surjective": 1875
+  },
+  {
+    "id": 219,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24696,
+    "surjective_only": 23464,
+    "not_surjective": 1840
+  },
+  {
+    "id": 220,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34111,
+    "surjective_only": 13980,
+    "not_surjective": 1909
+  },
+  {
+    "id": 221,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24623,
+    "surjective_only": 23527,
+    "not_surjective": 1850
+  },
+  {
+    "id": 222,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31107,
+    "surjective_only": 16923,
+    "not_surjective": 1970
+  },
+  {
+    "id": 223,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31271,
+    "surjective_only": 16784,
+    "not_surjective": 1945
+  },
+  {
+    "id": 224,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31287,
+    "surjective_only": 16846,
+    "not_surjective": 1867
+  },
+  {
+    "id": 225,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24497,
+    "surjective_only": 23641,
+    "not_surjective": 1862
+  },
+  {
+    "id": 226,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24501,
+    "surjective_only": 23658,
+    "not_surjective": 1841
+  },
+  {
+    "id": 227,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31167,
+    "surjective_only": 16993,
+    "not_surjective": 1840
+  },
+  {
+    "id": 228,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31195,
+    "surjective_only": 16870,
+    "not_surjective": 1935
+  },
+  {
+    "id": 229,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24547,
+    "surjective_only": 23532,
+    "not_surjective": 1921
+  },
+  {
+    "id": 230,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24656,
+    "surjective_only": 23523,
+    "not_surjective": 1821
+  },
+  {
+    "id": 231,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24501,
+    "surjective_only": 23603,
+    "not_surjective": 1896
+  },
+  {
+    "id": 232,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24421,
+    "surjective_only": 23654,
+    "not_surjective": 1925
+  },
+  {
+    "id": 233,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24397,
+    "surjective_only": 23785,
+    "not_surjective": 1818
+  },
+  {
+    "id": 234,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31211,
+    "surjective_only": 16986,
+    "not_surjective": 1803
+  },
+  {
+    "id": 235,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 33722,
+    "surjective_only": 14360,
+    "not_surjective": 1918
+  },
+  {
+    "id": 236,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31153,
+    "surjective_only": 17007,
+    "not_surjective": 1840
+  },
+  {
+    "id": 237,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24616,
+    "surjective_only": 23514,
+    "not_surjective": 1870
+  },
+  {
+    "id": 238,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31307,
+    "surjective_only": 16827,
+    "not_surjective": 1866
+  },
+  {
+    "id": 239,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31433,
+    "surjective_only": 16686,
+    "not_surjective": 1881
+  },
+  {
+    "id": 240,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31219,
+    "surjective_only": 16911,
+    "not_surjective": 1870
+  },
+  {
+    "id": 241,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24487,
+    "surjective_only": 23592,
+    "not_surjective": 1921
+  },
+  {
+    "id": 242,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31070,
+    "surjective_only": 17107,
+    "not_surjective": 1823
+  },
+  {
+    "id": 243,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31128,
+    "surjective_only": 16976,
+    "not_surjective": 1896
+  },
+  {
+    "id": 244,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31139,
+    "surjective_only": 17072,
+    "not_surjective": 1789
+  },
+  {
+    "id": 245,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24574,
+    "surjective_only": 23494,
+    "not_surjective": 1932
+  },
+  {
+    "id": 246,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32485,
+    "surjective_only": 15603,
+    "not_surjective": 1912
+  },
+  {
+    "id": 247,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31186,
+    "surjective_only": 16942,
+    "not_surjective": 1872
+  },
+  {
+    "id": 248,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31452,
+    "surjective_only": 16709,
+    "not_surjective": 1839
+  },
+  {
+    "id": 249,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31169,
+    "surjective_only": 16907,
+    "not_surjective": 1924
+  },
+  {
+    "id": 250,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24379,
+    "surjective_only": 23745,
+    "not_surjective": 1876
+  },
+  {
+    "id": 251,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31421,
+    "surjective_only": 16684,
+    "not_surjective": 1895
+  },
+  {
+    "id": 252,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31498,
+    "surjective_only": 16692,
+    "not_surjective": 1810
+  },
+  {
+    "id": 253,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31190,
+    "surjective_only": 16860,
+    "not_surjective": 1950
+  },
+  {
+    "id": 254,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31207,
+    "surjective_only": 16912,
+    "not_surjective": 1881
+  },
+  {
+    "id": 255,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24417,
+    "surjective_only": 23694,
+    "not_surjective": 1889
+  },
+  {
+    "id": 256,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24529,
+    "surjective_only": 23701,
+    "not_surjective": 1770
+  },
+  {
+    "id": 257,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31269,
+    "surjective_only": 16795,
+    "not_surjective": 1936
+  },
+  {
+    "id": 258,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 33940,
+    "surjective_only": 14158,
+    "not_surjective": 1902
+  },
+  {
+    "id": 259,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24563,
+    "surjective_only": 23534,
+    "not_surjective": 1903
+  },
+  {
+    "id": 260,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32493,
+    "surjective_only": 15665,
+    "not_surjective": 1842
+  },
+  {
+    "id": 261,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24552,
+    "surjective_only": 23504,
+    "not_surjective": 1944
+  },
+  {
+    "id": 262,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31146,
+    "surjective_only": 16928,
+    "not_surjective": 1926
+  },
+  {
+    "id": 263,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31366,
+    "surjective_only": 16748,
+    "not_surjective": 1886
+  },
+  {
+    "id": 264,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 33948,
+    "surjective_only": 14174,
+    "not_surjective": 1878
+  },
+  {
+    "id": 265,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 34006,
+    "surjective_only": 14142,
+    "not_surjective": 1852
+  },
+  {
+    "id": 266,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 33919,
+    "surjective_only": 14214,
+    "not_surjective": 1867
+  },
+  {
+    "id": 267,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24510,
+    "surjective_only": 23639,
+    "not_surjective": 1851
+  },
+  {
+    "id": 268,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24498,
+    "surjective_only": 23656,
+    "not_surjective": 1846
+  },
+  {
+    "id": 269,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 30992,
+    "surjective_only": 17166,
+    "not_surjective": 1842
+  },
+  {
+    "id": 270,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31457,
+    "surjective_only": 16669,
+    "not_surjective": 1874
+  },
+  {
+    "id": 271,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24517,
+    "surjective_only": 23598,
+    "not_surjective": 1885
+  },
+  {
+    "id": 272,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31325,
+    "surjective_only": 16734,
+    "not_surjective": 1941
+  },
+  {
+    "id": 273,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24287,
+    "surjective_only": 23827,
+    "not_surjective": 1886
+  },
+  {
+    "id": 274,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24472,
+    "surjective_only": 23701,
+    "not_surjective": 1827
+  },
+  {
+    "id": 275,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31186,
+    "surjective_only": 16945,
+    "not_surjective": 1869
+  },
+  {
+    "id": 276,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24371,
+    "surjective_only": 23738,
+    "not_surjective": 1891
+  },
+  {
+    "id": 277,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24785,
+    "surjective_only": 23299,
+    "not_surjective": 1916
+  },
+  {
+    "id": 278,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24378,
+    "surjective_only": 23737,
+    "not_surjective": 1885
+  },
+  {
+    "id": 279,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31071,
+    "surjective_only": 17043,
+    "not_surjective": 1886
+  },
+  {
+    "id": 280,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24563,
+    "surjective_only": 23540,
+    "not_surjective": 1897
+  },
+  {
+    "id": 281,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24634,
+    "surjective_only": 23501,
+    "not_surjective": 1865
+  },
+  {
+    "id": 282,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24381,
+    "surjective_only": 23746,
+    "not_surjective": 1873
+  },
+  {
+    "id": 283,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24427,
+    "surjective_only": 23749,
+    "not_surjective": 1824
+  },
+  {
+    "id": 284,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24516,
+    "surjective_only": 23609,
+    "not_surjective": 1875
+  },
+  {
+    "id": 285,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31649,
+    "surjective_only": 16502,
+    "not_surjective": 1849
+  },
+  {
+    "id": 286,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24512,
+    "surjective_only": 23638,
+    "not_surjective": 1850
+  },
+  {
+    "id": 287,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31044,
+    "surjective_only": 17057,
+    "not_surjective": 1899
+  },
+  {
+    "id": 288,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31632,
+    "surjective_only": 16537,
+    "not_surjective": 1831
+  },
+  {
+    "id": 289,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31091,
+    "surjective_only": 17068,
+    "not_surjective": 1841
+  },
+  {
+    "id": 290,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24390,
+    "surjective_only": 23753,
+    "not_surjective": 1857
+  },
+  {
+    "id": 291,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24303,
+    "surjective_only": 23821,
+    "not_surjective": 1876
+  },
+  {
+    "id": 292,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24402,
+    "surjective_only": 23693,
+    "not_surjective": 1905
+  },
+  {
+    "id": 293,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24546,
+    "surjective_only": 23683,
+    "not_surjective": 1771
+  },
+  {
+    "id": 294,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31300,
+    "surjective_only": 16813,
+    "not_surjective": 1887
+  },
+  {
+    "id": 295,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 32356,
+    "surjective_only": 15838,
+    "not_surjective": 1806
+  },
+  {
+    "id": 296,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24352,
+    "surjective_only": 23739,
+    "not_surjective": 1909
+  },
+  {
+    "id": 297,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24487,
+    "surjective_only": 23610,
+    "not_surjective": 1903
+  },
+  {
+    "id": 298,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31274,
+    "surjective_only": 16793,
+    "not_surjective": 1933
+  },
+  {
+    "id": 299,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 31291,
+    "surjective_only": 16807,
+    "not_surjective": 1902
+  },
+  {
+    "id": 300,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24697,
+    "surjective_only": 23429,
+    "not_surjective": 1874
+  },
+  {
+    "id": 301,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24402,
+    "surjective_only": 23728,
+    "not_surjective": 1870
+  },
+  {
+    "id": 302,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40226,
+    "surjective_only": 7939,
+    "not_surjective": 1835
+  },
+  {
+    "id": 303,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40309,
+    "surjective_only": 7841,
+    "not_surjective": 1850
+  },
+  {
+    "id": 304,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24469,
+    "surjective_only": 23619,
+    "not_surjective": 1912
+  },
+  {
+    "id": 305,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40384,
+    "surjective_only": 7792,
+    "not_surjective": 1824
+  },
+  {
+    "id": 306,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24501,
+    "surjective_only": 23691,
+    "not_surjective": 1808
+  },
+  {
+    "id": 307,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40194,
+    "surjective_only": 7883,
+    "not_surjective": 1923
+  },
+  {
+    "id": 308,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40276,
+    "surjective_only": 7841,
+    "not_surjective": 1883
+  },
+  {
+    "id": 309,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24520,
+    "surjective_only": 23668,
+    "not_surjective": 1812
+  },
+  {
+    "id": 310,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40249,
+    "surjective_only": 7908,
+    "not_surjective": 1843
+  },
+  {
+    "id": 311,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40293,
+    "surjective_only": 7788,
+    "not_surjective": 1919
+  },
+  {
+    "id": 312,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24291,
+    "surjective_only": 23834,
+    "not_surjective": 1875
+  },
+  {
+    "id": 313,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 41016,
+    "surjective_only": 7162,
+    "not_surjective": 1822
+  },
+  {
+    "id": 314,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24475,
+    "surjective_only": 23611,
+    "not_surjective": 1914
+  },
+  {
+    "id": 315,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 41099,
+    "surjective_only": 7011,
+    "not_surjective": 1890
+  },
+  {
+    "id": 316,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 41071,
+    "surjective_only": 6976,
+    "not_surjective": 1953
+  },
+  {
+    "id": 317,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24552,
+    "surjective_only": 23616,
+    "not_surjective": 1832
+  },
+  {
+    "id": 318,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24641,
+    "surjective_only": 23421,
+    "not_surjective": 1938
+  },
+  {
+    "id": 319,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 41173,
+    "surjective_only": 7002,
+    "not_surjective": 1825
+  },
+  {
+    "id": 320,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24458,
+    "surjective_only": 23675,
+    "not_surjective": 1867
+  },
+  {
+    "id": 321,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40314,
+    "surjective_only": 7796,
+    "not_surjective": 1890
+  },
+  {
+    "id": 322,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24464,
+    "surjective_only": 23654,
+    "not_surjective": 1882
+  },
+  {
+    "id": 323,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40380,
+    "surjective_only": 7787,
+    "not_surjective": 1833
+  },
+  {
+    "id": 324,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40046,
+    "surjective_only": 7991,
+    "not_surjective": 1963
+  },
+  {
+    "id": 325,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24590,
+    "surjective_only": 23601,
+    "not_surjective": 1809
+  },
+  {
+    "id": 326,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24697,
+    "surjective_only": 23519,
+    "not_surjective": 1784
+  },
+  {
+    "id": 327,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40342,
+    "surjective_only": 7785,
+    "not_surjective": 1873
+  },
+  {
+    "id": 328,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40279,
+    "surjective_only": 7874,
+    "not_surjective": 1847
+  },
+  {
+    "id": 329,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40205,
+    "surjective_only": 7882,
+    "not_surjective": 1913
+  },
+  {
+    "id": 330,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40345,
+    "surjective_only": 7842,
+    "not_surjective": 1813
+  },
+  {
+    "id": 331,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24549,
+    "surjective_only": 23622,
+    "not_surjective": 1829
+  },
+  {
+    "id": 332,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40984,
+    "surjective_only": 7147,
+    "not_surjective": 1869
+  },
+  {
+    "id": 333,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24290,
+    "surjective_only": 23860,
+    "not_surjective": 1850
+  },
+  {
+    "id": 334,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40960,
+    "surjective_only": 7105,
+    "not_surjective": 1935
+  },
+  {
+    "id": 335,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24206,
+    "surjective_only": 23849,
+    "not_surjective": 1945
+  },
+  {
+    "id": 336,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40018,
+    "surjective_only": 8013,
+    "not_surjective": 1969
+  },
+  {
+    "id": 337,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24404,
+    "surjective_only": 23739,
+    "not_surjective": 1857
+  },
+  {
+    "id": 338,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24419,
+    "surjective_only": 23691,
+    "not_surjective": 1890
+  },
+  {
+    "id": 339,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24439,
+    "surjective_only": 23669,
+    "not_surjective": 1892
+  },
+  {
+    "id": 340,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24605,
+    "surjective_only": 23551,
+    "not_surjective": 1844
+  },
+  {
+    "id": 341,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40975,
+    "surjective_only": 7144,
+    "not_surjective": 1881
+  },
+  {
+    "id": 342,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24408,
+    "surjective_only": 23777,
+    "not_surjective": 1815
+  },
+  {
+    "id": 343,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24519,
+    "surjective_only": 23670,
+    "not_surjective": 1811
+  },
+  {
+    "id": 344,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40384,
+    "surjective_only": 7732,
+    "not_surjective": 1884
+  },
+  {
+    "id": 345,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 41017,
+    "surjective_only": 7050,
+    "not_surjective": 1933
+  },
+  {
+    "id": 346,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40221,
+    "surjective_only": 7966,
+    "not_surjective": 1813
+  },
+  {
+    "id": 347,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24319,
+    "surjective_only": 23828,
+    "not_surjective": 1853
+  },
+  {
+    "id": 348,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24477,
+    "surjective_only": 23680,
+    "not_surjective": 1843
+  },
+  {
+    "id": 349,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 40326,
+    "surjective_only": 7842,
+    "not_surjective": 1832
+  },
+  {
+    "id": 350,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 50000,
+    "oa": 24524,
+    "surjective_only": 23613,
+    "not_surjective": 1863
+  }
+]

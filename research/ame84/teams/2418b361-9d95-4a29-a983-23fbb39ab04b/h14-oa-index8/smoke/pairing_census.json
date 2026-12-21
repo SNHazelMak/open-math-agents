@@ -1,0 +1,67 @@
+[
+  {
+    "id": 0,
+    "family": "extended-Hamming",
+    "rank_kernel": [
+      11,
+      11
+    ],
+    "coverage": "smoke-prefix",
+    "tested": 1000,
+    "oa": 921,
+    "surjective_only": 0,
+    "not_surjective": 79
+  },
+  {
+    "id": 1,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "smoke-prefix",
+    "tested": 1000,
+    "oa": 471,
+    "surjective_only": 488,
+    "not_surjective": 41
+  },
+  {
+    "id": 2,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "smoke-prefix",
+    "tested": 1000,
+    "oa": 471,
+    "surjective_only": 488,
+    "not_surjective": 41
+  },
+  {
+    "id": 301,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "coverage": "sample",
+    "tested": 300,
+    "oa": 135,
+    "surjective_only": 153,
+    "not_surjective": 12
+  },
+  {
+    "id": 302,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "coverage": "sample",
+    "tested": 300,
+    "oa": 240,
+    "surjective_only": 44,
+    "not_surjective": 16
+  }
+]

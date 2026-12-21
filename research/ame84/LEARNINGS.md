@@ -759,3 +759,15 @@ Spend about **17,130 of 21,000**; about 3,870 remain. Report and ask the user be
 **2026-12-20 20:59 Pacific, scheduled review (no completed round).** No new hits or counterexamples. Incumbent re-scored 0.46410161513775405. Both lanes are active. QED L3 run `53689d8c` at 535.20 credits: Sol decomposed L3 into C1 (compact quadratic lift), C2 (lossless finite-symmetry restriction) and C3 (exclusion of the remaining real system; riskiest), and round-1 proofs are being written. Tournament `b1ff2c77` at 389.72 credits (generation and reflection). Spend about 18,055 of 41,000. No launch: both lanes are busy.
 
 **2026-12-20 ~21:40 Pacific: fresh tournament `b1ff2c77` complete (858 credits).** Twelve hypotheses were generated, screened against all dead ends and ranked. Top three: **H34** (Astra): constrain the triple defects to cube faces with graph-syndrome cliques; **H14** (Sol): orthogonal-array index-8 supports (2,048 words) from linear and nonlinear extended 1-perfect binary codes of length 16; **H11 (this pass)** (Opus): non-additive unions of 3 or 4 syndrome cosets of the record's [[16,3]] code. Team test launched (1 session, 45 minutes, 3 teams, limit 1,200); it is round 1 of approach #5. Spend about 18,500 of 41,000 before it.
+
+**2026-12-20 ~22:40 Pacific: team test `2418b361` complete (387 credits), round 1 of approach #5, flat.**
+- **H34 (Astra):** cube-face triple-defect quartets with graph-syndrome cliques. Verified: opposite coherence signs on cuts 0123 and 0124
+  certify a **floor of √(3/5) ≈ 0.7746** for such quartets, even with free magnitudes. Best 0.7777.
+- **H14 (Sol):** index-8 supports (2,048 words) from extended 1-perfect length-16 codes. Exact census: 1,867,200 of 2,027,025 Hamming
+  pairings pass both screens (18 affine orbits); a nonlinear OA passes uniformity but fails the shared-neighbour test. Best 0.6857.
+- **H11b (Opus):** 3,527 endpoints over 586 unions of 3 or 4 syndrome cosets of ψ\*'s [[16,3]] code: 2,529 return to 2√3 − 3 (1,121 are Pauli
+  translates); **every endpoint collapses to a single coset**; best non-MK 0.4662 (single-coset in practice). Exact count: every nonzero
+  syndrome is hit by ≥ 10 Paulis on ≤ 3 parties, so **mixing cosets necessarily creates small-set defects** (supports the conjecture
+  that mixing raises the max error).
+Dead ends recorded. Streaks: approach #5 **1**, overall **10**. Next search round: the tournament's next-ranked hypotheses.
+Round 2 of approach #5 launched: H31 (AME(8,5) continuation, Sol), H32b (closed perfect-tensor cube, Opus), H12 (generalised CWS with k' ≥ 1, Astra; first an exact check of the reflection's spanning obstruction). Limit 1,200. Spend about 18,900 of 41,000 before it.

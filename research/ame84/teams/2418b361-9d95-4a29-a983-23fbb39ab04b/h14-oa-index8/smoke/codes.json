@@ -1,0 +1,135 @@
+[
+  {
+    "id": 0,
+    "family": "extended-Hamming",
+    "rank_kernel": [
+      11,
+      11
+    ],
+    "f": null,
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 30,
+    "w8_saturated": 30
+  },
+  {
+    "id": 1,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 2,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 301,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 302,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  }
+]

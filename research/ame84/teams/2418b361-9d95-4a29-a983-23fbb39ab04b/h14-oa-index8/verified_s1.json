@@ -1,0 +1,11 @@
+{
+  "team": "h14-oa-index8",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.685660914862032,
+  "mean_err": 0.6856473307857183,
+  "sha256": "11b1ba10c18776d34c0c5fe1d9cbd57345f03ae35a4ead728f7b8fa0e3a89821",
+  "beats_incumbent": false,
+  "hit": false
+}

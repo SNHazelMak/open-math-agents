@@ -1,0 +1,10515 @@
+[
+  {
+    "id": 0,
+    "family": "extended-Hamming",
+    "rank_kernel": [
+      11,
+      11
+    ],
+    "f": null,
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 30,
+    "w8_saturated": 30
+  },
+  {
+    "id": 1,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 2,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 3,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 4,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 5,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 6,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 7,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 8,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 9,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 10,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 11,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 12,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 13,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 14,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 15,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 16,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 17,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 18,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 19,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 20,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 21,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 22,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 23,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 24,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 25,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 26,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 27,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 28,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 29,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 30,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 31,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 32,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 33,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 34,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 35,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 36,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 37,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 38,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 39,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 40,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 41,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 42,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 43,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 44,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 45,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 46,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 47,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 48,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 49,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 50,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 51,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 52,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 53,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 54,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 55,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 56,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 57,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 58,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 59,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 60,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 61,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 62,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 63,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 64,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 65,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 66,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 67,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 68,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 69,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 70,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 71,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 72,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 73,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 74,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 75,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 76,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 77,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 78,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 79,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 80,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 81,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 82,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 83,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 84,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 85,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 86,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 87,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 88,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 89,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 90,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 91,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 92,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 93,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 94,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 95,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 96,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 97,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 98,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 99,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 100,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 101,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 102,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 103,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 104,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 105,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 106,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 107,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 108,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 109,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 110,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 111,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 112,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 113,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 114,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 115,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 116,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 117,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 118,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 119,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 120,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 121,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 122,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 123,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 124,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 125,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 126,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 127,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 128,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 129,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 130,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 131,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 132,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 133,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 134,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 135,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 136,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 137,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 138,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 139,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 140,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 141,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 142,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 143,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 144,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 145,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 146,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 147,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 148,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 149,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 150,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 151,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 152,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 153,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 154,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 155,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 156,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 157,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 158,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 159,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 160,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 161,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 162,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 163,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 164,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 165,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 166,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 167,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 168,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 169,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 170,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 171,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 172,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 173,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 174,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 175,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 176,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 177,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 178,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 179,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 180,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 181,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 182,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 183,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 184,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 185,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 186,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 187,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 188,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 189,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 190,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 191,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 192,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 193,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 194,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 195,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 196,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 197,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 198,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 199,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 200,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 201,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 202,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 203,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 204,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 205,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 206,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 207,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 208,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 209,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 210,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 211,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 212,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 213,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 214,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 215,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 216,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 217,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 218,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 219,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 220,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 221,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 222,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 223,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 224,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 225,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 226,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 227,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 228,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 229,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 230,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 231,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 232,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 233,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 234,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 235,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 236,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 237,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 238,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 239,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 240,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 241,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 242,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 243,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 244,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 245,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 246,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 247,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 248,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 249,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 250,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 251,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 252,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 253,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 254,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 255,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 256,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 257,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 258,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 259,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 260,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 261,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 262,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 263,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 264,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 265,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 266,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      8
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 142,
+    "w8_saturated": 14
+  },
+  {
+    "id": 267,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 268,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 269,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 270,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 271,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 272,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 273,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 274,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 275,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 276,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 277,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 278,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 279,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 280,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 281,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 282,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 283,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 284,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 285,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 286,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 287,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 288,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 289,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 290,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 291,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 292,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 293,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 294,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 295,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 296,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 297,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 298,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 299,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 174,
+    "w8_saturated": 14
+  },
+  {
+    "id": 300,
+    "family": "vasilev-random",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 301,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 302,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 303,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 304,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 305,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 306,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 307,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 308,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 309,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 310,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 311,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 312,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 313,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 314,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 315,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 316,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 317,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 318,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 319,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 320,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 321,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 322,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 323,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 324,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 325,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 326,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 327,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 328,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 329,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 330,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 331,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 332,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 333,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 334,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 335,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 336,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 337,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 338,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 339,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 340,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 341,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 342,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 343,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 344,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 345,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 346,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 347,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 348,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  },
+  {
+    "id": 349,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      9
+    ],
+    "f": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 78,
+    "w8_saturated": 14
+  },
+  {
+    "id": 350,
+    "family": "vasilev-quadratic",
+    "rank_kernel": [
+      12,
+      7
+    ],
+    "f": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "distance": 4,
+    "dual_distance": 8,
+    "w8": 270,
+    "w8_saturated": 14
+  }
+]

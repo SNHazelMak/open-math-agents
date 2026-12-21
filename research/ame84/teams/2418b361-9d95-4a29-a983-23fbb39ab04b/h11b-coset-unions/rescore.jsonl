@@ -1,0 +1,64 @@
+{"sigma": [0, 7104, 7338, 5428], "evaluator": 0.4641016151377552, "engine": 0.46410161513775217, "eig": 0.4641016151377449, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 2849, 6455], "evaluator": 0.4641016151377553, "engine": 0.46410161513775694, "eig": 0.4641016151377592, "class": "MK-other", "family": "3coset-escalated", "start": "v0"}
+{"sigma": [0, 2849, 6455, 7559], "evaluator": 0.4641016151377553, "engine": 0.46410161513775694, "eig": 0.4641016151377621, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r2"}
+{"sigma": [0, 2849, 6455, 7252], "evaluator": 0.4641016151377553, "engine": 0.46410161513775566, "eig": 0.46410161513775994, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r2"}
+{"sigma": [0, 600, 4816, 4608], "evaluator": 0.46410161513775533, "engine": 0.46410161513775616, "eig": 0.4641016151377597, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 2849, 6455, 5808], "evaluator": 0.46410161513775533, "engine": 0.46410161513775827, "eig": 0.46410161513776405, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 7104, 7338, 1040], "evaluator": 0.46410161513775533, "engine": 0.4641016151377568, "eig": 0.46410161513776405, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 600, 4816, 7252], "evaluator": 0.46410161513775533, "engine": 0.46410161513775505, "eig": 0.46410161513775466, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 7699, 5956, 6067], "evaluator": 0.4641016151377554, "engine": 0.4641016151377596, "eig": 0.4641016151377765, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r2"}
+{"sigma": [0, 7104, 7338, 2496], "evaluator": 0.4641016151377554, "engine": 0.46410161513775433, "eig": 0.464101615137753, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 600, 4816], "evaluator": 0.46410161513775544, "engine": 0.46410161513775694, "eig": 0.46410161513775994, "class": "MK-other", "family": "3coset-escalated", "start": "allrand"}
+{"sigma": [0, 600, 4816, 4232], "evaluator": 0.46410161513775544, "engine": 0.4641016151377579, "eig": 0.46410161513777237, "class": "MK-other", "family": "4coset-affine", "start": "v1"}
+{"sigma": [0, 7104, 7338, 1898], "evaluator": 0.46410161513775544, "engine": 0.4641016151377619, "eig": 0.4641016151377937, "class": "MK-other", "family": "4coset-affine", "start": "v0"}
+{"sigma": [0, 2849, 6455, 5808], "evaluator": 0.4641016151377555, "engine": 0.46410161513775616, "eig": 0.4641016151377571, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 600, 4816, 4434], "evaluator": 0.4641016151377555, "engine": 0.46410161513775533, "eig": 0.4641016151377571, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 7699, 5956, 2391], "evaluator": 0.46410161513775555, "engine": 0.4641016151377525, "eig": 0.4641016151377418, "class": "MK-other", "family": "4coset-affine", "start": "rec_r2"}
+{"sigma": [0, 600, 4816, 4608], "evaluator": 0.46410161513775555, "engine": 0.464101615137755, "eig": 0.4641016151377506, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 2849, 6455, 6212], "evaluator": 0.46410161513775555, "engine": 0.4641016151377562, "eig": 0.4641016151377592, "class": "MK-other", "family": "4coset-nonaffine", "start": "v0"}
+{"sigma": [0, 7699, 5956, 7748], "evaluator": 0.46410161513775555, "engine": 0.4641016151377556, "eig": 0.4641016151377566, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r2"}
+{"sigma": [0, 7104, 7338, 4800], "evaluator": 0.46410161513775555, "engine": 0.4641016151377589, "eig": 0.4641016151377803, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 7104, 7338, 6511], "evaluator": 0.46410161513775555, "engine": 0.4641016151377535, "eig": 0.46410161513773723, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 7104, 7338, 4702], "evaluator": 0.4641016151377556, "engine": 0.4641016151377552, "eig": 0.46410161513775444, "class": "MK-other", "family": "4coset-nonaffine", "start": "v0"}
+{"sigma": [0, 600, 4816], "evaluator": 0.46410161513775566, "engine": 0.4641016151377584, "eig": 0.4641016151377678, "class": "MK-other", "family": "3coset-escalated", "start": "rec_r2"}
+{"sigma": [0, 600, 4816], "evaluator": 0.46410161513775566, "engine": 0.4641016151377533, "eig": 0.46410161513774395, "class": "MK-other", "family": "3coset-escalated", "start": "v1"}
+{"sigma": [0, 2849, 6455], "evaluator": 0.46410161513775566, "engine": 0.4641016151377595, "eig": 0.4641016151377901, "class": "MK-other", "family": "3coset-escalated", "start": "v1"}
+{"sigma": [0, 600, 4816, 6684], "evaluator": 0.46410161513775566, "engine": 0.4641016151377554, "eig": 0.46410161513776066, "class": "MK-other", "family": "4coset-nonaffine", "start": "v0"}
+{"sigma": [0, 7699, 5956, 3091], "evaluator": 0.46410161513775566, "engine": 0.4641016151377556, "eig": 0.4641016151377554, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 7699, 5956, 6212], "evaluator": 0.46410161513775566, "engine": 0.4641016151377526, "eig": 0.4641016151377341, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 7699, 5956, 6212], "evaluator": 0.46410161513775566, "engine": 0.4641016151377542, "eig": 0.46410161513775205, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 2849, 6455], "evaluator": 0.4641016151377557, "engine": 0.46410161513775805, "eig": 0.464101615137776, "class": "MK-other", "family": "3coset-escalated", "start": "rec_r0.5"}
+{"sigma": [0, 600, 4816, 6934], "evaluator": 0.4641016151377557, "engine": 0.46410161513775533, "eig": 0.46410161513775156, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r2"}
+{"sigma": [0, 600, 4816, 6212], "evaluator": 0.4641016151377557, "engine": 0.4641016151377562, "eig": 0.46410161513776427, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 600, 4816], "evaluator": 0.4641016151377558, "engine": 0.4641016151377553, "eig": 0.46410161513775017, "class": "MK-other", "family": "3coset-random", "start": "allrand"}
+{"sigma": [0, 2849, 6455, 4630], "evaluator": 0.4641016151377558, "engine": 0.46410161513775405, "eig": 0.4641016151377329, "class": "MK-other", "family": "4coset-affine", "start": "allrand"}
+{"sigma": [0, 7699, 5956, 7908], "evaluator": 0.4641016151377558, "engine": 0.4641016151377541, "eig": 0.4641016151377418, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 600, 4816, 1040], "evaluator": 0.4641016151377558, "engine": 0.4641016151377548, "eig": 0.4641016151377446, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 7699, 5956, 2304], "evaluator": 0.4641016151377558, "engine": 0.4641016151377528, "eig": 0.4641016151377415, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 2849, 6455, 7569], "evaluator": 0.4641016151377558, "engine": 0.46410161513775927, "eig": 0.46410161513777215, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 7699, 5956, 4948], "evaluator": 0.4641016151377558, "engine": 0.46410161513775533, "eig": 0.4641016151377554, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 7104, 7338, 2586], "evaluator": 0.4641016151377558, "engine": 0.46410161513775583, "eig": 0.4641016151377645, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 7699, 5956, 1696], "evaluator": 0.46410161513775583, "engine": 0.464101615137754, "eig": 0.4641016151377473, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 600, 4816, 3244], "evaluator": 0.46410161513775583, "engine": 0.4641016151377548, "eig": 0.4641016151377511, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 600, 4816, 4608], "evaluator": 0.46410161513775583, "engine": 0.46410161513775605, "eig": 0.4641016151377597, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 7699, 5956, 1348], "evaluator": 0.46410161513775583, "engine": 0.46410161513775633, "eig": 0.46410161513775733, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r2"}
+{"sigma": [0, 600, 4816, 1608], "evaluator": 0.46410161513775583, "engine": 0.4641016151377577, "eig": 0.46410161513776543, "class": "MK-other", "family": "4coset-nonaffine", "start": "v0"}
+{"sigma": [0, 5808, 24, 4608], "evaluator": 0.46410161513775583, "engine": 0.464101615137753, "eig": 0.4641016151377401, "class": "MK-other", "family": "4coset-nonaffine", "start": "v0"}
+{"sigma": [0, 600, 4816, 7692], "evaluator": 0.46410161513775583, "engine": 0.4641016151377549, "eig": 0.46410161513775444, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 2849, 6455, 4151], "evaluator": 0.46410161513775583, "engine": 0.46410161513775033, "eig": 0.4641016151377336, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 2849, 6455], "evaluator": 0.4641016151377559, "engine": 0.46410161513775017, "eig": 0.46410161513773673, "class": "MK-other", "family": "3coset-random", "start": "rec_r1"}
+{"sigma": [0, 600, 4816], "evaluator": 0.4641016151377559, "engine": 0.4641016151377556, "eig": 0.46410161513775156, "class": "MK-other", "family": "3coset-escalated", "start": "v1"}
+{"sigma": [0, 2849, 6455, 5808], "evaluator": 0.4641016151377559, "engine": 0.464101615137752, "eig": 0.46410161513773723, "class": "MK-other", "family": "4coset-nonaffine", "start": "v1"}
+{"sigma": [0, 7699, 5956], "evaluator": 0.46410161513775594, "engine": 0.46410161513776005, "eig": 0.4641016151377803, "class": "MK-other", "family": "3coset-escalated", "start": "allrand"}
+{"sigma": [0, 7104, 7338], "evaluator": 0.46410161513775594, "engine": 0.46410161513775217, "eig": 0.46410161513776305, "class": "MK-other", "family": "3coset-escalated", "start": "rec_r0.5"}
+{"sigma": [0, 600, 4816, 4232], "evaluator": 0.46410161513775594, "engine": 0.4641016151377566, "eig": 0.4641016151377602, "class": "MK-other", "family": "4coset-affine", "start": "rec_r2"}
+{"sigma": [0, 2849, 6455, 545], "evaluator": 0.46410161513775594, "engine": 0.46410161513775333, "eig": 0.4641016151377487, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 7104, 7338, 7072], "evaluator": 0.46410161513775594, "engine": 0.46410161513775583, "eig": 0.4641016151377616, "class": "MK-other", "family": "4coset-nonaffine", "start": "allrand"}
+{"sigma": [0, 600, 4816, 3064], "evaluator": 0.46410161513775594, "engine": 0.4641016151377573, "eig": 0.4641016151377688, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 7104, 7338, 7008], "evaluator": 0.46410161513775594, "engine": 0.46410161513775583, "eig": 0.46410161513776665, "class": "MK-other", "family": "4coset-nonaffine", "start": "v0"}
+{"sigma": [0, 7104, 7338, 5460], "evaluator": 0.46410161513775594, "engine": 0.4641016151377568, "eig": 0.4641016151377652, "class": "MK-other", "family": "4coset-nonaffine", "start": "v1"}
+{"sigma": [0, 2849, 6455], "evaluator": 0.464101615137756, "engine": 0.4641016151377505, "eig": 0.4641016151377387, "class": "MK-other", "family": "3coset-escalated", "start": "rec_r1"}
+{"sigma": [0, 7699, 5956], "evaluator": 0.464101615137756, "engine": 0.4641016151377557, "eig": 0.4641016151377554, "class": "MK-other", "family": "3coset-escalated", "start": "v0"}
+{"sigma": [0, 7104, 7338, 7008], "evaluator": 0.464101615137756, "engine": 0.4641016151377596, "eig": 0.46410161513777454, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r0.5"}
+{"sigma": [0, 7104, 7338, 4704], "evaluator": 0.464101615137756, "engine": 0.46410161513775705, "eig": 0.46410161513776066, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
+{"sigma": [0, 7699, 5956, 160], "evaluator": 0.464101615137756, "engine": 0.46410161513775466, "eig": 0.4641016151377542, "class": "MK-other", "family": "4coset-nonaffine", "start": "rec_r1"}
