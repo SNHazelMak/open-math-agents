@@ -775,3 +775,13 @@ Round 2 of approach #5 launched: H31 (AME(8,5) continuation, Sol), H32b (closed 
 **2026-12-20 ~23:30 Pacific: QED L3 run `53689d8c` stopped at its 3,500 limit during round 2 on C3; resumed per policy with a total limit of 8,000.** Round 1 verdicts (cross-family): **C1 proved** (compact quadratic lift: L3 is feasible iff the 8,177-coordinate gauged real system with auxiliary V(I − iH) = I + iH has a real point on the shell), **C2 proved** (lossless restriction by a finite symmetry group with 16 determinant comparisons; whole-orbit subsystems handled with stabilisers). **C3 open** (exclusion of the remaining real system). Round-1 partial results: certificates of limited degree; proper cut systems are feasible; Astra proved that the ten-orbit system I_0 ∪ {0246} is infeasible on every binary stabilizer ray of the sector (not yet on the full real system).
 
 **2026-12-20 23:00 Pacific, scheduled review (no completed round).** No new hits or counterexamples. Incumbent re-scored 0.46410161513775405. Both lanes are active: QED L3 `53689d8c` resumed, at 3,641.55 total (round 2 on C3); search round 2 `d143c3b2` (H31, H32b, H12) at 264.12. Spend about 22,650 of 41,000. No launch.
+
+**2026-12-21 ~00:10 Pacific: team test `d143c3b2` complete (295 credits), round 2 of approach #5, flat.**
+- **H31 (Sol):** continuation from an exact AME(8,5) tensor (parent error 5.7e-14). Verified: dropping coordinate zero at sites 0 and 1 already gives
+  exact error 0.5 on cut 0245|1367, before descent. Floor **0.7041** (direct compression) vs 0.7048 (continuation).
+- **H32b (Opus):** a closed cube of eight AME(4,4) tensors with 12 U(4) bonds (every cut has min-cut capacity 4). Perfect components do not make
+  the cuts small: network floor 0.8226, released best **0.6256**.
+- **H12 (Astra):** generalised CWS. Verified obstruction: for graph 38 the low-weight orbit spans the physical space, ruling out exact AME for deletions
+  confined to one site; split-site deletions remain open. Best 0.7457.
+Dead ends recorded. Streaks: approach #5 **2**, overall **11**. Round 3 launched with the tournament's remaining survivors (H22b, H24, H23b) to close
+out its list; if it is flat, switch approach.

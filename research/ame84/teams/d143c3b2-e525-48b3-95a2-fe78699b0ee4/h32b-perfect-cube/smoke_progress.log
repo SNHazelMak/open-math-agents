@@ -1,0 +1,8 @@
+22:18:26 === start seconds=40.0 seed=20261220 smoke=True
+22:18:33 controls {"component_perfect_dev": 2.2347593364544036e-16, "mincut_capacity_hist": {"4": 35}, "incumbent_max_err": 0.46410161513775494, "shape": [4, 4, 4, 4, 4, 4, 4, 4], "raw_norm_identity_bonds": 0.000492425541432889, "bruteforce_amp_dev": 2.763526122650237e-22, "loss_vs_engine": 2.220446049250313e-16, "grad_check": [-0.011042317615839181, -0.011042318018193255], "full_grad_check": [-0.0013751108030035653, -0.001375111012798324], "ok": true}
+22:18:34 one network loss+grad: 1.060s
+22:18:35 NEW BEST 3.8729833462 (frame 0)
+22:18:35 NEW BEST 1.7130537752 (frame 1)
+22:18:38 frame screen: best [1.71305, 1.71305, 3.87298, 3.87298, 3.87298, 3.87298] distinct=3
+22:18:44 best frame fingerprint {"max_err": 1.71305377521236, "n_at_max": 2, "n_exact_cuts": 0, "sorted_errs": [1.71305, 1.71305, 1.6973, 1.22265, 1.14018, 1.14018, 0.98765, 0.98765], "min_rank": 204, "n_rank_deficient": 2, "nonmax_pairs": 28, "nonmax_triples": 56}
+22:19:07 NEW BEST 1.5907261066 (start 0 lift frame1 sc0.1)

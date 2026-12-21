@@ -1,0 +1,38 @@
+22:20:07 === start seconds=2580.0 seed=20261220 smoke=False
+22:20:14 controls {"component_perfect_dev": 2.2347593364544036e-16, "mincut_capacity_hist": {"4": 35}, "incumbent_max_err": 0.46410161513775494, "shape": [4, 4, 4, 4, 4, 4, 4, 4], "raw_norm_identity_bonds": 0.000492425541432889, "bruteforce_amp_dev": 1.0114088584529584e-21, "loss_vs_engine": 2.220446049250313e-16, "grad_check": [-0.011042318170950693, -0.011042318018193227], "full_grad_check": [-0.0013751108030035653, -0.001375111012798324], "ok": true}
+22:20:15 one network loss+grad: 0.473s
+22:20:15 NEW BEST 3.8729833462 (frame 0)
+22:20:16 NEW BEST 1.7130537752 (frame 1)
+22:20:31 NEW BEST 1.5811388301 (frame 22)
+22:20:33 NEW BEST 1.5612494996 (frame 24)
+22:20:34 NEW BEST 1.4577379737 (frame 27)
+22:20:38 NEW BEST 1.4577379737 (frame 31)
+22:20:45 NEW BEST 1.3462912018 (frame 39)
+22:21:01 NEW BEST 1.2562344526 (frame 59)
+22:21:03 NEW BEST 1.2247448714 (frame 62)
+22:21:04 frame screen: best [1.22474, 1.25623, 1.34629, 1.45774, 1.45774, 1.56125] distinct=29
+22:21:14 best frame fingerprint {"max_err": 1.224744871391589, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [1.22474, 1.18256, 1.1726, 1.125, 1.0039, 1.0, 1.0, 1.0], "min_rank": 160, "n_rank_deficient": 1, "nonmax_pairs": 22, "nonmax_triples": 56}
+22:23:14 NEW BEST 0.8727652129 (start 0 lift frame62 sc0.1)
+22:23:19 start {"i": 0, "tag": "lift frame62 sc0.1", "max_err": 0.8727652129032242, "secs": 124.9, "fp": {"max_err": 0.8727652129032242, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.87277, 0.87276, 0.87273, 0.8727, 0.87267, 0.87262, 0.87247, 0.87235], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:24:49 NEW BEST 0.8453134893 (start 1 lift frame59 sc0.1)
+22:24:53 start {"i": 1, "tag": "lift frame59 sc0.1", "max_err": 0.8453134893383847, "secs": 93.5, "fp": {"max_err": 0.8453134893383847, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.84531, 0.84529, 0.84526, 0.84515, 0.84511, 0.84502, 0.845, 0.84491], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:27:44 start {"i": 2, "tag": "lift frame39 sc0.1", "max_err": 0.8656366506357728, "secs": 171.2, "fp": {"max_err": 0.8656366506357728, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.86564, 0.86542, 0.86533, 0.86531, 0.86523, 0.86521, 0.86517, 0.86516], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:30:14 start {"i": 3, "tag": "lift frame31 sc0.1", "max_err": 0.8488216649869647, "secs": 150.0, "fp": {"max_err": 0.8488216649869647, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.84882, 0.8486, 0.84858, 0.84856, 0.84845, 0.84844, 0.84843, 0.8484], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:34:06 start {"i": 4, "tag": "lift frame62 sc0.3", "max_err": 0.8520356836984788, "secs": 231.8, "fp": {"max_err": 0.8520356836984788, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.85204, 0.85202, 0.85201, 0.852, 0.85186, 0.85183, 0.85172, 0.85163], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:38:48 start {"i": 5, "tag": "lift frame59 sc0.3", "max_err": 0.8586299215137861, "secs": 282.3, "fp": {"max_err": 0.8586299215137861, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.85863, 0.85857, 0.85854, 0.85845, 0.85845, 0.85844, 0.85843, 0.85842], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:42:38 NEW BEST 0.8226116626 (start 6 random)
+22:42:46 start {"i": 6, "tag": "random", "max_err": 0.8226116625845723, "secs": 237.7, "fp": {"max_err": 0.8226116625845723, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.82261, 0.82258, 0.82256, 0.82255, 0.82242, 0.82232, 0.82227, 0.82226], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:46:16 start {"i": 7, "tag": "random", "max_err": 0.8541968103993027, "secs": 209.7, "fp": {"max_err": 0.8541968103993027, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.8542, 0.85418, 0.85409, 0.85394, 0.85386, 0.85383, 0.85379, 0.85376], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 24, "nonmax_triples": 56}}
+22:49:17 start {"i": 8, "tag": "lift frame62 sc0.6", "max_err": 0.8260979025946252, "secs": 181.4, "fp": {"max_err": 0.8260979025946252, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.8261, 0.82588, 0.82582, 0.8258, 0.82578, 0.82574, 0.82573, 0.82563], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 26, "nonmax_triples": 56}}
+22:51:01 start {"i": 9, "tag": "lift frame59 sc0.6", "max_err": 0.8460829120196726, "secs": 104.0, "fp": {"max_err": 0.8460829120196726, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.84608, 0.84581, 0.84577, 0.84575, 0.8457, 0.8457, 0.84567, 0.84561], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 26, "nonmax_triples": 56}}
+22:53:21 start {"i": 10, "tag": "random", "max_err": 0.8511228639037229, "secs": 139.4, "fp": {"max_err": 0.8511228639037229, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.85112, 0.8511, 0.85105, 0.85103, 0.85091, 0.85086, 0.85085, 0.85072], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}}
+22:53:21 network floor 0.82261166; starts=11; n within 1e-4 of floor=1; quantiles=[0.82261, 0.8457, 0.85112, 0.85641, 0.87277]
+22:55:47 NEW BEST 0.6345276642 (release beta=300)
+22:55:47 release beta=300: max_err 0.63452766
+22:59:09 NEW BEST 0.6284378491 (release beta=1000)
+22:59:09 release beta=1000: max_err 0.62843785
+23:01:31 NEW BEST 0.6255726542 (release beta=3000)
+23:01:31 release beta=3000: max_err 0.62557265
+23:03:07 release beta=10000: max_err 0.62557265
+23:03:15 release fingerprint {"max_err": 0.6255726542492333, "n_at_max": 1, "n_exact_cuts": 0, "sorted_errs": [0.62557, 0.62552, 0.62552, 0.62551, 0.62545, 0.62541, 0.62538, 0.62537], "min_rank": 256, "n_rank_deficient": 0, "nonmax_pairs": 28, "nonmax_triples": 56}
+23:03:15 === done best_overall=0.6255726542 network_floor=0.8226116626 target=0.4641016151 elapsed=2588s

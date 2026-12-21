@@ -1,0 +1,3 @@
+{"graph": 38, "deletions": [0], "rank_hist": [0, 0, 1231, 6, 6954], "nonaffine_survivors": 5549588}
+{"graph": 38, "deletions": [0], "rank_hist": [0, 0, 1231, 6, 6954], "screened_labels": 188, "eligible_labels": 1231, "screened_nonaffine_survivors": 10836}
+{"graph": 38, "deletions": [0, 1], "rank_hist": [0, 0, 0, 0, 158, 0, 1, 1, 1241, 0, 0, 6, 2008, 0, 0, 11, 669], "screened_labels": 191, "eligible_labels": 3415, "screened_nonaffine_survivors": 646329}

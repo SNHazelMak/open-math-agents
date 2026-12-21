@@ -1,0 +1,12 @@
+{
+  "team": "h32b-perfect-cube",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.6255726542492331,
+  "mean_err": 0.624950960257747,
+  "sha256": "7cef3f0939ff488c6251ae93f90ed0c81478504a1b7601e17a673b5e223b604e",
+  "beats_incumbent": false,
+  "hit": false,
+  "source": "h32b-perfect-cube/verified_s1.npy"
+}

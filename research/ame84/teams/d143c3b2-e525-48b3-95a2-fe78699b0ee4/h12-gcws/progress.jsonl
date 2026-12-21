@@ -1,0 +1,429 @@
+{"controls": "passed", "graph": 38, "deleted": [0]}
+{"graph": 38, "deletions": [0], "rank_hist": [0, 0, 1231, 6, 6954], "screened_labels": 188, "eligible_labels": 1231, "screened_nonaffine_survivors": 10836}
+{"controls": "passed", "graph": 38, "deleted": [0, 1]}
+{"graph": 38, "deletions": [0, 1], "rank_hist": [0, 0, 0, 0, 158, 0, 1, 1, 1241, 0, 0, 6, 2008, 0, 0, 11, 669], "screened_labels": 191, "eligible_labels": 3415, "screened_nonaffine_survivors": 646329}
+{"controls": "passed", "graph": 38, "deleted": [0, 2]}
+{"graph": 38, "deletions": [0, 2], "rank_hist": [0, 0, 0, 0, 48, 0, 121, 0, 448, 17, 1144, 57, 1572, 6, 414, 6, 262], "screened_labels": 192, "eligible_labels": 3827, "screened_nonaffine_survivors": 916626}
+{"controls": "passed", "graph": 2222, "deleted": [0]}
+{"graph": 2222, "deletions": [0], "rank_hist": [0, 0, 1031, 3, 7157], "screened_labels": 182, "eligible_labels": 1031, "screened_nonaffine_survivors": 4331}
+{"controls": "passed", "graph": 2222, "deleted": [0, 1]}
+{"graph": 2222, "deletions": [0, 1], "rank_hist": [0, 0, 0, 0, 144, 0, 0, 2, 1159, 0, 0, 6, 2001, 0, 0, 4, 779], "screened_labels": 190, "eligible_labels": 3312, "screened_nonaffine_survivors": 591496}
+{"controls": "passed", "graph": 2222, "deleted": [0, 2]}
+{"graph": 2222, "deletions": [0, 2], "rank_hist": [0, 0, 0, 0, 7, 0, 81, 1, 371, 6, 1101, 23, 1651, 4, 423, 4, 423], "screened_labels": 190, "eligible_labels": 3668, "screened_nonaffine_survivors": 822158}
+{"controls": "passed", "graph": 4070, "deleted": [0]}
+{"graph": 4070, "deletions": [0], "rank_hist": [0, 0, 1191, 4, 6996], "screened_labels": 189, "eligible_labels": 1191, "screened_nonaffine_survivors": 10606}
+{"controls": "passed", "graph": 4070, "deleted": [0, 1]}
+{"graph": 4070, "deletions": [0, 1], "rank_hist": [0, 0, 0, 0, 123, 0, 1, 0, 1157, 0, 0, 4, 2060, 0, 0, 1, 749], "screened_labels": 190, "eligible_labels": 3345, "screened_nonaffine_survivors": 610006}
+{"controls": "passed", "graph": 4070, "deleted": [0, 2]}
+{"graph": 4070, "deletions": [0, 2], "rank_hist": [0, 0, 0, 0, 17, 0, 88, 2, 532, 2, 1054, 26, 1602, 6, 410, 8, 348], "screened_labels": 191, "eligible_labels": 3739, "screened_nonaffine_survivors": 852066}
+{"score": 1.0000000001024298, "fingerprint": "4994908507d70eb71058", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7791], "start": 0}
+{"score": 1.0000000000507656, "fingerprint": "7c8baad74912f8e9bfac", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7791], "start": 1}
+{"score": 1.0000000000607099, "fingerprint": "fc2e548cfe20237b2bd5", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7791], "start": 2}
+{"score": 1.000000000003292, "fingerprint": "3ad39fd4f3f84e118cda", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7791], "start": 3}
+{"score": 1.2247448713965794, "fingerprint": "9b46ba92814850f676e8", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 7582, 7790], "start": 0}
+{"score": 1.2247448713978815, "fingerprint": "0c81444eb4049eeaf298", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 7582, 7790], "start": 1}
+{"score": 1.224744871403693, "fingerprint": "addeb908cb4bdcc6b483", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 7582, 7790], "start": 2}
+{"score": 1.2247448713937557, "fingerprint": "2504cce74164d8f6f213", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 7582, 7790], "start": 3}
+{"score": 1.0000000000245304, "fingerprint": "7c16b041bd6fa785e6d7", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 2546, 7582, 7791], "start": 0}
+{"score": 1.0000000001375697, "fingerprint": "3cf599a59eb2cf7a8c7a", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 2546, 7582, 7791], "start": 1}
+{"score": 1.000000000230676, "fingerprint": "28e0395fb060adbba008", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 2546, 7582, 7791], "start": 2}
+{"score": 1.0000000000184779, "fingerprint": "ccde20afa1d64c93c186", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 2546, 7582, 7791], "start": 3}
+{"score": 1.2247448714035007, "fingerprint": "e7426e202d8417b0deeb", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7790], "start": 0}
+{"score": 1.2247448713916238, "fingerprint": "80b70dae2b3488ae66ae", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7790], "start": 1}
+{"score": 1.2247448714054014, "fingerprint": "3d6825c909c8a3ad6cc2", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7790], "start": 2}
+{"score": 1.2247448713982836, "fingerprint": "8b23a8f9fa3c4b9b0923", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 7790], "start": 3}
+{"score": 1.2247448714005926, "fingerprint": "ebd5342469e3fa364052", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1599, 7078, 7576], "start": 0}
+{"score": 1.2247448714002032, "fingerprint": "d18d12bd2cff97d94075", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1599, 7078, 7576], "start": 1}
+{"score": 1.224744871405582, "fingerprint": "f0eba3a87dac2afb654b", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1599, 7078, 7576], "start": 2}
+{"score": 1.2247448713966815, "fingerprint": "008033865c96eb4144c4", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1599, 7078, 7576], "start": 3}
+{"score": 1.0000000002545906, "fingerprint": "daf4ba09d753f981dacb", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1649, 4588, 7582], "start": 0}
+{"score": 1.000000000069421, "fingerprint": "620a0c24ddb91f5732af", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1649, 4588, 7582], "start": 1}
+{"score": 1.000000000482514, "fingerprint": "d0e71927a6f29845696d", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1649, 4588, 7582], "start": 2}
+{"score": 1.000000000649847, "fingerprint": "e318d98daf8435cecf8f", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1649, 4588, 7582], "start": 3}
+{"score": 1.0000000017690729, "fingerprint": "51966ba00bd1211d71d4", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 5228], "start": 0}
+{"score": 1.00000000351923, "fingerprint": "cdd1a0d6f6336aba2fb6", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 5228], "start": 1}
+{"score": 1.000000000659136, "fingerprint": "5ff4b5f9cd812fd1798f", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 5228], "start": 2}
+{"score": 1.0000000005572747, "fingerprint": "6f1c7b44b326191c1744", "stage": "logical", "graph": 38, "deleted": [0], "labels": [0, 1009, 6045, 5228], "start": 3}
+{"score": 1.000000000044485, "fingerprint": "b34fe707377785c9f6fb", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 3822], "start": 0}
+{"score": 1.0000000000267493, "fingerprint": "d2d53edd0462ae1e7b9e", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 3822], "start": 1}
+{"score": 1.0000000000090306, "fingerprint": "71a6978dc06749f8b013", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 3822], "start": 2}
+{"score": 1.0000000000341658, "fingerprint": "ab40584fab931bf029b3", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 3822], "start": 3}
+{"score": 1.000000000014873, "fingerprint": "01ce8ae0cef7b7f57c7f", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 3310, 3549], "start": 0}
+{"score": 1.0000000000540918, "fingerprint": "a9eeb54065885a40a6ee", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 3310, 3549], "start": 1}
+{"score": 1.000000000050376, "fingerprint": "5d5c1c96f43d2faf4e20", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 3310, 3549], "start": 2}
+{"score": 1.000000000036588, "fingerprint": "60ec4c9a796a07a04a7f", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 3310, 3549], "start": 3}
+{"score": 1.0000000000009677, "fingerprint": "888bebe8f45797ae2ec5", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1907, 3003, 3276], "start": 0}
+{"score": 1.0000000000222034, "fingerprint": "81a4ab5b1a0e03388b35", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1907, 3003, 3276], "start": 1}
+{"score": 1.0000000000301326, "fingerprint": "ba6a9ed9e80b1775181a", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1907, 3003, 3276], "start": 2}
+{"score": 1.0000000000085891, "fingerprint": "569e6966f4be8debf634", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1907, 3003, 3276], "start": 3}
+{"score": 1.0000000000050062, "fingerprint": "5a70b2057ea7f3d0cea7", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1911, 3054, 3276], "start": 0}
+{"score": 1.0000000000079095, "fingerprint": "7e5631d3109ff029a28f", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1911, 3054, 3276], "start": 1}
+{"score": 1.000000000010785, "fingerprint": "5f4afc668eb6095e7fe5", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1911, 3054, 3276], "start": 2}
+{"score": 1.0000000001025817, "fingerprint": "f42b62b4725bfe3bfcfd", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 1911, 3054, 3276], "start": 3}
+{"score": 1.0000000000826164, "fingerprint": "88919f4dbc8c8895b55d", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1509, 3158], "start": 0}
+{"score": 1.000000000030385, "fingerprint": "5332e33194184fcb983f", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1509, 3158], "start": 1}
+{"score": 1.0000000000025486, "fingerprint": "a0fefdddedaf1a7a708c", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1509, 3158], "start": 2}
+{"score": 1.0000000000154365, "fingerprint": "aa5d3ec508389cdf5cc0", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1509, 3158], "start": 3}
+{"score": 1.2247448713932083, "fingerprint": "99898193516ecd030a04", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1911, 3276], "start": 0}
+{"score": 1.2247448714152058, "fingerprint": "35c85e4c3ff3d446cfb0", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1911, 3276], "start": 1}
+{"score": 1.2247448713970217, "fingerprint": "38874ee04b1bfa02c918", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1911, 3276], "start": 2}
+{"score": 1.2247448713922133, "fingerprint": "9df4b3c0c6998784b9e8", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 441, 1911, 3276], "start": 3}
+{"score": 1.0000000001997222, "fingerprint": "cd7c6256518ea886a542", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 1102], "start": 0}
+{"score": 1.000000000269588, "fingerprint": "e2b8c9fb2daf1d54ee56", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 1102], "start": 1}
+{"score": 1.0000000000569245, "fingerprint": "2df2ac6cfd68997c68c6", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 1102], "start": 2}
+{"score": 1.0000000004932805, "fingerprint": "7cc88e9efd9bcd955006", "stage": "logical", "graph": 38, "deleted": [0, 1], "labels": [0, 819, 1917, 1102], "start": 3}
+{"score": 1.0000000000023739, "fingerprint": "696f8e5703ce6b05bd6d", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3823], "start": 0}
+{"score": 1.000000000012651, "fingerprint": "8845a5f282304089f2fd", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3823], "start": 1}
+{"score": 1.0000000000400033, "fingerprint": "1f3251cc16ae82e6c471", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3823], "start": 2}
+{"score": 1.0000000000590772, "fingerprint": "c22855ac1f31d7dd931f", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3823], "start": 3}
+{"score": 1.0000000000142748, "fingerprint": "a4f3ca066e6e1a022ddd", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3550, 3823], "start": 0}
+{"score": 1.0000000000761213, "fingerprint": "73487ba94596cf160d57", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3550, 3823], "start": 1}
+{"score": 1.000000000005276, "fingerprint": "6c4e6a74d51e84954de8", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3550, 3823], "start": 2}
+{"score": 1.0000000000240405, "fingerprint": "80b4093d4b37395c9796", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3550, 3823], "start": 3}
+{"score": 1.0000000000006974, "fingerprint": "026528274caab1457f68", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3548, 3822], "start": 0}
+{"score": 1.0000000000085463, "fingerprint": "504ea44af9b9be7bed79", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3548, 3822], "start": 1}
+{"score": 1.0000000000000848, "fingerprint": "ca520b62b98969c96504", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3548, 3822], "start": 2}
+{"score": 1.0000000000570917, "fingerprint": "23bb08902531b4e2536e", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 819, 3548, 3822], "start": 3}
+{"score": 1.0000000000204494, "fingerprint": "f3a561e60c4f12444289", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 825, 3550, 3823], "start": 0}
+{"score": 1.0000000000524416, "fingerprint": "8d1cbf45a7e082483e3c", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 825, 3550, 3823], "start": 1}
+{"score": 1.0000000000047506, "fingerprint": "96052a7a5d111f6c2e88", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 825, 3550, 3823], "start": 2}
+{"score": 1.0000000000816216, "fingerprint": "28ed8351c1c676cc424d", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 825, 3550, 3823], "start": 3}
+{"score": 1.000000000026367, "fingerprint": "2d7160b012bfb658e495", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 947, 3526, 3709], "start": 0}
+{"score": 1.0000000000682072, "fingerprint": "81b6cd1f9c7dd754aa0c", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 947, 3526, 3709], "start": 1}
+{"score": 1.00000000000698, "fingerprint": "98bd7fda167ec33f4354", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 947, 3526, 3709], "start": 2}
+{"score": 1.000000000063745, "fingerprint": "268deca467365a4360b5", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 947, 3526, 3709], "start": 3}
+{"score": 1.0000000000288247, "fingerprint": "3e200013c6ff05ef0efb", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 955, 3534, 3709], "start": 0}
+{"score": 1.0000000000086557, "fingerprint": "b2efb9392e9e862d044b", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 955, 3534, 3709], "start": 1}
+{"score": 1.0000000000317724, "fingerprint": "f50ac77be823dc1ad4b8", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 955, 3534, 3709], "start": 2}
+{"score": 1.0000000001050449, "fingerprint": "82fea76b5575abcd13b2", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 955, 3534, 3709], "start": 3}
+{"score": 1.0000028154061273, "fingerprint": "735ac063b19f503ec959", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3821], "start": 0}
+{"score": 1.0000013019964142, "fingerprint": "f8c03882c11c18243aca", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3821], "start": 1}
+{"score": 1.0000000012331174, "fingerprint": "9abc523b66c90dcfe697", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3821], "start": 2}
+{"score": 1.0000007178410242, "fingerprint": "bf87a49fd0552d237a33", "stage": "logical", "graph": 38, "deleted": [0, 2], "labels": [0, 817, 3548, 3821], "start": 3}
+{"score": 1.0000000000121916, "fingerprint": "a1bdca14125e8535d9e2", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7070], "start": 0}
+{"score": 1.0000000003189309, "fingerprint": "6afc5f7b285a5daafa9a", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7070], "start": 1}
+{"score": 1.0000000000155247, "fingerprint": "6eac9f40605a3726ced3", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7070], "start": 2}
+{"score": 1.0000000000590858, "fingerprint": "ee4bbda3088d7c26afbc", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7070], "start": 3}
+{"score": 1.000000000321164, "fingerprint": "29f8d8e349c22f34714d", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6317, 7071], "start": 0}
+{"score": 1.0000000000018672, "fingerprint": "62f9783e12dde9991661", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6317, 7071], "start": 1}
+{"score": 1.0000000002187035, "fingerprint": "361af5deefb31fae1806", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6317, 7071], "start": 2}
+{"score": 1.0000000001649298, "fingerprint": "c4d920af210b8fe61d5f", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6317, 7071], "start": 3}
+{"score": 1.2247448713971898, "fingerprint": "5ed4b86440bf5456803e", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6346, 7087], "start": 0}
+{"score": 1.2247448714139828, "fingerprint": "ad8a07966b8ef8fe42a0", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6346, 7087], "start": 1}
+{"score": 1.2247448714028473, "fingerprint": "d8be3091266d05aca367", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6346, 7087], "start": 2}
+{"score": 1.2247448713918438, "fingerprint": "1a051f71df2ff77bbf26", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6346, 7087], "start": 3}
+{"score": 1.2247448713916473, "fingerprint": "90bbce371c1bf7dce7fa", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6347, 7086], "start": 0}
+{"score": 1.2247448713976072, "fingerprint": "da5c96fdf4bb4b765719", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6347, 7086], "start": 1}
+{"score": 1.2247448713916054, "fingerprint": "bf3a4f249639192fcd07", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6347, 7086], "start": 2}
+{"score": 1.2247448714043918, "fingerprint": "edee9f06bac8931418f4", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 868, 6347, 7086], "start": 3}
+{"score": 1.224744871394064, "fingerprint": "efbfa6dc3e93ba9ffd44", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6346, 7086], "start": 0}
+{"score": 1.2247448713949127, "fingerprint": "18a72768d6a65a4134a6", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6346, 7086], "start": 1}
+{"score": 1.2247448714138895, "fingerprint": "d9610199811294299598", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6346, 7086], "start": 2}
+{"score": 1.2247448713930889, "fingerprint": "7bbf39aadcaeb52b364c", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6346, 7086], "start": 3}
+{"score": 1.2247448714007565, "fingerprint": "e1615f02f853f8adbd6c", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6347, 7087], "start": 0}
+{"score": 1.224744871393945, "fingerprint": "bc4e694ad384c1aa7875", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6347, 7087], "start": 1}
+{"score": 1.2247448714147766, "fingerprint": "3471f45fdcb1aaee1d16", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6347, 7087], "start": 2}
+{"score": 1.2247448714037792, "fingerprint": "22a1ecd0302f2f584792", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 869, 6347, 7087], "start": 3}
+{"score": 1.0000000000659042, "fingerprint": "6fbafeb543dd09dcc532", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7071], "start": 0}
+{"score": 1.000000000049723, "fingerprint": "1cab8a879ceb05c0a884", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7071], "start": 1}
+{"score": 1.0000000000008613, "fingerprint": "918931b4c45627d9800c", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7071], "start": 2}
+{"score": 1.0000000000119724, "fingerprint": "932230430483859a9e21", "stage": "logical", "graph": 2222, "deleted": [0], "labels": [0, 819, 6316, 7071], "start": 3}
+{"score": 1.000000000032821, "fingerprint": "be7564a727ae8a3a8782", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 3527], "start": 0}
+{"score": 1.0000000001241278, "fingerprint": "490c8b2a3096e4284fea", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 3527], "start": 1}
+{"score": 1.000000000011267, "fingerprint": "78db79d8c2b14e0d256c", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 3527], "start": 2}
+{"score": 1.0000000001576586, "fingerprint": "5fd9e0d3f36a5684c991", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 3527], "start": 3}
+{"score": 1.000000000202133, "fingerprint": "c670aa7d429fd72c46b0", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1485, 3292], "start": 0}
+{"score": 1.0000000000285996, "fingerprint": "22eb3f1c4e5a6049f178", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1485, 3292], "start": 1}
+{"score": 1.0000000001792175, "fingerprint": "2bdf760f9712e931fef0", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1485, 3292], "start": 2}
+{"score": 1.0000000000889004, "fingerprint": "31d380878ca0295112ba", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1485, 3292], "start": 3}
+{"score": 1.00000000005263, "fingerprint": "c5252cd547b31312ce9f", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 314, 1607, 3959], "start": 0}
+{"score": 1.0000000010693262, "fingerprint": "c62e232c5c80030cc6c4", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 314, 1607, 3959], "start": 1}
+{"score": 1.0000000947585777, "fingerprint": "d492b51f8e324ee01e43", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 314, 1607, 3959], "start": 2}
+{"score": 1.0000000000751588, "fingerprint": "3ecb0a1f78d88ba9c973", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 314, 1607, 3959], "start": 3}
+{"score": 1.0000000000880185, "fingerprint": "0a4476f60a6f531086f0", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 411, 1495, 3142], "start": 0}
+{"score": 1.0000000000042928, "fingerprint": "a316f621a66973a686bc", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 411, 1495, 3142], "start": 1}
+{"score": 1.000000000143718, "fingerprint": "7d0c06c4c07483023d4d", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 411, 1495, 3142], "start": 2}
+{"score": 1.0000000001256326, "fingerprint": "9d4f471b0eceb8339053", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 411, 1495, 3142], "start": 3}
+{"score": 1.0000000000295393, "fingerprint": "b7b467497bbef9b07c66", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 974, 3543], "start": 0}
+{"score": 1.0000000000716973, "fingerprint": "da6b1fa953467a6c3dcd", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 974, 3543], "start": 1}
+{"score": 1.0000000000337508, "fingerprint": "397523e26965c8b91cd6", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 974, 3543], "start": 2}
+{"score": 1.0000000000335936, "fingerprint": "40543b2eab23e13c3999", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 974, 3543], "start": 3}
+{"score": 1.0000000006282797, "fingerprint": "f986fcf4be7b67ad3374", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 1135, 3543], "start": 0}
+{"score": 1.0000001465280166, "fingerprint": "5ba83d27180922833c44", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 1135, 3543], "start": 1}
+{"score": 1.0000000000475344, "fingerprint": "8c9a8906fa3d106c3102", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 1135, 3543], "start": 2}
+{"score": 1.0000000001718192, "fingerprint": "7acad1ac07b73ea9be97", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 434, 1135, 3543], "start": 3}
+{"score": 1.000000000018029, "fingerprint": "4362e04a734b96e9ac28", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 1485], "start": 0}
+{"score": 1.0000000001613036, "fingerprint": "85601bc2f91a84d99760", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 1485], "start": 1}
+{"score": 1.000000000595195, "fingerprint": "d4776f7dfaa2d3f0f4c7", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 1485], "start": 2}
+{"score": 1.0000000012844503, "fingerprint": "b65a2a6af1ed43754bbd", "stage": "logical", "graph": 2222, "deleted": [0, 1], "labels": [0, 283, 1238, 1485], "start": 3}
+{"score": 1.0000000000223128, "fingerprint": "8abe83f4a7f5853792fa", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 2459], "start": 0}
+{"score": 1.000000000045687, "fingerprint": "60246df52fc02f58ffb2", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 2459], "start": 1}
+{"score": 1.0000000000034277, "fingerprint": "2b963bf3a743ebfe0d4d", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 2459], "start": 2}
+{"score": 1.000000000005642, "fingerprint": "2150af616b1654666a36", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 2459], "start": 3}
+{"score": 1.000000000007664, "fingerprint": "c3977be80ab0bfe5fd81", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 883, 1823, 3174], "start": 0}
+{"score": 1.0000000000470761, "fingerprint": "8395a47909771de02311", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 883, 1823, 3174], "start": 1}
+{"score": 1.0000000000575557, "fingerprint": "7a4bed76d4123a4dfd3c", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 883, 1823, 3174], "start": 2}
+{"score": 1.0000000000155858, "fingerprint": "484eb3dff339934c74ba", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 883, 1823, 3174], "start": 3}
+{"score": 1.0000000000117502, "fingerprint": "ade49a4a9573de1993ae", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 973, 1494, 2480], "start": 0}
+{"score": 1.0000000000706832, "fingerprint": "9cf39fb8c773cf945d75", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 973, 1494, 2480], "start": 1}
+{"score": 1.0000000000203513, "fingerprint": "1a507b5554e176a22301", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 973, 1494, 2480], "start": 2}
+{"score": 1.0000000000234097, "fingerprint": "be6b6b489095b464a53f", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 973, 1494, 2480], "start": 3}
+{"score": 1.0000000000058438, "fingerprint": "c080b7cda3e779b2b475", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1484, 2459], "start": 0}
+{"score": 1.0000000000122586, "fingerprint": "b6324658fdfd126ba11d", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1484, 2459], "start": 1}
+{"score": 1.00000000001847, "fingerprint": "b1d18dea982953298eaa", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1484, 2459], "start": 2}
+{"score": 1.0000000000021283, "fingerprint": "315dfefb0003afc6eece", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1484, 2459], "start": 3}
+{"score": 0.7676289448171209, "fingerprint": "76f122f474f6a697b452", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1485, 2459], "start": 0}
+{"score": 0.7658013893723361, "fingerprint": "e1e32619165e1b6bd51c", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1485, 2459], "start": 1}
+{"score": 0.7679532582077085, "fingerprint": "e6a06a659bb77f6f82f0", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1485, 2459], "start": 2}
+{"score": 0.7624476985644356, "fingerprint": "3b41e824ac275ce11077", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 1485, 2459], "start": 3}
+{"score": 0.747926789139084, "fingerprint": "1180be0645e562435ea3", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 2459, 3527], "start": 0}
+{"score": 0.7618684379892597, "fingerprint": "2c3fac2c7523c5424b5e", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 2459, 3527], "start": 1}
+{"score": 0.7603241727918953, "fingerprint": "faf4ff6576e9f1de32d3", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 2459, 3527], "start": 2}
+{"score": 0.76218077452976, "fingerprint": "6dccd194a358946b5075", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 1117, 2459, 3527], "start": 3}
+{"score": 1.000000000160451, "fingerprint": "b994f1f33d3fd81f54b1", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 1584], "start": 0}
+{"score": 1.0000000015316202, "fingerprint": "70e91b0d217a4aa83eb4", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 1584], "start": 1}
+{"score": 1.0000000004004914, "fingerprint": "b6b1935db84682285f42", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 1584], "start": 2}
+{"score": 1.0000000002504654, "fingerprint": "ae16d7aacfc0de6f54a0", "stage": "logical", "graph": 2222, "deleted": [0, 2], "labels": [0, 621, 1117, 1584], "start": 3}
+{"score": 1.2247448714003168, "fingerprint": "936fb9f486914b78ad36", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7352], "start": 0}
+{"score": 1.2247448713935996, "fingerprint": "e98cc13b84326cd8fbcd", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7352], "start": 1}
+{"score": 1.2247448714165161, "fingerprint": "a0ae9d9a46e18aafda1e", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7352], "start": 2}
+{"score": 1.2247448713917877, "fingerprint": "8c2b6edcdd88bf2c7e28", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7352], "start": 3}
+{"score": 1.2247448713936708, "fingerprint": "706145b88c1c723aac7f", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7353], "start": 0}
+{"score": 1.2247448714051359, "fingerprint": "0f47217d5beb74395ca8", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7353], "start": 1}
+{"score": 1.2247448713983593, "fingerprint": "23291518ae08249b384c", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7353], "start": 2}
+{"score": 1.2247448713920115, "fingerprint": "43191a570bbff44fe114", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 7353], "start": 3}
+{"score": 1.2247448713925364, "fingerprint": "1109c6af774f81da8a73", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7362], "start": 0}
+{"score": 1.224744871401481, "fingerprint": "4c109b422bdf164f2a57", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7362], "start": 1}
+{"score": 1.2247448713953895, "fingerprint": "e14759497111cd7d7ab9", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7362], "start": 2}
+{"score": 1.2247448714009554, "fingerprint": "42a6ea5a16d42f973db2", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7362], "start": 3}
+{"score": 1.2247448714009819, "fingerprint": "3423738fa5a36e626cb8", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7363], "start": 0}
+{"score": 1.2247448713926221, "fingerprint": "0701bd31265efb02fd7b", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7363], "start": 1}
+{"score": 1.2247448714013323, "fingerprint": "53d271ab685e22d13d03", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7363], "start": 2}
+{"score": 1.224744871406504, "fingerprint": "9470b408360aa7d5304b", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2380, 7363], "start": 3}
+{"score": 1.2247448714026776, "fingerprint": "f15f85fcd83f7a1ccdc7", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 754, 5688], "start": 0}
+{"score": 1.2247448713917264, "fingerprint": "26ce5b220a65eae41d18", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 754, 5688], "start": 1}
+{"score": 1.2247448713944613, "fingerprint": "75c24c674da385b16847", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 754, 5688], "start": 2}
+{"score": 1.2247448714391223, "fingerprint": "e155c6ed047e7bde58c7", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 754, 5688], "start": 3}
+{"score": 1.732050807569047, "fingerprint": "70f4363981d1d5c24783", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 755, 3126], "start": 0}
+{"score": 1.7320508075689312, "fingerprint": "d781ff63185b06ddb8ae", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 755, 3126], "start": 1}
+{"score": 1.7320508075690204, "fingerprint": "d33f63c4bceb3b998137", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 755, 3126], "start": 2}
+{"score": 1.7320508075688639, "fingerprint": "1770cc337bc91ae23948", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 318, 755, 3126], "start": 3}
+{"score": 1.0000127940971453, "fingerprint": "14d48616643059f02914", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 2380], "start": 0}
+{"score": 1.0000123239375678, "fingerprint": "fe4d139f3329319285ff", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 2380], "start": 1}
+{"score": 1.0000125084439753, "fingerprint": "fde7ac99ba44b9de17a5", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 2380], "start": 2}
+{"score": 1.0000121881828539, "fingerprint": "6b87de4979d0a7c275f2", "stage": "logical", "graph": 4070, "deleted": [0], "labels": [0, 123, 2359, 2380], "start": 3}
+{"score": 1.0000000000204503, "fingerprint": "6bd6a90c71defa142de8", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 3676], "start": 0}
+{"score": 1.0000000000555584, "fingerprint": "c028ba1b8e512d00e7b5", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 3676], "start": 1}
+{"score": 1.0000000000303968, "fingerprint": "8fe882f2462e2ce28812", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 3676], "start": 2}
+{"score": 1.0000000000236335, "fingerprint": "005b775e1d077c19f060", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 3676], "start": 3}
+{"score": 1.0000000000505584, "fingerprint": "a490e0ccd5f1023c4049", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1190, 3681], "start": 0}
+{"score": 1.0000000000902212, "fingerprint": "159af91c0585571508d3", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1190, 3681], "start": 1}
+{"score": 1.0000000000444096, "fingerprint": "9bb88e9d5b5d9f62928c", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1190, 3681], "start": 2}
+{"score": 1.0000000000121676, "fingerprint": "5b161f8a7ee755bf1c3a", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1190, 3681], "start": 3}
+{"score": 1.0000000000360503, "fingerprint": "a41c1926fcf5eddcb3de", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 1563], "start": 0}
+{"score": 1.0000000000299565, "fingerprint": "221ade5df70eaf4c3022", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 1563], "start": 1}
+{"score": 1.0000000000571552, "fingerprint": "82c3fd32339c7119b517", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 1563], "start": 2}
+{"score": 1.000000000002744, "fingerprint": "c1a9d51ab157f1693446", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 1563], "start": 3}
+{"score": 1.0000000000269207, "fingerprint": "53c71d5baa9a5ea0898a", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 2844], "start": 0}
+{"score": 1.000000000074178, "fingerprint": "8caf12f5c6a462ffec32", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 2844], "start": 1}
+{"score": 1.0000000000243376, "fingerprint": "77e1124fa54d70c70ea2", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 2844], "start": 2}
+{"score": 1.0000000000326306, "fingerprint": "eb1f044a252ef32b76af", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 377, 2844], "start": 3}
+{"score": 1.000000000081715, "fingerprint": "733b5c6ae79e56f9d37a", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 1668], "start": 0}
+{"score": 1.0000000000310545, "fingerprint": "c20ee59e67b8a9b25e42", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 1668], "start": 1}
+{"score": 1.0000000000239628, "fingerprint": "3a0ca03d842c57dc85db", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 1668], "start": 2}
+{"score": 1.0000000000954563, "fingerprint": "2c1b625dc79f454f5ba5", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 1668], "start": 3}
+{"score": 1.0000000000234501, "fingerprint": "55ca039761cbe2015e10", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 2947], "start": 0}
+{"score": 1.0000000000556073, "fingerprint": "fbef7e78fb4488626d31", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 2947], "start": 1}
+{"score": 1.0000000000131786, "fingerprint": "ff8a96e9ea2947e9d569", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 2947], "start": 2}
+{"score": 1.0000000000260825, "fingerprint": "d26282685b53c541ebfe", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 159, 486, 2947], "start": 3}
+{"score": 1.0000000000505107, "fingerprint": "c9adcc6e0c2925d1cdf9", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 1190], "start": 0}
+{"score": 1.0000000000458327, "fingerprint": "1f8509c9d0340ce9044a", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 1190], "start": 1}
+{"score": 1.0000000001026956, "fingerprint": "7c3f8b4e7e23a2da3797", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 1190], "start": 2}
+{"score": 1.0000000001887956, "fingerprint": "48e56032199757460912", "stage": "logical", "graph": 4070, "deleted": [0, 1], "labels": [0, 61, 1179, 1190], "start": 3}
+{"score": 1.0000000000011684, "fingerprint": "ef544a44316fe2ff1aa3", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 2156], "start": 0}
+{"score": 1.0000000000064582, "fingerprint": "1748f698fbba1302bdf8", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 2156], "start": 1}
+{"score": 1.0000000000330653, "fingerprint": "499d35fa10619ec78d62", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 2156], "start": 2}
+{"score": 1.0000000000534992, "fingerprint": "58b010f1462f9ebe65c6", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 2156], "start": 3}
+{"score": 1.0000000000186398, "fingerprint": "b6682590021ba6ac4c25", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1944, 2453], "start": 0}
+{"score": 1.0000000000097762, "fingerprint": "83b3b9de9e1261d05849", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1944, 2453], "start": 1}
+{"score": 1.0000000000050941, "fingerprint": "4662ec60d6a1a6bf820e", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1944, 2453], "start": 2}
+{"score": 1.000000000022538, "fingerprint": "260bc7213984f8c0d784", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1944, 2453], "start": 3}
+{"score": 1.0000000000117655, "fingerprint": "620d686df1e49c676d6d", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1633, 2158], "start": 0}
+{"score": 1.0000000000021083, "fingerprint": "ba28e5e0762593dc16ca", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1633, 2158], "start": 1}
+{"score": 1.0000000000453444, "fingerprint": "92362ad7ac37f707a90b", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1633, 2158], "start": 2}
+{"score": 1.0000000000238876, "fingerprint": "fbbd0ca68258bb90b505", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1633, 2158], "start": 3}
+{"score": 1.0000000000064835, "fingerprint": "d1f468d2669a92859c8e", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1946, 2453], "start": 0}
+{"score": 1.000000000017755, "fingerprint": "1bb6ac30c6480eee33b3", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1946, 2453], "start": 1}
+{"score": 1.000000000054493, "fingerprint": "59c6f2830907743b260c", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1946, 2453], "start": 2}
+{"score": 1.0000000000496936, "fingerprint": "604a103e9a9ae35a93ea", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 507, 1946, 2453], "start": 3}
+{"score": 1.000000000011102, "fingerprint": "effcd7bf1950e6b96706", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 2484, 3118], "start": 0}
+{"score": 1.0000000000047966, "fingerprint": "51ca5fa7f5f804cfba45", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 2484, 3118], "start": 1}
+{"score": 1.0000000000045561, "fingerprint": "a4193db96927578a33e7", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 2484, 3118], "start": 2}
+{"score": 1.0000000000099452, "fingerprint": "a55608aeeed16ae5c26d", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 2484, 3118], "start": 3}
+{"score": 1.0000000000586031, "fingerprint": "5d7ac028b9466f5a25e3", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 3027, 3657], "start": 0}
+{"score": 1.0000000000051763, "fingerprint": "369b4bf8b265a66b3dc9", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 3027, 3657], "start": 1}
+{"score": 1.0000000000507427, "fingerprint": "6cff8600d1411780691a", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 3027, 3657], "start": 2}
+{"score": 1.0000000000415077, "fingerprint": "45c43f5d3f4790b1dfec", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 614, 3027, 3657], "start": 3}
+{"score": 1.00000000008826, "fingerprint": "74370bff01eec3d9948f", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 1944], "start": 0}
+{"score": 1.0000000023594924, "fingerprint": "481d395d340b347e18b3", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 1944], "start": 1}
+{"score": 1.0000000000854994, "fingerprint": "cc8ed82a6b335aa45859", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 1944], "start": 2}
+{"score": 1.0000000017133595, "fingerprint": "aa28dcfea09e4bfe64a9", "stage": "logical", "graph": 4070, "deleted": [0, 2], "labels": [0, 505, 1633, 1944], "start": 3}
+{"score": 0.7699539970517956, "fingerprint": "6f20659c3d172a8bfeed", "stage": "released", "tau": 0.04}
+{"score": 0.759702476616631, "fingerprint": "69dcf6c695c0e64051d1", "stage": "released", "tau": 0.04}
+{"score": 0.7618111103186527, "fingerprint": "ad91a476a13835eaa2b8", "stage": "released", "tau": 0.04}
+{"score": 0.7624642292384985, "fingerprint": "dbadf8d179eef624ea82", "stage": "released", "tau": 0.04}
+{"score": 0.7610132139196119, "fingerprint": "ad498a7271c89cbd9def", "stage": "released", "tau": 0.04}
+{"score": 0.7613778013347612, "fingerprint": "91c89e734d8a07c3e9b1", "stage": "released", "tau": 0.04}
+{"score": 0.7606031076458692, "fingerprint": "3063d2a2fccdd9c56d34", "stage": "released", "tau": 0.04}
+{"score": 0.7597547975792125, "fingerprint": "7a270b7b3d5a2807b240", "stage": "released", "tau": 0.04}
+{"score": 0.7590132476469987, "fingerprint": "73064f864133360061b3", "stage": "released", "tau": 0.04}
+{"score": 0.7581981259190216, "fingerprint": "00fbf4dfc9b5e81b0f73", "stage": "released", "tau": 0.04}
+{"score": 0.7586739937468021, "fingerprint": "aea95a70496718ac02a7", "stage": "released", "tau": 0.04}
+{"score": 0.7586822608471925, "fingerprint": "57bc46cbc2021fcfd954", "stage": "released", "tau": 0.04}
+{"score": 0.7589394235659965, "fingerprint": "2edf08329b70c6d5bcf9", "stage": "released", "tau": 0.04}
+{"score": 0.7589334628986439, "fingerprint": "f0b71df6c4556b74e17d", "stage": "released", "tau": 0.04}
+{"score": 0.7590701612985092, "fingerprint": "665ecc6ff60d421729df", "stage": "released", "tau": 0.04}
+{"score": 0.758631691714474, "fingerprint": "fb01778f9f2029375656", "stage": "released", "tau": 0.04}
+{"score": 0.7587288537079766, "fingerprint": "f60eb88e527bec22efa6", "stage": "released", "tau": 0.04}
+{"score": 0.7587818917259681, "fingerprint": "2ff742b042dc8caa9e74", "stage": "released", "tau": 0.04}
+{"score": 0.7588376703412512, "fingerprint": "284350cc437b382ab16e", "stage": "released", "tau": 0.04}
+{"score": 0.7588667126264035, "fingerprint": "e34a12c2e1d9eda7de1a", "stage": "released", "tau": 0.04}
+{"score": 0.7588869260417518, "fingerprint": "71f6b8e068bcbf82e6da", "stage": "released", "tau": 0.04}
+{"score": 0.7589171377701728, "fingerprint": "2ebb9dedcf1c7b97cbb8", "stage": "released", "tau": 0.04}
+{"score": 0.7589405685781055, "fingerprint": "8d9cbbfb13049aefb14e", "stage": "released", "tau": 0.04}
+{"score": 0.7588069664196452, "fingerprint": "b4919b463b598e79eaa2", "stage": "released", "tau": 0.04}
+{"score": 0.758860636093746, "fingerprint": "8dc3646ab789cfd3efbc", "stage": "released", "tau": 0.04}
+{"score": 0.7588882108638266, "fingerprint": "6255802d3a54d8d71186", "stage": "released", "tau": 0.04}
+{"score": 0.7577594812367694, "fingerprint": "ae5db37df515469002ae", "stage": "released", "tau": 0.008}
+{"score": 0.7550840819629671, "fingerprint": "8e011757b695fff2c718", "stage": "released", "tau": 0.008}
+{"score": 0.7544091088459289, "fingerprint": "0833e85841225b49d5bc", "stage": "released", "tau": 0.008}
+{"score": 0.7530920465275415, "fingerprint": "af55c7351a834752cfad", "stage": "released", "tau": 0.008}
+{"score": 0.7513358938558573, "fingerprint": "174df1b95324f3bf19b0", "stage": "released", "tau": 0.008}
+{"score": 0.7505012454974735, "fingerprint": "e030fdcbe5d7e256573c", "stage": "released", "tau": 0.008}
+{"score": 0.7496029585137065, "fingerprint": "0e6e09cfc41e1ddb248d", "stage": "released", "tau": 0.008}
+{"score": 0.750149908628581, "fingerprint": "239557e394f124ec7846", "stage": "released", "tau": 0.008}
+{"score": 0.7499053461927029, "fingerprint": "d09f51fa958e71ede1ea", "stage": "released", "tau": 0.008}
+{"score": 0.7485892492658875, "fingerprint": "7b0e43f584bc3e9de6a4", "stage": "released", "tau": 0.008}
+{"score": 0.7487099593965765, "fingerprint": "75b81ee9d1d7a5695469", "stage": "released", "tau": 0.008}
+{"score": 0.7491230493312658, "fingerprint": "04b46f1b6d400ef8a8b6", "stage": "released", "tau": 0.008}
+{"score": 0.748602739214174, "fingerprint": "fdbea96a9ff4fe7dac35", "stage": "released", "tau": 0.008}
+{"score": 0.7489153533455772, "fingerprint": "af8357e467f5f7eb6c18", "stage": "released", "tau": 0.008}
+{"score": 0.7483350203855101, "fingerprint": "c97992ab09692d8704f8", "stage": "released", "tau": 0.008}
+{"score": 0.7481165451568637, "fingerprint": "7f1ac2a609fc42b6296d", "stage": "released", "tau": 0.008}
+{"score": 0.747796846436501, "fingerprint": "ab94ba74c72a60392321", "stage": "released", "tau": 0.008}
+{"score": 0.7479145130365031, "fingerprint": "add8d3b1a709b7b11228", "stage": "released", "tau": 0.008}
+{"score": 0.7479944629728665, "fingerprint": "a7bdb70ed5c5c396c820", "stage": "released", "tau": 0.008}
+{"score": 0.7482473678572178, "fingerprint": "957c24f4ac1ec3e03a13", "stage": "released", "tau": 0.008}
+{"score": 0.7482452928807972, "fingerprint": "8edc46ca64f78e1bd723", "stage": "released", "tau": 0.008}
+{"score": 0.7482853236591925, "fingerprint": "453a79a42fb62a8c447a", "stage": "released", "tau": 0.008}
+{"score": 0.7483361188067486, "fingerprint": "b575135df78fa377161f", "stage": "released", "tau": 0.008}
+{"score": 0.7483977715784788, "fingerprint": "de2a27d8153170a8d6c6", "stage": "released", "tau": 0.008}
+{"score": 0.7481842440421492, "fingerprint": "7be5318b494be8d4f8fc", "stage": "released", "tau": 0.008}
+{"score": 0.7481833384173869, "fingerprint": "b561eaa97fb970d8548d", "stage": "released", "tau": 0.008}
+{"score": 0.7481403986218803, "fingerprint": "6250fa36dda4782eba3c", "stage": "released", "tau": 0.008}
+{"score": 0.7481030583081661, "fingerprint": "b26f78fcae18d0e5e72e", "stage": "released", "tau": 0.008}
+{"score": 0.7480766235092123, "fingerprint": "bace8dbae20dcbb1c921", "stage": "released", "tau": 0.008}
+{"score": 0.7481251410224976, "fingerprint": "86565fca6a67b2dfe383", "stage": "released", "tau": 0.008}
+{"score": 0.7481539530488603, "fingerprint": "872b5ef07649c393d9a1", "stage": "released", "tau": 0.008}
+{"score": 0.7481863982793046, "fingerprint": "d0dc741389c5e2eb2fc2", "stage": "released", "tau": 0.008}
+{"score": 0.7481887602310254, "fingerprint": "42b75ca6584a58c1cbcf", "stage": "released", "tau": 0.008}
+{"score": 0.7482486316766311, "fingerprint": "762aacba6c7260e72a1d", "stage": "released", "tau": 0.008}
+{"score": 0.748171740810185, "fingerprint": "a098b9d6e8307c9ccf3b", "stage": "released", "tau": 0.008}
+{"score": 0.7481225173467219, "fingerprint": "a462e9e326377f60385e", "stage": "released", "tau": 0.008}
+{"score": 0.7480833279938515, "fingerprint": "3372f971a11999d130c3", "stage": "released", "tau": 0.008}
+{"score": 0.7480671155667152, "fingerprint": "6c0e9feff8a6cd2a4704", "stage": "released", "tau": 0.008}
+{"score": 0.7480596083761649, "fingerprint": "87d988777dca98e9f560", "stage": "released", "tau": 0.008}
+{"score": 0.748087314593028, "fingerprint": "8e5ce38094bf5e2a48a9", "stage": "released", "tau": 0.008}
+{"score": 0.7480916967381575, "fingerprint": "71977e036e5bc191c2b9", "stage": "released", "tau": 0.008}
+{"score": 0.7481152084832207, "fingerprint": "3eb0acbf0915436cb80a", "stage": "released", "tau": 0.008}
+{"score": 0.7481090198139299, "fingerprint": "f52f3ff092204dbd7ffe", "stage": "released", "tau": 0.008}
+{"score": 0.7480957947874634, "fingerprint": "6027b82b043473882ea8", "stage": "released", "tau": 0.008}
+{"score": 0.7480935689559535, "fingerprint": "c078054acb0a2cf686f0", "stage": "released", "tau": 0.008}
+{"score": 0.7480876110342201, "fingerprint": "f69b61eb870beb81c1c9", "stage": "released", "tau": 0.001}
+{"score": 0.747103529960087, "fingerprint": "ba39d444875e693ed414", "stage": "released", "tau": 0.001}
+{"score": 0.7467242918412859, "fingerprint": "42c9d9c1c0550fa3fb4d", "stage": "released", "tau": 0.001}
+{"score": 0.7468333100766286, "fingerprint": "ee4bac704c893c702d46", "stage": "released", "tau": 0.001}
+{"score": 0.7468070796871872, "fingerprint": "f3e2f2af54275ef7bdd1", "stage": "released", "tau": 0.001}
+{"score": 0.7466543432545784, "fingerprint": "e231b5466ffb03d698fc", "stage": "released", "tau": 0.001}
+{"score": 0.7464385286697659, "fingerprint": "0db15086327b978a94c5", "stage": "released", "tau": 0.001}
+{"score": 0.7461279856523559, "fingerprint": "57ba9c88c906e21e6e7c", "stage": "released", "tau": 0.001}
+{"score": 0.746210632649017, "fingerprint": "2e61db29cf68b67e9eeb", "stage": "released", "tau": 0.001}
+{"score": 0.7461093214885332, "fingerprint": "7711a58c3be51541466f", "stage": "released", "tau": 0.001}
+{"score": 0.7460998190200985, "fingerprint": "6f2b328cce894de503f6", "stage": "released", "tau": 0.001}
+{"score": 0.7460490241359463, "fingerprint": "b9b41f9302e427d3bccc", "stage": "released", "tau": 0.001}
+{"score": 0.7460406324299763, "fingerprint": "25a6de0ab2622f816444", "stage": "released", "tau": 0.001}
+{"score": 0.7458757044648884, "fingerprint": "d9b8157b9c1ea6bcd1ff", "stage": "released", "tau": 0.001}
+{"score": 0.7458374261101046, "fingerprint": "bad303592ba332f1c194", "stage": "released", "tau": 0.001}
+{"score": 0.7458938570903102, "fingerprint": "9cf106df52aef024684c", "stage": "released", "tau": 0.001}
+{"score": 0.7458684556690579, "fingerprint": "a1bb64cb933c8d02bbd6", "stage": "released", "tau": 0.001}
+{"score": 0.7458800686195969, "fingerprint": "82417797c47eb936255f", "stage": "released", "tau": 0.001}
+{"score": 0.7458837681836781, "fingerprint": "d1cafa92200ebf27fa51", "stage": "released", "tau": 0.001}
+{"score": 0.7458281256462731, "fingerprint": "98f9ad1074757678d35e", "stage": "released", "tau": 0.001}
+{"score": 0.7458604814929933, "fingerprint": "f9951b7907830fbee5af", "stage": "released", "tau": 0.001}
+{"score": 0.745810556641794, "fingerprint": "2fbd4a833a5270548dff", "stage": "released", "tau": 0.001}
+{"score": 0.7458141426500637, "fingerprint": "8cf3f4ac8e6155736974", "stage": "released", "tau": 0.001}
+{"score": 0.745798197440711, "fingerprint": "f787840f96009aabeba2", "stage": "released", "tau": 0.001}
+{"score": 0.7457360610086249, "fingerprint": "15157cce79dd8c949894", "stage": "released", "tau": 0.001}
+{"score": 0.7457417172661699, "fingerprint": "9bea1052a9f462241b4b", "stage": "released", "tau": 0.001}
+{"score": 0.7457901407373594, "fingerprint": "61bea8f483945df451c7", "stage": "released", "tau": 0.001}
+{"score": 0.7458063333797917, "fingerprint": "a79de9f4c26c4d22d197", "stage": "released", "tau": 0.001}
+{"score": 0.745783006663095, "fingerprint": "3ceef4d83f7f294e8438", "stage": "released", "tau": 0.001}
+{"score": 0.7456936457155654, "fingerprint": "b0b346a65bd63d85e607", "stage": "released", "tau": 0.001}
+{"score": 0.7456567355082601, "fingerprint": "49d97dbc1641564048b6", "stage": "released", "tau": 0.001}
+{"score": 0.7457475322302431, "fingerprint": "d8846425caad452f70d1", "stage": "released", "tau": 0.001}
+{"score": 0.7457335418382409, "fingerprint": "8e1e33296daa52d11f2b", "stage": "released", "tau": 0.001}
+{"score": 0.7457691178386833, "fingerprint": "29bc3b7e2256605350ed", "stage": "released", "tau": 0.001}
+{"score": 0.7457498326981186, "fingerprint": "33ff7badb3efa04cf60d", "stage": "released", "tau": 0.001}
+{"score": 0.7457150162733003, "fingerprint": "2bd192c543c096fb77f3", "stage": "released", "tau": 0.001}
+{"score": 0.7457008951658658, "fingerprint": "d782e126d093d97d0bdf", "stage": "released", "tau": 0.001}
+{"score": 0.7456992107088453, "fingerprint": "f03e54eef16ad38bda00", "stage": "released", "tau": 0.001}
+{"score": 0.7456988081519295, "fingerprint": "9d08deb7ff06db03736f", "stage": "released", "tau": 0.001}
+{"score": 0.7457041231422646, "fingerprint": "f6a87e526787f0569cb4", "stage": "released", "tau": 0.001}
+{"score": 0.7457178199026082, "fingerprint": "28044a99738533114b1c", "stage": "released", "tau": 0.001}
+{"score": 0.7457282020533422, "fingerprint": "6e1b655ce7a609e55e24", "stage": "released", "tau": 0.001}
+{"score": 0.7457432397994823, "fingerprint": "fd5486e691a79f328954", "stage": "released", "tau": 0.001}
+{"score": 0.7457180460589449, "fingerprint": "7ba0dfeae956d5fd5e29", "stage": "released", "tau": 0.001}
+{"score": 0.7457224738097185, "fingerprint": "a05f0e20b3f210dae53a", "stage": "released", "tau": 0.001}
+{"score": 0.7457172116762677, "fingerprint": "5b6cdf2fec3b30d1553b", "stage": "released", "tau": 0.001}
+{"score": 0.7457181356857597, "fingerprint": "36abf5baee89194c8092", "stage": "released", "tau": 0.001}
+{"score": 0.7457136688932506, "fingerprint": "93c23084d7da481078e0", "stage": "released", "tau": 0.001}
+{"score": 0.7457151625877694, "fingerprint": "9a4f6d75aeb201cbe986", "stage": "released", "tau": 0.001}
+{"score": 0.7457054326082172, "fingerprint": "da8d7f4bdb490db80aa0", "stage": "released", "tau": 0.001}
+{"score": 0.7457118313081326, "fingerprint": "cb2c34a4b8205b553403", "stage": "released", "tau": 0.001}
+{"score": 0.7457144731560877, "fingerprint": "eefcdf03100e5d9eb482", "stage": "released", "tau": 0.001}
+{"score": 0.7457147543890711, "fingerprint": "cd3110048c059a4938db", "stage": "released", "tau": 0.001}
+{"score": 0.7457140008207119, "fingerprint": "fe7d0b5e65ffc73d6292", "stage": "released", "tau": 0.001}
+{"score": 0.7457256285419651, "fingerprint": "7f3bf373d8f4db77de29", "stage": "released", "tau": 0.001}
+{"score": 0.7457194292888522, "fingerprint": "09bd5c638f7855a7b6f7", "stage": "released", "tau": 0.001}
+{"score": 0.7457159179925622, "fingerprint": "3ac2c5964967b196973a", "stage": "released", "tau": 0.001}
+{"score": 0.745718109094295, "fingerprint": "cfd504820e041c1923db", "stage": "released", "tau": 0.001}
+{"score": 0.7457198521809502, "fingerprint": "973a688d0e9433466175", "stage": "released", "tau": 0.001}
+{"score": 0.7457203093156112, "fingerprint": "3c1a75d3830b5b00084e", "stage": "released", "tau": 0.001}
+{"score": 0.7457255337709109, "fingerprint": "cfe0fe8b7b588aea77bb", "stage": "released", "tau": 0.001}
+{"score": 0.7457239247892462, "fingerprint": "6af027beb84baa7e6102", "stage": "released", "tau": 0.001}
+{"score": 0.7457298080792235, "fingerprint": "7aa8cd1d5ee0fd9c63c5", "stage": "released", "tau": 0.001}
+{"score": 0.7457151553333844, "fingerprint": "941d8dabc117d2ac784d", "stage": "released", "tau": 0.001}
+{"score": 0.7457180573019988, "fingerprint": "75e9d1278ed90e74513b", "stage": "released", "tau": 0.001}
+{"score": 0.7457137501984509, "fingerprint": "a4f8c44235073aba25c2", "stage": "released", "tau": 0.001}
+{"score": 0.7457090015348766, "fingerprint": "a950a236318d74a3c782", "stage": "released", "tau": 0.001}
+{"score": 0.7457103946320645, "fingerprint": "c77d57ba1c7124dbec4a", "stage": "released", "tau": 0.001}
+{"score": 0.7457045067465026, "fingerprint": "d56f8ffb11914f5f3a79", "stage": "released", "tau": 0.001}
+{"score": 0.7457153153012476, "fingerprint": "128fd3e796e564a23137", "stage": "released", "tau": 0.001}
+{"score": 0.745704099273084, "fingerprint": "b1a4c60bd8b0ec719082", "stage": "released", "tau": 0.001}
+{"score": 0.7457100262962253, "fingerprint": "f18304229ef39c4bb7d9", "stage": "released", "tau": 0.001}
+{"score": 0.7457203567662414, "fingerprint": "5b0ab6f5e533536cade5", "stage": "released", "tau": 0.001}
+{"score": 0.7457181216443837, "fingerprint": "3fe14beca009e8ab9f2d", "stage": "released", "tau": 0.001}
+{"score": 0.7457172572055628, "fingerprint": "37303f8faec30917314d", "stage": "released", "tau": 0.001}
+{"score": 0.7457148157469677, "fingerprint": "51157c4d3aa5e10f6dd7", "stage": "released", "tau": 0.001}
+{"score": 0.7457146791376368, "fingerprint": "aa0b435154d7c080b033", "stage": "released", "tau": 0.001}
+{"score": 0.7457076903510208, "fingerprint": "0d23077aba79ce29a516", "stage": "released", "tau": 0.001}
+{"score": 0.745712804011553, "fingerprint": "756b26a1ca1c2b7f4e64", "stage": "released", "tau": 0.001}
+{"score": 0.7457159233080977, "fingerprint": "072bd4e81e49feac3d4a", "stage": "released", "tau": 0.001}
+{"score": 0.7457182527880074, "fingerprint": "0eb30db2d0f5b8ac5ea4", "stage": "released", "tau": 0.001}
+{"score": 0.745718637870447, "fingerprint": "b79954b6c56537d4aa27", "stage": "released", "tau": 0.001}
+{"score": 0.7457186826764644, "fingerprint": "9d59c2a12aa16e16fa2c", "stage": "released", "tau": 0.001}
+{"score": 0.7457183387958325, "fingerprint": "8758ec0696a2b4b9294f", "stage": "released", "tau": 0.001}
+{"score": 0.7457184309117519, "fingerprint": "7f005e0d5e0872698da5", "stage": "released", "tau": 0.001}
+{"score": 0.7457163627547425, "fingerprint": "f37f3804ce4d76672703", "stage": "released", "tau": 0.001}
+{"score": 0.7457186544868575, "fingerprint": "93fcc87b7103734b1387", "stage": "released", "tau": 0.001}
+{"score": 0.7457171108981769, "fingerprint": "995e5fdfec7d62889b74", "stage": "released", "tau": 0.001}

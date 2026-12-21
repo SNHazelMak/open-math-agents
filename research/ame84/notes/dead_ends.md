@@ -372,3 +372,6 @@
 - [cosci b1ff2c77 H34, team 2418b361, 2026-12-20] Cube-face triple-defect quartets with graph-syndrome cliques: certified floor √(3/5) for quartets with opposite coherence signs on 0123/0124; best 0.7777.
 - [cosci b1ff2c77 H14, team 2418b361, numerical] Index-8 supports (2,048 words) from extended 1-perfect length-16 binary codes (Hamming and Vasil'ev pairings): best 0.6857.
 - [cosci b1ff2c77 H11, team 2418b361, numerical] Non-additive unions of 3-4 syndrome cosets of ψ\*'s [[16,3]] code: 3,527 endpoints all collapse to a single coset; nothing below 2√3 − 3.
+- [cosci b1ff2c77 H31, team d143c3b2, numerical] Continuation or compression from an exact AME(8,5) tensor: floor 0.7041 (dropping one level at sites 0, 1 already forces 0.5 on cut 0245|1367).
+- [cosci b1ff2c77 H32, team d143c3b2, numerical] Closed cube network of eight AME(4,4) tensors with U(4) bonds: released best 0.6256.
+- [cosci b1ff2c77 H12, team d143c3b2] Generalised CWS (k' >= 1): single-site deletions on graph 38 cannot give AME (verified spanning obstruction); split-site best 0.7457.
