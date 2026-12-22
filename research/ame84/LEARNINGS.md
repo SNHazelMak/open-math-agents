@@ -1028,3 +1028,12 @@ Spend about 41,367 plus in-flight (cosci ≤1,500, k2-close ≤900).
 - **H22 magnetic-cube sector:** an order-32 group of "magnetic" cube translations on F4 words (non-scalar central extension; 2,080 orbits). Its seed is a graph state with 32 of 35 cuts exactly flat and 3 bad cuts at √15. Noise starts reach only the 0.733 floor, so the plan screens finite character lifts of the bad cuts.
 - **H12 layered PTM zeros:** two weight-≥5 qubit stabilizer codes coupled by a non-Clifford W ∈ U(2^k). AME in this family ⇔ the PTM of W vanishes on 35 rectangles. Pilot: k=3 reached 0.753; k=2 is undecided.
 Launched approach #10 round 1 as `00869ead` (h22 on Opus 5.5, h12 on GPT-6.3 Astra, 55 minutes, limit 2,000). Spend about 42,374 plus in-flight (≤2,000 + k2-close ≤900).
+
+**2026-12-22 ~10:00 Pacific: approach #10 round 1 `00869ead` complete (301 credits). Flat.**
+- **h22 magnetic cube (Opus):** controls passed (32 flat cuts; 14 cut orbits; the bad cuts are fixed). Character lifts are weak: weight-2 labels lift only 2 of 3 bad cuts (rank 16 of 240), and mixtures reach rank 64.
+  The best was 0.7514 in-sector and 0.7426 verified. **H22 stopped.**
+- **h12 layered PTM (GPT-6.3 Astra):** **k=2 is excluded exactly** (integer MacWilliams plus shadow). The best in-family was 0.7068 (k=3) and 0.6980 (k=4); **released 0.6834**, the only new
+  family below the 0.73 blind floor, though still far above 2√3−3. Clifford counts are uninformative.
+- **Streaks:** approach #10 = 1, overall 22.
+**Round 2** `2c1dc724` (limit 2,000, 100 minutes): h12-deep (larger census and alignments, deep minimax, warm releases mixed with psi*) and h33 four-wise homotopy
+(the third-ranked hypothesis, seeded from the non-MK 0.48–0.50 minima). Spend about 42,675 plus in-flight.

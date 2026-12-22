@@ -1,0 +1,11 @@
+{
+  "team": "h22-magnetic-cube",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.742641700853932,
+  "mean_err": 0.7425553705792466,
+  "sha256": "070dd989fdaca2eb065caefa0252760235d3107a233096c17bb023339361a23f",
+  "beats_incumbent": false,
+  "hit": false
+}

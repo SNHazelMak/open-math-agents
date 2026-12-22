@@ -1,0 +1,11 @@
+{
+  "team": "h12-layered-ptm",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.683379871606579,
+  "mean_err": 0.6690797438973127,
+  "sha256": "93f4573c6685149cc1e7a7c128d19cbb2b86288df8664bf642d4ed1253c4362e",
+  "beats_incumbent": false,
+  "hit": false
+}

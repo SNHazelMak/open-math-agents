@@ -1,0 +1,150 @@
+{
+ "endpoints": {
+  "A00": {
+   "err": 1.8123967275322435,
+   "flat_cuts": 0
+  }
+ },
+ "best": {
+  "overall": {
+   "max_err": 1.5440941238041401,
+   "mean_err": 0.8502955575870078,
+   "sha256": "5aecf7dfbd43d82b21dfa8dd2f6995734cc0051fb81ab3d8772882bce32aba68",
+   "stage": "C",
+   "id": "rel_A00",
+   "family": "released"
+  },
+  "sector": {
+   "max_err": 1.8123967275322435,
+   "mean_err": 0.7996531657965438,
+   "sha256": "77f5489c8b6c76ba9b935638064a406f1d7f7166d2dd68c36eaaaae135dda113",
+   "stage": "B",
+   "id": "A00",
+   "family": "sector"
+  },
+  "released": {
+   "max_err": 1.5440941238041401,
+   "mean_err": 0.8502955575870078,
+   "sha256": "5aecf7dfbd43d82b21dfa8dd2f6995734cc0051fb81ab3d8772882bce32aba68",
+   "stage": "C",
+   "id": "rel_A00",
+   "family": "released"
+  }
+ },
+ "controls": {
+  "group_order": 32,
+  "word_orbits": 2080,
+  "const_translations_in_group": 4,
+  "cut_orbits": 14,
+  "cut_orbit_sizes": [
+   1.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   1.0,
+   4.0,
+   4.0,
+   1.0,
+   1.0,
+   4.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bad_cuts_fixed": [
+   true,
+   true,
+   true
+  ],
+  "seed_zero_cuts": 32,
+  "seed_bad": {
+   "[0, 1, 6, 7]": 3.872983346207417,
+   "[0, 2, 5, 7]": 3.872983346207417,
+   "[0, 3, 4, 7]": 3.872983346207417
+  },
+  "seed_bad_ok": true,
+  "sym_residuals": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "orbit_const_spread": 6.661338147750939e-16,
+  "fast_vs_engine": 2.6645352591003757e-15,
+  "grad_rel_err": [
+   4.142289740181895e-07,
+   3.229634137245645e-07,
+   8.246547877461786e-08,
+   3.492998007620695e-07,
+   4.889143209116919e-07,
+   3.354118898789511e-06
+  ],
+  "full_grad_rel_err": 1.3537958105400698e-06,
+  "pass": true
+ },
+ "t_controls_end": 73.35,
+ "budget": {
+  "A_end": 1797954503.121572,
+  "B_end": 1797954537.405293,
+  "C_end": 1797954545.9762232
+ },
+ "A": {
+  "labels_total": 12,
+  "scored": 4,
+  "zero": 8,
+  "dup": 0,
+  "requested": 12,
+  "mixtures_scored": 18,
+  "lift_all3_pool": 15,
+  "single_min_rank_hist": {
+   "0": 4
+  },
+  "top_single_ranks": [
+   [
+    0,
+    16,
+    16
+   ],
+   [
+    16,
+    0,
+    16
+   ],
+   [
+    16,
+    16,
+    0
+   ],
+   [
+    16,
+    16,
+    0
+   ]
+  ],
+  "cand_ranks": [
+   [
+    16,
+    18,
+    16
+   ],
+   [
+    16,
+    20,
+    16
+   ]
+  ],
+  "kept_errs": [
+   4.281744192888354
+  ]
+ },
+ "A_done": true,
+ "plan": [
+  "A00"
+ ],
+ "polish_reserve": 1.9498255848884585,
+ "polish_done": true,
+ "released": {
+  "A00": 1.5440941238041401
+ },
+ "C_done": true
+}
