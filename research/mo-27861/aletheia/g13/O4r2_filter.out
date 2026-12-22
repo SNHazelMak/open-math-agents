@@ -1,0 +1,7 @@
+g11 = g12; matching census orders: 69793
+partition: [((256, 'GAP'), 221), ((256, 'abelian'), 4), ((256, 'elementary'), 48097), ((256, 'exponent'), 764), ((256, 'partner order'), 3929), ((384, 'O5'), 16662), ((384, 'cyclic Sylow'), 116)]
+old tags among GAP rows: [('I', 15), ('SURV', 18), ('aut', 2), ('no', 105), ('unseen', 81)]
+old SURV partition: 1411 of which sent to GAP: 18
+matched old centres: 140
+decisions: [('I', 31), ('abelian', 1), ('aut', 3), ('exp', 159), ('outer', 21), ('role', 6)]
+survivors: []

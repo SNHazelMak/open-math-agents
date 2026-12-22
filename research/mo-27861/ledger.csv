@@ -13,3 +13,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-22,c20dd464,mo-27861,main,Aletheia,claude-opus-5.5|gpt-6.3-astra|grok-4.7,4125,3,verified theorems (C1 equivalence O4 O5),verified=3,verified=6
 2026-12-22,local-gap,mo-27861,main,exhaustive-search (F_m order 256),none,0,1,certificate (F_m complete <=511),R_fm=511 except 256,R_fm=511
 2026-12-22,0b653c41,mo-27861,main,Aletheia,claude-opus-5.5|gpt-6.3-astra|grok-4.7,3045,1,verified theorem (P1 elementary-centre p-group cycles),verified=6,verified=7
+2026-12-22,5960002e,mo-27861,main,Aletheia-S (screened),claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,2149,4,verified theorems (N1f O4r2 P2 C3),verified=7,verified=11

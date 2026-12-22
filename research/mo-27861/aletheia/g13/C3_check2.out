@@ -1,0 +1,15 @@
+RANGE 127 252
+PG3 173 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 178 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 181 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 183 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 184 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 186 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 209 z [ 3, 3 ] d 3 aut 19683 class 3
+PG3 211 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 213 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 215 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 224 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 232 z [ 3, 3 ] d 3 aut 6561 class 2
+PG3 234 z [ 3, 3 ] d 3 aut 6561 class 2
+SUMMARY 108 13 0 0

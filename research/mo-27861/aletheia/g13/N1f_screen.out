@@ -1,0 +1,8 @@
+covers 16: 11
+covers 32: 198
+covers 81: 16
+census: [ [ [ 72, 40 ], 2, [ 8, 3 ], 2, true, true, [ 8, 3 ] ], [ [ 72, 41 ], 2, [ 8, 4 ], 2, true, true, [ 8, 4 ] ] ]
+two-step bound checked: 9216
+direct covers checked
+recursion covers checked: 53
+SCREEN PASS

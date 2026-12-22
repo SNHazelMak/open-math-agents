@@ -1,0 +1,10 @@
+GL2(3) subgroups: type, outer order of base, induced order Counter({('D8', 2, 8): 3, ('Q8', 6, 24): 1})
+principal dimension, commuting-relation nullity 9 9
+S3 fibre counts Counter({16: 68, 8: 17, 4: 4, 2: 1}) orders Counter({96: 23, 192: 15, 8064: 15, 48: 10, 144: 7, 24: 5, 288: 5, 12: 4, 384: 4, 6: 1, 1152: 1})
+16 incl. abelian and endpoint kernels 232 noncentral 75 [(2, 7), (4, 26), (8, 22), (16, 8), (24, 5), (32, 4), (48, 1), (64, 1), (192, 1)] R=S [] rank and strict p-group filters 47 bound attained 0
+16 nonabelian quotient, proper nontrivial kernel 11 noncentral 0 [] R=S [] rank and strict p-group filters 0 bound attained 0
+32 nonabelian quotient, proper nontrivial kernel 198 noncentral 55 [(2, 9), (4, 33), (8, 13)] R=S [] rank and strict p-group filters 0 bound attained 0
+81 nonabelian quotient, proper nontrivial kernel 16 noncentral 0 [] R=S [] rank and strict p-group filters 0 bound attained 0
+64 nonabelian quotient, proper nontrivial kernel 3214 noncentral 1555 [(1, 2), (2, 143), (4, 629), (8, 437), (16, 255), (24, 27), (32, 62)] R=S [(124, [0, 1, 6, 7], 8), (125, [0, 1, 6, 7], 8)] rank and strict p-group filters 407 bound attained 16
+243 nonabelian quotient, proper nontrivial kernel 398 noncentral 113 [(3, 14), (6, 12), (9, 25), (18, 24), (27, 26), (54, 12)] R=S [] rank and strict p-group filters 0 bound attained 0
+DONE

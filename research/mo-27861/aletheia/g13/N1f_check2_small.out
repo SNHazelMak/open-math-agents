@@ -1,0 +1,31 @@
+GAP 4.16.1 orders [ 16, 32, 81 ]
+order 16: covers with nonabelian Q 11, violations 0, noncentral N 
+0, of which R=S 0
+  min |R|/|N| over noncentral N: infinity at fail
+  histogram |R:S| over noncentral N: [  ]
+  time 781 ms
+order 32: covers with nonabelian Q 198, violations 0, noncentral N 
+55, of which R=S 0
+  min |R|/|N| over noncentral N: 2 at [ [ 32, 6 ], rec(
+      Qab := false,
+      bad := [  ],
+      central := false,
+      d := 2,
+      lam := 4,
+      nC := 2,
+      nN := 4,
+      nNM := 1,
+      nP := 32,
+      nR := 8,
+      nS := 4,
+      p := 2,
+      r := 1 ) ]
+  histogram |R:S| over noncentral N: [ [ "RoverS_2", 9 ], [ "RoverS_4", 33 ], 
+  [ "RoverS_8", 13 ] ]
+  time 14000 ms
+order 81: covers with nonabelian Q 16, violations 0, noncentral N 
+0, of which R=S 0
+  min |R|/|N| over noncentral N: infinity at fail
+  histogram |R:S| over noncentral N: [  ]
+  time 1781 ms
+DONE

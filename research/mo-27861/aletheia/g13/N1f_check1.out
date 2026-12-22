@@ -1,0 +1,27 @@
+GAP 4.16.1
+centreless K (non-prime-power order) with |K| <= 143: 104
+those with a nonabelian Sylow subgroup in Q:
+  rec(
+  AutQ := 8,
+  InnQ := 4,
+  OutK := 2,
+  Q := [ 8, 3 ],
+  Qp := [ 8, 3 ],
+  bound := 2304,
+  dQp := 2,
+  id := [ 72, 40 ],
+  imageAutK := 8,
+  p := 2 )
+  rec(
+  AutQ := 24,
+  InnQ := 4,
+  OutK := 6,
+  Q := [ 8, 4 ],
+  Qp := [ 8, 4 ],
+  bound := 2304,
+  dQp := 2,
+  id := [ 72, 41 ],
+  imageAutK := 24,
+  p := 2 )
+min |K| p^(d^2+1) over this list: 2304
+DONE

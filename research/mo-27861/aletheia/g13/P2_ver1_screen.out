@@ -1,0 +1,23 @@
+abelian part done 5687 ms
+general part done 87359 ms rec(
+  Aut := 608,
+  C := 0,
+  E := 0,
+  H := 17,
+  K2 := 0,
+  L := 360,
+  M := 0,
+  T := 0 )
+2: 105797
+3: 247468
+5,7: 288422
+p-group part done 288422 ms rec(
+  Aut := 1023,
+  C := 215,
+  E := 0,
+  H := 21,
+  K2 := 86,
+  L := 360,
+  M := 135,
+  T := 1 )
+SCREEN PASS

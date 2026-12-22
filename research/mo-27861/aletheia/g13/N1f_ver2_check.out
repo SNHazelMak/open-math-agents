@@ -1,0 +1,14 @@
+
+GAP 4.16.1
+centreless through 120,143: [ 90, 104 ]
+complete/abelian Q: [ [ 6, 1, "S3" ], [ 20, 3, "C5 : C4" ], [ 24, 12, "S4" ], [ 42, 1, "C7 : C6" ], [ 54, 6, "C9 : C6" ], [ 110, 1, "C11 : C10" ], [ 120, 34, "S5" ], [ 120, 36, "S3 x (C5 : C4)" ] ]
+nonabelian Q: [ [ [ 72, 40 ], [ 8, 3 ], 2 ], [ [ 72, 41 ], [ 8, 4 ], 6 ] ]
+P=4 covers=8 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 7, 7, 0, 0, 0 ]
+P=8 covers=40 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 31, 24, 7, 1, 0 ]
+P=9 covers=9 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 3, 3, 0, 0, 0 ]
+P=16 covers=232 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 167, 88, 79, 23, 0 ]
+P=27 covers=2 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 2, 2, 0, 0, 0 ]
+P=32 covers=242 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 234, 180, 54, 11, 0 ]
+P=81 covers=26 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 20, 20, 0, 0, 0 ]
+P=64 covers=32 [p-successor, abelian kernel, nonabelian kernel, nontrivial A-index, possible small nondirect edge]=[ 32, 0, 32, 32, 0 ]
+V2 PASS

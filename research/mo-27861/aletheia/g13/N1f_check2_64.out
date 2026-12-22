@@ -1,0 +1,23 @@
+GAP 4.16.1 orders [ 64 ]
+order 64: covers with nonabelian Q 3214, violations 0, noncentral N 
+1555, of which R=S 2
+  min |R|/|N| over noncentral N: 2 at [ [ 64, 8 ], rec(
+      Qab := false,
+      bad := [  ],
+      central := false,
+      d := 2,
+      lam := 16,
+      nC := 2,
+      nN := 4,
+      nNM := 1,
+      nP := 64,
+      nR := 8,
+      nS := 4,
+      p := 2,
+      r := 1 ) ]
+  histogram |R:S| over noncentral N: 
+[ [ "RoverS_2", 143 ], [ "RoverS_4", 629 ], [ "RoverS_16", 255 ], 
+  [ "RoverS_8", 437 ], [ "RoverS_32", 62 ], [ "RoverS_1", 2 ], 
+  [ "RoverS_24", 27 ] ]
+  time 488359 ms
+DONE

@@ -1,0 +1,23 @@
+
+GAP 4.16.1 orders [ 243 ]
+order 243: covers with nonabelian Q 398, violations 0, noncentral N 
+113, of which R=S 0
+  min |R|/|N| over noncentral N: 3 at [ [ 243, 16 ], rec(
+      Qab := false,
+      bad := [  ],
+      central := false,
+      d := 2,
+      lam := 27,
+      nC := 3,
+      nN := 9,
+      nNM := 1,
+      nP := 243,
+      nR := 27,
+      nS := 9,
+      p := 3,
+      r := 1 ) ]
+  histogram |R:S| over noncentral N: 
+[ [ "RoverS_9", 25 ], [ "RoverS_3", 14 ], [ "RoverS_54", 12 ], 
+  [ "RoverS_27", 26 ], [ "RoverS_18", 24 ], [ "RoverS_6", 12 ] ]
+  time 87079 ms
+DONE

@@ -1,0 +1,313 @@
+RANGE 2329 4656
+PG3 2615 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2617 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2623 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2625 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2626 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2627 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2628 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2632 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2634 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2635 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2636 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2637 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2641 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2645 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2647 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2648 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2649 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2650 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2654 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2656 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2657 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2658 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2659 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2663 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2665 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2666 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2667 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2668 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2672 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2674 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2675 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2676 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2677 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2679 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2680 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2681 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2682 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2684 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2685 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2686 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2687 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2689 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2690 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2691 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 2692 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 3604 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3605 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3606 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3608 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 3632 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 3634 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3635 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3636 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3663 z [ 3, 3, 3 ] d 3 aut 531441 class 4
+PG3 3664 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3665 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3666 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3674 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3678 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3682 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3685 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3689 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3693 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3695 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3699 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3703 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3707 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3708 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3709 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3710 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3712 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3713 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3714 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3715 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3718 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3719 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3720 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3721 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3723 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3724 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3725 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3726 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3728 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3729 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3730 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3731 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3733 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3734 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3735 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3736 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3739 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3740 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3741 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3743 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3744 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3745 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3746 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3747 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3748 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3749 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3750 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3751 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3753 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3754 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3755 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3758 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3759 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3760 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3761 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3763 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3764 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3765 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3766 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3768 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3769 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3772 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3773 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3774 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3775 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3777 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3778 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3779 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3780 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3782 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3785 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3786 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3787 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3788 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3790 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3791 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3792 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3793 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3794 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3795 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3798 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3799 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3800 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3801 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3803 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3804 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3805 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3806 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3807 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3810 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3811 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3812 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3813 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3815 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3816 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3817 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3818 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3821 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3822 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3823 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3824 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3826 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3827 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3828 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3829 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3831 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3832 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3833 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3834 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3836 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3837 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3838 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3839 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3841 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3842 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3843 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3844 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3846 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3847 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3848 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3849 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3851 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3852 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3853 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3854 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3856 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3857 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3858 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3859 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3860 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3861 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3862 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3863 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3864 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3865 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3866 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3867 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3868 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3869 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3870 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3871 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3872 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3873 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3874 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3875 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3876 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3877 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3878 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3879 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3880 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3881 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3882 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3883 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3884 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3885 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3886 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3903 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3920 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3937 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3941 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3942 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3943 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3944 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3945 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3946 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3947 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3948 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3949 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3950 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3951 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3952 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3980 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3981 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 3982 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4010 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4011 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4012 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4040 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4041 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4042 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4043 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4044 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4045 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4046 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4047 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4048 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4049 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4050 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4051 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4052 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4053 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4054 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4055 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4056 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4057 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4058 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4059 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4060 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4061 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4062 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4063 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4064 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4065 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4066 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4067 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4068 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4069 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4172 z [ 3, 9 ] d 3 aut 531441 class 4
+PG3 4176 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4188 z [ 3, 3, 3 ] d 3 aut 4782969 class 5
+PG3 4345 z [ 9 ] d 3 aut 59049 class 3
+PG3 4368 z [ 3, 9 ] d 3 aut 59049 class 2
+PG3 4378 z [ 3, 9 ] d 3 aut 19683 class 2
+PG3 4402 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4417 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4431 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4433 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4435 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4441 z [ 3, 3 ] d 3 aut 177147 class 4
+PG3 4496 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4500 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4510 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4511 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4512 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4513 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4516 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4517 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4529 z [ 3, 3, 3 ] d 3 aut 1594323 class 3
+PG3 4543 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4544 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4545 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4555 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4556 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4557 z [ 3, 3 ] d 3 aut 177147 class 2
+PG3 4574 z [ 3, 3 ] d 3 aut 1594323 class 5
+PG3 4592 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4593 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4594 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4599 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4601 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4604 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4606 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4610 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4611 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4612 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4613 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4614 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4615 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4616 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4617 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4618 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4619 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4620 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4621 z [ 3, 3, 3 ] d 3 aut 177147 class 2
+PG3 4637 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+PG3 4645 z [ 3, 3, 3 ] d 3 aut 1594323 class 3
+PG3 4651 z [ 3, 3, 3 ] d 3 aut 531441 class 3
+SUMMARY 2229 311 0

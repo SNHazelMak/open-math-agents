@@ -1,0 +1,25 @@
+GAP 4.16.1
+Syntax warning: Unbound global variable in P2_check1.g:67
+          B1 := Filtered(AsList(Z2), b -> ForAll(GeneratorsOfGroup(G), x -> Comm(x,b) in R));
+                                                                   ^
+Syntax warning: Unbound global variable in P2_check1.g:67
+          B1 := Filtered(AsList(Z2), b -> ForAll(GeneratorsOfGroup(G), x -> Comm(x,b) in R));
+                                                                                         ^
+[ 8, 2 ] abelian [ 2, 4 ] |Aut|=8
+[ 8, 3 ] |A|=8 cl=2 Z=[ 2 ] |Z(A)|=2 W=[ 2, 2 ] hom=4 u=4 H2=true (c):u1=2>=2 LE fails: P=D8; A=D8
+[ 16, 5 ] abelian [ 2, 8 ] |Aut|=16
+[ 16, 6 ] |A|=16 cl=2 Z=[ 4 ] |Z(A)|=4 W=[ 2, 2 ] hom=4 u=4 H2=true LE fails: |Aut A|=64>|P|
+[ 16, 8 ] |A|=16 cl=3 Z=[ 2 ] |Z(A)|=4 W=[ 2, 2 ] hom=4 u=2 H2=false LE fails: |Z(A)|>|Z|; |Aut A|=64>|P|
+[ 32, 11 ] |A|=32 cl=3 Z=[ 4 ] |Z(A)|=8 W=[ 2, 2 ] hom=4 u=2 H2=false LE fails: |Z(A)|>|Z|; |Aut A|=3072>|P|
+[ 32, 16 ] abelian [ 2, 16 ] |Aut|=32
+[ 32, 17 ] |A|=32 cl=2 Z=[ 8 ] |Z(A)|=8 W=[ 2, 2 ] hom=4 u=4 H2=true LE fails: |Aut A|=768>|P|
+[ 64, 31 ] |A|=64 cl=3 Z=[ 8 ] |Z(A)|=16 W=[ 2, 2 ] hom=4 u=2 H2=false LE fails: |Z(A)|>|Z|; |Aut A|=4096>|P|
+[ 64, 50 ] abelian [ 2, 32 ] |Aut|=64
+[ 64, 51 ] |A|=64 cl=2 Z=[ 16 ] |Z(A)|=16 W=[ 2, 2 ] hom=4 u=4 H2=true LE fails: |Aut A|=1536>|P|
+[ 128, 133 ] |A|=128 cl=3 Z=[ 16 ] |Z(A)|=32 W=[ 2, 2 ] hom=4 u=2 H2=false LE fails: |Z(A)|>|Z|; |Aut A|=8192>|P|
+[ 128, 159 ] abelian [ 2, 64 ] |Aut|=128
+[ 128, 160 ] |A|=128 cl=2 Z=[ 32 ] |Z(A)|=32 W=[ 2, 2 ] hom=4 u=4 H2=true LE fails: |Aut A|=3072>|P|
+[ 256, 502 ] |A|=256 cl=3 Z=[ 32 ] |Z(A)|=64 W=[ 2, 2 ] hom=4 u=2 H2=false LE fails: |Z(A)|>|Z|; |Aut A|=16384>|P|
+[ 256, 537 ] abelian [ 2, 128 ] |Aut|=256
+[ 256, 538 ] |A|=256 cl=2 Z=[ 64 ] |Z(A)|=64 W=[ 2, 2 ] hom=4 u=4 H2=true LE fails: |Aut A|=6144>|P|
+bad = 0

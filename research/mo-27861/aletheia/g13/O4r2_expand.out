@@ -1,0 +1,4 @@
+odd noncyclic with p-power Aut: none; binary sources: [(32, 3), (64, 140), (128, 2040), (256, 54459)]
+partition: [((32, 'elementary'), 3), ((64, 'GAP'), 15), ((64, 'abelian'), 1), ((64, 'elementary'), 102), ((64, 'exponent'), 7), ((64, 'hom'), 2), ((64, 'rank'), 11), ((64, 'recheck hom'), 2), ((128, 'GAP'), 157), ((128, 'abelian'), 3), ((128, 'elementary'), 1495), ((128, 'exponent'), 62), ((128, 'hom'), 83), ((128, 'rank'), 205), ((128, 'recheck hom'), 35), ((256, 'GAP'), 499), ((256, 'abelian'), 4), ((256, 'base'), 215), ((256, 'elementary'), 48097), ((256, 'exponent'), 764), ((256, 'hom'), 906), ((256, 'rank'), 3436), ((256, 'recheck hom'), 538)]
+extra decisions: [((64, 'exp'), 15), ((64, 'hom'), 2), ((128, 'I'), 5), ((128, 'abelian'), 4), ((128, 'exp'), 137), ((128, 'hom'), 35), ((128, 'outer'), 11), ((256, 'I'), 49), ((256, 'abelian'), 5), ((256, 'exp'), 422), ((256, 'hom'), 538), ((256, 'outer'), 23)]
+unrestricted survivors: []

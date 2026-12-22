@@ -1,0 +1,89 @@
+GAP 4.16.1
+B1 active [ 8, 3 ] dr=2 n=1 |B1:Z|=4
+equality without H2 centre clause [ 16, 8 ]
+equality without H2 centre clause [ 24, 8 ]
+through 64 rec(
+  abelian := 28,
+  b := 1,
+  big := 171,
+  cyclicZ := 267,
+  h := 10,
+  hh := 4,
+  leInputs := 11,
+  localLE := 0,
+  rows := 360,
+  strictClause := 2,
+  t := 55,
+  tested := 586,
+  x := 176 )
+through 81 rec(
+  abelian := 32,
+  b := 1,
+  big := 171,
+  cyclicZ := 274,
+  h := 10,
+  hh := 4,
+  leInputs := 11,
+  localLE := 0,
+  rows := 370,
+  strictClause := 2,
+  t := 55,
+  tested := 601,
+  x := 176 )
+through 125 rec(
+  abelian := 34,
+  b := 1,
+  big := 171,
+  cyclicZ := 277,
+  h := 10,
+  hh := 4,
+  leInputs := 11,
+  localLE := 0,
+  rows := 372,
+  strictClause := 2,
+  t := 55,
+  tested := 606,
+  x := 176 )
+through 243 rec(
+  abelian := 40,
+  b := 1,
+  big := 203,
+  cyclicZ := 298,
+  h := 10,
+  hh := 4,
+  leInputs := 11,
+  localLE := 0,
+  rows := 432,
+  strictClause := 2,
+  t := 55,
+  tested := 673,
+  x := 176 )
+through 343 rec(
+  abelian := 42,
+  b := 1,
+  big := 203,
+  cyclicZ := 301,
+  h := 10,
+  hh := 4,
+  leInputs := 11,
+  localLE := 0,
+  rows := 434,
+  strictClause := 2,
+  t := 55,
+  tested := 678,
+  x := 176 )
+through 625 rec(
+  abelian := 46,
+  b := 1,
+  big := 203,
+  cyclicZ := 308,
+  h := 10,
+  hh := 4,
+  leInputs := 11,
+  localLE := 0,
+  rows := 444,
+  strictClause := 2,
+  t := 55,
+  tested := 693,
+  x := 176 )
+VERIFIER PASS

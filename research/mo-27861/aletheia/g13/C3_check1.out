@@ -1,0 +1,8 @@
+RANGE 1 126
+PG3 31 z [ 9 ] d 2 aut 19683 class 4
+PG3 41 z [ 3, 3 ] d 2 aut 6561 class 3
+PG3 50 z [ 3, 3 ] d 2 aut 6561 class 3
+PG3 53 z [ 3, 3 ] d 2 aut 6561 class 3
+PG3 90 z [ 9 ] d 2 aut 2187 class 3
+PG3 92 z [ 9 ] d 2 aut 2187 class 3
+SUMMARY 56 6 0 0
