@@ -1,0 +1,6 @@
+
+[ 64, 83 ]: failures per pair [ [ 2, 16 ] ] total lines 32
+[ 64, 84 ]: failures per pair [ [ 2, 16 ] ] total lines 32
+[ 64, 85 ]: failures per pair [ [ 2, 16 ] ] total lines 32
+[ 64, 86 ]: failures per pair [ [ 2, 16 ] ] total lines 32
+Nontrivial fourth-value control [ 128, 1601 ] two fibers of size 32 per line

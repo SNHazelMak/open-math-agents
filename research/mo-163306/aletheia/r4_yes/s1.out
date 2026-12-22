@@ -1,0 +1,598 @@
+CAP 192_992 U=[ 16, 2 ]
+DONE 192_992 U=[ 16, 2 ] homs=100 tested=33 |A|=96 t=4157 stats=[ 33, 105, 105, 0, 0, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_992 U=[ 16, 10 ]
+DONE 192_992 U=[ 16, 10 ] homs=95 tested=26 |A|=192 t=4141 stats=[ 59, 147, 145, 0, 0, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_992 U=[ 16, 12 ]
+DONE 192_992 U=[ 16, 12 ] homs=71 tested=21 |A|=192 t=4109 stats=[ 80, 192, 183, 480, 480, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_992 U=[ 16, 13 ]
+DONE 192_992 U=[ 16, 13 ] homs=52 tested=22 |A|=48 t=4016 stats=[ 102, 230, 221, 480, 480, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_992 U=[ 16, 14 ]
+DONE 192_992 U=[ 16, 14 ] homs=47 tested=21 |A|=20160 t=4094 stats=[ 123, 283, 274, 480, 480, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_993 U=[ 16, 2 ]
+DONE 192_993 U=[ 16, 2 ] homs=136 tested=42 |A|=96 t=4078 stats=[ 165, 389, 380, 480, 480, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_993 U=[ 16, 10 ]
+DONE 192_993 U=[ 16, 10 ] homs=146 tested=34 |A|=192 t=4078 stats=[ 199, 439, 428, 576, 552, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_993 U=[ 16, 12 ]
+DONE 192_993 U=[ 16, 12 ] homs=140 tested=26 |A|=192 t=4047 stats=[ 225, 489, 471, 1248, 1182, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_993 U=[ 16, 13 ]
+DONE 192_993 U=[ 16, 13 ] homs=76 tested=23 |A|=48 t=4109 stats=[ 248, 528, 510, 1248, 1182, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_993 U=[ 16, 14 ]
+DONE 192_993 U=[ 16, 14 ] homs=74 tested=22 |A|=20160 t=4062 stats=[ 270, 590, 572, 1248, 1182, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_994 U=[ 16, 2 ]
+DONE 192_994 U=[ 16, 2 ] homs=148 tested=44 |A|=96 t=4172 stats=[ 314, 662, 634, 1568, 1482, 0, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_994 U=[ 16, 10 ]
+DONE 192_994 U=[ 16, 10 ] homs=166 tested=34 |A|=192 t=4125 stats=[ 348, 704, 674, 1632, 1530, 16, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_994 U=[ 16, 12 ]
+DONE 192_994 U=[ 16, 12 ] homs=160 tested=22 |A|=192 t=4140 stats=[ 370, 750, 706, 2208, 2070, 496, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_994 U=[ 16, 13 ]
+DONE 192_994 U=[ 16, 13 ] homs=76 tested=22 |A|=48 t=4063 stats=[ 392, 788, 740, 2464, 2310, 752, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_994 U=[ 16, 14 ]
+DONE 192_994 U=[ 16, 14 ] homs=86 tested=23 |A|=20160 t=4078 stats=[ 415, 859, 800, 2816, 2640, 752, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_995 U=[ 16, 2 ]
+DONE 192_995 U=[ 16, 2 ] homs=124 tested=30 |A|=96 t=4032 stats=[ 445, 953, 878, 3328, 3120, 752, 0, 0, [ 0, 0, 0 ], 0 ]
+CAP 192_995 U=[ 16, 10 ]
+DONE 192_995 U=[ 16, 10 ] homs=132 tested=25 |A|=192 t=4016 stats=[ 470, 994, 912, 3616, 3372, 976, 0, 0, [ 0, 0, 0 ], 0 ]
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 12 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 13 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=false |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_995", 16, 12, 14 ] moved=true |P'|=8 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+CAP 192_995 U=[ 16, 12 ]
+DONE 192_995 U=[ 16, 12 ] homs=126 tested=15 |A|=192 t=4297 stats=[ 485, 1021, 928, 4000, 3732, 1264, 288, 270, [ 0, 0, 288 ], 0 ]
+CAP 192_995 U=[ 16, 13 ]
+DONE 192_995 U=[ 16, 13 ] homs=68 tested=20 |A|=48 t=4062 stats=[ 505, 1057, 960, 4256, 3972, 1520, 288, 270, [ 0, 0, 288 ], 0 ]
+CAP 192_995 U=[ 16, 14 ]
+DONE 192_995 U=[ 16, 14 ] homs=68 tested=25 |A|=20160 t=4157 stats=[ 530, 1086, 989, 4256, 3972, 1520, 288, 270, [ 0, 0, 288 ], 0 ]
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 6 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 2, 8 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 4, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+CAP 192_996 U=[ 16, 2 ]
+DONE 192_996 U=[ 16, 2 ] homs=112 tested=12 |A|=96 t=4015 stats=[ 542, 1106, 996, 4800, 4404, 1750, 416, 366, [ 0, 0, 416 ], 0 ]
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 9 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=false |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "192_996", 16, 10, 10 ] moved=true |P'|=4 cl(P)=2 d=2 ab=[ 2, 2, 2, 2, 2, 4 ] Z=[ 64, 64 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+CAP 192_996 U=[ 16, 10 ]
+DONE 192_996 U=[ 16, 10 ] homs=120 tested=11 |A|=192 t=4140 stats=[ 553, 1117, 997, 5312, 4788, 2126, 544, 462, [ 0, 0, 544 ], 0 ]
+CAP 192_996 U=[ 16, 12 ]
+DONE 192_996 U=[ 16, 12 ] homs=94 tested=17 |A|=192 t=4125 stats=[ 570, 1154, 1005, 6528, 5844, 2376, 544, 462, [ 0, 0, 544 ], 0 ]
+CAP 192_996 U=[ 16, 13 ]
+DONE 192_996 U=[ 16, 13 ] homs=60 tested=13 |A|=48 t=4156 stats=[ 583, 1183, 1013, 7712, 6876, 2504, 544, 462, [ 0, 0, 544 ], 0 ]
+CAP 192_996 U=[ 16, 14 ]
+DONE 192_996 U=[ 16, 14 ] homs=64 tested=14 |A|=20160 t=4187 stats=[ 597, 1229, 1042, 8368, 7416, 2708, 544, 462, [ 0, 0, 544 ], 0 ]
+CAP 192_997 U=[ 16, 2 ]
+DONE 192_997 U=[ 16, 2 ] homs=112 tested=21 |A|=96 t=4172 stats=[ 618, 1290, 1073, 9408, 8316, 2876, 544, 462, [ 0, 0, 544 ], 0 ]
+CAP 192_997 U=[ 16, 10 ]
+DONE 192_997 U=[ 16, 10 ] homs=112 tested=18 |A|=192 t=4031 stats=[ 636, 1320, 1086, 10208, 8976, 2964, 544, 462, [ 0, 0, 544 ], 0 ]

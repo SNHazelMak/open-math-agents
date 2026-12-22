@@ -1,0 +1,33 @@
+
+control rec(
+  Fcentral := 1,
+  J2 := 0,
+  J2ok := 0,
+  badd := 1,
+  binj := 0,
+  g3 := 0,
+  pairs := 1 )
+after 64 rec(
+  Fcentral := 493,
+  J2 := 0,
+  J2ok := 0,
+  badd := 493,
+  binj := 0,
+  g3 := 0,
+  pairs := 877 )
+Guard before [ 128, 838 ] rec(
+  Fcentral := 1179,
+  J2 := 0,
+  J2ok := 0,
+  badd := 1179,
+  binj := 0,
+  g3 := 0,
+  pairs := 2869 )
+Cumulative rec(
+  Fcentral := 1179,
+  J2 := 0,
+  J2ok := 0,
+  badd := 1179,
+  binj := 0,
+  g3 := 0,
+  pairs := 2869 )

@@ -1,0 +1,133 @@
+
+Strict centre inclusion [ 16, 10 ] |Z(M) intersect Z(N)|,|Z(P)|: [ 1, 16 ]
+[ 16, 10 ] pairs 16
+After 16 cumulative rec(
+  axes := 16,
+  ceLines := 48,
+  centralZ := 0,
+  centralizer := 0,
+  centreCounter := 16,
+  injective := 0,
+  kernels := 16,
+  largeThird := 0,
+  markedJ2 := 0,
+  markings := 16,
+  mixed := 48,
+  nontrivialU := 0,
+  nonzeroB := 0,
+  outside := 0,
+  split := 0,
+  squeeze := 16,
+  third := 48,
+  unions := 64,
+  zeroB := 0 )
+[ 256, 13945 ] pairs 32
+[ 256, 1529 ] pairs 16
+[ 256, 13406 ] pairs 32
+[ 256, 14764 ] pairs 32
+[ 256, 26979 ] pairs 32
+After 256 cumulative rec(
+  axes := 96,
+  ceLines := 192,
+  centralZ := 12,
+  centralizer := 80,
+  centreCounter := 112,
+  injective := 16,
+  kernels := 96,
+  largeThird := 0,
+  markedJ2 := 0,
+  markings := 160,
+  mixed := 240,
+  nontrivialU := 32,
+  nonzeroB := 96,
+  outside := 16,
+  split := 0,
+  squeeze := 160,
+  third := 240,
+  unions := 640,
+  zeroB := 0 )
+[ 128, 456 ] pairs 20
+[ 128, 462 ] pairs 20
+[ 128, 696 ] pairs 16
+[ 128, 1601 ] pairs 20
+[ 128, 1614 ] pairs 20
+[ 128, 1615 ] pairs 20
+[ 128, 2162 ] pairs 20
+After 128 cumulative rec(
+  axes := 164,
+  ceLines := 360,
+  centralZ := 36,
+  centralizer := 112,
+  centreCounter := 212,
+  injective := 16,
+  kernels := 192,
+  largeThird := 0,
+  markedJ2 := 0,
+  markings := 296,
+  mixed := 444,
+  nontrivialU := 32,
+  nonzeroB := 160,
+  outside := 16,
+  split := 16,
+  squeeze := 264,
+  third := 384,
+  unions := 1184,
+  zeroB := 16 )
+[ 64, 83 ] pairs 18
+[ 64, 84 ] pairs 18
+[ 64, 85 ] pairs 18
+[ 64, 86 ] pairs 18
+[ 64, 111 ] pairs 16
+[ 64, 120 ] pairs 16
+[ 64, 124 ] pairs 16
+[ 64, 183 ] pairs 16
+After 64 cumulative rec(
+  axes := 196,
+  ceLines := 360,
+  centralZ := 68,
+  centralizer := 112,
+  centreCounter := 348,
+  injective := 16,
+  kernels := 296,
+  largeThird := 0,
+  markedJ2 := 0,
+  markings := 432,
+  mixed := 540,
+  nontrivialU := 32,
+  nonzeroB := 160,
+  outside := 16,
+  split := 16,
+  squeeze := 320,
+  third := 416,
+  unions := 1728,
+  zeroB := 48 )
+[ 32, 21 ] pairs 16
+[ 32, 22 ] pairs 16
+[ 32, 23 ] pairs 16
+[ 32, 24 ] pairs 16
+[ 32, 25 ] pairs 16
+[ 32, 26 ] pairs 16
+[ 32, 36 ] pairs 16
+[ 32, 37 ] pairs 16
+[ 32, 38 ] pairs 16
+[ 32, 45 ] pairs 16
+After 32 cumulative rec(
+  axes := 308,
+  ceLines := 696,
+  centralZ := 116,
+  centralizer := 112,
+  centreCounter := 508,
+  injective := 16,
+  kernels := 456,
+  largeThird := 0,
+  markedJ2 := 0,
+  markings := 592,
+  mixed := 876,
+  nontrivialU := 32,
+  nonzeroB := 160,
+  outside := 16,
+  split := 16,
+  squeeze := 432,
+  third := 592,
+  unions := 2368,
+  zeroB := 96 )

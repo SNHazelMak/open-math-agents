@@ -1,0 +1,116 @@
+NEAR [ "96_70", 32, 2, 19 ] moved=false |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_70", 32, 2, 19 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_70", 32, 2, 19 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_70", 32, 2, 19 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 30 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_70", 32, 2, 33 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+DONE 96_70 U=[ 32, 2 ] homs=41 tested=41 |A|=384 t=3594 stats=[ 41, 137, 4, 408, 354, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+CAP 96_70 U=[ 32, 21 ]
+DONE 96_70 U=[ 32, 21 ] homs=53 tested=47 |A|=1536 t=6031 stats=[ 88, 320, 84, 648, 546, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+CAP 96_70 U=[ 32, 26 ]
+DONE 96_70 U=[ 32, 26 ] homs=48 tested=42 |A|=384 t=6031 stats=[ 130, 434, 115, 904, 756, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 27 ] homs=41 tested=41 |A|=384 t=5828 stats=[ 171, 571, 187, 904, 756, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+CAP 96_70 U=[ 32, 33 ]
+DONE 96_70 U=[ 32, 33 ] homs=72 tested=41 |A|=192 t=6094 stats=[ 212, 720, 268, 904, 756, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 34 ] homs=41 tested=41 |A|=1536 t=5469 stats=[ 253, 857, 340, 904, 756, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 36 ] homs=30 tested=30 |A|=384 t=3609 stats=[ 283, 919, 375, 1208, 1008, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 38 ] homs=20 tested=20 |A|=96 t=3031 stats=[ 303, 971, 403, 1624, 1368, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+CAP 96_70 U=[ 32, 45 ]
+DONE 96_70 U=[ 32, 45 ] homs=53 tested=41 |A|=21504 t=6016 stats=[ 344, 1072, 454, 1848, 1560, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 46 ] homs=47 tested=47 |A|=3072 t=6031 stats=[ 391, 1151, 486, 1848, 1560, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+CAP 96_70 U=[ 32, 47 ]
+DONE 96_70 U=[ 32, 47 ] homs=64 tested=37 |A|=9216 t=6047 stats=[ 428, 1324, 578, 1848, 1560, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+CAP 96_70 U=[ 32, 48 ]
+DONE 96_70 U=[ 32, 48 ] homs=36 tested=34 |A|=768 t=6125 stats=[ 462, 1422, 608, 1848, 1560, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 49 ] homs=20 tested=20 |A|=1152 t=3781 stats=[ 482, 1542, 686, 1848, 1560, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+DONE 96_70 U=[ 32, 50 ] homs=16 tested=16 |A|=1920 t=3328 stats=[ 498, 1590, 718, 1848, 1560, 40, 36, 27, [ 0, 4, 32 ], 0 ]
+NEAR [ "96_71", 32, 2, 1 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 1 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 1 ] moved=false |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 1 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 1 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 1 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 1 ] moved=true |P'|=32 cl(P)=3 d=8 ab=[ 2, 2, 2, 4 ] Z=[ 16, 16 ] exp=[ 4, 8 ] sep=4 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 12 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=false |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+NEAR [ "96_71", 32, 2, 15 ] moved=true |P'|=16 cl(P)=2 d=4 ab=[ 2, 2, 2, 2, 4 ] Z=[ 32, 32 ] exp=[ 4, 4 ] sep=5 MeqN'=false
+DONE 96_71 U=[ 32, 2 ] homs=41 tested=41 |A|=384 t=4422 stats=[ 539, 1727, 722, 2256, 1914, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 21 ]
+DONE 96_71 U=[ 32, 21 ] homs=53 tested=47 |A|=1536 t=6203 stats=[ 586, 1914, 795, 2480, 2094, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 26 ]
+DONE 96_71 U=[ 32, 26 ] homs=48 tested=39 |A|=384 t=6094 stats=[ 625, 2013, 822, 2736, 2304, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+DONE 96_71 U=[ 32, 27 ] homs=41 tested=41 |A|=384 t=6157 stats=[ 666, 2150, 894, 2736, 2304, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 33 ]
+DONE 96_71 U=[ 32, 33 ] homs=72 tested=39 |A|=192 t=6015 stats=[ 705, 2249, 939, 2736, 2304, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+DONE 96_71 U=[ 32, 34 ] homs=41 tested=41 |A|=1536 t=5765 stats=[ 746, 2386, 1011, 2736, 2304, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+DONE 96_71 U=[ 32, 36 ] homs=30 tested=30 |A|=384 t=3500 stats=[ 776, 2448, 1046, 3040, 2556, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+DONE 96_71 U=[ 32, 38 ] homs=20 tested=20 |A|=96 t=3094 stats=[ 796, 2500, 1074, 3456, 2916, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 45 ]
+DONE 96_71 U=[ 32, 45 ] homs=49 tested=39 |A|=21504 t=6265 stats=[ 835, 2579, 1113, 3600, 3036, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 46 ]
+DONE 96_71 U=[ 32, 46 ] homs=45 tested=39 |A|=3072 t=6062 stats=[ 874, 2650, 1145, 3600, 3036, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 47 ]
+DONE 96_71 U=[ 32, 47 ] homs=55 tested=30 |A|=9216 t=6062 stats=[ 904, 2800, 1233, 3600, 3036, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+CAP 96_71 U=[ 32, 48 ]
+DONE 96_71 U=[ 32, 48 ] homs=34 tested=32 |A|=768 t=6094 stats=[ 936, 2892, 1263, 3600, 3036, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+DONE 96_71 U=[ 32, 49 ] homs=18 tested=18 |A|=1152 t=4125 stats=[ 954, 3002, 1341, 3600, 3036, 80, 75, 57, [ 0, 11, 64 ], 0 ]
+DONE 96_71 U=[ 32, 50 ] homs=16 tested=16 |A|=1920 t=3516 stats=[ 970, 3050, 1373, 3600, 3036, 80, 75, 57, [ 0, 11, 64 ], 0 ]

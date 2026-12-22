@@ -1,0 +1,14 @@
+
+Formal Prop 11 tuples 4410 equal third sizes 1008
+Control 1 order 4096 sizes H,F,J,B(M),B(N),U,gamma3 [ 16, 4, 4, 32, 16, 2, 2 ] masses M,N [ [ 576, [ 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 64, 64, 64 ] ], [ 192, [ 64, 64, 64 ] ] ]
+Control 2 order 16384 sizes H,F,J,B(M),B(N),U,gamma3 [ 8, 8, 4, 64, 64, 2, 4 ] masses M,N [ [ 640, [ 64, 64, 64, 64, 64, 64, 256 ] ], [ 512, [ 64, 64, 64, 64, 64, 64, 128 ] ] ]
+Control 3 order 32768 sizes H,F,J,B(M),B(N),U,gamma3 [ 4, 8, 2, 64, 64, 2, 4 ] masses M,N [ [ 512, [ 128, 128, 256 ] ], [ 512, [ 64, 64, 64, 64, 64, 64, 128 ] ] ]
+Additional small checks rec(
+  axes := 64,
+  centralizer := 0,
+  linesM := 44,
+  linesN := 64,
+  matched := 24,
+  pairs := 140,
+  torsion := 80 )
+Finished controls

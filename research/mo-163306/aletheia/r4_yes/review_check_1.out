@@ -1,0 +1,35 @@
+
+P=[ 128, 1082 ] M fixed=true M=[ 32, 26 ] N=[ 32, 23 ] G=[ 64, 59 ] ab=[ 2, 2, 4 ] derived=2 Pderived=4 centers=[ [ 2, 4 ], [ 2, 2, 2 ] ]
+P=[ 128, 1082 ] M fixed=false M=[ 32, 26 ] N=[ 32, 23 ] G=[ 64, 59 ] ab=[ 2, 2, 4 ] derived=2 Pderived=4 centers=[ [ 2, 4 ], [ 2, 2, 2 ] ]
+cube |P|=64 H=[ 4, 1 ] eps=1
+cube |P|=64 H=[ 4, 2 ] eps=3
+cube |P|=512 H=[ 8, 3 ] eps=3
+cube |P|=512 H=[ 8, 4 ] eps=3
+wreath X=[ 2, 1 ] |P|=64 |N|=16 ab=[ 2, 2, 2 ] d(N)=4
+wreath X=[ 8, 2 ] |P|=16384 |N|=4096 ab=[ 2, 2, 2, 4 ] d(N)=8
+twist=0 d(M)=5
+twist=1 d(M)=5
+wreath X=[ 16, 4 ] |P|=262144 |N|=65536 ab=[ 2, 2, 2, 4 ] d(N)=8
+twist=0 d(M)=5
+twist=1 d(M)=5
+split U=[ 2, 1 ] |P|=32 [builds,z^2 nontrivial,fixed,moved]=[ 1, 0, 2, 6 ]
+split U=[ 4, 1 ] |P|=64 [builds,z^2 nontrivial,fixed,moved]=[ 2, 0, 8, 24 ]
+split U=[ 4, 2 ] |P|=64 [builds,z^2 nontrivial,fixed,moved]=[ 3, 0, 7, 33 ]
+split U=[ 8, 4 ] |P|=128 [builds,z^2 nontrivial,fixed,moved]=[ 6, 1, 14, 66 ]
+split U=[ 16, 2 ] |P|=256 [builds,z^2 nontrivial,fixed,moved]=[ 18, 3, 88, 456 ]
+split |P|=16, U=1, C4 central, any maximal containing it is moved
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=false IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=false IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=true IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+class=2 M'=N'? false N fixed pointwise? false forbidden inv? false
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=true IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+class=2 M'=N'? false N fixed pointwise? false forbidden inv? false
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=true IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+class=2 M'=N'? false N fixed pointwise? false forbidden inv? false
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=true IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+class=2 M'=N'? false N fixed pointwise? false forbidden inv? false
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=true IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+class=2 M'=N'? false N fixed pointwise? false forbidden inv? false
+sample matched ab: [ 2, 2, 4, 4 ] derived=4 |P'|=16 M moves=true IDs M,N=[ [ 256, 6757 ], [ 256, 13325 ] ] |Z|,exp=[ 32, 4 ],[ 16, 8 ]
+class=2 M'=N'? false N fixed pointwise? false forbidden inv? false
+r4 H=192_191 U=16_2 [P,N,NB,M,ab,abMoved,cheap]=[ 18, 50, 7, 752, 8, 6, 0 ] first separation [center order,exponent,class profile]=[ 8, 0, 0 ]
