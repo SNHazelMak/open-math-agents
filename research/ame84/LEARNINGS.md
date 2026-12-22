@@ -1062,3 +1062,9 @@ h23: a strict twisted-Z7 subsector (3,132 real coordinates, 14/21 cut orbits) ve
 until a materially new idea appears. A search-lane summary is in REPORT.md. The proof lane continues (k2-close `60b1db30`). Spend about 43,520 plus in-flight.
 
 **2026-12-22 13:15 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are the known ones. No hits. k2-close `60b1db30` (about 165 of 180 minutes), counts.json by period dimension 0–4: filtered 0/0/1/24/9,048 (rank 4: quota empty-domain 5,376, quota fifth-period 2,964, initial rectangles 575, paired 133); checked UNSAT 0/3/6/0/0; **open 1/2/53/1,132/14,430 (15,618 total, down from 24,112, about 35% closed this session)**. SAT costs minutes per frame, so the remaining rank-3/4 frames need stronger proved filters, not SAT. DRAT proofs and CNFs (up to 75 MB) are now git-ignored. Search lane idle. Spend about 43,520 plus in-flight.
+
+**2026-12-22 ~14:20 Pacific: k2-close `60b1db30` complete (148 credits; the job died near the end with native 0xC0000409 after 10,745 s; counts.json and the ledger are intact).** Final open frames
+by dimension 0–4: 1/2/53/1,132/14,430 (15,618; this session closed about 8,500 frames by proved-in-notebook filters and 9 by checked UNSAT). New rule: five-site partners must differ by an allowed difference, and
+complementary four-site partners must admit their common diagonal. **Next, in parallel:** referee `589640b1` (Astra + Sol, limit 2,000) certifies every frame-closing rule (rectangle, iterated quotas, paired
+rules) and replays the DRAT proofs, so closures are not relied on until it reports. Compute continuation `b87da293` (180 minutes, limit 900) develops stronger proved filters for ranks 3 and 4, plus SAT for dimensions 0–2.
+Spend about 43,668 plus in-flight.
