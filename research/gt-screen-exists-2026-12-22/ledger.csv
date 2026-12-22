@@ -1,0 +1,2 @@
+date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_type,metric_before,metric_after
+2026-12-22,triage-1,group-theory-screen EXISTS+OTHER,phase0,free-checks+literature,claude-opus-5.5,~25,0,none,115 screened rows,0 viable targets (34 already solved upstream; viable steps have open PRs)
