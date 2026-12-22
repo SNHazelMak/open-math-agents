@@ -1,0 +1,14 @@
+date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_type,metric_before,metric_after
+2026-12-21,local-gap,mo-27861,triage,exhaustive-search (GAP Aut-graph + F_m),none,0,1,certificate (no cycle with members <=511),R=0,R=511
+2026-12-21,a1834431,mo-27861,triage,AlphaEvolve,claude-opus-5.5,353,0,near-return candidates,D=2.4,D=1.4301
+2026-12-21,b5efcab1,mo-27861,main,AlphaEvolve,claude-opus-5.5,447,0,near-return candidates,D=1.43,D=0.6
+2026-12-21,ef7c151a,mo-27861,main,AlphaEvolve,claude-opus-5.5,621,0,near-return candidates,D=0.6,D=0.6
+2026-12-21,4b2ea557,mo-27861,main,AlphaEvolve,claude-opus-5.5,426,0,near-return candidates,D=0.6,D=0.5
+2026-12-21,752caf4d,mo-27861,main,AlphaEvolve,claude-opus-5.5,270,0,near-return candidates,D=0.5,D=0.5
+2026-12-21,f16088cb,mo-27861,main,AlphaEvolve,claude-opus-5.5,354,0,near-return candidates,D=0.5,D=0.5
+2026-12-21,6bbf64b9,mo-27861,main,AlphaEvolve,gpt-6.3-astra|grok-4.7|mai-code-2|claude-opus-5.5,1006,0,near-return candidates,D=0.5,D=0.5
+2026-12-21,8dffe03c,mo-27861,main,AlphaEvolve,gemini-4-neon(failed)|gpt-6.3-astra|claude-opus-5.5|grok-4.7|mai-code-2,493,0,near-return candidates,D=0.5,D=0.5
+2026-12-21,b6fb70c7,mo-27861,main,AlphaEvolve,gpt-6.3-astra|claude-opus-5.5|grok-4.7|mai-code-2,679,0,near-return candidates,D=0.5,D=0.5
+2026-12-21,fbb9fab9,mo-27861,main,Aletheia,claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,3128,3,verified obstruction theorems (O1 O2 O3),verified=0,verified=3
+2026-12-22,c20dd464,mo-27861,main,Aletheia,claude-opus-5.5|gpt-6.3-astra|grok-4.7,4125,3,verified theorems (C1 equivalence O4 O5),verified=3,verified=6
+2026-12-22,local-gap,mo-27861,main,exhaustive-search (F_m order 256),none,0,1,certificate (F_m complete <=511),R_fm=511 except 256,R_fm=511

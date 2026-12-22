@@ -1,0 +1,237 @@
+tight 128 16 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 4, 4 ], [ 10, 10 ] ] ]
+tight 128 17 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 18 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 6, 4 ], [ 10, 10 ] ] ]
+tight 128 19 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 20 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 4, 4 ], [ 10, 10 ] ] ]
+tight 128 21 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 6, 4 ], [ 10, 10 ] ] ]
+tight 128 22 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 23 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 24 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 7, 4 ], [ 10, 10 ] ] ]
+tight 128 25 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 36 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 4, 4 ], [ 10, 10 ] ] ]
+tight 128 37 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 38 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 4, 4 ], [ 10, 10 ] ] ]
+tight 128 39 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 40 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 5, 4 ], [ 10, 10 ] ] ]
+tight 128 41 [ "ok", 3, 2, 2, 3, 1, 0, 0, [ [ 7, 4 ], [ 10, 10 ] ] ]
+tight 128 71 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 72 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 73 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 74 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 87 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 88 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 89 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 90 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 91 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 98 [ "ok", 4, 2, 1, 2, 0, 2, 2, [ [ 6, 5 ], [ 6, 5 ] ] ]
+tight 128 150 [ "ok", 5, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 5, 5 ] ] ]
+tight 128 151 [ "ok", 5, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 6, 5 ] ] ]
+tight 128 152 [ "ok", 5, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 6, 5 ] ] ]
+tight 128 158 [ "ok", 5, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 5, 5 ] ] ]
+!!! 128 351 FAIL inner
+!!! 128 352 FAIL inner
+!!! 128 353 FAIL inner
+!!! 128 354 FAIL inner
+!!! 128 355 FAIL inner
+!!! 128 356 FAIL inner
+!!! 128 357 FAIL inner
+!!! 128 358 FAIL inner
+!!! 128 359 FAIL inner
+!!! 128 360 FAIL inner
+!!! 128 361 FAIL inner
+!!! 128 362 FAIL inner
+!!! 128 363 FAIL inner
+!!! 128 364 FAIL inner
+!!! 128 365 FAIL inner
+!!! 128 366 FAIL inner
+!!! 128 367 FAIL inner
+!!! 128 368 FAIL inner
+!!! 128 369 FAIL inner
+!!! 128 370 FAIL inner
+!!! 128 371 FAIL inner
+!!! 128 372 FAIL inner
+!!! 128 373 FAIL inner
+!!! 128 374 FAIL inner
+!!! 128 375 FAIL inner
+!!! 128 376 FAIL inner
+!!! 128 377 FAIL inner
+!!! 128 378 FAIL inner
+!!! 128 379 FAIL inner
+!!! 128 380 FAIL inner
+!!! 128 381 FAIL inner
+!!! 128 382 FAIL inner
+!!! 128 383 FAIL inner
+!!! 128 384 FAIL inner
+!!! 128 385 FAIL inner
+!!! 128 386 FAIL inner
+!!! 128 397 FAIL inner
+!!! 128 398 FAIL inner
+!!! 128 399 FAIL inner
+!!! 128 400 FAIL inner
+!!! 128 401 FAIL inner
+!!! 128 402 FAIL inner
+!!! 128 403 FAIL inner
+!!! 128 404 FAIL inner
+!!! 128 405 FAIL inner
+!!! 128 406 FAIL inner
+!!! 128 407 FAIL inner
+!!! 128 408 FAIL inner
+!!! 128 409 FAIL inner
+!!! 128 410 FAIL inner
+!!! 128 411 FAIL inner
+!!! 128 412 FAIL inner
+!!! 128 413 FAIL inner
+!!! 128 414 FAIL inner
+!!! 128 415 FAIL inner
+!!! 128 416 FAIL inner
+!!! 128 417 FAIL inner
+!!! 128 418 FAIL inner
+!!! 128 419 FAIL inner
+!!! 128 420 FAIL inner
+!!! 128 421 FAIL inner
+!!! 128 422 FAIL inner
+!!! 128 423 FAIL inner
+!!! 128 424 FAIL inner
+!!! 128 425 FAIL inner
+!!! 128 426 FAIL inner
+!!! 128 427 FAIL inner
+!!! 128 428 FAIL inner
+!!! 128 429 FAIL inner
+!!! 128 430 FAIL inner
+!!! 128 431 FAIL inner
+!!! 128 432 FAIL inner
+!!! 128 433 FAIL inner
+!!! 128 434 FAIL inner
+!!! 128 435 FAIL inner
+!!! 128 436 FAIL inner
+!!! 128 437 FAIL inner
+!!! 128 438 FAIL inner
+!!! 128 439 FAIL inner
+!!! 128 440 FAIL inner
+!!! 128 441 FAIL inner
+!!! 128 442 FAIL inner
+!!! 128 443 FAIL inner
+!!! 128 444 FAIL inner
+!!! 128 445 FAIL inner
+!!! 128 446 FAIL inner
+!!! 128 447 FAIL inner
+!!! 128 448 FAIL inner
+!!! 128 449 FAIL inner
+!!! 128 450 FAIL inner
+!!! 128 451 FAIL inner
+!!! 128 452 FAIL inner
+!!! 128 453 FAIL inner
+!!! 128 454 FAIL inner
+!!! 128 455 FAIL inner
+!!! 128 522 FAIL inner
+!!! 128 524 FAIL inner
+!!! 128 525 FAIL inner
+tight 128 527 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 528 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 547 FAIL inner
+!!! 128 548 FAIL inner
+tight 128 560 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 6, 6 ], [ 9, 9 ] ] ]
+tight 128 561 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 562 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 588 FAIL inner
+!!! 128 589 FAIL inner
+!!! 128 591 FAIL inner
+!!! 128 592 FAIL inner
+!!! 128 599 FAIL inner
+!!! 128 614 FAIL inner
+!!! 128 615 FAIL inner
+!!! 128 617 FAIL inner
+!!! 128 618 FAIL inner
+!!! 128 619 FAIL inner
+!!! 128 620 FAIL inner
+!!! 128 621 FAIL inner
+!!! 128 622 FAIL inner
+tight 128 634 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 635 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 636 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 637 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 639 FAIL inner
+!!! 128 640 FAIL inner
+tight 128 641 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 642 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 643 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 644 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 645 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 6, 6 ], [ 9, 9 ] ] ]
+tight 128 646 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 647 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 662 FAIL inner
+!!! 128 663 FAIL inner
+!!! 128 683 FAIL inner
+!!! 128 684 FAIL inner
+!!! 128 709 FAIL inner
+!!! 128 710 FAIL inner
+!!! 128 711 FAIL inner
+!!! 128 734 FAIL inner
+!!! 128 735 FAIL inner
+!!! 128 736 FAIL inner
+!!! 128 737 FAIL inner
+!!! 128 738 FAIL inner
+!!! 128 739 FAIL inner
+tight 128 740 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 741 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 750 FAIL inner
+!!! 128 751 FAIL inner
+!!! 128 752 FAIL inner
+!!! 128 753 FAIL inner
+!!! 128 754 FAIL inner
+!!! 128 759 FAIL inner
+!!! 128 760 FAIL inner
+!!! 128 761 FAIL inner
+!!! 128 762 FAIL inner
+tight 128 764 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 6, 6 ], [ 9, 9 ] ] ]
+!!! 128 769 FAIL inner
+!!! 128 770 FAIL inner
+!!! 128 771 FAIL inner
+!!! 128 772 FAIL inner
+!!! 128 776 FAIL inner
+!!! 128 777 FAIL inner
+!!! 128 778 FAIL inner
+!!! 128 779 FAIL inner
+tight 128 780 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 781 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 783 FAIL inner
+!!! 128 784 FAIL inner
+!!! 128 792 FAIL inner
+!!! 128 793 FAIL inner
+!!! 128 794 FAIL inner
+!!! 128 795 FAIL inner
+!!! 128 796 FAIL inner
+tight 128 801 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 802 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 810 FAIL inner
+!!! 128 811 FAIL inner
+tight 128 813 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+tight 128 814 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 7, 6 ], [ 10, 9 ] ] ]
+!!! 128 821 FAIL inner
+!!! 128 822 FAIL inner
+tight 128 836 [ "ok", 3, 3, 1, 3, 0, 0, 0, [ [ 6, 6 ], [ 9, 9 ] ] ]
+!!! 128 912 FAIL inner
+!!! 128 913 FAIL inner
+!!! 128 922 FAIL inner
+!!! 128 923 FAIL inner
+!!! 128 944 FAIL inner
+!!! 128 945 FAIL inner
+!!! 128 946 FAIL inner
+!!! 128 962 FAIL inner
+!!! 128 963 FAIL inner
+!!! 128 970 FAIL inner
+!!! 128 971 FAIL inner
+!!! 128 2020 FAIL inner
+!!! 128 2021 FAIL inner
+!!! 128 2022 FAIL inner
+!!! 128 2023 FAIL inner
+!!! 128 2024 FAIL inner
+!!! 128 2025 FAIL inner
+n=128 rec(
+  ("FAIL inner") := 173,
+  ab := 15,
+  nonelem := 529,
+  notBleF := 1258,
+  ok := 169,
+  split := 184 )
+DONE

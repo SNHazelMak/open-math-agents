@@ -1,0 +1,5 @@
+GAP 4.16.1
+order 32 matching auxiliary shape [index,h]=[ [ 9, 2 ], [ 10, 2 ], [ 13, 2 ], [ 14, 2 ] ]
+class-five borderline [n,c,d,r,u,h,v]=[ 9765625, 5, 2, 2, 3, 1, 2 ]
+verified 81 shift pairs (including all 14 elementary directions)
+DONE

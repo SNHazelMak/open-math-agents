@@ -1,0 +1,16 @@
+SizeScreen([200, 100]);;
+LoadPackage("autpgrp");
+Print("loaded\n");
+t0 := Runtime();
+G := SmallGroup(256, 8265);
+A := AutomorphismGroup(G);
+Print("aut ms ", Runtime() - t0, " abelian ", IsAbelian(A), " s ", Size(A), "\n");
+t1 := Runtime();
+inv := AbelianInvariants(A);
+Print("inv ", inv, " ms ", Runtime() - t1, "\n");
+t2 := Runtime();
+B := AbelianGroup(inv);
+aa := Size(AutomorphismGroup(B));
+Print("|Aut B| ", aa, " ms ", Runtime() - t2, "\n");
+Print("TIME3 DONE\n");
+QUIT;

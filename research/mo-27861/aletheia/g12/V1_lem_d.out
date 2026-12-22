@@ -1,0 +1,45 @@
+n=16 rec(
+  ab := 5,
+  nonelem := 2,
+  notBleF := 2,
+  ok := 3,
+  split := 2 )
+tight 32 6 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 3, 3 ], [ 5, 5 ] ] ]
+tight 32 7 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 4, 3 ], [ 6, 5 ] ] ]
+tight 32 8 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 4, 3 ], [ 6, 5 ] ] ]
+n=32 rec(
+  ab := 7,
+  nonelem := 13,
+  notBleF := 14,
+  ok := 10,
+  split := 7 )
+tight 64 41 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 5, 5 ] ] ]
+tight 64 42 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 6, 5 ] ] ]
+tight 64 43 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 6, 5 ] ] ]
+tight 64 46 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 5, 5 ] ] ]
+n=64 rec(
+  ab := 11,
+  nonelem := 72,
+  notBleF := 115,
+  ok := 38,
+  split := 31 )
+n=81 rec(
+  ab := 5,
+  nonelem := 2,
+  notBleF := 2,
+  ok := 4,
+  split := 2 )
+tight 243 22 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 3, 3 ], [ 5, 5 ] ] ]
+n=243 rec(
+  ab := 7,
+  nonelem := 14,
+  notBleF := 19,
+  ok := 19,
+  split := 8 )
+n=625 rec(
+  ab := 5,
+  nonelem := 2,
+  notBleF := 2,
+  ok := 4,
+  split := 2 )
+DONE

@@ -1,0 +1,97 @@
+!!! 16 7 FAIL inner
+!!! 16 8 FAIL inner
+!!! 16 9 FAIL inner
+n=16 rec(
+  ("FAIL inner") := 3,
+  ab := 5,
+  nonelem := 2,
+  notBleF := 2,
+  split := 2 )
+tight 32 6 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 3, 3 ], [ 5, 5 ] ] ]
+tight 32 7 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 4, 3 ], [ 6, 5 ] ] ]
+tight 32 8 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 4, 3 ], [ 6, 5 ] ] ]
+!!! 32 9 FAIL inner
+!!! 32 10 FAIL inner
+!!! 32 13 FAIL inner
+!!! 32 14 FAIL inner
+n=32 rec(
+  ("FAIL inner") := 4,
+  ab := 7,
+  nonelem := 13,
+  notBleF := 14,
+  ok := 6,
+  split := 7 )
+!!! 64 21 FAIL inner
+tight 64 41 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 5, 5 ] ] ]
+tight 64 42 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 6, 5 ] ] ]
+tight 64 43 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 6, 5 ] ] ]
+tight 64 46 [ "ok", 4, 2, 1, 2, 0, 1, 1, [ [ 5, 4 ], [ 5, 5 ] ] ]
+!!! 64 134 FAIL inner
+!!! 64 135 FAIL inner
+!!! 64 136 FAIL inner
+!!! 64 137 FAIL inner
+!!! 64 138 FAIL inner
+!!! 64 139 FAIL inner
+!!! 64 152 FAIL inner
+!!! 64 153 FAIL inner
+!!! 64 154 FAIL inner
+n=64 rec(
+  ("FAIL inner") := 10,
+  ab := 11,
+  nonelem := 72,
+  notBleF := 115,
+  ok := 28,
+  split := 31 )
+n=27 rec(
+  ab := 3,
+  notBleF := 2 )
+!!! 81 7 FAIL inner
+!!! 81 8 FAIL inner
+!!! 81 9 FAIL inner
+!!! 81 10 FAIL inner
+n=81 rec(
+  ("FAIL inner") := 4,
+  ab := 5,
+  nonelem := 2,
+  notBleF := 2,
+  split := 2 )
+!!! 243 13 FAIL inner
+!!! 243 14 FAIL inner
+!!! 243 15 FAIL inner
+!!! 243 17 FAIL inner
+!!! 243 18 FAIL inner
+tight 243 22 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 3, 3 ], [ 5, 5 ] ] ]
+n=243 rec(
+  ("FAIL inner") := 5,
+  ab := 7,
+  nonelem := 14,
+  notBleF := 19,
+  ok := 14,
+  split := 8 )
+n=125 rec(
+  ab := 3,
+  notBleF := 2 )
+!!! 625 7 FAIL inner
+!!! 625 8 FAIL inner
+!!! 625 9 FAIL inner
+!!! 625 10 FAIL inner
+n=625 rec(
+  ("FAIL inner") := 4,
+  ab := 5,
+  nonelem := 2,
+  notBleF := 2,
+  split := 2 )
+!!! 3125 18 FAIL inner
+!!! 3125 19 FAIL inner
+!!! 3125 20 FAIL inner
+!!! 3125 22 FAIL inner
+!!! 3125 23 FAIL inner
+tight 3125 27 [ "ok", 3, 2, 1, 2, 0, 0, 0, [ [ 3, 3 ], [ 5, 5 ] ] ]
+n=3125 rec(
+  ("FAIL inner") := 5,
+  ab := 7,
+  nonelem := 14,
+  notBleF := 21,
+  ok := 22,
+  split := 8 )
+DONE

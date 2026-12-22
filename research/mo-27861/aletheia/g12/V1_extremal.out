@@ -1,0 +1,17 @@
+n=8 candidates(|A|<=|P|, pAut, elemZ, nonab)=1 hits=[ [ 3, "equal", 2, 2 ] ]
+n=16 candidates(|A|<=|P|, pAut, elemZ, nonab)=1 hits=[  ]
+n=32 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=64 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=128 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=256 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=27 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=81 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=243 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=729 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=125 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=625 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=3125 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=343 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=2401 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+n=16807 candidates(|A|<=|P|, pAut, elemZ, nonab)=0 hits=[  ]
+DONE

@@ -1,0 +1,5 @@
+p=2 shape=[ 9, 10, 13, 14 ] counterexamples(Phi^p[Phi,S]=H)=[  ]
+p=3 shape=[ 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 17, 18 ] counterexamples(Phi^p[Phi,S]=H)=[ 3, 4, 5, 6, 7, 8, 9 ]
+p=5 shape=[ 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 18, 19, 20, 22, 23 ] counterexamples(Phi^p[Phi,S]=H)=[ 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ]
+p=7 shape=[ 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 22, 24, 25 ] counterexamples(Phi^p[Phi,S]=H)=[ 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 ]
+DONE

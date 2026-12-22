@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "argsSchema": {
+   "properties": {
+    "gen": {
+     "type": "integer"
+    },
+    "tasks": {
+     "items": {
+      "properties": {
+       "brief": {
+        "type": "string"
+       },
+       "generator": {
+        "type": "string"
+       },
+       "id": {
+        "type": "string"
+       },
+       "polarity": {
+        "type": "string"
+       },
+       "reviser": {
+        "type": "string"
+       },
+       "startFile": {
+        "type": "string"
+       },
+       "verifier": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id",
+       "polarity",
+       "brief"
+      ],
+      "type": "object"
+     },
+     "type": "array"
+    }
+   },
+   "required": [
+    "gen",
+    "tasks"
+   ],
+   "type": "object"
+  },
+  "description": "mo-27861 Aletheia round: per task a generator writes a claim+proof (+GAP checks) (or startFile supplies an existing draft), a cross-family verifier audits and runs the checks, a reviser repairs, and a second verification settles it. Agent failures/timeouts are caught per task.",
+  "name": "mo27861-aletheia",
+  "phases": [
+   {
+    "title": "Generate"
+   },
+   {
+    "title": "Verify"
+   },
+   {
+    "title": "Revise"
+   },
+   {
+    "title": "Re-verify"
+   },
+   {
+    "title": "Record"
+   }
+  ]
+ },
+ "operation": "author",
+ "run": "async (ctx) => {\n  const fs = await import(\"node:fs\");\n  const path = await import(\"node:path\");\n  const ROOT = \"C:\\\\Users\\\\hazelmak\\\\.copilot\\\\repos\\\\copilot-worktrees\\\\open-math-agents\\\\hazelmak-shiny-goggles\\\\research\\\\mo-27861\";\n  const AL = path.join(ROOT, \"aletheia\");\n  const gen = ctx.args.gen;\n  const dir = path.join(AL, `g${gen}`);\n  await ctx.step(`mkdir-g${gen}`, () => { fs.mkdirSync(dir, { recursive: true }); return dir; });\n  const ctxText = `PROBLEM (MathOverflow 27861, open): is there a finite group G with Aut(G) not isomorphic to G but Aut^n(G) isomorphic to G for some n >= 2? Lean target: exists finite G, IsEmpty (MulAut G ≃* G) and exists n >= 2 with tower G n ≃* G.\nKNOWN / VERIFIED BACKGROUND: read ${ROOT}\\\\LEARNINGS.md first (round notes, constraint list, and the 'Aletheia verified claims' section), and the verified claim files under ${AL}\\\\g10 (O1_rev.md Fitting-quotient rigidity: G/F(G), G/R(G) invariant on a cycle, Out nilpotent, |O_p(G_{i+1})| = |O_p(G_i)|·|Out G_i|_p/|Z_i|_p; O2_gen.md nilpotent cycles with class<=2 or prime-centre Sylows are only 1 and D8; O3_rev.md prime-centre 2-cycles: Out orders (p,p) or (1,p^2), none of order <= 511). Exhaustive GAP: no plain Aut-cycle with all members of order <= 511; no F_m cycle (F_m(K) = Hom(C_m,Z(K)) : Aut K) with members of order <= 511 (order 256 pending).\nTOOLS: GAP 4.16 at %LOCALAPPDATA%\\\\GAP-4.16.1 ; run as %LOCALAPPDATA%\\\\GAP-4.16.1\\\\runtime\\\\bin\\\\bash.exe --login -c \"timeout -s KILL 900 /opt/gap-4.16.1/gap -q -b -o 8g /cygdrive/c/<path>.g < /dev/null\" (always time-limited; at most 4 GAP processes at once; finish all computations within 60 minutes). Evaluator for tower candidates: py -X utf8 ${ROOT}\\\\evolve\\\\eval.py <file.g> --depth 8 --cap 1000000 --timeout 600. Census data: ${ROOT}\\\\search\\\\out (ag_*.txt lines: n i ok ... |Aut| id...). The machine is SHARED: never kill processes you did not start; no killing by name.\nWrite only inside ${dir}.`;\n  const vSchema = { type: \"object\", required: [\"verdict\", \"summary\"], properties: { verdict: { type: \"string\" }, summary: { type: \"string\" }, fatal: { type: \"string\" } } };\n  const gSchema = { type: \"object\", required: [\"claim\", \"file\", \"status\"], properties: { claim: { type: \"string\" }, file: { type: \"string\" }, status: { type: \"string\" } } };\n  const safe = async (p, o) => { try { return await ctx.agent(p, o); } catch (e) { return null; } };\n  const results = await ctx.parallel(ctx.args.tasks.map((t) => async () => {\n    const base = path.join(dir, t.id);\n    const opt = (m, label, schema) => { const o = { label, schema, timeoutSeconds: 5400 }; if (m) o.model = m; return o; };\n    let g;\n    if (t.startFile) {\n      g = { claim: t.brief, file: t.startFile, status: \"draft\" };\n    } else {\n      ctx.phase(\"Generate\");\n      g = await safe(`${ctxText}\nROLE: GENERATOR (${t.polarity}). Task brief: ${t.brief}\nProduce ONE precise mathematical claim that advances the problem in your polarity (construct: an explicit group/family with a rigorous argument for Aut^n(G) = G, or a reduction of the existence question to a sharper verifiable condition; obstruct: a new necessary condition / non-existence theorem for a class of groups that rules out cycles, with complete proof). Prefer a claim you can PROVE fully and CHECK computationally on small cases. Write ${base}_gen.md with: Claim, Proof (complete, every step justified, cite standard results precisely), Computational checks (GAP scripts saved as ${base}_check*.g and their outputs, which you must actually run), and Relevance. Return claim (one paragraph), file (absolute path of the .md), status (proved / partial / failed).`, opt(t.generator, `g${gen}-${t.id}-gen`, gSchema));\n    }\n    if (!g) return { id: t.id, polarity: t.polarity, verdict: \"gen-failed\" };\n    ctx.phase(\"Verify\");\n    const vPrompt = (which, k) => `${ctxText}\nROLE: VERIFIER (independent, sceptical). Read ${which}. Check every proof step; re-run the GAP checks yourself (or lighter versions if they are long) and add your own counter-checks (small cases, edge cases, a brute-force search for counterexamples to the claim). Write ${base}_ver${k}.md with numbered findings (fatal / serious / fixable / cosmetic). Return verdict: correct (fully proved and checks pass), fixable (true but proof has repairable gaps; list them), false (give counterexample), or trivial_or_known (correct but already in the background list / literature); summary: one paragraph; fatal: the most serious issue or empty.`;\n    const v1 = await safe(vPrompt(g.file, 1), opt(t.verifier, `g${gen}-${t.id}-ver1`, vSchema));\n    const final = { gen: g, v1 };\n    if (v1 && v1.verdict !== \"correct\" && v1.verdict !== \"trivial_or_known\") {\n      ctx.phase(\"Revise\");\n      const r = await safe(`${ctxText}\nROLE: REVISER. The claim is in ${g.file}; the verifier's report is ${base}_ver1.md (verdict ${v1.verdict}: ${v1.summary}). If the claim is false, weaken it to the strongest true statement the evidence supports; if fixable, repair every gap. Re-run the checks. Write ${base}_rev.md (same structure). Return claim, file (absolute path of ${base}_rev.md), status.`, opt(t.reviser, `g${gen}-${t.id}-rev`, gSchema));\n      final.rev = r;\n      if (r) {\n        ctx.phase(\"Re-verify\");\n        final.v2 = await safe(vPrompt(r.file, 2), opt(t.verifier, `g${gen}-${t.id}-ver2`, vSchema));\n      }\n    }\n    const lastV = final.v2 || final.v1;\n    return { id: t.id, polarity: t.polarity, claim: (final.rev || g).claim, file: (final.rev || g).file, verdict: lastV ? lastV.verdict : \"unverified\", summary: lastV ? lastV.summary : \"\", models: { gen: t.startFile ? \"draft\" : (t.generator || \"default\"), ver: t.verifier || \"default\", rev: t.reviser || \"default\" } };\n  }));\n  ctx.phase(\"Record\");\n  const rec = await ctx.step(`record-g${gen}`, () => {\n    const rows = results.filter(Boolean).map((r) => ({ gen, ...r }));\n    fs.appendFileSync(path.join(AL, \"claims.jsonl\"), rows.map((r) => JSON.stringify(r)).join(\"\\n\") + \"\\n\");\n    const verified = rows.filter((r) => r.verdict === \"correct\").length;\n    return { gen, n: rows.length, verified, rows: rows.map((r) => ({ id: r.id, verdict: r.verdict, claim: (r.claim || \"\").slice(0, 600) })) };\n  });\n  ctx.log(JSON.stringify(rec));\n  return rec;\n}"
+}

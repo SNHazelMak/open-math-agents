@@ -1,0 +1,12 @@
+GAP 4.16.1 abelian check
+phi512 256 autC512 [ 2, 128 ]
+C2xC128 |Aut| 256 inv [ 2, 2, 2, 16 ]
+C4xC16 |Aut| 256 inv [ 2, 2, 2, 2 ]
+C4xC16 |AutAut| 16384 iso false
+HIT order 64 id [ 64, 26 ] inv [ 4, 16 ]
+HIT order 256 id [ 256, 537 ] inv [ 2, 128 ]
+HIT order 512 id [ 512, 1 ] inv [ 512 ]
+# AllSmallGroups stopped at order 1024 (not in the library). Orders <= 512
+# produced exactly the three hits above. The classification for all orders is
+# the Hillar-Rhea argument in O4r_gen.md; O4r_abelian2.g repeats the <= 512
+# census without the order-1024 call.

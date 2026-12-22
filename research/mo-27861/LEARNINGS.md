@@ -5,7 +5,7 @@ there is a finite G with `IsEmpty (MulAut G ≃* G)` and `Aut^n(G) ≃* G` for s
 Deliverable: `proofs/mo-27861.lean` proving `OMA.solution` (witness) or `OMA.disproof`.
 
 Last upstream check: 2026-12-21 10:30 PT (REST + API; see Phase 0).
-Last literature check: 2026-12-21 (arXiv, zbMATH API, MO 27861 in full + linked MO answers, MSE, Kourovka v52; `notes/lit/dossier_2026-12-21.md`).
+Last literature check: 2026-12-22 (arXiv/web search + MO 27861 thread: no new finite-group result; only Halevi–Kaplan arXiv:2609.12010, infinite centreless tower of length κ⁺ answering a Thomas question, irrelevant to the finite periodic case). Previous: 2026-12-21 (arXiv, zbMATH API, MO 27861 in full + linked MO answers, MSE, Kourovka v52; `notes/lit/dossier_2026-12-21.md`).
 
 ## Phase 0 (2026-12-21, before any paid run)
 
@@ -315,3 +315,11 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
 - **23:08 merged-reduction harvest check (coordinator lesson from oeis-a366724):** in the upstream/main snapshot 74f0e35991b (2026-12-22 06:48 UTC), only statements/mo-27861.lean mentions 27861. There are **no merged reductions/mo-27861.R*.lean** files. The API reports stepsTotal 0, steps empty, steps_next null; reductionFile `reductions/mo-27861.R1.lean` is the next-slot name, not an existing file. Nothing to harvest. `git fetch upstream main` returned **429 (rate-limited)**, so I backed off GitHub. Re-check when a reduction appears.
 
 - **2026-12-22 00:35, model policy (user-directed):** Gemini is dropped entirely, with no further retries. The 3rd and 4th families are grok-4.7 and mai-code-2, alongside claude-opus-5.5 and gpt-6.3-astra.
+
+## Pipeline adoption (2026-12-22, coordinator child_pipeline.md)
+- Adopted: next round launches as soon as the previous run completes (automation 67fcd240 rewritten as watchdog + light upstream check); `ledger.csv` created and backfilled (rounds 1–11 + free GAP rows; total paid **11,902 cr** — an earlier message to the coordinator said 10,527, corrected); kill/switch after **3** flat rounds.
+- Mechanical screen: new workflow **`mo27861-aletheia-s`** — generator must also write `<id>_screen.g` (self-contained GAP, prints `SCREEN PASS`/`SCREEN FAIL`); the workflow runs it directly (no LLM) before the verifier; failing drafts skip the verifier and go to the reviser, whose revised screen is re-run before re-verification. Used from round 13.
+- Wiki: `/api/problem/mo-27861` = statement only; failures for target empty before our posts. Python urllib is Cloudflare-blocked (1010); curl.exe works. Posted 3 failure reports (982ce181…, 9f66a90c…, d8447436…; sources `wiki_failures/f1..f3.json`). **Mistake:** a curl probe accidentally posted one junk report (kind known_barrier, strategy/breaks_at "test"); reports are permanent — probe with GET only.
+- Round 12 note: a grok-4.7 reviser hit the 5400 s agent timeout (cancelled, caught by `safe`); grok is slow on long GAP-heavy revisions.
+- Upstream light check 10:24: proofs/mo-27861.lean 404 (control 200), 0 open PRs, API solution null.
+- Search: ag 513–1023 still running (PIDs 14228 34856 17016 30964 alive); contiguous R = 511, no nontrivial cycles.
