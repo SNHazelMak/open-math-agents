@@ -7,7 +7,7 @@ all be isomorphic? Lean target `OMA.S_mo_163306.main` (an existence statement: `
 Counters: `round` = overall generation counter (stop at 30); `flat_arch` = consecutive flat rounds on the current
 architecture (switch at 5 per the user; the playbook recommends 3 when the metric is provably stuck).
 
-Last literature check: 2026-12-21 (MO 163306 question + all 5 comments via SE API; Left to Solve agent.txt notes; web/arXiv search 11:50 local: no papers or answers beyond the MO thread)
+Last literature check: 2026-12-22 (MO thread unchanged: still 0 answers. New related find: Kourovka Problem 20.21 (Conder, attributed to Verret) is the index-12 analogue with K ≅ L, G/K ≅ C12 and G/L ≅ A4; mo-163306 is its 2-part/Sylow analogue. arXiv:2601.01080 (Chinyere, Jan 2026) claimed a non-existence proof for 20.21 but was WITHDRAWN (error in §3.4), so there is no usable result. Our order-3 "cycling automorphism" YES routes are exactly the A4-type symmetry. Previous: 2026-12-21 (MO 163306 question + all 5 comments via SE API; Left to Solve agent.txt notes; web/arXiv search 11:50 local: no papers or answers beyond the MO thread)
 Last upstream check: 2026-12-21 18:40 UTC (see Phase 0)
 
 ## 2026-12-21 Phase 0: due diligence (no paid runs)
