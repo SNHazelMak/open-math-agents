@@ -1,0 +1,18 @@
+stage1 survivors 84755
+stage1 with h>=2^39: 0
+stage1 h>=2^39 by order: []
+stage1 outside 256/384 with h>=2^40 and s/n>2^39: 0
+stage3-input rows 84755
+recomputed keep a<=39 76160 a<=80 76160
+non-256/384 truncation discrepancies 0
+LA_TRUNC any order 0 by order []
+stage2 file rows 76160
+stage3 rows 6367 survivors 3484 badlines 0
+stage3 orders 256/384: 0
+stage2 non-256/384 missing from stage3 0 extra 0
+stage4 distinct keys 3484 badlines 0 cycle-true 0
+duplicate keys 279 disagreements 0
+stage3 survivors missing from stage4 0
+missing by order []
+stage4 keys not in stage3 survivors 0
+reasons {'G': 340, 'A': 203, 'I': 1819, 'O1': 1122}

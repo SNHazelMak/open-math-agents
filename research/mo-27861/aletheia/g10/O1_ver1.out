@@ -1,0 +1,92 @@
+
+Checking order 1
+Checking order 2
+Checking order 3
+Checking order 4
+Checking order 5
+Checking order 6
+Checking order 7
+Checking order 8
+First radical p-core exception: [ 8, 4 ] p=[ 3 ]
+Checking order 9
+Checking order 10
+Checking order 11
+Checking order 12
+Checking order 13
+Checking order 14
+Checking order 15
+Checking order 16
+Checking order 17
+Checking order 18
+Checking order 19
+Checking order 20
+Checking order 21
+Checking order 22
+Checking order 23
+Checking order 24
+Checking order 25
+Checking order 26
+Checking order 27
+Checking order 28
+Checking order 29
+Checking order 30
+Checking order 31
+Checking order 32
+Checking order 33
+Checking order 34
+Checking order 35
+Checking order 36
+Checking order 37
+Checking order 38
+Checking order 39
+Checking order 40
+Checking order 41
+Checking order 42
+Checking order 43
+Checking order 44
+Checking order 45
+Checking order 46
+Checking order 47
+Checking order 48
+Checking order 49
+Checking order 50
+Checking order 51
+Checking order 52
+Checking order 53
+Checking order 54
+Checking order 55
+Checking order 56
+Checking order 57
+Checking order 58
+Checking order 59
+Checking order 60
+Checking order 61
+Checking order 62
+Checking order 63
+Checking order 64
+Checking order 65
+Checking order 66
+Checking order 67
+Checking order 68
+Checking order 69
+Checking order 70
+Checking order 71
+Checking order 72
+Checking order 73
+Checking order 74
+Checking order 75
+Checking order 76
+Checking order 77
+Checking order 78
+Checking order 79
+Checking order 80
+All groups through order 80: [ 723, 691, 1, 442, 699, 159, 10, 1 ]
+A4: [ 12, 24, false, true, 1, false ]
+SL(2,5): [ 120, 120, false, false, 2, false ]
+GL(2,5): [ 480, 480, true, true, 2, false ]
+A5 x A5: [ 3600, 28800, false, false, 1, false ]
+A5 x C4: [ 240, 240, false, false, 1, false ]
+S5 x C2: [ 240, 240, true, true, 1, true ]
+S6 x C2: [ 1440, 2880, false, false, 1, false ]
+M11 x D8: [ 63360, 63360, true, true, 1, true ]
+All checks completed: [ 731, 695, 5, 445, 709, 160, 12, 8 ]

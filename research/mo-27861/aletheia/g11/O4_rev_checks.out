@@ -1,0 +1,19 @@
+O4_check1.g: 84755 fresh, distinct rows, equal to original set; SHA256 of lexicographically sorted LF rows excluding comments: dbc95ae3cfc089e750081dab8564a347fb8be43b85acbf29e696c7f15da1b0f8
+max h: 134217728
+O4_check3.g: 84755 fresh, distinct rows, equal to original set; SHA256 of lexicographically sorted LF rows excluding comments: c56b9cbeb497bb8172c6eefa35515cec3b492bb54f3edf557f9af0d79e1dc731
+O4_check4.g: 6367 fresh, distinct rows, equal to original set; SHA256 of lexicographically sorted LF rows excluding comments: b7859a32a3bf3c505b6831f03b1e5ec58343b2759462b0852e06824f20a2cff0
+O4_check6.g: 3484 fresh, distinct rows, equal to original set; SHA256 of lexicographically sorted LF rows excluding comments: 48e55a90f5296d432cd32577d0fd843add1fd9d2ea66a3957dbd58bad2d1c5db
+duplicate original rows: 279 fresh hits: 0
+O4_check2 matches
+O4_check7 matches
+O4v_lemmas matches
+O4v_spot matches
+O4v_audit matches
+O4_extract matches
+O4_filter matches
+O4_summary matches
+Fresh stage 2, using h.bit_length() as exponent bound: 76160 rows, identical set including role labels
+stage-3 survivors: 3484 decided by stage 4: 3484 {'|Aut Aut G| != n': 203, 'I': 1819, 'Gaschuetz': 340, 'O1': 1122}
+rows with |Aut(Aut G)| = n: []
+residual: 0 by order: []
+DONE

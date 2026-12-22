@@ -1,0 +1,29 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g10/C1_check1b.g:88
+      " U(n) tensor Z/Ebd =", SortedList(Filtered(List(ab, a -> Gcd(a, Ebd)), \
+x -> x > 1)),
+                                                                       ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g10/C1_check1b.g:90
+      " match=", SortedList(Filtered(List(ab, a -> Gcd(a, Ebd)), x -> x > 1)) \
+= SortedList(AbelianInvariants(AbelianGroup(ts))));
+                                                          ^^^
+Error, reached the pre-set memory limit
+(change it with the -o command line option)
+*[1] hash!.NumberKeys := hash!.NumberKeys + 1;
+   @ /opt/gap-4.16.1/lib/dict.gi:766
+ [2] HashDictAddDictionary( hash, oldKeyArray[i], oldValueArray[i] );
+   @ /opt/gap-4.16.1/lib/dict.gi:853
+ [3] DoubleHashDictSize( hash );
+   @ /opt/gap-4.16.1/lib/dict.gi:771
+ [4] AddDictionary( dict, img, Length( orb ) );
+   @ /opt/gap-4.16.1/lib/grppcaut.gi:123
+ [5] VectorStabilizerByFactors( translate.permgroup, translate.permgens, 
+ oper, translate.pairgens, v )
+   @ /opt/gap-4.16.1/lib/grppcaut.gi:327
+...  at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/C1_check1b.g:110
+you can 'return;'
+[1m[34m[0m[31m

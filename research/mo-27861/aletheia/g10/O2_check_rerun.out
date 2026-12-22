@@ -1,0 +1,14 @@
+GAP 4.16.1
+n=8 class2=2 noncyclicZ=0 equality [id,Z(A),class(A),|Aut A|]=[ [ 3, [ 2 ], 2, 8 ] ]
+n=16 class2=6 noncyclicZ=4 equality [id,Z(A),class(A),|Aut A|]=[ [ 6, [ 2, 2 ], 2, 64 ] ]
+n=32 class2=26 noncyclicZ=22 equality [id,Z(A),class(A),|Aut A|]=[ [ 17, [ 2, 4 ], 2, 768 ] ]
+n=64 class2=117 noncyclicZ=110 equality [id,Z(A),class(A),|Aut A|]=[ [ 51, [ 2, 8 ], 2, 1536 ] ]
+n=128 class2=947 noncyclicZ=938 equality [id,Z(A),class(A),|Aut A|]=[ [ 160, [ 2, 16 ], 2, 3072 ] ]
+n=27 class2=2 noncyclicZ=0 equality [id,Z(A),class(A),|Aut A|]=[  ]
+n=81 class2=6 noncyclicZ=4 equality [id,Z(A),class(A),|Aut A|]=[  ]
+n=243 class2=28 noncyclicZ=24 equality [id,Z(A),class(A),|Aut A|]=[  ]
+n=729 class2=133 noncyclicZ=126 equality [id,Z(A),class(A),|Aut A|]=[  ]
+n=125 class2=2 noncyclicZ=0 equality [id,Z(A),class(A),|Aut A|]=[  ]
+n=625 class2=6 noncyclicZ=4 equality [id,Z(A),class(A),|Aut A|]=[  ]
+n=343 class2=2 noncyclicZ=0 equality [id,Z(A),class(A),|Aut A|]=[  ]
+PASS

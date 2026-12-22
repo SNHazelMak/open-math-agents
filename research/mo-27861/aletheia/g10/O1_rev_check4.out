@@ -1,0 +1,12 @@
+GAP 4.16.1
+A4 |G|=12 |A|=24 |G/F|=3 |A/F|=6 eqF=false |G/R|=1 |A/R|=1 eqR=true |Out|=
+2 OutSol=true Inn*R(A)=A=true p-core mismatch=[ 2 ]
+Q8 |G|=8 |A|=24 |G/F|=1 |A/F|=6 eqF=false |G/R|=1 |A/R|=1 eqR=true |Out|=
+6 OutSol=true Inn*R(A)=A=true p-core mismatch=[ 3 ]
+S3 |G|=6 |A|=6 |G/F|=2 |A/F|=2 eqF=true |G/R|=1 |A/R|=1 eqR=true |Out|=
+1 OutSol=true Inn*R(A)=A=true p-core mismatch=[  ]
+S6xC2 |G|=1440 |A|=2880 |G/F|=720 |A/F|=1440 eqF=false |G/R|=720 |A/R|=
+1440 eqR=false |Out|=4 OutSol=true Inn*R(A)=A=false p-core mismatch=[ 2 ]
+D8 |G|=8 |A|=8 |G/F|=1 |A/F|=1 eqF=true |G/R|=1 |A/R|=1 eqR=true |Out|=
+2 OutSol=true Inn*R(A)=A=true p-core mismatch=[  ]
+DONE

@@ -1,0 +1,16 @@
+GAP 4.16.1
+through 10 eq 1 T-tests 0 bad [  ]
+through 20 eq 5 T-tests 3 bad [  ]
+through 30 eq 13 T-tests 10 bad [  ]
+through 40 eq 17 T-tests 14 bad [  ]
+through 50 eq 47 T-tests 41 bad [  ]
+through 60 eq 52 T-tests 45 bad [  ]
+through 70 eq 53 T-tests 46 bad [  ]
+through 80 eq 71 T-tests 64 bad [  ]
+through 90 eq 76 T-tests 69 bad [  ]
+through 100 eq 216 T-tests 201 bad [  ]
+through 110 eq 222 T-tests 206 bad [  ]
+inequality failures: [  ]
+equality cases 222, with D cap H = 1: 212, section-1 failures: [  ]
+formula (1) tests with H<>1: 206, failures: [  ]
+DONE

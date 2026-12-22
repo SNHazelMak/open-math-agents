@@ -1,0 +1,34 @@
+GAP 4.16.1 lemmas [ 64, 128, 192 ]
+order 64 [ [ "groups", 27 ], [ "T2", 10 ], [ "T2bad", 0 ], [ "Tfix", 22 ], 
+  [ "Tfixbad", 0 ], [ "TV", 22 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 0 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 128 [ [ "groups", 148 ], [ "T2", 49 ], [ "T2bad", 0 ], [ "Tfix", 124 ], 
+  [ "Tfixbad", 0 ], [ "TV", 124 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 0 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+SPLIT_PPOW [ 192, 944 ] out=4
+BAD_T7 [ 192, 1000 ] out=8
+SPLIT_PPOW [ 192, 1000 ] out=8
+SPLIT_PPOW [ 192, 1001 ] out=4
+BAD_T7 [ 192, 1002 ] out=8
+SPLIT_PPOW [ 192, 1002 ] out=8
+order 192 [ [ "groups", 325 ], [ "T2", 101 ], [ "T2bad", 0 ], [ "Tfix", 280 ],
+  [ "Tfixbad", 0 ], [ "TV", 280 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 5 ], [ "T6bad", 0 ], [ "T7", 4 ], [ "T7bad", 2 ], 
+  [ "half", 0 ] ]
+DONE rec(
+  T2 := 101,
+  T2bad := 0,
+  T4 := 0,
+  T4bad := 0,
+  T6 := 5,
+  T6bad := 0,
+  T7 := 4,
+  T7bad := 2,
+  TV := 280,
+  TVbad := 0,
+  Tfix := 280,
+  Tfixbad := 0,
+  groups := 325,
+  half := 0 )

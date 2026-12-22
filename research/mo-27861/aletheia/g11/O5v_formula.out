@@ -1,0 +1,5 @@
+GAP 4.16.1
+inequality failures: [  ]
+equality cases 1444, with D cap H = 1: 1394, section-1 failures: [  ]
+formula (1) tests with H<>1: 1382, failures: [  ]
+DONE

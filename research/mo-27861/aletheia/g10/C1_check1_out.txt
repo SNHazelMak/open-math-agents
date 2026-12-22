@@ -1,0 +1,23 @@
+(a) Hol(C_n) completeness
+n=3 cond=true |H|=6 |Aut H|=6 Z=1 H^ab=[ 2 ] U(n)=[ 2 ]
+n=5 cond=true |H|=20 |Aut H|=20 Z=1 H^ab=[ 4 ] U(n)=[ 4 ]
+n=7 cond=true |H|=42 |Aut H|=42 Z=1 H^ab=[ 2, 3 ] U(n)=[ 2, 3 ]
+n=11 cond=true |H|=110 |Aut H|=110 Z=1 H^ab=[ 2, 5 ] U(n)=[ 2, 5 ]
+n=13 cond=true |H|=156 |Aut H|=156 Z=1 H^ab=[ 3, 4 ] U(n)=[ 3, 4 ]
+n=15 cond=true |H|=120 |Aut H|=120 Z=1 H^ab=[ 2, 4 ] U(n)=[ 2, 4 ]
+n=33 cond=true |H|=660 |Aut H|=660 Z=1 H^ab=[ 2, 2, 5 ] U(n)=[ 2, 2, 5 ]
+n=35 cond=true |H|=840 |Aut H|=840 Z=1 H^ab=[ 2, 3, 4 ] U(n)=[ 2, 3, 4 ]
+n=51 cond=true |H|=1632 |Aut H|=1632 Z=1 H^ab=[ 2, 16 ] U(n)=[ 2, 16 ]
+n=65 cond=true |H|=3120 |Aut H|=3120 Z=1 H^ab=[ 3, 4, 4 ] U(n)=[ 3, 4, 4 ]
+n=77 cond=true |H|=4620 |Aut H|=4620 Z=1 H^ab=[ 2, 2, 3, 5 ] U(n)=[ 2, 2, 3, 5\
+ ]
+n=21 cond=false |H|=252 |Aut H|=252 Z=1 H^ab=[ 2, 2, 3 ] U(n)=[ 2, 2, 3 ]
+n=39 cond=false |H|=936 |Aut H|=936 Z=1 H^ab=[ 2, 3, 4 ] U(n)=[ 2, 3, 4 ]
+n=55 cond=false |H|=2200 |Aut H|=2200 Z=1 H^ab=[ 2, 4, 5 ] U(n)=[ 2, 4, 5 ]
+(b) Aut(Hol(C_n) x K) vs Hol(C_n) x F_T(K)
+n=15 T=[ 2, 4 ] K=[ 4, 1 ] |Aut(HxK)|=1920 |H x F_T(K)|=1920 iso=true
+n=15 T=[ 2, 4 ] K=[ 4, 2 ] |Aut(HxK)|=11520 |H x F_T(K)|=11520 iso=true
+n=15 T=[ 2, 4 ] K=[ 6, 2 ] |Aut(HxK)|=960 |H x F_T(K)|=960 iso=true
+n=15 T=[ 2, 4 ] K=[ 8, 3 ] |Aut(HxK)|=3840 |H x F_T(K)|=3840 iso=true
+n=15 T=[ 2, 4 ] K=[ 8, 4 ] |Aut(HxK)|=11520 |H x F_T(K)|=11520 iso=true
+n=15 T=[ 2, 4 ] K=[ 12, 2 ] |Aut(HxK)|=3840 |H x F_T(K)|=3840 iso=true

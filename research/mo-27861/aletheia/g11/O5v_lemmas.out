@@ -1,0 +1,25 @@
+GAP 4.16.1
+order 4 done: s3 [ 6, 0 ] s4 direct [ 6, 0 ] (2) [ 4, 0 ] nonnilpotent T 0
+order 8 done: s3 [ 34, 0 ] s4 direct [ 34, 0 ] (2) [ 27, 0 ] nonnilpotent T 7
+order 16 done: s3 [ 192, 0 ] s4 direct [ 192, 0 ] (2) [ 171, 0 ] nonnilpotent T 67
+order 9 done: s3 [ 195, 0 ] s4 direct [ 195, 0 ] (2) [ 172, 0 ] nonnilpotent T 71
+order 27 done: s3 [ 206, 0 ] s4 direct [ 206, 0 ] (2) [ 178, 0 ] nonnilpotent T 111
+order 25 done: s3 [ 209, 0 ] s4 direct [ 209, 0 ] (2) [ 179, 0 ] nonnilpotent T 117
+order 32 done: s3 [ 1431, 0 ] s4 direct [ 1376, 0 ] (2) [ 1350, 0 ] nonnilpotent T 626
+s3 failures: [  ]
+s4 direct failures: [  ]
+(2) failures: [  ]
+Error, <n> must be a positive integer
+*[1] Error( "<n> must be a positive integer" );
+   @ /opt/gap-4.16.1/lib/integer.gi:1003
+ [2] LogInt( n, p )
+   @ /opt/gap-4.16.1/lib/integer.gi:1187
+ [3] SmallestRootInt( n )
+   @ /opt/gap-4.16.1/lib/integer.gi:697
+ [4] FactorsInt( ns[1] )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g11/O5v_lemmas.g:48
+<function "RunExp">( <arguments> )
+ called from read-eval loop at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g11/O5v_lemmas.g:61
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+[1m[34m[0m[31m

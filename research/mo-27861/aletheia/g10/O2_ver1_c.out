@@ -1,0 +1,40 @@
+GAP 4.16.1
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:12
+  bs := List(Filtered([1..2^(a+1)], IsOddInt), u -> GroupHomomorphismByImages(P,P,[x,y],[x^u,y]));
+                                                                              ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:12
+  bs := List(Filtered([1..2^(a+1)], IsOddInt), u -> GroupHomomorphismByImages(P,P,[x,y],[x^u,y]));
+                                                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:12
+  bs := List(Filtered([1..2^(a+1)], IsOddInt), u -> GroupHomomorphismByImages(P,P,[x,y],[x^u,y]));
+                                                                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:12
+  bs := List(Filtered([1..2^(a+1)], IsOddInt), u -> GroupHomomorphismByImages(P,P,[x,y],[x^u,y]));
+                                                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:12
+  bs := List(Filtered([1..2^(a+1)], IsOddInt), u -> GroupHomomorphismByImages(P,P,[x,y],[x^u,y]));
+                                                                                         ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:12
+  bs := List(Filtered([1..2^(a+1)], IsOddInt), u -> GroupHomomorphismByImages(P,P,[x,y],[x^u,y]));
+                                                                                             ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:18
+        and ForAll(GeneratorsOfGroup(B), g -> g*c = c*g and g*c2 = c2*g) and c <> c2
+                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:18
+        and ForAll(GeneratorsOfGroup(B), g -> g*c = c*g and g*c2 = c2*g) and c <> c2
+                                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:18
+        and ForAll(GeneratorsOfGroup(B), g -> g*c = c*g and g*c2 = c2*g) and c <> c2
+                                                              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c.g:18
+        and ForAll(GeneratorsOfGroup(B), g -> g*c = c*g and g*c2 = c2*g) and c <> c2
+                                                                   ^^
+a=2 |P|=16 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 2 ]
+a=3 |P|=32 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 4 ]
+a=4 |P|=64 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 8 ]
+a=5 |P|=128 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 16 ]
+a=6 |P|=256 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 32 ]
+a=7 |P|=512 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 64 ]
+a=8 |P|=1024 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 128 ]
+a=9 |P|=2048 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 256 ]
+a=10 |P|=4096 gens ok=true class(Aut)=2 Z(Aut)=[ 2, 512 ]

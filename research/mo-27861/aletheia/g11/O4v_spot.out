@@ -1,0 +1,20 @@
+128 939 expect G got G s 2048=2048 c 16=16 extra 0
+128 406 expect G got G s 2048=2048 c 16=16 extra 0
+64 21 expect G got G s 512=512 c 8=8 extra 0
+480 607 expect O1 got O1 s 7680=7680 c 64=64 extra 0
+320 439 expect O1 got O1 s 5120=5120 c 64=64 extra 0
+480 296 expect O1 got O1 s 1920=1920 c 4=4 extra 0
+192 1193 expect I got I s 3072=3072 c 16=16 extra 100663296
+288 386 expect I got I s 576=576 c 4=4 extra 4608
+128 245 expect I got I s 1024=1024 c 16=16 extra 16777216
+64 69 expect A got A s 512=512 c 512=512 extra 699612310033197642547200
+stage3 recheck order<=96 200 mismatches [  ]
+id 8 3 |Aut| 8
+id 16 8 |Aut| 16
+id 27 3 |Aut| 432
+ZGL 2 1
+ZGL 3 2
+ZGL 5 4
+ZGL 7 6
+ZGL 11 10
+DONE

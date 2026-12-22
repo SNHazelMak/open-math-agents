@@ -1,0 +1,8 @@
+GAP 4.16.1
+groups 2..127, centreless, centreless through 63: [ 1267, 95, 38 ]
+nonabelian 2-part of nilpotent quotient up to 63: [  ]
+odd abelianization (n,i,|Aut|) through 127: [ [ 12, 3, 24 ], [ 21, 1, 42 ], [ 39, 1, 156 ], [ 48, 3, 384 ], [ 48, 50, 5760 ], [ 55, 1, 110 ], [ 56, 11, 168 ], [ 57, 1, 342 ], 
+  [ 60, 5, 120 ], [ 75, 2, 1200 ], [ 80, 49, 960 ], [ 84, 11, 504 ], [ 93, 1, 930 ], [ 111, 1, 1332 ] ]
+complete among them: [  ]
+noncyclic odd p-groups through 85: 21, with p-group Aut: [  ]
+DONE

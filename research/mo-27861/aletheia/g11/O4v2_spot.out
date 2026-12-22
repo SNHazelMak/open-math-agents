@@ -1,0 +1,12 @@
+64 95 expect G got G s 1024=1024 c 16=16 extra 0
+64 112 expect G got G s 512=512 c 8=8 extra 0
+144 55 expect O1 got O1 s 576=576 c 4=4 extra 0
+160 12 expect O1 got O1 s 640=640 c 8=8 extra 0
+64 75 expect I got I s 1024=1024 c 32=32 extra 33554432
+128 129 expect I got I s 512=512 c 16=16 extra 512
+320 179 expect A got A s 640=640 c 8=8 extra 7680
+320 215 expect A got A s 640=640 c 8=8 extra 7680
+8 3 expect D8 got A s 8=8 c 2=2 extra 8
+stage3 order<=96 checked 200 |Aut| or |ZAut| mismatches [  ]
+C2^4 |Aut| 20160 |ZAut| 1
+DONE

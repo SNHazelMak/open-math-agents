@@ -1,0 +1,7 @@
+
+T1 alone extra: [ 240, 89 ] -> [ 240, 189 ]
+T1 alone extra: [ 240, 90 ] -> [ 240, 189 ]
+[nodes, pairs, T1 only, T1+T2, T1+T2+S, fixed] [ 4099, 606, 198, 196, 196, 10 ]
+S5 x C2: [fixed, P<>W, P~W, P.W intersection order, W direct complement to K] [ true, true, true, 60, true ]
+M11 x D8: [perfect D, R(D)=1, |D|, |Aut D|, |Aut H|, |Aut G|] [ true, true, 7920, 7920, 8, 63360 ]
+DONE

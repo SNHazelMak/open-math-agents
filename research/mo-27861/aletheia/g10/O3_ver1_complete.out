@@ -1,0 +1,7 @@
+start
+H=S4 |H|=24 |OutH|=1 |Hom(H,C2)|=2 |AutK|=48 AutK~K=true
+H=S5 |H|=120 |OutH|=1 |Hom(H,C2)|=2 |AutK|=240 AutK~K=true
+H=C7 : C6 |H|=42 |OutH|=1 |Hom(H,C2)|=2 |AutK|=84 AutK~K=true
+H=C5 : C4 |H|=20 |OutH|=1 |Hom(H,C2)|=2 |AutK|=40 AutK~K=true
+H=S6 |H|=720 |OutH|=2 |Hom(H,C2)|=2 |AutK|=2880 AutK~K=false
+DONE

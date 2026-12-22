@@ -1,0 +1,38 @@
+GAP 4.16.1
+SmallGroup[ 8, 3 ] |G|=8 |Z|=2 fixed=true |Out|=2 |G/F|=1 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 12, 4 ] |G|=12 |Z|=2 fixed=true |Out|=2 |G/F|=2 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 40, 12 ] |G|=40 |Z|=2 fixed=true |Out|=2 |G/F|=4 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 48, 48 ] |G|=48 |Z|=2 fixed=true |Out|=2 |G/F|=6 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 84, 7 ] |G|=84 |Z|=2 fixed=true |Out|=2 |G/F|=6 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 108, 26 ] |G|=108 |Z|=2 fixed=true |Out|=2 |G/F|=2 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 220, 7 ] |G|=220 |Z|=2 fixed=true |Out|=2 |G/F|=10 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 240, 189 ] |G|=240 |Z|=2 fixed=true |Out|=2 |G/F|=120 |G/R|=
+120 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 312, 45 ] |G|=312 |Z|=2 fixed=true |Out|=2 |G/F|=12 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 432, 533 ] |G|=432 |Z|=2 fixed=true |Out|=2 |G/F|=6 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 640, 21536 ] |G|=640 |Z|=2 fixed=true |Out|=2 |G/F|=20 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 864, 4661 ] |G|=864 |Z|=2 fixed=true |Out|=2 |G/F|=48 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 24, 12 ] |G|=24 |Z|=1 fixed=true |Out|=1 |G/F|=6 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 42, 1 ] |G|=42 |Z|=1 fixed=true |Out|=1 |G/F|=6 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 120, 34 ] |G|=120 |Z|=1 fixed=true |Out|=1 |G/F|=120 |G/R|=
+120 T1=true OutNilp=true T2=true T3=true T4=true
+SmallGroup[ 168, 43 ] |G|=168 |Z|=1 fixed=true |Out|=1 |G/F|=21 |G/R|=
+1 T1=true OutNilp=true T2=true T3=true T4=true
+S7xC2 |G|=10080 |Z|=2 fixed=true |Out|=2 |G/F|=5040 |G/R|=
+5040 T1=true OutNilp=true T2=true T3=true T4=true
+S6xC2 |G|=1440 |Z|=2 fixed=false |Out|=4 |G/F|=720 |G/R|=
+720 T1=false OutNilp=true T2=true T3=false T4=false
+DONE

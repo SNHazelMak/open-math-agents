@@ -1,0 +1,9 @@
+GAP 4.16.1
+noncyclic p-groups with nilpotent Aut: 255, non-p Aut among them: [  ]
+centreless (incl. trivial) <=127: 95
+complete <=127 [n,i,|K^ab|]: [ [ 6, 1, 2 ], [ 20, 3, 4 ], [ 24, 12, 2 ], [ 42, 1, 6 ], [ 54, 6, 6 ], [ 110, 1, 10 ], [ 120, 34, 2 ], [ 120, 36, 8 ] ]
+complete with odd abelianization: [  ]
+odd abelianization count: 14
+centreless <=63 with nonabelian Sylow 2 in K/gamma_infty: [  ]
+twist: eligible 199, pairs 73, exp W >= exp Z: [  ]
+DONE

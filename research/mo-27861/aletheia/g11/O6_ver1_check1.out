@@ -1,0 +1,60 @@
+GAP 4.16.1
+## order 27 library 5
+## order 81 library 15
+## order 243 library 67
+## order 729 library 504
+HIT 729 31 class=3 |Z|=9 Zinv=[ 9 ] |Aut|=19683 ratio=27 classAut=4 |ZAut|=3
+HIT 729 41 class=4 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=3 |ZAut|=81
+HIT 729 46 class=4 |Z|=3 Zinv=[ 3 ] |Aut|=6561 ratio=9 classAut=3 |ZAut|=9
+HIT 729 50 class=4 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=3 |ZAut|=81
+HIT 729 53 class=4 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=3 |ZAut|=81
+HIT 729 69 class=4 |Z|=3 Zinv=[ 3 ] |Aut|=19683 ratio=27 classAut=4 |ZAut|=3
+HIT 729 90 class=4 |Z|=9 Zinv=[ 9 ] |Aut|=2187 ratio=3 classAut=3 |ZAut|=27
+HIT 729 92 class=3 |Z|=9 Zinv=[ 9 ] |Aut|=2187 ratio=3 classAut=3 |ZAut|=9
+HIT 729 135 class=2 |Z|=27 Zinv=[ 3, 3, 3 ] |Aut|=59049 ratio=81 classAut=
+3 |ZAut|=27
+HIT 729 173 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 178 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 181 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 183 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 184 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 186 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 209 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=19683 ratio=27 classAut=
+3 |ZAut|=9
+HIT 729 211 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 213 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 215 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 224 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 232 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 234 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 351 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=19683 ratio=27 classAut=
+3 |ZAut|=81
+HIT 729 361 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 362 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 363 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 377 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=19683 ratio=27 classAut=
+3 |ZAut|=27
+HIT 729 387 class=3 |Z|=9 Zinv=[ 3, 3 ] |Aut|=6561 ratio=9 classAut=2 |ZAut|=
+729
+HIT 729 414 class=4 |Z|=3 Zinv=[ 3 ] |Aut|=2187 ratio=3 classAut=3 |ZAut|=27
+HIT 729 467 class=2 |Z|=9 Zinv=[ 3, 3 ] |Aut|=19683 ratio=27 classAut=
+2 |ZAut|=729
+## order 125 library 5
+## order 625 library 15
+## order 343 library 5
+CHECK1_DONE

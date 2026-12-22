@@ -1,0 +1,16 @@
+GAP 4.16.1
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c2.g:30
+    act := function(q, a) return Image(hom, Image(a, PreImagesRepresentative(hom, q))); end;
+                                       ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g10/O2_ver1_c2.g:30
+    act := function(q, a) return Image(hom, Image(a, PreImagesRepresentative(hom, q))); end;
+                                                                             ^^^
+n=32 no-ab-factor class2 tested=18 bad=[  ]
+n=64 no-ab-factor class2 tested=85 bad=[  ]
+n=128 no-ab-factor class2 tested=438 bad=[  ]
+n=81 no-ab-factor class2 tested=4 bad=[  ]
+n=243 no-ab-factor class2 tested=20 bad=[  ]
+n=729 no-ab-factor class2 tested=99 bad=[  ]
+n=625 no-ab-factor class2 tested=4 bad=[  ]
+n=3125 no-ab-factor class2 tested=22 bad=[  ]
+DONE

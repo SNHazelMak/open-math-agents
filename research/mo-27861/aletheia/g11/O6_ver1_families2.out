@@ -1,0 +1,40 @@
+GAP 4.16.1
+D8 |G|=8 classG=2 |Z|=2 |Aut|=8 classAut=2 |ZAut|=2 maxclassAut=true
+D16 |G|=16 classG=3 |Z|=2 |Aut|=32 classAut=3 |ZAut|=2 maxclassAut=false
+D32 |G|=32 classG=4 |Z|=2 |Aut|=128 classAut=4 |ZAut|=2 maxclassAut=false
+D64 |G|=64 classG=5 |Z|=2 |Aut|=512 classAut=5 |ZAut|=2 maxclassAut=false
+D128 |G|=128 classG=6 |Z|=2 |Aut|=2048 classAut=6 |ZAut|=2 maxclassAut=false
+D256 |G|=256 classG=7 |Z|=2 |Aut|=8192 classAut=7 |ZAut|=2 maxclassAut=false
+Q8 |G|=8 classG=2 |Z|=2 |Aut|=24 classAut=NA |ZAut|=NA maxclassAut=false
+Q16 |G|=16 classG=3 |Z|=2 |Aut|=32 classAut=3 |ZAut|=2 maxclassAut=false
+Q32 |G|=32 classG=4 |Z|=2 |Aut|=128 classAut=4 |ZAut|=2 maxclassAut=false
+Q64 |G|=64 classG=5 |Z|=2 |Aut|=512 classAut=5 |ZAut|=2 maxclassAut=false
+Q128 |G|=128 classG=6 |Z|=2 |Aut|=2048 classAut=6 |ZAut|=2 maxclassAut=false
+SD16 |G|=16 classG=3 |Z|=2 |Aut|=16 classAut=2 |ZAut|=4 maxclassAut=false
+SD32 |G|=32 classG=4 |Z|=2 |Aut|=64 classAut=3 |ZAut|=4 maxclassAut=false
+SD64 |G|=64 classG=5 |Z|=2 |Aut|=256 classAut=4 |ZAut|=4 maxclassAut=false
+SD128 |G|=128 classG=6 |Z|=2 |Aut|=1024 classAut=5 |ZAut|=4 maxclassAut=false
+p3-3-3 |G|=27 classG=2 |Z|=3 |Aut|=432 classAut=NA |ZAut|=NA maxclassAut=false
+p3-3-4 |G|=27 classG=2 |Z|=3 |Aut|=54 classAut=NA |ZAut|=NA maxclassAut=false
+p3-5-3 |G|=125 classG=2 |Z|=5 |Aut|=
+12000 classAut=NA |ZAut|=NA maxclassAut=false
+p3-5-4 |G|=125 classG=2 |Z|=5 |Aut|=
+500 classAut=NA |ZAut|=NA maxclassAut=false
+p3-7-3 |G|=343 classG=2 |Z|=7 |Aut|=
+98784 classAut=NA |ZAut|=NA maxclassAut=false
+p3-7-4 |G|=343 classG=2 |Z|=7 |Aut|=
+2058 classAut=NA |ZAut|=NA maxclassAut=false
+p4-3-7 |G|=81 classG=3 |Z|=3 |Aut|=324 classAut=NA |ZAut|=NA maxclassAut=false
+p4-3-8 |G|=81 classG=3 |Z|=3 |Aut|=324 classAut=NA |ZAut|=NA maxclassAut=false
+p4-3-9 |G|=81 classG=3 |Z|=3 |Aut|=972 classAut=NA |ZAut|=NA maxclassAut=false
+p4-3-10 |G|=81 classG=3 |Z|=3 |Aut|=
+486 classAut=NA |ZAut|=NA maxclassAut=false
+p4-5-7 |G|=625 classG=3 |Z|=5 |Aut|=
+50000 classAut=NA |ZAut|=NA maxclassAut=false
+p4-5-8 |G|=625 classG=3 |Z|=5 |Aut|=
+12500 classAut=NA |ZAut|=NA maxclassAut=false
+p4-5-9 |G|=625 classG=3 |Z|=5 |Aut|=
+5000 classAut=NA |ZAut|=NA maxclassAut=false
+p4-5-10 |G|=625 classG=3 |Z|=5 |Aut|=
+5000 classAut=NA |ZAut|=NA maxclassAut=false
+FAMILIES2_DONE

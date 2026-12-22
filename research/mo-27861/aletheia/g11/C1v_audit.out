@@ -1,0 +1,25 @@
+Census: 92804 Counter({'big': 87473, 'ok': 4099, 'zl': 721, 'cyc': 511})
+A verified sources 2044 rows Counter({'E': 4353, 'D': 2044})
+A checked all twist counts from independent centres
+Topological sort after deleting loops: 2613 nonisolated vertices; loops [((2, 1), (2,)), ((8, 3), ()), ((12, 4), ()), ((40, 12), ()), ((48, 48), ()), ((84, 7), ()), ((108, 26), ()), ((220, 7), ()), ((240, 189), ()), ((312, 45), ()), ((336, 210), (2,)), ((432, 533), ())]
+Largest centre prime strictly decreased on 2762 edges
+B verified sources 2869 rows Counter({'D': 2869, 'P': 1415, 'HIT': 7})
+B checked all twist counts from independent centres
+P rows vs D counts: {(32, 29): (1, 0), (32, 10): (2, 0), (32, 11): (11, 0), (32, 12): (2, 0)}
+pairs 9134 actual returns [((2, 1), '[2]', '[2]'), ((8, 3), '[]', '[]'), ((12, 4), '[]', '[]'), ((40, 12), '[]', '[]'), ((48, 48), '[]', '[]'), ((84, 7), '[]', '[]'), ((108, 26), '[]', '[]')]
+1..511 tested 1094 divisibility passes 38
+512..2000 tested 321 divisibility passes 0
+Distinct nonempty twist edges crosschecked against independent F_m data: 682
+Gluing (1, 1) compatible 1 / 1
+Gluing (2, 3) compatible 16 / 16
+Gluing (4, 6, 12) compatible 20 / 2000
+Gluing (8, 9, 6) compatible 56 / 2000
+Gluing (4, 9, 12, 18) compatible 35 / 40000
+Prime check 1 () []
+Prime check 3 (1, 3) [23, 31]
+Prime check 8 (2, 4, 8) [23, 29, 41]
+Prime check 12 (2, 12) [23, 37]
+Prime check 12 (6, 6, 2) [31, 43, 47]
+Prime check 20 (10, 4) [31, 37]
+Prime check 45 (3, 5, 15) [67, 71, 151]
+Prime check 72 (2, 6, 72) [83, 103, 433]

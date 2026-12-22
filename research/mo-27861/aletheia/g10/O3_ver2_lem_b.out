@@ -1,0 +1,342 @@
+GAP 4.16.1 lemmas [ 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 
+  162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 
+  177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 
+  193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 
+  208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 
+  223, 224, 225, 226, 227, 228, 229, 230 ]
+order 151 [ [ "groups", 0 ], [ "T2", 0 ], [ "T2bad", 0 ], [ "Tfix", 0 ], 
+  [ "Tfixbad", 0 ], [ "TV", 0 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 0 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 152 [ [ "groups", 3 ], [ "T2", 2 ], [ "T2bad", 0 ], [ "Tfix", 0 ], 
+  [ "Tfixbad", 0 ], [ "TV", 0 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 0 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 153 [ [ "groups", 3 ], [ "T2", 2 ], [ "T2bad", 0 ], [ "Tfix", 0 ], 
+  [ "Tfixbad", 0 ], [ "TV", 0 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 0 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 154 [ [ "groups", 5 ], [ "T2", 2 ], [ "T2bad", 0 ], [ "Tfix", 0 ], 
+  [ "Tfixbad", 0 ], [ "TV", 0 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 2 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 155 [ [ "groups", 5 ], [ "T2", 2 ], [ "T2bad", 0 ], [ "Tfix", 0 ], 
+  [ "Tfixbad", 0 ], [ "TV", 0 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 2 ], [ "T6bad", 0 ], [ "T7", 0 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+SPLIT_PPOW [ 156, 8 ] out=4
+order 156 [ [ "groups", 11 ], [ "T2", 7 ], [ "T2bad", 0 ], [ "Tfix", 2 ], 
+  [ "Tfixbad", 0 ], [ "TV", 2 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 6 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 157 [ [ "groups", 11 ], [ "T2", 7 ], [ "T2bad", 0 ], [ "Tfix", 2 ], 
+  [ "Tfixbad", 0 ], [ "TV", 2 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 6 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 158 [ [ "groups", 11 ], [ "T2", 7 ], [ "T2bad", 0 ], [ "Tfix", 2 ], 
+  [ "Tfixbad", 0 ], [ "TV", 2 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 6 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 159 [ [ "groups", 11 ], [ "T2", 7 ], [ "T2bad", 0 ], [ "Tfix", 2 ], 
+  [ "Tfixbad", 0 ], [ "TV", 2 ], [ "TVbad", 0 ], [ "T4", 0 ], [ "T4bad", 0 ], 
+  [ "T6", 6 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], [ "half", 0 ] ]
+order 160 [ [ "groups", 62 ], [ "T2", 26 ], [ "T2bad", 0 ], [ "Tfix", 47 ], 
+  [ "Tfixbad", 0 ], [ "TV", 47 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 7 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 161 [ [ "groups", 62 ], [ "T2", 26 ], [ "T2bad", 0 ], [ "Tfix", 47 ], 
+  [ "Tfixbad", 0 ], [ "TV", 47 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 7 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 162 [ [ "groups", 76 ], [ "T2", 35 ], [ "T2bad", 0 ], [ "Tfix", 48 ], 
+  [ "Tfixbad", 0 ], [ "TV", 48 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 12 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 163 [ [ "groups", 76 ], [ "T2", 35 ], [ "T2bad", 0 ], [ "Tfix", 48 ], 
+  [ "Tfixbad", 0 ], [ "TV", 48 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 12 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 164 [ [ "groups", 78 ], [ "T2", 37 ], [ "T2bad", 0 ], [ "Tfix", 48 ], 
+  [ "Tfixbad", 0 ], [ "TV", 48 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 13 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 165 [ [ "groups", 79 ], [ "T2", 38 ], [ "T2bad", 0 ], [ "Tfix", 48 ], 
+  [ "Tfixbad", 0 ], [ "TV", 48 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 14 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 166 [ [ "groups", 79 ], [ "T2", 38 ], [ "T2bad", 0 ], [ "Tfix", 48 ], 
+  [ "Tfixbad", 0 ], [ "TV", 48 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 14 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 167 [ [ "groups", 79 ], [ "T2", 38 ], [ "T2bad", 0 ], [ "Tfix", 48 ], 
+  [ "Tfixbad", 0 ], [ "TV", 48 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 14 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 168 [ [ "groups", 99 ], [ "T2", 44 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 18 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 169 [ [ "groups", 99 ], [ "T2", 44 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 18 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 170 [ [ "groups", 101 ], [ "T2", 44 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 20 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 171 [ [ "groups", 103 ], [ "T2", 45 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 21 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 172 [ [ "groups", 105 ], [ "T2", 47 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 22 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 173 [ [ "groups", 105 ], [ "T2", 47 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 22 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 174 [ [ "groups", 107 ], [ "T2", 48 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 24 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 175 [ [ "groups", 107 ], [ "T2", 48 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 24 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 176 [ [ "groups", 118 ], [ "T2", 52 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 24 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 177 [ [ "groups", 118 ], [ "T2", 52 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 24 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 178 [ [ "groups", 118 ], [ "T2", 52 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 24 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 179 [ [ "groups", 118 ], [ "T2", 52 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 24 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 180 [ [ "groups", 127 ], [ "T2", 59 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 31 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 181 [ [ "groups", 127 ], [ "T2", 59 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 31 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 182 [ [ "groups", 129 ], [ "T2", 59 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 33 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 183 [ [ "groups", 129 ], [ "T2", 59 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 33 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 184 [ [ "groups", 132 ], [ "T2", 61 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 33 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 185 [ [ "groups", 132 ], [ "T2", 61 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 33 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 186 [ [ "groups", 135 ], [ "T2", 62 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 36 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 187 [ [ "groups", 135 ], [ "T2", 62 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 36 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 188 [ [ "groups", 137 ], [ "T2", 64 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 37 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 189 [ [ "groups", 141 ], [ "T2", 67 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 37 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 190 [ [ "groups", 143 ], [ "T2", 67 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 39 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 191 [ [ "groups", 143 ], [ "T2", 67 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 39 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 193 [ [ "groups", 143 ], [ "T2", 67 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 39 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 194 [ [ "groups", 143 ], [ "T2", 67 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 39 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 195 [ [ "groups", 144 ], [ "T2", 67 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 40 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 196 [ [ "groups", 148 ], [ "T2", 71 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 42 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 197 [ [ "groups", 148 ], [ "T2", 71 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 42 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 198 [ [ "groups", 151 ], [ "T2", 72 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 45 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+order 199 [ [ "groups", 151 ], [ "T2", 72 ], [ "T2bad", 0 ], [ "Tfix", 52 ], 
+  [ "Tfixbad", 0 ], [ "TV", 52 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 45 ], [ "T6bad", 0 ], [ "T7", 1 ], [ "T7bad", 0 ], 
+  [ "half", 0 ] ]
+BAD_T7 [ 200, 46 ] out=8
+SPLIT_PPOW [ 200, 46 ] out=8
+BAD_T7 [ 200, 48 ] out=16
+SPLIT_PPOW [ 200, 48 ] out=16
+BAD_T7 [ 200, 49 ] out=32
+SPLIT_PPOW [ 200, 49 ] out=32
+order 200 [ [ "groups", 171 ], [ "T2", 88 ], [ "T2bad", 0 ], [ "Tfix", 62 ], 
+  [ "Tfixbad", 0 ], [ "TV", 62 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 50 ], [ "T6bad", 0 ], [ "T7", 4 ], [ "T7bad", 3 ], 
+  [ "half", 0 ] ]
+order 201 [ [ "groups", 171 ], [ "T2", 88 ], [ "T2bad", 0 ], [ "Tfix", 62 ], 
+  [ "Tfixbad", 0 ], [ "TV", 62 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 50 ], [ "T6bad", 0 ], [ "T7", 4 ], [ "T7bad", 3 ], 
+  [ "half", 0 ] ]
+order 202 [ [ "groups", 171 ], [ "T2", 88 ], [ "T2bad", 0 ], [ "Tfix", 62 ], 
+  [ "Tfixbad", 0 ], [ "TV", 62 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 50 ], [ "T6bad", 0 ], [ "T7", 4 ], [ "T7bad", 3 ], 
+  [ "half", 0 ] ]
+order 203 [ [ "groups", 171 ], [ "T2", 88 ], [ "T2bad", 0 ], [ "Tfix", 62 ], 
+  [ "Tfixbad", 0 ], [ "TV", 62 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 50 ], [ "T6bad", 0 ], [ "T7", 4 ], [ "T7bad", 3 ], 
+  [ "half", 0 ] ]
+BAD_T7 [ 204, 11 ] out=32
+SPLIT_PPOW [ 204, 11 ] out=32
+order 204 [ [ "groups", 175 ], [ "T2", 91 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 53 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 205 [ [ "groups", 175 ], [ "T2", 91 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 53 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 206 [ [ "groups", 175 ], [ "T2", 91 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 53 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 207 [ [ "groups", 175 ], [ "T2", 91 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 53 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 208 [ [ "groups", 190 ], [ "T2", 99 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 53 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 209 [ [ "groups", 190 ], [ "T2", 99 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 53 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 210 [ [ "groups", 194 ], [ "T2", 100 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 57 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 211 [ [ "groups", 194 ], [ "T2", 100 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 57 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 212 [ [ "groups", 196 ], [ "T2", 102 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 58 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 213 [ [ "groups", 196 ], [ "T2", 102 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 58 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 214 [ [ "groups", 196 ], [ "T2", 102 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 58 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+order 215 [ [ "groups", 196 ], [ "T2", 102 ], [ "T2bad", 0 ], [ "Tfix", 64 ], 
+  [ "Tfixbad", 0 ], [ "TV", 64 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 58 ], [ "T6bad", 0 ], [ "T7", 5 ], [ "T7bad", 4 ], 
+  [ "half", 0 ] ]
+BAD_T7 [ 216, 102 ] out=8
+SPLIT_PPOW [ 216, 102 ] out=8
+BAD_T7 [ 216, 169 ] out=16
+SPLIT_PPOW [ 216, 169 ] out=16
+order 216 [ [ "groups", 248 ], [ "T2", 126 ], [ "T2bad", 0 ], [ "Tfix", 80 ], 
+  [ "Tfixbad", 0 ], [ "TV", 80 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 69 ], [ "T6bad", 0 ], [ "T7", 7 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 217 [ [ "groups", 248 ], [ "T2", 126 ], [ "T2bad", 0 ], [ "Tfix", 80 ], 
+  [ "Tfixbad", 0 ], [ "TV", 80 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 69 ], [ "T6bad", 0 ], [ "T7", 7 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 218 [ [ "groups", 248 ], [ "T2", 126 ], [ "T2bad", 0 ], [ "Tfix", 80 ], 
+  [ "Tfixbad", 0 ], [ "TV", 80 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 69 ], [ "T6bad", 0 ], [ "T7", 7 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 219 [ [ "groups", 248 ], [ "T2", 126 ], [ "T2bad", 0 ], [ "Tfix", 80 ], 
+  [ "Tfixbad", 0 ], [ "TV", 80 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 69 ], [ "T6bad", 0 ], [ "T7", 7 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+SPLIT_PPOW [ 220, 7 ] out=2
+order 220 [ [ "groups", 253 ], [ "T2", 130 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 72 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 221 [ [ "groups", 253 ], [ "T2", 130 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 72 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 222 [ [ "groups", 256 ], [ "T2", 131 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 75 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 223 [ [ "groups", 256 ], [ "T2", 131 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 75 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 224 [ [ "groups", 289 ], [ "T2", 140 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 75 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 225 [ [ "groups", 291 ], [ "T2", 141 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 76 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 226 [ [ "groups", 291 ], [ "T2", 141 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 76 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 227 [ [ "groups", 291 ], [ "T2", 141 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 76 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 228 [ [ "groups", 296 ], [ "T2", 145 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 79 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 229 [ [ "groups", 296 ], [ "T2", 145 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 79 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+order 230 [ [ "groups", 298 ], [ "T2", 145 ], [ "T2bad", 0 ], [ "Tfix", 82 ], 
+  [ "Tfixbad", 0 ], [ "TV", 82 ], [ "TVbad", 0 ], [ "T4", 0 ], 
+  [ "T4bad", 0 ], [ "T6", 81 ], [ "T6bad", 0 ], [ "T7", 8 ], [ "T7bad", 6 ], 
+  [ "half", 0 ] ]
+DONE rec(
+  T2 := 145,
+  T2bad := 0,
+  T4 := 0,
+  T4bad := 0,
+  T6 := 81,
+  T6bad := 0,
+  T7 := 8,
+  T7bad := 6,
+  TV := 82,
+  TVbad := 0,
+  Tfix := 82,
+  Tfixbad := 0,
+  groups := 298,
+  half := 0 )

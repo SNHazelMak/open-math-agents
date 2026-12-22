@@ -1,0 +1,3 @@
+GAP 4.16.1 ORDMAX=40 DEPTH=4 CAP=50000
+steps=605 violations=0 equality steps=460 strict-increase steps=145
+DONE

@@ -1,0 +1,31 @@
+
+GAP 4.16.1
+through 16: 42
+through 32: 144
+through 48: 250
+through 64: 586
+through 80: 723
+through 96: 1024
+Exhaustive: rec(
+  eqF := 642,
+  eqR := 983,
+  fixed := 11,
+  mismatch := 650,
+  primes := 1126,
+  solOut := 984,
+  total := 1024 )
+S5 [size, |Aut|, |Out|, F=, R=, fixed] [ 120, 120, 1, true, true, true ]
+SL(2,5) [size, |Aut|, |Out|, F=, R=, fixed] [ 120, 120, 2, false, false, false ]
+C2 x A5 [size, |Aut|, |Out|, F=, R=, fixed] [ 120, 120, 2, false, false, false ]
+C2 x S5 [size, |Aut|, |Out|, F=, R=, fixed] [ 240, 240, 2, true, true, true ]
+A5 x A5 [size, |Aut|, |Out|, F=, R=, fixed] [ 3600, 28800, 8, false, false, false ]
+S5 x S5 [size, |Aut|, |Out|, F=, R=, fixed] [ 14400, 28800, 2, false, false, false ]
+With controls: rec(
+  eqF := 644,
+  eqR := 985,
+  fixed := 13,
+  mismatch := 654,
+  primes := 1132,
+  solOut := 990,
+  total := 1030 )
+DONE

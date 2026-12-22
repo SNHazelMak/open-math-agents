@@ -1,0 +1,31 @@
+GAP 4.16.1
+p=3 raw matrix lifts: composition differs on x by [y,x] of order 3
+D8: |Z(G/Z)|=4
+2^3 maximal class tested=2
+D16: |C|=4 |Z(Inn)|=2 |C cap Inn|=2
+2^4 maximal class tested=3
+2^5 maximal class tested=3
+2^6 maximal class tested=3
+2^7 maximal class tested=3
+3^3 maximal class tested=2
+3^4 maximal class tested=4
+3^5 maximal class tested=6
+3^6 maximal class tested=7
+5^3 maximal class tested=2
+5^4 maximal class tested=4
+5^5 maximal class tested=9
+7^3 maximal class tested=2
+7^4 maximal class tested=4
+11^3 maximal class tested=2
+13^3 maximal class tested=2
+SmallGroups total=58
+family order=256 [|Aut|, |Sylow|, class(Sylow)]=[ 8192, 8192, 7 ]
+family order=256 [|Aut|, |Sylow|, class(Sylow)]=[ 8192, 8192, 7 ]
+family order=256 [|Aut|, |Sylow|, class(Sylow)]=[ 4096, 4096, 6 ]
+family order=512 [|Aut|, |Sylow|, class(Sylow)]=[ 32768, 32768, 8 ]
+family order=512 [|Aut|, |Sylow|, class(Sylow)]=[ 32768, 32768, 8 ]
+family order=512 [|Aut|, |Sylow|, class(Sylow)]=[ 16384, 16384, 7 ]
+family order=1024 [|Aut|, |Sylow|, class(Sylow)]=[ 131072, 131072, 9 ]
+family order=1024 [|Aut|, |Sylow|, class(Sylow)]=[ 131072, 131072, 9 ]
+family order=1024 [|Aut|, |Sylow|, class(Sylow)]=[ 65536, 65536, 8 ]
+EXTRA_PASS

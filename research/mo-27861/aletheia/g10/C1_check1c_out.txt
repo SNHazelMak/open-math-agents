@@ -1,0 +1,5 @@
+(b) Aut(Hol(C_n) x K) vs Hol(C_n) x F_T(K) -- remaining cases
+n=35 T=[ 2, 3, 4 ] K=[ 4, 1 ] |Aut(HxK)|=13440 |H x F_T(K)|=13440 iso=true
+n=35 T=[ 2, 3, 4 ] K=[ 6, 2 ] |Aut(HxK)|=20160 |H x F_T(K)|=20160 iso=true
+n=35 T=[ 2, 3, 4 ] K=[ 8, 3 ] |Aut(HxK)|=26880 |H x F_T(K)|=26880 iso=true
+DONE

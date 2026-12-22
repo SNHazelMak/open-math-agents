@@ -1,0 +1,34 @@
+GAP 4.16.1
+Hol 1 t=[  ] normal subgroups 1
+product 1 [ 2, 1 ] ok order 1
+product 1 [ 4, 1 ] ok order 2
+product 1 [ 8, 3 ] ok order 8
+product 1 [ 16, 3 ] ok order 32
+product 1 [ 18, 3 ] ok order 12
+Hol 3 t=[ 2 ] normal subgroups 3
+product 3 [ 2, 1 ] ok order 12
+product 3 [ 4, 1 ] ok order 24
+product 3 [ 8, 3 ] ok order 96
+product 3 [ 16, 3 ] ok order 768
+negative control 144 vs 72
+Hol 5 t=[ 4 ] normal subgroups 4
+product 5 [ 2, 1 ] ok order 40
+product 5 [ 4, 1 ] ok order 160
+product 5 [ 8, 3 ] ok order 320
+Hol 7 t=[ 2, 3 ] normal subgroups 5
+product 7 [ 2, 1 ] ok order 84
+product 7 [ 4, 1 ] ok order 168
+product 7 [ 8, 3 ] ok order 672
+Hol 15 t=[ 2, 4 ] normal subgroups 14
+product 15 [ 2, 1 ] ok order 480
+Hol 35 t=[ 2, 3, 4 ] normal subgroups 24
+product 35 [ 2, 1 ] ok order 3360
+product positives 17
+brute through 10 [ 18, 17, 99, 12, 8 ]
+brute through 20 [ 54, 49, 227, 21, 14 ]
+brute through 30 [ 92, 81, 328, 24, 17 ]
+brute through 40 [ 181, 135, 437, 28, 20 ]
+brute through 50 [ 257, 182, 530, 37, 29 ]
+BRUTE 50 128 [ 257, 182, 530, 37, 29 ] loops [ [ [ 1, 1 ], [  ], [  ] ], [ [ 2, 1 ], [ 2 ], [ 2 ] ], [ [ 6, 1 ], [  ], [  ] ], [ [ 8, 3 ], [  ], [  ] ], 
+  [ [ 12, 4 ], [  ], [  ] ], [ [ 20, 3 ], [  ], [  ] ], [ [ 24, 12 ], [  ], [  ] ], [ [ 40, 12 ], [  ], [  ] ], [ [ 42, 1 ], [  ], [  ] ], [ [ 48, 48 ], [  ], [  ] ] ]
+DONE

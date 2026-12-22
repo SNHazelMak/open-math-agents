@@ -1,0 +1,14 @@
+GAP 4.16.1
+checked p=2 n=3 maximal-class=2 bad_so_far=0
+checked p=2 n=4 maximal-class=3 bad_so_far=0
+checked p=2 n=5 maximal-class=3 bad_so_far=0
+checked p=2 n=6 maximal-class=3 bad_so_far=0
+checked p=2 n=7 maximal-class=3 bad_so_far=0
+checked p=3 n=3 maximal-class=2 bad_so_far=0
+checked p=3 n=4 maximal-class=4 bad_so_far=0
+checked p=3 n=5 maximal-class=6 bad_so_far=0
+checked p=5 n=3 maximal-class=2 bad_so_far=0
+checked p=5 n=4 maximal-class=4 bad_so_far=0
+checked p=7 n=3 maximal-class=2 bad_so_far=0
+total=34 bad=0
+CHECK2_DONE

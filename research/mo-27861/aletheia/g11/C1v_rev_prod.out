@@ -1,0 +1,12 @@
+n=3 T=[ 2 ] K=[ 16, 3 ] |Aut(HxK)|=768 |H x F_T(K)|=768 iso=true
+n=3 T=[ 2 ] K=[ 8, 3 ] |Aut(HxK)|=96 |H x F_T(K)|=96 iso=true
+n=3 T=[ 2 ] K=[ 16, 4 ] |Aut(HxK)|=768 |H x F_T(K)|=768 iso=true
+n=3 T=[ 2 ] K=[ 12, 2 ] |Aut(HxK)|=48 |H x F_T(K)|=48 iso=true
+n=3 T=[ 2 ] K=[ 18, 3 ] |Aut(HxK)|=144 |H x F_T(K)|=72 iso=false
+n=3 T=[ 2 ] K=[ 16, 13 ] |Aut(HxK)|=576 |H x F_T(K)|=576 iso=true
+n=5 T=[ 4 ] K=[ 16, 3 ] |Aut(HxK)|=2560 |H x F_T(K)|=2560 iso=true
+n=5 T=[ 4 ] K=[ 8, 3 ] |Aut(HxK)|=320 |H x F_T(K)|=320 iso=true
+n=5 T=[ 4 ] K=[ 16, 4 ] |Aut(HxK)|=2560 |H x F_T(K)|=2560 iso=true
+n=5 T=[ 4 ] K=[ 12, 2 ] |Aut(HxK)|=320 |H x F_T(K)|=320 iso=true
+n=5 T=[ 4 ] K=[ 18, 3 ] |Aut(HxK)|=240 |H x F_T(K)|=240 iso=true
+n=5 T=[ 4 ] K=[ 16, 13 ] |Aut(HxK)|=3840 |H x F_T(K)|=3840 iso=true

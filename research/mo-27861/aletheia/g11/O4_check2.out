@@ -1,0 +1,5 @@
+Lemma S: groups with Z<>1 checked 1168 skipped(|Aut|>10^7) 
+4 outside-prime splittings verified 255 failures [  ]
+Lemma Z: abelian prime-power groups checked 505 failures [  ]
+C2xC2xS3: |Z| = 4 |Z(Aut G)| = 1
+DONE

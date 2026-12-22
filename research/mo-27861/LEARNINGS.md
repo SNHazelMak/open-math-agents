@@ -135,6 +135,7 @@ Inn = G/Z is much smaller than G and Out is small.
 | 8 | Evolve-x g8 (G0 gemini-4-neon xhigh necessary-condition builder / P1 gpt-6.3-astra p-groups 512–2048 / N2 claude-opus-5.5 non-solvable central products / T3 grok-4.7 twisted F_A 256–2000 / M4 mai-code-2 mutate best) | 8dffe03c (2 attempts, provider disconnect) | 493 | 0.5 → 0.5 (round best 0.6, opus PSL(2,8):C_{3^k}; gpt 0.670, mai 0.670, grok 1.4; gemini failed in about 1 s again) | 511 (F_m: 255) | 0 | flat | 4/4 |
 | 9 | Evolve-x g9 (C0 gpt class-2 / centre-in-derived / F1 opus fixed-point neighbourhood / S2 grok semidirect builder / M3 mai mutate best) | b6fb70c7 | 679 | 0.5 → 0.5 (round best 0.502, mai Hol(C7)/Hol(C11) variants; gpt 1.28, opus 1.5, grok 1.6) | 511 (F_m: 255) | 0 | flat | **5/5 → pivot to Aletheia** |
 | 10 | **Aletheia** g10 (O1 Fitting rigidity opus→gpt→grok / O2 nilpotent cycles gpt→opus / O3 prime-centre 2-cycles grok→opus→gpt / C1 twisted-cycle reduction opus (timed out at 2 h) / C2 order-preserving steps mai→gpt) | fbb9fab9 (status error: the C1 generator hit the 7200 s deadline) | 3128 | **3 verified claims** (O1, O2, O3 correct after revision; C2 trivial_or_known; C1 unverified draft) | 511 (F_m: 511 except 256; full 511 at 22:50) | 0 | **improved** (new metric: verified non-trivial claims) | 0/0 |
+| 11 | **Aletheia** g11 (C1v: verify C1 draft, verifier gpt → reviser opus → re-verify / O4 centres p^k, p², pq: opus → grok → gpt / O5 hypercentral rigidity: gpt → opus → grok / O6 maximal-class p-groups: grok → gpt → opus) | c20dd464 (completed; per-agent `safe` wrapper worked, no deadline errors) | 4125 | **3 verified** (C1v correct, O4 correct after revision, O5 correct; O6 trivial_or_known: Cutolo–Smith–Wiegold 2003) | 511 (ag 513–1023 resumed) | 0 | **improved** | 0/0 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -159,6 +160,22 @@ with `workflow_provider_disconnected` at about 17:32; it was resumed from its jo
   is a fixed point** (period 1, not a cycle). The plus type with (C3×C3):C4 grows to a centreless group.
 - Model comparison (one round, different island tasks, so confounded): opus 0.5 (13 min), gpt 0.530 (56 min), grok 0.585 (57 min), mai 1.956 (20 min).
   Credits by model are not split out by the runtime (1006 total).
+
+**Aletheia verified claims (round 11; files in aletheia/g11).**
+- **O5 (hypercentral rigidity; correct).** On any periodic Aut-tower, with H = Z_∞(G) and D = γ_∞(G):
+  - H ∩ D = 1, and K = G/H (centreless) is invariant with every automorphism acting innerly on it, so G_i = K ×_Q P_i with P_i nilpotent covers.
+  - **If even one centre is cyclic,** G_j ≅ K × E × Y_j with K complete, E ∈ {1, C2} fixed, and Y_{j+1} ≅ Aut(Y_j) nilpotent. So the cyclic-centre case of MO 27861 is **exactly the nilpotent-cycle problem**, which by O2 needs class ≥ 3 and |Z| ≥ p².
+  - Therefore a minimal non-nilpotent witness has a noncyclic centre at every level.
+  - GAP checks exclude any nonconstant cycle containing a non-nilpotent member of order ≤ 511, whatever the other members' orders.
+- **O4 (correct after revision).** The largest prime dividing any centre on a cycle divides every centre. For nonconstant 2-cycles whose centre is cyclic of prime-power order, of order p², or of order pq, Theorem A restricts both Out groups, and Corollary C excludes every member of order ≤ 511 except orders 256 and 384, where the census filter left residues.
+- **C1 (twisted-cycle equivalence; correct after revision).**
+  - (i) Every realisable twisted cycle K_{i+1} ≅ Hom(T_i, Z(K_i)) ⋊ Aut K_i gives a witness Hol(C_N) × K_0, with the prime bounds fixed in Lemma 4.
+  - (ii) Conversely, every witness gives such a cycle with all T_i = 1.
+  - (iii) Twisting adds arrows but is not proved to add solutions.
+  - (iv) Lemma 10: the largest prime dividing |Z(K)| cannot increase under F_T, so it is constant on a twisted cycle.
+  - This reformulates the problem; it does not answer it.
+- O6: true, but already known from Cutolo–Smith–Wiegold, Illinois J. Math. 47 (2003): D8 is the only maximal-class p-group that is a full Aut-group of a finite group.
+- **State after round 11.** Every route in the cyclic-centre case leads to **p-group Aut-cycles** P → Aut P → … (all p-groups, class ≥ 3, |Z| ≥ p²). Whether D8 is the only nontrivial p-group with Aut P ≅ P is itself not settled in the literature we know. The noncyclic-centre case remains: centreless quotient K fixed, with the nilpotent covers P_i varying.
 
 **Aletheia verified claims (round 10; files in aletheia/g10, log in aletheia/claims.jsonl).**
 - **O1 (Fitting-quotient rigidity; correct after 1 revision).** On a cycle G_0 → … → G_n ≅ G_0:

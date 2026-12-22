@@ -1,0 +1,10 @@
+Lemma S orders<=36 groups 146 skipped 0 splittings 39 failures [  ]
+Lemma Z order<=81 groups 64 prime-order central elts 191 failures [  ]
+test I orders<=32 groups 143 ClosureGroup-or-divisibility failures [  ]
+structural failures [  ]
+C15 r 2 |E| 5 |N| 3 ZN=C true coprime true AutSplit true r|s-1 true
+C3xS3 r 2 |E| 3 |N| 6 ZN=C true coprime true AutSplit true r|s-1 true
+C7xC3 r 2 |E| 3 |N| 7 ZN=C true coprime true AutSplit true r|s-1 true
+C3^2 r 2 |E| 9 |N| 1 ZN=C true coprime true AutSplit true r|s-1 true
+GL(d,p) centre vs p-1 failures [  ]
+DONE

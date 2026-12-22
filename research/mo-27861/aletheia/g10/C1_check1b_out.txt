@@ -1,0 +1,15 @@
+(c) TwFMap vs FAMap
+agree 81 / 81
+(d) Dirichlet realisation
+Ebd=12 T=[ 2, 12 ] primes=[ 23, 37 ] pairwise-ok=true U(n) tensor Z/Ebd =[ 2, \
+3, 4 ] T=[ 2, 3, 4 ] match=true
+Ebd=12 T=[ 6, 6, 2 ] primes=[ 31, 43, 47 ] pairwise-ok=true U(n) tensor Z/Ebd \
+=[ 2, 2, 2, 3, 3 ] T=[ 2, 2, 2, 3, 3 ] match=true
+Ebd=45 T=[ 3, 5, 15 ] primes=[ 67, 71, 151 ] pairwise-ok=true U(n) tensor Z/Eb\
+d =[ 3, 3, 5, 5 ] T=[ 3, 3, 5, 5 ] match=true
+Ebd=8 T=[ 2, 4, 8 ] primes=[ 23, 29, 41 ] pairwise-ok=true U(n) tensor Z/Ebd =\
+[ 2, 4, 8 ] T=[ 2, 4, 8 ] match=true
+Ebd=20 T=[ 10, 4 ] primes=[ 31, 37 ] pairwise-ok=true U(n) tensor Z/Ebd =[ 2, \
+4, 5 ] T=[ 2, 4, 5 ] match=true
+complete check for n=91: |Aut|=|H| true Z=1 true
+(b) Aut(Hol(C_n) x K) vs Hol(C_n) x F_T(K) -- remaining cases

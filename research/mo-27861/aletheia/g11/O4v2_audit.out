@@ -1,0 +1,16 @@
+census keys 92804 expected sum nr 92804 missing nr files []
+extract big 90038 O4_all 90038 equal True
+stage1 parts [('O4_check1_p0.out', True, 21194), ('O4_check1_p1.out', True, 21181), ('O4_check1_p2.out', True, 21189), ('O4_check1_p3.out', True, 21191)] rows 84755 distinct 84755 max h 134217728 h>=2^39 0
+stage-invariant parts [('O4_check3_p0.out', True, 28251), ('O4_check3_p1.out', True, 28252), ('O4_check3_p2.out', True, 28252)] rows 84755
+stage1 keys equal invariant keys True
+stage2 file 76160 recompute a<=39 76160 equal True
+recompute a<=80 76160 equal to a<=39 True trunc flags 0
+stage2 order 256 53015 384 16778 other 6367
+stage3 parts [('O4_check4_p0.out', True, 1591), ('O4_check4_p1.out', True, 1592), ('O4_check4_p2.out', True, 1592), ('O4_check4_p3.out', True, 1592)] rows 6367 keep 3484 disagreements 0
+stage2 nonexceptional 6367 missing from stage3 0 extra 0
+stage3 exceptional-order rows 0
+stage4 parts [('O4_check6_p0.out', False, 1116), ('O4_check6_p1.out', True, 1162), ('O4_check6_p2.out', False, 1030), ('O4_check6_p3.out', False, 455)] keys 3484 hit lines 0
+stage4 missing 0 extra 0
+stage4 reason counts {'Gaschuetz': 340, 'Aut': 203, 'I': 1819, 'O1': 1122} duplicate-key disagreements 0
+duplicate keys 279
+valuation identity failures [] count 0

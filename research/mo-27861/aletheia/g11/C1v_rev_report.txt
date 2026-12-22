@@ -1,0 +1,15 @@
+Part A: nodes done 2044 / expected 2044; workers finished 3; edges 4353; errors 0
+  plain edges cross-checked against ag data: 1534, mismatches 0
+  vertices 2613, SCCs 2613, SCCs with >= 2 vertices: 0 []
+  plain fixed points (Aut K = K): [(8, 3), (12, 4), (40, 12), (48, 48), (84, 7), (108, 26), (220, 7), (240, 189), (312, 45), (432, 533)]
+  twisted fixed points F_T(K) = K, T != 1 (2): [((2, 1), (2,)), ((336, 210), (2,))]
+  twisted edges (T != 1): 2309; distinct sources 2044
+Part B: K done 2869 / expected 2869; workers finished 7; (K,B) pairs 9134; passed Inn/divisibility filter (Aut L computed) 1415; |Aut L| divides |K|: 38
+  HIT K=(40, 12) B=[] L=(40, 12) A=[] eK=2 eL=2 L==K:True compatible:True
+  HIT K=(48, 48) B=[] L=(48, 48) A=[] eK=2 eL=2 L==K:True compatible:True
+  HIT K=(84, 7) B=[] L=(84, 7) A=[] eK=2 eL=2 L==K:True compatible:True
+  HIT K=(8, 3) B=[] L=(8, 3) A=[] eK=2 eL=2 L==K:True compatible:True
+  HIT K=(12, 4) B=[] L=(12, 4) A=[] eK=2 eL=2 L==K:True compatible:True
+  HIT K=(108, 26) B=[] L=(108, 26) A=[] eK=2 eL=2 L==K:True compatible:True
+  HIT K=(2, 1) B=[2] L=(2, 1) A=[2] eK=2 eL=2 L==K:True compatible:True
+  non-trivial 2-cycles (L != K): 0
