@@ -1068,3 +1068,7 @@ by dimension 0–4: 1/2/53/1,132/14,430 (15,618; this session closed about 8,500
 complementary four-site partners must admit their common diagonal. **Next, in parallel:** referee `589640b1` (Astra + Sol, limit 2,000) certifies every frame-closing rule (rectangle, iterated quotas, paired
 rules) and replays the DRAT proofs, so closures are not relied on until it reports. Compute continuation `b87da293` (180 minutes, limit 900) develops stronger proved filters for ranks 3 and 4, plus SAT for dimensions 0–2.
 Spend about 43,668 plus in-flight.
+
+**2026-12-22 ~15:45 Pacific: referee `589640b1` complete (326 credits). Verdict: ACCEPT.** All rules are sound; 9,073 closures and 11 DRAT proofs replayed; no wrongly closed frame. **Containment corollary:**
+rank-one certificates for weights 4, 5 and 6 force all periods to have weight ≥ 7, so period dimension ≤ 2. **Only 8 frames remain for k = 2** (0-00001, 1-00001, 1-00002, 2-00001, 2-00002, 2-00003, 2-00005, 2-00011).
+The running compute `b87da293` targeted the now-moot rank-3/4 frames, so I stopped its supervisor process (PID 39204, this session's own job) and will relaunch targeted at the 8 frames.
