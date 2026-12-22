@@ -130,6 +130,25 @@ Inn = G/Z is much smaller than G and Out is small.
 | 3 | Evolve g3 (islands FX non-cyclic A / FL large K twisted / FT theory-guided / MB mutate best twisted) | ef7c151a | 621 | 0.6 → 0.6 (best new: M(3^6) under F_2, D = 0.67) | 511 | 0 | flat | 1/1 |
 | 4 | Evolve g4 (Z0 Z(Aut) filter / S1 stem centres / M2 mixed direct products / S3 same-order chains) | 4b2ea557 | 426 | 0.6 → **0.5** (C18 × PSL(2,8)) | 511 | 0 | improved on the metric (structurally still decays) | 0/0 |
 | 5 | Evolve g5 (O0 order-drop family / C1 centre rebuilding / B2 balanced simple × cyclic in F_A mode / M3 mutate best) | 752caf4d | 270 | 0.5 → 0.5 (round best 0.6) | 511 (F_m: 255) | 0 | flat | 1/1 |
+| 6 | Evolve g6 (L0 second-level from data / F1 perturb fixed points / H2 generalised holomorphs / A3 Aletheia-style sufficient condition) | f16088cb | 354 | 0.5 → 0.5 (round best 0.546, SmallGroup(310,3)) | 511 (F_m: 255) | 0 | flat | 2/2 |
+
+**Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
+request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
+lessons. The newest model in each family available here: claude-opus-5.5, gpt-6.3-astra, grok-4.7, mai-code-2. No Gemini or Opus 5.6 is exposed.
+
+**Round 6 notes.**
+- (L0) Second-level scan from the ag data (98 of 394 targets done). The recurring near-return: an abelian or large-centre K of order 300–500 → Aut of order 600–760
+  → Aut² ≈ a 2-group of order 320–480 (1–4% from |K|), which then blows up because 2-groups have huge Aut. None is exact.
+- (F1) Stretching Frobenius complements of fixed points keeps the order for exactly one step, then the centre decays. FA twists of these blow up.
+- (H2) For p^{1+2}:B with B < SL(2,p) symplectic, |Aut G| < |G| often, but Aut G is centreless unless Hom(G/G', Z) ≠ 1. Only p = 3, B = SL(2,3)
+  keeps a centre (648 → 1296 → 864 → 864, which stabilises).
+- (A3) **Lemma:** a 2-cycle with Z(K) = C2 that lifts the outer automorphism of X = K/Z needs L/Z(L) ≅ K. This is impossible if X is centreless, since L/Z(L) = Aut X is then
+  centreless. So K/Z(K) must itself have a nontrivial centre (Z_2(K) > Z(K)).
+
+**Lean / submission policy (user, 18:10).** Standing authority to formalise and submit autonomously per join.txt: a proof or disproof, or a
+reduction `reductions/mo-27861.R<n>.lean` with 2–4 real hypotheses. Safeguards: an upstream re-check just before any PR, and `tools/lint.py`
+with standard axioms. A candidate reduction is the F_A lemma, (complete H with H/H' = A) ∧ (an F_A-periodic K) → main. It is **not filed yet**: its H2 is exactly
+as open as the target, so it moves little difficulty, and formalising Aut(H × K) ≅ H × F_A(K) is costly. Revisit in the Nexus/Lean phase.
 
 **Round 5 notes.**
 - (O0) The stretched AΓL(1,q) for q = 4, 16, 32 gives |Aut| = |G| at level 1, then the centre shrinks. C2 × C2³:(C7:C81) repeats the order drop
