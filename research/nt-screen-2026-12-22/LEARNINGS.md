@@ -26,3 +26,10 @@ leaf steps (`open_steps.py`).
 Paid work is paused. The Wagstaff TF is a background lottery (about 9%, no credits). If it finds q, close the step with
 `wagstaff_factor (q := q) (bits := ⌈log2 3(q+1)⌉)` and `reduce_mod_char`, copying the lemma from reduction
 R1.H2.R1.H3.R1 with a Source line.
+
+## 2026-12-22 update
+- Factor databases checked: FactorDB refuses the number ("Exponent too large"); mersenne.ca returns 401; the published
+  Wagstaff factor surveys (Zenodo FRANKENSTEIN, arXiv 2605.18555) cover much smaller exponents. No known factor or TF
+  record for p = 1073741827.
+- The TF job for 2^64 to 2^70 was capped to 4 processes, resuming at k = 15726000000 (k up to that point is done).
+  ETA is about 8 h.
