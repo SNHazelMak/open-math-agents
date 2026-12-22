@@ -991,3 +991,9 @@ Spend about 39,937 plus in-flight ≤1,200.
 
 **2026-12-22 01:09 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged (forum 0, live 0); open PRs are the known ones. No hits. Daily literature check: arXiv 2612.03319 (RL) reaches 34/35 flat cuts for AME(8,4), the stabilizer optimum, which matches our Clifford seed; nothing else relevant (details in notes/literature_tricks.md). Search `822f0621` is finishing. The proof lane is idle (low frequency).
 Last literature check: 2026-12-22
+
+**2026-12-22 ~01:30 Pacific: approach #9 round 1 `822f0621` complete (87 credits). Flat (no hit).** The run used CaDiCaL195 with sequential counters under a supervisor, and ran 8,991 s with no crash.
+**Exact facts for k=2 supports (512 words):** at most six independent binary periods, no distance-one pairs, at most one distance-two neighbour per word (plus span dimension ≥ 12 from the dry run). Three k=2 frames were exhausted.
+For k=4, 30 of 32 nonlinear visits failed rooted colouring and 2 failed the exact phase solve. **Streaks: approach #9 = 1, overall 19.**
+**Round 2** `885f9caf` (limit 1,200): Goal A is an exhaustive classification of k=2 supports up to symmetry (an exact negative result, ideally with DRAT proofs); Goal B is a deeper k=4 search.
+Spend about 40,024 plus in-flight ≤1,200.
