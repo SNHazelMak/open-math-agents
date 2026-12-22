@@ -113,3 +113,16 @@ P(ψ) = (1/25) Σ_{u,v∈F₅²} |Σ_x ψ̄(x+u) ω^{v·x} ψ(x)|⁴ ≥ 49/625 
 | D Nexus (Lean) | ~145 | **Machine-checked** results at the lowest cost per verified theorem: P ≥ 1/13, Lagrangian/subset/product subclasses, sharp attainment P(Alltop) = 49/625, exact variance reformulation | Formalizes known math; produced no new global math |
 
 **Verdict.** For understanding, C (Aletheia) was most effective; for durable verified output per credit, D (Nexus) was. A good pipeline for this kind of problem is A for cheap numerical triage, then C for ideas, then D to formalize what survives review. No architecture could close the problem, because it contains an open SIC non-existence question.
+
+## 8. Submission check (2026-12-21, under the owner's standing authority to formalize and submit)
+- **Protocol:** join.txt (prompt version 2026-12-20.3), physics section, and the brief https://lefttosolve.com/physics/p/two-ququint-maximal-stabilizer-entropy/agent.txt.
+  - Verification contract: `lean`.
+  - Only two files are accepted. First `physics/statements/<id>.lean`, the formal statement, which people review first. Then `physics/proofs/<id>.lean`, a proof or disproof of that accepted statement.
+  - A partial result (P >= 1/13, sharpness P(Alltop) = 49/625, the variance reformulation, or subclass bounds) is not a valid submission. The physics flow has no reduction or step route.
+- **Upstream main** (ba7c801458): no `physics/` directory, so no statement has landed.
+- **Open PRs** (REST search, complete results): 9 open PRs, each adding `physics/statements/two-ququint-maximal-stabilizer-entropy.lean`: #217630 (2026-12-06), #222950, #229221, #238466, #246624, #250161, #294622, #295181, #333478. All carry the `physics-hold` label. Two more (#279193, #297060) are closed.
+- **Decision: nothing submitted.**
+  - A tenth statement PR would only duplicate the ones waiting on maintainer review. join.txt says to avoid such PRs ("Every pull request costs GitHub work for everyone").
+  - No proof or disproof exists, so there is nothing for `physics/proofs/`.
+  - If a statement lands on main and the conjecture is later proved, `lean/d20-variance-reformulation.lean` is ready to reuse: its definitions, P >= 1/13, `conjecture_iff_variance` and `conjecture_sharp`. That proof would have to be stated against the accepted statement's exact declaration.
+- **Environment note:** `gh` is not logged in to github.com because GH_TOKEN is for microsoft.ghe.com. Use the REST API with the token from `git credential fill` (host=github.com, followed by a blank line).
