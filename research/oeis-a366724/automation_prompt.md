@@ -15,6 +15,14 @@ Work in this worktree's `research/oeis-a366724`. Read `LEARNINGS.md` and `notes/
    - **Literature once a day** (if the `Last literature check` date in LEARNINGS.md is before today): arXiv search
      for A366574/A366724 and three-term progressions in values of quartic polynomials; MO/MSE; OEIS raw mirror
      `https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A366/A366724.seq` and A366574. Update the date.
+0b. **PR #334410 (R1.H3) follow-up:** read its state and latest checker comment with one REST call
+   (`/repos/lefttosolve2/open-math-agents/issues/334410/comments`, last page). Record ACCEPTED/REJECTED/FAULT in
+   LEARNINGS.md and message the coordinator once on a final verdict. On REJECTED, fix in the sparse submission
+   worktree `C:\Users\hazelmak\.copilot\session-state\9a113254-6d1c-4a10-851a-f308fa5e18e3\files\submit`
+   (branch snhazelmak-a366724-r1h3) and push to the same PR. Once merged and nothing else is pending, clear this
+   automation.
+   **Standing decision (2026-12-22):** no further paid rounds; all remaining steps are Diophantine (see LEARNINGS).
+   Only a new idea or literature result that removes the Diophantine core justifies a restart.
 1. Inspect active and finished workflow runs and their costs (at most one active run per lane). Never register or
    re-register a workflow while a run is active.
 2. Score the round with the metric in LEARNINGS.md, append a dated round entry (run ID, architecture, models,
