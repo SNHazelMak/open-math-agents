@@ -51,8 +51,20 @@ A round is flat if S does not strictly increase (Lean fraction counts).
 - Hypothesis: four cross-family generators (gpt-6.3-astra xhigh, claude-opus-5.5 high, grok-4.7 high, mai-code-2 high)
   can each produce a Lean-friendly informal proof of R1.H3; cross-family verifiers (Opus for Astra/Mai, Astra for
   Opus/Grok) grade them; revise minor/major once. Output `notes/aletheia/r1/`.
-- Status: running (no workflow cancel tool is available). It became redundant minutes after launch (next entry).
-  Result and credits to be recorded when it finishes.
+- Status: **halted** (workflow_provider_disconnected) after 1,358 credits across 8 subagents. Not resumed, because
+  R1.H3 was already filed. Outcome: all four generators returned a complete informal H3 proof (each self-checked
+  numerically for k ≤ 40):
+  - Astra xhigh: 5 min active. Its Opus review was cancelled at the halt.
+  - Opus high: 38 min active, the slowest. Astra graded it **minor**, with no fatal issues; only the Lean helper
+    signatures and one natural-subtraction remark need fixing.
+  - Grok high: 25 min active. Astra graded it **minor**: two strict inequalities should be weak, plus an indexing slip.
+  - Mai high: 19 min active. Its Opus review was cancelled at the halt.
+
+  Two independent cross-family accepts at "minor" mean the combinatorial step was easy for every family, so Aletheia
+  works on a non-Diophantine lemma. For speed per credit, Astra xhigh was the clear winner. Write-ups are in
+  `notes/aletheia/r1/`. They give a shorter informal route than R2's 550-line single_phase, which matters only for a
+  SHORTER PROOFS record. Round 1 counts as non-flat on the informal metric, but it is superseded by the PR.
+  Architecture comparison so far: one Aletheia round produced 4/4 complete drafts for 1,358 credits.
 
 ### 2026-12-22 Key finding: R1.H3 is already proved inside the accepted R2 reduction
 - Reading `reductions/oeis-a366724.R2.lean` (2,253 lines; raw fetch succeeded on retry) showed that its theorem
