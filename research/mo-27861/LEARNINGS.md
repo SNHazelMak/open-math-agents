@@ -129,6 +129,23 @@ Inn = G/Z is much smaller than G and Out is small.
 
 | 3 | Evolve g3 (islands FX non-cyclic A / FL large K twisted / FT theory-guided / MB mutate best twisted) | ef7c151a | 621 | 0.6 → 0.6 (best new: M(3^6) under F_2, D = 0.67) | 511 | 0 | flat | 1/1 |
 | 4 | Evolve g4 (Z0 Z(Aut) filter / S1 stem centres / M2 mixed direct products / S3 same-order chains) | 4b2ea557 | 426 | 0.6 → **0.5** (C18 × PSL(2,8)) | 511 | 0 | improved on the metric (structurally still decays) | 0/0 |
+| 5 | Evolve g5 (O0 order-drop family / C1 centre rebuilding / B2 balanced simple × cyclic in F_A mode / M3 mutate best) | 752caf4d | 270 | 0.5 → 0.5 (round best 0.6) | 511 (F_m: 255) | 0 | flat | 1/1 |
+
+**Round 5 notes.**
+- (O0) The stretched AΓL(1,q) for q = 4, 16, 32 gives |Aut| = |G| at level 1, then the centre shrinks. C2 × C2³:(C7:C81) repeats the order drop
+  (9072 → 4536 → 9072 → 18144), with the centre losing a factor 3 per step. **Order drops are driven by centre decay, so they cannot close up.**
+- (C1) Centre rebuilding works for exactly one step (M27 × C_{2^a}; products with (96,190) grow the centre). Level 2 then blows up, because an even
+  Aut(Q)^ab paired with an even centre gives a large Hom term. **Do not pair engines that have an even Aut-abelianisation with even centres.**
+- (B2) **Structure lemma:** for simple F, level ≥ 1 of the F_A tower of C_N × F is S_k × Aut F, where S_k is the F_{A × Out(F)^ab} tower of
+  the soluble part. So simple factors only change the twist. Only (N = 2^k, Out F = C2, A = C3) and (Out F = C3, A = C2) keep a cyclic twist. The
+  2^k family has one equal-order step, then ×4 (U(2^k) has rank 2). C12 × PSL(2,8) with A = C3 reaches the fixed point (C2 × S3) × PΓL(2,8).
+- (M3) Mutating the best entries: equal-order levels last exactly as long as the 3-power does. The 3.A6 near-return tail (8640 → 11520) does not depend
+  on the cyclic part.
+- **F_m certificate:** all K ≤ 255 have been processed for m ∈ {2,3,4,5,6,8,9,12,16}, with **no nontrivial F_m cycle** among
+  members ≤ 2000 with K ≤ 255. F_3/F_5/F_9 fixed points: (8,3), (12,4), (40,12), (48,48), (84,7), (108,26), **(220,7), (240,189)**.
+  Each gives a stable H × K, which is not useful.
+- **Ops 16:48:** the fm 257–511 workers died silently at about 15:26 (empty logs; cause unknown, possibly memory). They were relaunched at 16:50 (Windows
+  PIDs 1152 16096 24744 37068 are recorded). Upstream check 16:48 was clean (404, `solution: null`, no live agents, only #11654).
 
 **Round 4 notes.**
 - (S3) The balance φ(N)·|Out F| = N gives C18 × PSL(2,8), with 3 levels at order 9072 (D = 0.5). The centre decays 18 → 6 → 1, so the tower
