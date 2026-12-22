@@ -97,3 +97,7 @@ A round is flat if S does not strictly increase (Lean fraction counts).
 - PR #334410: open, no comments. Site `/api/pending`: state `verdict` (check passed, waiting for the merger),
   approx. #3332 of 3342 in the verdict queue, estimated about 10 h to a verdict.
 - No workflow active; no paid rounds (standing decision). Literature check already done today.
+
+### 2026-12-22 10:48 UTC two-hour review (automation)
+- Light check unchanged: both proof files 404 (control 200); only #334410 open; API solution null, all steps open.
+- #334410: open, no comments; site state `verdict`, approx. #3147 of 3181, est. ~10 h. No runs; no paid rounds.
