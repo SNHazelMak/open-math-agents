@@ -36,6 +36,15 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code censuses, saddle and path landscape mapping) all stall at or above
 2√3 − 3; the record's passes lead back to it and its conjugate sits at aligned overlap √3 − 1 (numerical). See LEARNINGS.md §7 and notes/dead_ends.md.
 
+**Search lane summary (2026-12-22, lane idle after 10 approaches; overall flat streak 24).** The best maximum cut error is **2√3 − 3 = 0.46410**, unchanged since
+2026-12-12. It is an exact [[16,3]]-code state in the twisted eigenspace V and a strict local minimum mod LU. Approaches tried after it:
+1. Cold AlphaEvolve islands. 2. Quantum Agents-style teams (reached the record). 3. Twisted-sector census. 4–5. Two Co-Scientist tournaments (15 constructions).
+6. Symmetry-free stabilizer, Z4 and CWS code censuses. 7. Saddle and path landscape mapping (the record is isolated; all passes lead back).
+8. Literature families: non-group-type error bases, Rather polar iteration, sparse/block. 9. SAT for the board's R2.H1 supports.
+10. A fresh Co-Scientist tournament: magnetic-cube sector, layered PTM codes (best new family 0.6605), four-wise homotopy, protected cuts, antiunitary sector.
+Typical floors are 0.73–0.78 (blind) and 0.66–0.70 (best structured new families), with non-MK minima at 0.479–0.50; nothing went below the record.
+**Exact by-products:** R2.H1 has no k=1 witness and no k=2 witness with ≥5 binary periods (refereed; k=2 closure in progress); H12 k=2 is excluded; the commuting-product eigenbases give error ≥ √15;
+the dependent-high-row seeds give error ≥ 1. The search lane restarts only for a materially new idea (from the literature or a structural insight).
 **Board reduction R2.H1 (matched-rectangle support), refereed exact partial results (2026-12-22):**
 - [d8f768c9](notes/aletheia/d8f768c9-4aaa-496a-b2ab-b240658d4924/review_1.md) (accept): **no witness with k = 1** (|C| = 256); **no k = 2 witness with ≥ 6 binary periods**.
 - [67288686](notes/aletheia/67288686-1692-47aa-b62b-bfec5ca3de72/review_1.md) (gap; proved parts reproduced): the disjoint-triple companion test is sound. **Any k = 2 witness has minimum distance ≥ 4

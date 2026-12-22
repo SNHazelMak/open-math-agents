@@ -1,0 +1,136 @@
+{
+  "import_s": 22.0,
+  "endpoints": [
+    {
+      "label": "0_graph",
+      "initial": 1.1289696548429338,
+      "endpoint": 0.779137168288417,
+      "protected": 1.4575750357484375e-15
+    },
+    {
+      "label": "1_graph",
+      "initial": 1.1584489336903905,
+      "endpoint": 0.7753604042694401,
+      "protected": 1.5241881927317267e-15
+    },
+    {
+      "label": "2_fit",
+      "initial": 1.006202994789827,
+      "endpoint": 0.7731219639517868,
+      "protected": 2.321432602731182e-15
+    },
+    {
+      "label": "3_fit",
+      "initial": 1.0061843205378291,
+      "endpoint": 0.7756362333980635,
+      "protected": 2.6659429225116897e-15
+    },
+    {
+      "label": "release_2_fit",
+      "initial": 0.7815491965239286,
+      "endpoint": 0.7220785494410336
+    },
+    {
+      "label": "release_1_graph",
+      "initial": 0.7753604042694401,
+      "endpoint": 0.7225507286394854
+    },
+    {
+      "label": "4_graph",
+      "initial": 1.0670596735225637,
+      "endpoint": 0.7777645151599951,
+      "protected": 1.512246837734072e-15
+    },
+    {
+      "label": "5_graph",
+      "initial": 1.1125864290311247,
+      "endpoint": 0.6832470689377645,
+      "protected": 1.3887650471505634e-15
+    },
+    {
+      "label": "6_fit",
+      "initial": 0.9866511137756672,
+      "endpoint": 0.7727272216101266,
+      "protected": 2.511522788959204e-15
+    },
+    {
+      "label": "7_fit",
+      "initial": 0.9962514470423486,
+      "endpoint": 0.772415542827238,
+      "protected": 2.4591746307482307e-15
+    },
+    {
+      "label": "release_5_graph",
+      "initial": 0.6832470689377643,
+      "endpoint": 0.5916942591709408
+    },
+    {
+      "label": "release_7_fit",
+      "initial": 0.7812657674664433,
+      "endpoint": 0.7221748035912763
+    },
+    {
+      "label": "8_graph",
+      "initial": 1.1734030279078433,
+      "endpoint": 0.7741922368359224,
+      "protected": 1.5036319488128596e-15
+    },
+    {
+      "label": "9_graph",
+      "initial": 1.3223617628736208,
+      "endpoint": 0.7935491897758651,
+      "protected": 1.3703292183122966e-15
+    },
+    {
+      "label": "10_fit",
+      "initial": 0.9947902618516592,
+      "endpoint": 0.7746367596701192,
+      "protected": 2.4557561765856118e-15
+    },
+    {
+      "label": "11_fit",
+      "initial": 1.0014106891828107,
+      "endpoint": 0.7728978570557283,
+      "protected": 2.305812621197399e-15
+    },
+    {
+      "label": "release_11_fit",
+      "initial": 0.78116100701288,
+      "endpoint": 0.7222635674793662
+    },
+    {
+      "label": "release_8_graph",
+      "initial": 0.7741922368359219,
+      "endpoint": 0.7207163398210465
+    },
+    {
+      "label": "12_graph",
+      "initial": 1.2274624585895504,
+      "endpoint": 0.7766915981229263,
+      "protected": 1.6732593776411495e-15
+    },
+    {
+      "label": "13_graph",
+      "initial": 1.2120574898873047,
+      "endpoint": 0.7941418279821392,
+      "protected": 1.5078630961729258e-15
+    },
+    {
+      "label": "14_fit",
+      "initial": 1.0191430028922768,
+      "endpoint": 0.7716602503786011,
+      "protected": 2.4862952882785164e-15
+    },
+    {
+      "label": "15_fit",
+      "initial": 0.9955834690751938,
+      "endpoint": 0.7808064758041824,
+      "protected": 2.2952494201548393e-15
+    }
+  ],
+  "best": 0.46410161513775494,
+  "evaluations": 10723,
+  "winner": "warm0",
+  "elapsed": 5399.4220000000205,
+  "current": "15_fit"
+}

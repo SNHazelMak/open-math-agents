@@ -1,0 +1,11 @@
+{
+  "team": "h23-antiunitary",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.7274084644916222,
+  "mean_err": 0.7274073527560551,
+  "sha256": "7f2f354736b979151be61396c5c1d9ea90ae875c19551550cc847877bbd7c643",
+  "beats_incumbent": false,
+  "hit": false
+}

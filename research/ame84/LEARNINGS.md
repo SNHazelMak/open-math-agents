@@ -1055,3 +1055,8 @@ difference quotas to a fixpoint excluded 80 of 97 sampled residual rank-4 frames
 applies it to all frames, then runs SAT with drat-trim on the residue. Spend about 43,285 plus in-flight.
 
 **2026-12-22 11:14 Pacific, scheduled review.** Step 0 (light): the root, R1.H1, R2.H1 and R1.H1.R1.H2 return 404 (the R1.H2 control returns 200); board unchanged; open PRs are the known ones. No hits. Search `e143d89b` at about 62 minutes: h31 is building protected-cut charts (7 protected cuts at 8e-16), and h23 sector minima are around 0.746. k2-close `60b1db30`: the quota pass is done and SAT is now on the single rank-0 frame (850k conflicts, unresolved). Spend about 43,285 plus in-flight.
+
+**2026-12-22 ~13:30 Pacific: approach #10 round 3 `e143d89b` complete (235 credits). Flat.** h31: all ten graph/line charts protect 5 cuts to 1.1e-15, but the fits reach 0.903/0.830 (release); the verified state is the incumbent.
+h23: a strict twisted-Z7 subsector (3,132 real coordinates, 14/21 cut orbits) verified at 0.7274. **Approach #10 is retired; overall streak 24.**
+**Decision:** the leftover tournament hypotheses are weak (H11 measured at 0.79, H21 repeats GL(2,3), H32 is heavy with its parent stalled at 0.704, H13 was rejected), and no untried literature trick remains, so the **search lane is idle**
+until a materially new idea appears. A search-lane summary is in REPORT.md. The proof lane continues (k2-close `60b1db30`). Spend about 43,520 plus in-flight.

@@ -1,0 +1,32 @@
+{
+  "import_s": 34.125,
+  "endpoints": [
+    {
+      "label": "0_graph",
+      "initial": 1.1289696548429338,
+      "endpoint": 0.9843976719326727,
+      "protected": 1.1687839521870637e-15
+    },
+    {
+      "label": "1_fit",
+      "initial": 1.0152814273422086,
+      "endpoint": 0.9032338170339432,
+      "protected": 2.293405179369589e-15
+    },
+    {
+      "label": "release_1_fit",
+      "initial": 0.9076847095744578,
+      "endpoint": 0.8299807595543691
+    },
+    {
+      "label": "release_0_graph",
+      "initial": 0.9843976719326726,
+      "endpoint": 0.9843976719326726
+    }
+  ],
+  "best": 0.46410161513775494,
+  "evaluations": 28,
+  "winner": "warm0",
+  "elapsed": 59.844000000011874,
+  "current": "release_0_graph"
+}

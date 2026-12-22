@@ -1,0 +1,12 @@
+{
+  "team": "h31-protected-cuts",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.4641016151377555,
+  "mean_err": 0.464101615137755,
+  "sha256": "bf4139a14aa9f2d0b42fe98b319263c613e286ea7e7734527be14773e84bd061",
+  "beats_incumbent": false,
+  "hit": false,
+  "source": "h31-protected-cuts/verified_s1.npy"
+}
