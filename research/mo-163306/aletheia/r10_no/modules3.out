@@ -1,0 +1,135 @@
+Syntax warning: Unbound global variable in modules3.g:23
+  subs := Filtered(NormalSubgroups(Y), Zd -> Index(Y, Zd) = 4 and IsCyclic(Y / Zd));
+                                                   ^
+Syntax warning: Unbound global variable in modules3.g:23
+  subs := Filtered(NormalSubgroups(Y), Zd -> Index(Y, Zd) = 4 and IsCyclic(Y / Zd));
+                                                                           ^
+Syntax warning: Unbound global variable in modules3.g:26
+    if ForAll(orbreps, r -> RepresentativeAction(A, r, Zd, function(U, a) return Image(a, U); end) = fail) then Add(orbreps, Zd); fi;
+                                                 ^
+Syntax warning: Unbound global variable in modules3.g:30
+    y0 := First(Elements(Y), y -> Order(Image(nat, y)) = 4);
+                                              ^^^
+Syntax warning: Unbound global variable in modules3.g:31
+    S0 := Stabilizer(AP, Zd, function(U, p) return Image(PreImagesRepresentative(nice, p), U); end);
+                                                                                 ^^^^
+Syntax warning: Unbound global variable in modules3.g:32
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                          ^^^
+Syntax warning: Unbound global variable in modules3.g:32
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                             ^^^^
+Syntax warning: Unbound global variable in modules3.g:32
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                                       ^^
+Syntax warning: Unbound global variable in modules3.g:32
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                                                    ^^^
+Syntax warning: Unbound global variable in modules3.g:32
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                                                         ^^
+Syntax warning: Unbound global variable in modules3.g:37
+      invs := List(Filtered(Elements(Representative(c)), p -> p <> One(AP)), p -> PreImagesRepresentative(nice, p));
+                                                                       ^^
+Syntax warning: Unbound global variable in modules3.g:37
+      invs := List(Filtered(Elements(Representative(c)), p -> p <> One(AP)), p -> PreImagesRepresentative(nice, p));
+                                                                                                          ^^^^
+Syntax warning: Unbound global variable in modules3.g:38
+      ranks := List(invs, s -> RankMod2(Y, s, Y));
+                                        ^
+Syntax warning: Unbound global variable in modules3.g:38
+      ranks := List(invs, s -> RankMod2(Y, s, Y));
+                                              ^
+Syntax warning: Unbound global variable in modules3.g:40
+      L := ClosureGroup(PhiY, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Y)))));
+                                                                                  ^
+Syntax warning: Unbound global variable in modules3.g:40
+      L := ClosureGroup(PhiY, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Y)))));
+                                                                                      ^
+Syntax warning: Unbound global variable in modules3.g:41
+      Sg := ClosureGroup(PhiY, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Eg)))));
+                                                                                   ^
+Syntax warning: Unbound global variable in modules3.g:41
+      Sg := ClosureGroup(PhiY, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Eg)))));
+                                                                                       ^^
+Syntax warning: Unbound global variable in modules3.g:43
+      co := List(invs, s -> Coinv(Y, s));
+                                  ^
+Syntax warning: Unbound global variable in modules3.g:45
+      SigY := Subgroup(Y, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Y)))));
+                                                                              ^
+Syntax warning: Unbound global variable in modules3.g:45
+      SigY := Subgroup(Y, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Y)))));
+                                                                                  ^
+Syntax warning: Unbound global variable in modules3.g:46
+      SigZ := Subgroup(Y, Concatenation(List(invs, s -> GeneratorsOfGroup(Img(Y,s,Zd)))));
+                                                                              ^
+Syntax warning: Unbound global variable in modules3.g:47
+      Qs := Filtered(subZ, Q -> IsSubgroup(Q, SigZ) and ClosureGroup(PhiY, Q) = Sg);
+                                              ^^^^
+Syntax warning: Unbound global variable in modules3.g:47
+      Qs := Filtered(subZ, Q -> IsSubgroup(Q, SigZ) and ClosureGroup(PhiY, Q) = Sg);
+                                                                     ^^^^
+Syntax warning: Unbound global variable in modules3.g:47
+      Qs := Filtered(subZ, Q -> IsSubgroup(Q, SigZ) and ClosureGroup(PhiY, Q) = Sg);
+                                                                                ^^
+Syntax warning: Unbound global variable in modules3.g:48
+      Xs := Filtered(subZ, X -> IsSubgroup(X, SigY) and ClosureGroup(PhiY, X) = L);
+                                              ^^^^
+Syntax warning: Unbound global variable in modules3.g:48
+      Xs := Filtered(subZ, X -> IsSubgroup(X, SigY) and ClosureGroup(PhiY, X) = L);
+                                                                     ^^^^
+Syntax warning: Unbound global variable in modules3.g:48
+      Xs := Filtered(subZ, X -> IsSubgroup(X, SigY) and ClosureGroup(PhiY, X) = L);
+                                                                                ^
+Syntax warning: Unbound global variable in modules3.g:49
+      pairs := Set(Concatenation(List(Qs, Q -> List(Filtered(Xs, X -> IsSubgroup(X, Q)), X -> [Size(Q), Size(X)]))));
+                                                             ^^
+N-side rows: 22
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 4 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=1 dimL=2 dimS=2 coinv=[ 2, 2, 2, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 4 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 4 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 4 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=3 dimS=1 coinv=[ 2, 2, 4 ] |SigY|=8 SigZ=[ 2 ] |Q| in [ 2 ] (|Q|,|X/F|) in [ [ 2, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 2, 0, 2, 8, [ 2, 2, 2, 2 ] ], [ 2, 0, 2, 8, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 4 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 4 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=3 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=8 SigZ=[ 2, 2 ] |Q| in [ 4 ] (|Q|,|X/F|) in [ [ 4, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 2, 1, 4, 8, [ 2, 2, 2, 2 ] ], [ 2, 1, 4, 8, [ 2, 2, 4 ] ] ]
+[ 4, 2, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=3 dimS=3 coinv=[ 2, 2, 4 ] |SigY|=8 SigZ=[ 2, 2, 2 ] |Q| in [ 8 ] (|Q|,|X/F|) in [ [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 2, 2, 8, 8, [ 2, 2, 2, 2 ] ], [ 2, 2, 8, 8, [ 2, 2, 4 ] ] ]
+[ 4, 4, 2, 2 ] Z=[ 2, 2, 4 ] r=1 dimL=2 dimS=2 coinv=[ 2, 4, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 4 ], [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ], [ 1, 1, 4, 4, [ 4, 4 ] ], [ 1, 1, 4, 8, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 4, 4 ] ], [ 1, 1, 8, 8, [ 4, 4 ] ] ]
+[ 4, 4, 2, 2 ] Z=[ 2, 2, 4 ] r=1 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=8 SigZ=[ 2, 2, 2 ] |Q| in [ 8 ] (|Q|,|X/F|) in [ [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 8, 8, [ 4, 4 ] ] ]
+[ 4, 4, 2, 2 ] Z=[ 2, 2, 4 ] r=2 dimL=2 dimS=2 coinv=[ 4, 4 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 4 ], [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 4, [ 2, 2, 4 ] ], [ 1, 1, 4, 4, [ 4, 4 ] ], [ 1, 1, 4, 8, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 4, 4 ] ], [ 1, 1, 8, 8, [ 4, 4 ] ] ]
+[ 4, 4, 2, 2 ] Z=[ 2, 2, 4 ] r=2 dimL=2 dimS=2 coinv=[ 4, 4 ] |SigY|=8 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 8, [ 2, 2, 2, 2 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 4, 4 ] ], [ 1, 1, 8, 8, [ 4, 4 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 4 ] r=1 dimL=2 dimS=2 coinv=[ 2, 2, 8 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 4 ], [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 4 ] ], [ 1, 1, 4, 4, [ 2, 8 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 2, 8 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 4 ] r=1 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=8 SigZ=[ 2, 2, 2 ] |Q| in [ 8 ] (|Q|,|X/F|) in [ [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [  ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 4 ] r=2 dimL=2 dimS=2 coinv=[ 2, 8 ] |SigY|=8 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 2, 8 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 4 ] r=2 dimL=2 dimS=2 coinv=[ 2, 8 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 4 ], [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 4 ] ], [ 1, 1, 4, 4, [ 2, 8 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 2, 8 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 8 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 4 ], [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 4 ] ], [ 1, 1, 4, 4, [ 2, 8 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 2, 8 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=1 dimL=2 dimS=2 coinv=[ 2, 2, 8 ] |SigY|=4 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 4 ], [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 4, [ 2, 2, 4 ] ], [ 1, 1, 4, 4, [ 2, 8 ] ], [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 2, 8 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=2 dimS=2 coinv=[ 2, 8 ] |SigY|=8 SigZ=[ 2, 2 ] |Q| in [ 4, 8 ] (|Q|,|X/F|) in [ [ 4, 8 ], [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 1, 1, 4, 8, [ 2, 2, 4 ] ], [ 1, 1, 4, 8, [ 2, 8 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=2 dimL=3 dimS=1 coinv=[ 2, 8 ] |SigY|=8 SigZ=[ 2 ] |Q| in [ 2, 4 ] (|Q|,|X/F|) in [ [ 2, 8 ], [ 2, 16 ], [ 4, 16 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [ [ 2, 0, 2, 8, [ 2, 2, 4 ] ] ]
+[ 8, 2, 2, 2 ] Z=[ 2, 2, 2, 2 ] r=1 dimL=2 dimS=2 coinv=[ 2, 2, 4 ] |SigY|=8 SigZ=[ 2, 2, 2 ] |Q| in [ 8 ] (|Q|,|X/F|) in [ [ 8, 8 ] ]
+    M-compatible [rk,rkD,|dU|,|dY|,D/H]: [  ]
+surviving rows: 20 of 22
+CPU ms 137360
+DONE modules3.g

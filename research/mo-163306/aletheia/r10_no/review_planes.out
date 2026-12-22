@@ -1,0 +1,4 @@
+
+P/J order=1024 r=1 exterior lifts=48 class M,N=2,3
+P/J order=1024 r=2 exterior lifts=48 class M,N=2,3
+binary tensor cases=32 rank-two ordered pencils=630

@@ -1,0 +1,215 @@
+Syntax warning: Unbound global variable in modules.g:28
+  subs := Filtered(NormalSubgroups(Y), Zd -> Index(Y, Zd) = 4 and IsCyclic(Y / Zd));
+                                                   ^
+Syntax warning: Unbound global variable in modules.g:28
+  subs := Filtered(NormalSubgroups(Y), Zd -> Index(Y, Zd) = 4 and IsCyclic(Y / Zd));
+                                                                           ^
+Syntax warning: Unbound global variable in modules.g:31
+    if ForAll(orbreps, r -> RepresentativeAction(A, r, Zd, function(U, a) return Image(a, U); end) = fail) then
+                                                 ^
+Syntax warning: Unbound global variable in modules.g:39
+    y0 := First(Elements(Y), y -> Order(Image(nat, y)) = 4);
+                                              ^^^
+Syntax warning: Unbound global variable in modules.g:40
+    S0 := Stabilizer(AP, Zd, function(U, p) return Image(PreImagesRepresentative(nice, p), U); end);
+                                                                                 ^^^^
+Syntax warning: Unbound global variable in modules.g:41
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                          ^^^
+Syntax warning: Unbound global variable in modules.g:41
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                             ^^^^
+Syntax warning: Unbound global variable in modules.g:41
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                                       ^^
+Syntax warning: Unbound global variable in modules.g:41
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                                                    ^^^
+Syntax warning: Unbound global variable in modules.g:41
+    S0 := SubgroupProperty(S0, p -> Image(nat, Image(PreImagesRepresentative(nice, p), y0)) = Image(nat, y0));
+                                                                                                         ^^
+Syntax warning: Unbound global variable in modules.g:49
+      invs := List(Filtered(Elements(Vp), p -> p <> One(Vp)), p -> PreImagesRepresentative(nice, p));
+                                                        ^^
+Syntax warning: Unbound global variable in modules.g:49
+      invs := List(Filtered(Elements(Vp), p -> p <> One(Vp)), p -> PreImagesRepresentative(nice, p));
+                                                                                           ^^^^
+Syntax warning: Unbound global variable in modules.g:51
+      ranks := List(invs, s -> RankMod2(Y, s, Y));
+                                        ^
+Syntax warning: Unbound global variable in modules.g:51
+      ranks := List(invs, s -> RankMod2(Y, s, Y));
+                                              ^
+Syntax warning: Unbound global variable in modules.g:55
+      L := ClosureGroup(PhiY, Concatenation(List(invs, s -> List(GeneratorsOfGroup(Y), y -> y^-1*Image(s,y)))));
+                                                                                   ^
+Syntax warning: Unbound global variable in modules.g:56
+      Sg := ClosureGroup(PhiY, Concatenation(List(invs, s -> List(GeneratorsOfGroup(Eg), y -> y^-1*Image(s,y)))));
+                                                                                    ^^
+Syntax warning: Unbound global variable in modules.g:59
+      co := List(invs, s -> Coinv(Y, s));
+                                  ^
+Y=[ 4, 2, 2, 2, 2 ] |Aut|=10321920 Zd-orbits=1
+  Zd=[ 2, 2, 2, 2 ] |S0|=322560 V-classes, faithful, rank/L/S guards, coinv-equal: [ 24, 24, 9, 9 ]
+Y=[ 4, 4, 2, 2 ] |Aut|=147456 Zd-orbits=1
+  Zd=[ 2, 2, 4 ] |S0|=3072 V-classes, faithful, rank/L/S guards, coinv-equal: [ 117, 78, 6, 4 ]
+Y=[ 8, 2, 2, 2 ] |Aut|=43008 Zd-orbits=2
+  Zd=[ 2, 2, 4 ] |S0|=3072 V-classes, faithful, rank/L/S guards, coinv-equal: [ 117, 78, 6, 4 ]
+  Zd=[ 2, 2, 2, 2 ] |S0|=21504 V-classes, faithful, rank/L/S guards, coinv-equal: [ 59, 42, 6, 5 ]
+survivors:
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 3,
+  dimS := 1,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 3,
+  dimS := 2,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 3,
+  dimS := 3,
+  inv := [ 4, 2, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 2, 4, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 4, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 4, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 4, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 4, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 4, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 4, 4, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 2, 2, 8 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 2, 8 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 4 ],
+  coinv := [ 2, 8 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 8 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 8 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 8 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 8 ],
+  dimL := 3,
+  dimS := 1,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 2, 2, 2 ] )
+rec(
+  Zinv := [ 2, 2, 2, 2 ],
+  coinv := [ 2, 2, 4 ],
+  dimL := 2,
+  dimS := 2,
+  inv := [ 8, 2, 2, 2 ],
+  ranks := [ 1, 1, 1 ] )
+CPU ms 97093
+DONE modules.g

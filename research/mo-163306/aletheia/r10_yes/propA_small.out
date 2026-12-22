@@ -1,0 +1,19 @@
+Syntax warning: Unbound global variable in propA_small.g:8
+  nq := Filtered(NormalSubgroups(P), X -> Index(P,X) = 4 and IsSubset(X, DerivedSubgroup(P)));
+                                                ^
+Syntax warning: Unbound global variable in propA_small.g:8
+  nq := Filtered(NormalSubgroups(P), X -> Index(P,X) = 4 and IsSubset(X, DerivedSubgroup(P)));
+                                                                                         ^
+Syntax warning: Unbound global variable in propA_small.g:9
+  C4k := Filtered(nq, X -> IsCyclic(P/X)); V4k := Filtered(nq, X -> not IsCyclic(P/X));
+                                    ^
+Syntax warning: Unbound global variable in propA_small.g:9
+  C4k := Filtered(nq, X -> IsCyclic(P/X)); V4k := Filtered(nq, X -> not IsCyclic(P/X));
+                                                                                 ^
+Syntax warning: Unbound global variable in propA_small.g:11
+  byK := List(C4k, M -> [ClosureGroup(M,Ph), Intersection(M,Ph)]);
+                                        ^^
+Syntax warning: Unbound global variable in propA_small.g:11
+  byK := List(C4k, M -> [ClosureGroup(M,Ph), Intersection(M,Ph)]);
+                                                            ^^
+groups=595 with>1 K: 86 Case2 pairs=12592 violations=0

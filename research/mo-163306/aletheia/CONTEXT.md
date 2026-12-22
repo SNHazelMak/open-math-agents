@@ -175,6 +175,19 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - Screen-stage TRUE but weak:
   - H7 Lemma T: twisting by a central order-4 element leaves the G_v unchanged.
   - H8 C1: the degree-1 Clifford count is a genuine consequence of M ~ N (304 faithful order-128 configurations).
+## Round 10 results (generator claude-opus-5.5, verifier gpt-6.3-astra, audit grok-4.7; see r10_no/ and r10_yes/ draft_2.md, review_2.md, audit.md)
+- **Theorem 8 (NO r10; the review and grok audit re-derived it): no witness of order 4096 has N/N' ~ C8xC2^3.** Missing sentence: 2U = 2Y_M, from Lemma 1 (D/H ~ C8xC2), GAP-checked on all 28 copies.
+- At order 4096, the module table rows 9–11 and every |Q| = 8 case are impossible (review sections I–IV, audit-confirmed). Section V's descent needs the inclusion Phi(A) <= Phi(B) for A <= B and R(N) <= R(G_v) written out before it can be cited.
+- The coupled exact screen (r10_no/modules3.g) adds |H/J| = |(tau-1)(D/H)| and |X/F| = |(tau-1)(M/H)|. It leaves module classes rows 1–8 (C4xC2^4) and rows 12–13 (C4^2xC2^2). Lemma 6: sum_v (sigma_v - 1)Z <= HF/F. For C4xC2^4, |J| = 16/|S|.
+- Corollary 7a(c)'s "C4xC2 alternative" is FALSE: every admissible order-8 Q is elementary.
+- OPEN NO cases at order 4096: N/N' ~ C4xC2^4 (classify the rank-5 actions) and C4^2xC2^2 (t^4 in F, so the square condition needs a replacement). Exhaustive enumeration of N is blocked because the ANUPQ interface fails on this Windows GAP.
+- YES r10, Proposition A (proved; 0 GAP violations): in Case 2 with d(P) = 3, D = M cap Phi(P) has index 2 in Phi(P), K = {x : x^2 in D} = M Phi(P), and an automorphism fixes D iff it fixes K.
+- **No witness of order 4096 with d(P) = 3 has a cycling automorphism that moves K** (the review's obstruction, audited). The K-fixed branch at rank 3 stays open.
+- Corollary B: standard F1/F2 commuting lifts with d(P) = 3 force P abelian, so a standard F1/F2 witness has d(P) >= 4.
+- Lemma C(i): if a cycling automorphism exists, some power of it of order 3 also cycles.
+- Abelian moved intersections are impossible at every order.
+- Do not cite: "complementary planes lift to cyclic kernels" (false; SG(32,26)).
+- Best r10 candidates: cand_s7.g (|P| = 4096) and cand_s8.g (|P| = 8192), both 77.5 with d = 3, MN-match 0.5 and G-match 1. Below the 87.14 leaders.
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

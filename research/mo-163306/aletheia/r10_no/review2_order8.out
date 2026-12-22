@@ -1,0 +1,8 @@
+
+co=[ 2, 2, 4 ] SigmaZ=8 SigmaY=8 Qs=[ [ 2, 2, 2 ] ] [Q,V]=2 distinct images=3
+co=[ 4, 4 ] SigmaZ=4 SigmaY=8 Qs=[ [ 2, 2, 2 ] ] [Q,V]=1 distinct images=3
+co=[ 4, 4 ] SigmaZ=4 SigmaY=4 Qs=[ [ 2, 2, 2 ] ] [Q,V]=1 distinct images=1
+co=[ 2, 4, 4 ] SigmaZ=4 SigmaY=4 Qs=[ [ 2, 2, 2 ] ] [Q,V]=1 distinct images=3
+U=[4,4] |Delta U|=8 cases=24
+derived squares over elementary K_M: [ [ [ 2, 4, 4 ], 3 ] ]
+DONE review2_order8.g

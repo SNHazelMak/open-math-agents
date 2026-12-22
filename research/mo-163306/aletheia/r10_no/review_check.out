@@ -1,0 +1,6 @@
+
+16 groups=14/14 L2=50 C3=4 L4=0 (3 split=0) witnesses=0 ms=188
+32 groups=51/51 L2=256 C3=33 L4=80 (3 split=0) witnesses=0 ms=1562
+64 groups=267/267 L2=1761 C3=331 L4=568 (3 split=0) witnesses=0 ms=17141
+128 groups=2327/2328 L2=21790 C3=3948 L4=5996 (3 split=0) witnesses=0 ms=270109
+256 groups=1125/56092 L2=2072 C3=0 L4=1576 (3 split=0) witnesses=0 ms=95125

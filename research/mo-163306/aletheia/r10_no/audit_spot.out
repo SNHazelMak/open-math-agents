@@ -1,0 +1,10 @@
+
+exp8 abelian order 16: [ [ 5, [ 2, 8 ] ] ]
+C8xC2 subgroups=28 all share 2Y; their order-4 subgroups contain 4Y
+Aut(C4) order 2, both odd
+order<=4 elements=32 all double+involution
+planes missing 2Z=4 unique elementary order-8 overgroup
+regular module: common socle line on S
+collection (dc)^2 d^{-2} = [c,d], central of order 2
+CPU=1468
+DONE audit_spot.g

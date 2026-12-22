@@ -1,0 +1,8 @@
+
+L1=28 A5=84 C7a=48
+16 start=1 completed=14 L2=50 C3=4 L4=0 L6(i,ii,iv)=0 split triples=0 ms=188
+32 start=1 completed=51 L2=256 C3=33 L4=80 L6(i,ii,iv)=80 split triples=0 ms=1875
+64 start=1 completed=267 L2=1761 C3=331 L4=568 L6(i,ii,iv)=568 split triples=0 ms=18719
+128 start=2149 completed=129 L2=3794 C3=1329 L4=1856 L6(i,ii,iv)=1856 split triples=0 ms=36078
+256 start=26000 completed=377 L2=3601 C3=1038 L4=480 L6(i,ii,iv)=480 split triples=0 ms=50047
+DONE review2_small.g

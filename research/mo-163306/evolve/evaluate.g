@@ -156,6 +156,11 @@ EvEvaluate := function(P)
       if best <= 18 then best := 19; bestsum := "violates Aletheia r9 Thm 16 (elementary N' needs |N/N'|>=64; |P|=4096 needs |N'|=16, |N/N'|=64, d(N')>=3)"; fi;
       continue;
     fi;
+    # Aletheia r10 Theorem 8 (review + grok audit): at |P| = 4096, N/N' is not C8xC2^3.
+    if Size(P) = 4096 and AbelianInvariants(tr[1]) = [2, 2, 2, 8] then
+      if best <= 18 then best := 19; bestsum := "|P|=4096 with N/N' ~ C8xC2^3 (impossible by Aletheia r10 Thm 8)"; fi;
+      continue;
+    fi;
     if Size(Centralizer(P, tr[1])) <> Size(Centre(tr[1])) then
       if best <= 18 then best := 19; bestsum := "C_P(N) <> Z(N) (impossible by Aletheia r6)"; fi;
       continue;

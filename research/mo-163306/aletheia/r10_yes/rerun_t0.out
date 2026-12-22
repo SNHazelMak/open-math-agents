@@ -1,0 +1,20 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in sym_search.g:78
+    PrintTo(Concatenation("cand_", OUTTAG, ".g"), "# tag ", tag, " cheap-match ", sc, "\n# M: ", im{[1..7]}, "\n# N: ", in_{[1..7]}, "\nCandidate:=function() return PcGroupCode(", CodePcGroup(P), ",", Size(P), "); end;;\n"); fi;
+                                   ^^^^^^
+Q [ [ 1, 2, 14, 18, 4 ], 3 ] 16384
+Q [ [ 20, 2, 14, 15, 9, 4 ], 3 ] 256
+Q [ [ 2, 17, 3, 16, 6, 4 ], 3 ] 262144
+R10best 2/7 [ [ 2, 17, 3, 16, 6, 4 ], 3, 1 ] |P|=4096 M:[ 1024, [ 2, 2, 4, 4 ], 8, 16, [ 2, 2, 2, 2 ], 3, 8 ] N:[ 1024, [ 2, 2, 2, 2, 2, 8 ], 128, 4, [ 2, 2 ], 2, 8 ]
+Q [ [ 23, 8, 2, 4 ], 3 ] 1048576
+R10best 4/7 [ [ 23, 8, 2, 4 ], 3, 1 ] |P|=8192 M:[ 2048, [ 2, 2, 4, 4 ], 128, 32, [ 2, 2, 2, 2, 2 ], 2, 4 ] N:[ 2048, [ 2, 2, 2, 2, 2, 2, 4 ], 128, 8, [ 2, 2, 2 ], 2, 4 ]
+Q [ [ 1, 20, 2, 21, 14, 19, 4 ], 3 ] 16
+Q [ [ 5, 2, 10, 14, 18, 26, 4 ], 3 ] 4096
+Q [ [ 8, 5, 2, 25, 4 ], 3 ] 1024
+Q [ [ 23, 12, 5, 2, 15, 4 ], 3 ] 32768
+Q [ [ 11, 8, 2, 21, 3, 18, 4 ], 3 ] 1024
+Q [ [ 13, 5, 2, 4 ], 3 ] 1024
+COUNTS [ab,centre,lcs,other,finalsigma-ok,finalsigma-fail,region4096] [ 5, 0, 0, 0, 5, 0, 0 ]
+DONE tested=5 R10best=4/7 [ [ [ 23, 8, 2, 4 ], 3, 1 ], 8192, [ 2048, [ 2, 2, 4, 4 ], 128, 32, [ 2, 2, 2, 2, 2 ], 2, 4 ], [ 2048, [ 2, 2, 2, 2, 2, 2, 4 ], 128, 8, [ 2, 2, 2 ], 2, 4 ] ]

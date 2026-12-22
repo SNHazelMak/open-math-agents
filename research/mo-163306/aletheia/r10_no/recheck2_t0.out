@@ -1,0 +1,17 @@
+
+/opt/gap-4.16.1/pkg/anupq//bin/x86_64-pc-cygwin-default64-kv11/pq
+Error, failed to find any more of line (iostream dead?)
+*[1] Error( "failed to find any more of line (iostream dead?)\n" );
+   @ /opt/gap-4.16.1/lib/streams.gi:1477
+ [2] ReadAllLine( iostream, true, IS_ALL_PQ_LINE )
+   @ /opt/gap-4.16.1/pkg/anupq/lib/anupqios.gi:389
+ [3] readln( stream )
+   @ /opt/gap-4.16.1/pkg/anupq/lib/anupqios.gi:412
+ [4] FLUSH_PQ_STREAM_UNTIL( iorec.stream, 6, 5, PQ_READ_NEXT_LINE, IS_PQ_PROMPT );
+   @ /opt/gap-4.16.1/pkg/anupq/lib/anupqios.gi:45
+ [5] PQ_START( VALUE_PQ_OPTION( "PqWorkspace", 10000000 ), VALUE_PQ_OPTION( "SetupFile" ) )
+   @ /opt/gap-4.16.1/pkg/anupq/lib/anupqios.gi:824
+...  at t0.g:1
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+[1m[34m[0m[31m
