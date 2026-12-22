@@ -1,0 +1,6 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+g9 marks 64 distinct G lists 4 [iso13,omega] [ [ [ false, 64, 128, 64 ], 4 ] ]
+g11 4096 quotients [ 4 ] [ 2, 2 ] MN 4096 hom iso true
+g11 Gab [ [ 2, 2, 2, 4, 8 ], [ 2, 2, 2, 4, 8 ], [ 2, 2, 2, 4, 8 ] ] Hab [ [ 2, 2, 2, 2, 8 ], [ 2, 2, 2, 4, 4 ], [ 2, 2, 2, 2, 8 ] ] transfer [ [ [ 2, 2, 2, 2, 8 ], [ 2, 2 ], [ 2, 2, 2, 4 ] ], [ [ 2, 2, 2, 4, 4 ], [ 2 ], [ 2, 2, 4, 4 ] ], [ [ 2, 2, 2, 2, 8 ], [ 2, 2 ], [ 2, 2, 2, 4 ] ] ]

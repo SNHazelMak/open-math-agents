@@ -1,0 +1,36 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:21
+      if not ForAll(G, g -> MackeyCheck(P, M, g)) then R.mackeyFail := R.mackeyFail + 1; fi;
+                                        ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:21
+      if not ForAll(G, g -> MackeyCheck(P, M, g)) then R.mackeyFail := R.mackeyFail + 1; fi;
+                                           ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:42
+        H := List(G, g -> Intersection(g, M));
+                                          ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                         ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                               ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                                          ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                                             ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:45
+        odd := First([1..3], v -> Number(idG, x -> x = idG[v]) = 1);
+                                         ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:45
+        odd := First([1..3], v -> Number(idG, x -> x = idG[v]) = 1);
+                                                       ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:46
+        if odd <> fail and Number(marked, x -> x = marked[odd]) = 1 then R.witMarkedOddSame := R.witMarkedOddSame + 1; fi;
+                                                   ^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:46
+        if odd <> fail and Number(marked, x -> x = marked[odd]) = 1 then R.witMarkedOddSame := R.witMarkedOddSame + 1; fi;
+                                                          ^^^

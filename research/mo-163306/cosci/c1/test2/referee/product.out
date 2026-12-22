@@ -1,0 +1,11 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+[ 23, 113 ] lifted types [ [ 64, 85 ], [ 64, 113 ] ] split types [ [ 64, 83 ], [ 64, 87 ], [ 64, 103 ] ]
+FOUND [ 23, 113 ] T [ f1, f3, f4, f5, f6, f7 ] J [ f3, f6, f7, f1, f4 ]
+V [ 64, 113 ] Q/V [ 4 ] S [ 128, 23 ] |SV| 256
+Case 2 32768 quotients [ 4 ] [ 2, 2 ] |MN| 32768 |G| 16384 TrPM [ [ 2, 2, 4, 4, 4 ], [  ], [ 2, 2, 4, 4, 4 ] ]
+type [ 32, 12 ] T0=T? false |G:Y| 2 G/X [ 4 ] XY=G true transfer [ [ 2, 4, 4, 8 ], [ 2 ], [ 2, 4, 4, 4 ] ] center [ 2, 2, 2, 4 ] involutions 31
+type [ 32, 5 ] T0=T? true |G:Y| 2 G/X [ 4 ] XY=G true transfer [ [ 2, 4, 4, 8 ], [ 2 ], [ 2, 4, 4, 4 ] ] center [ 2, 2, 2, 4 ] involutions 63
+type [ 32, 5 ] T0=T? true |G:Y| 2 G/X [ 4 ] XY=G true transfer [ [ 2, 4, 4, 8 ], [ 2 ], [ 2, 4, 4, 4 ] ] center [ 2, 2, 2, 4 ] involutions 63
+type [ 32, 12 ] T0=T? false |G:Y| 2 G/X [ 4 ] XY=G true transfer [ [ 2, 4, 4, 8 ], [ 2 ], [ 2, 4, 4, 4 ] ] center [ 2, 2, 2, 4 ] involutions 31

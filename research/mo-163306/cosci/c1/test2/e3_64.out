@@ -1,0 +1,36 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:19
+    H := List(G, g -> Intersection(g, M));
+                                      ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:24
+      As := Filtered(MaximalSubgroups(G[v]), A -> IdGroup(A) = idN);
+                                                               ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:26
+      S := Filtered(EvKernelsToC4(G[v]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:26
+      S := Filtered(EvKernelsToC4(G[v]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                                        ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:26
+      S := Filtered(EvKernelsToC4(G[v]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                                                                    ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:31
+      tl := List(S, L -> [TrT(G[v], L), IdGroup(L)]);
+                              ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:32
+      if ForAll(Set(tl, x -> x[1]), tau -> Length(Set(Filtered(tl, x -> x[1] = tau), x -> x[2])) = 1) then
+                                                               ^^
+ORDER 64 range 1..100000 time 4016
+rec(
+  HinS := 48,
+  HvAllIso := 0,
+  ex := [  ],
+  marks := 16,
+  nTypes := [ [ 1, 48 ] ],
+  overgroups := 48,
+  pinned := 48,
+  sizeS := [ [ 2, 32 ], [ 3, 16 ] ],
+  tauMarkedEqual := 0,
+  tauPinned := 48 )

@@ -1,0 +1,7 @@
+
+order 16 groups 14 unequal pairs rebuilt 6 saturation checks 192
+order 32 groups 16 unequal pairs rebuilt 10 saturation checks 208
+order 64 groups 12 unequal pairs rebuilt 10 saturation checks 160
+order 128 groups 11 unequal pairs rebuilt 10 saturation checks 160
+order 256 groups 11 unequal pairs rebuilt 10 saturation checks 160
+order 512 groups 11 unequal pairs rebuilt 10 saturation checks 160

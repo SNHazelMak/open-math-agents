@@ -1,0 +1,6 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Exact markings 4096 Gab [ [ 2, 2, 2, 4, 8 ], [ 2, 2, 2, 4, 8 ], [ 2, 2, 2, 4, 8 ] ] Hab [ [ 2, 2, 2, 2, 8 ], [ 2, 2, 2, 4, 4 ], [ 2, 2, 2, 2, 8 ] ] transfer PM [ [ 2, 2, 2, 4, 8 ], [ 2, 2 ], [ 2, 2, 4, 4 ] ]
+P gens [ a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12 ] M [ a6, a10, a11, a12, a2, a3, a4, a5, a8, a9 ] N [ a1*a7*a11, a4, a5, a6*a10, a7*a11, a8*a12, a9, a10, a11, a12 ]
+G [ a1, a2, a4, a5, a6, a7, a8, a9, a10, a11, a12 ]

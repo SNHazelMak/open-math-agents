@@ -1,0 +1,12 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+marks, chains, nontrivial plateau implications, free V, free C4
+order 16 [ 1, 18, 0, 0, 0 ]
+order 32 [ 6, 108, 0, 0, 0 ]
+order 64 [ 6, 108, 0, 0, 0 ]
+order 128 [ 6, 108, 0, 0, 0 ]
+order 256 [ 6, 108, 0, 1, 0 ]
+order 512 [ 6, 108, 0, 0, 0 ]
+radicals done

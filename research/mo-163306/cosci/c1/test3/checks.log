@@ -1,0 +1,12 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+marks, inertia characters, nontrivial multiplicities, indicators checked, maximal pairs, sharp, numerical gaps, iso kernels, aligned inside, aligned outside
+order 128 parents 270 [ 9, 1008, 78, 5600, 26949, 365, 5, 0, 0, 0 ] ms 11578
+order 256 parents 270 [ 9, 1836, 148, 10270, 78897, 75, 0, 0, 0, 0 ] ms 46033
+order 512 parents 270 [ 9, 2223, 65, 12046, 234489, 1, 0, 0, 0, 0 ] ms 110215
+order 16 parents 14 [ 1, 17, 0, 80, 213, 24, 0, 0, 0, 0 ] ms 110476
+order 32 parents 51 [ 9, 306, 15, 1594, 1656, 125, 0, 3, 9, 0 ] ms 112978
+order 64 parents 267 [ 9, 612, 44, 2424, 15384, 698, 3, 3, 9, 0 ] ms 122117
+checks done

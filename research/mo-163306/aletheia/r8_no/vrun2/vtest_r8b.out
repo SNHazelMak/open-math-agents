@@ -44,3 +44,66 @@ rec(
   T21_bimult_t := 36,
   T21_powcomm_t := 36 )
 FAILS [  ]
+order 128 done at 280234ms lastid 2165
+rec(
+  L20_2e_t := 25020,
+  L20_Ssub_t := 2085,
+  L20_collect_t := 107472,
+  L20_e_t := 25020,
+  L20_gt2_t := 25020,
+  L20_sqcomm_t := 25020,
+  L20_sqnocorr_t := 25020,
+  L20_te_t := 25020,
+  L22_1plusx_t := 12060,
+  L22_2a_t := 12060,
+  L22_Av_t := 12060,
+  L22_Lstar_t := 4020,
+  L22_central_t := 47688,
+  L22_even_t := 47688,
+  L22_inM_t := 47688,
+  L22_sq_t := 23264,
+  T21_bimult_t := 156,
+  T21_powcomm_t := 156 )
+FAILS [  ]
+order 256 done at 280234ms lastid 308
+rec(
+  L20_2e_t := 25020,
+  L20_Ssub_t := 2085,
+  L20_collect_t := 107472,
+  L20_e_t := 25020,
+  L20_gt2_t := 25020,
+  L20_sqcomm_t := 25020,
+  L20_sqnocorr_t := 25020,
+  L20_te_t := 25020,
+  L22_1plusx_t := 12060,
+  L22_2a_t := 12060,
+  L22_Av_t := 12060,
+  L22_Lstar_t := 4020,
+  L22_central_t := 47688,
+  L22_even_t := 47688,
+  L22_inM_t := 47688,
+  L22_sq_t := 23264,
+  T21_bimult_t := 156,
+  T21_powcomm_t := 156 )
+FAILS [  ]
+rec(
+  L20_2e_t := 25020,
+  L20_Ssub_t := 2085,
+  L20_collect_t := 107472,
+  L20_e_t := 25020,
+  L20_gt2_t := 25020,
+  L20_sqcomm_t := 25020,
+  L20_sqnocorr_t := 25020,
+  L20_te_t := 25020,
+  L22_1plusx_t := 12060,
+  L22_2a_t := 12060,
+  L22_Av_t := 12060,
+  L22_Lstar_t := 4020,
+  L22_central_t := 47688,
+  L22_even_t := 47688,
+  L22_inM_t := 47688,
+  L22_sq_t := 23264,
+  T21_bimult_t := 156,
+  T21_powcomm_t := 156 )
+FAILS [  ]
+vtest_r8b complete

@@ -129,6 +129,15 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - YES Lemma 3: a cycling automorphism fixing D and the fixed kernel M0 gives a witness of order |P|/4. Lemma 5 (scoped): an F1 witness needs faithful A4, |rho(z)| = 4 and nonabelian D. Abelian D forces rho(z)^2 = 1 and descent.
 - The F1/F2 searches at |D| = 128 are INCOMPLETE: F1 has 33 timeouts plus skipped bases 1121, 2221 and 2327; F2 has 11 timeouts. Best is cand_f1_128_1617_1.g (|P| = 2048) at 77.5: M1' ~ C4xC2^2 is abelian while N' is not; class 3 vs 5.
 - OPEN: the faithful-action case (P/N ~ C2^2 acting faithfully on N^ab); trivial action with d(M') >= 4; C_P(M) = Z(M); Z(P) <= D.
+## Round 8 results (generator gpt-6.3-astra, verifier claude-opus-5.5, audit grok-4.7; see r8_no/ and r8_yes/ draft_2.md, review_2.md, audit.md)
+- **Theorem 6 (NO r8): trivial action of P/N on N^ab is IMPOSSIBLE.** Phi is read as the Frattini subgroup; the draft's "Phi(Y) = Y^2" wording is wrong. Verifier and grok audit both accept it. Hence in every witness P/N ~ C2^2 acts FAITHFULLY on N^ab.
+- Theorem 18: M' != N'. Theorem 21: every witness has class >= 3. The class-3 power descent is CONDITIONAL on exp[X,P] | e/4; do not cite it as unconditional.
+- Corollary 28: d(M') = 2 forces |P| >= 8192, [M':J] >= 8, and noncyclic derived Frattini subgroups. The |F| = 16 step needs the explicit class<=2 sentence ([HF,N] <= K_0 from Lemma 26).
+- Lemmas 24 and 26 and Theorems 25 and 27 (the d(H) = d(F) = 2 analysis) are supported only by local models plus the written proof; no exhaustive test reached their hypotheses.
+- YES r8: Lemma 2 (F1/F2: A4 faithful on W = D/N', |W| >= 8 with equality only for C2^3, Z(M) <= D). Lemma 3 (abelian D impossible in F1/F2). Lemma 5b, using the coset repair in audit.md: Y = D/D' ~ C2^5 is impossible, so elementary Y forces d(D) >= 6. Lemma 5a needs the hypothesis "there is an involution in N\D".
+- F1/F2 at |D| = 128 is excluded (computational, conditional on screen.g). At |D| = 256 only ranks >= 6 with elementary Y are excluded; ranks 4 and 5 with non-elementary D/D' are OPEN.
+- Best YES candidates (r8 evaluator, all directly indecomposable, class 5): cand_128_1621.g (|P| = 2048) and cand_256_53064.g (|P| = 4096), both 87.14 (G-invariants match, MN-match 0.71). Next: cand_chain_44 at 83.9 (no involution in N\D, so not admissible), then cand_256_53089 at 80.7.
+- OPEN: the faithful-action case with d(M') >= 3; d(M') = 2 with |P| >= 8192; C_P(M) = Z(M); Z(P) <= D.
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

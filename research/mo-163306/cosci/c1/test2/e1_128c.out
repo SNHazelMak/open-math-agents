@@ -1,0 +1,55 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:21
+      if not ForAll(G, g -> MackeyCheck(P, M, g)) then R.mackeyFail := R.mackeyFail + 1; fi;
+                                        ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:21
+      if not ForAll(G, g -> MackeyCheck(P, M, g)) then R.mackeyFail := R.mackeyFail + 1; fi;
+                                           ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:42
+        H := List(G, g -> Intersection(g, M));
+                                          ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                         ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                               ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                                          ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:43
+        marked := List([1..3], v -> [TrT(G[v], H[v]), TrT(M, H[v])]);
+                                                             ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:45
+        odd := First([1..3], v -> Number(idG, x -> x = idG[v]) = 1);
+                                         ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:45
+        odd := First([1..3], v -> Number(idG, x -> x = idG[v]) = 1);
+                                                       ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:46
+        if odd <> fail and Number(marked, x -> x = marked[odd]) = 1 then R.witMarkedOddSame := R.witMarkedOddSame + 1; fi;
+                                                   ^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e1.g:46
+        if odd <> fail and Number(marked, x -> x = marked[odd]) = 1 then R.witMarkedOddSame := R.witMarkedOddSame + 1; fi;
+                                                          ^^^
+ORDER 128 range 1601..2328 time 294219
+rec(
+  mackeyChecked := 300,
+  mackeyFail := 0,
+  marks := 44064,
+  sym := 4896,
+  symEx := [ [ 1607, [ 32, 38 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 25 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 38 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 25 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 38 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 38 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 38 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 25 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 38 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ], [ 1607, [ 32, 25 ], [ 32, 4 ], [ 64, 84 ], "abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse" ] ],
+  symMN := 0,
+  symSep := rec(
+      ("abfalse_derfalse_T2false_T4false_TrPM~TrPNfalse") := 960,
+      ("abfalse_dertrue_T2false_T4false_TrPM~TrPNfalse") := 3929,
+      ("abtrue_dertrue_T2false_T4false_TrPM~TrPNfalse") := 7 ),
+  wit := 224,
+  witAbEq := 0,
+  witEx := [  ],
+  witMarkedOddSame := 0,
+  witMarkedSep := 0,
+  witT2eq := 0,
+  witT4eq := 0 )

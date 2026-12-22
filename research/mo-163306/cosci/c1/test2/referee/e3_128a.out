@@ -1,0 +1,36 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:19
+    H := List(G, g -> Intersection(g, M));
+                                      ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:24
+      As := Filtered(MaximalSubgroups(G[v]), A -> IdGroup(A) = idN);
+                                                               ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:26
+      S := Filtered(EvKernelsToC4(G[v]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:26
+      S := Filtered(EvKernelsToC4(G[v]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                                        ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:26
+      S := Filtered(EvKernelsToC4(G[v]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                                                                    ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:31
+      tl := List(S, L -> [TrT(G[v], L), IdGroup(L)]);
+                              ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e3.g:32
+      if ForAll(Set(tl, x -> x[1]), tau -> Length(Set(Filtered(tl, x -> x[1] = tau), x -> x[2])) = 1) then
+                                                               ^^
+ORDER 128 range 1..800 time 45468
+rec(
+  HinS := 996,
+  HvAllIso := 0,
+  ex := [ [ 469, 1, [ 64, 22 ], [ 16, 6 ], [ [ [ 16, 5 ], 2 ], [ [ 16, 6 ], 4 ] ] ], [ 469, 3, [ 64, 22 ], [ 16, 6 ], [ [ [ 16, 5 ], 2 ], [ [ 16, 6 ], 4 ] ] ], [ 469, 1, [ 64, 22 ], [ 16, 6 ], [ [ [ 16, 5 ], 2 ], [ [ 16, 6 ], 4 ] ] ], [ 469, 3, [ 64, 22 ], [ 16, 6 ], [ [ [ 16, 5 ], 2 ], [ [ 16, 6 ], 4 ] ] ], [ 469, 1, [ 64, 22 ], [ 16, 6 ], [ [ [ 16, 5 ], 2 ], [ [ 16, 6 ], 4 ] ] ], [ 469, 3, [ 64, 22 ], [ 16, 6 ], [ [ [ 16, 5 ], 2 ], [ [ 16, 6 ], 4 ] ] ] ],
+  marks := 332,
+  nTypes := [ [ 1, 600 ], [ 2, 396 ] ],
+  overgroups := 996,
+  pinned := 600,
+  sizeS := [ [ 2, 204 ], [ 3, 16 ], [ 4, 196 ], [ 6, 368 ], [ 7, 116 ], [ 8, 88 ], [ 12, 8 ] ],
+  tauMarkedEqual := 0,
+  tauPinned := 996 )

@@ -1,0 +1,34 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:18
+    ks := Filtered([1..Length(ms)], k -> ids[k] = T);
+                                         ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:19
+    S := Filtered(Ls, L -> ForAny(ks, k -> not IsSubset(ms[k], L) and IdGroup(L) in mx[k]));
+                                  ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:19
+    S := Filtered(Ls, L -> ForAny(ks, k -> not IsSubset(ms[k], L) and IdGroup(L) in mx[k]));
+                                                        ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:19
+    S := Filtered(Ls, L -> ForAny(ks, k -> not IsSubset(ms[k], L) and IdGroup(L) in mx[k]));
+                                                                                    ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:23
+    tl := List(S, L -> [TrT(G, L), IdGroup(L)]);
+                            ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:24
+    if not ForAll(Set(tl, x -> x[1]), tau -> Length(Set(Filtered(tl, x -> x[1] = tau), x -> x[2])) = 1) then
+                                                                 ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5ab.g:27
+    if not ForAll(Set(tl, x -> x[1][1]), ab -> Length(Set(Filtered(tl, x -> x[1][1] = ab), x -> x[2])) = 1) then
+                                                                   ^^
+ORDER 128 range 1001..1800 time 85703
+rec(
+  abEx := [ [ 1006, [ 64, 195 ], [ [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 23 ] ], 8 ], [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 24 ] ], 16 ] ] ], [ 1604, [ 64, 86 ], [ [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 24 ] ], 4 ], [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 37 ] ], 8 ], [ [ [ [ 2, 2, 8 ], [ 2 ], [ 2, 2, 4 ] ], [ 32, 36 ] ], 8 ] ] ], [ 1605, [ 64, 86 ], [ [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 24 ] ], 4 ], [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 37 ] ], 16 ] ] ] ],
+  abFail := 3,
+  ex := [ [ 1001, [ 64, 59 ], [ [ 32, 21 ], [ 32, 23 ] ] ], [ 1002, [ 64, 195 ], [ [ 32, 21 ], [ 32, 24 ] ] ], [ 1006, [ 64, 195 ], [ [ 32, 23 ], [ 32, 24 ] ] ], [ 1601, [ 64, 83 ], [ [ 32, 21 ], [ 32, 36 ] ] ], [ 1601, [ 64, 246 ], [ [ 32, 36 ], [ 32, 45 ] ] ], [ 1602, [ 64, 84 ], [ [ 32, 21 ], [ 32, 36 ] ] ], [ 1602, [ 64, 246 ], [ [ 32, 36 ], [ 32, 45 ] ] ], [ 1603, [ 64, 85 ], [ [ 32, 21 ], [ 32, 37 ] ] ] ],
+  fail := 12,
+  failNonab := 9,
+  pairs := 250,
+  tauEx := [ [ 1006, [ 64, 195 ], [ [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 23 ] ], 8 ], [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 24 ] ], 16 ] ] ], [ 1604, [ 64, 86 ], [ [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 24 ] ], 4 ], [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 37 ] ], 8 ], [ [ [ [ 2, 2, 8 ], [ 2 ], [ 2, 2, 4 ] ], [ 32, 36 ] ], 8 ] ] ], [ 1605, [ 64, 86 ], [ [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 24 ] ], 4 ], [ [ [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ], [ 32, 37 ] ], 16 ] ] ] ],
+  tauFail := 3 )

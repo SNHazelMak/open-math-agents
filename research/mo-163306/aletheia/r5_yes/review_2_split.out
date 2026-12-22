@@ -7,3 +7,5 @@
 128 [actions,moved graphs,both auxiliary subgroups,DF cases,commutators]=[ 15, 45, 8, [ 8, 0 ], 192 ]
 #I  The group tested requires many generators. `AllHomomorphismClasses' often
 #I  does not perform well for such groups -- see the documentation.
+256 [actions,moved graphs,both auxiliary subgroups,DF cases,commutators]=[ 74, 222, 42, [ 42, 0 ], 2016 ]
+PASS

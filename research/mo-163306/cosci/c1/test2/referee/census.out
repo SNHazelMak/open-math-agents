@@ -1,0 +1,4 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+all: [marks,symmetric,sameAb,MisoN,equalGab,threeDifferent,exactOdd] [ 68888, 5600, 31, 1612, 212, 32, 176 ]

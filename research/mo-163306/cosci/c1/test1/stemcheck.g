@@ -1,0 +1,21 @@
+SizeScreen([4000,24]);;
+Read("cosci/c1/test1/cand_cross.g");;
+Q4:=Candidate();;
+Read("cosci/c1/test1/cand_stem.g");;
+StemCheck4:=function(Q)
+ local P,a,M,N,D,H,F,J,phi,G,C,map,co;
+ P:=Candidate();a:=Pcgs(P);
+ M:=Subgroup(P,a{[1,2,4,5,6,7,8,10,11,12]});
+ N:=Subgroup(P,a{[3..12]});
+ D:=Intersection(M,N); H:=DerivedSubgroup(M); F:=DerivedSubgroup(N); J:=Intersection(H,F);
+ Assert(0,Size(P)=4096 and IsNormal(P,M) and IsNormal(P,N) and Size(D)=256);
+ Assert(0,AbelianInvariants(P/M)=[4] and AbelianInvariants(P/N)=[2,2]);
+ map:=GroupHomomorphismByImages(P,Q,a,Concatenation(AsList(Pcgs(Q)),[One(Q)]));
+ Assert(0,map<>fail and IsSurjective(map) and IsSubgroup(J,Kernel(map)));
+ phi:=GroupHomomorphismByImages(M,N,a{[1,2,4,5,6,7,8,10,11,12]},a{[3,4,6,5,9,8,7,11,10,12]});
+ Assert(0,phi<>fail and IsBijective(phi));
+ G:=List([a[1],a[2],a[1]*a[2]],v->ClosureGroup(N,v));
+ C:=List(G,g->Centralizer(g,DerivedSubgroup(g)));
+ Print("P ",Size(P)," M=N by explicit iso; F ",Size(F)," J ",Size(J)," central ",IsSubgroup(Centre(P),J)," G ab ",List(G,AbelianInvariants)," C^2 ",List(C,g->Size(FrattiniSubgroup(g)))," centers ",List(G,g->AbelianInvariants(Centre(g)))," involutions+1 ",List(G,g->Number(Elements(g),a->a^2=One(g))),"\n");
+end;;
+StemCheck4(Q4);QUIT;

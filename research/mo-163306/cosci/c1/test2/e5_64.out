@@ -1,0 +1,21 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5.g:18
+    ks := Filtered([1..Length(ms)], k -> ids[k] = T);
+                                         ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5.g:19
+    S := Filtered(Ls, L -> ForAny(ks, k -> not IsSubset(ms[k], L) and IdGroup(L) in mx[k]));
+                                  ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5.g:19
+    S := Filtered(Ls, L -> ForAny(ks, k -> not IsSubset(ms[k], L) and IdGroup(L) in mx[k]));
+                                                        ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e5.g:19
+    S := Filtered(Ls, L -> ForAny(ks, k -> not IsSubset(ms[k], L) and IdGroup(L) in mx[k]));
+                                                                                    ^^
+ORDER 64 range 1..100000 time 11500
+rec(
+  ex := [ [ 17, [ 32, 36 ], [ [ 16, 5 ], [ 16, 10 ] ] ], [ 22, [ 32, 37 ], [ [ 16, 5 ], [ 16, 6 ] ] ], [ 23, [ 32, 22 ], [ [ 16, 3 ], [ 16, 10 ] ] ], [ 24, [ 32, 37 ], [ [ 16, 6 ], [ 16, 10 ] ] ], [ 25, [ 32, 37 ], [ [ 16, 5 ], [ 16, 6 ] ] ], [ 26, [ 32, 16 ], [ [ 16, 1 ], [ 16, 5 ] ] ], [ 27, [ 32, 16 ], [ [ 16, 1 ], [ 16, 5 ] ] ], [ 28, [ 32, 17 ], [ [ 16, 1 ], [ 16, 5 ] ] ] ],
+  fail := 15,
+  failNonab := 9,
+  pairs := 117 )

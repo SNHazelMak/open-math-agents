@@ -1,0 +1,32 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e6.g:15
+    H := List(G, g -> Intersection(g, M));
+                                      ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e6.g:16
+    triv := ForAll([1..3], v -> TrImgTriv(G[v], H[v]));
+                                          ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e6.g:16
+    triv := ForAll([1..3], v -> TrImgTriv(G[v], H[v]));
+                                                ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e6.g:24
+      if not triv and Length(R.isoNonTrivEx) < 5 then Add(R.isoNonTrivEx, [i, List([1..3], v -> TrT(G[v], H[v]))]); fi;
+                                                                                                    ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e6.g:24
+      if not triv and Length(R.isoNonTrivEx) < 5 then Add(R.isoNonTrivEx, [i, List([1..3], v -> TrT(G[v], H[v]))]); fi;
+                                                                                                          ^
+ORDER 64 range 1..100000 time 46172
+rec(
+  all := 7232,
+  allPMtriv := 6392,
+  allTriv := 5648,
+  iso := 16,
+  isoNonTrivEx := [ [ 111, [ [ [ 8 ], [ 2 ], [ 4 ] ], [ [ 2, 4 ], [ 2 ], [ 2, 2 ] ], [ [ 8 ], [ 2 ], [ 4 ] ] ] ], [ 111, [ [ [ 8 ], [ 2 ], [ 4 ] ], [ [ 2, 4 ], [ 2 ], [ 2, 2 ] ], [ [ 8 ], [ 2 ], [ 4 ] ] ] ], [ 111, [ [ [ 8 ], [ 2 ], [ 4 ] ], [ [ 2, 4 ], [ 2 ], [ 2, 2 ] ], [ [ 8 ], [ 2 ], [ 4 ] ] ] ], [ 111, [ [ [ 8 ], [ 2 ], [ 4 ] ], [ [ 2, 4 ], [ 2 ], [ 2, 2 ] ], [ [ 8 ], [ 2 ], [ 4 ] ] ] ], [ 111, [ [ [ 8 ], [ 2 ], [ 4 ] ], [ [ 2, 4 ], [ 2 ], [ 2, 2 ] ], [ [ 8 ], [ 2 ], [ 4 ] ] ] ] ],
+  isoPMtriv := 16,
+  isoT4 := 0,
+  isoTriv := 0,
+  nonab := 1096,
+  nonabPMtriv := 1096,
+  nonabTriv := 800,
+  t4inHvDer := 0 )

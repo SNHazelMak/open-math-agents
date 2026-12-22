@@ -1,0 +1,28 @@
+SizeScreen([4000,24]);;
+Read("cosci/c1/test1/cand_cross.g");;
+Cross4:=function()
+ local P,a,M,N,D,H,F,J,phi,G,K,Y,C,Z,U,T,sig,x,y,t,d,v,B,i,W,e;
+ P:=Candidate();a:=Pcgs(P);x:=a[1];y:=a[2];t:=a[3];d:=a[4];
+ M:=Subgroup(P,a{[1,2,4,5,6,7,8,10,11]});
+ N:=Subgroup(P,a{[3..11]});
+ D:=Intersection(M,N);H:=DerivedSubgroup(M);F:=DerivedSubgroup(N);J:=Intersection(H,F);
+ Assert(0,IsNormal(P,M) and IsNormal(P,N) and Size(P)=2048 and Size(D)=128);
+ Assert(0,AbelianInvariants(P/M)=[4] and AbelianInvariants(P/N)=[2,2]);
+ Assert(0,Size(J)=4 and Size(H)=8 and Size(F)=8 and IsSubgroup(Centre(P),J) and IsElementaryAbelian(J));
+ phi:=GroupHomomorphismByImages(M,N,a{[1,2,4,5,6,7,8,10,11]},a{[3,4,6,5,9,8,7,11,10]});
+ Assert(0,phi<>fail and IsBijective(phi) and Image(phi,J)=J);
+ Assert(0,IsSubgroup(J,CommutatorSubgroup(D,M)));
+ G:=List([x,y,x*y],v->ClosureGroup(N,v));
+ K:=List(G,g->Omega(Intersection(Centre(g),DerivedSubgroup(g)),2,1));
+ Assert(0,ForAll(K,k->Size(k)=8 and Intersection(k,F)=J));
+ Assert(0,ForAll([1..3],i->Comm([x,y,x*y][i],t) in K[i]));
+ Assert(0,Comm(x,t)=x^2 and Comm(y,t)=Comm(x,y));
+ Assert(0,Comm(Comm(x,t),y)=a[10] and Comm(Comm(y,t),x)=a[10]);
+ Assert(0,Order(y)=2 and Order(d)=2 and Order(t)=4);
+ Z:=List([1..3],i->Centre(G[i]/K[i]));
+ Assert(0,Length(Set(Z,AbelianInvariants))=1);
+ C:=List(G,g->Centralizer(g,DerivedSubgroup(g)));
+ Assert(0,List(C,g->Size(FrattiniSubgroup(g)))=[8,4,8]);
+ Print("P ",Size(P)," M = N via explicit iso; J ",Size(J)," K ",List(K,Size)," Z(G/K) ",List(Z,AbelianInvariants)," ab ",List(G,AbelianInvariants)," C^2 ",List(C,g->Size(FrattiniSubgroup(g))),"\n");
+end;;
+Cross4();QUIT;

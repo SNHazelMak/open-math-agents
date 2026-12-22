@@ -1,0 +1,13 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+noncontainment f,n,roots [ 16, 2, [ 0, 136, 0 ] ]
+containment f,n,roots,actions [ 16, 2, [ 0, 8, 0 ], [ [ 16, 16, 1, 16, 0 ], [ 16, 1, 16, 16, 0 ], [ 16, 16, 1, 16, 0 ] ] ]
+order 16 cumulative [ 16, 0, 1, 1 ]
+order 32 cumulative [ 66, 7, 1, 1 ]
+order 64 cumulative [ 122, 28, 1, 1 ]
+order 128 cumulative [ 152, 47, 1, 1 ]
+order 256 cumulative [ 158, 53, 1, 1 ]
+order 512 cumulative [ 158, 53, 1, 1 ]
+axes done [ 158, 53, 1, 1 ]

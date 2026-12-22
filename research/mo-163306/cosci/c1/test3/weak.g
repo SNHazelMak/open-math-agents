@@ -1,0 +1,17 @@
+SizeScreen([4000,24]);;
+OnlyFunctions:=true;;
+Read("cosci/c1/test3/cand_h1weak.g");;
+Read("cosci/c1/gen1/probe.g");;
+rr:=H1Data();;
+P:=rr.P;; M:=rr.M;; N:=rr.N;; G:=rr.G;;
+Print("Orders ",List([P,M,N,G[1]],Size)," abelian ",List([P,M,N,G[1]],AbelianInvariants),"\n");
+Assert(0,Size(P)=1024 and IsNormal(P,M) and IsNormal(P,N) and ClosureGroup(M,N)=P);
+Assert(0,AbelianInvariants(P/M)=[4] and AbelianInvariants(P/N)=[2,2]);
+Assert(0,Set(G)=Set(Filtered(MaximalSubgroups(P),g->IsSubgroup(g,N))));
+Print("Kernels ",List([M,N],IdGroup)," FS ",List([M,N],FS),"\n");
+Print("Overgroups FS ",List(G,FS),"\n");
+Print("Omega1 ",List(Concatenation([M,N],G),g->Size(Omega(g,2,1))),"\n");
+Print("Centres ",List(Concatenation([M,N],G),g->AbelianInvariants(Centre(g))),"\n");
+Print("Overgroup pairwise isomorphisms ",List(Combinations([1,2,3],2),p->EvIso(G[p[1]],G[p[2]])),"\n");
+Assert(0,FS(M)=FS(N) and Length(Set(G,FS))=1);
+Print("MATCH\n");

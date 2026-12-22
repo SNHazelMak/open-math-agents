@@ -151,10 +151,25 @@ EvEvaluate := function(P)
       if best <= 16 then best := 17; bestsum := "only Case-2 pairs where P/N acts on N^ab with image of order 2 (impossible by obstruction D)"; fi;
       continue;
     fi;
-    # Aletheia r7 (review + grok audit): trivial action of P/N on N^ab forces d(M') = d(N') >= 4 and d(P') >= 4.
-    if IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], P)) and
-       (Length(MinimalGeneratingSet(DerivedSubgroup(tr[1]))) < 4 or Length(MinimalGeneratingSet(DerivedSubgroup(P))) < 4) then
-      if best <= 18 then best := 19; bestsum := "trivial action on N^ab with d(N') < 4 or d(P') < 4 (impossible by Aletheia r7)"; fi;
+    # Aletheia r8 Theorem 6 (review + grok audit): trivial action of P/N on N^ab is impossible (supersedes r7 filter).
+    if IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], P)) then
+      if best <= 18 then best := 19; bestsum := "trivial action of P/N on N^ab (impossible by Aletheia r8 Thm 6)"; fi;
+      continue;
+    fi;
+    # Aletheia r8 Theorem 21: every witness has class >= 3.
+    if NilpotencyClassOfGroup(P) <= 2 then
+      if best <= 18 then best := 19; bestsum := "class(P) <= 2 (impossible by Aletheia r8 Thm 21)"; fi;
+      continue;
+    fi;
+    # Aletheia r8 Corollary 28: d(M') = 2 forces |P| >= 8192.
+    if Length(MinimalGeneratingSet(DerivedSubgroup(tr[1]))) = 2 and Size(P) < 8192 then
+      if best <= 18 then best := 19; bestsum := "d(N') = 2 with |P| < 8192 (impossible by Aletheia r8 Cor 28)"; fi;
+      continue;
+    fi;
+    # Aletheia r8 Theorem 18: M' <> N'.
+    c2 := Filtered(c2, j -> DerivedSubgroup(Ms[j]) <> DerivedSubgroup(tr[1]));
+    if c2 = [] then
+      if best <= 18 then best := 19; bestsum := "Case-2 pairs only with M' = N' (impossible by Aletheia r8 Thm 18)"; fi;
       continue;
     fi;
     invN := EvInv(tr[1]);

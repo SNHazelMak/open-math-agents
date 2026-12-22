@@ -1,0 +1,83 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:8
+  idG := List(G, IdGroup); H := List(G, g -> Intersection(g, M));
+                                                             ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:9
+  pr := First(Combinations([1..3], 2), c -> idG[c[1]] = idG[c[2]]);
+                                            ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:9
+  pr := First(Combinations([1..3], 2), c -> idG[c[1]] = idG[c[2]]);
+                                                        ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:15
+  imgs := Set(List(AsList(A), a -> IdGroup(Image(a, Image(iso, H[v])))));
+                                                          ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:15
+  imgs := Set(List(AsList(A), a -> IdGroup(Image(a, Image(iso, H[v])))));
+                                                               ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:15
+  imgs := Set(List(AsList(A), a -> IdGroup(Image(a, Image(iso, H[v])))));
+                                                                 ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:20
+  Print("  some iso maps N to N: ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N),
+                                                                          ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:20
+  Print("  some iso maps N to N: ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N),
+                                                                               ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:20
+  Print("  some iso maps N to N: ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N),
+                                                                                     ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                      ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                           ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                                 ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                                                      ^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                                                           ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                                                             ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                                                                    ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:21
+        "; some iso maps (N,H_v) to (N,H_w): ", ForAny(AsList(A), a -> Image(a, Image(iso, N)) = N and Image(a, Image(iso, H[v])) = H[w]), "\n");
+                                                                                                                                      ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:23
+  As := Filtered(MaximalSubgroups(G[w]), B -> IdGroup(B) = invN);
+                                                           ^^^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:25
+  S := Filtered(EvKernelsToC4(G[w]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                            ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:25
+  S := Filtered(EvKernelsToC4(G[w]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                                    ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:25
+  S := Filtered(EvKernelsToC4(G[w]), L -> ForAny([1..Length(As)], k -> not IsSubset(As[k], L) and IdGroup(L) in mx[k]));
+                                                                                                                ^^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:26
+  Print("  S(G_w) types with transfer: ", Collected(List(S, L -> [IdGroup(L), TrT(G[w], L)])), "\n");
+                                                                                  ^
+Syntax warning: Unbound global variable in cosci/c1/test2/e7.g:26
+  Print("  S(G_w) types with transfer: ", Collected(List(S, L -> [IdGroup(L), TrT(G[w], L)])), "\n");
+                                                                                    ^
+G ids [ [ 64, 90 ], [ 64, 61 ], [ 64, 90 ] ] H ids [ [ 16, 10 ], [ 16, 10 ], [ 16, 14 ] ] pair [ 1, 3 ]
+  types of alpha(psi(H_v)) over all isomorphisms psi: [ [ 16, 10 ] ]   H_w type [ 16, 14 ]
+  marked tau: v [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ]  w [ [ 2, 2, 2, 2 ], [  ], [ 2, 2, 2, 2 ] ]
+  some iso maps N to N: true; some iso maps (N,H_v) to (N,H_w): false
+  S(G_w) types with transfer: [ [ [ [ 16, 10 ], [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ] ], 1 ], [ [ [ 16, 14 ], [ [ 2, 2, 2, 2 ], [  ], [ 2, 2, 2, 2 ] ] ], 1 ] ]
+G ids [ [ 64, 90 ], [ 64, 61 ], [ 64, 90 ] ] H ids [ [ 16, 14 ], [ 16, 10 ], [ 16, 10 ] ] pair [ 1, 3 ]
+  types of alpha(psi(H_v)) over all isomorphisms psi: [ [ 16, 14 ] ]   H_w type [ 16, 10 ]
+  marked tau: v [ [ 2, 2, 2, 2 ], [  ], [ 2, 2, 2, 2 ] ]  w [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ]
+  some iso maps N to N: true; some iso maps (N,H_v) to (N,H_w): false
+  S(G_w) types with transfer: [ [ [ [ 16, 10 ], [ [ 2, 2, 4 ], [  ], [ 2, 2, 4 ] ] ], 1 ], [ [ [ 16, 14 ], [ [ 2, 2, 2, 2 ], [  ], [ 2, 2, 2, 2 ] ] ], 1 ] ]
+DONE
