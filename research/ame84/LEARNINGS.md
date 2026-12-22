@@ -1021,3 +1021,5 @@ Spend about 40,822 plus in-flight ≤4,000.
 minimum distance ≥ 4 and ≤ 4 binary periods (period dimensions 5 and 6 are excluded). A proved rectangle obstruction removes 24 frames. Remaining frames by period dimension 0–5: 1, 5, 60, 1,156, 23,478, 0.
 **Next (proof-lane compute):** `0a3cb651` (k2-close team, 180 minutes, limit 900) runs the filters, then SAT with drat-trim-checked UNSAT proofs, keeping a resumable ledger. REPORT.md is updated.
 Spend about 41,367 plus in-flight (cosci ≤1,500, k2-close ≤900).
+
+**2026-12-22 07:12 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged; open PRs are the known ones. No hits. The cosci tournament `0b78dd0f` is in its ranking phase (Opus ranker). The k2-close compute `0a3cb651` is in agent setup, with no ledger yet. Spend about 41,367 plus in-flight.
