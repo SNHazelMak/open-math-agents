@@ -176,6 +176,11 @@ if search stalls, say so honestly and shift budget toward the proof lane.
    150 minutes): SAT/ILP for the R2.H1 matched-rectangle support (and the R2.H1.R1 dyadic labelled support of open PR #315516),
    k = 1, 2, 4, excluding subgroup cosets, with exact Z/2^m phase solve. A hit proves a board step (submit per standing
    authority). Approach streak 0; overall 18.
+   Rounds 1–3 flat (822f0621, 885f9caf, bdeac5f1; the crashed 7b7e162c is not counted). Exact by-products: R2.H1 has no k=1 witness and no
+   six-period k=2 witness (refereed accept, d8f768c9); DRAT proofs checked with drat-trim. Retired 2026-12-22 ~07:00; overall streak 21.
+10. **Fresh Co-Scientist tournament** (since 2026-12-22 ~07:00): `ame84-cosci` run `0b78dd0f` (re-registered with GPT-6.3 Astra and the
+   full exhausted-family list), then an `ame84-teams` test of the top-2 briefs (one session = one round). Approach streak 0; overall 21.
+   Proof lane in parallel: `67288686` completes the k=2 exclusion for R2.H1 (period dimension 0–5).
 
 ## Proof lane state (2026-12-21 05:05)
 C3 of the twisted (4,4) no-go is open. Closed for C3: interval slices (10/12 tori), unsymmetrised moment/Walsh SDP windows (d864d0e9), and

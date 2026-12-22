@@ -1,0 +1,7 @@
+vendor/
+fontlist-*.json
+*.obj
+*.lib
+*.exp
+input.cnf
+input.drat
