@@ -1,0 +1,10 @@
+p 65537 columns 4096 rows 3325 Counter({(2, 'two-flip'): 852, (3, 'mixed'): 328, (2, 'fiber'): 288, (3, 'fiber'): 288, (4, 'fiber'): 288, (5, 'fiber'): 288, (6, 'fiber'): 288, (7, 'fiber'): 288, (8, 'fiber'): 288, (1, 'bit'): 38, (2, 'whole'): 13, (3, 'whole'): 13, (4, 'whole'): 13, (5, 'whole'): 13, (6, 'whole'): 13, (7, 'whole'): 13, (8, 'whole'): 13})
+Jacobian rank >= 3325
+1 products 37 rank 37 augmented 38
+2 products 2559 rank 1893 augmented 1894
+3 products 114521 rank 54322 augmented 54323
+4 products 4217936 rank 1645126 augmented 1645127
+5 products 124707183 rank 38726050 augmented 38726051
+6 products 3364446318 rank 906520663 augmented 906520664
+7 products 79244119310 rank 18369201463 augmented 18369201464
+8 products 1749749582122 rank 362924249093 augmented 362924249094

@@ -36,9 +36,19 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code censuses, saddle and path landscape mapping) all stall at or above
 2√3 − 3; the record's passes lead back to it and its conjugate sits at aligned overlap √3 − 1 (numerical). See LEARNINGS.md §7 and notes/dead_ends.md.
 
-**C3 attempts (2026-12-21):** the sector-refined diagonal LP is feasible with an exact rational point (b6f17083); an exact first-moment separator
-excludes that point but a new rational point satisfies the LP plus all 131,072 class-0 first-moment bounds (882ce4b8); joint PSD attempts
-(84ec098c) gave no exclusion. C3 remains open.
+**Twisted (4,4) no-go: status of the partial result (2026-12-22, after 9 C3 cycles, ~11,700 credits).**
+*Claim (open):* no AME(8,4) state lies in V = ker(T + iI), T = D₀D₁P_π, π = (0 4 2 6)(1 3 7 5), D = diag(1,1,−1,−1) (the eigenspace of the 2√3 − 3 record).
+- **Proved and cross-verified:** L1, L2, L4; C1 (compact quadratic lift); C2 (lossless symmetry restriction); S1 (exact flat-cut sewing and rotation) and S2 (rank-two
+  alternating rewiring) of the structural attack ([QED plan](notes/qed/c3-structural-8e60bbc6/plan.md)). S3 ⇔ 1 ∈ J ⇔ Z(J) = ∅ for the complexified ideal with independent
+  ket and bra arrays, a Nullstellensatz reformulation of C3.
+- **Proved barrier:** dimension-free sewing cannot close C3, because the same rules have AME solutions with the same twist at d = 2^m > 141.
+- **Exact partial exclusions:** support ≥ 516 in the sector; a local exclusion near the graph witnesses; 10 of 12 seven-dimensional tori excluded by certified interval B&B (slices only);
+  no scalar Nullstellensatz certificate through two sewing pairs (total degree 5) on the full cut system ([f4ad9e28](notes/aletheia/f4ad9e28-ec8d-4260-9ffa-84fdae027e76/review_1.md));
+  a positivity-free proof of the AME(7,2) control in the same pipeline ([4b5b13b9](notes/aletheia/4b5b13b9-9fab-4c0a-bacb-01eda3593e62/review_1.md)).
+- **Relaxations that cannot prove C3 (exact feasible points):** the sector-refined diagonal LP (b6f17083); first-moment orbit constraints (882ce4b8); fixed-completion
+  PSD and projector tests (a777450f, 9d65f5cb); a softened joint SDP with 24 variance zeros released (7faffc0a). The full joint SDP has about 7.3M directions after exact reductions.
+- **Assessment:** C3 needs either a higher-degree algebraic certificate (degree > 5) or a new positivity-based structural idea. The proof lane is at low frequency until one appears.
+  The twisted no-go does not prove or refute any Left to Solve step, so it is not submitted.
 
 **Twisted (4,4) symmetry no-go, partial (2026-12-12, QED harness):** lemmas L1, L2, L4 proved and cross-verified; the no-go now
 reduces to one open algebraic lemma, L3 (no block unitary solves all the Pauli trace equations). L3 is now reduced exactly to

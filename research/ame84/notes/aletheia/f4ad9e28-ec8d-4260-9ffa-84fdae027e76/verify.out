@@ -1,0 +1,22 @@
+self/far/rectangle generators 26 10880 90000 all 70 supports covered
+nontrivial Fourier characters checked 7458
+matrix (11753, 10342) nonzeros 69811617
+integer residual zero; absolute product-sum bound 8781824
+syzygies (1558, 11752) rank at least 1545
+target 10208 packed peak 256
+pivots 640 extra mixes 0 seconds 4.1
+pivots 1280 extra mixes 0 seconds 6.5
+pivots 1920 extra mixes 0 seconds 8.6
+pivots 2560 extra mixes 0 seconds 10.6
+pivots 3200 extra mixes 0 seconds 12.4
+pivots 3840 extra mixes 0 seconds 14.3
+pivots 4480 extra mixes 0 seconds 15.8
+pivots 5120 extra mixes 0 seconds 17.2
+pivots 5760 extra mixes 0 seconds 18.4
+pivots 6400 extra mixes 1 seconds 19.9
+pivots 7040 extra mixes 2 seconds 21.6
+pivots 7680 extra mixes 1 seconds 22.8
+pivots 8320 extra mixes 1 seconds 23.9
+pivots 8960 extra mixes 0 seconds 24.6
+pivots 9600 extra mixes 1 seconds 25.6
+augmented rank at least 10208 needed 10208

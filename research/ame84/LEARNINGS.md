@@ -977,3 +977,12 @@ supports (1,824 and 2,592 entries) with Hadamard blocks, phase release, polar sw
 **Approach #9:** `7b7e162c` (limit 1,500, 150 minutes) runs a SAT/ILP search for the board's own sufficient condition R2.H1 (matched-rectangle support) and the dyadic
 R2.H1.R1 form from open PR #315516, for k = 1, 2, 4, excluding cosets, with an exact Z/2^m phase solve. A hit would be a board step and an AME(8,4) state.
 Spend about 38,912 plus in-flight (≤3,500 + ≤1,500).
+
+**2026-12-22 ~00:40 Pacific: proof `f4ad9e28` complete (809 credits, GPT-6.3 Astra). Verdict: gap.** It reproduced the exact AME(7,2) (38-term) positive control and the AME(4,3) negative control.
+On the **full cut system, no scalar certificate exists through two sewing pairs (total degree 5)**; the eight-pair result covers only the listed scalar multipliers. There is no
+unrestricted certificate and no certified complex zero. **Decision:** the proof lane drops to low frequency (C3 has taken about 11,700 credits over 9 cycles). The partial result is written up in
+REPORT.md. A new C3 cycle needs a genuinely new idea: degree > 5 with a scalable exact engine, or a positivity-based structural argument.
+**2026-12-22 ~00:40 Pacific: approach #9 `7b7e162c` (216 credits): the job crashed natively at 30 s** (0xC0000005 in pysat Minicard; intermittent, reproduced once locally,
+then ran clean under faulthandler). It is not counted as a round. Dry-run findings: k=1 impossible (shortening 18 > 15); any k=2 OA has binary affine span ≥ 12; 19 nonlinear k=4
+supports pass even intersections but fail rooted colouring. Re-run `822f0621` (limit 1,200) uses a stable solver with card encodings, a supervisor and faulthandler.
+Spend about 39,937 plus in-flight ≤1,200.
