@@ -118,6 +118,11 @@ EvEvaluate := function(P)
       if best <= 18 then best := 19; bestsum := "Case-2 pair but |P'| < 16 (impossible by Aletheia r3: sub-cases i and ii closed)"; fi;
       continue;
     fi;
+    # Aletheia r4: no witness with class(N) <= 2 and N' elementary abelian (M ~ N, so this applies to N).
+    if NilpotencyClassOfGroup(tr[1]) <= 2 and IsElementaryAbelian(DerivedSubgroup(tr[1])) then
+      if best <= 18 then best := 19; bestsum := "Case-2 pair with class(N)<=2 and N' elementary abelian (impossible by Aletheia r4)"; fi;
+      continue;
+    fi;
     # Obstruction D (Aletheia r1): P/N acts on N^ab trivially or faithfully (never with image of order 2).
     if Number(tr[2], i -> IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], tt[1][i]))) = 1 then
       if best <= 16 then best := 17; bestsum := "only Case-2 pairs where P/N acts on N^ab with image of order 2 (impossible by obstruction D)"; fi;
