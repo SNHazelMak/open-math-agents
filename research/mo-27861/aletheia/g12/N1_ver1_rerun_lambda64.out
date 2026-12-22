@@ -1,0 +1,46 @@
+GAP 4.16.1
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda64.g:24
+  Ns:=Filtered(NormalSubgroups(P),N->Size(N)=8 and IdGroup(P/N)=[8,id[2]]);
+                                                           ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda64.g:25
+  l:=List(Ns,N->LambdaSize(P,N));
+                           ^
+[ 64, 101 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 106 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 106 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 107 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 107 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 110 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 20 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4 ]
+[ 64, 202 ] Q=[ 8, 3 ] |Lambda| over its covers: 
+[ 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4 ]
+[ 64, 203 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4, 8, 8, 8, 8 ]
+[ 64, 204 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 205 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 207 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 208 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8, 8, 8 ]
+[ 64, 211 ] Q=[ 8, 3 ] |Lambda| over its covers: 
+[ 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8 ]
+[ 64, 212 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8, 8, 8 ]
+[ 64, 212 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8, 8, 8, 8, 8, 8, 8 ]
+[ 64, 22 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8 ]
+[ 64, 250 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8, 8, 8 ]
+[ 64, 251 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 252 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8, 8, 8 ]
+[ 64, 60 ] Q=[ 8, 3 ] |Lambda| over its covers: 
+[ 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4 ]
+[ 64, 62 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 63 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 63 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8 ]
+[ 64, 65 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8, 8, 8, 8, 8 ]
+[ 64, 65 ] Q=[ 8, 4 ] |Lambda| over its covers: [ 8, 8, 8, 8, 8, 8 ]
+[ 64, 71 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 8, 8, 4, 4, 4, 4, 8, 8 ]
+[ 64, 72 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 95 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+[ 64, 96 ] Q=[ 8, 3 ] |Lambda| over its covers: [ 4, 4, 4, 4 ]
+covers examined 142, with Lambda = Inn Q: 71
+DONE

@@ -1,0 +1,3 @@
+GAP 4.16.1
+covers=240 nonabelian Q=64 conjugate membership tests=524900 strict on abelian Q=26 first [P,Q,Lambda,AutQ]=[ [ 8, 2 ], [ 4, 2 ], 2, 6 ]
+DONE

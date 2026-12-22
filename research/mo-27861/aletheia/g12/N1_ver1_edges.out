@@ -1,0 +1,16 @@
+GAP 4.16.1
+K=[ 6, 1 ] Q=C2 |Out K|=1
+K=[ 10, 1 ] Q=C2 |Out K|=2
+K=[ 72, 39 ] Q=C8 |Out K|=2
+K=[ 72, 40 ] Q=D8 |Out K|=2
+  |image|=8 |Aut Q|=8
+K=[ 72, 41 ] Q=Q8 |Out K|=6
+  |image|=24 |Aut Q|=24
+K=[ 120, 36 ] Q=C4 x C2 |Out K|=1
+centreless=90 incomplete injective=9 survivors=[ [ 6, 1 ], [ 20, 3 ], [ 24, 12 ], [ 42, 1 ], [ 54, 6 ], [ 72, 40 ], [ 72, 41 ], [ 110, 1 ], [ 120, 34 ], [ 120, 36 ] ]
+Sylow types=[ [ "C2", 53 ], [ "C2 x C2", 8 ], [ "C3", 20 ], [ "C4", 11 ], [ "C4 x C2", 1 ], [ "C5", 3 ], [ "C7", 1 ], [ "C8", 1 ], [ "D8", 1 ], [ "Q8", 1 ] ]
+K=[ 6, 1 ] cases=89 ID unavailable=15 [ [ 8064, 15 ] ] proper lifting group=0
+K=[ 24, 12 ] cases=21 ID unavailable=0 [  ] proper lifting group=0
+K=[ 20, 3 ] cases=22 ID unavailable=0 [  ] proper lifting group=0
+K=[ 42, 1 ] cases=21 ID unavailable=0 [  ] proper lifting group=0
+DONE

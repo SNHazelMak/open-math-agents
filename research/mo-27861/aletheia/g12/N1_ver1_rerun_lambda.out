@@ -1,0 +1,44 @@
+GAP 4.16.1
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda.g:10
+  imgs:=List(GeneratorsOfGroup(A),a->GroupHomomorphismByImages(Q,Q,GeneratorsO\
+fGroup(Q),
+                                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda.g:10
+  imgs:=List(GeneratorsOfGroup(A),a->GroupHomomorphismByImages(Q,Q,GeneratorsO\
+fGroup(Q),
+                                                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda.g:10
+  imgs:=List(GeneratorsOfGroup(A),a->GroupHomomorphismByImages(Q,Q,GeneratorsO\
+fGroup(Q),
+                                                                              \
+       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda.g:11
+          List(GeneratorsOfGroup(Q),q->Image(hom,Image(a,PreImagesRepresentati\
+ve(hom,q))))));
+                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda.g:11
+          List(GeneratorsOfGroup(Q),q->Image(hom,Image(a,PreImagesRepresentati\
+ve(hom,q))))));
+                                             ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g12/N1_check_lambda.g:11
+          List(GeneratorsOfGroup(Q),q->Image(hom,Image(a,PreImagesRepresentati\
+ve(hom,q))))));
+                                                                              \
+   ^^^
+K=[ 72, 40 ] (S3 x S3) : C2 |Out K|=2 Out K=C2 Q=[ 8, 3 ] |Aut Q|=8 |I_K|=
+8 |Inn Q|=4 I_K=Aut Q: true
+K=[ 72, 41 ] (C3 x C3) : Q8 |Out K|=6 Out K=S3 Q=[ 8, 4 ] |Aut Q|=24 |I_K|=
+24 |Inn Q|=4 I_K=Aut Q: true
+DONE

@@ -1,0 +1,15 @@
+group/quotient pairs 30 source groups 25 Counter({(3, 4): 71, (3, 8): 44, (4, 8): 27})
+raw big rows 121 Counter({(2048, 2097152): 64, (4096, 2097152): 29, (2048, 268435456): 16, (1024, 2097152): 8, (512, 262144): 4})
+centreless IDs in external census 90
+graph (vertices, |Aut|) [(11, 1), (38, 2), (84, 3), (152, 4), (245, 5), (152, 4), (704, 8), (704, 8)]
+principal dimension, commuting-relation nullity 9 9
+GL2(3) subgroups: type, outer order of base, induced order Counter({('D8', 2, 8): 3, ('Q8', 6, 24): 1})
+S3 fibre counts Counter({16: 68, 8: 17, 4: 4, 2: 1}) orders Counter({96: 23, 192: 15, 8064: 15, 48: 10, 144: 7, 24: 5, 288: 5, 12: 4, 384: 4, 6: 1, 1152: 1})
+target automorphism orders {3: 8, 4: 24}
+raw, prefilter groups, filtered kernels, node-pass 889 96 408 330
+first order histogram [(256, 4), (512, 90), (1024, 87), (2048, 88), (4096, 29), (12288, 16), (86016, 16)]
+2-power first orders: Q, lifts, split [((3, 4, False), 6), ((3, 4, True), 141), ((3, 8, False), 4), ((3, 8, True), 71), ((4, 4, True), 10), ((4, 8, False), 4), ((4, 8, True), 50), ((4, 12, True), 2), ((4, 24, True), 10)]
+30 pairs: Q and lift order Counter({(3, 4): 71, (3, 8): 44, (4, 8): 27})
+final source, relative order, involutions over two reflections Counter({(60, 256, (80, 96)): 12, (202, 256, (80, 96)): 12, (62, 256, (80, 96)): 4, (205, 256, (80, 96)): 4})
+big signatures joined on source, Q, first order: Q, lift order, split Counter({(3, 4, True): 61, (3, 8, True): 32, (4, 8, True): 24, (3, 4, False): 2, (4, 8, False): 2})
+DONE

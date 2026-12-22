@@ -1,0 +1,31 @@
+GAP 4.16.1
+(120,36) Q=C4 x C2 Id=[ 8, 2 ] |Aut K|=120
+SmallGroup(8,2)=C4 x C2 SmallGroup(8,5)=C2 x C2 x C2
+Aut(C3)=C2 order 2
+S3 complete=true
+D10 |Out|=2 |image in Aut Q|=1 |Aut Q|=1 injective=false
+K=[ 6, 1 ] tested=89 ID-unavailable=15 [ [ 8064, 15 ] ]
+K=[ 24, 12 ] tested=21 ID-unavailable=0 [  ]
+K=[ 20, 3 ] tested=22 ID-unavailable=0 [  ]
+K=[ 42, 1 ] tested=21 ID-unavailable=0 [  ]
+orbit [ 60, 12, 2048, 4, false ]
+orbit [ 62, 4, 2048, 4, false ]
+orbit [ 71, 2, 2048, 8, false ]
+orbit [ 71, 2, 2048, 8, false ]
+orbit [ 72, 2, 2048, 8, false ]
+orbit [ 72, 2, 2048, 8, false ]
+orbit [ 95, 1, 2048, 8, false ]
+orbit [ 95, 2, 1024, 8, false ]
+orbit [ 96, 1, 2048, 8, false ]
+orbit [ 96, 2, 1024, 8, false ]
+orbit [ 202, 12, 2048, 4, false ]
+orbit [ 203, 4, 2048, 8, false ]
+orbit [ 204, 4, 2048, 8, false ]
+orbit [ 205, 4, 2048, 4, false ]
+orbit [ 207, 4, 4096, 8, false ]
+orbit [ 251, 3, 4096, 8, false ]
+kept orbits=[ [ 60, 12, 2048, 4, false ], [ 62, 4, 2048, 4, false ], [ 202, 12, 2048, 4, false ], [ 205, 4, 2048, 4, false ] ] dropped=[ [ 71, 2, 2048, 8, false ], [ 71, 2, 2048, 8, false ], 
+  [ 72, 2, 2048, 8, false ], [ 72, 2, 2048, 8, false ], [ 95, 1, 2048, 8, false ], [ 95, 2, 1024, 8, false ], [ 96, 1, 2048, 8, false ], [ 96, 2, 1024, 8, false ], [ 203, 4, 2048, 8, false ], 
+  [ 204, 4, 2048, 8, false ], [ 207, 4, 4096, 8, false ], [ 251, 3, 4096, 8, false ] ]
+kept kernels=32 dropped kernels=29
+DONE
