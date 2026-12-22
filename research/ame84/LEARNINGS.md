@@ -1016,3 +1016,8 @@ Spend about 40,250 plus in-flight ≤3,200.
 **Next:** the search lane gets approach #10, `ame84-cosci` `0b78dd0f` (re-registered: GPT-6.3 Astra generator, context listing all exhausted families; limit 1,500). The top-2 briefs are then tested
 with ame84-teams. The proof lane runs `67288686` (Astra, limit 2,500): proving the companion test and completing the k=2 exclusion for R2.H1.
 Spend about 40,822 plus in-flight ≤4,000.
+
+**2026-12-22 ~08:00 Pacific: proof `67288686` complete (545 credits, Astra + Sol). Verdict: gap (proved parts reproduced).** The companion test is sound. Any k=2 witness for R2.H1 has
+minimum distance ≥ 4 and ≤ 4 binary periods (period dimensions 5 and 6 are excluded). A proved rectangle obstruction removes 24 frames. Remaining frames by period dimension 0–5: 1, 5, 60, 1,156, 23,478, 0.
+**Next (proof-lane compute):** `0a3cb651` (k2-close team, 180 minutes, limit 900) runs the filters, then SAT with drat-trim-checked UNSAT proofs, keeping a resumable ledger. REPORT.md is updated.
+Spend about 41,367 plus in-flight (cosci ≤1,500, k2-close ≤900).
