@@ -25,7 +25,7 @@ TestV2:=function(P,D,N,Ms,Gs,perm)
 end;;
 
 QuotV2:=function()
-  local Q,subs,N,M,Ms,Gs,A,U,g,ct;
+  local Q,subs,N,Ms,Gs,A,U,g,ct;
   Q:=AbelianGroup([4,2,2]); subs:=List(ConjugacyClassesSubgroups(Q),Representative);
   A:=AutomorphismGroup(Q); ct:=0;
   for N in Filtered(subs,X->IsCyclic(X) and Size(X)=4) do
@@ -45,7 +45,7 @@ end;;
 
 FamilyV2:=function(n)
   local i,B,A,F,p,U,al,d,Y,H,a,h,j,S,e,m,w,q,D,P,z,V,b,c,t,N,M,M0,Ms,Gs,
-        r,s,l,Nd,Md,PD,W,K,ab,faithful;
+        r,s,l,Nd,Md,PD,W,faithful;
   r:=0; s:=0; l:=0; faithful:=0; F:=AlternatingGroup(4);
   for i in [1..NrSmallGroups(n)] do
     B:=SmallGroup(n,i); A:=AutomorphismGroup(B);
@@ -104,7 +104,7 @@ FamilyV2:=function(n)
 end;;
 
 SampleV2:=function(n,first,last)
-  local Q,id,P,epi,D,U,N,Ms,Gs,g,j,ct,pairs,cyc,act,ab,tr;
+  local Q,id,P,epi,D,U,N,Ms,Gs,g,ct,pairs,cyc,act,ab,tr;
   Q:=AbelianGroup([4,2,2]); ct:=0; pairs:=0; cyc:=0; act:=function(X,a) return Image(a,X); end;
   tr:=List(ConjugacyClassesSubgroups(Q),Representative);
   for id in [first..last] do
@@ -129,7 +129,19 @@ SampleV2:=function(n,first,last)
   od;
   Print("sample n=",n," last attempted=",id," kernels=",ct," pairs=",pairs," cycles=",cyc,"\n");
 end;;
-if IsBound(SampleInputV2) then
+if IsBound(AuditDataV2) then
+  for idV2 in [1121,2221,2327] do
+    baseV2:=SmallGroup(128,idV2);
+    Print("base=",idV2," nonabelian=",not IsAbelian(baseV2)," rank=",RankPGroup(baseV2),
+          " |Aut|=",Size(AutomorphismGroup(baseV2)),"\n");
+  od;
+  Read("cand_f1_128_1617_1.g");
+  rV2:=BuildF1_128(1617,1);
+  Print("1617 counts including 1: ",List(rV2,X->CountV2(X,2)),
+        " Omega sizes: ",List(rV2,X->Size(Omega(X,2,1))),"\n");
+  Print("intermediate IDs: ",List(Filtered(MaximalSubgroups(rV2[2]),X->IsSubset(X,rV2[4])),IdGroup),"\n");
+  Print("Aut(N) order: ",Size(AutomorphismGroup(rV2[3])),"\n");
+elif IsBound(SampleInputV2) then
   for jobV2 in SampleInputV2 do CallFuncList(SampleV2,jobV2); od;
 else
   QuotV2();

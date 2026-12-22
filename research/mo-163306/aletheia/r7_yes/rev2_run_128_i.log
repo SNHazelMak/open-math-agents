@@ -1,0 +1,21 @@
+
+BEGIN run_128_i
+DONE [ 128, 2164 ] |Aut|=786432 A4=28 nh=0
+DONE [ 128, 2165 ] |Aut|=786432 A4=28 nh=0
+DONE [ 128, 2166 ] |Aut|=786432 A4=25 nh=0
+DONE [ 128, 2168 ] |Aut|=1572864 A4=18 nh=0
+SEP [ 128, 2169 ] nh=1 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=2 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=3 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=4 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=5 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=6 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=7 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+SEP [ 128, 2169 ] nh=8 stage=2 match=2/9 |P'|=64 |M1'|=16 region=[ true, true, true, true, true ] diff=[ 2, 3, 4, 6, 7, 8, 9 ]
+DONE [ 128, 2169 ] |Aut|=1572864 A4=15 nh=8
+BOUNDED
+END run_128_i
+BEGIN run_128_l
+BOUNDED
+ALLDONE
+END run_128_l

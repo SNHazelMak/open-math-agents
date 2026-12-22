@@ -143,12 +143,18 @@ EvEvaluate := function(P)
     # Aletheia r6 audit: no Case-2 witness has a central involution of P outside M.
     c2 := Filtered(c2, j -> IsSubset(Ms[j], Omega(Centre(P), 2, 1)));
     if c2 = [] then
-      if best <= 18 then best := 19; bestsum := "Case-2 pairs only with M' meet N' = 1 (impossible by Aletheia r5)"; fi;
+      if best <= 18 then best := 19; bestsum := "Case-2 pairs only with M' meet N' = 1 or Omega_1(Z(P)) not in M (impossible by Aletheia r5/r6)"; fi;
       continue;
     fi;
     # Obstruction D (Aletheia r1): P/N acts on N^ab trivially or faithfully (never with image of order 2).
     if Number(tr[2], i -> IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], tt[1][i]))) = 1 then
       if best <= 16 then best := 17; bestsum := "only Case-2 pairs where P/N acts on N^ab with image of order 2 (impossible by obstruction D)"; fi;
+      continue;
+    fi;
+    # Aletheia r7 (review + grok audit): trivial action of P/N on N^ab forces d(M') = d(N') >= 4 and d(P') >= 4.
+    if IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], P)) and
+       (Length(MinimalGeneratingSet(DerivedSubgroup(tr[1]))) < 4 or Length(MinimalGeneratingSet(DerivedSubgroup(P))) < 4) then
+      if best <= 18 then best := 19; bestsum := "trivial action on N^ab with d(N') < 4 or d(P') < 4 (impossible by Aletheia r7)"; fi;
       continue;
     fi;
     invN := EvInv(tr[1]);

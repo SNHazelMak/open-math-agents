@@ -115,11 +115,20 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - NO Theorem 8: no witness with d(M') = 2 and Phi(M') = Phi(N') cyclic. Lemma 9: [M',N'] <= Phi(M') meet Phi(N') when d(M') = 2.
 - The review and audit exclude M' ~ C8, C4xC2, C2^3, D8 and Q8. **So every witness has |M'| = |N'| >= 16.**
 - **Descent theorem (YES track):** if the three groups strictly between D = M meet N and M are pairwise isomorphic, then (N, D, phi(D)) is a witness of order |P|/4. So a MINIMAL witness has non-isomorphic intermediate groups between D and M, and no cycling automorphism stabilising M.
-- **Every witness has C_P(N) = Z(N)** (and symmetrically C_P(M) = Z(M)).
-- **No witness has a central involution of P outside M** (Omega_1(Z(P)) <= M, and symmetrically <= N, so Omega_1(Z(P)) <= D).
+- **Every witness has C_P(N) = Z(N).** (C_P(M) = Z(M) is NOT proved; round 7 withdrew the symmetric claim.)
+- **No witness has a central involution of P outside M** Omega_1(Z(P)) <= D and Z(P) <= N. Z(P) <= D is OPEN, and any element of Z(P) outside D has order >= 4 and lies in the coset D t^2.
 - Proposition 10's central products B o_u Q8 are impossible. Orbit control for a minimal witness with cycling automorphism of order m moving D in an orbit of length d: d | m and 3 | m. The ratios m/d in {1,2} (with 3 | d) are still open.
 - OPEN: |M'| >= 16, J != 1, d(M') >= 3, or d(M') = 2 with Phi(M') != Phi(N') or Phi(M') noncyclic. YES routes: nonabelian D; minimal asymmetric witnesses.
 
+## Round 7 results (generator opus-5.5, verifier gpt-6.3-astra, audit grok-4.7; see r7_no/ and r7_yes/ draft_2.md, review_2.md, audit.md)
+- **Trivial action of P/N on N^ab forces d(M') >= 4 and d(P') >= 4** (reviewer theorem; the grok audit re-derived it, and |M'| >= 16 makes the terminal paragraph redundant).
+- Theorem 6 (trivial action), with R(Y) = [Y',Y](Y')^2: J = [D,M], R(G_v) = R(N), R(P) = R(M)R(N) <= J, R(N) < R(P), R(M) != R(N). GAP check_r7c.g found no failures on 80 strict trivial-action markings.
+- In the trivial-action case with d(M') = 2: X/Phi(H) ~ C4xC2, the joint quotient is C4xC4, and Omega_1(Y') is a common nontrivial descent, so there is no witness.
+- Do NOT cite lift-independence of the raw squares b_v (it fails on 40 non-witness markings). Only s(v) is well defined.
+- YES Proposition 7: in the moved A4 families F1/F2, A4 acts faithfully on W = D/N', so |D| >= 128. If |D| = 128 then W ~ C2^3, |N'| = 16, |J| in {4,8} (both A4 -> GL(3,2) embeddings occur), and in F1 D/M1' ~ C4xC2.
+- YES Lemma 3: a cycling automorphism fixing D and the fixed kernel M0 gives a witness of order |P|/4. Lemma 5 (scoped): an F1 witness needs faithful A4, |rho(z)| = 4 and nonabelian D. Abelian D forces rho(z)^2 = 1 and descent.
+- The F1/F2 searches at |D| = 128 are INCOMPLETE: F1 has 33 timeouts plus skipped bases 1121, 2221 and 2327; F2 has 11 timeouts. Best is cand_f1_128_1617_1.g (|P| = 2048) at 77.5: M1' ~ C4xC2^2 is abelian while N' is not; class 3 vs 5.
+- OPEN: the faithful-action case (P/N ~ C2^2 acting faithfully on N^ab); trivial action with d(M') >= 4; C_P(M) = Z(M); Z(P) <= D.
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

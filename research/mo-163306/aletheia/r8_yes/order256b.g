@@ -1,0 +1,3 @@
+SizeScreen([4000,24]);; LoadPackage("smallgrp");; LoadPackage("io");;
+Read("bases.g"); ids:=[];; for i in [1617,1618,1620,1621,1602,1639,1640,2169,1121,2221,2327] do D:=SmallGroup(128,i); X8:=DirectProduct(D,CyclicGroup(2)); y:=IdGroup(X8)[2]; AddSet(ids,y); Print("PRODUCT ",i," ",y,"\n"); C8:=CyclicGroup(4); H:=DirectProduct(D,C8); z:=Image(Embedding(H,2),MinimalGeneratingSet(C8)[1]); for d in Filtered(AsList(Centre(D)),u->Order(u)=2) do Q:=H/Subgroup(H,[z^2*Image(Embedding(H,1),d)]); y:=IdGroup(Q)[2]; AddSet(ids,y); Print("CENTRAL ",i," ",y,"\n"); od; od; Print("IDS ",ids,"\n"); Bases8(256,ids);
+QUIT;
