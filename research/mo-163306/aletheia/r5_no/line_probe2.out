@@ -1,0 +1,16 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:159
+  P := Candidate();
+       ^^^^^^^^^
+g9_A1 line 1: invol(G_v)=47 Phi^ab=[ 2, 2, 2, 4 ] c(P)<=v:false beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=64
+g9_A1 line 2: invol(G_v)=95 Phi^ab=[ 2, 2, 2, 4 ] c(P)<=v:true beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=64
+g9_A1 line 3: invol(G_v)=47 Phi^ab=[ 2, 2, 2, 4 ] c(P)<=v:false beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=64
+g9_B1 line 1: invol(G_v)=79 Phi^ab=[ 2, 2, 2, 8 ] c(P)<=v:false beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=128
+g9_B1 line 2: invol(G_v)=159 Phi^ab=[ 2, 2, 2, 8 ] c(P)<=v:true beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=128
+g9_B1 line 3: invol(G_v)=79 Phi^ab=[ 2, 2, 2, 8 ] c(P)<=v:false beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=128
+g10_B2 line 1: invol(G_v)=79 Phi^ab=[ 4, 4, 4 ] c(P)<=v:false beta(v)=0:true q(v)=0:false |P':R|=1 D abelian:false |Z(D)|=32 |D|=256
+g10_B2 line 2: invol(G_v)=79 Phi^ab=[ 2, 2, 4, 4 ] c(P)<=v:true beta(v)=0:true q(v)=0:false |P':R|=1 D abelian:false |Z(D)|=32 |D|=256
+g10_B2 line 3: invol(G_v)=79 Phi^ab=[ 4, 4, 4 ] c(P)<=v:false beta(v)=0:true q(v)=0:false |P':R|=1 D abelian:false |Z(D)|=32 |D|=256
+g10_A1 line 1: invol(G_v)=15 Phi^ab=[ 2, 2, 2, 8 ] c(P)<=v:false beta(v)=0:true q(v)=0:false |P':R|=1 D abelian:false |Z(D)|=8 |D|=128
+g10_A1 line 2: invol(G_v)=31 Phi^ab=[ 2, 2, 2, 8 ] c(P)<=v:true beta(v)=0:true q(v)=0:true |P':R|=1 D abelian:false |Z(D)|=8 |D|=128
+g10_A1 line 3: invol(G_v)=15 Phi^ab=[ 2, 2, 2, 8 ] c(P)<=v:false beta(v)=0:true q(v)=0:false |P':R|=1 D abelian:false |Z(D)|=8 |D|=128

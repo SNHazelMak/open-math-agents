@@ -1,0 +1,13 @@
+
+g9_A1 |c|=2 marked line=2 q-zero=[ true, true, true ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 47 ], [ 4, 336 ], [ 8, 128 ] ], [ [ 1, 1 ], [ 2, 95 ], [ 4, 288 ], [ 8, 128 ] ], [ [ 1, 1 ], [ 2, 47 ], [ 4, 336 ], [ 8, 128 ] ] ] Phi-ab=[ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+M' and N' abelian? [ true, true ]
+g9_B1 |c|=2 marked line=2 q-zero=[ true, true, true ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 79 ], [ 4, 560 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 159 ], [ 4, 480 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 79 ], [ 4, 560 ], [ 8, 128 ], [ 16, 256 ] ] ] Phi-ab=[ [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ] ]
+M' and N' abelian? [ true, true ]
+g10_B2 |c|=2 marked line=2 q-zero=[ false, false, false ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 79 ], [ 4, 304 ], [ 8, 1664 ] ], [ [ 1, 1 ], [ 2, 79 ], [ 4, 688 ], [ 8, 1280 ] ], [ [ 1, 1 ], [ 2, 79 ], [ 4, 304 ], [ 8, 1664 ] ] ] Phi-ab=[ [ 4, 4, 4 ], [ 2, 2, 4, 4 ], [ 4, 4, 4 ] ]
+M' and N' abelian? [ true, true ]
+g10_A1 |c|=2 marked line=2 q-zero=[ false, true, false ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 15 ], [ 4, 624 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 31 ], [ 4, 608 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 15 ], [ 4, 624 ], [ 8, 128 ], [ 16, 256 ] ] ] Phi-ab=[ [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ] ]
+M' and N' abelian? [ true, true ]

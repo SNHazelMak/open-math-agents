@@ -1,0 +1,10 @@
+
+P=[ 128, 1613 ] P/M=[ 4, 1 ] P/N=[ 4, 2 ] M,N=[ [ 32, 46 ], [ 32, 6 ] ] D correct=true
+tau is bijective=true order=3 N fixed=true M moved=true action=[ 2, 3, 1 ]
+marked lines=[ [ 2 ], [ 3 ], [ 1 ] ]
+[ 8, 3 ] D=[ 4, 2 ] twisted=2 untwisted=4
+[ 8, 3 ] D=[ 4, 2 ] twisted=2 untwisted=4
+[ 8, 3 ] D=[ 4, 1 ] twisted=4 untwisted=2
+[ 8, 4 ] D=[ 4, 1 ] twisted=0 untwisted=2
+[ 8, 4 ] D=[ 4, 1 ] twisted=0 untwisted=2
+[ 8, 4 ] D=[ 4, 1 ] twisted=0 untwisted=2

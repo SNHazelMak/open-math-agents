@@ -1,0 +1,15 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:159
+  P := Candidate();
+       ^^^^^^^^^
+order 32 done: rec(
+  img4_2plus1 := 64,
+  img4_distinct := 16 )
+order 64 done: rec(
+  img4_2plus1 := 560,
+  img4_distinct := 88 )
+final: rec(
+  img4_2plus1 := 4948,
+  img4_distinct := 536,
+  line_v0odd_allDistinct := 112,
+  line_v0odd_othersEqual := 1048 )

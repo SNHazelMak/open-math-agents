@@ -1,0 +1,4 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r5_yes/v_lemma2.g:14
+        c := Number(List(D, d -> d*t), x -> x^(2^k) = One(P));
+                                                          ^
+tests=21696 bad=0

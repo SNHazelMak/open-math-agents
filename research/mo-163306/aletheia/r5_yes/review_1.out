@@ -1,0 +1,16 @@
+
+moved M and stable D: [ 32, 36 ] D=2 intersection=4 involutions=[ 2, 0, 0 ]
+nonabelian D example: [ 16, 11 ] outside involutions=6
+16 groups=14 [D,counts(k<=3),markings,equal profiles,equal with x=0]=[ 1, 48, 16, 16, 0 ]
+32 groups=51 [D,counts(k<=3),markings,equal profiles,equal with x=0]=[ 25, 1200, 400, 268, 16 ]
+64 groups=267 [D,counts(k<=3),markings,equal profiles,equal with x=0]=[ 452, 21696, 7232, 4044, 372 ]
+128 groups=6 [D,counts(k<=3),markings,equal profiles,equal with x=0]=[ 45, 2160, 720, 304, 232 ]
+256 groups=9 [D,counts(k<=3),markings,equal profiles,equal with x=0]=[ 148, 7104, 2368, 1400, 448 ]
+split |P|=16 actions=1
+split |P|=32 actions=1
+split |P|=64 actions=5
+split |P|=128 actions=15
+#I  The group tested requires many generators. `AllHomomorphismClasses' often
+#I  does not perform well for such groups -- see the documentation.
+split |P|=256 actions=74
+PASS
