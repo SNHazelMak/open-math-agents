@@ -122,3 +122,13 @@ A round is flat if S does not strictly increase (Lean fraction counts).
 ### 2026-12-22 20:53 UTC two-hour review (automation)
 - Light check clean (proof files 404, control 200; only #334410 open; API solution null; all steps open).
 - #334410: state `verdict`, approx. #956 of 1321, est. ~86 min (666 verdicts/h). No runs.
+
+### 2026-12-22 22:54 UTC two-hour review (automation) and verdict
+- Light check clean (main proof 404, control 200; only #334410 open; API solution null).
+- **#334410 MERGED 2026-12-22 23:28:09 UTC** (ACCEPTED). `proofs/oeis-a366724.R1.H3.lean` is on upstream main
+  (raw 200). The board API still showed R1.H3 unsolved minutes later (expected lag). Turnaround from filing to
+  merge was about 16 h, almost all of it in the merger's verdict queue.
+- Final metric S = 5 for the R1.H3 lane. Main problem: open, Diophantine core (unchanged). Session automation
+  cleared: no pending work. Submission worktree removed.
+- Credits: one workflow run (round 1 Aletheia, 1,358) plus coordinator calls. Points for R1.H3 are held until the
+  R1 tree closes (join.txt), i.e. until H1 and H2 are proved, which is unlikely.
