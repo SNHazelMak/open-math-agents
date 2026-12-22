@@ -1,0 +1,7 @@
+
+a=4 order=64 Aut orders=[ 128, 192, 64, 64 ] C4 isomorphism=true Aut2=4096 nonsplit verified
+a=7 order=512 Aut orders=[ 1024, 1536, 512, 512 ] C4 isomorphism=true Aut2=32768 nonsplit verified
+a=8 order=1024 Aut orders=[ 2048, 3072, 1024, 1024 ] C4 isomorphism=true Aut2=65536 nonsplit verified
+a=9 order=2048 Aut orders=[ 4096, 6144, 2048, 2048 ] C4 isomorphism=true Aut2=131072 nonsplit verified
+a=10 order=4096 Aut orders=[ 8192, 12288, 4096, 4096 ] C4 isomorphism=true Aut2=262144 nonsplit verified
+VERIFIER PASS

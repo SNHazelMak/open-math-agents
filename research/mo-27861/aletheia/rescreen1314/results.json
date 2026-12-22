@@ -1,0 +1,66 @@
+[
+  {
+    "id": "N1f",
+    "sourceGen": 13,
+    "writer": "mai-code-2",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "O4r2",
+    "sourceGen": 13,
+    "writer": "mai-code-2",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "P2",
+    "sourceGen": 13,
+    "writer": "grok-4.7",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "C3",
+    "sourceGen": 13,
+    "writer": "gpt-6.3-astra",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "P3",
+    "sourceGen": 14,
+    "writer": "mai-code-2",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "D1",
+    "sourceGen": 14,
+    "writer": "grok-4.7",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "O7",
+    "sourceGen": 14,
+    "writer": "grok-4.7",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  },
+  {
+    "id": "C4",
+    "sourceGen": 14,
+    "writer": "gpt-6.3-astra",
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS"
+  }
+]

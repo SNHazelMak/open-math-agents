@@ -1,0 +1,10 @@
+SELFTEST OK
+order 2
+order 3
+order 4
+order 5
+order 6
+order 7
+order 8
+HYP [ 8, 3 ] hs=2 lim=1 |Out|=2
+SCREEN FAIL exponent bound [ 8, 3 ] hs 2 lim 1

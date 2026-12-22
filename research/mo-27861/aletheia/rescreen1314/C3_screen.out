@@ -1,0 +1,5 @@
+SELFTEST OK
+Through order 729: eligible=56, 3-group successors=6
+Through order 2187: eligible=318, 3-group successors=49
+Ratio frequencies: [ [ 3, 7 ], [ 9, 8 ], [ 27, 29 ], [ 81, 5 ] ]
+SCREEN PASS

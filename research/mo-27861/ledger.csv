@@ -15,3 +15,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-22,0b653c41,mo-27861,main,Aletheia,claude-opus-5.5|gpt-6.3-astra|grok-4.7,3045,1,verified theorem (P1 elementary-centre p-group cycles),verified=6,verified=7
 2026-12-22,5960002e,mo-27861,main,Aletheia-S (screened),claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,2149,4,verified theorems (N1f O4r2 P2 C3),verified=7,verified=11
 2026-12-22,8b77bd49,mo-27861,main,Aletheia-S (screened),claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,3657,4,verified theorems (P3 D1 O7 C4w),verified=11,verified=15
+2026-12-22,ba674076,mo-27861,rescreen,independent re-screen (screenlib+mutant),mai-code-2|grok-4.7|gpt-6.3-astra,961,8,re-screened rounds 13-14 claims (8/8 PASS),verified=15 (old screen),verified=15 (independent screen)

@@ -1,0 +1,67 @@
+SELFTEST OK
+order 1 n 1 fixed 1 ms 0
+order 2 n 1 fixed 1 ms 0
+order 3 n 1 fixed 1 ms 15
+order 4 n 2 fixed 1 ms 79
+order 5 n 1 fixed 1 ms 0
+order 6 n 2 fixed 2 ms 46
+order 7 n 1 fixed 2 ms 0
+order 8 n 5 fixed 3 ms 469
+order 9 n 2 fixed 3 ms 360
+order 10 n 2 fixed 3 ms 218
+order 11 n 1 fixed 3 ms 0
+order 12 n 5 fixed 4 ms 610
+order 13 n 1 fixed 4 ms 15
+order 14 n 2 fixed 4 ms 219
+order 15 n 1 fixed 4 ms 31
+order 16 n 14 fixed 4 ms 4235
+order 17 n 1 fixed 4 ms 15
+order 18 n 5 fixed 4 ms 2235
+order 19 n 1 fixed 4 ms 0
+order 20 n 5 fixed 5 ms 890
+order 21 n 2 fixed 5 ms 344
+order 22 n 2 fixed 5 ms 344
+order 23 n 1 fixed 5 ms 0
+order 24 n 15 fixed 6 ms 6015
+order 25 n 2 fixed 6 ms 875
+order 26 n 2 fixed 6 ms 375
+order 27 n 5 fixed 6 ms 2657
+order 28 n 4 fixed 6 ms 828
+order 29 n 1 fixed 6 ms 0
+order 30 n 4 fixed 6 ms 1187
+order 31 n 1 fixed 6 ms 16
+order 32 n 51 fixed 6 ms 20391
+order 33 n 1 fixed 6 ms 78
+order 34 n 2 fixed 6 ms 406
+order 35 n 1 fixed 6 ms 47
+order 36 n 14 fixed 6 ms 7937
+order 37 n 1 fixed 6 ms 16
+order 38 n 2 fixed 6 ms 578
+order 39 n 2 fixed 6 ms 422
+order 40 n 14 fixed 7 ms 6875
+order 41 n 1 fixed 7 ms 16
+order 42 n 6 fixed 8 ms 1812
+order 43 n 1 fixed 8 ms 16
+order 44 n 4 fixed 8 ms 875
+order 45 n 2 fixed 8 ms 1125
+order 46 n 2 fixed 8 ms 484
+order 47 n 1 fixed 8 ms 0
+order 48 n 52 fixed 9 ms 36234
+order 64 n 267 fixed 9 ms 16704
+order 81 n 15 fixed 9 ms 562
+order 96 n 231 fixed 9 ms 44531
+order 125 n 5 fixed 9 ms 125
+order 243 n 67 fixed 9 ms 3594
+order 343 n 5 fixed 9 ms 125
+order 128 n 2328 ms 169313
+order 256 sample 103 ms 9968
+order 511 n 1 fixed 9 ms 1125
+primes through 511 done
+orbits order 2 census 1
+orbits order 4 census 3
+orbits order 8 census 8
+orbits order 16 census 22
+orbits order 32 census 72
+incoming 2 orbits 82
+checked 3354 fixed 9 nonfixed 3345 sameOrder 46 incoming 2
+SCREEN PASS

@@ -1,0 +1,5 @@
+SELFTEST OK
+formula sweep
+tower
+cancellation
+SCREEN FAIL cancellation [ 6, 1 ] [ 1, 1 ] [ 6, 1 ]

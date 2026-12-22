@@ -1,0 +1,4 @@
+brute crosschecks 260
+inequality (3) checked on 53 groups
+m=3..5 survivors [ [ 16, 3, [ 8, 4 ] ], [ 16, 3, [ 16, 2 ] ], [ 16, 3, [ 32 ] ], [ 32, 2, [ 8, 2 ] ], [ 32, 6, [ 16 ] ], [ 32, 9, [ 8, 2 ] ], [ 32, 9, [ 16 ] ], [ 32, 24, [ 16 ] ] ]
+SCREEN PASS

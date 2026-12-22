@@ -1,0 +1,7 @@
+order 256 sample class>=3 tested=6077 failures=[  ]
+order 512 sparse sample class>=3 tested=84 failures=[  ]
+T1 VER1 Q6 PASS
+
+real	6m52.617s
+user	1m10.609s
+sys	0m3.671s
