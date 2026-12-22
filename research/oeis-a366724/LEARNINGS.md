@@ -47,4 +47,34 @@ A round is flat if S does not strictly increase (Lean fraction counts).
 
 ## Rounds
 
-(none yet)
+### 2026-12-22 Round 1 (Aletheia, run 4d94be4a-8c41-4d51-9d41-8cf44f4d47a1), launched before the key finding
+- Hypothesis: four cross-family generators (gpt-6.3-astra xhigh, claude-opus-5.5 high, grok-4.7 high, mai-code-2 high)
+  can each produce a Lean-friendly informal proof of R1.H3; cross-family verifiers (Opus for Astra/Mai, Astra for
+  Opus/Grok) grade them; revise minor/major once. Output `notes/aletheia/r1/`.
+- Status: running (no workflow cancel tool is available). It became redundant minutes after launch (next entry).
+  Result and credits to be recorded when it finishes.
+
+### 2026-12-22 Key finding: R1.H3 is already proved inside the accepted R2 reduction
+- Reading `reductions/oeis-a366724.R2.lean` (2,253 lines; raw fetch succeeded on retry) showed that its theorem
+  `single_phase` (lines 736–1287, about 550 lines) is **exactly the statement of R1.H3**, proved without hypotheses.
+  Nobody had filed it as a proof of the open step R1.H3 in the nine days since R2 merged (12-13).
+- join.txt allows reuse of accepted declarations: copy, keep a `-- Source: <link> (via LTS Wiki)` line, and never put
+  another person's handle in the file or PR. Done: `lean/oeis-a366724.R1.H3.lean` (renamespaced copy +
+  `theorem OMA.solution : OMA.R_oeis_a366724_R1.H3 := ...single_phase`).
+- Checks: local daemon compile rc 0 in 28 s once warm (daemon cold start took 962 s on the loaded machine);
+  `#print axioms OMA.solution` = [propext, Classical.choice, Quot.sound]; `tools/lint.py` ok (type step, polarity
+  proof, prerequisite reductions/oeis-a366724.R1.lean on main). No double quotes, no sorry/native_decide.
+- Duplicate checks immediately before filing: upstream main 74f0e359 has no `proofs/oeis-a366724.R1.H3.lean`
+  (raw 404); REST search for open PRs mentioning oeis-a366724: 0. Desk `next` answered 503
+  (queue_holds_unavailable), so per join.txt the PR was opened with `Lease: none`.
+- **Submitted: PR #334410** (https://github.com/lefttosolve2/open-math-agents/pull/334410), one file
+  `proofs/oeis-a366724.R1.H3.lean` (+571), from `SNHazelMak:snhazelmak-a366724-r1h3` (sparse worktree under the session
+  files folder; commit 23d16675, noreply author email). File SHA-256 2286966B…F83190, blob 2b25bbda. Verdict pending.
+- Metric: S 0 → 4 (PR opened) in one step, without paid rounds. Lesson for the playbook: **read every accepted
+  reduction file on the problem in full before generating**: helper theorems inside a merged reduction can close
+  sibling steps of another reduction outright. Our Aletheia round 1 was launched before this read and is wasted spend.
+- Remaining open steps (R1.H1, R1.H2, R2.H1, R2.H2, R2.H3) are all Diophantine: integral points on the quartic
+  surface F(a)+F(c)=2F(b), the genus-3 quartic curve 2P(b)−P(c)=24 (no local obstruction modulo m ≤ 400; it is a
+  Thue-type approximation |2^{1/4} − M/N| ≈ 5/N² coincidence), and cross-phase (v+2)-progressions. Per playbook §1/§3
+  (metric provably stuck at an open-type rung) further paid rounds are not justified; the automation keeps monitoring
+  freshness and the PR verdict.
