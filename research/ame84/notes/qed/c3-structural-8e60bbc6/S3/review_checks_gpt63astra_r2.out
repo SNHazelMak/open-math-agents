@@ -1,0 +1,24 @@
+PASS T^4 = D^{x8}, T^8 = I on 200 random words
+PASS T^2 sign is +1 on fibers constant or alternating on both cycles
+PASS pi^2 = (0 2)(4 6)(1 7)(3 5)
+PASS orbits of {0,1},{0,3}: 8 edges, 2-regular, connected
+PASS Phi commutes with every turn, inverts the B-half turn, sends port 1->3 fixing 0
+PASS majorant, falling-factorial identity, cap 7/2560 -> p_w <= 7/10
+PASS alternating h: crossed fiber k even and ordinary; h|S, hbar|S same parity
+PASS transversal of pi^2 transpositions: alternating h has weight 2 there
+PASS C(6,2)=15 < C(8,4)=70
+PASS 8 distinct binary words always have >=5 projections on some 4-set (300 random)
+Block lemma: connected supports, min degree >= 2, no single-overlap, excess 1..4
+  n=3 f=2 R=2 C=2 realizable(NUMERICAL)=True loss=3.35e-15 minabs=0.282 allowed_by_lemma=True
+  n=3 f=3 R=3 C=3 realizable(NUMERICAL)=True loss=7.86e-16 minabs=0.274 allowed_by_lemma=True
+  n=3: 2 classes
+  n=4 f=4 R=2 C=2 realizable(NUMERICAL)=False loss=1.38e-15 minabs=0.000 allowed_by_lemma=False
+  n=4 f=4 R=2 C=4 realizable(NUMERICAL)=True loss=1.02e-15 minabs=0.218 allowed_by_lemma=True
+  n=4 f=4 R=4 C=2 realizable(NUMERICAL)=True loss=2.13e-15 minabs=0.233 allowed_by_lemma=True
+  n=4 f=4 R=4 C=4 realizable(NUMERICAL)=True loss=4.27e-15 minabs=0.252 allowed_by_lemma=True
+  n=4: 4 classes
+  n=5: 0 classes
+  n=6: 0 classes
+  n=7: 0 classes
+PASS NUMERICAL: every realizable small-excess support is one allowed by the block lemma
+ALL PASS

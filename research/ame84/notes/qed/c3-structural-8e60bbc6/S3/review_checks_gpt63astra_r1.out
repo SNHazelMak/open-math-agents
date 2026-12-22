@@ -1,0 +1,33 @@
+PASS pi^4 = id
+PASS pi^a fixed-point free for a !=0 mod 4
+PASS pi is an even permutation of the 8 ports
+PASS e_{r+4}(s) = 1 - e_r(s) for 0<=r<4
+PASS every cycle of pi^a (1<=a<=7): total toggle parity = a/gcd(4,a) mod 2 = 1 (odd => D loop)
+t=1 rho   : [Fraction(24, 1), Fraction(4, 1), Fraction(0, 1), Fraction(-4, 1), Fraction(-8, 1)]
+t=1 sharp : [Fraction(24, 1), Fraction(-4, 1), Fraction(0, 1), Fraction(4, 1), Fraction(-8, 1)]
+t=0 sharp : [Fraction(1, 1), Fraction(-1, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(1, 1)]
+t=2 rho   : [Fraction(252, 1), Fraction(-8, 1), Fraction(-12, 1), Fraction(0, 1), Fraction(28, 1)]
+PASS ineq 1 = 4*(6+a-c-2d)
+PASS ineq 2 = 4*(6-a+c-2d)
+PASS ineq 3 = 1-a+b-c+d
+PASS ineq 4 = 4*(63-2a-3b+7d)
+PASS L1+L2 = 12-4d
+PASS 3(L2+L3)+L4 = 84-8a+4d
+PASS L1 + L4/3 = 27 + a/3 - b - c + d/3 = [28+4/3(a+d)] - [1+a+b+c+d]
+PASS 28+4/3*((84+4*3)/8+3) = 48
+NUMERICAL LP max 1+a+b+c+d with a..d>=0: 48.0 [12. 20. 12.  3.]
+NUMERICAL LP max 1+a+b+c+d free signs: 48.0
+PASS rank bound: ceil(256/48) = 6
+PASS sum_sigma sgn 2^{cyc} over S3 = 0 (tr of E-alternator)
+PASS rank-2 alternator is the zero operator
+PASS formal partial-trace coefficient: tr(E) - (n-1) = 2 - 2 = 0
+PASS k=1: #321-avoiding=1=Catalan=1, rank(all perms)=1, rank(avoiders)=1
+PASS k=2: #321-avoiding=2=Catalan=2, rank(all perms)=2, rank(avoiders)=2
+PASS k=3: #321-avoiding=5=Catalan=5, rank(all perms)=5, rank(avoiders)=5
+PASS k=4: #321-avoiding=14=Catalan=14, rank(all perms)=14, rank(avoiders)=14
+PASS k=5: #321-avoiding=42=Catalan=42, rank(all perms)=42, rank(avoiders)=42
+PASS k=6: #321-avoiding=132=Catalan=132, rank(all perms)=132, rank(avoiders)=132
+PASS a 257-cycle is even
+PASS tr P = 4*(8-12+4)/6 = 0
+PASS NUMERICAL d log det F [H] = <F^-T, H>  (err 8.7e-09)
+ALL PASS

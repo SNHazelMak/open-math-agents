@@ -1,0 +1,19 @@
+[A] eps=+1: max |K entry| = 0, max |48-term expansion entry| = 0
+[A] eps=-1: max |K entry| = 0, max |48-term expansion entry| = 0
+[A] control with I (rank 4): number of nonzero entries = 144
+[A] control with rank-3 projector: number of nonzero entries = 36
+[A] exact identity holds: True
+[B] trial 0 eps=+1 mixed_orientation=False: |original diagram|=2.259e-05, max|term|=3.687e-06, |48-term sum|=5.092e-21, ratio=1.38e-15
+[B] trial 0 eps=-1 mixed_orientation=False: |original diagram|=2.259e-05, max|term|=3.687e-06, |48-term sum|=1.110e-20, ratio=3.01e-15
+[B] trial 1 eps=+1 mixed_orientation=False: |original diagram|=8.442e-06, max|term|=5.572e-06, |48-term sum|=3.287e-21, ratio=5.90e-16
+[B] trial 1 eps=-1 mixed_orientation=False: |original diagram|=8.442e-06, max|term|=5.572e-06, |48-term sum|=3.750e-21, ratio=6.73e-16
+[B] trial 2 eps=+1 mixed_orientation=True: |original diagram|=1.020e-05, max|term|=4.155e-06, |48-term sum|=1.873e-21, ratio=4.51e-16
+[B] trial 2 eps=-1 mixed_orientation=True: |original diagram|=1.020e-05, max|term|=4.155e-06, |48-term sum|=2.332e-21, ratio=5.61e-16
+[B] trial 3 eps=+1 mixed_orientation=False: |original diagram|=1.506e-06, max|term|=3.868e-06, |48-term sum|=1.376e-21, ratio=3.56e-16
+[B] trial 3 eps=-1 mixed_orientation=False: |original diagram|=1.506e-06, max|term|=3.868e-06, |48-term sum|=2.561e-21, ratio=6.62e-16
+[B] trial 4 eps=+1 mixed_orientation=False: |original diagram|=1.273e-05, max|term|=3.459e-06, |48-term sum|=5.411e-21, ratio=1.56e-15
+[B] trial 4 eps=-1 mixed_orientation=False: |original diagram|=1.273e-05, max|term|=3.459e-06, |48-term sum|=1.192e-20, ratio=3.45e-15
+[B] trial 5 eps=+1 mixed_orientation=True: |original diagram|=1.051e-05, max|term|=4.179e-06, |48-term sum|=1.020e-20, ratio=2.44e-15
+[B] trial 5 eps=-1 mixed_orientation=True: |original diagram|=1.051e-05, max|term|=4.179e-06, |48-term sum|=6.166e-21, ratio=1.48e-15
+[B] worst ratio |sum|/max|term| = 3.45e-15 (numerical control)
+SUMMARY: exact identity PASS ; numerical control PASS

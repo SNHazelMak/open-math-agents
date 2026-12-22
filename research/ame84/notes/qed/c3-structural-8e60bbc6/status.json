@@ -1,0 +1,98 @@
+{
+ "lemmas": [
+  {
+   "id": "S1",
+   "statement": "Proved: For a hypothetical C3 state, sewing a ket–bra pair along k matching identity wires, with k at least four, gives identity splices scaled by \\(4^{k-8}\\). Rotating one vertex by the literal twisted permutation multiplies the contraction by its ket or bra eigenphase."
+  },
+  {
+   "id": "S2",
+   "statement": "Proved: Project three marked wires onto the same eigenspace of D and alternate over their six destination permutations. The resulting contraction vanishes because that eigenspace has rank two."
+  },
+  {
+   "id": "S3",
+   "depends": [
+    "S1",
+    "S2"
+   ],
+   "statement": "Open: The empty diagram lies in the Gaussian-rational span of the formal relations S1 and S2.",
+   "hint": "Seek an alternating rewiring whose residual diagrams cancel after sewing across different cuts, leaving a nonzero scalar."
+  }
+ ],
+ "status": {
+  "S1": {
+   "state": "proved",
+   "accepted": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S1\\proof_claudeopus55_r1.md",
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "accept",
+     "summary": "Both S1 rules are proved as stated, with no hidden hypotheses. The cited scripts were rerun, and independent exact checks confirmed the splice factors and ket and bra phases. The review and logs are saved under S1. C3 remains open.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S1\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "accept",
+     "summary": "The proof establishes S1 exactly as stated, with no hidden hypotheses, and I found no errors. It cites no scripts, so I wrote my own numerical check (S1/check_s1_review_gpt63astra_r1.py, output saved next to it). Sewing uses only flatness and the unit norm: it gives rho_B = 4^{k-8} I_B, and the splices compose as D^{a+b} with loops worth 4 (I) or 0 (D), extra wires between the pair included. Rotation uses only T psi = -i psi and realness of T. T^r = (prod_j Z_{pi^j(H)}) P_pi^r, T^4 = D^{(x)8} and T^8 = I. The phase is (-i)^r for a ket and i^r for a bra. The convention matches the archived apply_T. Numerical checks: the rotation rule holds on 12 random two-ket/two-bra diagrams at every vertex and every r = 0..7 (relative error 3.8e-15). The splice rule holds for k = 4..8 on 30 diagrams, using tensors made flat on the relevant split because no AME state is available (relative error 5.1e-15; D-loop cases are zero up to 1e-13 roundoff). The S1 proof does not prove C3. Review written to S1/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S1\\proof_gpt63astra_r1.md"
+    }
+   ]
+  },
+  "S2": {
+   "state": "proved",
+   "accepted": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S2\\proof_claudeopus55_r1.md",
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "accept",
+     "summary": "S2 holds as stated: each alternating coefficient is a 3×3 minor of a rank-two projector and vanishes before contraction. No AME or twisted-sector assumption is needed. The cited script passed both checks; the review and replay output are saved. C3 remains open.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S2\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "accept",
+     "summary": "The proof establishes S2 exactly as stated in plan.md, with no hidden hypotheses. It uses only that the wires have local dimension 4 and that D = diag(1,1,-1,-1). Summing over each wire's I/D label turns it into E_eps. The signed sum over S3 at fixed exposed indices is the Leibniz determinant of Y^T E_eps X. That matrix has rank at most 2, so the determinant vanishes pointwise, and contracting with the fixed surrounding coefficient B(x,y) gives zero. Labelling by source rather than destination and the orientation of the marked wires make no difference. The extra claim that, on open wires, the two eps relations are the only linear relations among the 48 insertions is also correct. The proof cites no scripts. I re-ran the existing S2/check_s2_claudeopus55_r1.py: its exact part shows the 64x64 operator and its 48-term expansion are zero, and its numerical part gives ratios at most 4.8e-15. I also wrote S2/verify_s2_gpt63astra_r1_review.py, with output in the matching .out file; it is an exact sympy check. It finds rank 46 for the 48 maps, a kernel of dimension 2 spanned exactly by the two relations, and confirms the plan's normalization control equals 0. As the proof itself says, this does not prove S3 or C3. Review written to S2/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S2\\proof_gpt63astra_r1.md"
+    }
+   ]
+  },
+  "S3": {
+   "state": "open",
+   "accepted": null,
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "gap",
+     "summary": "Theorem A correctly reformulates S3 as emptiness of the complexified sector system, but neither a certificate nor a counterexample is supplied. The gauge preserves existence of zeros, not the pointwise zero set. I replayed all four cited scripts, using shortened target runs, and independently checked both archived pairs on all 70 oriented cuts. The review is saved in S3/review_claudeopus55_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S3\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "gap",
+     "summary": "The proof marks itself 'Status: open'. It gives no Q(i) certificate that the empty diagram is in R, and no point of the complexified system (1) that would refute S3. I found no errors in the partial results it labels as proved. (§1) Sewing with only S1 is confluent modulo turns, so the empty diagram is not in R_1 at loop value 4. I checked the D-loop twist parity, the complemented toggles and the parity of pi exactly. (§2) It gives a charge-two condition that any single S2 insertion must meet to yield a nonzero scalar. That is only a necessary condition. (§3) It shows that 1 is in R exactly when the complexified system (1), with an independent dual tensor, has no point, and that S2 carries across the cycle cut. I checked the ingredients, including exact 321-avoiding/Catalan rank checks for k<=6. This means S3 may be strictly stronger than C3. (§4) It gives a one-tensor form and a finite set of possible determinant ratios. (§5) It proves a qubit-splitting Schmidt-rank bound of at least 6. I re-derived its inequalities exactly, and an LP shows the bound 48 is tight for those four inequalities. There are no hidden hypotheses. complex_search.py is not cited. complex_best_pair.npy appeared while I was reviewing; numerically it is not a solution (cut entry errors about 0.42 to 0.47). My checks are in S3/review_checks_gpt63astra_r1.py and .out (ALL PASS). The review is S3/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S3\\proof_gpt63astra_r1.md"
+    },
+    {
+     "round": 2,
+     "prover": "claude-opus-5.5",
+     "verdict": "gap",
+     "summary": "Saved the review and reran all four cited scripts. The local exclusion and untwisted toy certificates check out, but neither proves nor refutes twisted S3. Section 3.2 rules out term-by-term sewing, not cancellation within a single alternator.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S3\\proof_claudeopus55_r2.md"
+    },
+    {
+     "round": 2,
+     "prover": "gpt-6.3-astra",
+     "verdict": "gap",
+     "summary": "The document does not prove or refute S3; it says so itself ('Status: open' and §6). It gives no Q(i) certificate that 1 is in R, no complex point of the §1 system, and no AME vector. I found no error in its partial results. (R1), proved for complex points: in four high fibers, at least 16 of the 28 two-versus-six low-qubit flattenings have rank at least 3. As a consequence, S3 is equivalent to B_{01} being contained in R. The symmetry Phi used for this equivalence checks out exactly. (R2), proved for physical states: no support size strictly between 512 and 520. With the 512 exclusion reviewed earlier (l3-certified C3, round 2), the support is at least 520. The proof cites no scripts. My own checks are in S3/review_checks_gpt63astra_r2.py, with output in S3/review_checks_gpt63astra_r2.out, and all pass. The exact ones cover the T^2 and T^4 signs, the orbit 8-cycle, Phi commuting with every turn, the 7/2560 mass cap, and the parity facts. An exhaustive enumeration of supports plus a numerical unitary-completion search for the block lemma (n from 3 to 7, excess up to 4) found only the cases the lemma allows. There are no hidden hypotheses, and S3 remains open.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\c3-structural-8e60bbc6\\S3\\proof_gpt63astra_r2.md"
+    }
+   ]
+  }
+ },
+ "final": null
+}

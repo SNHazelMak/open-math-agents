@@ -1,0 +1,15 @@
+random V state: ||T psi - mu psi|| = 1.292600082977192e-16
+T^4 == D^{x8} on psi: True
+e_r table (rows r=0..7, cols s=0..7):
+  r=0 [0, 0, 0, 0, 0, 0, 0, 0]
+  r=1 [1, 1, 0, 0, 0, 0, 0, 0]
+  r=2 [1, 1, 0, 1, 1, 0, 0, 0]
+  r=3 [1, 1, 1, 1, 1, 0, 0, 1]
+  r=4 [1, 1, 1, 1, 1, 1, 1, 1]
+  r=5 [0, 0, 1, 1, 1, 1, 1, 1]
+  r=6 [0, 0, 1, 0, 0, 1, 1, 1]
+  r=7 [0, 0, 0, 0, 0, 1, 1, 0]
+rotation: 320 tests, max |eval(rot) - phase*eval| = 4.610e-18; |eval| of the 12 base diagrams in [4.490e-06, 7.828e-03]
+sewing sets A with flat complement for the Bell control: 81
+sewing: 162 tests (135 loops created, 105 with |lhs| > 1e-8), max |lhs - rhs| = 1.736e-18
+negative control (A^c={0,1} not flat): |lhs - rhs| = 8.770e-04

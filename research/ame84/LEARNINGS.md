@@ -950,3 +950,11 @@ Spend about 35,290 plus in-flight ≤7,000 of 81,000.
   error ≥ √15 (exact), and dependent high-row combinations across a cut force error ≥ 1 (exact). The best released state was 0.6439 after 1,738 trials.
 - **Streaks:** approach #8 = 1, overall 17. **Round 2** `743b3b74` (sparse-blocks, GPT-6.3 Astra, limit 1,200) uses Hontarenko–Życzkowski sparse/block phase ansatze (trick #3).
 Spend about 35,574 plus in-flight.
+
+**2026-12-21 ~21:40 Pacific: QED `8e60bbc6` c3-structural complete (2,512 credits, 17 agents; Opus 5.5 and GPT-6.3 Astra provers with cross-family verifiers).**
+**S1 (exact flat-cut sewing and rotation) and S2 (rank-two alternating rewiring) are proved and cross-verified. S3 is open.** Key structural facts (proved):
+S3 ⇔ 1 ∈ J, where J is the complexified ideal with independent ket array X (character −i) and bra array Y (character +i) ⇔ Z(J) = ∅ (Nullstellensatz).
+(R1) S3 ⇔ B_{0,1} ⊆ R; a local exclusion holds. Barrier (proved): dimension-free sewing cannot work, because the same rules have AME solutions with the same twist at
+even d = 2^m > 141 (affine MDS construction).
+**Next:** `4b5b13b9` (GPT-6.3 Astra, limit 3,500). Task A searches for a common complex zero of J; if one exists, every algebraic certificate is impossible and C3 needs
+positivity. Task B, only if none is found, runs a degree-bounded exact certificate search for B_{0,1} ⊆ R. Spend about 38,086 plus in-flight (≤3,500 + ≤1,200).

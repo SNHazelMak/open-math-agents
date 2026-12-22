@@ -1,0 +1,11 @@
+T^4 = D^(x)8: True
+T^8 = I: True
+formula (2) for r=0..7: True
+dim V = 4^8/8 = 8192
+T psi = -i psi: True
+sample |F(G)| = 3.146746123325291e-05
+rotation rule max rel. error over 12 diagrams x 4 vertices x 8 r: 3.764626851776059e-15
+control: bra r=1 ratio = (-0+1j) (expect +i, not -i)
+sewing rule, k=4..8, 30 diagrams, 23 internal loops:
+  max rel. error where spliced value != 0: 5.1101194129284974e-15
+  9 cases with an odd (D) loop, spliced value 0; max |F(G)| there: 1.1488766682136423e-13

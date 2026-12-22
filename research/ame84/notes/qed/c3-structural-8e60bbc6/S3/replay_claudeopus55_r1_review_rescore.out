@@ -1,0 +1,2 @@
+bilinear: eigencharacter max errors [np.float64(3.476216610979977e-18), np.float64(3.576224061345498e-18)], 35-cut loss 3102.252496720453, gauge 1.52936797e-10, maxima (representatives/complements) 0.452130777975/0.467931031252
+hermitian: eigencharacter max errors [np.float64(3.476216610979977e-18), np.float64(3.476216610979977e-18)], 35-cut loss 3102.961913460527, gauge 0, maxima (representatives/complements) 0.461665254958/0.451052233238

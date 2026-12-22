@@ -1,0 +1,239 @@
+## ame42_single_alternator_claudeopus55_r2.py
+{
+ "m=2": {
+  "diagrams": 16,
+  "terminal_or_order_dependent": 0
+ },
+ "m=3": {
+  "diagrams": 1296,
+  "terminal_or_order_dependent": 0
+ },
+ "rank_relations_m3_total": 5184,
+ "rank_relations_m3_nonzero": 288,
+ "example": {
+  "base_diagram_sigma_per_site": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    2,
+    0,
+    1
+   ]
+  ],
+  "site": 0,
+  "value": "-3/16",
+  "terms": [
+   {
+    "perm": [
+     0,
+     1,
+     2
+    ],
+    "sign": 1,
+    "diagram": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "value": "1/16"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1
+    ],
+    "sign": -1,
+    "diagram": [
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "value": "1/8"
+   },
+   {
+    "perm": [
+     1,
+     0,
+     2
+    ],
+    "sign": -1,
+    "diagram": [
+     [
+      1,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "value": "1/8"
+   },
+   {
+    "perm": [
+     1,
+     2,
+     0
+    ],
+    "sign": 1,
+    "diagram": [
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "value": "1/16"
+   },
+   {
+    "perm": [
+     2,
+     0,
+     1
+    ],
+    "sign": 1,
+    "diagram": [
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "value": "1/16"
+   },
+   {
+    "perm": [
+     2,
+     1,
+     0
+    ],
+    "sign": -1,
+    "diagram": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "value": "1/8"
+   }
+  ]
+ },
+ "distinct_nonzero_values": [
+  "-3/16",
+  "3/16"
+ ]
+}
+## ame72_terminal_count_claudeopus55_r2.py
+{"diagram_orbits_m3": 8051, "terminal_orbits_m3": 1540, "orbits_touched_by_certificate": 727, "terminal_orbits_touched_by_certificate": 54, "rank_with_terminal_term": 50}
+## verify_toy_certificate_claudeopus55_r2.py
+{"file": "toy_certificate_n4_d2_m3.json", "relations": 31, "sewing": 15, "rank": 16, "surviving": "all-identity diagram (b^m)", "coefficient": "-1"}
+{"file": "toy_certificate_n4_d2_m3.json", "rank_relations_tested": 16, "max_relative_value": 1.2198832604303437e-16}
+{"file": "toy_certificate_n7_d2_m3.json", "relations": 617, "sewing": 339, "rank": 278, "surviving": "all-identity diagram (b^m)", "coefficient": "-1"}
+{"file": "toy_certificate_n7_d2_m3.json", "rank_relations_tested": 278, "max_relative_value": 4.528733712599884e-15}
+{"AME(6,2) numerical pair": "control_pair_n6_d2.npy", "b": 0.9999999999999999, "relations": 12343, "max_abs_relation_value": 1.4572983990441334e-16, "abs_value_of_b^3_diagram": 0.9999999999999997}

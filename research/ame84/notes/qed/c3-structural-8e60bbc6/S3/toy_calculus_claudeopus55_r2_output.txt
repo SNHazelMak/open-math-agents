@@ -1,0 +1,28 @@
+# python -B toy_calculus_claudeopus55_r2.py n d mmax [exact_upto]
+## args: 4 2 4 4
+{"n": 4, "d": 2, "m": 1, "diagrams": 1, "relations": 0, "rank_mod_p": 0, "b^m_in_span_mod_p": false, "rank_Q": 0, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 4, "d": 2, "m": 2, "diagrams": 8, "relations": 20, "rank_mod_p": 7, "b^m_in_span_mod_p": false, "rank_Q": 7, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 4, "d": 2, "m": 3, "diagrams": 49, "relations": 366, "rank_mod_p": 49, "b^m_in_span_mod_p": true, "rank_Q": 49, "b^m_in_span_Q": true, "certificate_relations_used": 31, "certificate_check": {"only_target_survives": true, "coefficient": "-1"}, "seconds": 0.1}
+{"n": 4, "d": 2, "m": 4, "diagrams": 681, "relations": 13714, "rank_mod_p": 681, "b^m_in_span_mod_p": true, "rank_Q": 681, "b^m_in_span_Q": true, "certificate_relations_used": 31, "certificate_check": {"only_target_survives": true, "coefficient": "-1"}, "seconds": 66.6}
+## args: 3 2 4 3
+{"n": 3, "d": 2, "m": 1, "diagrams": 1, "relations": 0, "rank_mod_p": 0, "b^m_in_span_mod_p": false, "rank_Q": 0, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 3, "d": 2, "m": 2, "diagrams": 4, "relations": 6, "rank_mod_p": 3, "b^m_in_span_mod_p": false, "rank_Q": 3, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 3, "d": 2, "m": 3, "diagrams": 11, "relations": 54, "rank_mod_p": 10, "b^m_in_span_mod_p": false, "rank_Q": 10, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 3, "d": 2, "m": 4, "diagrams": 43, "relations": 615, "rank_mod_p": 42, "b^m_in_span_mod_p": false, "seconds": 0.3}
+## args: 5 2 3 3
+{"n": 5, "d": 2, "m": 1, "diagrams": 1, "relations": 0, "rank_mod_p": 0, "b^m_in_span_mod_p": false, "rank_Q": 0, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 5, "d": 2, "m": 2, "diagrams": 16, "relations": 30, "rank_mod_p": 15, "b^m_in_span_mod_p": false, "rank_Q": 15, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 5, "d": 2, "m": 3, "diagrams": 251, "relations": 1720, "rank_mod_p": 249, "b^m_in_span_mod_p": false, "rank_Q": 249, "b^m_in_span_Q": false, "seconds": 0.8}
+## args: 6 2 3 3
+{"n": 6, "d": 2, "m": 1, "diagrams": 1, "relations": 0, "rank_mod_p": 0, "b^m_in_span_mod_p": false, "rank_Q": 0, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 6, "d": 2, "m": 2, "diagrams": 32, "relations": 82, "rank_mod_p": 31, "b^m_in_span_mod_p": false, "rank_Q": 31, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 6, "d": 2, "m": 3, "diagrams": 1393, "relations": 12343, "rank_mod_p": 1392, "b^m_in_span_mod_p": false, "rank_Q": 1392, "b^m_in_span_Q": false, "seconds": 20.3}
+## args: 4 3 4 3
+{"n": 4, "d": 3, "m": 1, "diagrams": 1, "relations": 0, "rank_mod_p": 0, "b^m_in_span_mod_p": false, "rank_Q": 0, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 4, "d": 3, "m": 2, "diagrams": 8, "relations": 20, "rank_mod_p": 7, "b^m_in_span_mod_p": false, "rank_Q": 7, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 4, "d": 3, "m": 3, "diagrams": 49, "relations": 170, "rank_mod_p": 48, "b^m_in_span_mod_p": false, "rank_Q": 48, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 4, "d": 3, "m": 4, "diagrams": 681, "relations": 5542, "rank_mod_p": 680, "b^m_in_span_mod_p": false, "seconds": 9.7}
+## args: 7 2 3 3
+{"n": 7, "d": 2, "m": 1, "diagrams": 1, "relations": 0, "rank_mod_p": 0, "b^m_in_span_mod_p": false, "rank_Q": 0, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 7, "d": 2, "m": 2, "diagrams": 64, "relations": 126, "rank_mod_p": 63, "b^m_in_span_mod_p": false, "rank_Q": 63, "b^m_in_span_Q": false, "seconds": 0.0}
+{"n": 7, "d": 2, "m": 3, "diagrams": 8051, "relations": 68894, "rank_mod_p": 8051, "b^m_in_span_mod_p": true, "rank_Q": 8051, "b^m_in_span_Q": true, "certificate_relations_used": 617, "certificate_check": {"only_target_survives": true, "coefficient": "-1"}, "seconds": 702.1}

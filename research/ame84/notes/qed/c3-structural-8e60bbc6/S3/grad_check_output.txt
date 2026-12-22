@@ -1,0 +1,2 @@
+psi: finite-difference 69.3890389812  analytic 69.3890388346  rel.diff 2.11e-09
+phi: finite-difference 10.2924845123  analytic 10.2924845375  rel.diff 2.45e-09

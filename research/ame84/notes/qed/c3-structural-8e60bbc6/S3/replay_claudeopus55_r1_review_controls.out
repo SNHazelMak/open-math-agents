@@ -1,0 +1,14 @@
+> rotation_convention_check.py 
+max relative deviation from S1.2 over 20 random wirings x 8 rotations x {ket,bra}: 1.5892828199611285e-14
+> grad_check.py 
+psi: finite-difference 69.3890389812  analytic 69.3890388346  rel.diff 2.11e-09
+phi: finite-difference 10.2924845123  analytic 10.2924845375  rel.diff 2.45e-09
+> small_controls.py 4 2 20 2000
+{"n": 4, "d": 2, "mode": "hermitian(phi=conj psi)", "min_loss": 3.0, "losses": [3.0, 3.0, 3.0, 3.0, 3.0]}
+{"n": 4, "d": 2, "mode": "bilinear(phi free)", "min_loss": 3.0, "losses": [3.0, 3.0, 3.0, 3.0, 3.0]}
+> small_controls.py 6 2 5 2000
+{"n": 6, "d": 2, "mode": "hermitian(phi=conj psi)", "min_loss": 1.2323695358527767e-30, "losses": [1.2323695358527767e-30, 1.237825227493456e-30, 1.8205188437762524e-30, 1.9289229972810716e-30, 2.190483664829668e-30]}
+{"n": 6, "d": 2, "mode": "bilinear(phi free)", "min_loss": 1.2995511559124998e-30, "losses": [1.2995511559124998e-30, 1.746184946879409e-30, 2.2366172798976983e-30, 2.4446484438320463e-30, 5.8594690817082295e-30]}
+> small_controls.py 7 2 6 2000
+{"n": 7, "d": 2, "mode": "hermitian(phi=conj psi)", "min_loss": 14.752066115702474, "losses": [14.752066115702474, 14.752066115702481, 17.067772992764283, 17.06777299276429, 19.52837729816147]}
+{"n": 7, "d": 2, "mode": "bilinear(phi free)", "min_loss": 14.752066115702483, "losses": [14.752066115702483, 14.752066115702483, 14.752066115702494, 14.752066115702494, 17.06777299276428]}

@@ -1,0 +1,5 @@
+rank of span of 48 maps: 46  kernel dim: 2
+eps=+1: relation gives zero map: True
+eps=-1: relation gives zero map: True
+nullspace dim: 2  spanned by the two relations: True
+normalization control value: 0

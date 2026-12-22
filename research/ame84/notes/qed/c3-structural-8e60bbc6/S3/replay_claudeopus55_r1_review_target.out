@@ -1,0 +1,6 @@
+> complex_search.py 0,1 2 bilinear
+{"mode": "bilinear", "seed": 0, "loss": 4278.368137633351, "max_entry_err": 0.6151815656822872, "max_opnorm_err": 1.002971856570926, "norm_psi": 0.7182187117264859, "norm_phi": 0.7186288078130229, "nit": 2, "sec": 3.0}
+{"mode": "bilinear", "seed": 1, "loss": 4271.104620082725, "max_entry_err": 0.6170492917594265, "max_opnorm_err": 1.0033890261338754, "norm_psi": 0.7187688461206633, "norm_phi": 0.7192423027907493, "nit": 2, "sec": 3.1}
+> complex_search.py 0,1 2 hermitian
+{"mode": "hermitian", "seed": 0, "loss": 4734.393425604687, "max_entry_err": 0.7418767729223583, "max_opnorm_err": 0.9999995763534274, "norm_psi": 0.6366053310043671, "norm_phi": 0.6366053310043671, "nit": 2, "sec": 4.3}
+{"mode": "hermitian", "seed": 1, "loss": 4751.905700707557, "max_entry_err": 0.7294915705935447, "max_opnorm_err": 0.9999982628653418, "norm_psi": 0.636653563707422, "norm_phi": 0.636653563707422, "nit": 2, "sec": 4.4}

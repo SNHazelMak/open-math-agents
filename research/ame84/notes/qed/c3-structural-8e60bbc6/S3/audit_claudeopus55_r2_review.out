@@ -1,0 +1,4 @@
+Admissible local supports: 45 (all sizes <=2 and eight triples)
+Positive controls: exact cut-rank checks for the 5-cycle and 6-vertex wheel; all 6 two-coordinate ternary projections are bijective
+Twisted terminals: a three-pair example has at most 3 edges per pair; a one-pair reflection has at most 2 aligned identity edges and a phase -1 stabilizer
+{'file': 'toy_certificate_n4_d2_m4.json', 'relations': 31, 'sewing': 15, 'rank': 16, 'surviving': 'all-identity diagram (b^m)', 'coefficient': '-1'}

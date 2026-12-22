@@ -1,0 +1,5 @@
+{"file": "toy_certificate_n4_d2_m3.json", "relations": 31, "sewing": 15, "rank": 16, "surviving": "all-identity diagram (b^m)", "coefficient": "-1"}
+{"file": "toy_certificate_n4_d2_m3.json", "rank_relations_tested": 16, "max_relative_value": 1.2198832604303437e-16}
+{"file": "toy_certificate_n7_d2_m3.json", "relations": 617, "sewing": 339, "rank": 278, "surviving": "all-identity diagram (b^m)", "coefficient": "-1"}
+{"file": "toy_certificate_n7_d2_m3.json", "rank_relations_tested": 278, "max_relative_value": 4.528733712599884e-15}
+{"AME(6,2) numerical pair": "control_pair_n6_d2.npy", "b": 0.9999999999999999, "relations": 12343, "max_abs_relation_value": 1.4572983990441334e-16, "abs_value_of_b^3_diagram": 0.9999999999999997}

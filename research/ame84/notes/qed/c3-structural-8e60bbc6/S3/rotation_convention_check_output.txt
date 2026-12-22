@@ -1,0 +1,1 @@
+max relative deviation from S1.2 over 20 random wirings x 8 rotations x {ket,bra}: 1.5892828199611285e-14

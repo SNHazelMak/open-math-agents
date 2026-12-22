@@ -1,0 +1,4 @@
+exact: both cited T_physical implementations agree with the literal signed permutation on all 65,536 words; powers 1 through 8 checked
+exact: sewing passes at k=4 through 8 and with a crossed internal two-edge loop, an open three-edge path, and a preexisting loop
+exact: invalid sewings detected for nonflat complements (1 vs 1/16), mismatched ports (1/4 vs 1), and nonidentity wires (0 vs 1)
+exact: both ket/bra phases survive all powers on nonzero contractions; omitted D, forward rewiring, and new-port toggles each fail a control

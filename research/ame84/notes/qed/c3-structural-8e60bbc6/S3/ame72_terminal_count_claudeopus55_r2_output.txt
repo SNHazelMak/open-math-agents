@@ -1,0 +1,1 @@
+{"diagram_orbits_m3": 8051, "terminal_orbits_m3": 1540, "orbits_touched_by_certificate": 727, "terminal_orbits_touched_by_certificate": 54, "rank_with_terminal_term": 50}
