@@ -134,7 +134,7 @@ Inn = G/Z is much smaller than G and Out is small.
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
-lessons. The newest model in each family available here: claude-opus-5.5, gpt-6.3-astra, grok-4.7, mai-code-2. No Gemini or Opus 5.6 is exposed.
+lessons. The newest model in each family available here: claude-opus-5.5, gpt-6.3-astra, grok-4.7, mai-code-2, and gemini-4-neon (accepted inside workflows even though the session model list omits it, as the mse-3925067 audit showed). No Opus 5.6 is exposed. Round 7 has 4 islands in run 6bbf64b9 (gpt / grok / mai / opus) plus a gemini island in run 1b7e17c7 (both are gen 7).
 
 **Round 6 notes.**
 - (L0) Second-level scan from the ag data (98 of 394 targets done). The recurring near-return: an abelian or large-centre K of order 300–500 → Aut of order 600–760
