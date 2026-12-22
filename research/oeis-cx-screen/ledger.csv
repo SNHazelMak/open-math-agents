@@ -1,0 +1,4 @@
+date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_type,metric_before,metric_after
+2026-12-22,cx-own-1,oeis (a113889 a196778 a133832 a229927 a247341 a213883 a190786 a326923 a304523),triage,structural analysis + covering-congruence search (research/_toolkit/covering.py) + heuristic expected-count model,claude-opus-5.5 (session),~0 paid,0,negative (no covering n<=3000; A113889 covering impossible; A196778 first zero expected n~1.5e4),0 searched,9 searched / 0 counterexamples
+2026-12-22,cx-wave-fs,oeis finite-exceptional-set pool (537 entries),triage,6 parallel exhaustive-search agents,claude-opus-5.5,~400 (est),0,negative census,0 extended,~80 claims extended 10x-10^4x past stated range / 0 counterexamples,
+2026-12-22,cx-wave-at,oeis all-terms-are-X pool (121 entries),triage,3 parallel exhaustive-search agents,claude-opus-5.5,~200 (est),0,negative census,0 extended,24 claims extended / 0 counterexamples
