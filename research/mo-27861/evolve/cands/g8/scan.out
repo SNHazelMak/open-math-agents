@@ -1,0 +1,28 @@
+BEGIN perfect
+P336_1 n=336 z=2 aut=336 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ] h2\
+ r2 A[ 2, 2 ] h4 r4
+P720_1 n=720 z=2 aut=1440 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r4 A[ 3 ] h1 r2 A[ 4 ] h\
+2 r4 A[ 2, 2 ] h4 r8
+P1080_1 n=1080 z=3 aut=1440 zab=[ 3 ] ab=[  ] A[ 2 ] h1 r4/3 A[ 3 ] h3 r4 A[ 4\
+ ] h1 r4/3 A[ 2, 2 ] h1 r4/3
+P1320_1 n=1320 z=2 aut=1320 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ]\
+ h2 r2 A[ 2, 2 ] h4 r4
+P2160_1 n=2160 z=6 aut=1440 zab=[ 2, 3 ] ab=[  ] A[ 2 ] h2 r4/3 A[ 3 ] h3 r2 A\
+[ 4 ] h2 r4/3 A[ 2, 2 ] h4 r8/3
+P2184_1 n=2184 z=2 aut=2184 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ]\
+ h2 r2 A[ 2, 2 ] h4 r4
+P2520_1 skip z=1 n=2520
+P4896_1 n=4896 z=2 aut=4896 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ]\
+ h2 r2 A[ 2, 2 ] h4 r4
+P6840_1 n=6840 z=2 aut=6840 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ]\
+ h2 r2 A[ 2, 2 ] h4 r4
+P7560_1 n=7560 z=3 aut=5040 zab=[ 3 ] ab=[  ] A[ 2 ] h1 r2/3 A[ 3 ] h3 r2 A[ 4\
+ ] h1 r2/3 A[ 2, 2 ] h1 r2/3
+END perfect
+BEGIN named
+SL27 n=336 z=2 aut=336 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ] h2 r\
+2 A[ 2, 2 ] h4 r4
+SL211 n=1320 z=2 aut=1320 zab=[ 2 ] ab=[  ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ] h\
+2 r2 A[ 2, 2 ] h4 r4
+c3sl27 n=1008 z=6 aut=672 zab=[ 2, 3 ] ab=[ 3 ] A[ 2 ] h2 r4/3 A[ 3 ] h3 r2 A[\
+ 4 ] h2 r4/3 A[ 2, 2 ] h4 r8/3

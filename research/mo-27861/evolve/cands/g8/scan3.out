@@ -1,0 +1,7 @@
+BEGIN
+HIT 165,1 z=3 aut=220 zab=[ 3 ] ab=[ 3, 5 ]
+many 243 67
+HIT 495,1 z=9 aut=660 zab=[ 9 ] ab=[ 5, 9 ]
+many 567 49
+many 729 504
+DONE

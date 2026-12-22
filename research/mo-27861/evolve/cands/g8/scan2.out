@@ -1,0 +1,69 @@
+BEGIN dic
+dic63 n=252 z=2 aut=4536 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r36 A[ 3 ] h1 r18 A[ 4 ]\
+ h2 r36 A[ 2, 2 ] h4 r72
+dic75 n=300 z=2 aut=6000 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r40 A[ 3 ] h1 r20 A[ 4 ]\
+ h2 r40 A[ 2, 2 ] h4 r80
+dic81 n=324 z=2 aut=8748 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r54 A[ 3 ] h1 r27 A[ 4 ]\
+ h2 r54 A[ 2, 2 ] h4 r108
+dic105 n=420 z=2 aut=10080 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r48 A[ 3 ] h1 r24 A[ 4\
+ ] h2 r48 A[ 2, 2 ] h4 r96
+dic125 n=500 z=2 aut=25000 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r100 A[ 3 ] h1 r50 A[ \
+4 ] h2 r100 A[ 2, 2 ] h4 r200
+dic135 n=540 z=2 aut=19440 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r72 A[ 3 ] h1 r36 A[ 4\
+ ] h2 r72 A[ 2, 2 ] h4 r144
+dic147 n=588 z=2 aut=24696 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r84 A[ 3 ] h1 r42 A[ 4\
+ ] h2 r84 A[ 2, 2 ] h4 r168
+dic189 n=756 z=2 aut=40824 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r108 A[ 3 ] h1 r54 A[ \
+4 ] h2 r108 A[ 2, 2 ] h4 r216
+dic225 n=900 z=2 aut=54000 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r120 A[ 3 ] h1 r60 A[ \
+4 ] h2 r120 A[ 2, 2 ] h4 r240
+dic243 n=972 z=2 aut=78732 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r162 A[ 3 ] h1 r81 A[ \
+4 ] h2 r162 A[ 2, 2 ] h4 r324
+dic315 n=1260 z=2 aut=90720 zab=[ 2 ] ab=[ 4 ] A[ 2 ] h2 r144 A[ 3 ] h1 r72 A[\
+ 4 ] h2 r144 A[ 2, 2 ] h4 r288
+END dic
+BEGIN cp
+sl23o16 n=192 z=16 aut=192 zab=[ 16 ] ab=[ 3, 8 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[\
+ 4 ] h4 r4 A[ 2, 2 ] h4 r4
+sl23o32 n=384 z=32 aut=384 zab=[ 32 ] ab=[ 3, 16 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A\
+[ 4 ] h4 r4 A[ 2, 2 ] h4 r4
+sl23o64 n=768 z=64 aut=768 zab=[ 64 ] ab=[ 3, 32 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A\
+[ 4 ] h4 r4 A[ 2, 2 ] h4 r4
+sl23o128 n=1536 z=128 aut=1536 zab=[ 128 ] ab=[ 3, 64 ] A[ 2 ] h2 r2 A[ 3 ] h1\
+ r1 A[ 4 ] h4 r4 A[ 2, 2 ] h4 r4
+sl25o8 n=480 z=8 aut=480 zab=[ 8 ] ab=[ 4 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 ] h\
+4 r4 A[ 2, 2 ] h4 r4
+sl25o16 n=960 z=16 aut=960 zab=[ 16 ] ab=[ 8 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ 4 \
+] h4 r4 A[ 2, 2 ] h4 r4
+sl25o32 n=1920 z=32 aut=1920 zab=[ 32 ] ab=[ 16 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[\
+ 4 ] h4 r4 A[ 2, 2 ] h4 r4
+END cp
+BEGIN cx
+c64s3 n=384 z=64 aut=384 zab=[ 64 ] ab=[ 2, 64 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1 A[ \
+4 ] h4 r4 A[ 2, 2 ] h4 r4
+c81s3 n=486 z=81 aut=324 zab=[ 81 ] ab=[ 2, 81 ] A[ 2 ] h1 r2/3 A[ 3 ] h3 r2 A\
+[ 4 ] h1 r2/3 A[ 2, 2 ] h1 r2/3
+c96s3 n=576 z=96 aut=384 zab=[ 3, 32 ] ab=[ 2, 3, 32 ] A[ 2 ] h2 r4/3 A[ 3 ] h\
+3 r2 A[ 4 ] h4 r8/3 A[ 2, 2 ] h4 r8/3
+c128s3 n=768 z=128 aut=768 zab=[ 128 ] ab=[ 2, 128 ] A[ 2 ] h2 r2 A[ 3 ] h1 r1\
+ A[ 4 ] h4 r4 A[ 2, 2 ] h4 r4
+c162s3 n=972 z=162 aut=648 zab=[ 2, 81 ] ab=[ 2, 2, 81 ] A[ 2 ] h2 r4/3 A[ 3 ]\
+ h3 r2 A[ 4 ] h2 r4/3 A[ 2, 2 ] h4 r8/3
+c243s3 n=1458 z=243 aut=972 zab=[ 243 ] ab=[ 2, 243 ] A[ 2 ] h1 r2/3 A[ 3 ] h3\
+ r2 A[ 4 ] h1 r2/3 A[ 2, 2 ] h1 r2/3
+END cx
+BEGIN sg
+sg285_1 n=285 z=5 aut=1368 zab=[ 5 ] ab=[ 3, 5 ] A[ 2 ] h1 r24/5 A[ 3 ] h1 r24\
+/5 A[ 4 ] h1 r24/5 A[ 2, 2 ] h1 r24/5
+sg357_1 n=357 z=17 aut=672 zab=[ 17 ] ab=[ 3, 17 ] A[ 2 ] h1 r32/17 A[ 3 ] h1 \
+r32/17 A[ 4 ] h1 r32/17 A[ 2, 2 ] h1 r32/17
+sg385_1 n=385 z=7 aut=660 zab=[ 7 ] ab=[ 5, 7 ] A[ 2 ] h1 r12/7 A[ 3 ] h1 r12/\
+7 A[ 4 ] h1 r12/7 A[ 2, 2 ] h1 r12/7
+sg429_1 n=429 z=11 aut=1560 zab=[ 11 ] ab=[ 3, 11 ] A[ 2 ] h1 r40/11 A[ 3 ] h1\
+ r40/11 A[ 4 ] h1 r40/11 A[ 2, 2 ] h1 r40/11
+sg483_1 n=483 z=23 aut=924 zab=[ 23 ] ab=[ 3, 23 ] A[ 2 ] h1 r44/23 A[ 3 ] h1 \
+r44/23 A[ 4 ] h1 r44/23 A[ 2, 2 ] h1 r44/23
+sg555_1 n=555 z=5 aut=5328 zab=[ 5 ] ab=[ 3, 5 ] A[ 2 ] h1 r48/5 A[ 3 ] h1 r48\
+/5 A[ 4 ] h1 r48/5 A[ 2, 2 ] h1 r48/5
+END sg 6
+DONE

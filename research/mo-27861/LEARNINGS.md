@@ -132,6 +132,8 @@ Inn = G/Z is much smaller than G and Out is small.
 | 5 | Evolve g5 (O0 order-drop family / C1 centre rebuilding / B2 balanced simple × cyclic in F_A mode / M3 mutate best) | 752caf4d | 270 | 0.5 → 0.5 (round best 0.6) | 511 (F_m: 255) | 0 | flat | 1/1 |
 | 6 | Evolve g6 (L0 second-level from data / F1 perturb fixed points / H2 generalised holomorphs / A3 Aletheia-style sufficient condition) | f16088cb | 354 | 0.5 → 0.5 (round best 0.546, SmallGroup(310,3)) | 511 (F_m: 255) | 0 | flat | 2/2 |
 | 7 | Evolve g7 (L0 gpt-6.3-astra second-level scan / D1 grok-4.7 2-group dip / X2 mai-code-2 centre-carrying quotient / M3 claude-opus-5.5 mutate best) | 6bbf64b9 (+ gemini 1b7e17c7, failed, 0 cr) | 1006 | 0.5 → 0.5 (tie: opus C2 × stretched PSL(2,8):C9; per model best: opus 0.5, gpt 0.530, grok 0.585, mai 1.956) | 511 (F_m: 255) | 0 | flat | 3/3 |
+| 8 | Evolve-x g8 (G0 gemini-4-neon xhigh necessary-condition builder / P1 gpt-6.3-astra p-groups 512–2048 / N2 claude-opus-5.5 non-solvable central products / T3 grok-4.7 twisted F_A 256–2000 / M4 mai-code-2 mutate best) | 8dffe03c (2 attempts, provider disconnect) | 493 | 0.5 → 0.5 (round best 0.6, opus PSL(2,8):C_{3^k}; gpt 0.670, mai 0.670, grok 1.4; gemini failed in about 1 s again) | 511 (F_m: 255) | 0 | flat | 4/4 |
+| 9 | Evolve-x g9 (C0 gpt class-2 / centre-in-derived / F1 opus fixed-point neighbourhood / S2 grok semidirect builder / M3 mai mutate best) | b6fb70c7 | 679 | 0.5 → 0.5 (round best 0.502, mai Hol(C7)/Hol(C11) variants; gpt 1.28, opus 1.5, grok 1.6) | 511 (F_m: 255) | 0 | flat | **5/5 → pivot to Aletheia** |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -156,6 +158,29 @@ with `workflow_provider_disconnected` at about 17:32; it was resumed from its jo
   is a fixed point** (period 1, not a cycle). The plus type with (C3×C3):C4 grows to a centreless group.
 - Model comparison (one round, different island tasks, so confounded): opus 0.5 (13 min), gpt 0.530 (56 min), grok 0.585 (57 min), mai 1.956 (20 min).
   Credits by model are not split out by the runtime (1006 total).
+
+**Round 9 notes and the AlphaEvolve verdict.**
+- (C0, gpt) Class-2 constructions keep the order for one step, then grow ×2 or ×8. A mixed-prime stem product goes 24000 → 19200, then doubles.
+- (F1, opus) **2^{1+4}_- : B (centre C2 inside G', B ≤ O⁻(4,2) acting fixed-point-freely, cyclic abelianisation) always reaches a period-1 fixed point in one
+  same-order step.** Fixed points found: (640,21536) and a new one of order 3840 (B = S5). Gluing a central C4/C8 gives 1280 → 2560 → 5120 → 81920.
+- (S2, grok) Coupling a p′-action into a cyclic p-factor gives exactly |Aut| = 2|G| with the same |Z|, then the centre decays and the group becomes centreless.
+- (M3, mai) Hol(C7) and Hol(C11) variants give good order returns two steps later (D = 0.502), then jump.
+- **AlphaEvolve summary (9 rounds, 4,649 credits):** D went 2.4 → 0.5 by round 4, then 5 flat rounds. Every near-return mechanism found falls into one of three kinds:
+  (a) centre decay (order drop, then centreless),
+  (b) 2-part explosion (abelian or 2-group dips),
+  (c) collapse onto a period-1 fixed point (2^{1+4}_- family, F_m fixed points).
+  The scalar D cannot distinguish these, and structure, not D, is the bottleneck. Pivot to **Aletheia** (generator–verifier–reviser, both polarities,
+  cross-family roles) aimed at proved necessary conditions that prune the space, plus constructive reductions. Workflow `mo27861-aletheia`.
+  Metric: verified non-trivial claims per round, plus any construction with D = 0.
+
+**Round 8 notes.**
+- (P1, gpt) Central products built on SmallGroup(729,57):C8 return to exactly 8/9 of |G| (D = 0.670). Adding C2 moves the near-return to level 2, after which the tower explodes.
+  Balanced modular 2-groups grow after their first step.
+- (N2, opus) PSL(2,8):C_{3^k} keeps |Aut| = |G| with Z = C_{3^{k-1}}, but level 1 is C_{3^{k-1}} × PΓL(2,8), a complete direct factor, so it reduces to the
+  certified F-tower and the centre shrinks by 3 per level (**proof sketch that the whole stretched-PSL family cannot cycle**). A second 3-part makes the order jump ×6. A5:C16 hits the cap.
+- (T3, grok) An exact F_2 balance on order-drop groups holds the order and |Z| for one step only. Hom(C3, Z) grows the centre (18 → 27) and then explodes.
+- (M4, mai) C243 × D10 gives D = 0.670, but level 4 exceeds the cap. C6-stretched PSL groups grow at once.
+- Gemini failed again (about 1 s, 0 credits) with xhigh, schema and timeout 7200, so the earlier hypothesis is wrong. A probe workflow `gemini-probe` was run to isolate the cause.
 
 **Round 6 notes.**
 - (L0) Second-level scan from the ag data (98 of 394 targets done). The recurring near-return: an abelian or large-centre K of order 300–500 → Aut of order 600–760
