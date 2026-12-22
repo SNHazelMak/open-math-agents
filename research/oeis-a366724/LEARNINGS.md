@@ -113,3 +113,8 @@ A round is flat if S does not strictly increase (Lean fraction counts).
 ### 2026-12-22 16:51 UTC two-hour review (automation)
 - Light check unchanged (proof files 404, control 200; only #334410 open; API solution null; all steps open).
 - #334410: state `verdict`, approx. #2187 of 2320, est. ~12 h (merger throughput dropped to 180/h). No runs.
+
+### 2026-12-22 18:52 UTC two-hour review (automation)
+- Raw HEAD: main proof 429 and control 429 (unknown; not retried, backing off); R1.H3 proof 404. API: solution null,
+  all steps open; only #334410 open.
+- #334410: state `verdict`, approx. #1665 of 1892, est. ~9 h. No runs.
