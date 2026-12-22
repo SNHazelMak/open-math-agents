@@ -1,0 +1,19 @@
+
+Completed 64 on 267 ambient IDs. Cumulative: rec(
+  betaNonzero := 384,
+  betaSameTypeDifferentValue := [  ],
+  centralElementary := 7104,
+  class2Lines := 103168,
+  class3AllLinesClass2 := [  ],
+  commonLines := 2016,
+  commonNoncentral := 272,
+  descents := 0,
+  distinctClass3 := 0,
+  distinctControls := [  ],
+  oddLifts := 45312,
+  pairs := 7232,
+  profileZ := 0,
+  stepA := 4,
+  tEqual := 5024,
+  zNoncentral := 368,
+  zPairs := 6112 )

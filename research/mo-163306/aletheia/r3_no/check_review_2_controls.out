@@ -1,0 +1,4 @@
+
+Injective-beta control: P=[ 256, 1529 ], derived orders [ 1, 4, 16, 8, 8, 8 ], kernels [ [ 64, 267 ], [ 64, 60 ] ]
+Unmarked-beta control: P=[ 256, 13406 ], same G=[ 128, 496 ], beta orders [ 2, 1 ], kernels [ [ 64, 248 ], [ 64, 83 ], [ 64, 86 ] ]
+Theorem 6 control: P=[ 256, 14764 ], tested pairs 32

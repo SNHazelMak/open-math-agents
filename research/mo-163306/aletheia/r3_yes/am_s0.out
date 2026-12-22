@@ -1,0 +1,17 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_yes/amalgam3.g:136
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Y=125 pairs=1 thTot=2 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=1
+Y=126 pairs=1 thTot=2 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=1
+Y=127 pairs=1 thTot=2 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=0
+Y=130 pairs=1 thTot=5 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=0
+Y=133 pairs=2 thTot=11 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=3
+Y=136 pairs=1 thTot=5 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=0
+Y=139 pairs=2 thTot=20 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=0
+Y=171 pairs=1 thTot=100 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=0
+Y=183 pairs=2 thTot=10 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=0
+Y=318 pairs=1 thTot=1 built=16 B=0 C=0 d2=0 sep=[ 16, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[ [ 4, 8, 4 ] ] secs=6
+Y=320 pairs=1 thTot=1 built=16 B=0 C=0 d2=0 sep=[ 16, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[ [ 8, 4, 4 ] ] secs=6
+Y=322 pairs=1 thTot=7 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=1
+Y=350 pairs=1 thTot=7 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=1
+STOP s0 lastDone=350

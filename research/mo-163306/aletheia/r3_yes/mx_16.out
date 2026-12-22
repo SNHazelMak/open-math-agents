@@ -1,0 +1,10 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+PAIRS 2 [ [ 16, 4, [ 4, 2 ] ], [ 16, 12, [ 4, 2 ] ] ]
+DONE k=1 B=[ 16, 4 ] B0=[ 4, 2 ] secs=345 stats=rec(
+  bothonto := 3092,
+  id := 0,
+  inv := 0,
+  ord := [ 0, 0, 0 ],
+  tests := 13440 )

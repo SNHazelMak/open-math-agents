@@ -1,0 +1,22 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+PASS 125 d=2 cl=2 Yd=[ 4, 1 ] cen=true common=[ [ 64, 83 ] ]
+PASS 126 d=2 cl=3 Yd=[ 4, 1 ] cen=false common=[ [ 64, 83 ] ]
+PASS 127 d=2 cl=3 Yd=[ 4, 2 ] cen=false common=[ [ 64, 83 ] ]
+PASS 130 d=2 cl=2 Yd=[ 4, 1 ] cen=true common=[ [ 64, 83 ] ]
+PASS 133 d=2 cl=2 Yd=[ 4, 1 ] cen=true common=[ [ 64, 83 ] ]
+PASS 136 d=2 cl=3 Yd=[ 4, 1 ] cen=false common=[ [ 64, 83 ] ]
+PASS 139 d=2 cl=3 Yd=[ 4, 1 ] cen=false common=[ [ 64, 83 ] ]
+PASS 171 d=2 cl=3 Yd=[ 4, 2 ] cen=false common=[ [ 64, 246 ] ]
+PASS 183 d=2 cl=3 Yd=[ 4, 2 ] cen=false common=[ [ 64, 83 ] ]
+PASS 318 d=2 cl=2 Yd=[ 4, 1 ] cen=true common=[ [ 64, 26 ] ]
+PASS 320 d=2 cl=2 Yd=[ 4, 1 ] cen=true common=[ [ 64, 26 ] ]
+PASS 322 d=2 cl=3 Yd=[ 4, 2 ] cen=false common=[ [ 64, 183 ] ]
+PASS 350 d=2 cl=3 Yd=[ 4, 2 ] cen=false common=[ [ 64, 183 ] ]
+STOP t0 lastDone=400 rec(
+  bigrank := 0,
+  d4 := 25,
+  nab := 397,
+  pass := 13,
+  rk := 25 )

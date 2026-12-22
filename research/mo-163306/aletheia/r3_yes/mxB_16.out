@@ -1,0 +1,25 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_yes/mixed_body.g:47
+  return MxRunTo(nbs, start, infinity, guard);
+         ^^^^^^^
+PAIRS 2 [ [ 16, 4, [ 4, 2 ] ], [ 16, 12, [ 4, 2 ] ] ]
+DONE k=1 B=[ 16, 4 ] B0=[ 4, 2 ] secs=133 stats=rec(
+  bothonto := 3092,
+  id := 0,
+  inv := 0,
+  ord := [ 2322, 0, 0 ],
+  tests := 13442 )
+DONE k=2 B=[ 16, 12 ] B0=[ 4, 2 ] secs=258 stats=rec(
+  bothonto := 3092,
+  id := 0,
+  inv := 0,
+  ord := [ 7740, 0, 0 ],
+  tests := 24264 )
+STOP stats=rec(
+  bothonto := 3092,
+  id := 0,
+  inv := 0,
+  ord := [ 7740, 0, 0 ],
+  tests := 24264 ) secs=258

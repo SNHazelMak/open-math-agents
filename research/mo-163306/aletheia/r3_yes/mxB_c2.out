@@ -1,0 +1,691 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_yes/mixed_body.g:47
+  return MxRunTo(nbs, start, infinity, guard);
+         ^^^^^^^
+PAIRS 113 [ [ 16, 4, [ 4, 2 ] ], [ 16, 12, [ 4, 2 ] ], [ 32, 2, [ 8, 5 ] ], [ 32, 23, [ 8, 5 ] ], [ 32, 26, [ 8, 2 ] ], [ 32, 27, [ 8, 5 ] ], [ 32, 32, [ 8, 2 ] ], [ 32, 32, [ 8, 2 ] ], [ 32, 32, [ 8, 2 ] ], [ 32, 32, [ 8, 2 ] ], [ 32, 33, [ 8, 5 ] ], [ 32, 34, [ 8, 5 ] ], [ 32, 34, [ 8, 5 ] ], [ 32, 34, [ 8, 5 ] ], [ 32, 34, [ 8, 5 ] ], [ 32, 47, [ 8, 5 ] ], [ 32, 49, [ 8, 5 ] ], [ 32, 49, [ 8, 5 ] ], [ 32, 49, [ 8, 5 ] ], [ 32, 49, [ 8, 5 ] ], [ 32, 49, [ 8, 5 ] ], [ 32, 49, [ 8, 5 ] ], [ 64, 3, [ 16, 2 ] ], [ 64, 19, [ 16, 10 ] ], [ 64, 23, [ 16, 14 ] ], [ 64, 56, [ 16, 14 ] ], [ 64, 57, [ 16, 10 ] ], [ 64, 59, [ 16, 10 ] ], [ 64, 60, [ 16, 10 ] ], [ 64, 60, [ 16, 10 ] ], [ 64, 60, [ 16, 10 ] ], [ 64, 60, [ 16, 10 ] ], [ 64, 64, [ 16, 10 ] ], [ 64, 64, [ 16, 10 ] ], [ 64, 64, [ 16, 10 ] ], [ 64, 64, [ 16, 10 ] ], [ 64, 65, [ 16, 10 ] ], [ 64, 65, [ 16, 10 ] ], [ 64, 65, [ 16, 10 ] ], [ 64, 65, [ 16, 10 ] ], [ 64, 68, [ 16, 10 ] ], [ 64, 69, [ 16, 14 ] ], [ 64, 73, [ 16, 10 ] ], [ 64, 74, [ 16, 14 ] ], [ 64, 76, [ 16, 10 ] ], [ 64, 77, [ 16, 14 ] ], [ 64, 78, [ 16, 14 ] ], [ 64, 79, [ 16, 10 ] ], [ 64, 80, [ 16, 14 ] ], [ 64, 81, [ 16, 10 ] ], [ 64, 81, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 82, [ 16, 10 ] ], [ 64, 111, [ 16, 10 ] ], [ 64, 126, [ 16, 5 ] ], [ 64, 138, [ 16, 14 ] ], [ 64, 139, [ 16, 10 ] ], [ 64, 194, [ 16, 14 ] ], [ 64, 197, [ 16, 10 ] ], [ 64, 202, [ 16, 14 ] ], [ 64, 208, [ 16, 10 ] ], [ 64, 208, [ 16, 10 ] ], [ 64, 208, [ 16, 10 ] ], [ 64, 208, [ 16, 10 ] ], [ 64, 209, [ 16, 14 ] ], [ 64, 211, [ 16, 14 ] ], [ 64, 211, [ 16, 14 ] ], [ 64, 211, [ 16, 14 ] ], [ 64, 211, [ 16, 14 ] ], [ 64, 218, [ 16, 11 ] ], [ 64, 218, [ 16, 11 ] ], [ 64, 218, [ 16, 11 ] ], [ 64, 218, [ 16, 11 ] ], [ 64, 219, [ 16, 11 ] ], [ 64, 220, [ 16, 12 ] ], [ 64, 221, [ 16, 11 ] ], [ 64, 221, [ 16, 11 ] ], [ 64, 221, [ 16, 11 ] ], [ 64, 221, [ 16, 11 ] ], [ 64, 224, [ 16, 14 ] ], [ 64, 224, [ 16, 12 ] ], [ 64, 224, [ 16, 12 ] ], [ 64, 224, [ 16, 12 ] ], [ 64, 224, [ 16, 12 ] ], [ 64, 230, [ 16, 11 ] ], [ 64, 235, [ 16, 11 ] ], [ 64, 238, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 239, [ 16, 12 ] ], [ 64, 241, [ 16, 14 ] ], [ 64, 242, [ 16, 14 ] ], [ 64, 242, [ 16, 12 ] ], [ 64, 242, [ 16, 14 ] ], [ 64, 242, [ 16, 12 ] ], [ 64, 242, [ 16, 12 ] ], [ 64, 262, [ 16, 14 ] ], [ 64, 264, [ 16, 14 ] ], [ 64, 264, [ 16, 14 ] ], [ 64, 264, [ 16, 14 ] ], [ 64, 264, [ 16, 14 ] ], [ 64, 264, [ 16, 14 ] ], [ 64, 264, [ 16, 14 ] ] ]
+DONE k=1 B=[ 16, 4 ] B0=[ 4, 2 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 0, 0, 0 ],
+  tests := 2 )
+DONE k=2 B=[ 16, 12 ] B0=[ 4, 2 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 0, 0, 0 ],
+  tests := 2 )
+DONE k=3 B=[ 32, 2 ] B0=[ 8, 5 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 0, 0, 0 ],
+  tests := 8 )
+DONE k=4 B=[ 32, 23 ] B0=[ 8, 5 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 0, 0, 0 ],
+  tests := 12 )
+DONE k=5 B=[ 32, 26 ] B0=[ 8, 2 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=6 B=[ 32, 27 ] B0=[ 8, 5 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=7 B=[ 32, 32 ] B0=[ 8, 2 ] secs=56 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=8 B=[ 32, 32 ] B0=[ 8, 2 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=9 B=[ 32, 32 ] B0=[ 8, 2 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=10 B=[ 32, 32 ] B0=[ 8, 2 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=11 B=[ 32, 33 ] B0=[ 8, 5 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=12 B=[ 32, 34 ] B0=[ 8, 5 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=13 B=[ 32, 34 ] B0=[ 8, 5 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=14 B=[ 32, 34 ] B0=[ 8, 5 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=15 B=[ 32, 34 ] B0=[ 8, 5 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=16 B=[ 32, 47 ] B0=[ 8, 5 ] secs=57 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=17 B=[ 32, 49 ] B0=[ 8, 5 ] secs=58 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=18 B=[ 32, 49 ] B0=[ 8, 5 ] secs=58 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=19 B=[ 32, 49 ] B0=[ 8, 5 ] secs=58 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=20 B=[ 32, 49 ] B0=[ 8, 5 ] secs=58 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=21 B=[ 32, 49 ] B0=[ 8, 5 ] secs=58 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=22 B=[ 32, 49 ] B0=[ 8, 5 ] secs=59 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 16 )
+DONE k=23 B=[ 64, 3 ] B0=[ 16, 2 ] secs=59 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 4, 0, 0 ],
+  tests := 22 )
+DONE k=24 B=[ 64, 19 ] B0=[ 16, 10 ] secs=59 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 10, 0, 0 ],
+  tests := 28 )
+DONE k=25 B=[ 64, 23 ] B0=[ 16, 14 ] secs=59 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 16, 0, 0 ],
+  tests := 34 )
+DONE k=26 B=[ 64, 56 ] B0=[ 16, 14 ] secs=59 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 16, 0, 0 ],
+  tests := 46 )
+DONE k=27 B=[ 64, 57 ] B0=[ 16, 10 ] secs=60 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 16, 0, 0 ],
+  tests := 58 )
+DONE k=28 B=[ 64, 59 ] B0=[ 16, 10 ] secs=60 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 70 )
+DONE k=29 B=[ 64, 60 ] B0=[ 16, 10 ] secs=60 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 74 )
+DONE k=30 B=[ 64, 60 ] B0=[ 16, 10 ] secs=61 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 78 )
+DONE k=31 B=[ 64, 60 ] B0=[ 16, 10 ] secs=61 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 82 )
+DONE k=32 B=[ 64, 60 ] B0=[ 16, 10 ] secs=61 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 86 )
+DONE k=33 B=[ 64, 64 ] B0=[ 16, 10 ] secs=62 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 90 )
+DONE k=34 B=[ 64, 64 ] B0=[ 16, 10 ] secs=63 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 94 )
+DONE k=35 B=[ 64, 64 ] B0=[ 16, 10 ] secs=63 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 98 )
+DONE k=36 B=[ 64, 64 ] B0=[ 16, 10 ] secs=64 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 102 )
+DONE k=37 B=[ 64, 65 ] B0=[ 16, 10 ] secs=64 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 106 )
+DONE k=38 B=[ 64, 65 ] B0=[ 16, 10 ] secs=64 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 110 )
+DONE k=39 B=[ 64, 65 ] B0=[ 16, 10 ] secs=65 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 114 )
+DONE k=40 B=[ 64, 65 ] B0=[ 16, 10 ] secs=65 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 24, 0, 0 ],
+  tests := 118 )
+DONE k=41 B=[ 64, 68 ] B0=[ 16, 10 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 28, 0, 0 ],
+  tests := 122 )
+DONE k=42 B=[ 64, 69 ] B0=[ 16, 14 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=43 B=[ 64, 73 ] B0=[ 16, 10 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=44 B=[ 64, 74 ] B0=[ 16, 14 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=45 B=[ 64, 76 ] B0=[ 16, 10 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=46 B=[ 64, 77 ] B0=[ 16, 14 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=47 B=[ 64, 78 ] B0=[ 16, 14 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=48 B=[ 64, 79 ] B0=[ 16, 10 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=49 B=[ 64, 80 ] B0=[ 16, 14 ] secs=66 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=50 B=[ 64, 81 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=51 B=[ 64, 81 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=52 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=53 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=54 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=55 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=56 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=57 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=58 B=[ 64, 82 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 32, 0, 0 ],
+  tests := 126 )
+DONE k=59 B=[ 64, 111 ] B0=[ 16, 10 ] secs=67 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 36, 0, 0 ],
+  tests := 130 )
+DONE k=60 B=[ 64, 126 ] B0=[ 16, 5 ] secs=68 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 40, 0, 0 ],
+  tests := 134 )
+DONE k=61 B=[ 64, 138 ] B0=[ 16, 14 ] secs=68 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 40, 0, 0 ],
+  tests := 134 )
+DONE k=62 B=[ 64, 139 ] B0=[ 16, 10 ] secs=68 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 40, 0, 0 ],
+  tests := 134 )
+DONE k=63 B=[ 64, 194 ] B0=[ 16, 14 ] secs=69 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 40, 0, 0 ],
+  tests := 142 )
+DONE k=64 B=[ 64, 197 ] B0=[ 16, 10 ] secs=71 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=65 B=[ 64, 202 ] B0=[ 16, 14 ] secs=71 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=66 B=[ 64, 208 ] B0=[ 16, 10 ] secs=72 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=67 B=[ 64, 208 ] B0=[ 16, 10 ] secs=72 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=68 B=[ 64, 208 ] B0=[ 16, 10 ] secs=73 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=69 B=[ 64, 208 ] B0=[ 16, 10 ] secs=73 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=70 B=[ 64, 209 ] B0=[ 16, 14 ] secs=73 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=71 B=[ 64, 211 ] B0=[ 16, 14 ] secs=74 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=72 B=[ 64, 211 ] B0=[ 16, 14 ] secs=74 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=73 B=[ 64, 211 ] B0=[ 16, 14 ] secs=74 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=74 B=[ 64, 211 ] B0=[ 16, 14 ] secs=75 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=75 B=[ 64, 218 ] B0=[ 16, 11 ] secs=75 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=76 B=[ 64, 218 ] B0=[ 16, 11 ] secs=76 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=77 B=[ 64, 218 ] B0=[ 16, 11 ] secs=76 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=78 B=[ 64, 218 ] B0=[ 16, 11 ] secs=76 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=79 B=[ 64, 219 ] B0=[ 16, 11 ] secs=77 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=80 B=[ 64, 220 ] B0=[ 16, 12 ] secs=77 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=81 B=[ 64, 221 ] B0=[ 16, 11 ] secs=77 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=82 B=[ 64, 221 ] B0=[ 16, 11 ] secs=78 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=83 B=[ 64, 221 ] B0=[ 16, 11 ] secs=78 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=84 B=[ 64, 221 ] B0=[ 16, 11 ] secs=78 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=85 B=[ 64, 224 ] B0=[ 16, 14 ] secs=78 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=86 B=[ 64, 224 ] B0=[ 16, 12 ] secs=79 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=87 B=[ 64, 224 ] B0=[ 16, 12 ] secs=79 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=88 B=[ 64, 224 ] B0=[ 16, 12 ] secs=79 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=89 B=[ 64, 224 ] B0=[ 16, 12 ] secs=79 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=90 B=[ 64, 230 ] B0=[ 16, 11 ] secs=80 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=91 B=[ 64, 235 ] B0=[ 16, 11 ] secs=81 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=92 B=[ 64, 238 ] B0=[ 16, 12 ] secs=82 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=93 B=[ 64, 239 ] B0=[ 16, 12 ] secs=82 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=94 B=[ 64, 239 ] B0=[ 16, 12 ] secs=83 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=95 B=[ 64, 239 ] B0=[ 16, 12 ] secs=83 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=96 B=[ 64, 239 ] B0=[ 16, 12 ] secs=83 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=97 B=[ 64, 239 ] B0=[ 16, 12 ] secs=84 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=98 B=[ 64, 239 ] B0=[ 16, 12 ] secs=85 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=99 B=[ 64, 239 ] B0=[ 16, 12 ] secs=85 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=100 B=[ 64, 239 ] B0=[ 16, 12 ] secs=86 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=101 B=[ 64, 241 ] B0=[ 16, 14 ] secs=86 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=102 B=[ 64, 242 ] B0=[ 16, 14 ] secs=87 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=103 B=[ 64, 242 ] B0=[ 16, 12 ] secs=87 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=104 B=[ 64, 242 ] B0=[ 16, 14 ] secs=87 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=105 B=[ 64, 242 ] B0=[ 16, 12 ] secs=88 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=106 B=[ 64, 242 ] B0=[ 16, 12 ] secs=88 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=107 B=[ 64, 262 ] B0=[ 16, 14 ] secs=90 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=108 B=[ 64, 264 ] B0=[ 16, 14 ] secs=91 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=109 B=[ 64, 264 ] B0=[ 16, 14 ] secs=92 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=110 B=[ 64, 264 ] B0=[ 16, 14 ] secs=92 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=111 B=[ 64, 264 ] B0=[ 16, 14 ] secs=93 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=112 B=[ 64, 264 ] B0=[ 16, 14 ] secs=94 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+DONE k=113 B=[ 64, 264 ] B0=[ 16, 14 ] secs=95 stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 )
+STOP stats=rec(
+  bothonto := 0,
+  id := 0,
+  inv := 0,
+  ord := [ 48, 0, 0 ],
+  tests := 150 ) secs=95

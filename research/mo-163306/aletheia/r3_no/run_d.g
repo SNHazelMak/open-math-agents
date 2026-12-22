@@ -1,0 +1,2 @@
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_no/check_r3.g");; t0:=Runtime();; lastid:=0;; for ii in [1..28000] do if Runtime()-t0>420000 then break; fi; lastid:=ii; pp:=SmallGroup(256,ii); dd:=DerivedSubgroup(pp); if Size(dd)=16 and IsElementaryAbelian(dd) and Length(AbelianInvariants(pp))>=3 then scan(256,[ii]); fi; od; Print("last ",last," counts ",cnt," bad ",bad,"\n"); QUIT;
+

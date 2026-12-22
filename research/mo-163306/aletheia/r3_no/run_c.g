@@ -1,0 +1,1 @@
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_no/check_r3.g");; scan(128,[1201..2328]); Print("counts ",cnt," bad ",bad,"\n"); QUIT;

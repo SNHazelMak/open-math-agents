@@ -601,10 +601,10 @@
     "agentErr": null,
     "focus": "keep M ~= N from the parent and enlarge P (extension or semidirect product) so that the third overgroup of N also becomes isomorphic",
     "ok": true,
-    "score": 18.0,
+    "score": 19.0,
     "max": 100,
     "valid": false,
-    "summary": "[rescored Case2] only Case-2 pairs with |N'| = |P'| (impossible by Theorem B)",
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)",
     "size": 8192
   },
   {
@@ -635,10 +635,10 @@
     "agentErr": null,
     "focus": "Sylow 2-subgroups or unitriangular groups over Z/4, Z/8, Z/16 and quotients of them; search inside Candidate() over small parameter families",
     "ok": true,
-    "score": 18.0,
+    "score": 19.0,
     "max": 100,
     "valid": false,
-    "summary": "[rescored Case2] only Case-2 pairs with |N'| = |P'| (impossible by Theorem B)",
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)",
     "size": 8192
   },
   {
@@ -771,10 +771,10 @@
     "agentErr": null,
     "focus": "Sylow 2-subgroups or unitriangular groups over Z/4, Z/8, Z/16 and quotients of them; search inside Candidate() over small parameter families",
     "ok": true,
-    "score": 18.0,
+    "score": 19.0,
     "max": 100,
     "valid": false,
-    "summary": "[rescored Case2] only Case-2 pairs with |N'| = |P'| (impossible by Theorem B)",
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)",
     "size": 8192
   },
   {
@@ -805,11 +805,11 @@
     "agentErr": null,
     "focus": "CASE 2 ONLY (read SPEC facts 9-10 first; the evaluator now rejects d(P)<3, abelian N, class<=2 with d=3). Start from the leader g6_B0 ((C16xC16xC8) semidirect C4, |P|=8192, d=4, class 2): there M ~ N (invariants) but G1^ab=[4,4,8,16] vs G2^ab=G3^ab=[2,8,8,16]. The sizes |G_i:G_i'| agree; the difference comes from WHERE the squares x_i^2 (x_i in G_i\\N) land in N^ab. Modify the construction so the three squares x_1^2, x_2^2, x_3^2 play symmetric roles (e.g. add an automorphism of order 3 permuting the three lines of P/N ~ C2^2 while fixing N), keeping M ~ N.",
     "ok": true,
-    "score": 20,
+    "score": 19.0,
     "max": 100,
     "valid": false,
     "size": 1024,
-    "summary": "[excluded: SG(128,696) x C_k direct product, reduces to order 128 by Krull-Schmidt] [rescored Case2] Case2 |P|=1024 d=4 MNmatch=1. Gmatch=0.7142857142857143"
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)"
   },
   {
     "cid": "g7_A1",
@@ -856,11 +856,11 @@
     "agentErr": null,
     "focus": "CASE 2 ONLY. Template: SmallGroup(128,696) has a Case-2 pair with M~N~SG(32,22) and overgroups SG(64,90),SG(64,61),SG(64,90) (two equal, abelianizations all equal). Lift it: build central or non-split extensions / direct-like products of SG(128,696) (e.g. amalgamated central products of two copies, or extensions by C2 that kill the difference between SG(64,61) and SG(64,90)), aiming at |P| in 512..8192 where all three overgroups become isomorphic while M~N persists.",
     "ok": true,
-    "score": 20,
+    "score": 19.0,
     "max": 100,
     "valid": false,
     "size": 512,
-    "summary": "[excluded: SG(128,696) x C_k direct product, reduces to order 128 by Krull-Schmidt] [rescored Case2] Case2 |P|=512 d=4 MNmatch=1. Gmatch=0.7142857142857143"
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)"
   },
   {
     "cid": "g7_B0",
@@ -873,11 +873,11 @@
     "agentErr": null,
     "focus": "CASE 2 ONLY. Polycyclic presentations (PcGroupFpGroup / SingleCollector) with generators a (order image 4 mod D, in N), b, c (in M, images spanning C2^2), plus a non-abelian D of class >= 2. Impose the relations symmetric under the substitution b->c, c->bc^-1 (order 3 on <b,c> mod D) so that the three overgroups <N,b>, <N,c>, <N,bc> are permuted by an automorphism, and choose the power relation a^4 in D and b^2,c^2 in D so that M=<b,c,D> ~ N=<a,b^2,c^2,D>. d(P)=3, class>=3, |P| in 1024..16384.",
     "ok": true,
-    "score": 20,
+    "score": 19.0,
     "max": 100,
     "valid": false,
     "size": 1024,
-    "summary": "[excluded: SG(128,696) x C_k direct product, reduces to order 128 by Krull-Schmidt] [rescored Case2] Case2 |P|=1024 d=4 MNmatch=1. Gmatch=0.7142857142857143"
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)"
   },
   {
     "cid": "g7_B1",
@@ -909,7 +909,7 @@
     "ok": false,
     "score": 18.0,
     "error": "{\"score\":18.,\"max\":100,\"valid\":false,\"summary\":\"only Case-2 pairs with |N'| = |P'| (impossible by Theorem B)\",\"size\":8192}\r\n",
-    "summary": "Case2 d=5 MNmatch=1 Gmatch=0.67 (manual score)"
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = |P'| (impossible by Theorem B)"
   },
   {
     "cid": "g7_B3",
@@ -922,8 +922,8 @@
     "agentErr": null,
     "focus": "CASE 2 ONLY. Free explorer: invent any construction with d(P)>=3, class>=3, non-abelian N, P/N acting faithfully on N^ab (every nonzero element of P/N acts nontrivially on N/N'), equal fixed-point counts, and an order-3 symmetry of P/N fixing N. Explain in one comment line which invariant you equalised. |P| in 1024..16384.",
     "ok": false,
-    "score": 19,
+    "score": 19.0,
     "error": "{\"score\":85.,\"max\":100,\"valid\":false,\"summary\":\"Case2 |P|=8192 d=5 MNmatch=1. Gmatch=0.66666666666666663\",\"size\":8192}\r\n",
-    "summary": "only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)"
+    "summary": "[rescored Case2] only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)"
   }
 ]

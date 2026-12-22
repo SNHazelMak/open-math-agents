@@ -1,0 +1,35 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+PASS 27326 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 202 ] ]
+PASS 27327 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 205 ] ]
+PASS 27328 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 203 ] ]
+PASS 27329 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 204 ] ]
+PASS 27331 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 207 ] ]
+PASS 27332 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 211 ] ]
+PASS 27333 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 212 ] ]
+PASS 27335 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 208 ] ]
+PASS 27337 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 209 ] ]
+PASS 27344 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 202 ] ]
+PASS 27345 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 205 ] ]
+PASS 27346 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 203 ] ]
+PASS 27347 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 204 ] ]
+PASS 27351 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 203 ] ]
+PASS 27352 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 211 ] ]
+PASS 27353 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 212 ] ]
+PASS 27354 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 207 ] ]
+PASS 27358 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 204 ] ]
+PASS 27359 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 212 ] ]
+PASS 27360 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 208 ] ]
+PASS 27364 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 205 ] ]
+PASS 27365 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 207 ] ]
+PASS 27366 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 208 ] ]
+PASS 27367 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 203 ] ]
+PASS 27368 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 204 ] ]
+PASS 27369 d=5 cl=2 Yd=[ 4, 2 ] cen=true common=[ [ 64, 209 ] ]
+STOP b2 lastDone=28000 rec(
+  bigrank := 0,
+  d4 := 277,
+  nab := 759,
+  pass := 26,
+  rk := 277 )

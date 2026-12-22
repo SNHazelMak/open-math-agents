@@ -1,0 +1,3 @@
+
+after 64: configs=5664 bad=0
+after 128 (1..300): configs=6352 bad=0

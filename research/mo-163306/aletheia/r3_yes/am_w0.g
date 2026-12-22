@@ -1,0 +1,2 @@
+IDS:=[53218,53221,53224,53225,53232,53233,53235,53236,53238,53239,53245,53246,53248,53249,53251,53252,53254,53256,53265,53266,53268,53269,53271,53272,53274,53275,53277,53278,53280,53281,53282,53283];; PERY:=3;; MAXTH:=1;; MAXPHI:=1;; TAG:="w0";;
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_yes/am1024_body.g");;

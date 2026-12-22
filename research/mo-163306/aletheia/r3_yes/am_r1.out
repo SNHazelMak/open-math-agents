@@ -1,0 +1,70 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r3_yes/amalgam3.g:136
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Y=1259 pairs=4 thTot=32 built=18 B=0 C=0 d2=0 sep=[ 18, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 8, 8 ] ] secs=8
+Y=3697 pairs=1 thTot=44 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=1
+Y=3783 pairs=4 thTot=1152 built=9 B=0 C=0 d2=0 sep=[ 9, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 16, 16 ] ] secs=9
+Y=4390 pairs=3 thTot=9 built=24 B=0 C=0 d2=0 sep=[ 24, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 8, 16, 8 ], [ 16, 8, 8 ] ] secs=8
+Y=4393 pairs=2 thTot=2 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 8, 16, 8 ] ] secs=5
+Y=4399 pairs=4 thTot=24 built=23 B=0 C=0 d2=0 sep=[ 23, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 8, 16, 8 ], [ 16, 8, 8 ] ] secs=8
+Y=4447 pairs=3 thTot=28 built=18 B=0 C=0 d2=0 sep=[ 18, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=8
+Y=4569 pairs=1 thTot=2 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 24, 48, 24 ] ] secs=3
+Y=4609 pairs=2 thTot=5 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=1
+Y=4983 pairs=3 thTot=32 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=1
+Y=5528 pairs=2 thTot=6 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 8, 16, 8 ] ] secs=3
+Y=5533 pairs=2 thTot=6 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=4
+Y=5536 pairs=3 thTot=54 built=15 B=0 C=0 d2=0 sep=[ 13, 0, 0, 0, 2 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=7
+Y=5539 pairs=1 thTot=2 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=3
+Y=5542 pairs=2 thTot=4 built=11 B=0 C=0 d2=0 sep=[ 11, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ] ] secs=8
+Y=5582 pairs=2 thTot=6 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 8, 16, 8 ] ] secs=4
+Y=5590 pairs=2 thTot=10 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=5
+Y=5599 pairs=3 thTot=10 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=1
+Y=5643 pairs=4 thTot=28 built=14 B=0 C=0 d2=0 sep=[ 14, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 8, 16, 8 ], [ 16, 8, 8 ] ] secs=9
+Y=5832 pairs=2 thTot=36 built=9 B=0 C=0 d2=0 sep=[ 9, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 16, 16 ], [ 16, 32, 16 ] ] secs=7
+Y=5886 pairs=1 thTot=4 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=0
+Y=6541 pairs=3 thTot=10 built=10 B=0 C=0 d2=0 sep=[ 10, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ] ] secs=8
+Y=6545 pairs=1 thTot=2 built=3 B=3 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=2
+Y=6617 pairs=2 thTot=12 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 8, 16, 8 ] ] secs=6
+Y=6740 pairs=2 thTot=4 built=6 B=0 C=0 d2=0 sep=[ 2, 0, 0, 0, 4 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=9
+Y=6744 pairs=3 thTot=23 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=8
+Y=6757 pairs=2 thTot=74 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 64, 96, 64 ] ] secs=6
+Y=6763 pairs=3 thTot=20 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[  ] secs=7
+Y=6782 pairs=1 thTot=6 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=10
+Y=6786 pairs=3 thTot=21 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=8
+Y=6790 pairs=3 thTot=7 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=9
+Y=10307 pairs=3 thTot=4 built=9 B=0 C=0 d2=0 sep=[ 9, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ] ] secs=9
+Y=10311 pairs=1 thTot=4 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ] ] secs=8
+Y=10314 pairs=3 thTot=3 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ], [ 32, 16, 16 ] ] secs=8
+Y=10321 pairs=2 thTot=4 built=8 B=0 C=0 d2=0 sep=[ 8, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ] ] secs=8
+Y=10332 pairs=2 thTot=99 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=8
+Y=10335 pairs=1 thTot=4 built=2 B=0 C=0 d2=0 sep=[ 2, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 48, 96, 48 ] ] secs=8
+Y=10338 pairs=3 thTot=6 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=10
+Y=10341 pairs=1 thTot=2 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=13
+Y=10421 pairs=1 thTot=3 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=8
+Y=10424 pairs=3 thTot=13 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 32, 64, 32 ] ] secs=5
+Y=10772 pairs=1 thTot=4 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=3
+Y=10775 pairs=1 thTot=4 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=2
+Y=10832 pairs=1 thTot=1 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 8, 16, 8 ] ] secs=2
+Y=10835 pairs=1 thTot=1 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 8, 16, 8 ] ] secs=2
+Y=10842 pairs=4 thTot=4 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=5
+Y=10845 pairs=3 thTot=3 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=3
+Y=13322 pairs=2 thTot=19 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=10
+Y=13327 pairs=1 thTot=6 built=1 B=0 C=0 d2=0 sep=[ 1, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=9
+Y=13332 pairs=1 thTot=5 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=11
+Y=13335 pairs=3 thTot=11 built=9 B=0 C=0 d2=0 sep=[ 9, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=10
+Y=13340 pairs=1 thTot=20 built=3 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 64, 96, 64 ] ] secs=8
+Y=13345 pairs=3 thTot=18 built=9 B=0 C=0 d2=0 sep=[ 9, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=8
+Y=13351 pairs=2 thTot=4 built=6 B=0 C=0 d2=0 sep=[ 6, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 16, 32, 16 ] ] secs=8
+Y=13354 pairs=3 thTot=3 built=9 B=0 C=0 d2=0 sep=[ 4, 0, 3, 0, 2 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 16, 32, 16 ] ] secs=7
+Y=13358 pairs=1 thTot=1 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=false timeout=false bigC=0 c1=[  ] secs=1
+Y=13364 pairs=6 thTot=286 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=8
+Y=13369 pairs=2 thTot=10 built=9 B=0 C=0 d2=0 sep=[ 3, 0, 0, 0, 6 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=8
+Y=13374 pairs=1 thTot=6 built=2 B=0 C=0 d2=0 sep=[ 1, 0, 1, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=8
+Y=13378 pairs=3 thTot=309 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=8
+Y=13381 pairs=3 thTot=12 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=8
+Y=13384 pairs=2 thTot=54 built=2 B=0 C=0 d2=0 sep=[ 2, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=8
+Y=13387 pairs=1 thTot=4 built=0 B=0 C=0 d2=0 sep=[ 0, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[  ] secs=8
+Y=13390 pairs=1 thTot=3 built=4 B=0 C=0 d2=0 sep=[ 4, 0, 0, 0, 0 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 32, 64, 32 ] ] secs=8
+Y=13393 pairs=3 thTot=3 built=9 B=0 C=0 d2=0 sep=[ 4, 0, 5, 0, 0 ] invEq=0 capped=true timeout=false bigC=0 c1=[ [ 32, 64, 32 ] ] secs=4
+Y=13397 pairs=2 thTot=4 built=11 B=0 C=0 d2=0 sep=[ 9, 0, 0, 0, 2 ] invEq=0 capped=true timeout=true bigC=0 c1=[ [ 48, 96, 48 ] ] secs=8
+STOP r1 lastDone=13397

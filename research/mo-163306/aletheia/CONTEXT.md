@@ -79,8 +79,25 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - Order-512 amalgam sweep: Y = SG(128, i), all i ≤ 2328 processed; 47,836 data sets, none with equal G_i invariants;
   87 bases capped (incomplete). The independent brute-force order-512 search in search/out is also running.
 
+## Round 3 results (verified by gpt-6.2-sol; details in r3_no/draft_2.md, review_2.md, r3_yes/draft_2.md, review_2.md)
+- **Proposition E:** no witness has an involution in the coset C(2,0) (the D-coset in N ∩ K) centralizing M. Proof by minimal-witness descent through T(X)′, T = ⟨involutions⟩.
+- **Sub-cases (i) and (ii) are closed.** (ii): Corollary 3a. (i): class 2, and class 3 via F ≤ Z(P) ⇒ [M′, N] = 1, contradicting restriction B.
+- So every witness has **|P′| ≥ 16**, and M′ ≠ N′ whenever |M′| = 4.
+- **Theorem F:** no witness has P of class 2 with M′ elementary abelian.
+- **Corollary G:** if M′N′ is central of exponent 2, then [t², M] ≠ 1 for every admissible t.
+- Verifier addition: no common central elementary abelian derived kernel of any order.
+- **YES side:**
+  - Lemma 5′: a product witness A×B needs A nonabelian and B′ ≠ B₀′.
+  - Theorem 8: no product witness with B indecomposable, |B| ≤ 64 and |A| ≤ 1024.
+  - Order-1024 amalgams with |Y′| = 4: 789 bases visited (123 timed out before gluing) and 4,522 builds, all separated by cheap invariants.
+- **Open:**
+  - (iii) M′ ≠ N′ of order 4 with |P′| ≥ 16;
+  - (iv) |M′| ≥ 8 (minus Theorem F);
+  - the class-3 case with M′N′ central of exponent 2 (needs an invariant detecting whether t² is central);
+  - mixed products with |B| ≥ 128 or decomposable B.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
-- No witness for |P| ≤ 256. Order 512 is in progress (about 10% done, no hit so far).
+- No witness for |P| ≤ 256. Order 512 is about 96% done (5,067 of about 5,250 blocks), with no hit.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the
   other two in 17,132 cases; all three are distinct in 655 cases.
   - In Case 1 (11,136 cases) the odd one is always K = MN.
