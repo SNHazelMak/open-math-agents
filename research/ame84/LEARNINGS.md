@@ -1048,3 +1048,8 @@ Launched approach #10 round 1 as `00869ead` (h22 on Opus 5.5, h12 on GPT-6.3 Ast
 - **Streaks:** approach #10 = 2, overall 23. **Round 3 (final for #10)** `e143d89b` (limit 2,000, 100 minutes) tests the two remaining tournament hypotheses: H31 (five protected cuts, a deformable marginal projector)
   and H23 (an antiunitary seven-site Fourier sector, checking first whether it is genuinely new).
 Spend about 42,962 plus in-flight.
+
+**2026-12-22 ~12:30 Pacific: k2-close `0a3cb651` complete (323 credits, 10,800 s).** **Correction to the 09:13 entry:** the ledger's ~8,900 "filter" lines were per-check sub-entries, not frames.
+Actual frame outcome by period dimension 0–5: filtered 0/0/1/12/575/0 (588 frames), checked UNSAT 0, **open 1/5/59/1,144/22,903/0**. **Key finding:** iterating the four- and five-site
+difference quotas to a fixpoint excluded 80 of 97 sampled residual rank-4 frames. **Continuation** `60b1db30` (180 minutes, limit 900) writes down the iterated quota rule (it will be refereed),
+applies it to all frames, then runs SAT with drat-trim on the residue. Spend about 43,285 plus in-flight.

@@ -1,0 +1,32 @@
+{
+  "0": {
+    "filter": 0,
+    "checked_UNSAT": 0,
+    "open": 1
+  },
+  "1": {
+    "filter": 0,
+    "checked_UNSAT": 0,
+    "open": 5
+  },
+  "2": {
+    "filter": 1,
+    "checked_UNSAT": 0,
+    "open": 59
+  },
+  "3": {
+    "filter": 23,
+    "checked_UNSAT": 0,
+    "open": 1133
+  },
+  "4": {
+    "filter": 8915,
+    "checked_UNSAT": 0,
+    "open": 14563
+  },
+  "5": {
+    "filter": 0,
+    "checked_UNSAT": 0,
+    "open": 0
+  }
+}
