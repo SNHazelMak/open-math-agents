@@ -1,0 +1,52 @@
+Syntax warning: Unbound global variable in amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Syntax warning: Unbound global variable in ../../evolve/evaluate.g:144
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in verify_r2_sample512.g:6
+  Unbind(AmFirst);
+         ^^^^^^^
+Syntax warning: Unbound global variable in verify_r2_sample512.g:12
+  r:=AmFirst;
+     ^^^^^^^
+BASE 1044 no build; rec(
+  bigC := 0,
+  built := 0,
+  capped := false,
+  centralD := 0,
+  invEq := 0,
+  out := [  ],
+  pairs := 4,
+  phis := 0,
+  thetaTotal := 5,
+  thetas := 5,
+  thmB := 0,
+  witness := 0 )
+BASE 1045 no build; rec(
+  bigC := 0,
+  built := 0,
+  capped := false,
+  centralD := 0,
+  invEq := 0,
+  out := [  ],
+  pairs := 2,
+  phis := 0,
+  thetaTotal := 3,
+  thetas := 3,
+  thmB := 0,
+  witness := 0 )
+BASE 1076 no build; rec(
+  bigC := 0,
+  built := 0,
+  capped := false,
+  centralD := 0,
+  invEq := 0,
+  out := [  ],
+  pairs := 5,
+  phis := 0,
+  thetaTotal := 5,
+  thetas := 5,
+  thmB := 0,
+  witness := 0 )
+BASE 1647 size=512 N/M'=4 P'=8 central D=false action=2 class=3 rank=5 Gi=[ [ 256, 14172 ], [ 256, 53099 ], [ 256, 14172 ] ] c=[ [ 16, 64, 256 ], [ 32, 64, 256 ], [ 16, 64, 256 ] ] evaluator=[ 340/7, false, "Case2 |P|=512 d=5 MNmatch=0.14285714285714285 Gmatch=0.7142857142857143" ] sample built=12 invariant match=0 cap=true

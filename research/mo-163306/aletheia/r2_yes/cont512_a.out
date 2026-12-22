@@ -1,0 +1,13 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Y=553 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=556 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=559 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=562 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=571 built=320 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=574 built=160 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=631 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=697 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=730 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0

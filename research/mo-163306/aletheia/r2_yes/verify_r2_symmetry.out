@@ -1,0 +1,8 @@
+POINTWISE CONTROL P=[ 16, 10 ] N=[ 4, 1 ] |P/N|=4 E=[ 4, 2 ] fixed=4
+POINTWISE CONTROL P=[ 32, 26 ] N=[ 8, 2 ] |P/N|=4 E=[ 8, 4 ] fixed=8
+POINTWISE CONTROL P=[ 64, 247 ] N=[ 16, 6 ] |P/N|=4 E=[ 4, 2 ] fixed=16
+POINTWISE CONTROL P=[ 64, 249 ] N=[ 16, 6 ] |P/N|=4 E=[ 8, 4 ] fixed=16
+POINTWISE CONTROL P=[ 128, 1072 ] N=[ 32, 22 ] |P/N|=4 E=[ 8, 4 ] fixed=32
+POINTWISE CONTROL P=[ 256, 53101 ] N=[ 64, 111 ] |P/N|=4 E=[ 8, 4 ] fixed=64
+DIAGONAL CONTROL |Fix Y|=4 |Fix Da|=1 |Fix Db|=4 ratio=4
+ORDER 64 16 ordered pairs in 3 pair orbits, sizes=[ 8, 4, 4 ]

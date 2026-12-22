@@ -1,0 +1,35 @@
+
+after32 rec(
+  Esub_bad := 0,
+  Hk_bad := 0,
+  Hk_checked := 400,
+  case2 := 400,
+  cl2e2 := 400,
+  eqder := 80,
+  eqder_bad := 0,
+  last := [ 32, 51 ],
+  prof := 0,
+  prof_bad := 0 )
+after64 rec(
+  Esub_bad := 0,
+  Hk_bad := 0,
+  Hk_checked := 7264,
+  case2 := 7632,
+  cl2e2 := 7200,
+  eqder := 648,
+  eqder_bad := 0,
+  last := [ 64, 267 ],
+  prof := 0,
+  prof_bad := 0 )
+TIMECAP at [ 128, 1024 ]
+SUMMARY rec(
+  Esub_bad := 0,
+  Hk_bad := 0,
+  Hk_checked := 23152,
+  case2 := 30960,
+  cl2e2 := 22528,
+  eqder := 3668,
+  eqder_bad := 0,
+  last := [ 128, 1023 ],
+  prof := 0,
+  prof_bad := 0 )

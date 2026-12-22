@@ -1,0 +1,16 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:144
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in validate128.g:23
+    if ForAny(tt[2], tr -> ForAny(Ms, M -> not IsAbelian(M) and Size(ClosureGroup(M, tr[1])) = n and IdGroup(M) = IdGroup(tr[1]))) then
+                                  ^^
+n=128 amalgam: rec(
+  built := 348,
+  capped := false,
+  centralD := 0,
+  invEq := 0,
+  thmB := 20,
+  witness := 0 )
+   amP=[ 302, 303, 304, 305, 306, 462, 463, 465, 466, 468, 469, 470, 471, 473, 474, 475, 486, 489, 531, 543, 545, 551, 555, 556, 559, 560, 630, 631, 696, 841, 842, 1000, 1001, 1005, 1006, 1018, 1020, 1021, 1023, 1044, 1045, 1047, 1048, 1074, 1076, 1077, 1603, 1605, 1647 ]
+   bfP=[ 302, 303, 304, 305, 306, 462, 463, 465, 466, 468, 469, 470, 471, 473, 474, 475, 486, 489, 531, 543, 545, 551, 555, 556, 559, 560, 630, 631, 696, 841, 842, 1000, 1001, 1005, 1006, 1018, 1020, 1021, 1023, 1044, 1045, 1047, 1048, 1074, 1076, 1077, 1603, 1605, 1647 ]
+   equal=true

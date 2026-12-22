@@ -1,0 +1,123 @@
+PROGRESS rec(
+  Y := 60,
+  bigC := 0,
+  built := 0,
+  centralD := 0,
+  invEq := 0,
+  pairs := 6,
+  phis := 0,
+  thetaTotal := 196,
+  thetas := 60,
+  thmB := 0,
+  witness := 0 ) capY=[ 12 ]
+PROGRESS rec(
+  Y := 120,
+  bigC := 0,
+  built := 0,
+  centralD := 0,
+  invEq := 0,
+  pairs := 12,
+  phis := 0,
+  thetaTotal := 224,
+  thetas := 88,
+  thmB := 0,
+  witness := 0 ) capY=[ 12 ]
+Y=129 built=16 B=0 C=0 invEq=0 W=0 capped=false
+Y=165 built=80 B=0 C=0 invEq=0 W=0 capped=true
+Y=180 built=80 B=8 C=0 invEq=0 W=0 capped=false
+PROGRESS rec(
+  Y := 180,
+  bigC := 0,
+  built := 176,
+  centralD := 0,
+  invEq := 0,
+  pairs := 21,
+  phis := 176,
+  thetaTotal := 316,
+  thetas := 170,
+  thmB := 8,
+  witness := 0 ) capY=[ 12, 165 ]
+Y=183 built=128 B=0 C=0 invEq=0 W=0 capped=false
+Y=189 built=48 B=4 C=0 invEq=0 W=0 capped=false
+Y=195 built=16 B=0 C=0 invEq=0 W=0 capped=false
+Y=207 built=32 B=4 C=0 invEq=0 W=0 capped=false
+Y=219 built=32 B=0 C=0 invEq=0 W=0 capped=false
+Y=231 built=16 B=16 C=0 invEq=0 W=0 capped=false
+PROGRESS rec(
+  Y := 240,
+  bigC := 0,
+  built := 448,
+  centralD := 0,
+  invEq := 0,
+  pairs := 39,
+  phis := 448,
+  thetaTotal := 462,
+  thetas := 316,
+  thmB := 32,
+  witness := 0 ) capY=[ 12, 165 ]
+Y=255 built=16 B=16 C=0 invEq=0 W=0 capped=false
+Y=270 built=16 B=16 C=0 invEq=0 W=0 capped=false
+Y=273 built=16 B=16 C=0 invEq=0 W=0 capped=false
+Y=294 built=128 B=8 C=0 invEq=0 W=0 capped=false
+Y=300 built=256 B=0 C=0 invEq=0 W=0 capped=false
+PROGRESS rec(
+  Y := 300,
+  bigC := 0,
+  built := 880,
+  centralD := 0,
+  invEq := 0,
+  pairs := 50,
+  phis := 880,
+  thetaTotal := 490,
+  thetas := 344,
+  thmB := 88,
+  witness := 0 ) capY=[ 12, 165 ]
+Y=303 built=32 B=0 C=0 invEq=0 W=0 capped=false
+Y=306 built=96 B=0 C=0 invEq=0 W=0 capped=false
+PROGRESS rec(
+  Y := 360,
+  bigC := 0,
+  built := 1008,
+  centralD := 0,
+  invEq := 0,
+  pairs := 58,
+  phis := 1008,
+  thetaTotal := 498,
+  thetas := 352,
+  thmB := 88,
+  witness := 0 ) capY=[ 12, 165 ]
+PROGRESS rec(
+  Y := 420,
+  bigC := 0,
+  built := 1008,
+  centralD := 0,
+  invEq := 0,
+  pairs := 58,
+  phis := 1008,
+  thetaTotal := 498,
+  thetas := 352,
+  thmB := 88,
+  witness := 0 ) capY=[ 12, 165 ]
+Y=459 built=360 B=0 C=0 invEq=0 W=0 capped=true
+Y=462 built=40 B=12 C=0 invEq=0 W=0 capped=false
+Y=465 built=128 B=0 C=0 invEq=0 W=0 capped=false
+Y=471 built=256 B=8 C=0 invEq=0 W=0 capped=false
+Y=477 built=240 B=0 C=0 invEq=0 W=0 capped=true
+Y=480 built=1120 B=4 C=0 invEq=0 W=0 capped=true
+PROGRESS rec(
+  Y := 480,
+  bigC := 0,
+  built := 3152,
+  centralD := 0,
+  invEq := 0,
+  pairs := 78,
+  phis := 3152,
+  thetaTotal := 650,
+  thetas := 504,
+  thmB := 112,
+  witness := 0 ) capY=[ 12, 165, 459, 477, 480 ]
+Y=486 built=32 B=0 C=0 invEq=0 W=0 capped=false
+Y=498 built=1760 B=0 C=0 invEq=0 W=0 capped=true
+Y=513 built=128 B=0 C=0 invEq=0 W=0 capped=true
+Y=516 built=88 B=0 C=0 invEq=0 W=0 capped=true
+Y=531 built=32 B=0 C=0 invEq=0 W=0 capped=true

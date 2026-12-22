@@ -1,0 +1,16 @@
+Syntax warning: Unbound global variable in ../../evolve/evaluate.g:144
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Syntax warning: Unbound global variable in cand_review_amalgam_128_1647.g:4
+  Unbind(AmFirst);
+         ^^^^^^^
+Syntax warning: Unbound global variable in cand_review_amalgam_128_1647.g:7
+  return AmFirst.P;
+         ^^^^^^^
+EVAL {"score":48.57142857142857,"max":100,"valid":false,"summary":"Case2 |P|=512 d=5 MNmatch=0.14285714285714285 Gmatch=0.7142857142857143","size":512}
+DESIGNATED 512 P/D=[ 2, 2, 4 ] P/M=[ 4 ] P/N=[ 2, 2 ] M,N=[ [ 128, 1647 ], [ 128, 1647 ] ] G=[ [ 256, 14172 ], [ 256, 53099 ], [ 256, 14172 ] ] [M',N',P']=[ 4, 4, 8 ] central D=false rank=5 class=3
+OVERGROUP TORSION [ [ 16, 64, 256 ], [ 32, 64, 256 ], [ 16, 64, 256 ] ]
+P/N ACTION KERNEL INDEX 2
