@@ -390,3 +390,4 @@
 - **Non-group-type error bases and polar seeds** (71d9b8ae): commuting-product eigenbases give error ≥ √15 and dependent high-row seeds give error ≥ 1 (both exact); F4/Z4 seeds give ≥ 0.87; polar iteration from psi* images returns to psi*.
 - **Sparse/block (officer-square, Hadamard-block) ansatze** (743b3b74): best ~0.858 on non-coset supports of size 1,824/2,592.
 - **H22 magnetic-cube sector** (00869ead): character lifts of the 3 bad cuts reach rank ≤ 64 of 240; best 0.743–0.751. **H12 k=2** excluded exactly (MacWilliams plus shadow).
+- **H12 layered PTM family, deep** (2c1dc724): best 0.6605, about 0.2 above 2√3−3, even when mixed with psi*. **H33 four-wise homotopy**: zero-diagonal projection of psi* gives 1.76–1.92; W-starts return to the non-MK minima at 0.479–0.487.

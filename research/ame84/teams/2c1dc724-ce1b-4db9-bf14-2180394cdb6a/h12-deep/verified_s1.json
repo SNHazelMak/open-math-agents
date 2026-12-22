@@ -1,0 +1,11 @@
+{
+  "team": "h12-deep",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.6605363281474322,
+  "mean_err": 0.6555771123539258,
+  "sha256": "07f0a79511c3be0222828f5cd9e1ca43de6a18a3ba642efe09fcdfa0471be759",
+  "beats_incumbent": false,
+  "hit": false
+}

@@ -1039,3 +1039,12 @@ Launched approach #10 round 1 as `00869ead` (h22 on Opus 5.5, h12 on GPT-6.3 Ast
 (the third-ranked hypothesis, seeded from the non-MK 0.48–0.50 minima). Spend about 42,675 plus in-flight.
 
 **2026-12-22 09:13 Pacific, scheduled review.** Step 0 (light): the root, R1.H1 and R2.H1 still return 404; board unchanged; PR #328230 (R1.H1.R1.H1 translation lemma) has left the open list (R1.H1.R1.H1 proof on main: HTTP 200), and it is not an existence step. No hits. k2-close `0a3cb651`: the ledger has about 8,900 frames closed by proved filters (empty domain, empty rectangle, fifth period), 15,761 passing the filters and queued for SAT, and 1 at its SAT budget so far; no SAT frame. Search `2c1dc724` is running. Spend about 42,675 plus in-flight.
+
+**2026-12-22 ~11:20 Pacific: approach #10 round 2 `2c1dc724` complete (287 credits). Flat.**
+- **h12-deep:** a larger census (codes k=3: 22, k=4: 95; about 9,460 alignments) gave family bests of 0.7023 (k=3) and 0.6887 (k=4). Releases reached 0.6700–0.6818; **releases mixed with psi* at t=0.12 reached 0.6605**, the best.
+  The family stays about 0.2 above the record. **Stopped.**
+- **h33 four-wise homotopy:** projecting psi* to zero diagonal raises its error to 1.76–1.92; graph starts reach 0.79–0.99. W-start families reproduce the non-MK minima at **0.4787–0.4872** (polish not finished),
+  and all 34 endpoints are ≥ 0.0146 above the incumbent.
+- **Streaks:** approach #10 = 2, overall 23. **Round 3 (final for #10)** `e143d89b` (limit 2,000, 100 minutes) tests the two remaining tournament hypotheses: H31 (five protected cuts, a deformable marginal projector)
+  and H23 (an antiunitary seven-site Fourier sector, checking first whether it is genuinely new).
+Spend about 42,962 plus in-flight.
