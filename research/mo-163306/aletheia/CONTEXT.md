@@ -62,6 +62,23 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - **Caution:** M ≅ N does not descend to quotients by M'N' or other non-canonical subgroups. Example: SG(128,696)
   has M ≅ N ≅ SG(32,22), but with R = M'N' (|R| = 4), M/R ≅ C2³ while N/R ≅ C4×C2.
 
+## Round 2 results (r2_no/draft_2.md + review_2.md; r2_yes/draft_2.md + review_2.md), all verified
+- **Theorem 11:** no witness has |N'| = 2. Hence 4 ≤ |M'| = |N'| < |P'|, |P'| ≥ 8.
+- **Lemma 10 (Descent):** if J is cut out by the same isomorphism-invariant functor in M, N and every G_i, then P/J
+  is again a witness. A minimal witness has no such J ≠ 1.
+- Proposition 4: M' = N' ⇒ P'/M' ≅ C2². Proposition 5: M' = N' = F ⇒ some G_i, G_j have no F-preserving isomorphism.
+- Theorem 7: class 2, exp P' ≤ 2, equal c_k profiles ⇒ D nonabelian, 3 | I(D), E₂D = P.
+- Theorem 12: M' not cyclic if M' = N' or |P':M'| = 2. |P'| = 8 ⇒ P' ≅ C2³, M' ≠ N' Klein four, M, N class 2,
+  P class ≤ 3. Verifier: M' = N' ≅ C2² ⇒ F ≤ Z(P), every G_i' ≅ C2³, P' ≅ C2⁴. Class 3 with |P'| = 8 ⇒ every
+  G_i' = P', γ₃(G_i) = J = M' ∩ N', [M', N] = J.
+- **Open:** (i) |P'| = 8, P' ≅ C2³, M' ≠ N' Klein four; (ii) M' = N' ≅ C2², P' ≅ C2⁴; (iii) M' ≠ N' of order 4 with
+  |P'| ≥ 16; (iv) |M'| ≥ 8.
+- **YES Lemma 1 (amalgam):** every Case-2 configuration with M ≅ N is (Y ⋉_φ Y)/Δ (see r2_yes/draft_2.md §1), and
+  this was validated against brute force at orders 32–128. Theorem 6: no diagonal cycling symmetry exists, and any
+  automorphism cycling the G_i needs a noncyclic Sylow 3-subgroup of Aut(N).
+- Order-512 amalgam sweep: Y = SG(128, i), all i ≤ 2328 processed; 47,836 data sets, none with equal G_i invariants;
+  87 bases capped (incomplete). The independent brute-force order-512 search in search/out is also running.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is in progress (about 10% done, no hit so far).
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

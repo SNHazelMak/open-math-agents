@@ -11,3 +11,54 @@ Y=630 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
 Y=633 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
 Y=696 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
 Y=729 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=840 built=48 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=843 built=176 B=4 C=0 invEq=0 W=0 capped=true bigC=0
+Y=846 built=32 B=8 C=0 invEq=0 W=0 capped=false bigC=0
+Y=849 built=4 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=852 built=16 B=16 C=0 invEq=0 W=0 capped=false bigC=0
+Y=855 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=858 built=8 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=864 built=8 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=873 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=876 built=8 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=879 built=16 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=882 built=64 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=888 built=40 B=2 C=0 invEq=0 W=0 capped=true bigC=0
+Y=894 built=256 B=12 C=0 invEq=0 W=0 capped=false bigC=0
+Y=897 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=999 built=80 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1002 built=240 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1005 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1011 built=360 B=16 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1014 built=80 B=16 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1017 built=80 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1020 built=160 B=24 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1023 built=120 B=12 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1026 built=240 B=24 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1041 built=40 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1044 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1047 built=40 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1074 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1077 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1602 built=120 B=4 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1605 built=48 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1608 built=560 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1611 built=32 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1614 built=64 B=8 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1617 built=96 B=8 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1620 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1623 built=120 B=2 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1626 built=232 B=6 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1632 built=144 B=8 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1635 built=760 B=28 C=0 invEq=0 W=0 capped=true bigC=0
+STOP lastDone=1635 lemma2skipped=318 rec(
+  bigC := 0,
+  built := 4972,
+  centralD := 0,
+  invEq := 0,
+  pairs := 127,
+  phis := 4972,
+  thetaTotal := 471,
+  thetas := 457,
+  thmB := 206,
+  witness := 0 ) capY=[ 540, 549, 843, 888, 999, 1002, 1011, 1014, 1017, 1020, 1023, 1026, 1041, 1047, 1602, 1608, 1614, 1623, 1626, 1635 ]

@@ -2,3 +2,36 @@
 Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
         if not IsBound(AmFirst) then AmFirst := r; fi;
                                      ^^^^^^^
+Y=1010 built=960 B=8 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1013 built=80 B=16 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1016 built=40 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1019 built=240 B=24 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1040 built=80 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1070 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1076 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1604 built=368 B=22 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1610 built=32 B=32 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1613 built=128 B=8 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1616 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1619 built=64 B=8 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1622 built=120 B=2 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1625 built=232 B=6 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1628 built=32 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1631 built=32 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1634 built=280 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1637 built=16 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1640 built=40 B=0 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1643 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1646 built=240 B=6 C=0 invEq=0 W=0 capped=true bigC=0
+Y=1649 built=3432 B=26 C=0 invEq=0 W=0 capped=true bigC=0
+STOP lastDone=1649 lemma2skipped=193 rec(
+  bigC := 0,
+  built := 6416,
+  centralD := 0,
+  invEq := 0,
+  pairs := 56,
+  phis := 6416,
+  thetaTotal := 592,
+  thetas := 358,
+  thmB := 162,
+  witness := 0 ) capY=[ 1010, 1013, 1016, 1019, 1040, 1604, 1613, 1619, 1622, 1625, 1634, 1640, 1646, 1649 ]

@@ -922,8 +922,8 @@
     "agentErr": null,
     "focus": "CASE 2 ONLY. Free explorer: invent any construction with d(P)>=3, class>=3, non-abelian N, P/N acting faithfully on N^ab (every nonzero element of P/N acts nontrivially on N/N'), equal fixed-point counts, and an order-3 symmetry of P/N fixing N. Explain in one comment line which invariant you equalised. |P| in 1024..16384.",
     "ok": false,
-    "score": 85.0,
+    "score": 19,
     "error": "{\"score\":85.,\"max\":100,\"valid\":false,\"summary\":\"Case2 |P|=8192 d=5 MNmatch=1. Gmatch=0.66666666666666663\",\"size\":8192}\r\n",
-    "summary": "Case2 d=5 MNmatch=1 Gmatch=0.67 (manual score)"
+    "summary": "only Case-2 pairs with |N'| = 2 (impossible by Theorem 11)"
   }
 ]

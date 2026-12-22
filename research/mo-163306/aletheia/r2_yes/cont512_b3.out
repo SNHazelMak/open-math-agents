@@ -1,0 +1,27 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+CHECK1652 abelian=false lemma2pass=true
+Y=1658 built=16 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1670 built=16 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1673 built=16 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1682 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1685 built=4 B=4 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1691 built=32 B=32 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1697 built=112 B=112 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1703 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1706 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1715 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+Y=1721 built=0 B=0 C=0 invEq=0 W=0 capped=false bigC=0
+STOP lastDone=1988 lemma2skipped=101 rec(
+  bigC := 0,
+  built := 196,
+  centralD := 0,
+  invEq := 0,
+  pairs := 29,
+  phis := 196,
+  thetaTotal := 36,
+  thetas := 36,
+  thmB := 160,
+  witness := 0 ) capY=[  ]

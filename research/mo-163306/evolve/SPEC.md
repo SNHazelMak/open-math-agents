@@ -94,3 +94,14 @@ symmetry that makes the third G isomorphic as well.
     (M/D ≅ C2²) must generate commutators outside both M' and N'. Small-order data: surviving Case 2 pairs have
     |M'| = 2 and |P'| ∈ {4, 8}, with D non-central and M non-split over D. All three c_k(G_i) = #{x : x^(2^k) = 1}
     must agree for every k. An order-2048 example had equal involution counts but fourth-power counts (512, 256, 256).
+
+12. **Theorem 11 (proved, Aletheia r2): no witness has |N'| = 2.** So 4 ≤ |M'| = |N'| < |P'| and |P'| ≥ 8. The
+    evaluator scores |N'| = 2 kernels at 19. More restrictions: M' is not cyclic when M' = N' or |P':M'| = 2. If
+    M' = N' ≅ C2², then P' ≅ C2⁴ and every G_i' ≅ C2³. If |P'| = 8, then P' ≅ C2³ with M' ≠ N' Klein four groups.
+    **Descent:** if a subgroup J ≠ 1 is the same functor (γ₃, Φ(X'), Z(X') …) in M, N and every G_i, then P/J is
+    a smaller witness. So aim for groups where no such common J exists.
+    **Amalgam construction (r2 YES, Lemma 1):** every Case-2 configuration is P = (Y ⋉_φ Y)/Δ. Here Y ≅ M ≅ N,
+    D_a ⊲ Y has Y/D_a ≅ C4, D_b ⊲ Y has Y/D_b ≅ C2², θ: D_b → D_a is an isomorphism, φ: Y → Aut(Y) with
+    φ(d) = conj by θ(d) on D_b, θ(d)^{φ(m)} = θ(d^m), and φ(m) is trivial on Y/D_a. Δ = {d·θ(d)^{-1}}.
+    Building P this way makes M ≅ N automatic. Code: aletheia/r2_yes/amalgam.g. Y needs a C4-kernel isomorphic to a
+    C2²-kernel. No symmetric witness has one automorphism cycling the G_i on both copies (Theorem 6).
