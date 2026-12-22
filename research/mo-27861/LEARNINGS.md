@@ -131,10 +131,31 @@ Inn = G/Z is much smaller than G and Out is small.
 | 4 | Evolve g4 (Z0 Z(Aut) filter / S1 stem centres / M2 mixed direct products / S3 same-order chains) | 4b2ea557 | 426 | 0.6 → **0.5** (C18 × PSL(2,8)) | 511 | 0 | improved on the metric (structurally still decays) | 0/0 |
 | 5 | Evolve g5 (O0 order-drop family / C1 centre rebuilding / B2 balanced simple × cyclic in F_A mode / M3 mutate best) | 752caf4d | 270 | 0.5 → 0.5 (round best 0.6) | 511 (F_m: 255) | 0 | flat | 1/1 |
 | 6 | Evolve g6 (L0 second-level from data / F1 perturb fixed points / H2 generalised holomorphs / A3 Aletheia-style sufficient condition) | f16088cb | 354 | 0.5 → 0.5 (round best 0.546, SmallGroup(310,3)) | 511 (F_m: 255) | 0 | flat | 2/2 |
+| 7 | Evolve g7 (L0 gpt-6.3-astra second-level scan / D1 grok-4.7 2-group dip / X2 mai-code-2 centre-carrying quotient / M3 claude-opus-5.5 mutate best) | 6bbf64b9 (+ gemini 1b7e17c7, failed, 0 cr) | 1006 | 0.5 → 0.5 (tie: opus C2 × stretched PSL(2,8):C9; per model best: opus 0.5, gpt 0.530, grok 0.585, mai 1.956) | 511 (F_m: 255) | 0 | flat | 3/3 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
 lessons. The newest model in each family available here: claude-opus-5.5, gpt-6.3-astra, grok-4.7, mai-code-2, and gemini-4-neon (accepted inside workflows even though the session model list omits it, as the mse-3925067 audit showed). No Opus 5.6 is exposed. Round 7 has 4 islands in run 6bbf64b9 (gpt / grok / mai / opus) plus a gemini island in run 1b7e17c7 (both are gen 7).
+The gemini island failed in 349 ms with 0 credits, before any agent started. The working mse-3925067 audit call passed `reasoningEffort: "xhigh"`,
+`timeoutSeconds: 7200` and a structured-output schema without `additionalProperties: false`, so a workflow variant
+`mo27861-evolve-x` with exactly those (per-island `efforts[]`) was registered. A workflow cannot be re-authored while one of its runs is in progress.
+Round 8 (run 8dffe03c, 5 islands: gemini-4-neon xhigh / gpt-6.3-astra / claude-opus-5.5 / grok-4.7 / mai-code-2) halted after 59 credits
+with `workflow_provider_disconnected` at about 17:32; it was resumed from its journal.
+**Ops:** the provider disconnect at 17:32 also killed the fm 257–511 GAP workers, even though they were spawned with DETACHED_PROCESS. They were relaunched at
+19:09 via the tool's detached mode (PIDs 29816 35468 30628 20280 recorded). Done chunks are skipped.
+
+**Round 7 notes (multi-family).**
+- (L0, gpt) 293 distinct first-level targets covering 1,005 starting groups: no exact second-order return. 101 third levels: no nonadjacent order equality.
+  C49 × D10 gives D = 0.530, but its near-return at order 480 then grows to 53,760. Abelian near-returns miss by about 4 and then explode.
+- (D1, grok) |Aut²| = |K| never occurs exactly for 2-group dips (closest 24/25, 120/121, D ≈ 0.70). F_3 on C4 × C_{3^k} keeps the order for 3 levels,
+  then the centre dies, as in the plain C2² × C_{3^k} tower.
+- (X2, mai) C4-extraspecial variants hit the cap. C8 variants lose their centre by level 2. Heis(3) stabilises after level 2. Heis(5) shrinks once (4800),
+  then grows.
+- (M3, opus) C2 × stretched PSL(2,8):C9 gives the same drop-and-regrow as stretched AΓL (9072 → 4536 → 9072), D = 0.5 tie, with the 3-centre decaying. C257 × S3 is a
+  Fermat balance (|Aut²| = 1536 vs 1542), then the 2-part blows up. **New: 2^{1+4}_- : F20 goes at the same order (640) to a different group of order 640 with Z = C2 that
+  is a fixed point** (period 1, not a cycle). The plus type with (C3×C3):C4 grows to a centreless group.
+- Model comparison (one round, different island tasks, so confounded): opus 0.5 (13 min), gpt 0.530 (56 min), grok 0.585 (57 min), mai 1.956 (20 min).
+  Credits by model are not split out by the runtime (1006 total).
 
 **Round 6 notes.**
 - (L0) Second-level scan from the ag data (98 of 394 targets done). The recurring near-return: an abelian or large-centre K of order 300–500 → Aut of order 600–760

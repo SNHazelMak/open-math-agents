@@ -1,0 +1,26 @@
+C22xC81 L0 324 z324 d1 e162 ab[ 2, 2, 81 ] id[ 324, 5 ]
+C22xC81 L1 324 z54 d3 e54 ab[ 2, 2, 27 ] id[ 324, 66 ] sdC54 x S3
+C22xC81 L2 216 z36 d3 e18 ab[ 2, 2, 2, 9 ] id[ 216, 109 ] sdC2 x C18 x S3
+C22xC81 L3 864 z6 d36 e12 ab[ 2, 2, 2, 3 ] id[ 864, 4690 ] sdC6 x S4 x S3
+C22xC81 L4 1152 z8 d36 e12 ab[ 2, 2, 2, 2, 2 ] id[ 1152, 157863 ] sdC2 x C2 x \
+C2 x S4 x S3
+C22xC243 L0 972 z972 d1 e486 ab[ 2, 2, 243 ] id[ 972, 5 ]
+C22xC243 L1 972 z162 d3 e162 ab[ 2, 2, 81 ] id[ 972, 217 ] sdC162 x S3
+C22xC243 L2 648 z108 d3 e54 ab[ 2, 2, 2, 27 ] id[ 648, 326 ] sdC2 x C54 x S3
+C22xC243 L3 2592 z18 d36 e36 ab[ 2, 2, 2, 9 ] id[ 0, 0 ] sdC18 x S4 x S3
+C22xC243 L4 3456 z24 d36 e12 ab[ 2, 2, 2, 2, 2, 3 ] id[ 0, 0 ] sdC2 x C2 x C6 \
+x S4 x S3
+C22xC729 L0 2916 z2916 d1 e1458 ab[ 2, 2, 729 ] id[ 0, 0 ]
+C22xC729 L1 2916 z486 d3 e486 ab[ 2, 2, 243 ] id[ 0, 0 ] sdC486 x S3
+C22xC729 L2 1944 z324 d3 e162 ab[ 2, 2, 2, 81 ] id[ 1944, 1058 ] sdC2 x C162 x\
+ S3
+C22xC729 L3 7776 z54 d36 e108 ab[ 2, 2, 2, 27 ] id[ 0, 0 ] sdC54 x S4 x S3
+C22xC729 L4 10368 z72 d36 e36 ab[ 2, 2, 2, 2, 2, 9 ] id[ 0, 0 ] sdC2 x C2 x C1\
+8 x S4 x S3
+C22xC2187 L0 8748 z8748 d1 e4374 ab[ 2, 2, 2187 ] id[ 0, 0 ]
+C22xC2187 L1 8748 z1458 d3 e1458 ab[ 2, 2, 729 ] id[ 0, 0 ] sdC1458 x S3
+C22xC2187 L2 5832 z972 d3 e486 ab[ 2, 2, 2, 243 ] id[ 0, 0 ] sdC2 x C486 x S3
+C22xC2187 L3 23328 z162 d36 e324 ab[ 2, 2, 2, 81 ] id[ 0, 0 ] sdC162 x S4 x S3
+C22xC2187 L4 31104 z216 d36 e108 ab[ 2, 2, 2, 2, 2, 27 ] id[ 0, 0 ] sdC2 x C2 \
+x C54 x S4 x S3
+DONE

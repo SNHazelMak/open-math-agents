@@ -1,0 +1,40 @@
+s64842 L0 648 z54 d4 e162 ab[ 2, 81 ] id[ 648, 42 ] sdC2 x ((C2 x C2) : C81)
+s64842 L1 648 z27 d12 e108 ab[ 2, 27 ] id[ 648, 254 ] sdC27 x S4
+s64842 L2 432 z18 d12 e36 ab[ 2, 2, 9 ] id[ 432, 532 ] sdC18 x S4
+s64842 L3 288 z12 d12 e12 ab[ 2, 2, 2, 3 ] id[ 288, 1033 ] sdC2 x C6 x S4
+s64842 L4 1152 z2 d144 e12 ab[ 2, 2, 2 ] id[ 1152, 157851 ] sdC2 x S4 x S4
+s64842 L5 4608 z2 d576 e24 ab[ 2, 2, 2 ] id[ 0, 0 ] sd(C2 x C2 x S4 x S4) : C2
+s64842 L6 18432 z4 d1152 e24 ab[ 2, 2, 2, 2 ] id[ 0, 0 ] sd(C2 x ((((A4 x A4) \
+: C2) : C2) x D8)) : C2
+C27SL L0 648 z54 d8 e108 ab[ 3, 27 ] id[ 648, 86 ] sdC27 x SL(2,3)
+C27SL L1 1296 z9 d36 e36 ab[ 2, 2, 9 ] id[ 1296, 2918 ] sdC9 x S3 x S4
+C27SL L2 864 z6 d36 e12 ab[ 2, 2, 2, 3 ] id[ 864, 4690 ] sdC6 x S3 x S4
+C27SL L3 1152 z8 d36 e12 ab[ 2, 2, 2, 2, 2 ] id[ 1152, 157863 ] sdC2 x C2 x C2\
+ x S3 x S4
+C27SL L4 CAP 1548288
+C81SL L0 1944 z162 d8 e324 ab[ 3, 81 ] id[ 1944, 220 ] sdC81 x SL(2,3)
+C81SL L1 3888 z27 d36 e108 ab[ 2, 2, 27 ] id[ 0, 0 ] sdC27 x S4 x S3
+C81SL L2 2592 z18 d36 e36 ab[ 2, 2, 2, 9 ] id[ 0, 0 ] sdC18 x S4 x S3
+C81SL L3 3456 z24 d36 e12 ab[ 2, 2, 2, 2, 2, 3 ] id[ 0, 0 ] sdC2 x C2 x C6 x S\
+4 x S3
+C81SL L4 CAP 3096576
+C54A4 L0 648 z54 d4 e54 ab[ 2, 3, 27 ] id[ 648, 302 ] sdC54 x A4
+C54A4 L1 1296 z9 d36 e36 ab[ 2, 2, 9 ] id[ 1296, 2918 ] sdC9 x S4 x S3
+C54A4 L2 864 z6 d36 e12 ab[ 2, 2, 2, 3 ] id[ 864, 4690 ] sdC6 x S3 x S4
+C54A4 L3 1152 z8 d36 e12 ab[ 2, 2, 2, 2, 2 ] id[ 1152, 157863 ] sdC2 x C2 x C2\
+ x S4 x S3
+C54A4 L4 CAP 1548288
+C81Q8 L0 648 z162 d2 e324 ab[ 2, 2, 81 ] id[ 648, 11 ] sdC81 x Q8
+C81Q8 L1 1296 z54 d12 e108 ab[ 2, 2, 27 ] id[ 1296, 1815 ] sdC54 x S4
+C81Q8 L2 864 z36 d12 e36 ab[ 2, 2, 2, 9 ] id[ 864, 4009 ] sdC2 x C18 x S4
+C81Q8 L3 3456 z6 d144 e12 ab[ 2, 2, 2, 3 ] id[ 0, 0 ] sdC6 x S4 x S4
+C81Q8 L4 9216 z4 d576 e24 ab[ 2, 2, 2, 2 ] id[ 0, 0 ] sdC2 x ((C2 x (((A4 x A4\
+) : C4) : C2)) : C2)
+C27D8 L0 216 z54 d2 e108 ab[ 2, 2, 27 ] id[ 216, 10 ] sdC27 x D8
+C27D8 L1 144 z36 d2 e36 ab[ 2, 2, 2, 9 ] id[ 144, 48 ] sdC18 x D8
+C27D8 L2 384 z12 d8 e12 ab[ 2, 2, 2, 2, 3 ] id[ 384, 17463 ] sdC6 x (((C2 x C2\
+ x C2 x C2) : C2) : C2)
+C27D8 L3 12288 z4 d384 e12 ab[ 2, 2, 2, 2, 2 ] id[ 0, 0 ] sdC2 x ((((C2 x C2 x\
+ ((C2 x ((C2 x C2 x C2 x C2) : C2)) : C2)) : C2) : C3) : C2)
+C27D8 L4 CAP 3145728
+DONE
