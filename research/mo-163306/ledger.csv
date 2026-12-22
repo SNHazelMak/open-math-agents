@@ -1,0 +1,18 @@
+date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_type,metric_before,metric_after
+2026-12-20~,gap-exhaustive,mo-163306,triage,exhaustive-GAP-SmallGroups,none (local GAP),0,1,bound: no witness |P|<=512,|P|>=1 open,|P|>=1024
+2026-12-20~,bbbe2d43,mo-163306,triage,AlphaEvolve(1),older-gen mix,33.4,0,best score,0,74.29
+2026-12-20~,eef80c89,mo-163306,main,AlphaEvolve(1),older-gen mix,24.6,0,best score,74.29,80.71
+2026-12-20~,50de8928,mo-163306,main,AlphaEvolve(1),older-gen mix,17.3,0,best score,80.71,89.29
+2026-12-20~,f8c95828,mo-163306,main,AlphaEvolve(1),older-gen mix,20.5,0,best score (flat),89.29,89.29
+2026-12-20~,d86618ad,mo-163306,main,AlphaEvolve(1),older-gen mix,23.5,0,best score (flat),89.29,89.29
+2026-12-20~,4c22c72d,mo-163306,main,AlphaEvolve(1),older-gen mix,22.4,0,best score (flat; region proved empty),89.29,89.29
+2026-12-21~,c7b6beeb,mo-163306,main,AlphaEvolve(1b Case-2 evaluator),older-gen mix,26.7,0,best Case-2 score,75.36,75.36
+2026-12-21,c81e0ef2,mo-163306,main,AlphaEvolve(1b),opus-5.5/gpt-6.3-astra/grok-4.7/mai-code-2,1029,0,best Case-2 score,75.36,93.57
+2026-12-21,bf153a76,mo-163306,main,AlphaEvolve(1b),opus-5.5/gpt-6.3-astra/grok-4.7/mai-code-2,1490,0,best Case-2 score,93.57,95.71
+2026-12-21,d09a6d66,mo-163306,main,AlphaEvolve(1b),opus-5.5/gpt-6.3-astra x2/mai-code-2,1248,0,best Case-2 score (flat),95.71,95.71
+2026-12-21,18c3e610,mo-163306,main,AlphaEvolve(1b),opus-5.5/gpt-6.3-astra x2/mai-code-2,1034,0,best Case-2 score (flat; later all leaders proved dead),95.71,95.71
+2026-12-20~,74dcd2fe,mo-163306,main,Aletheia gen-ver-rev,opus-5.5/gpt-6.2-sol,1343,5,theorems (Thm 4 Case 1 impossible; obstructions A-D),0 necessary conditions,Case 2 only
+2026-12-20~,5539baad,mo-163306,main,Aletheia gen-ver-rev,opus-5.5/gpt-6.2-sol,1350,4,theorems (Thm 7; Prop 4; |N'|>=4),Case 2 only,|N'|>=4
+2026-12-21~,e2159bd2,mo-163306,main,Aletheia gen-ver-rev,opus-5.5/gpt-6.2-sol,1461,3,theorems (Prop E; |P'|>=16; descent),|N'|>=4,|P'|>=16
+2026-12-21,4f0c856c,mo-163306,main,Aletheia gen-ver-rev+audit,opus-5.5/gpt-6.3-astra/grok-4.7,2247,4,theorems (no class<=2 with M' elem. abelian; Cor 9; Thm 5),|P'|>=16,class>=3 or M' not EA
+2026-12-22,d16b67fa,mo-163306,main,Aletheia gen-ver-rev+audit,opus-5.5/gpt-6.3-astra/grok-4.7,3028,6,theorems (|M'|>=8; J!=1; P' not C2^k x C2^2; no cycling aut over abelian stable D),|M'|>=4,|M'|>=8 + J!=1 (kills all 95.71 near-misses)

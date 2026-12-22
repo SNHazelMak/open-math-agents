@@ -1,0 +1,10 @@
+
+n=8 nonabelian D=2 (D,u)=2 C4-kernels=0 kernels~D=0 (K,u2) tests=0 hits=0
+  fail profile [D id, ab equal, |M'| equal, centre equal] collected: [  ]
+  D ids with tests: [  ]
+n=16 nonabelian D=9 (D,u)=17 C4-kernels=24 kernels~D=0 (K,u2) tests=0 hits=0
+  fail profile [D id, ab equal, |M'| equal, centre equal] collected: [  ]
+  D ids with tests: [  ]
+n=32 nonabelian D=44 (D,u)=122 C4-kernels=432 kernels~D=0 (K,u2) tests=0 hits=0
+  fail profile [D id, ab equal, |M'| equal, centre equal] collected: [  ]
+  D ids with tests: [  ]

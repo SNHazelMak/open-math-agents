@@ -1,0 +1,5 @@
+
+g9_A1 |P|=1024 tested=64 summary=[ [ [ 2, [ [ 4, 1, true, true, true, true ], [ 4, 1, true, true, true, true ], [ 4, 1, true, true, true, true ] ] ], 64 ] ]
+g10_B2 |P|=4096 tested=16 summary=[ [ [ 2, [ [ 5, 1, true, true, true, true ], [ 5, 1, true, true, true, true ], [ 5, 1, true, true, true, true ] ] ], 16 ] ]
+g9_B1 |P|=2048 tested=64 summary=[ [ [ 4, [ [ 4, 1, true, false, true, true ], [ 4, 1, true, false, true, true ], [ 4, 1, true, false, true, true ] ] ], 64 ] ]
+g10_A1 |P|=2048 tested=128 summary=[ [ [ 4, [ [ 4, 1, true, false, true, true ], [ 4, 1, true, false, true, true ], [ 4, 1, true, false, true, true ] ] ], 128 ] ]

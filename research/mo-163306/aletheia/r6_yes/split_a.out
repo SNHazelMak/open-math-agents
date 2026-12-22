@@ -1,0 +1,128 @@
+DONE [ 64, 19 ] |Aut|=1536 nh=40 stats=rec(
+  D := 1,
+  ck := 0,
+  homs := 40,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 40, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 56 ] |Aut|=12288 nh=91 stats=rec(
+  D := 2,
+  ck := 0,
+  homs := 100,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 100, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 57 ] |Aut|=12288 nh=84 stats=rec(
+  D := 3,
+  ck := 0,
+  homs := 160,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 160, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 60 ] |Aut|=12288 nh=84 stats=rec(
+  D := 4,
+  ck := 0,
+  homs := 220,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 220, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 64 ] |Aut|=6144 nh=107 stats=rec(
+  D := 5,
+  ck := 0,
+  homs := 280,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 280, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 65 ] |Aut|=12288 nh=85 stats=rec(
+  D := 6,
+  ck := 0,
+  homs := 340,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 340, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 73 ] |Aut|=3072 nh=83 stats=rec(
+  D := 7,
+  ck := 0,
+  homs := 400,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 400, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 74 ] |Aut|=3072 nh=83 stats=rec(
+  D := 8,
+  ck := 0,
+  homs := 460,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 460, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 76 ] |Aut|=3072 nh=83 stats=rec(
+  D := 9,
+  ck := 0,
+  homs := 520,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 520, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 77 ] |Aut|=1536 nh=105 stats=rec(
+  D := 10,
+  ck := 0,
+  homs := 580,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 580, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 80 ] |Aut|=3072 nh=83 stats=rec(
+  D := 11,
+  ck := 0,
+  homs := 640,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 640, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 82 ] |Aut|=10752 nh=101 stats=rec(
+  D := 12,
+  ck := 0,
+  homs := 700,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 700, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 126 ] |Aut|=768 nh=67 stats=rec(
+  D := 13,
+  ck := 0,
+  homs := 760,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 760, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 138 ] |Aut|=384 nh=36 stats=rec(
+  D := 14,
+  ck := 0,
+  homs := 796,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 796, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 139 ] |Aut|=384 nh=36 stats=rec(
+  D := 15,
+  ck := 0,
+  homs := 832,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 832, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 15,
+  ck := 0,
+  homs := 832,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 832, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )

@@ -1,0 +1,72 @@
+DONE [ 64, 185 ] |Aut|=192 nh=48 stats=rec(
+  D := 1,
+  ck := 0,
+  homs := 48,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 48, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 193 ] |Aut|=49152 nh=73 stats=rec(
+  D := 2,
+  ck := 0,
+  homs := 108,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 108, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 194 ] |Aut|=49152 nh=76 stats=rec(
+  D := 3,
+  ck := 0,
+  homs := 168,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 168, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 197 ] |Aut|=12288 nh=71 stats=rec(
+  D := 4,
+  ck := 0,
+  homs := 228,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 228, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 198 ] |Aut|=3072 nh=65 stats=rec(
+  D := 5,
+  ck := 0,
+  homs := 288,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 288, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 200 ] |Aut|=12288 nh=66 stats=rec(
+  D := 6,
+  ck := 0,
+  homs := 348,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 348, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 201 ] |Aut|=3072 nh=67 stats=rec(
+  D := 7,
+  ck := 0,
+  homs := 408,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 408, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 202 ] |Aut|=12288 nh=91 stats=rec(
+  D := 8,
+  ck := 0,
+  homs := 468,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 468, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 209 ] |Aut|=6144 nh=121 stats=rec(
+  D := 9,
+  ck := 0,
+  homs := 528,
+  inv := 0,
+  iso := 0,
+  region := 0,
+  sep := [ 528, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )

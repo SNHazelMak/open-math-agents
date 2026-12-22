@@ -1,0 +1,11 @@
+
+|P|=128 |action|=6 C_D=[ 4, 1 ] C_N=[ 8, 2 ] fixed quotient order=2
+|P|=128 |action|=3 C_D=[ 8, 4 ] C_N=[ 32, 26 ] fixed quotient order=4
+n=16 ids processed=14 [pairs,power,commuting,aut]=[ 19, 0, 0, 0 ] collected [C id,K id,|Aut(C)|]=[  ]
+n=32 ids processed=51 [pairs,power,commuting,aut]=[ 97, 4, 0, 0 ] collected [C id,K id,|Aut(C)|]=[  ]
+n=64 ids processed=267 [pairs,power,commuting,aut]=[ 653, 35, 13, 0 ] collected [C id,K id,|Aut(C)|]=[ [ [ 67, 11, 1024 ], 4 ], [ [ 91, 12, 512 ], 1 ], [ [ 199, 11, 4096 ], 8 ] ]
+n=256 ids processed=80 [pairs,power,commuting,aut]=[ 291, 8, 0, 0 ] collected [C id,K id,|Aut(C)|]=[  ]
+n=128 ids processed=2304 [pairs,power,commuting,aut]=[ 5975, 553, 128, 0 ] collected [C id,K id,|Aut(C)|]=[ [ [ 127, 8, 512 ], 2 ], [ [ 323, 10, 1024 ], 2 ], [ [ 323, 14, 1024 ], 1 ], [ [ 323, 41, 1024 ], 1 ], [ [ 325, 10, 1024 ], 2 ], [ [ 325, 14, 1024 ], 1 ], [ [ 325, 41, 1024 ], 1 ], [ [ 486, 6, 2048 ], 8 ], [ [ 514, 47, 8192 ], 1 ], [ [ 599, 6, 1024 ], 4 ], [ [ 1019, 46, 65536 ], 8 ], [ [ 1022, 25, 8192 ], 8 ], [ [ 1035, 31, 16384 ], 8 ], [ [ 1050, 25, 8192 ], 8 ], [ [ 1058, 31, 16384 ], 8 ], [ [ 1069, 31, 8192 ], 8 ], [ [ 1084, 25, 8192 ], 8 ], [ [ 1085, 25, 8192 ], 8 ], [ [ 1099, 31, 8192 ], 8 ], [ [ 1104, 31, 16384 ], 8 ], [ [ 1111, 31, 16384 ], 8 ], [ [ 1614, 47, 8192 ], 1 ], [ [ 2157, 46, 262144 ], 16 ] ]
+
+Resuming at ID 2305
+n=128 ids processed=24 [pairs,power,commuting,aut]=[ 48, 0, 0, 0 ] collected [C id,K id,|Aut(C)|]=[  ]

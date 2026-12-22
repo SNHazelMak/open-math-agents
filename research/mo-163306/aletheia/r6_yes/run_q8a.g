@@ -1,0 +1,1 @@
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r6_yes/q8cp.g");; for n in [8,16,32,64] do Q8Search(n,[1..NrSmallGroups(n)],true); od; QUIT;

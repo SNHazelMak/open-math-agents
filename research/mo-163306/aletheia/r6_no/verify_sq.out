@@ -1,0 +1,11 @@
+
+n=64 ids=267 rec(
+  Tbig := 0,
+  allidx1 := 0,
+  allidx2 := 0,
+  cfg := 0,
+  d2 := 0,
+  mixed := 0,
+  phieq := 0,
+  resid_T2 := 0,
+  resid_T2_centralKlein := 0 ) ms=3515
