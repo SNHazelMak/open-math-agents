@@ -1,0 +1,11 @@
+{
+  "target": "mo-27861",
+  "agent": "copilot-app",
+  "model": "mai-code-2 (generator), claude-opus-5.5 (verifier), gpt-6.3-astra (independent screen)",
+  "kind": "dead_end",
+  "strategy": "Constructive search for a 2-group P with |Aut P| = |P| (equal-order first edge of a nonconstant Aut-cycle) among cyclic extensions with kernel C_{2^a} x C_{2^b} (1<=b<=3) by C_2 or C_4, and metacyclic extensions with cyclic quotient of order 2,4,8,16, orders 512..4096.",
+  "breaks_at": "3,134 presentations, 1,158 meeting the necessary conditions (class>=3, exp Z(P)>=4, |P:Z(P)|>=16); none has |Aut P| = |P|. These families are too symmetric (Aut too large).",
+  "salvage": "Equal-order examples found so far are the split family P_m (class 2 Aut) and SmallGroup(512,2014) (class 3, cyclic centre C64); and a cycle now needs 2-group minimum order >= 2^10.",
+  "closeness": "low",
+  "notes": "Verified record: fork SNHazelMak/open-math-agents, research/mo-27861/aletheia/g16/C6_gen.md, C6_ver1.md."
+}

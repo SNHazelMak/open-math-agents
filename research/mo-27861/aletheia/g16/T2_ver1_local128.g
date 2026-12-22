@@ -96,9 +96,10 @@ for n in [] do
   for i in [1..NrSmallGroups(n)] do Run(SmallGroup(n,i)); od;
   Print("through ",n,": ",cnt,"\n");
 od;
-for i in Filtered([1..NrSmallGroups(128)],i->i mod 3=1) do Run(SmallGroup(128,i)); od;
-Print("128 stride 3: ",cnt,"\n");
+for i in Filtered([1..NrSmallGroups(128)],i->i mod 9=4) do Run(SmallGroup(128,i)); if i mod 180=4 then Print("128 upto ",i,": ",cnt,"\n"); fi; od;
+Print("128 i mod 9 = 4: ",cnt,"\n");
 Print("T2 VER1 LOCAL DONE\n");
 QUIT;
+
 
 

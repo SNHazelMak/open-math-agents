@@ -139,6 +139,8 @@ Inn = G/Z is much smaller than G and Out is small.
 | 12 | **Aletheia** g12 (P1 elementary-centre p-group cycles: opus→gpt→grok / N1 cover recursion over complete base: opus→gpt→grok / O4r close O4 residues 256/384: grok gen) | 0b653c41 (completed; O4r grok generator hit 5400 s timeout → gen-failed) | 3045 | **1 verified** (P1 correct: elementary centre ⇒ class ≥ 5, coclass ≥ 5, \|P\| ≥ p¹¹; N1 fixable after revision: Aut(K×_Q P) ≅ K×_Q T_Q(P) for complete K, realisation of every nilpotent Q, ordinary p-group cycles/direct components remain open; O4r none) | 511 | 0 | **improved** (verified 6→7) | 0/0 |
 | 13 | **Aletheia-S** g13 (mechanical GAP screen before verifier) — N1f opus→gpt→mai / O4r2 gpt→opus→mai / P2 opus→gpt→grok / C3 mai→opus→gpt | 5960002e (completed, 10 agents) | 2149 | **4 verified, all screens PASS** (N1f: non-direct component ⇒ every member order ≥ 9216, <18432 only 9216 over D8/Q8; O4r2: every G of order ≤ 511 with Aut²G ≅ G has Aut G ≅ G, partner order unbounded — 53,015 + 16,778 residues eliminated; P2: p-group cycles: class ≥ 3, \|Z\| ≥ p², non-elementary centres have exponent ≥ p², key lemma X ≅ Hom(W,Z); C3: 3-groups 3⁶/3⁷ 2-generated class ≥ 3 \|Z\| ≥ 9: 49 with 3-group Aut, all \|Aut\| > \|P\|) | 511 (2-cycles: 511 unbounded partner) | 0 | **improved** (verified 7→11; cheapest round per verified claim: 537 cr) | 0/0 |
 | 14 | **Aletheia-S** g14 — P3 gpt→opus→mai / D1 opus→gpt→grok / O7 gpt→opus→mai / C4 mai→gpt→opus | 8b77bd49 (completed, 12 agents) | 3657 | **4 verified** (P3: p-group cycle members have order ≥ 2⁹ (p=2), ≥ p⁸ (odd p); ≥ p¹¹ with elementary centre. D1: Aut(K×N) ≅ K×F_A(N) for complete K, nilpotent N; all-direct non-nilpotent witness ⇔ p-group witness or nonconstant twisted 2-orbit. O7: for every G of order ≤ 511 and every n, Aut^n G ≅ G ⇒ Aut G ≅ G (908 incoming-edge candidate pairs resolved). C4 (weakened after ver1 = false): family P_m, order 2^(m+2), \|Aut\| = \|P\|, Aut ≅ D8×C_q×C2 ≇ P_m) | 511 (now: no G ≤ 511 lies on any nonconstant cycle, partners unbounded) | 0 | **improved** (verified 11→15) | 0/0 |
+| 15 | **Aletheia-S** g15 — P4 / T1 / C5 / S1 | 9d498c6d (completed, 12 agents) | 3639 | **4 verified**, independent re-screen 6c04de75 (341 cr) 4/4 PASS (P4 partial residue: 21 pairs + m=7 i>1090 + m=8 333..28046; T1 twisted orbits ≥ 2¹⁷; C5 split census; S1 global: every cycle member ≥ 512, members < 18432 are 2- or 3-groups) | 511 | 0 | **improved** (verified 15→19) | 0/0 |
+| 16 | **Aletheia-S2** g16 (independent screen) — P5 gpt→mai(screen)→opus→grok / P6 opus→gpt→gpt→mai / T2 gpt→grok(screen)→opus→mai / C6 mai→gpt→opus→gpt | e5f4e763 (completed, 12 agents) | 3199 | **4 verified, 3 screens PASS, T2 screen writer failed (grok timeout) → re-screen 6b015929** (P5: P4's 21 explicit (I,Z) pairs give 469 types, all \|Aut P\| ≥ 1024, none periodic. P6: m=7 i≥1091 and m=8 333..28046 have no surviving pair (Webb centre-fixing + Hom(W,Z) + Schur bounds). **P5+P6 ⇒ 2-group cycle minimum ≥ 2¹⁰; every cycle member ≥ 1024.** T2: twisted F_A-orbits ≥ 2²². C6: 3,134 cyclic/metacyclic extensions, 0 with \|Aut P\|=\|P\| — wiki f5) | **cycle-member lower bound 512 → 1024** | 0 | **improved** (verified 19→23) | 0/0 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -360,3 +362,20 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
   - Upstream: proofs/mo-27861.lean returns 404 (control returned 429, then 200 on retry). API solution is null, steps [].
   - New: **open batch PR #335764** (Viking78Bot, gemini) adds `reductions/mo-27861.R1.lean` plus `proofs/mo-27861.R1.H1.lean`. H1 is "IsEmpty (MulAut G ≃* G) → Nontrivial G" (trivial). H2 is the original problem plus Nontrivial. It is point-farming, not progress: no overlap with our results and no paid-run pause needed. If it merges, the open step H2 equals main. Any R2 we file must avoid R1 and use its own index.
   - Literature check already done today.
+- **Round 16 completed (12:53 PST watchdog):**
+  - Run e5f4e763 (aletheia-s2, 3,199 cr) verified 4/4.
+  - **Main metric moved.** P6 confines a 2⁹-minimum 2-group cycle to P4's 21 explicit pairs, and P5 kills all 21: 469 types, all with |Aut P| ≥ 1024. So the 2-group cycle minimum is ≥ 2¹⁰, and with S1 every cycle member has order ≥ 1024. The non-2-group frontier below 18,432 is 3-groups of order 3⁸.
+  - T2's independent screen failed: the grok screen writer timed out. Re-screen run 6b015929 uses opus as writer.
+  - Wiki failure f5 posted for C6 (id d19166ffdd5f266bdb0cb116).
+- **Round 17 launched immediately:** run e72b366e, aletheia-s2, args in `aletheia/round17_args.json`.
+
+  | Task | Aim | Models (gen → screen → verify → revise) |
+  |---|---|---|
+  | A1 | End-to-end audit of the 2¹⁰ chain | mai → opus → gpt → grok |
+  | P7 | P4-style residue at minimum 2¹⁰ | gpt → mai → opus → grok |
+  | O8 | Kill 3⁸ (odd bound p⁸ → p⁹) | opus → gpt → gpt → mai |
+  | C7 | SmallGroup(512,2014) family, plus equal-order towers at ≥ 1024 | mai → gpt → opus → gpt |
+
+- Upstream at 12:53 PST: proofs/mo-27861.lean returns 404, the control returns 200, API solution is null, and only batch PR #335764 (trivial R1) is open.
+- GAP ag workers are alive.
+- Paid total ≈ 28,893 cr.

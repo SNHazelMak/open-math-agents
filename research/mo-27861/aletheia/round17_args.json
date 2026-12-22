@@ -1,0 +1,41 @@
+{
+  "gen": 17,
+  "tasks": [
+    {
+      "id": "A1",
+      "polarity": "obstruct",
+      "brief": "End-to-end audit and consolidation. Read C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g13\\P3*.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\P4_rev.md and P4_ver*.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g16\\P5_gen.md, P5_ver1.md, P6_gen.md, P6_ver1.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\S1_gen.md and S1_ver*.md, plus the directory g14 (D1, N1f, C4w) as needed. Produce ONE self-contained theorem with proof: (i) every nonconstant periodic orbit of finite 2-groups under G->Aut G has minimum order >= 2^10; (ii) combining with S1, every member of every nonconstant periodic Aut-orbit of finite groups has order >= 1024, and every member below 18432 is a 2-group or 3-group. Audit every link: the choice of the source P, the range 16<=|P:Z(P)|<=256 (P4), the hypotheses of Webb/Gaschutz used in P6, the exhaustiveness of P5's 21 pairs (469 types, all |Aut P|>=1024), P6's GAP filters over SmallGroup(128,1091..2328) and SmallGroup(256,333..28046), and that P4+P6 together leave exactly P5's 21 pairs. Flag and repair any gap; re-run cheap GAP spot checks (<=15 min each, <=2 processes). State precisely which statements are computer-assisted.",
+      "generator": "mai-code-2",
+      "screener": "claude-opus-5.5",
+      "reviser": "grok-4.7",
+      "verifier": "gpt-6.3-astra"
+    },
+    {
+      "id": "P7",
+      "polarity": "obstruct",
+      "brief": "Next rung: the minimum order of a nonconstant periodic 2-group Aut-orbit is now >= 2^10 (P4 C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\P4_rev.md + P5/P6 in C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g16). Generalise P4's necessary conditions to minimum order 2^10: the selected source P has |Aut P| = 2^10, no abelian direct factor, exp Z(P) >= 4, class >= 3; derive the admissible range of m = log2|P:Z(P)| and the analogues of P4's inequalities (v + t0 <= 10, Z(I) embeds in Hom(W,Z), P2 (A1), (F1), Schur-cover bounds exp M(I) >= exp Z(I) and |Aut I|*|Aut Z| <= 2^10*R) and P6's (N1)/(N2) with |A:Inn P| <= 2^(10-m). Run GAP filters over SmallGroup(2^m,i) for the feasible m (all m<=8 libraries are available; for m=9 use only invariants that avoid enumerating all 10 million groups or argue m=9 impossible). Goal: an explicit residue list of (I,Z) pairs at 2^10 (ideally empty), or a proof that m is confined to a small range with an explicit residue. Resumable GAP jobs, <=4 processes, <=15 min each; record survivors exactly.",
+      "generator": "gpt-6.3-astra",
+      "screener": "mai-code-2",
+      "reviser": "grok-4.7",
+      "verifier": "claude-opus-5.5"
+    },
+    {
+      "id": "O8",
+      "polarity": "obstruct",
+      "brief": "Odd p-group cycles: current bound (P3, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g13\\P3*.md, and S1 C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\S1_gen.md) is that every member of a nonconstant periodic Aut-orbit of p-groups, p odd, has order >= p^8 (p^11 if some centre on the orbit is elementary abelian). By S1 the only non-2-group members below 18432 are 3-groups of order 3^8=6561 or 3^9=19683>18432, so the overall frontier below 18432 is 3-groups of order 6561. Prove that no 3-group of order 3^8 lies on a nonconstant periodic orbit (adapt the P4/P5/P6 method: source selection, |Aut P|=|P| or equal-order edges, centre exponent constraints, Hom(P/P'Z,Z) lower bounds, Gaschutz/Webb for p odd: every nonabelian p-group has an outer p-automorphism), ideally raising the odd bound to p^9 for all odd p. Use GAP on SmallGroup(3^m,i), m<=7 (orders 3^8 have 1,396,077 groups; avoid full enumeration, use quotient/centre arguments). Resumable GAP jobs <=4 processes <=15 min each.",
+      "generator": "claude-opus-5.5",
+      "screener": "gpt-6.3-astra",
+      "reviser": "mai-code-2",
+      "verifier": "gpt-6.3-astra"
+    },
+    {
+      "id": "C7",
+      "polarity": "construct",
+      "brief": "Constructive towers. Known 2-groups with |Aut P| = |P|: the C4w family P_m (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g14\\C4w*.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\C5_rev.md) and SmallGroup(512,2014) (class 3, centre C64, |Aut|=512, found as a screen mutant witness). Use the ANUPQ-free approach (GAP pc groups, PcGroupCode, central extensions via SmallGroups lifting) to (a) characterise SmallGroup(512,2014) structurally and find an infinite or larger family containing it (vary centre exponent, generator relations); (b) search the immediate descendants of groups of order 128 and 256 with class >= 3 and cyclic centre of exponent >= 8 for P with |Aut P| = |P| (orders 512, 1024, 2048); (c) for every equal-order P found compute the tower P -> Aut P -> Aut^2 P -> ... up to depth 5 or until blow-up (|order| > 2^16), using Image(IsomorphismPcGroup(AutomorphismGroup(G))), and test each step for isomorphism with earlier members (IdGroup when order <= 2000 except 1024, else IsomorphismGroups / canonical invariants). Report any return (a solve!), any further equal-order edge, or the first blow-up, as a precise bounded census claim. Note the new verified bound: any cycle needs minimum 2-group order >= 2^10, so an order-512 P can only be on a cycle if its successors grow and return, which is impossible (orders on a cycle are bounded below by the minimum), so focus on order >= 1024 sources and on equal-order chains.",
+      "generator": "mai-code-2",
+      "screener": "gpt-6.3-astra",
+      "reviser": "gpt-6.3-astra",
+      "verifier": "claude-opus-5.5"
+    }
+  ]
+}

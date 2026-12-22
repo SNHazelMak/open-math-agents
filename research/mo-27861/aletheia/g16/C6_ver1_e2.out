@@ -3,3 +3,6 @@ EROW [ 2, 9, 2 ] order=4096 pres=44 elemZ_eligible=11 hits=0
 EROW [ 2, 8, 3 ] order=4096 pres=56 elemZ_eligible=14 hits=0
 EROW [ "meta", 2 ] order=4096 pres=6 elemZ_eligible=3 hits=0
 EROW [ "meta", 4 ] order=4096 pres=14 elemZ_eligible=4 hits=0
+EROW [ "meta", 8 ] order=4096 pres=32 elemZ_eligible=6 hits=0
+EROW [ "meta", 16 ] order=4096 pres=72 elemZ_eligible=12 hits=0
+EDONE

@@ -1,1 +1,72 @@
-
+128 upto 4: rec(
+  bs := 2,
+  elig := 0,
+  eq := 0,
+  fixtests := 2,
+  groups := 1,
+  notelig := 2,
+  notelig_bad := 0 )
+128 upto 184: rec(
+  bs := 42,
+  elig := 1,
+  eq := 0,
+  fixtests := 28,
+  groups := 21,
+  notelig := 41,
+  notelig_bad := 0 )
+128 upto 364: rec(
+  bs := 82,
+  elig := 3,
+  eq := 0,
+  fixtests := 46,
+  groups := 41,
+  notelig := 79,
+  notelig_bad := 11 )
+128 upto 544: rec(
+  bs := 122,
+  elig := 9,
+  eq := 0,
+  fixtests := 56,
+  groups := 61,
+  notelig := 113,
+  notelig_bad := 13 )
+128 upto 724: rec(
+  bs := 162,
+  elig := 12,
+  eq := 0,
+  fixtests := 77,
+  groups := 81,
+  notelig := 150,
+  notelig_bad := 19 )
+128 upto 904: rec(
+  bs := 202,
+  elig := 12,
+  eq := 0,
+  fixtests := 86,
+  groups := 101,
+  notelig := 190,
+  notelig_bad := 28 )
+128 upto 1084: rec(
+  bs := 242,
+  elig := 16,
+  eq := 0,
+  fixtests := 97,
+  groups := 121,
+  notelig := 226,
+  notelig_bad := 35 )
+128 upto 1264: rec(
+  bs := 282,
+  elig := 18,
+  eq := 1,
+  fixtests := 100,
+  groups := 141,
+  notelig := 264,
+  notelig_bad := 44 )
+128 upto 1444: rec(
+  bs := 322,
+  elig := 20,
+  eq := 1,
+  fixtests := 100,
+  groups := 161,
+  notelig := 302,
+  notelig_bad := 49 )
