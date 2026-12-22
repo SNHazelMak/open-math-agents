@@ -1008,3 +1008,5 @@ referees the k=1 and k=2 structure lemmas and re-implements the six-period enume
 Spend about 40,250 plus in-flight ≤3,200.
 
 **2026-12-22 ~05:00 Pacific: audit `d8f768c9` complete (325 credits, Astra + Sol). Verdict: ACCEPT.** R2.H1 has no k=1 witness, and no k=2 witness with at least six binary periods (all 5,114 frame orbits reproduced; no cliques of size four or more; UNSAT prefixes verified independently). Recorded in REPORT.md as an exact partial result. Not a board step.
+
+**2026-12-22 05:11 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged; open PRs are the known ones. No hits. Search `bdeac5f1` at about 65 minutes: 67 five-period k=2 frames are UNSAT so far (none SAT); the supervisor restarted it twice (faults.log), and it is running. Proof lane idle (the audit d8f768c9 was accepted earlier). Spend about 40,575 plus in-flight.
