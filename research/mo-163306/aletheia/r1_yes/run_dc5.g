@@ -1,0 +1,1 @@
+Read("derived_check.g");; Read("fam3.g");; a:=0;; b:=0;; c:=0;; for id in [1..NumberSmallGroups(64)] do P:=SmallGroup(64,id);; Ms:=C4Kernels(P);; a:=a+Length(Ms);; b:=b+Length(Set(Ms));; if Length(AbelianInvariants(P))>=3 then c:=c+Length(F3Kernels(P)); else if Length(Ms)>0 then Print(id," "); fi; fi; od; Print("\n",[a,b,c],"\n"); QUIT;

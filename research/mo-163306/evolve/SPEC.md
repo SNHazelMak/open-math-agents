@@ -30,7 +30,7 @@ P/N ≅ C2² and computes conjugacy classes of every subgroup involved, so keep 
    exhaustively, so **aim for |P| ≥ 1024** (512 is allowed but is probably redundant).
 4. When M ≅ N occurs in groups of order ≤ 256, exactly two of the three G's are isomorphic, never all three. A
    high "Gmatch" at small order is a false lead: the invariants agree but the groups are not isomorphic.
-2. **Symmetry trick (island A).** If d(P) = 2 and some automorphism of order 3 permutes the three maximal
+2. **[DEAD since gen 7: Theorem 4 forces d(P) ≥ 3, so every d = 2 construction is impossible.]** Symmetry trick (island A). If d(P) = 2 and some automorphism of order 3 permutes the three maximal
    subgroups, then N = Φ(P) and G1 ≅ G2 ≅ G3 hold automatically. Construction: F = <a,b>, σ: a↦b, b↦(ab)⁻¹ has order
    3. For any σ-closed relator set R (R ∪ σR ∪ σ²R), every 2-quotient P = EpimorphismPGroup(F/R, 2, c) inherits σ.
    Then only M ≅ Φ(P) is needed, for some M with P/M ≅ C4, which requires P^ab ≅ C_{2^a}×C_{2^a} with a ≥ 2. Seed
@@ -74,3 +74,16 @@ symmetry that makes the third G isomorphic as well.
      sketch: choose D, then a 2-group P ⊇ D with P/D ≅ C4×C2² such that the preimage of 0×C2² (that is M) is
      isomorphic to the preimage of C4×0 (that is N). The three G's then share the normal subgroup N with
      G_j/N ≅ C2.
+10. **Theorem 4 (proved and verified): Case 1 is impossible.** So any witness is Case 2: MN = P,
+    P/(M∩N) ≅ C4×C2², and **d(P) ≥ 3**. The evaluator now scores d(P) < 3 at 20 and considers only Case 2 kernels M
+    (summary prefix "Case2"). Old scores of 87–89 drop to about 67. Further proved Case 2 obstructions:
+    (A) K = MΦ(P) is non-abelian. More generally, {x : x^(2^m) = 1}, where 2^m is the minimum order outside N, must
+        not be a subgroup. This kills class ≤ 2 with exp(K') | 2^(m-1).
+    (B) N, and hence M, must be **non-abelian**. Equivalently, D = M∩N is not central.
+    (C) No witness has class(P) ≤ 2 and d(P) = 3.
+    (D) Write α_i for the conjugation action of x_i ∈ G_i∖N on B = N/N'. Then the fixed-point counts
+        |ker(α_i − 1)| must agree for i = 1, 2, 3, and P/N must act on N^ab either trivially or faithfully.
+    The SG(128,696) Case 2 pair has M ≅ N ≅ SG(32,22) and G's SG(64,90), SG(64,61), SG(64,90). This is the nearest
+    known Case 2 miss: abelianizations agree, so use it as a template.
+    **Target now:** d(P) ≥ 3, class ≥ 3, non-abelian M ≅ N, P/N ≅ C2² acting faithfully on N^ab (or trivially),
+    |P| ≥ 1024.

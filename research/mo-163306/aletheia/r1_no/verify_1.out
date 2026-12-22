@@ -1,0 +1,176 @@
+
+SUMMARY 8 rec(
+  actual1 := 2,
+  actual1distinct := 0,
+  actual2 := 0,
+  actual2aballsame := 0,
+  actual2abelianN := 0,
+  actual2class2d3 := 0,
+  case1 := 2,
+  case2 := 0,
+  class2d3 := 0,
+  groups := 5,
+  prof1 := 2,
+  prof2 := 0,
+  prof2distinct := 0,
+  prof2pair := 0,
+  prof2same := 0,
+  witness := 0 )
+SUMMARY 16 rec(
+  actual1 := 16,
+  actual1distinct := 0,
+  actual2 := 0,
+  actual2aballsame := 0,
+  actual2abelianN := 0,
+  actual2class2d3 := 0,
+  case1 := 26,
+  case2 := 16,
+  class2d3 := 16,
+  groups := 14,
+  prof1 := 16,
+  prof2 := 0,
+  prof2distinct := 0,
+  prof2pair := 0,
+  prof2same := 0,
+  witness := 0 )
+SUMMARY 32 rec(
+  actual1 := 138,
+  actual1distinct := 0,
+  actual2 := 80,
+  actual2aballsame := 0,
+  actual2abelianN := 80,
+  actual2class2d3 := 80,
+  case1 := 232,
+  case2 := 400,
+  class2d3 := 176,
+  groups := 51,
+  prof1 := 138,
+  prof2 := 80,
+  prof2distinct := 0,
+  prof2pair := 80,
+  prof2same := 0,
+  witness := 0 )
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 61 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+FAIL class-2 d=3 derived obstruction [ 64, 62 ]
+SUMMARY 64 rec(
+  actual1 := 1085,
+  actual1distinct := 0,
+  actual2 := 568,
+  actual2aballsame := 0,
+  actual2abelianN := 552,
+  actual2class2d3 := 136,
+  case1 := 2348,
+  case2 := 7232,
+  class2d3 := 976,
+  groups := 267,
+  prof1 := 1322,
+  prof2 := 1344,
+  prof2distinct := 0,
+  prof2pair := 1344,
+  prof2same := 0,
+  witness := 0 )
+CASE2ACTUALABALLSAME [ 128, 696 ] [ [ 64, 90 ], [ 64, 61 ], [ 64, 90 ] ]
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1614 ] M=[ 32, 47 ] N=[ 32, 24 ] G=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+PROFILE2SAME [ 128, 1615 ] M=[ 32, 48 ] N=[ 32, 22 ] G=[ [ 64, 90 ], [ 64, 199 ], [ 64, 90 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ] class=3 |Frattini quotient|=16 Pab=[ 2, 2, 2, 4 ] min=2
+SUMMARY 128 rec(
+  actual1 := 50,
+  actual1distinct := 0,
+  actual2 := 8,
+  actual2aballsame := 4,
+  actual2abelianN := 0,
+  actual2class2d3 := 0,
+  case1 := 124,
+  case2 := 464,
+  class2d3 := 0,
+  groups := 3,
+  prof1 := 64,
+  prof2 := 72,
+  prof2distinct := 0,
+  prof2pair := 32,
+  prof2same := 40,
+  witness := 0 )
+SUMMARY 256 rec(
+  actual1 := 10,
+  actual1distinct := 0,
+  actual2 := 0,
+  actual2aballsame := 0,
+  actual2abelianN := 0,
+  actual2class2d3 := 0,
+  case1 := 286,
+  case2 := 0,
+  class2d3 := 0,
+  groups := 64,
+  prof1 := 38,
+  prof2 := 0,
+  prof2distinct := 0,
+  prof2pair := 0,
+  prof2same := 0,
+  witness := 0 )

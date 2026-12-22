@@ -79,6 +79,12 @@ verified).
 | 3 | 50de8928 | 17.3 (completed; 1 mutator cancelled at 1,800 s and caught) | **87.14** (g3_A3: UT₃(ℤ/32)/⟨I+16E₁₃, I+16E₂₃⟩, \|P\| = 8192, d = 2, MN = 1, G = 0.71) | **89.29** (g3_B1: (ℤ/16)²⋊C4 with C4 acting by I+4E₁₂, \|P\| = 1024, d = 3, MN = 1, G = 0.76) | Improvement on both islands. The hardened workflow worked: the timeout was caught and the run still saved. Unitriangular and (ℤ/2ᵏ)ⁿ⋊C4 families now lead. Gmatch is still ≤ 0.76 whenever MN = 1, so it is not clear whether the trade-off can close. |
 | 4 | f8c95828 | 20.5 | 87.14 (ties) | 89.29 (ties) | **Flat (1/5).** All 8 mutators re-derived the same families. Diagnosis (free GAP check): in g3_B1, M ≅ N exactly (IdGroup), but the odd overgroup is K_M with 7 involutions against 5 and abelianization [4,8,8] against [2,8,16], which is exactly the Lemma A obstruction. Added SPEC fact 8: steer to N ⊄ K_M, or Ω₁(P) ⊆ Φ(P) ∩ M in island A, and ban the saturated families. |
 | 5 | d86618ad | 23.5 | 89.29 (island A copied the B family: (C16×C16×C8)⋊C4, \|P\| = 8192) | 89.29 (ties) | **Flat (2/5).** Mutators ignored the ban; SPEC fact 9 (Case 1/2 split, Case 2 unexplored) was added after launch. All MN = 1 candidates are Case 1. In parallel, started architecture 2 (Aletheia NO/YES tracks, run 74dcd2fe), justified by the structural evidence for "no". |
+| 6 | 4c22c72d | 22.4 | 89.29 (ties) | 89.29 (ties) | **Flat (3/5).** During this round the Aletheia NO track proved Theorem 4 (Case 1 is impossible; see below). So the whole population, every MN = 1 candidate and every d = 2 candidate, lies in a provably empty region. **The plateau was structural, not a search failure.** Pivot: the evaluator now scores only Case 2 kernels (MN = P) and caps d(P) < 3 at 20; the population was rescored. SPEC fact 10 records Theorem 4 and the verifier's Case 2 obstructions; island A is retired. |
+
+**Lesson (gens 4–6).** Three flat rounds were spent polishing candidates in a region that a 30-minute proof agent
+then ruled out completely. Run the proof track in parallel from round 1 (playbook §2 says so; I started it only at
+round 5). Feed every proved necessary condition back into the evaluator immediately, as a hard filter, not a hint
+in the prompt: mutators ignored the SPEC bans.
 
 Lesson: a graded invariant-match score rewards small groups where the invariants agree by coincidence. Once the
 exhaustive search has excluded a size range, cap that range in the evaluator.
@@ -102,3 +108,37 @@ Over 17,787 (P, N, M) cases with M ≅ N at orders 8–128:
   over K_M ∩ N.
 - Implication for search: a witness needs involutions spread so that no overgroup holds all of them (or all of
   them lie in M ∩ N). Groups of order ≤ 128 almost never achieve this together with M ≅ N.
+
+## 2026-12-21 Architecture 2 (Tier S): Aletheia generator → verifier → reviser, NO and YES tracks
+
+Workflow `mo163306-aletheia` (session-scoped). Two parallel tracks. Each track runs generator claude-opus-5.5 high,
+then verifier gpt-6.2-sol high, then reviser, for 2 iterations. Agents may run GAP; outputs go to
+`aletheia/r{round}_{track}/`. Shared context is in `aletheia/CONTEXT.md`.
+
+### Theorem 4 (NO track, round 1, draft_1; checked by me and by the verifier): Case 1 is impossible
+
+Notation: D = M∩N, K = MΦ(P). If MN ≠ P, then MN = K is one of the three overgroups, and the other two
+overgroups G satisfy G/D ≅ C4 with N/D its subgroup of order 2. Assume the order profile π(K) equals π(G). Then
+π(K∖N) = π(G∖N) and π(M∖D) = π(N∖D), with M∖D ⊆ K∖N. Take x ∈ G∖N of minimal order n. Then x² ∈ N∖D has order
+n/2, so some element of M∖D ⊆ K∖N has order n/2, and hence G∖N has an element of order n/2, a contradiction.
+The proof uses only element-order counts, so it is a clean Lean target.
+
+**Corollary.** Every witness has MN = P, P/D ≅ C4×C2², M/D ≅ C2², N/D ≅ C4, and **d(P) ≥ 3**. This excludes all
+2-generated P: the island-A σ-family, B(2,4), and Guerboussa's 2014 suggestion.
+
+Verifier's further Case 2 obstructions (review_1.md; spot-checked by me):
+- (A) {x : x^(2^m) = 1} cannot be a subgroup, so K is non-abelian.
+- (B) N cannot be abelian; equivalently, D is not central. This gives a catalogue-free proof that there is no
+  witness with |P| ≤ 32.
+- (C) No witness with class ≤ 2 and d = 3. This confirms the board's "class 2 impossible" claim for d = 3.
+- (D) Fixed-point identity |G_i : G_i'| = 2|ker(α_i − 1) on N^ab|, so P/N acts on N^ab trivially or faithfully.
+
+Verifier corrections:
+- The "odd overgroup is always K" statistic covers only configurations with a matching pair.
+- Abelianization alone does not separate Case 2: SG(128,696) has M ≅ N ≅ SG(32,22) with overgroups
+  SG(64,90), SG(64,61), SG(64,90), all with abelianization C2²×C4.
+- Through order 64, all 1,424 Case 2 kernel-profile matches have exactly one matching pair of overgroup profiles.
+
+| Round | Run | Credits | NO track | YES track | Notes |
+|---|---|---|---|---|---|
+| 1 | 74dcd2fe | (running) | **Theorem 4** + obstructions A–D | families fam1–4, cand_F1–F7 (no hit yet) | Major result: the problem reduces to Case 2 with d ≥ 3, class ≥ 3, non-abelian N. |

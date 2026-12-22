@@ -1,0 +1,6 @@
+
+rank 16 class 3 ab [ 2, 2, 2, 4 ]
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r1_no/one.g:9
+  hN := NaturalHomomorphismByNormalSubgroup(P, N);; Gs := List(MaximalSubgroups(Image(hN)), S -> PreImage(hN, S));;
+                                                                                                          ^^
+M=[ 32, 47 ] N=[ 32, 24 ] Gs=[ [ 64, 91 ], [ 64, 195 ], [ 64, 91 ] ] Gab=[ [ 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 4 ] ] Mab=[ 2, 2, 2, 2 ] Nab=[ 2, 2, 4 ]

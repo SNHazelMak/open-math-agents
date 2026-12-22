@@ -1,0 +1,4 @@
+
+STRUCT 16 case1=26 case2=16 bad=0
+STRUCT 32 case1=232 case2=400 bad=0
+STRUCT 64 case1=2348 case2=7232 bad=0

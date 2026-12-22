@@ -24,6 +24,26 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - Rickard (MO comment): the isomorphism M → N is not induced by any automorphism of P.
 - Abelian P is impossible. Direct factors C_{2^k} reduce away by Krull–Schmidt.
 
+## Round 1 results (proved and verified; see r1_no/draft_1.md and r1_no/review_1.md)
+- **Theorem 4: Case 1 is impossible.** Assume π(K) = π(G), where π is the element-order profile. Then
+  π(K∖N) = π(G∖N), and M∖D ⊆ K∖N with π(M∖D) = π(N∖D). Take x of minimal order n in G∖N. Then x² ∈ N∖D has order
+  n/2, so some element of M∖D ⊆ K∖N has order n/2, and by π(K∖N) = π(G∖N) so does some element of G∖N, a
+  contradiction. Consequently any witness is Case 2, and **d(P) ≥ 3**.
+- Case 2 lemmas: Φ(P)D = K∩N. The minimal order 2^m outside N is attained only in K (even cosets), and minimal-order
+  counts agree across the three pieces G_i∖N.
+- (A) E = {x : x^(2^m) = 1} is not a subgroup, so K is non-abelian. This also kills class ≤ 2 when exp(K') | 2^(m−1).
+- (B) N (hence M) is non-abelian; D is not central.
+- (C) There is no witness with class ≤ 2 and d(P) = 3.
+- (D) With α_i the action of x_i ∈ G_i∖N on B = N/N', |G_i : G_i'| = 2|ker(α_i − 1)|. P/N acts on N^ab trivially
+  or faithfully.
+- **Correction:** abelianization alone does not separate Case 2. SG(128,696) has M ≅ N ≅ SG(32,22) and overgroups
+  SG(64,90), SG(64,61), SG(64,90), all with abelianization C2²×C4.
+- Through order 64, every Case 2 kernel-profile match has exactly one matching pair of overgroup profiles. In
+  SG(128,1614) and SG(128,1615) there are 40 Case 2 matches of both aggregate profile conditions; none has M ≅ N.
+- **Open:** Case 2 in general (class ≥ 3 or d ≥ 4, non-abelian N). Element-order profiles alone are consistent with
+  Case 2, so a disproof must use the actual isomorphism hypotheses: subgroup or Hom counts, characteristic
+  subgroups, or induction.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is in progress (about 10% done, no hit so far).
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

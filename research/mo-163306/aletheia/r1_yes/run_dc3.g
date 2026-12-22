@@ -1,0 +1,1 @@
+Read("derived_check.g");; for id in [1..NumberSmallGroups(128)] do P:=SmallGroup(128,id);; CheckP(P,128,id); n:=Length(Detail);; CheckP2(P,128,id); for d in Detail{[n+1..Length(Detail)]} do Print("DETAIL ",d,"\n"); od; if id mod 200 = 0 then Print("progress ",id," ",Stats,"\n"); fi; od; Print("FINAL ",Stats,"\n"); QUIT;

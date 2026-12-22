@@ -1,0 +1,29 @@
+
+ORDER 8 rec(
+  case1 := 2,
+  case1bad := 0,
+  case2 := 0,
+  case2allG := 0,
+  case2pairs := 0,
+  iso := 0 )
+ORDER 16 rec(
+  case1 := 16,
+  case1bad := 0,
+  case2 := 0,
+  case2allG := 0,
+  case2pairs := 0,
+  iso := 0 )
+ORDER 32 rec(
+  case1 := 138,
+  case1bad := 0,
+  case2 := 80,
+  case2allG := 0,
+  case2pairs := 80,
+  iso := 0 )
+ORDER 64 rec(
+  case1 := 1322,
+  case1bad := 0,
+  case2 := 1344,
+  case2allG := 0,
+  case2pairs := 1344,
+  iso := 0 )

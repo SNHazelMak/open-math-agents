@@ -78,7 +78,7 @@ EvTriples := function(P)
 end;
 
 EvEvaluate := function(P)
-  local ab, Ms, invMs, tt, maxsub, invMax, best, bestsum, tr, invN, mN, invG, mG, s, exact, G;
+  local ab, Ms, invMs, tt, maxsub, invMax, best, bestsum, tr, invN, mN, invG, mG, s, exact, G, c2, j;
   if not IsPcGroup(P) then P := Image(IsomorphismPcGroup(P)); fi;
   if not IsPGroup(P) or PrimePGroup(P) <> 2 then return [0, false, "not a 2-group"]; fi;
   ab := AbelianInvariants(P);
@@ -86,15 +86,31 @@ EvEvaluate := function(P)
   if Length(ab) > 5 then return [10, false, "d(P)>5 too many N"]; fi;
   if IsAbelian(P) then return [10, false, "abelian P is impossible (LR argument)"]; fi;
   if Size(P) <= 256 then return [20, false, "|P|<=256 is excluded by the exhaustive SmallGroups search; need |P|>=512"]; fi;
+  if Length(ab) < 3 then return [20, false, "d(P)=2 forces N=Phi(P) inside K=M*Phi(P) (Case 1), impossible by Theorem 4; need d(P)>=3"]; fi;
+  if Length(ab) = 3 and NilpotencyClassOfGroup(P) <= 2 then return [20, false, "class<=2 with d(P)=3 is impossible (obstruction C); need class>=3 or d>=4"]; fi;
   Ms := EvKernelsToC4(P);
   invMs := List(Ms, EvInv);
   tt := EvTriples(P);
   maxsub := tt[1];
   invMax := [];
-  best := 10; bestsum := "no triple";
+  best := 15; bestsum := "no Case-2 pair (M*N=P) with any C4-kernel M";
   for tr in tt[2] do
+    # Theorem 4: only Case 2 (M*N = P) can give a witness, so only those M count.
+    c2 := Filtered([1..Length(Ms)], j -> Size(ClosureGroup(Ms[j], tr[1])) = Size(P));
+    if c2 = [] then continue; fi;
+    # Obstruction B (Aletheia r1): in Case 2, N (hence M) must be non-abelian.
+    if IsAbelian(tr[1]) then
+      if best <= 15 then best := 16; bestsum := "only Case-2 pairs with abelian N (impossible by obstruction B)"; fi;
+      continue;
+    fi;
+    # Obstruction D (Aletheia r1): P/N acts on N^ab trivially or faithfully (never with image of order 2).
+    if Number(tr[2], i -> IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], tt[1][i]))) = 1 then
+      if best <= 16 then best := 17; bestsum := "only Case-2 pairs where P/N acts on N^ab with image of order 2 (impossible by obstruction D)"; fi;
+      continue;
+    fi;
     invN := EvInv(tr[1]);
-    mN := List(invMs, x -> EvMatch(x, invN));
+    mN := List([1..Length(Ms)], j -> 0);
+    for j in c2 do mN[j] := EvMatch(invMs[j], invN); od;
     invG := List(tr[2], function(i)
       if not IsBound(invMax[i]) then invMax[i] := EvInv(maxsub[i]); fi;
       return invMax[i]; end);
@@ -111,7 +127,7 @@ EvEvaluate := function(P)
     fi;
     if s > best then
       best := s;
-      bestsum := Concatenation("|P|=", String(Size(P)), " d=", String(Length(ab)), " MNmatch=",
+      bestsum := Concatenation("Case2 |P|=", String(Size(P)), " d=", String(Length(ab)), " MNmatch=",
                                String(Float(Maximum(mN))), " Gmatch=", String(Float(mG)));
     fi;
   od;

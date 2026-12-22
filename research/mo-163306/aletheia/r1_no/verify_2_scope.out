@@ -1,0 +1,32 @@
+SCOPE rec(
+  D := 5,
+  K := 20,
+  KN := 10,
+  M := [ 10, 1 ],
+  MN := 20,
+  N := [ 10, 1 ],
+  NcontainedMPhi := false,
+  PM := [ 4, 1 ],
+  PN := [ 4, 2 ],
+  Phi := 1,
+  PhiD := 5,
+  dP := 2,
+  id := [ 40, 12 ],
+  normal := true,
+  order := 40 )
+SCOPE rec(
+  D := 5,
+  K := 40,
+  KN := 10,
+  M := [ 20, 5 ],
+  MN := 80,
+  N := [ 20, 3 ],
+  NcontainedMPhi := false,
+  PM := [ 4, 1 ],
+  PN := [ 4, 2 ],
+  Phi := 1,
+  PhiD := 5,
+  dP := 3,
+  id := [ 80, 50 ],
+  normal := true,
+  order := 80 )
