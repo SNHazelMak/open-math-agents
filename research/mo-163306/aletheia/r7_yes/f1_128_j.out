@@ -1,0 +1,665 @@
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1031
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1036
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1038
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 128, 1072 ] |Aut|=49152 A4=0 nh=0
+FINAL rec(
+  D := 1,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1073
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1082
+TIMEOUT 1083
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1107
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1112
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1115
+TIMEOUT 1116
+DONE [ 128, 1117 ] |Aut|=196608 A4=32 nh=0
+FINAL rec(
+  D := 1,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 0,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 128, 1119 ] |Aut|=196608 A4=32 nh=0
+FINAL rec(
+  D := 1,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1120

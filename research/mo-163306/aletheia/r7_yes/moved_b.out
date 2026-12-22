@@ -1,0 +1,60 @@
+DONE [ 64, 64 ] |Aut|=6144 nh=0 stats=rec(
+  D := 1,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 65 ] |Aut|=12288 nh=0 stats=rec(
+  D := 2,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 73 ] |Aut|=3072 nh=0 stats=rec(
+  D := 3,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 74 ] |Aut|=3072 nh=0 stats=rec(
+  D := 4,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 76 ] |Aut|=3072 nh=0 stats=rec(
+  D := 5,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 77 ] |Aut|=1536 nh=0 stats=rec(
+  D := 6,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 80 ] |Aut|=3072 nh=0 stats=rec(
+  D := 7,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 82 ] |Aut|=10752 nh=0 stats=rec(
+  D := 8,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 126 ] |Aut|=768 nh=0 stats=rec(
+  D := 9,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 9,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )

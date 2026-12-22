@@ -1,0 +1,8 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:182
+  P := Candidate();
+       ^^^^^^^^^
+order [marks, strict nu3, d(X)=2 & [F,X]<=Phi(F) checked]
+PAIR shortlist 3200
+256 [ 32, 32, 0 ] time(ms) 111065
+rec(
+  ("dH1_RN=PhiF:true_RM=PhiH:true_RM=RN:true_RN<J:false_dX2_tTrivMab:false") := 32 )

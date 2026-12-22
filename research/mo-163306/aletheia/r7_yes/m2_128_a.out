@@ -1,0 +1,22 @@
+SEP [ 128, 164 ] nh=1 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 164 ] nh=2 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 164 ] nh=3 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 164 ] nh=4 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 164 ] nh=5 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 164 ] nh=6 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+DONE [ 128, 164 ] |Aut|=98304 nh=6 stats=rec(
+  D := 1,
+  acts := 6,
+  best := 2,
+  built := 6,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 6, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 128, 178 ] |Aut|=98304 nh=0 stats=rec(
+  D := 2,
+  acts := 6,
+  best := 2,
+  built := 6,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 6, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )

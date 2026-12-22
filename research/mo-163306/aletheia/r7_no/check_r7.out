@@ -1,0 +1,29 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:182
+  P := Candidate();
+       ^^^^^^^^^
+order 32 done: rec(
+  Gpat111_Hpat21 := 16,
+  Gpat21_Hpat21 := 64,
+  cfg := 80,
+  ("triv_Md=Nd:true_Gpat21") := 48,
+  trivlines1 := 32,
+  trivlines3 := 48 )
+order 64 done: rec(
+  Gpat111_Hpat21 := 88,
+  Gpat21_Hpat21 := 560,
+  cfg := 648,
+  ("triv_Md=Nd:true_Gpat21") := 352,
+  trivlines0 := 32,
+  trivlines1 := 264,
+  trivlines3 := 352 )
+final: rec(
+  ("CPN=ZN") := 20,
+  Gpat111_Hpat21 := 648,
+  Gpat21_Hpat21 := 5996,
+  cfg := 6644,
+  ("triv_Md=Nd:false_Gpat111") := 8,
+  ("triv_Md=Nd:true_Gpat21") := 3656,
+  trivlines0 := 512,
+  trivlines1 := 2468,
+  trivlines3 := 3664 )

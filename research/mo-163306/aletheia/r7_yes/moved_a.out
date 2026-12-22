@@ -1,0 +1,30 @@
+DONE [ 64, 19 ] |Aut|=1536 nh=0 stats=rec(
+  D := 1,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 56 ] |Aut|=12288 nh=0 stats=rec(
+  D := 2,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 57 ] |Aut|=12288 nh=0 stats=rec(
+  D := 3,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 60 ] |Aut|=12288 nh=0 stats=rec(
+  D := 4,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 4,
+  homs := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )

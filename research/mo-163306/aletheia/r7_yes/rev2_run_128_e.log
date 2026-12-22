@@ -1,0 +1,29 @@
+
+BEGIN run_128_e
+DONE [ 128, 444 ] |Aut|=98304 A4=0 nh=0
+DONE [ 128, 458 ] |Aut|=24576 A4=0 nh=0
+DONE [ 128, 463 ] |Aut|=12288 A4=10 nh=0
+DONE [ 128, 479 ] |Aut|=3072 A4=0 nh=0
+DONE [ 128, 511 ] |Aut|=24576 A4=2 nh=0
+DONE [ 128, 512 ] |Aut|=24576 A4=1 nh=0
+DONE [ 128, 522 ] |Aut|=3072 A4=0 nh=0
+DONE [ 128, 523 ] |Aut|=3072 A4=0 nh=0
+DONE [ 128, 571 ] |Aut|=12288 A4=4 nh=0
+DONE [ 128, 572 ] |Aut|=12288 A4=0 nh=0
+DONE [ 128, 574 ] |Aut|=24576 A4=2 nh=0
+DONE [ 128, 575 ] |Aut|=24576 A4=1 nh=0
+FINAL rec(
+  D := 12,
+  acts := 0,
+  capped := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+END run_128_e
+BEGIN run_128_a
+DONE [ 128, 164 ] |Aut|=98304 A4=2 nh=0
+DONE [ 128, 169 ] |Aut|=24576 A4=0 nh=0
+DONE [ 128, 175 ] |Aut|=12288 A4=0 nh=0
+DONE [ 128, 176 ] |Aut|=24576 A4=0 nh=0
+BOUNDED
+END run_128_a

@@ -1,0 +1,13 @@
+DONE [ 128, 1346 ] |Aut|=98304 A4=2 nh=0
+DONE [ 128, 1347 ] |Aut|=49152 A4=0 nh=0
+DONE [ 128, 1348 ] |Aut|=49152 A4=0 nh=0
+DONE [ 128, 1375 ] |Aut|=12288 A4=0 nh=0
+DONE [ 128, 1376 ] |Aut|=24576 A4=0 nh=0
+DONE [ 128, 1377 ] |Aut|=24576 A4=0 nh=0
+DONE [ 128, 1388 ] |Aut|=98304 A4=1 nh=0
+SEP [ 128, 1389 ] nh=1 stage=2 match=4/9 |P'|=16 |M1'|=16 region=[ true, false, true, true, true ] diff=[ 2, 4, 7, 8, 9 ]
+SEP [ 128, 1389 ] nh=2 stage=2 match=4/9 |P'|=16 |M1'|=16 region=[ true, false, true, true, true ] diff=[ 2, 4, 7, 8, 9 ]
+DONE [ 128, 1389 ] |Aut|=196608 A4=2 nh=2
+SEP [ 128, 1390 ] nh=1 stage=2 match=4/9 |P'|=16 |M1'|=16 region=[ true, false, true, true, true ] diff=[ 2, 4, 7, 8, 9 ]
+SEP [ 128, 1390 ] nh=2 stage=2 match=4/9 |P'|=16 |M1'|=16 region=[ true, false, true, true, true ] diff=[ 2, 4, 7, 8, 9 ]
+DONE [ 128, 1390 ] |Aut|=196608 A4=2 nh=2

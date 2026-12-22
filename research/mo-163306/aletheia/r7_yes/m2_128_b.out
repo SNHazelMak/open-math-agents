@@ -1,0 +1,223 @@
+SEP [ 128, 463 ] nh=1 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, false, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=2 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=3 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=4 ord(al)=2 o(d)=2 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=5 ord(al)=2 o(d)=2 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=6 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=7 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=8 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=9 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=10 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=11 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=12 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=13 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=14 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, false, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=15 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=16 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=17 ord(al)=2 o(d)=2 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=18 ord(al)=2 o(d)=2 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=19 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=20 ord(al)=2 o(d)=4 stage=1 match=0/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=21 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=22 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=23 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=24 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=25 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=26 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=8 N=16
+SEP [ 128, 463 ] nh=27 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=28 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=29 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=30 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=31 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=32 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=33 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=34 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=35 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=36 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=37 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=38 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=39 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=40 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=41 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=42 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=43 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=44 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=45 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=46 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=47 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=48 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=49 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=50 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=51 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=52 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=53 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=54 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=55 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=56 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=57 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=58 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=59 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=60 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=61 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=62 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=63 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=64 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=65 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=66 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=67 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=68 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=69 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, false, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=70 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=71 ord(al)=2 o(d)=4 stage=1 match=1/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=72 ord(al)=2 o(d)=2 stage=1 match=4/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=73 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 463 ] nh=74 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+DONE [ 128, 463 ] |Aut|=12288 nh=74 stats=rec(
+  D := 1,
+  acts := 74,
+  best := 4,
+  built := 74,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 74, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 74,
+  best := 4,
+  built := 74,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 74, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 128, 511 ] nh=1 ord(al)=2 o(d)=2 stage=2 match=4/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 511 ] nh=2 ord(al)=2 o(d)=2 stage=2 match=4/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 511 ] nh=3 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 511 ] nh=4 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+DONE [ 128, 511 ] |Aut|=24576 nh=4 stats=rec(
+  D := 1,
+  acts := 4,
+  best := 4,
+  built := 4,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 2, 2, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 4,
+  best := 4,
+  built := 4,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 2, 2, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 128, 512 ] |Aut|=24576 nh=0 stats=rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 128, 571 ] nh=1 ord(al)=2 o(d)=2 stage=2 match=3/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 571 ] nh=2 ord(al)=2 o(d)=2 stage=2 match=3/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 571 ] nh=3 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 571 ] nh=4 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 571 ] nh=5 ord(al)=2 o(d)=2 stage=2 match=3/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 571 ] nh=6 ord(al)=2 o(d)=2 stage=2 match=3/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 571 ] nh=7 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 571 ] nh=8 ord(al)=2 o(d)=2 stage=1 match=2/9 region=[ true, true, true, true, true ] M1=32 N=16
+DONE [ 128, 571 ] |Aut|=12288 nh=8 stats=rec(
+  D := 1,
+  acts := 8,
+  best := 3,
+  built := 8,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 4, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 8,
+  best := 3,
+  built := 8,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 4, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 128, 574 ] nh=1 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 574 ] nh=2 ord(al)=2 o(d)=2 stage=1 match=3/9 region=[ true, true, true, true, true ] M1=32 N=16
+SEP [ 128, 574 ] nh=3 ord(al)=2 o(d)=2 stage=2 match=4/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+SEP [ 128, 574 ] nh=4 ord(al)=2 o(d)=2 stage=2 match=4/9 region=[ true, true, true, true, true ] M1=[ 2, 2, 8 ] N=[ 2, 2, 2, 4 ]
+DONE [ 128, 574 ] |Aut|=24576 nh=4 stats=rec(
+  D := 1,
+  acts := 4,
+  best := 4,
+  built := 4,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 2, 2, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 4,
+  best := 4,
+  built := 4,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 2, 2, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 128, 575 ] |Aut|=24576 nh=0 stats=rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 128, 999 ] |Aut|=786432 nh=0 stats=rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1005
+TIMEOUT 1009
+TIMEOUT 1014
+TIMEOUT 1346
+DONE [ 128, 1388 ] |Aut|=98304 nh=0 stats=rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+FINAL rec(
+  D := 1,
+  acts := 0,
+  best := 0,
+  built := 0,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+TIMEOUT 1389

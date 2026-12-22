@@ -1,0 +1,376 @@
+SEP [ 64, 201 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=2 stage=1 match=0/9 region=[ false, false, false, true, true ] M1=2 N=4
+SEP [ 64, 201 ] nh=3 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=4 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=5 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 4, 4 ]
+SEP [ 64, 201 ] nh=6 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=7 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=8 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 4, 4 ]
+SEP [ 64, 201 ] nh=9 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=10 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=11 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 4, 4 ]
+SEP [ 64, 201 ] nh=12 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=13 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 201 ] nh=14 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 4, 4 ]
+SEP [ 64, 201 ] nh=15 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+DONE [ 64, 201 ] |Aut|=3072 nh=15 stats=rec(
+  D := 1,
+  homs := 15,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 11, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 202 ] |Aut|=12288 nh=0 stats=rec(
+  D := 2,
+  homs := 15,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 11, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 209 ] |Aut|=6144 nh=0 stats=rec(
+  D := 3,
+  homs := 15,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 11, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 211 ] |Aut|=49152 nh=0 stats=rec(
+  D := 4,
+  homs := 15,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 11, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 224 ] |Aut|=6144 nh=0 stats=rec(
+  D := 5,
+  homs := 15,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 11, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 229 ] |Aut|=1536 nh=0 stats=rec(
+  D := 6,
+  homs := 15,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 11, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 230 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=2 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=3 stage=1 match=0/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=4 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=5 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=6 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=7 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=8 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=9 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=10 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=11 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=12 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=13 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=14 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 230 ] nh=15 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+DONE [ 64, 230 ] |Aut|=3072 nh=15 stats=rec(
+  D := 7,
+  homs := 30,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 26, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 231 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=2 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=3 stage=1 match=0/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=4 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=5 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=6 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=7 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=8 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=9 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=10 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=11 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=12 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=13 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=14 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 231 ] nh=15 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+DONE [ 64, 231 ] |Aut|=3072 nh=15 stats=rec(
+  D := 8,
+  homs := 45,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 41, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 238 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=2 stage=1 match=0/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=3 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=4 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=5 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=6 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=7 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=8 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=9 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=10 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=11 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=12 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=13 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=14 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 238 ] nh=15 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+DONE [ 64, 238 ] |Aut|=3072 nh=15 stats=rec(
+  D := 9,
+  homs := 60,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 56, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 239 ] nh=1 stage=1 match=0/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=2 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=3 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=4 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=5 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=6 stage=1 match=2/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=7 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=8 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=9 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=10 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=11 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=12 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=13 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=14 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 239 ] nh=15 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+DONE [ 64, 239 ] |Aut|=18432 nh=15 stats=rec(
+  D := 10,
+  homs := 75,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 71, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+DONE [ 64, 241 ] |Aut|=1536 nh=0 stats=rec(
+  D := 11,
+  homs := 75,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 71, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 242 ] nh=1 stage=1 match=0/9 region=[ true, false, true, true, true ] M1=4 N=16
+SEP [ 64, 242 ] nh=2 stage=1 match=0/9 region=[ true, false, false, true, true ] M1=4 N=16
+SEP [ 64, 242 ] nh=3 stage=1 match=0/9 region=[ true, false, true, true, true ] M1=4 N=16
+DONE [ 64, 242 ] |Aut|=9216 nh=3 stats=rec(
+  D := 12,
+  homs := 78,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 74, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 245 ] nh=1 stage=1 match=0/9 region=[ true, false, true, true, true ] M1=4 N=16
+SEP [ 64, 245 ] nh=2 stage=1 match=0/9 region=[ true, false, false, true, true ] M1=4 N=16
+SEP [ 64, 245 ] nh=3 stage=1 match=0/9 region=[ true, false, true, true, true ] M1=4 N=16
+DONE [ 64, 245 ] |Aut|=15360 nh=3 stats=rec(
+  D := 13,
+  homs := 81,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 77, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 247 ] nh=1 stage=1 match=1/9 region=[ false, false, true, false, true ] M1=2 N=4
+SEP [ 64, 247 ] nh=2 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 247 ] nh=3 stage=1 match=2/9 region=[ false, true, true, false, true ] M1=8 N=4
+SEP [ 64, 247 ] nh=4 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 247 ] nh=5 stage=1 match=3/9 region=[ false, true, true, false, true ] M1=8 N=4
+SEP [ 64, 247 ] nh=6 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+DONE [ 64, 247 ] |Aut|=6144 nh=6 stats=rec(
+  D := 14,
+  homs := 87,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 83, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 248 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=2 N=4
+SEP [ 64, 248 ] nh=2 stage=1 match=2/9 region=[ false, false, false, true, true ] M1=2 N=4
+DONE [ 64, 248 ] |Aut|=1536 nh=2 stats=rec(
+  D := 15,
+  homs := 89,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 85, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 249 ] nh=1 stage=1 match=2/9 region=[ false, false, false, true, true ] M1=2 N=4
+SEP [ 64, 249 ] nh=2 stage=1 match=1/9 region=[ false, false, false, false, true ] M1=2 N=4
+SEP [ 64, 249 ] nh=3 stage=1 match=1/9 region=[ false, true, true, false, true ] M1=16 N=4
+DONE [ 64, 249 ] |Aut|=1536 nh=3 stats=rec(
+  D := 16,
+  homs := 92,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 88, 4, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 250 ] nh=1 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=2 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=3 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 250 ] nh=4 stage=2 match=4/9 region=[ false, false, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 250 ] nh=5 stage=2 match=4/9 region=[ false, false, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 250 ] nh=6 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 250 ] nh=7 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=8 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=9 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=10 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=11 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=12 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=13 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 250 ] nh=14 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 250 ] nh=15 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+DONE [ 64, 250 ] |Aut|=12288 nh=15 stats=rec(
+  D := 17,
+  homs := 107,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 101, 6, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 251 ] nh=1 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=2 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=3 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=4 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=5 stage=2 match=4/9 region=[ false, false, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 251 ] nh=6 stage=2 match=4/9 region=[ false, false, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 251 ] nh=7 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=8 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=9 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=10 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=11 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=12 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=13 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=14 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=15 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=16 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=17 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 251 ] nh=18 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+DONE [ 64, 251 ] |Aut|=6144 nh=18 stats=rec(
+  D := 18,
+  homs := 125,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 117, 8, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 252 ] nh=1 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=2 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=3 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 252 ] nh=4 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=5 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=6 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 252 ] nh=7 stage=2 match=4/9 region=[ false, false, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 252 ] nh=8 stage=2 match=4/9 region=[ false, false, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 252 ] nh=9 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=10 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=11 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=12 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=13 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 252 ] nh=14 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 252 ] nh=15 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=16 N=4
+DONE [ 64, 252 ] |Aut|=12288 nh=15 stats=rec(
+  D := 19,
+  homs := 140,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 130, 10, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 257 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 257 ] nh=2 stage=2 match=4/9 region=[ false, false, false, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 257 ] nh=3 stage=2 match=4/9 region=[ false, false, false, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+DONE [ 64, 257 ] |Aut|=768 nh=3 stats=rec(
+  D := 20,
+  homs := 143,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 131, 12, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 258 ] nh=1 stage=2 match=4/9 region=[ false, false, false, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 258 ] nh=2 stage=2 match=4/9 region=[ false, false, false, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+DONE [ 64, 258 ] |Aut|=384 nh=2 stats=rec(
+  D := 21,
+  homs := 145,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 131, 14, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 259 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 259 ] nh=2 stage=2 match=4/9 region=[ false, false, false, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 259 ] nh=3 stage=2 match=4/9 region=[ false, false, false, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+DONE [ 64, 259 ] |Aut|=768 nh=3 stats=rec(
+  D := 22,
+  homs := 148,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 132, 16, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 261 ] nh=1 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 261 ] nh=2 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 261 ] nh=3 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 261 ] nh=4 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 261 ] nh=5 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 261 ] nh=6 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 261 ] nh=7 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 261 ] nh=8 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 261 ] nh=9 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 261 ] nh=10 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 261 ] nh=11 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 261 ] nh=12 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 261 ] nh=13 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 261 ] nh=14 stage=1 match=1/9 region=[ false, false, true, false, true ] M1=2 N=4
+SEP [ 64, 261 ] nh=15 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 261 ] nh=16 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=17 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=18 stage=2 match=3/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 261 ] nh=19 stage=2 match=2/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 261 ] nh=20 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=21 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=22 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=23 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=24 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=25 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=26 stage=1 match=3/9 region=[ false, true, true, false, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=27 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=28 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=29 stage=2 match=3/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 261 ] nh=30 stage=2 match=2/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 261 ] nh=31 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=32 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=33 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=34 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=35 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=36 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=37 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=38 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=39 stage=1 match=3/9 region=[ false, true, true, false, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=40 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=41 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 261 ] nh=42 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+DONE [ 64, 261 ] |Aut|=688128 nh=42 stats=rec(
+  D := 23,
+  homs := 190,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 168, 22, 0, 0, 0, 0, 0, 0, 0, 0 ] )
+SEP [ 64, 262 ] nh=1 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=2 N=4
+SEP [ 64, 262 ] nh=2 stage=1 match=1/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=3 stage=1 match=0/9 region=[ false, false, false, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=4 stage=2 match=3/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=5 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=6 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=7 stage=2 match=3/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=8 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=9 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=10 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=11 stage=2 match=2/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=12 stage=2 match=3/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=13 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=14 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=15 stage=1 match=3/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=16 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=17 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=18 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=19 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 262 ] nh=20 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 262 ] nh=21 stage=1 match=1/9 region=[ false, false, true, true, true ] M1=2 N=4
+SEP [ 64, 262 ] nh=22 stage=2 match=3/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=23 stage=2 match=2/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=24 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=25 stage=1 match=4/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=26 stage=1 match=4/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=27 stage=1 match=2/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=28 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=29 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=30 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+SEP [ 64, 262 ] nh=31 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=32 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=33 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 262 ] nh=34 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=4
+SEP [ 64, 262 ] nh=35 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=16 N=8
+SEP [ 64, 262 ] nh=36 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=37 stage=1 match=0/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=38 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=39 stage=1 match=1/9 region=[ false, true, true, true, true ] M1=8 N=4
+SEP [ 64, 262 ] nh=40 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=41 stage=1 match=0/9 region=[ false, false, true, true, true ] M1=4 N=8
+SEP [ 64, 262 ] nh=42 stage=2 match=1/9 region=[ false, true, true, true, true ] M1=[ 2, 2, 2, 2, 2, 2 ] N=[ 2, 2, 2, 2, 4 ]
+DONE [ 64, 262 ] |Aut|=2064384 nh=42 stats=rec(
+  D := 24,
+  homs := 232,
+  invmatch := 0,
+  iso := 0,
+  sep := [ 202, 30, 0, 0, 0, 0, 0, 0, 0, 0 ] )
