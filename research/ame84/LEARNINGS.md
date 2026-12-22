@@ -997,3 +997,5 @@ Last literature check: 2026-12-22
 For k=4, 30 of 32 nonlinear visits failed rooted colouring and 2 failed the exact phase solve. **Streaks: approach #9 = 1, overall 19.**
 **Round 2** `885f9caf` (limit 1,200): Goal A is an exhaustive classification of k=2 supports up to symmetry (an exact negative result, ideally with DRAT proofs); Goal B is a deeper k=4 search.
 Spend about 40,024 plus in-flight ≤1,200.
+
+**2026-12-22 03:10 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged (live 0, forum 0); open PRs are the known ones. No hits. Search `885f9caf` at about 105 of 150 minutes: 53 frames; k=4 has 1,273 even-intersection supports, of which 1,161 failed rooted colouring and 100 failed the exact phase solve; 18 k=4 frames were exhausted; k=2 was mostly budget-limited (48 of 52). One DRAT proof was written (satcheck.jsonl). Proof lane idle. Spend about 40,024 plus in-flight.
