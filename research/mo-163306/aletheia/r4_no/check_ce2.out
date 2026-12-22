@@ -1,0 +1,5 @@
+
+after 32: configs=352 c2MN=352 [all,none,unequal]=[ 352, 0, 0 ] bad=0
+after 64: configs=6016 c2MN=5888 [all,none,unequal]=[ 5824, 0, 64 ] bad=0
+time limit at id 998
+after 128: configs=10216 c2MN=8992 [all,none,unequal]=[ 8176, 0, 816 ] bad=0

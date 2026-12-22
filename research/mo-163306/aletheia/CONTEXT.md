@@ -97,7 +97,7 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
   - mixed products with |B| ≥ 128 or decomposable B.
 
 ## Computational evidence (GAP SmallGroups, exhaustive)
-- No witness for |P| ≤ 256. Order 512 is about 96% done (5,067 of about 5,250 blocks), with no hit.
+- No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the
   other two in 17,132 cases; all three are distinct in 655 cases.
   - In Case 1 (11,136 cases) the odd one is always K = MN.
