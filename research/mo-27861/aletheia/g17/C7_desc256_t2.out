@@ -1,0 +1,6 @@
+PARENT 256 16782 EXT 512
+DONEPARENT 256 16782 reps 512 unique-codes 512
+PARENT 256 16821 EXT 256
+DONEPARENT 256 16821 reps 768 unique-codes 768
+SUMMARY n=256 parents=2 reps=768 unique=768 hits=0
+HITS [  ]

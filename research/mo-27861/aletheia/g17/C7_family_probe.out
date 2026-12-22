@@ -1,0 +1,18 @@
+N 4 P 32 CL 3 Z [ 2, 2 ] AB [ 2, 4 ] ISO512 false
+AUT 64 EQUAL false
+N 8 P 64 CL 3 Z [ 8 ] AB [ 2, 8 ] ISO512 false
+AUT 64 EQUAL true
+N 16 P 128 CL 3 Z [ 16 ] AB [ 2, 16 ] ISO512 false
+AUT 128 EQUAL true
+N 32 P 256 CL 3 Z [ 32 ] AB [ 2, 32 ] ISO512 false
+AUT 256 EQUAL true
+N 64 P 512 CL 3 Z [ 64 ] AB [ 2, 64 ] ISO512 true
+AUT 512 EQUAL true
+N 128 P 1024 CL 3 Z [ 128 ] AB [ 2, 128 ] ISO512 false
+AUT 1024 EQUAL true
+N 256 P 2048 CL 3 Z [ 256 ] AB [ 2, 256 ] ISO512 false
+AUT 2048 EQUAL true
+N 512 P 4096 CL 3 Z [ 512 ] AB [ 2, 512 ] ISO512 false
+AUT 4096 EQUAL true
+N 1024 P 8192 CL 3 Z [ 1024 ] AB [ 2, 1024 ] ISO512 false
+AUT 8192 EQUAL true

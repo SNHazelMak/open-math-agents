@@ -1,0 +1,291 @@
+#I  polymake command not found. Please set POLYMAKE_COMMAND by hand
+#I  HAP warning: Set DISPLAY_PATH manually if needed.
+#I  HAP warning: Set BROWSER_PATH manually if needed.
+#I  HAP warning: Set ASY_PATH manually if needed.
+Cocycle [ "BlowUpCocycleSQ", "CONextCocycles", "CR_ChainMapFromCocycle", 
+  "CR_CocyclesAndCoboundaries", "CR_IntegralClassToCocycle", 
+  "CR_IntegralCocycleToClass", "Cocycle", "CocycleCondition", 
+  "CocycleConjugateComplement", "CocycleInfo", "CocycleSQ", "Cocycles", 
+  "EvaluateCocycle", "FpGroupCocycle", "HAP_CocyclesAndCoboundaries", 
+  "HAP_CocyclesAndCoboundariesModP", "HAP_IntegralClassToCocycle", 
+  "HAP_IntegralCocycleToClass", "HasCocycle", "HasIsStandard2Cocycle", 
+  "HasIsStandardNCocycle", "IntTwoCocycleSystemCR", "IsStandard2Cocycle", 
+  "IsStandardNCocycle", "OCOneCocycles", "OneCocycles", "OneCocyclesCR", 
+  "OneCocyclesEX", "OneCocyclesSG", "OneCocyclesVector", "SetCocycle", 
+  "SetIsStandard2Cocycle", "SetIsStandardNCocycle", "StabilizerOfCocycle", 
+  "Standard2Cocycle", "StandardCocycle", "StandardNCocycle", "TwoCocycles", 
+  "TwoCocyclesCR", "TwoCocyclesSQ" ]
+Extension [ "AddSExtension", "AlgebraicExtension", "AlgebraicExtensionNC", 
+  "AllActionsForTorsionFreeExtension", 
+  "CharacterTableOfCommonCentralExtension", 
+  "CharacterTableSortedWRTCentralExtension", "CollectEquivExtensions", 
+  "ComputedCyclicExtensionsTom", "CyclicExtensionsTom", 
+  "CyclicExtensionsTomOp", "Extension", "ExtensionCR", "ExtensionClassesCR", 
+  "ExtensionInfoCharacterTable", "ExtensionModule", "ExtensionNC", 
+  "ExtensionOnBlocks", "ExtensionRepresentatives", "ExtensionSQ", 
+  "Extensions", "ExtensionsCR", "ExtensionsOfModule", "FieldExtension", 
+  "HasComputedCyclicExtensionsTom", "HasCyclicExtensionsTom", 
+  "HasExtensionInfoCharacterTable", "HasExtensionOfType", 
+  "HasHnnExtensionInfo", "HasIsCentralExtension2DimensionalGroup", 
+  "HasIsHnnExtension", "HasMinimalCentreExtension", "HasModuleOfExtension", 
+  "HasSchurExtension", "HasSchurExtensionEpimorphism", 
+  "HasTorsionFreeExtension", "HnnExtension", "HnnExtensionInfo", 
+  "IBrOfExtensionBySingularAutomorphism", "InduceMatricesAndExtension", 
+  "IrreduciblesForCharacterTableOfCommonCentralExtension", 
+  "IsAlgebraicExtension", "IsAlgebraicExtensionDefaultRep", 
+  "IsAlgebraicExtensionPolynomialRing", "IsCanonicalBasisAlgebraicExtension", 
+  "IsCentralExtension2DimensionalGroup", "IsHnnExtension", 
+  "IsKernelExtensionAvailable", "IsPadicExtensionNumber", 
+  "IsPadicExtensionNumberFamily", "LatticeByCyclicExtension", 
+  "LoadKernelExtension", "ModuleOfExtension", "NonSplitExtensions", 
+  "NonsplitExtension", "PadicExtensionNumberFamily", 
+  "PcGroupExtensionByMatrixAction", "ResolutionExtension", 
+  "ResolutionFiniteExtension", "SchurExtension", "SchurExtensionEpimorphism", 
+  "SetComputedCyclicExtensionsTom", "SetCyclicExtensionsTom", 
+  "SetExtensionInfoCharacterTable", "SetHnnExtensionInfo", 
+  "SetIsCentralExtension2DimensionalGroup", "SetIsHnnExtension", 
+  "SetModuleOfExtension", "SetSchurExtension", "SetSchurExtensionEpimorphism",
+  "SplitExtension", "SplitExtensionByAutomorphisms", "SplitExtensionCHR", 
+  "SplitExtensionPcpGroup", "TomExtensionNames", "XModByCentralExtension", 
+  "_ExtensionWithTowerBasis" ]
+Cohomology [ "COAffineCohomologyAction", "COCohomologyAction", 
+  "CR_IntegralCohomology", "Cohomology", "CohomologyClass", 
+  "CohomologyHomomorphism", "CohomologyHomomorphismOfRepresentation", 
+  "CohomologyModule", "CohomologyModule_AsAutModule", "CohomologyModule_Gmap",
+  "CohomologyPrimePart", "CohomologyRing", "CohomologyRingOfSimplicialComplex"
+    , "CohomologySimplicialFreeAbelianGroup", 
+  "ConnectingCohomologyHomomorphism", "CuspidalCohomologyHomomorphism", 
+  "E1CohomologyPage", "FirstCohomologyDimension", "GroupCohomology", 
+  "HAPPRIME_CohomologyRingWithoutResolution", 
+  "HAP_FunctorialModPCohomologyRing", "HAP_IntegralCohomology", 
+  "IntegralCohomology", "IntegralCohomologyGenerators", 
+  "IntegralCohomologyOfCochainComplex", "ListOneCohomology", 
+  "Mod2CohomologyRingPresentation", "ModPCohomologyGenerators", 
+  "ModPCohomologyPresentationBounds", "ModPCohomologyRing", 
+  "ModPCohomologyRing_alt", "ModPCohomologyRing_part_1", 
+  "ModPCohomologyRing_part_2", "ModularCohomology", "OneCohomologyCR", 
+  "OneCohomologyEX", "OneCohomologySG", 
+  "PersistentCohomologyOfQuotientGroupSeries", "SecondCohomologyDimension", 
+  "TwoCohomology", "TwoCohomologyCR", "TwoCohomologyGeneric", 
+  "TwoCohomologyModCR", "TwoCohomologySQ", "TwoCohomologyTrivialModule" ]
+Homology [ "BocksteinHomology", "COAffineCohomologyAction", 
+  "COCohomologyAction", "CR_IntegralCohomology", "Cohomology", 
+  "CohomologyClass", "CohomologyHomomorphism", 
+  "CohomologyHomomorphismOfRepresentation", "CohomologyModule", 
+  "CohomologyModule_AsAutModule", "CohomologyModule_Gmap", 
+  "CohomologyPrimePart", "CohomologyRing", "CohomologyRingOfSimplicialComplex"
+    , "CohomologySimplicialFreeAbelianGroup", 
+  "ConnectingCohomologyHomomorphism", "CuspidalCohomologyHomomorphism", 
+  "E1CohomologyPage", "E1HomologyPage", "FirstCohomologyDimension", 
+  "FirstHomologyCoveringCokernels", "FirstHomologySimplicialTwoComplex", 
+  "Gamma0_SL3ZTopRationalHomology", "GroupCohomology", "GroupHomology", 
+  "GroupHomologyOfCommutativeDiagram", 
+  "HAPPRIME_CohomologyRingWithoutResolution", 
+  "HAP_FunctorialModPCohomologyRing", "HAP_IntegralCohomology", "Homology", 
+  "HomologyOfDerivation", "HomologyOfPureCubicalComplex", "HomologyPb", 
+  "HomologyPbs", "HomologyPrimePart", "HomologySimplicialFreeAbelianGroup", 
+  "HomologyVectorSpace", "InfoHomology", "IntegralCellularHomology", 
+  "IntegralCohomology", "IntegralCohomologyGenerators", 
+  "IntegralCohomologyOfCochainComplex", "IntegralHomology", 
+  "IntegralHomologyOfChainComplex", "LeibnizAlgebraHomology", 
+  "LieAlgebraHomology", "ListOneCohomology", "Mod2CohomologyRingPresentation",
+  "ModPCohomologyGenerators", "ModPCohomologyPresentationBounds", 
+  "ModPCohomologyRing", "ModPCohomologyRing_alt", "ModPCohomologyRing_part_1",
+  "ModPCohomologyRing_part_2", "ModularCohomology", "ModularHomology", 
+  "NumberGeneratorsOfGroupHomology", "OneCohomologyCR", "OneCohomologyEX", 
+  "OneCohomologySG", "PersistentCohomologyOfQuotientGroupSeries", 
+  "PersistentHomology", "PersistentHomologyOfCommutativeDiagramOfPGroups", 
+  "PersistentHomologyOfCrossedModule", 
+  "PersistentHomologyOfFilteredChainComplex", 
+  "PersistentHomologyOfFilteredPureCubicalComplex", 
+  "PersistentHomologyOfFilteredPureCubicalComplex_alt", 
+  "PersistentHomologyOfFilteredSparseChainComplex", 
+  "PersistentHomologyOfPureCubicalComplex", 
+  "PersistentHomologyOfPureCubicalComplex_Alt", 
+  "PersistentHomologyOfQuotientGroupSeries", 
+  "PersistentHomologyOfQuotientGroupSeries_Int", 
+  "PersistentHomologyOfSubGroupSeries", "RankHomologyPGroup", 
+  "RankPrimeHomology", "RelativeGroupHomology", "RipsHomology", 
+  "SecondCohomologyDimension", "TwoCohomology", "TwoCohomologyCR", 
+  "TwoCohomologyGeneric", "TwoCohomologyModCR", "TwoCohomologySQ", 
+  "TwoCohomologyTrivialModule", "ZZPersistentHomologyOfPureCubicalComplex" ]
+Resolution [ "BarResolutionEquivalence", "ConjugatedResolution", 
+  "EquivariantCWComplexToResolution", "ExtendResolutionPrimePowerGroupAutoMem"
+    , "ExtendResolutionPrimePowerGroupRadical", "FreeGResolution", 
+  "FreeZGResolution", "GeneratorsOfModuleOfResolution_LargeGroupRep", 
+  "GraphOfResolutions", "GraphOfResolutionsDisplay", "GraphOfResolutionsTest",
+  "GraphOfResolutionsToGroups", "GroupOfResolution", "GroupRingOfResolution", 
+  "HAPPRIME_CohomologyRingWithoutResolution", 
+  "HAP_ResolutionAbelianGroupFromInvariants", "HapLargeGroupResolution", 
+  "HapNonFreeResolution", "HapResolution", "HapResolutionFamily", 
+  "IsHapLargeGroupResolutionRep", "IsHapNonFreeResolution", "IsHapResolution",
+  "IsHapResolutionRep", "NonFreeResolutionFiniteSubgroup", 
+  "PegSolitaireSolutions", "PositionInGroupOfResolution", 
+  "PositionInGroupOfResolutionNC", "PresentationOfResolution", 
+  "PresentationOfResolution_alt", "RadicalSeriesOfResolution", "Resolution", 
+  "ResolutionAbelianBianchiSubgroup", "ResolutionAbelianGroup", 
+  "ResolutionAbelianGroup_alt", "ResolutionAbelianPcpGroup", 
+  "ResolutionAffineCrystGroup", "ResolutionAlmostCrystalGroup", 
+  "ResolutionAlmostCrystalQuotient", "ResolutionArithmeticGroup", 
+  "ResolutionArtinGroup", "ResolutionArtinGroup_spherical", 
+  "ResolutionAsphericalPresentation", "ResolutionBieberbachGroup", 
+  "ResolutionBoundaryOfWord", "ResolutionBoundaryOfWordOnRight", 
+  "ResolutionCoxeterGroup", "ResolutionCubicalCrystGroup", 
+  "ResolutionDirectProduct", "ResolutionDirectProductLazy", 
+  "ResolutionExtension", "ResolutionFiniteCcGroup", 
+  "ResolutionFiniteCyclicGroup", "ResolutionFiniteDirectProduct", 
+  "ResolutionFiniteExtension", "ResolutionFiniteGroup", 
+  "ResolutionFiniteSubgroup", "ResolutionFpGModule", 
+  "ResolutionFromFLandBoundary", "ResolutionGL2QuadraticIntegers", 
+  "ResolutionGL3QuadraticIntegers", "ResolutionGTree", 
+  "ResolutionGenericGroup", "ResolutionGraphOfGroups", 
+  "ResolutionInfiniteCcGroup", "ResolutionInfiniteCyclicGroup", 
+  "ResolutionIsomorphismGroup", "ResolutionLength", "ResolutionModuleRank", 
+  "ResolutionNilpotentGroup", "ResolutionNormalSeries", 
+  "ResolutionPGL2QuadraticIntegers", "ResolutionPGL3QuadraticIntegers", 
+  "ResolutionPSL2QuadraticIntegers", "ResolutionPrimePowerGroup", 
+  "ResolutionPrimePowerGroupAutoMem", "ResolutionPrimePowerGroupSparse", 
+  "ResolutionSL2QuadraticIntegers", "ResolutionSL2Z", 
+  "ResolutionSL2ZConjugated", "ResolutionSL2ZInvertedInteger", 
+  "ResolutionSL2Z_alt", "ResolutionSmallFpGroup", "ResolutionSmallGroup", 
+  "ResolutionSpaceGroup", "ResolutionSubgroup", "ResolutionSubnormalSeries", 
+  "ResolutionToEquivariantCWComplex", "ResolutionToResolutionOfFpGroup", 
+  "SL2ZResolution", "SL2ZResolution_alt", 
+  "TensorNonFreeResolutionWithRationals", "TietzeReducedResolution", 
+  "TreeOfResolutionsToContractibleGcomplex", "TreeOfResolutionsToSL2Zcomplex",
+  "TwistedResolution" ]
+Cover [ "AddInfoCover", "AgOrbitCover", "AllComplementsCover", 
+  "AutomorphismActionCover", "ChainComplexOfUniversalCover", 
+  "CharTableDoubleCoverAlternating", "CharTableDoubleCoverSymmetric", 
+  "CharValueDoubleCoverSymmetric", "CodeCover", "CollectorCentralCover", 
+  "ComplementCover", "ComputedCoveringSubgroups", "CoverByResidueClasses", 
+  "CoverCode", "CoverHomomorphism", "CoverOf", "CoverOfUnimodularPairs", 
+  "CoverageLineByLine", "CoveringGroup", "CoveringSubgroup", 
+  "CoveringSubgroupOp", "CoveringTriplesCharacters", "CoversByResidueClasses",
+  "DIGRAPHS_CheckDocCoverage", "DoubleCoverOfAlternatingGroup", 
+  "EUnitaryInverseCover", "EpimorphismSchurCover", 
+  "FirstHomologyCoveringCokernels", "GRAPE_CliqueCovering", 
+  "GRAPE_ExactSetCover", "GRAPE_MinimumCliqueCovering", "GlasbyCover", 
+  "HasComputedCoveringSubgroups", "HasCoverHomomorphism", "HasCoverOf", 
+  "HasCoveringSubgroup", "HasEUnitaryInverseCover", 
+  "HasEpimorphismSchurCover", "HasIsLieCover", "HasLieCover", 
+  "HasProjectiveCoverOf", "HasSchurCover", "HasSchurCovering", 
+  "HybridOrbitCover", "InducedAutCover", "IsLieCover", 
+  "LeibnizQuasiCoveringHomomorphism", "LieCover", "LieCoveringHomomorphism", 
+  "LiftAutorphismToLieCover", "LiftIsomorphismToLieCover", 
+  "LiftNLAutGrpToLieCover", "NerveOfCover", "PCover", "ProjectiveCoverOf", 
+  "SchurCover", "SchurCoverFP", "SchurCoverOfSymmetricGroup", "SchurCovering",
+  "SchurCovers", "SetComputedCoveringSubgroups", "SetCoverHomomorphism", 
+  "SetCoverOf", "SetCoveringSubgroup", "SetEUnitaryInverseCover", 
+  "SetEpimorphismSchurCover", "SetIsLieCover", "SetLieCover", 
+  "SetProjectiveCoverOf", "SetSchurCover", "SetSchurCovering", 
+  "UncoverageLineByLine", "UniversalCover", "_IMAGES_FORCE_DISCOVERY" ]
+OP Extension <Operation "Extension">
+OP TwoCohomologyTrivialModule function ( arg... )
+    local G, d, m, C, c;
+    G := arg[1];
+    d := arg[2];
+    if Length( arg ) = 2 then
+        m := List( Igs( G ), function ( x )
+                return IdentityMat( d );
+            end );
+    elif Length( arg ) = 3 then
+        m := List( Igs( G ), function ( x )
+                return IdentityMat( d, arg[3] );
+            end );
+    fi;
+    C := CRRecordByMats( G, m );
+    c := TwoCohomologyCR( C );
+    return c.factor.rels;
+end
+OP ExtensionClassesCR function ( C )
+    local cc, elms;
+    cc := TwoCohomologyCR( C );
+    if IsBool( cc ) then
+        return [  ];
+    fi;
+    if ForAny( cc.factor.rels, function ( x )
+              return x = 0;
+          end ) then
+        Print( "infinitely many extensions \n" );
+        return fail;
+    fi;
+    if Length( cc.factor.rels ) = 0 then
+        return [ ExtensionCR( C, false ) ];
+    fi;
+    elms := ExponentsByRels( cc.factor.rels );
+    if C.char > 0 then
+        elms := elms * One( C.field );
+    fi;
+    return List( elms, function ( x )
+            return ExtensionCR( C, IntVector( x * cc.factor.prei ) );
+        end );
+end
+OP Extensions <Operation "Extensions">
+PCP [ "ACPcpGroupDim3Nr01", "ACPcpGroupDim3Nr02", "ACPcpGroupDim3Nr03", 
+  "ACPcpGroupDim3Nr04", "ACPcpGroupDim3Nr05", "ACPcpGroupDim3Nr06", 
+  "ACPcpGroupDim3Nr07", "ACPcpGroupDim3Nr08", "ACPcpGroupDim3Nr09", 
+  "ACPcpGroupDim3Nr10", "ACPcpGroupDim3Nr11", "ACPcpGroupDim3Nr12", 
+  "ACPcpGroupDim3Nr13", "ACPcpGroupDim3Nr14", "ACPcpGroupDim3Nr15", 
+  "ACPcpGroupDim3Nr16", "ACPcpGroupDim3Nr17", "ACPcpGroupDim4Nr001", 
+  "ACPcpGroupDim4Nr002", "ACPcpGroupDim4Nr003", "ACPcpGroupDim4Nr004", 
+  "ACPcpGroupDim4Nr004b", "ACPcpGroupDim4Nr005", "ACPcpGroupDim4Nr006", 
+  "ACPcpGroupDim4Nr007", "ACPcpGroupDim4Nr007b", "ACPcpGroupDim4Nr008", 
+  "ACPcpGroupDim4Nr009", "ACPcpGroupDim4Nr009b", "ACPcpGroupDim4Nr010", 
+  "ACPcpGroupDim4Nr011", "ACPcpGroupDim4Nr012", "ACPcpGroupDim4Nr013", 
+  "ACPcpGroupDim4Nr014", "ACPcpGroupDim4Nr014b", "ACPcpGroupDim4Nr015", 
+  "ACPcpGroupDim4Nr018", "ACPcpGroupDim4Nr019", "ACPcpGroupDim4Nr019b", 
+  "ACPcpGroupDim4Nr019c", "ACPcpGroupDim4Nr026", "ACPcpGroupDim4Nr027", 
+  "ACPcpGroupDim4Nr029", "ACPcpGroupDim4Nr029b", "ACPcpGroupDim4Nr029c", 
+  "ACPcpGroupDim4Nr030", "ACPcpGroupDim4Nr031", "ACPcpGroupDim4Nr032", 
+  "ACPcpGroupDim4Nr033", "ACPcpGroupDim4Nr033b", "ACPcpGroupDim4Nr033c", 
+  "ACPcpGroupDim4Nr034", "ACPcpGroupDim4Nr036", "ACPcpGroupDim4Nr037", 
+  "ACPcpGroupDim4Nr041", "ACPcpGroupDim4Nr043", "ACPcpGroupDim4Nr045", 
+  "ACPcpGroupDim4Nr055", "ACPcpGroupDim4Nr056", "ACPcpGroupDim4Nr058", 
+  "ACPcpGroupDim4Nr060", "ACPcpGroupDim4Nr061", "ACPcpGroupDim4Nr061b", 
+  "ACPcpGroupDim4Nr061c", "ACPcpGroupDim4Nr062", "ACPcpGroupDim4Nr075", 
+  "ACPcpGroupDim4Nr076", "ACPcpGroupDim4Nr077", "ACPcpGroupDim4Nr079", 
+  "ACPcpGroupDim4Nr080", "ACPcpGroupDim4Nr081", "ACPcpGroupDim4Nr082", 
+  "ACPcpGroupDim4Nr083", "ACPcpGroupDim4Nr084", "ACPcpGroupDim4Nr085", 
+  "ACPcpGroupDim4Nr086", "ACPcpGroupDim4Nr087", "ACPcpGroupDim4Nr088", 
+  "ACPcpGroupDim4Nr103", "ACPcpGroupDim4Nr104", "ACPcpGroupDim4Nr106", 
+  "ACPcpGroupDim4Nr110", "ACPcpGroupDim4Nr114", "ACPcpGroupDim4Nr143", 
+  "ACPcpGroupDim4Nr144", "ACPcpGroupDim4Nr146", "ACPcpGroupDim4Nr147", 
+  "ACPcpGroupDim4Nr148", "ACPcpGroupDim4Nr158", "ACPcpGroupDim4Nr159", 
+  "ACPcpGroupDim4Nr161", "ACPcpGroupDim4Nr168", "ACPcpGroupDim4Nr169", 
+  "ACPcpGroupDim4Nr172", "ACPcpGroupDim4Nr173", "ACPcpGroupDim4Nr174", 
+  "ACPcpGroupDim4Nr175", "ACPcpGroupDim4Nr176", "ACPcpGroupDim4Nr184", 
+  "ACPcpGroupDim4NrB1", "ACPcpGroupDim4NrB2", "ACPcpGroupDim4NrB3", 
+  "ACPcpGroupDim4NrB3b", "ACPcpGroupDim4NrB3c", "ACPcpGroupDim4NrB4", 
+  "ACPcpGroupDim4NrB4b", "ACPcpGroupDim4NrB5", "ACPcpGroupDim4NrB5b", 
+  "ACPcpGroupDim4NrB7", "ACPcpGroupDim4NrB7b", "ACPcpGroupDim4NrB8", 
+  "ACPcpGroupDim4NrB8b", "AbelianPcpGroup", "AlmostCrystallographicPcpGroup", 
+  "BettiNumberPcpGroup", "BurdeGrunewaldPcpGroup", 
+  "CentralizerNilpotentPcpGroup", "CentralizerPcpGroup", 
+  "CentreNilpotentPcpGroup", "CentrePcpGroup", 
+  "ComputeIndependentGeneratorsOfAbelianPcpGroup", "DihedralPcpGroup", 
+  "DisplayPcpGroup", "ExampleOfMetabelianPcpGroup", "ExamplesOfSomePcpGroups",
+  "ExponentAbelianPcpGroup", "FCCentrePcpGroup", "GapInputPcpGroup", 
+  "HasIsFromAffineCrystGroupToPcpGroup", "HasIsomorphismPcpGroup", 
+  "HasPcpGroupByEfaSeries", "HeisenbergPcpGroup", "IdPcpGroup", 
+  "InfiniteMetacyclicPcpGroup", "IsFromAffineCrystGroupToPcpGroup", 
+  "IsPcpGroup", "IsomorphismPcpGroup", 
+  "IsomorphismPcpGroupFromFpGroupWithPcPres", 
+  "IsomorphismUpperUnitriMatGroupPcpGroup", "LowIndexSubgroupClassesPcpGroup",
+  "MaximalOrderByUnitsPcpGroup", "MinimalGeneratingSetNilpotentPcpGroup", 
+  "NormalTorsionSubgroupPcpGroup", "NormalizerPcpGroup", 
+  "NqPcpGroupByCollector", "NqPcpGroupByNqOutput", "OmegaAbelianPcpGroup", 
+  "POL_PcpGroupByMatGroup_finite", "POL_PcpGroupByMatGroup_infinite", 
+  "POL_SubgroupUnitriangularPcpGroup_Mod", "POL_UnitriangularPcpGroup", 
+  "PcGroupToPcpGroup", "PcpGroupByCollector", "PcpGroupByCollectorNC", 
+  "PcpGroupByEfaPcps", "PcpGroupByEfaSeries", "PcpGroupByMatGroup", 
+  "PcpGroupByPcp", "PcpGroupByPcps", "PcpGroupBySeries", 
+  "PcpGroupFpGroupPcPres", "PcpGroupToFpGroup", "PcpGroupToPcGroup", 
+  "ProductPcpGroups", "RandomCentralizerPcpGroup", "RandomNormalizerPcpGroup",
+  "RefinedPcpGroup", "ResolutionAbelianPcpGroup", "SchurMultPcpGroup", 
+  "SetIsFromAffineCrystGroupToPcpGroup", "SetIsomorphismPcpGroup", 
+  "SetPcpGroupByEfaSeries", "SpaceGroupPcpGroup", "SplitExtensionPcpGroup", 
+  "SubgroupUnitriangularPcpGroup", "TorsionSubgroupAbelianPcpGroup", 
+  "TorsionSubgroupNilpotentPcpGroup", "TorsionSubgroupPcpGroup", 
+  "UnitriangularPcpGroup", "UpperCentralSeriesNilpotentPcpGroup", 
+  "UpperCentralSeriesPcpGroup" ]

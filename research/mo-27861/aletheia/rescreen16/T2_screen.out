@@ -1,0 +1,17 @@
+SELFTEST OK
+64_85 data: rec(
+  bound := 5,
+  cB := 5,
+  dB := 5,
+  h := 3,
+  hyp := true,
+  m := 6,
+  size := 1024,
+  t := 1 )
+order 4 done: tested=6 hyp=1 tight=1 nontrivMax=1
+order 8 done: tested=26 hyp=1 tight=1 nontrivMax=1
+order 16 done: tested=91 hyp=1 tight=1 nontrivMax=1
+order 32 done: tested=341 hyp=14 tight=3 nontrivMax=5
+order 64 done: tested=1671 hyp=79 tight=8 nontrivMax=40
+order 128 sample done: tested=5551 hyp=210 tight=15 nontrivMax=109
+SCREEN PASS

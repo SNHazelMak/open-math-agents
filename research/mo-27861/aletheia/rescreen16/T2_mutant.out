@@ -1,0 +1,3 @@
+SELFTEST OK
+violation 64_85 Syl |B|=1024 m=6 t=1 h=3 dB=5 cP=0 cB=5 bound=6
+SCREEN FAIL local inequality violated 64_85 Syl

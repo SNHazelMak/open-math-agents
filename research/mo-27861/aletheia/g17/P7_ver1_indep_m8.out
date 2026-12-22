@@ -1,0 +1,23 @@
+VKEEP [ 8, 16, [ 4, 2 ], [ 8, 4 ], [ 2, 2, 4 ], [ 2, 2, 4 ], 4096, 32768, 40 ]
+VKEEP [ 8, 94, [ 4 ], [ 8, 2 ], [ 4 ], [ 2, 4 ], 2048, 4096, 4 ]
+VKEEP [ 8, 103, [ 4 ], [ 8, 2 ], [ 4 ], [ 2, 4 ], 2048, 4096, 4 ]
+VKEEP [ 8, 192, [ 4 ], [ 8, 4 ], [ 2, 4 ], [ 2, 2, 4 ], 2048, 4096, 4 ]
+VKEEP [ 8, 194, [ 4 ], [ 8, 4 ], [ 2, 4 ], [ 2, 4 ], 2048, 4096, 4 ]
+VKEEP [ 8, 332, [ 4 ], [ 8, 2 ], [ 2, 2 ], [ 2, 2, 2 ], 1024, 2048, 2 ]
+VKEEP [ 8, 333, [ 4 ], [ 8, 2 ], [ 2, 2 ], [ 2, 2, 2 ], 1024, 2048, 2 ]
+Error, the coset enumeration has defined more than 4096000 cosets
+*[1] Error( "the coset enumeration has defined more ", "than ", limit, " cosets\n" );
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1230
+ [2] TCENUM.CosetTableFromGensAndRels( fgens, grels, fsgens )
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1068
+ [3] CosetTableFromGensAndRels( fgens, grels, fsgens )
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1346
+ [4] TryCosetTableInWholeGroup( H )
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1359
+ [5] CosetTableInWholeGroup( H )
+   @ /opt/gap-4.16.1/lib/sgpres.gi:1439
+...  at P7_ver1_indep.g:76
+type 'return;' if you want to continue with a new limit of 8192000 cosets,
+type 'quit;' if you want to quit the coset enumeration,
+type 'maxlimit := 0; return;' in order to continue without a limit
+[1m[34m[0m[31m

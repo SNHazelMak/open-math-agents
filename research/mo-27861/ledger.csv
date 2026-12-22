@@ -19,3 +19,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-22,9d498c6d,mo-27861,main,Aletheia-S (screened; old generator-written screen),claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,3639,4,verified theorems (P4 partial S1 T1 C5),verified=15,verified=19
 2026-12-22,6c04de75,mo-27861,rescreen,independent re-screen (screenlib+mutant),gpt-6.3-astra|mai-code-2|claude-opus-5.5,341,4,re-screened round 15 claims (4/4 PASS),verified=19 (old screen),verified=19 (independent screen)
 2026-12-22,e5f4e763,mo-27861,round16,Aletheia-S2 (independent screen),gpt-6.3-astra|claude-opus-5.5|mai-code-2|grok-4.7,3199,4,theorems (P5 P6 T2 C6),cycle-member bound 512,cycle-member bound 1024 (2-group min 2^10)
+2026-12-22,6b015929,mo-27861,rescreen16,independent re-screen (screenlib+mutant),claude-opus-5.5,77,1,re-screen T2 (PASS),verified=23,verified=23 (all independently screened)

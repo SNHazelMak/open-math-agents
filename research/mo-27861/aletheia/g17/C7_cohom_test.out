@@ -1,0 +1,9 @@
+Q 67 rels [ 2, 2, 2 ] nr 8
+EXT 8 sample Pcp-group with orders [ 2, 2, 2, 2, 2, 2, 2, 2 ]
+SAMPLE TYPE 256 CL 4
+Q 133 rels [ 2, 2, 2 ] nr 8
+EXT 8 sample Pcp-group with orders [ 2, 2, 2, 2, 2, 2, 2, 2 ]
+SAMPLE TYPE 256 CL 3
+Q 154 rels [ 2, 2 ] nr 4
+EXT 4 sample Pcp-group with orders [ 2, 2, 2, 2, 2, 2, 2, 2 ]
+SAMPLE TYPE 256 CL 3

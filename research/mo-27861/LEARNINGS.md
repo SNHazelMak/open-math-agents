@@ -379,3 +379,8 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
 - Upstream at 12:53 PST: proofs/mo-27861.lean returns 404, the control returns 200, API solution is null, and only batch PR #335764 (trivial R1) is open.
 - GAP ag workers are alive.
 - Paid total ≈ 28,893 cr.
+- **Watchdog 14:54 PST:**
+  - T2 re-screen 6b015929 (77 cr, writer opus): **PASS**, with a strong mutant. Dropping the "1+" from the local bound FAILs at SmallGroup(64,85). The screen covered 5,551 (P,B) cases; the hypothesis held in 210 and the bound was tight in 15. All 23 verified claims now pass an independent screen.
+  - Round 17 run e72b366e **halted** (extension disconnected, about 13:52; 8 agents, 1,427 cr so far). Resumed from its journal at 14:55.
+  - Upstream: still 404, control 200, API solution null, and only the trivial batch PR #335764 is open.
+  - GAP ag workers alive.

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "T2",
+    "sourceGen": 16,
+    "writer": "claude-opus-5.5",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "False variant: the '1+' is removed from the local bound, giving log2|X:Z2(X)| >= h + max(0, m - t*min(h,d(B))) + log2|P:Z3(P)|. The hypotheses, the 'm <= t*2^h' check and the rest of the harness are unchanged. Result: the mutant gave SCREEN FAIL at P=SmallGroup(64,85), B=Sylow 2-subgroup of Aut(P), X=B. There the mutant bound is 6 but log2|B:Z2(B)| is 5, with |B|=1024, m=6, t=1, h=3, d(B)=5, log2|P:Z3(P)|=0. The real-claim screen gave SCREEN PASS in about 280 s. How the screen works: it computes B, E, t, h, d(B) and the upper central series directly from AutomorphismGroup, and checks |Aut(P)| against the trusted AutSucc. It tests X=B, the strongest case, because the image of Z2(X) lies in Z2(B). It covers every 2-group of order 4 to 64 and every third group of order 128 (ids 1, 4, ..., 2326). For each order-4–64 group and each sampled order-128 group, it tries five choices of B: the Sylow 2-subgroup, <E,Inn>, two random intermediate subgroups, and <E,Inn,Z(Syl)>. That is 5551 (P,B) cases in total. The hypothesis holds in 210 of them, the max(0, ...) term is positive in 109 of those, and the bound is attained exactly in 15. It confirms that m <= t*2^h in all 5551 cases. It reproduces the sharp-example data (1024,6,1,3,5) with bound = 5, and checks |B| and log2|B:Z2(B)| again with AutSucc.",
+    "screenTail": ":= 3,\n  hyp := true,\n  m := 6,\n  size := 1024,\n  t := 1 )\norder 4 done: tested=6 hyp=1 tight=1 nontrivMax=1\norder 8 done: tested=26 hyp=1 tight=1 nontrivMax=1\norder 16 done: tested=91 hyp=1 tight=1 nontrivMax=1\norder 32 done: tested=341 hyp=14 tight=3 nontrivMax=5\norder 64 done: tested=1671 hyp=79 tight=8 nontrivMax=40\norder 128 sample done: tested=5551 hyp=210 tight=15 nontrivMax=109\nSCREEN PASS\n"
+  }
+]

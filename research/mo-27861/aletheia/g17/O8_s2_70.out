@@ -1,0 +1,32 @@
+S2 [ 2187, 2, [ 9, 3 ] ] F5-killed mul=[ 3, 3, 3 ] ms=24828
+S2 [ 2187, 3, [ 9, 3 ] ] F5-killed mul=[ 3, 3 ] ms=7531
+S2 [ 2187, 4, [ 9, 3 ] ] F5-killed mul=[ 3, 3 ] ms=37906
+S2 [ 2187, 5, [ 9, 3 ] ] F5-killed mul=[ 3, 3 ] ms=18969
+S2 [ 2187, 6, [ 9, 3 ] ] F6-killed s=306110016 raw=2187 ms=6813
+S2 [ 2187, 7, [ 9 ] ] F6-killed s=4251528 raw=81 ms=21218
+S2 [ 2187, 8, [ 9 ] ] F6-killed s=2125764 raw=27 ms=17407
+S2 [ 2187, 10, [ 9 ] ] F6-killed s=4251528 raw=27 ms=8984
+S2 [ 2187, 11, [ 9 ] ] F6-killed s=4251528 raw=27 ms=17813
+S2 [ 2187, 13, [ 9 ] ] F5-killed mul=[ 3, 3 ] ms=32468
+S2 [ 2187, 14, [ 9 ] ] F6-killed s=2125764 raw=27 ms=53891
+S2 [ 2187, 16, [ 9 ] ] F6-killed s=2125764 raw=27 ms=18203
+S2 [ 2187, 17, [ 9 ] ] F6-killed s=708588 raw=27 ms=14375
+S2 [ 2187, 18, [ 9 ] ] F5-killed mul=[ 3, 3 ] ms=54719
+S2 [ 2187, 37, [ 9 ] ] F6-killed s=1417176 raw=9 ms=7297
+S2 [ 2187, 38, [ 9 ] ] F5-killed mul=[ 3 ] ms=16015
+S2 [ 2187, 39, [ 9 ] ] F6-killed s=2834352 raw=9 ms=27828
+S2 [ 2187, 40, [ 9 ] ] F5-killed mul=[ 3 ] ms=44016
+S2 [ 2187, 41, [ 9 ] ] F5-killed mul=[ 3 ] ms=33594
+S2 [ 2187, 42, [ 9 ] ] F5-killed mul=[ 3 ] ms=1125
+S2 [ 2187, 80, [ 27 ] ] F5-killed mul=[ 9 ] ms=375
+S2 [ 2187, 81, [ 27 ] ] F5-killed mul=[ 9 ] ms=4578
+S2 [ 2187, 82, [ 9 ] ] F5-killed mul=[ 3 ] ms=344
+S2 [ 2187, 83, [ 27 ] ] F5-killed mul=[ 3, 3 ] ms=4656
+S2 [ 2187, 84, [ 27 ] ] F5-killed mul=[ 3 ] ms=13859
+S2 [ 2187, 85, [ 27 ] ] F5-killed mul=[ 3 ] ms=3516
+S2 [ 2187, 90, [ 9 ] ] F5-killed mul=[ 3 ] ms=8984
+S2 [ 2187, 91, [ 9 ] ] F5-killed mul=[ 3 ] ms=11594
+S2 [ 2187, 92, [ 9 ] ] F5-killed mul=[ 3 ] ms=18016
+S2 [ 2187, 93, [ 27 ] ] F5-killed mul=[ 3, 3 ] ms=3515
+S2 [ 2187, 94, [ 27 ] ] F5-killed mul=[ 3 ] ms=11282
+S2 [ 2187, 95, [ 27 ] ] F5-killed mul=[ 3 ] ms=9453

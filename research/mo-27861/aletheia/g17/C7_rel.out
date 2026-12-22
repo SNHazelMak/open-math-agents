@@ -1,0 +1,23 @@
+a ord 128 b ord 2 z ord 64
+a^2 [ 0, 0, 0, 1, 0, 0, 0, 0, 0 ]
+b^-1ab [ 1, 0, 1, 0, 0, 0, 0, 0, 1 ]
+bab*a [ 0, 0, 1, 1, 0, 0, 0, 0, 1 ]
+[a,b] [ 0, 0, 1, 0, 0, 0, 0, 0, 1 ]
+zrel [ 0, 0, 1, 1, 0, 0, 0, 0, 0 ]
+bab=z^33 a^-1
+bab*a^1 central; zexp 33
+bab*a^5 central; zexp 3
+bab*a^9 central; zexp 37
+bab*a^13 central; zexp 7
+bab*a^17 central; zexp 41
+bab*a^21 central; zexp 11
+bab*a^25 central; zexp 45
+bab*a^29 central; zexp 15
+bab*a^33 central; zexp 49
+bab*a^37 central; zexp 19
+bab*a^41 central; zexp 53
+bab*a^45 central; zexp 23
+bab*a^49 central; zexp 57
+bab*a^53 central; zexp 27
+bab*a^57 central; zexp 61
+bab*a^61 central; zexp 31

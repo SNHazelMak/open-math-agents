@@ -1,0 +1,18 @@
+SELFTEST OK
+[ 8, 3 ] outer=2 |Z(Inn)|=4 |T|=4
+[ 16, 8 ] outer=2 |Z(Inn)|=2 |T|=4
+[ 64, 28 ] outer=8 |Z(Inn)|=16 |T|=16
+[ 64, 30 ] outer=8 |Z(Inn)|=4 |T|=8
+[ 128, 68 ] outer=8 |Z(Inn)|=4 |T|=8
+128 C4 sample: [ [ "embedding/index", 6 ], [ "raw", 9 ], [ "refined", 9 ] ]
+[ 256, 1984 ] Z=[ 4 ] |Hom(M,Z)|=16 R=0 cost/512=8
+[ 256, 2198 ] Z=[ 4 ] |Hom(M,Z)|=16 R=0 cost/512=8
+[ 256, 3922 ] Z=[ 4 ] |Hom(M,Z)|=64 R=0 cost/512=32
+[ 256, 14369 ] Z=[ 4 ] |Hom(M,Z)|=64 R=0 cost/512=32
+[ 256, 14843 ] Z=[ 4 ] |Hom(M,Z)|=64 R=0 cost/512=32
+256 C4 sample: [ [ "N1", 5 ], [ "N2a", 12 ], [ "embedding/index", 28 ], 
+  [ "multiplier", 18 ], [ "raw", 10 ], [ "refined", 8 ] ]
+[ 128, 2 ] Z=[ 2, 4 ] |Hom(M,Z)|=64 R=24 cost/512=16
+[ 128, 65 ] Z=[ 4 ] |Hom(M,Z)|=4 R=2 cost/512=2
+[ 128, 75 ] Z=[ 4 ] |Hom(M,Z)|=8 R=2 cost/512=2
+SCREEN PASS

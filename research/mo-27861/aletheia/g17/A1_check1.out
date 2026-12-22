@@ -1,0 +1,8 @@
+SELFTEST OK
+P5-BORDER pair=[ 16, 3 ] Z=[ 16, 2 ] |A|=1024 e=16=16>4 |B|=12582912
+P5-BORDER pair=[ 16, 3 ] Z=[ 16, 2 ] |A|=1024 e=16=16>4 |B|=12582912
+P5-BORDER pair=[ 16, 3 ] Z=[ 32 ] |A|=1024 e=32=32>8 |B|=24576
+P5-BORDER pair=[ 32, 9 ] Z=[ 16 ] |A|=1024 e=16=16>4 |B|=131072
+P5-BORDER pair=[ 64, 123 ] Z=[ 8 ] |A|=1024 e=8>4
+P5-BORDER pair=[ 128, 65 ] Z=[ 4 ] |A|=1024 e=4=4>2 |B|=32768
+SCREEN PASS
