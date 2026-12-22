@@ -1,0 +1,50 @@
+# mo-278218 learnings
+
+Last updated 2026-12-22 (daily literature check: 2026-12-22, MO thread has no answers; no upstream proof; 0 open PRs).
+
+## Status: NO-GO (paused after triage)
+H1 (same prime) is already proved upstream (proofs/mo-278218.R1.H1.lean). The open content is H2
+(different primes). The claim looks **true, but only via CFSG**, so neither a disproof nor a Lean proof is realistic.
+
+## Structural facts (elementary, Mathlib-provable)
+For a Config (p, q, L, M) in a nonabelian simple G:
+1. p != q: otherwise M (order p^2) is an abelian self-normalising Sylow, and Burnside's transfer theorem
+   gives a normal p-complement.
+2. L is a Sylow p-subgroup (already in R1's sylow_for_config).
+3. N_G(L) = M: otherwise N_G(L) = L is abelian and self-normalising, so Burnside applies again.
+4. C_G(L) = L: otherwise C_G(L) = N_G(L), so Burnside applies again. Hence M is Frobenius p:q with q | p-1.
+5. Every proper overgroup H of L lies in a maximal subgroup containing L, so the condition is that M = N_G(L)
+   is the unique maximal subgroup containing L. Equivalently, any two distinct Sylow p-subgroups generate G.
+
+By (4), p is an **isolated vertex of the prime graph**, so two good primes need at least 3 prime-graph components.
+
+## CFSG route (why no counterexample)
+Groups with s(G) >= 3 are classified (Williams 1981; Kondrat'ev 1989). Isolated tori T usually have N(T)/T of
+non-prime order: Sz 4, Ree 6, G2(3^f) 6, F4/E7/E8/2E6 >= 9, orthogonal 2n. The remaining candidates are:
+- PSL(2,q): the Borel needs q prime with (q-1)/2 prime, and the nonsplit torus needs (q+1)/2 prime; both
+  happen only at q = 5, and the split torus lies in the Borel.
+- PSL(3,4): 7:3 lies in L3(2).
+- A_p (with p-2 prime): the other prime fixes points.
+- Sporadics: the scan below.
+
+Each has at most one good prime.
+
+## Computation
+- search/scan_tables.g runs over the GAP 4.16.1 CTblLib simple tables that have Maxes (91 of 158 non-duplicate
+  tables, including all 26 sporadics).
+- For each prime p with p || |G|, take |N(P)| from the class sizes. Then the number of conjugates of a maximal
+  K containing P is |N_G(P)| / |N_K(P)|.
+- Output (search/out/scan_tables.txt): **0 groups with two good primes.** The good primes are:
+  - A5:5, L2(11):11, L2(13):7, L2(23):23, L2(25):13, L2(121):61
+  - L3(2):7, L3(3):13, L3(5):31, L3(7):19, L3(8):73, L5(2):31, L7(2):127
+  - U3(4):13, U3(7):43, U3(8):19, U3(9):73, U3(11):37
+  - M23:23, B:47, and M:59 (this one is a CTblLib Maxes artefact: L2(59) < M contains 59:29).
+- Pitfall fixed in v2: tot = 1 alone is not enough. The unique maximal subgroup must be N(P) itself. M22, M11,
+  Co2 and Co3 have 11:5 or 23:11 inside a single larger maximal.
+
+## Possible salvage (not submitted)
+Facts 1–4 can be formalised with Mathlib's Transfer (Burnside normal p-complement). That would only be a new
+reduction toward H2, not a solve, and H2 itself would still need CFSG-level input.
+
+## Wiki
+Failure report c6b48d1ca6c3b701bfc8e24d (kind known_barrier, target mo-278218.R1.H2).

@@ -1,0 +1,214 @@
+2E6(2) NOMAXES
+2F4(2)' GOOD [  ]
+2F4(8) NOMAXES
+3D4(2) GOOD [  ]
+3D4(3) NOMAXES
+3D4(4) NOMAXES
+A10 GOOD [  ]
+A11 cand [ 11, 5, 2, [ "M11", "M11" ] ]
+A11 GOOD [  ]
+A12 cand [ 11, 5, 3, [ "A11", "M12", "M12" ] ]
+A12 GOOD [  ]
+A13 GOOD [  ]
+A14 NOMAXES
+A15 NOMAXES
+A16 NOMAXES
+A17 NOMAXES
+A18 NOMAXES
+A19 NOMAXES
+A5 cand [ 3, 2, 3, [ "a4", "S3" ] ]
+A5 cand [ 5, 2, 1, [ "D10" ] ]
+A5 GOOD [ [ 5, 2 ] ]
+A6 cand [ 5, 2, 2, [ "A5", "A6M2" ] ]
+A6 GOOD [  ]
+A7 cand [ 7, 3, 2, [ "L3(2)", "L3(2)" ] ]
+A7 GOOD [  ]
+A8 cand [ 7, 3, 3, [ "A7", "2^3:sl(3,2)", "2^3:sl(3,2)" ] ]
+A8 GOOD [  ]
+A9 GOOD [  ]
+B cand [ 47, 23, 1, [ "47:23" ] ]
+B GOOD [ [ 47, 23 ] ]
+Co1 cand [ 23, 11, 3, [ "Co2", "2^11:M24", "Co3" ] ]
+Co1 GOOD [  ]
+Co2 cand [ 23, 11, 1, [ "M23" ] ]
+Co2 GOOD [  ]
+Co3 cand [ 23, 11, 1, [ "M23" ] ]
+Co3 GOOD [  ]
+E6(2) NOMAXES
+F3+ cand [ 23, 11, 2, [ "Fi23", "F3+M7" ] ]
+F3+ GOOD [  ]
+F4(2) GOOD [  ]
+F4(3) NOMAXES
+Fi22 GOOD [  ]
+Fi23 cand [ 23, 11, 2, [ "2..11.m23", "L2(23)" ] ]
+Fi23 GOOD [  ]
+G2(3) GOOD [  ]
+G2(4) GOOD [  ]
+G2(5) GOOD [  ]
+G2(7) NOMAXES
+HN GOOD [  ]
+HS cand [ 11, 5, 3, [ "M22", "M11", "HSM9" ] ]
+HS GOOD [  ]
+He GOOD [  ]
+J1 GOOD [  ]
+J2 GOOD [  ]
+J3 GOOD [  ]
+J4 GOOD [  ]
+L2(101) NOMAXES
+L2(103) NOMAXES
+L2(107) NOMAXES
+L2(109) GOOD [  ]
+L2(11) cand [ 5, 2, 4, [ "A5", "A5", "11:5" ] ]
+L2(11) cand [ 11, 5, 1, [ "11:5" ] ]
+L2(11) GOOD [ [ 11, 5 ] ]
+L2(113) GOOD [  ]
+L2(121) cand [ 61, 2, 1, [ "D122" ] ]
+L2(121) GOOD [ [ 61, 2 ] ]
+L2(125) GOOD [  ]
+L2(13) cand [ 7, 2, 1, [ "D14" ] ]
+L2(13) GOOD [ [ 7, 2 ] ]
+L2(16) NOMAXES
+L2(17) GOOD [  ]
+L2(19) GOOD [  ]
+L2(23) cand [ 11, 2, 3, [ "23:11", "D22" ] ]
+L2(23) cand [ 23, 11, 1, [ "23:11" ] ]
+L2(23) GOOD [ [ 23, 11 ] ]
+L2(25) cand [ 13, 2, 1, [ "D26" ] ]
+L2(25) GOOD [ [ 13, 2 ] ]
+L2(27) cand [ 13, 2, 3, [ "3^3:13", "D26" ] ]
+L2(27) GOOD [  ]
+L2(29) GOOD [  ]
+L2(31) GOOD [  ]
+L2(32) NOMAXES
+L2(37) NOMAXES
+L2(41) NOMAXES
+L2(43) NOMAXES
+L2(47) NOMAXES
+L2(49) NOMAXES
+L2(53) NOMAXES
+L2(59) NOMAXES
+L2(61) NOMAXES
+L2(64) NOMAXES
+L2(67) NOMAXES
+L2(71) NOMAXES
+L2(73) NOMAXES
+L2(79) NOMAXES
+L2(8) cand [ 7, 2, 3, [ "2^3:7", "D14" ] ]
+L2(8) GOOD [  ]
+L2(81) NOMAXES
+L2(83) NOMAXES
+L2(89) NOMAXES
+L2(97) NOMAXES
+L3(11) GOOD [  ]
+L3(2) cand [ 3, 2, 4, [ "Symm(4)", "Symm(4)", "7:3" ] ]
+L3(2) cand [ 7, 3, 1, [ "7:3" ] ]
+L3(2) GOOD [ [ 7, 3 ] ]
+L3(3) cand [ 13, 3, 1, [ "13:3" ] ]
+L3(3) GOOD [ [ 13, 3 ] ]
+L3(4) cand [ 5, 2, 5, [ "2^4:A5", "2^4:A5", "A6", "L3(4)M4", "L3(4)M5" ] ]
+L3(4) cand [ 7, 3, 3, [ "L3(2)", "L3(4)M7", "L3(4)M8" ] ]
+L3(4) GOOD [  ]
+L3(5) cand [ 31, 3, 1, [ "31:3" ] ]
+L3(5) GOOD [ [ 31, 3 ] ]
+L3(7) cand [ 19, 3, 1, [ "19:3" ] ]
+L3(7) GOOD [ [ 19, 3 ] ]
+L3(8) cand [ 73, 3, 1, [ "73:3" ] ]
+L3(8) GOOD [ [ 73, 3 ] ]
+L3(9) GOOD [  ]
+L4(3) cand [ 13, 3, 2, [ "3^3:L3(3)", "3^3:L3(3)" ] ]
+L4(3) GOOD [  ]
+L4(4) NOMAXES
+L4(5) NOMAXES
+L4(9) NOMAXES
+L5(2) cand [ 31, 5, 1, [ "31:5" ] ]
+L5(2) GOOD [ [ 31, 5 ] ]
+L5(3) NOMAXES
+L6(2) cand [ 31, 5, 2, [ "2^5:L5(2)", "2^5:L5(2)" ] ]
+L6(2) GOOD [  ]
+L7(2) cand [ 127, 7, 1, [ "127:7" ] ]
+L7(2) GOOD [ [ 127, 7 ] ]
+L8(2) NOMAXES
+Ly GOOD [  ]
+M cand [ 59, 29, 1, [ "59:29" ] ]
+M GOOD [ [ 59, 29 ] ]
+M11 cand [ 11, 5, 1, [ "L2(11)" ] ]
+M11 GOOD [  ]
+M12 cand [ 11, 5, 3, [ "M11", "M12M2", "L2(11)" ] ]
+M12 GOOD [  ]
+M22 cand [ 7, 3, 4, [ "L3(4)", "A7", "A7", "2^3:sl(3,2)" ] ]
+M22 cand [ 11, 5, 1, [ "L2(11)" ] ]
+M22 GOOD [  ]
+M23 cand [ 11, 5, 7, [ "M22", "M11", "23:11" ] ]
+M23 cand [ 23, 11, 1, [ "23:11" ] ]
+M23 GOOD [ [ 23, 11 ] ]
+M24 cand [ 23, 11, 2, [ "M23", "L2(23)" ] ]
+M24 GOOD [  ]
+McL cand [ 11, 5, 3, [ "M22", "McLM3", "M11" ] ]
+McL GOOD [  ]
+O10+(2) NOMAXES
+O10+(3) NOMAXES
+O10-(2) NOMAXES
+O10-(3) NOMAXES
+O12+(2) NOMAXES
+O12+(3) NOMAXES
+O12-(2) NOMAXES
+O12-(3) NOMAXES
+O7(3) GOOD [  ]
+O7(5) NOMAXES
+O8+(2) GOOD [  ]
+O8+(3) GOOD [  ]
+O8+(7) NOMAXES
+O8-(2) GOOD [  ]
+O8-(3) NOMAXES
+O9(3) NOMAXES
+ON GOOD [  ]
+R(27) NOMAXES
+Ru GOOD [  ]
+S10(2) NOMAXES
+S12(2) NOMAXES
+S4(4) GOOD [  ]
+S4(5) GOOD [  ]
+S4(7) NOMAXES
+S4(8) NOMAXES
+S4(9) NOMAXES
+S6(2) GOOD [  ]
+S6(3) GOOD [  ]
+S6(4) NOMAXES
+S6(5) NOMAXES
+S8(2) GOOD [  ]
+S8(3) NOMAXES
+Suz GOOD [  ]
+Sz(32) cand [ 31, 2, 3, [ "2^(5+5):31", "D62" ] ]
+Sz(32) GOOD [  ]
+Sz(8) cand [ 7, 2, 3, [ "2^(3+3):7", "D14" ] ]
+Sz(8) GOOD [  ]
+Th GOOD [  ]
+U3(11) cand [ 37, 3, 1, [ "37:3" ] ]
+U3(11) GOOD [ [ 37, 3 ] ]
+U3(3) cand [ 7, 3, 1, [ "L3(2)" ] ]
+U3(3) GOOD [  ]
+U3(4) cand [ 13, 3, 1, [ "13:3" ] ]
+U3(4) GOOD [ [ 13, 3 ] ]
+U3(5) cand [ 7, 3, 3, [ "A7", "U3(5)M2", "U3(5)M3" ] ]
+U3(5) GOOD [  ]
+U3(7) cand [ 43, 3, 1, [ "43:3" ] ]
+U3(7) GOOD [ [ 43, 3 ] ]
+U3(8) cand [ 19, 3, 1, [ "19:3" ] ]
+U3(8) GOOD [ [ 19, 3 ] ]
+U3(9) cand [ 73, 3, 1, [ "73:3" ] ]
+U3(9) GOOD [ [ 73, 3 ] ]
+U4(2) GOOD [  ]
+U4(3) cand 
+[ 7, 3, 7, [ "L3(4)", "L3(4)", "U3(3)", "A7", "A7", "U4(3)M12", "U4(3)M12" ] ]
+U4(3) GOOD [  ]
+U4(4) NOMAXES
+U4(5) NOMAXES
+U5(2) cand [ 11, 5, 1, [ "L2(11)" ] ]
+U5(2) GOOD [  ]
+U5(3) NOMAXES
+U5(4) NOMAXES
+U6(2) cand [ 11, 5, 4, [ "U5(2)", "M22", "U6(2)M12", "U6(2)M13" ] ]
+U6(2) GOOD [  ]
+U6(4) NOMAXES
+U7(2) NOMAXES
+DONE 158

@@ -1,0 +1,2 @@
+date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_type,metric_before,metric_after
+2026-12-22,triage-ctbl-scan,mo-278218,triage,exhaustive GAP CTblLib scan + structural (Burnside/prime-graph) analysis,claude-opus-5.5 (session only),~0 paid (no subagents),1,negative census (91 ATLAS simple groups: max 1 good prime each),0 groups scanned,91 groups scanned / 0 counterexamples
