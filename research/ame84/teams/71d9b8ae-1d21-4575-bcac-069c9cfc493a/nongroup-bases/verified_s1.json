@@ -1,0 +1,11 @@
+{
+  "team": "nongroup-bases",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.64393707364069,
+  "mean_err": 0.6417965623963592,
+  "sha256": "3e46ca7e715da0609d1307176699d3372135aaa35a1e0cd19cfa23c27e22d4e1",
+  "beats_incumbent": false,
+  "hit": false
+}

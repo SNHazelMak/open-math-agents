@@ -942,3 +942,11 @@ with the step-0 duplicate check before each PR (automation_prompt.md updated).
 Spend about 35,290 plus in-flight ≤7,000 of 81,000.
 
 **2026-12-21 19:06 Pacific, scheduled review.** Step 0: board unchanged (solution null; R1.H1 and R2.H1 open; 0 live agents); open AME(8,4) PRs are the known ones; the shallow fetch hit HTTP 429 (rate limit), so I relied on the API and PR checks. Literature was checked today. No hits. Proof `8e60bbc6` (QED c3-structural): plan is S1 exact flat-cut sewing and rotation (proved per plan), S2 rank-two alternating rewiring (proved per plan), **S3 a scalar in the span of the sewing, rotation and rank relations (open, riskiest)**; round-1 cross-reviews written; S3 provers are running small controls (n=4,6,7, d=2). Plan also records a barrier to dimension-free sewing (proved) and a restricted fallback (finite-support real basis changes). Search `71d9b8ae` at about 50 minutes: nongroup-bases best 0.6519 after 500 trials; polar-seeds sweeps from psi* rise to about 0.63 (the iteration moves away from the record). Streaks: approach #8 = 0, overall 16. Spend about 35,290 plus in-flight ≤7,000.
+
+**2026-12-21 ~20:20 Pacific: approach #8 round 1 `71d9b8ae` complete (284 credits). Flat.**
+- **polar-seeds (GPT-6.3 Astra):** a calibration reproduced Rather et al.'s AME(4,6) (error 4.35e-11). For (8,4), the polished minimum and median per seed class were: MK images and conjugate 0.46410 / 0.46410
+  (all 53 trials polish back onto psi*), mixtures 0.519 / 0.615, Z4 Octacode-type 0.867 / 0.996, F4 0.932 / 1.007.
+- **nongroup-bases (GPT-6.3 Astra):** the four reduced Latin squares of order 4 are XOR plus three relabellings of cyclic addition. Commuting-product eigenbases give
+  error ≥ √15 (exact), and dependent high-row combinations across a cut force error ≥ 1 (exact). The best released state was 0.6439 after 1,738 trials.
+- **Streaks:** approach #8 = 1, overall 17. **Round 2** `743b3b74` (sparse-blocks, GPT-6.3 Astra, limit 1,200) uses Hontarenko–Życzkowski sparse/block phase ansatze (trick #3).
+Spend about 35,574 plus in-flight.

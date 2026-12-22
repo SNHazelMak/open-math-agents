@@ -1,0 +1,11 @@
+{
+  "team": "polar-seeds",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.4641016151377558,
+  "mean_err": 0.464101615137755,
+  "sha256": "a0ce6b3d3b83c90fce43b07957824a5fc2e3c80f64d402280906ffce61924179",
+  "beats_incumbent": false,
+  "hit": false
+}
