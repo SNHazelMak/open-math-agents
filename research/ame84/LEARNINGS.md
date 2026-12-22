@@ -1053,3 +1053,5 @@ Spend about 42,962 plus in-flight.
 Actual frame outcome by period dimension 0–5: filtered 0/0/1/12/575/0 (588 frames), checked UNSAT 0, **open 1/5/59/1,144/22,903/0**. **Key finding:** iterating the four- and five-site
 difference quotas to a fixpoint excluded 80 of 97 sampled residual rank-4 frames. **Continuation** `60b1db30` (180 minutes, limit 900) writes down the iterated quota rule (it will be refereed),
 applies it to all frames, then runs SAT with drat-trim on the residue. Spend about 43,285 plus in-flight.
+
+**2026-12-22 11:14 Pacific, scheduled review.** Step 0 (light): the root, R1.H1, R2.H1 and R1.H1.R1.H2 return 404 (the R1.H2 control returns 200); board unchanged; open PRs are the known ones. No hits. Search `e143d89b` at about 62 minutes: h31 is building protected-cut charts (7 protected cuts at 8e-16), and h23 sector minima are around 0.746. k2-close `60b1db30`: the quota pass is done and SAT is now on the single rank-0 frame (850k conflicts, unresolved). Spend about 43,285 plus in-flight.
