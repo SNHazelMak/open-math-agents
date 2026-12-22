@@ -1,0 +1,9 @@
+META q=8 |P|=512 actions=16
+META_SUMMARY q=8 order=512 extensions=32 eligible=6 equal_eligible=0
+META q=8 |P|=1024 actions=16
+META_SUMMARY q=8 order=1024 extensions=32 eligible=6 equal_eligible=0
+META q=8 |P|=2048 actions=16
+META_SUMMARY q=8 order=2048 extensions=32 eligible=6 equal_eligible=0
+META q=8 |P|=4096 actions=16
+META_SUMMARY q=8 order=4096 extensions=32 eligible=6 equal_eligible=0
+META_DONE

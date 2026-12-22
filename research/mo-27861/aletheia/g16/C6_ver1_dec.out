@@ -1,0 +1,45 @@
+
+DEC a=7 b=1 true
+DEC a=8 b=1 true
+DEC a=9 b=1 true
+DEC a=10 b=1 true
+DEC a=6 b=2 true
+DEC a=7 b=2 true
+DEC a=8 b=2 true
+DEC a=9 b=2 true
+DEC a=5 b=3 true
+DEC a=6 b=3 true
+DEC a=7 b=3 true
+DEC a=8 b=3 true
+DEC a=6 b=1 true
+DEC a=7 b=1 true
+DEC a=8 b=1 true
+DEC a=9 b=1 true
+DEC a=5 b=2 true
+DEC a=6 b=2 true
+DEC a=7 b=2 true
+DEC a=8 b=2 true
+DEC a=4 b=3 true
+DEC a=5 b=3 true
+DEC a=6 b=3 true
+DEC a=7 b=3 true
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/C6_ver1_dec.g:20
+  Print("DECMETA n=",n," ",ForAll(Elements(A),g->A.1^Sum([1..n],i->ExponentsOf\
+PcElement(pcgs,g)[i]*2^(i-1))=g),"\n");
+                                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/C6_ver1_dec.g:20
+  Print("DECMETA n=",n," ",ForAll(Elements(A),g->A.1^Sum([1..n],i->ExponentsOf\
+PcElement(pcgs,g)[i]*2^(i-1))=g),"\n");
+                                                                              \
+          ^^^^
+DECMETA n=5 true
+DECMETA n=6 true
+DECMETA n=7 true
+DECMETA n=8 true
+DECMETA n=9 true
+DECMETA n=10 true
+DECMETA n=11 true

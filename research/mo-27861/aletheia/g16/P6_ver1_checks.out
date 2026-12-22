@@ -1,0 +1,13 @@
+KERNEL [ 128, 65 ] quotient counts=[ 1, 3, 0 ] homs=4 invisible involutions=0 good=2
+KERNEL [ 128, 75 ] quotient counts=[ 1, 7, 0 ] homs=8 invisible involutions=0 good=2
+KERNEL [ 256, 333 ] quotient counts=[ 1, 7, 0 ] homs=8 invisible involutions=0 good=2
+KERNEL [ 256, 1984 ] quotient counts=[ 1, 7, 4 ] homs=16 invisible involutions=1 good=0
+KERNEL [ 256, 2198 ] quotient counts=[ 1, 7, 4 ] homs=16 invisible involutions=1 good=0
+KERNEL [ 256, 3922 ] quotient counts=[ 1, 31, 16 ] homs=64 invisible involutions=1 good=0
+KERNEL [ 256, 14369 ] quotient counts=[ 1, 31, 16 ] homs=64 invisible involutions=1 good=0
+KERNEL [ 256, 14843 ] quotient counts=[ 1, 31, 16 ] homs=64 invisible involutions=1 good=0
+ACTIONS n=8 examined=1 outer2=1 equal=1 index2=0 index2 exp>=4=0
+ACTIONS n=16 examined=7 outer2=1 equal=1 index2=3 index2 exp>=4=0
+ACTIONS n=32 examined=33 outer2=0 equal=4 index2=8 index2 exp>=4=3
+ACTIONS n=64 examined=133 outer2=0 equal=7 index2=32 index2 exp>=4=14
+P6 VERIFIER PASS

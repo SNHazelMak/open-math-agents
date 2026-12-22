@@ -1,0 +1,3 @@
+SELFTEST OK
+NECESSARY-FILTER CONTROL correct: C4 type excluded by |P:Z|=8
+SCREEN PASS

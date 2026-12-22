@@ -150,7 +150,13 @@ All files are in `research/mo-27861/aletheia/g16/`.
     EXACTSUMMARY m=8 tested 2 survivors 0 undecided 0
     ```
     The fields are $[m,i,Z,M(I),|\operatorname{Aut}I|,|\operatorname{Aut}I||\operatorname{Aut}Z|,R,\text{passes}]$.
-* **Robustness (`P6_run2a..d`, `P6USE_NEW:=false`).** The same pipeline was run without condition 5 to measure what the new theory contributes. RUN2_PLACEHOLDER
+* **Robustness (`P6_run2a..d`, `P6USE_NEW:=false`).** The same pipeline was run without condition 5 to measure what the new theory contributes. These runs are informational only; the proof uses the `P6_run1*` results.
+  * `SUMMARY m=8 ids 2501..6500 ... killed-raw 1212 survivors 3`. The survivors are 3922, plus **3983** and **4075**: both have $Z=C_4$, $W=(4,2,2)$, elementary $Z(I)$, $h=u+1$, and are killed by (N2a).
+  * `SUMMARY m=8 ids 6501..12000 ... killed-raw 1040 survivors 0`.
+  * `SUMMARY m=8 ids 12001..28046 ... killed-raw 1303 survivors 2`, namely the same two pairs as with the new filters.
+  * Range 333..2500: id **333** passes the raw filter ($Z=C_4$, $W=(8,2)$, $Z(I)=C_2^2$, $h=3=u+1$). It is killed by (N2a) because $\exp(Z(I)\cap\Phi(I))\le2<4$. Without (N2a), GAP then aborted on a later id with "coset enumeration has defined more than 4096000 cosets", the same failure that left id 333 undecided in P4.
+
+  So (N1)/(N2) are what make the range $333..2500$ decidable, and they remove several raw survivors that would otherwise need Schur covers. The $m=7$ range needs no new theory.
 
 ## Relevance
 

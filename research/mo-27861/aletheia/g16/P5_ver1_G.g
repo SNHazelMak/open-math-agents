@@ -33,9 +33,9 @@ VG := function(I,Z)
   return count;
 end;;
 for a in [1..21] do
-  pp:=VPairs[a]; I:=SmallGroup(pp[1],pp[2]); Z:=AbelianGroup(pp[3]);
-  q:=Size(AutomorphismGroup(I))*Size(AutomorphismGroup(Z));
-  g:=VG(I,Z);
+  pp:=VPairs[a]; I:=SmallGroup(pp[1],pp[2]); Zab:=AbelianGroup(pp[3]);
+  q:=Size(AutomorphismGroup(I))*Size(AutomorphismGroup(Zab));
+  g:=VG(I,Zab);
   data:=Filtered(V1Data,x->x[1]=a);
   mass:=Sum(data,x->q/x[5]);
   # nonisomorphism with a different invariant set
@@ -51,3 +51,5 @@ for a in [1..21] do
 od;
 Print("V2DONE\n");
 QUIT;
+
+

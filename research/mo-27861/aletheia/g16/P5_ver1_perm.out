@@ -1,0 +1,8 @@
+SELFTEST OK
+PERM [ 2, 34 ] 1024 true
+PERM [ 2, 42 ] 1024 true
+PERM [ 3, 2 ] 1024 true
+PERM [ 7, 2 ] 1024 true
+PERM [ 18, 2 ] 1024 true
+PERM [ 20, 2 ] 1024 true
+PERMDONE

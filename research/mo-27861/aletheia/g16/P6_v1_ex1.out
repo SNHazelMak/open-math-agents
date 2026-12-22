@@ -1,0 +1,4 @@
+EXACT [ 8, 1984, [ 4 ], [ 2, 2, 4 ], 2048, 4096, 0, false ]
+EXACT [ 8, 2198, [ 4 ], [ 2, 2, 4 ], 2048, 4096, 0, false ]
+EXACTSUMMARY m=8 tested 2 survivors 0 undecided 0
+DONE

@@ -1,0 +1,6 @@
+SELFTEST OK
+Through order 512: [ 746, 266, 17 ]
+Through order 1024: [ 1534, 558, 34 ]
+Through order 2048: [ 2334, 862, 51 ]
+Through order 4096: [ 3134, 1158, 68 ]
+SCREEN PASS

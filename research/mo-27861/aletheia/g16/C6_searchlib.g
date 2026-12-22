@@ -38,10 +38,3 @@ C6Fingerprint := function(P)
           AbelianInvariants(Q),AbelianInvariants(U)];
 end;
 
-NoAbelianDirectFactor := function(P)
-  local N;
-  # At present the search reports direct-factor content rather than using a
-  # potentially negative criterion; every candidate is checked by exhaustive
-  # factor pairs by the caller's check.
-  return fail;
-end;

@@ -1,0 +1,9 @@
+VROW ords=[ 128, 2 ] q=2 thetas=16 pairs=1056 eligible=16 hits=
+0 unfiltered_equal=384
+VROW ords=[ 64, 2 ] q=4 thetas=32 pairs=832 eligible=108 hits=
+0 unfiltered_equal=0
+VROW ords=[ 256 ] q=2 thetas=4 pairs=388 eligible=0 hits=0 unfiltered_equal=0
+VROW ords=[ 128 ] q=4 thetas=8 pairs=264 eligible=2 hits=0 unfiltered_equal=0
+VROW ords=[ 64 ] q=8 thetas=16 pairs=176 eligible=6 hits=0 unfiltered_equal=0
+VROW ords=[ 32 ] q=16 thetas=16 pairs=96 eligible=28 hits=0 unfiltered_equal=0
+DONE

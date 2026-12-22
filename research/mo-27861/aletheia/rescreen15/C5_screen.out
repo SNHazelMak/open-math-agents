@@ -1,0 +1,14 @@
+SELFTEST OK
+Checked at (7,1): 16 actions, 10 orbits
+Checked at (8,1): 16 actions, 10 orbits
+Checked at (9,1): 16 actions, 10 orbits
+Checked at (10,1): 16 actions, 10 orbits
+Checked at (6,2): 80 actions, 20 orbits
+Checked at (7,2): 80 actions, 20 orbits
+Checked at (8,2): 80 actions, 20 orbits
+Checked at (9,2): 80 actions, 20 orbits
+Checked at (5,3): 288 actions, 26 orbits
+Checked at (6,3): 352 actions, 28 orbits
+Checked at (7,3): 352 actions, 28 orbits
+Checked at (8,3): 352 actions, 28 orbits
+SCREEN PASS

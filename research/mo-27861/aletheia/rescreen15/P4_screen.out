@@ -1,0 +1,6 @@
+SELFTEST OK
+Realized listed pairs: 21
+case 2014 pair=[ 8, 3, [ 64 ] ] Aut=512 Out=64
+Aut orders checked=2036 nonconstant local hits=1 returns=
+0 distinct listed pairs observed=14
+SCREEN PASS

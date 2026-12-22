@@ -1,0 +1,76 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:40
+  mass:=Sum(data,x->q/x[5]);
+                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:42
+  gs:=List(data,x->PcGroupCode(x[4],pp[1]*Product(pp[3])));
+                                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:42
+  gs:=List(data,x->PcGroupCode(x[4],pp[1]*Product(pp[3])));
+                                                  ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:43
+  keys:=List([1..Length(gs)],i->[data[i][5],Collected(List(AsList(gs[i]),Order\
+)),CharacterDegrees(gs[i]),
+                                 ^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:43
+  keys:=List([1..Length(gs)],i->[data[i][5],Collected(List(AsList(gs[i]),Order\
+)),CharacterDegrees(gs[i]),
+                                                                  ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:43
+  keys:=List([1..Length(gs)],i->[data[i][5],Collected(List(AsList(gs[i]),Order\
+)),CharacterDegrees(gs[i]),
+                                                                              \
+                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:44
+      List(LowerCentralSeries(gs[i]),Size),AbelianInvariants(Centre(DerivedSub\
+group(gs[i]))),
+                              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:44
+      List(LowerCentralSeries(gs[i]),Size),AbelianInvariants(Centre(DerivedSub\
+group(gs[i]))),
+                                                                              \
+      ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g16/P5_ver1_G.g:45
+      Collected(List(NormalSubgroups(gs[i]),N->[Size(N),AbelianInvariants(N)])\
+)]);
+                                     ^^
+G 1 g=9 mass=9 types=51 isotests=0 iso=0 ok=true
+G 2 g=9 mass=9 types=42 isotests=0 iso=0 ok=true
+G 3 g=1 mass=1 types=4 isotests=0 iso=0 ok=true
+G 4 g=24 mass=24 types=56 isotests=0 iso=0 ok=true
+G 5 g=2 mass=2 types=10 isotests=0 iso=0 ok=true
+G 6 g=9 mass=9 types=60 isotests=2 iso=0 ok=true
+G 7 g=1 mass=1 types=5 isotests=0 iso=0 ok=true
+G 8 g=4 mass=4 types=7 isotests=0 iso=0 ok=true
+G 9 g=1 mass=1 types=6 isotests=0 iso=0 ok=true
+G 10 g=4 mass=4 types=7 isotests=1 iso=0 ok=true
+G 11 g=2 mass=2 types=12 isotests=6 iso=0 ok=true
+G 12 g=6 mass=6 types=18 isotests=3 iso=0 ok=true
+G 13 g=2 mass=2 types=10 isotests=0 iso=0 ok=true
+G 14 g=8 mass=8 types=23 isotests=0 iso=0 ok=true
+G 15 g=4 mass=4 types=14 isotests=0 iso=0 ok=true
+G 16 g=8 mass=8 types=18 isotests=0 iso=0 ok=true
+G 17 g=8 mass=8 types=8 isotests=1 iso=0 ok=true
+G 18 g=4 mass=4 types=7 isotests=0 iso=0 ok=true
+G 19 g=24 mass=24 types=94 isotests=10 iso=0 ok=true
+G 20 g=2 mass=2 types=5 isotests=0 iso=0 ok=true
+G 21 g=2 mass=2 types=12 isotests=0 iso=0 ok=true
+V2DONE

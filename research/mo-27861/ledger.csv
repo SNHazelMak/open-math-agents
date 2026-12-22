@@ -17,3 +17,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-22,8b77bd49,mo-27861,main,Aletheia-S (screened),claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,3657,4,verified theorems (P3 D1 O7 C4w),verified=11,verified=15
 2026-12-22,ba674076,mo-27861,rescreen,independent re-screen (screenlib+mutant),mai-code-2|grok-4.7|gpt-6.3-astra,961,8,re-screened rounds 13-14 claims (8/8 PASS),verified=15 (old screen),verified=15 (independent screen)
 2026-12-22,9d498c6d,mo-27861,main,Aletheia-S (screened; old generator-written screen),claude-opus-5.5|gpt-6.3-astra|grok-4.7|mai-code-2,3639,4,verified theorems (P4 partial S1 T1 C5),verified=15,verified=19
+2026-12-22,6c04de75,mo-27861,rescreen,independent re-screen (screenlib+mutant),gpt-6.3-astra|mai-code-2|claude-opus-5.5,341,4,re-screened round 15 claims (4/4 PASS),verified=19 (old screen),verified=19 (independent screen)

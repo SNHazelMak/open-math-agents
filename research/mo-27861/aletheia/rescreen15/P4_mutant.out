@@ -1,0 +1,4 @@
+SELFTEST OK
+Realized listed pairs: 21
+case 2014 pair=[ 8, 3, [ 64 ] ] Aut=512 Out=64
+SCREEN FAIL central index 8 at case 2014

@@ -1,0 +1,6 @@
+SELFTEST OK
+T1a time=238282
+T1 decided(stable-reached)=317 cycleChecks=2878 time=248625
+T2 near-misses checked=27
+all tests done time=250500
+SCREEN PASS

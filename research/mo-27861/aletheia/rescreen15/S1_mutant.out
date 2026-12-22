@@ -1,0 +1,3 @@
+SELFTEST OK
+SCREEN FAIL T1 periodic nonconstant tower from [ 2, 1 ]: member of order 2 < 5\
+12, id [ 2, 1 ]

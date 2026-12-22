@@ -1,0 +1,46 @@
+[
+  {
+    "id": "P4",
+    "sourceGen": 15,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Drop periodicity, requiring only a nonconstant automorphism step between order-512 groups. SCREEN FAIL: SmallGroup(512,2014) has class 3, no abelian direct factor, cyclic center of order 64, Aut order 512 and central index 8. The real screen passed: 21 pairs realized, 2036 automorphism orders checked, one local hit and no period-two returns. Longer periods were not tested.",
+    "screenTail": "\rSELFTEST OK\nRealized listed pairs: 21\ncase 2014 pair=[ 8, 3, [ 64 ] ] Aut=512 Out=64\nAut orders checked=2036 nonconstant local hits=1 returns=\n0 distinct listed pairs observed=14\nSCREEN PASS\n"
+  },
+  {
+    "id": "T1",
+    "sourceGen": 15,
+    "writer": "mai-code-2",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "False variant: the periodic sequence need not be nonconstant. The screen passes; the mutant is rejected by the constant C2 sequence (SCREEN FAIL central exponent conclusion fails), since for A=C2, F_A(C2)=C2.",
+    "screenTail": "\rSELFTEST OK\nSCREEN PASS\n"
+  },
+  {
+    "id": "C5",
+    "sourceGen": 15,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "C5 with 229 conjugacy orbits instead of 230. Both GAP runs completed across all twelve parameter pairs. Original: SCREEN PASS. Mutant: SCREEN FAIL orbits: 230.",
+    "screenTail": " 16 actions, 10 orbits\nChecked at (10,1): 16 actions, 10 orbits\nChecked at (6,2): 80 actions, 20 orbits\nChecked at (7,2): 80 actions, 20 orbits\nChecked at (8,2): 80 actions, 20 orbits\nChecked at (9,2): 80 actions, 20 orbits\nChecked at (5,3): 288 actions, 26 orbits\nChecked at (6,3): 352 actions, 28 orbits\nChecked at (7,3): 352 actions, 28 orbits\nChecked at (8,3): 352 actions, 28 orbits\nSCREEN PASS\n"
+  },
+  {
+    "id": "S1",
+    "sourceGen": 15,
+    "writer": "claude-opus-5.5",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "False variant with the periodicity index moved by one: the tower only has to return to G_1, not G_0 (G_{1+k} ≅ G_1 for some k ≥ 1, and the tower is not constant). The bounds are unchanged: every member has order at least 512, and every member of order below 18,432 is a 2-group or a 3-group. Both files use the same harness; only START changes (real claim START=0, mutant START=1). The mutant printed SCREEN FAIL in about 57 s. The first case it hit was C2: Aut(C2)=1, then Aut(1)=1, so the tower is nonconstant and returns to G_1 with a member of order 2. C4×C2 → D8 → D8 is another counterexample. The real screen printed SCREEN PASS in about 470 s wall time. It ran four checks. T1 followed the automorphism tower of every group of order up to 127 and every group of order 243 using the trusted AutSucc. Members of order at most 1500 were expanded, for up to 7 steps. 317 of these towers were confirmed to stop at a fixed group, and none returned to the start nonconstantly. Towers that grew past 1500 were left undecided, so this is a partial check. T2 took the 27 groups with |Aut G| = |G| but Aut G ≇ G in the orders tested, plus SmallGroup(64,31) → SmallGroup(64,196), and confirmed none lies on a nonconstant periodic tower. T3 checked library facts that the class bounds seem to rest on. The smallest stable nontrivial 2-group has order 8 (D8), so 52,488 = 8·3^8. No odd-order nilpotent group of order at most 102 is isomorphic to its own Aut. The complete groups of order at most 76 are exactly 6/1, 20/3, 24/12, 42/1 and 54/6, all with even abelianisation, so 39,366 = 6·3^8 using S3. Aut(S3×C3) splits as a direct product and Aut(S3×C2) does not. T4 checked that 512 and 18,432 are the minima of the claimed class bounds. Limitation: T3 and T4 test that the numbers are consistent and reproduce the derivation implied by the claim. They cannot prove the order-512 bounds, and the exhaustive tower search only covers groups of order up to 127 and 243.",
+    "screenTail": "\rSELFTEST OK\nT1a time=238282\nT1 decided(stable-reached)=317 cycleChecks=2878 time=248625\nT2 near-misses checked=27\nall tests done time=250500\nSCREEN PASS\n"
+  }
+]
