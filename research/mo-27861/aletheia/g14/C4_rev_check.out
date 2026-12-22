@@ -1,0 +1,14 @@
+m=4 IdGroup(AutP)=[ 64, 196 ] IdGroup(D8xCqxC2)=[ 64, 196 ]
+m=4 |Aut(D8xCqxC2)|=4096 =1024q: true
+m=4 |Aut^3 P|=402653184 factors=[ [ 2, 27 ], [ 3, 1 ] ] |P|=2^6 time=4312
+m=5 IdGroup(AutP)=[ 128, 1658 ] IdGroup(D8xCqxC2)=[ 128, 1658 ]
+m=5 |Aut(D8xCqxC2)|=8192 =1024q: true
+m=5 |Aut^3 P|=206158430208 factors=[ [ 2, 36 ], [ 3, 1 ] ] |P|=2^7 time=5109
+m=6 IdGroup(AutP)=[ 256, 26417 ] IdGroup(D8xCqxC2)=[ 256, 26417 ]
+m=6 |Aut(D8xCqxC2)|=16384 =1024q: true
+m=6 |Aut^3 P|=1099511627776 factors=[ [ 2, 40 ] ] |P|=2^8 time=6796
+m=7 |Aut(D8xCqxC2)|=32768 =1024q: true
+m=7 |Aut^3 P|=2199023255552 factors=[ [ 2, 41 ] ] |P|=2^9 time=9406
+m=8 |Aut(D8xCqxC2)|=65536 =1024q: true
+m=8 |Aut^3 P|=4398046511104 factors=[ [ 2, 42 ] ] |P|=2^10 time=11140
+DONE

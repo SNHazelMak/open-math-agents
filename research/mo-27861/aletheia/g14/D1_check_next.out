@@ -1,0 +1,16 @@
+Syntax warning: Unbound global variable in D1_check_next.g:33
+      W2 := Filtered(AsList(Centre(AY)), a -> ForAll(GeneratorsOfGroup(Om), z -> Image(a, z) = z));
+                                                                       ^^
+N=(128,45) |Y|=2048 Z(Y)=[ 2, 2, 4 ] -> killed: exp W2(Y)=2
+N=(128,46) |Y|=2048 Z(Y)=[ 2, 2, 2, 4 ] -> killed: Aut(Y) not 2-group
+N=(128,47) |Y|=2048 Z(Y)=[ 2, 2, 4 ] -> killed: exp W2(Y)=2
+N=(128,54) |Y|=2048 Z(Y)=[ 2, 2, 2, 4 ] -> killed: Aut(Y) not 2-group
+N=(128,55) |Y|=2048 Z(Y)=[ 2, 2, 4 ] -> killed: exp W2(Y)=2
+N=(128,62) |Y|=1024 Z(Y)=[ 2, 2, 2, 2, 2, 4 ] -> killed: Aut(Y) not 2-group
+N=(128,70) |Y|=1024 Z(Y)=[ 2, 2, 2, 2, 2, 4 ] -> killed: Aut(Y) not 2-group
+N=(128,107) |Y|=4096 Z(Y)=[ 2, 4 ] -> killed: exp W2(Y)=2
+N=(128,109) |Y|=4096 Z(Y)=[ 2, 4 ] -> killed: exp W2(Y)=2
+N=(128,841) |Y|=4096 Z(Y)=[ 2, 4 ] -> killed: exp W2(Y)=2
+N=(128,846) |Y|=4096 Z(Y)=[ 2, 4 ] -> killed: exp W2(Y)=2
+killed 11 of 11
+DONE

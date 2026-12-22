@@ -1,0 +1,25 @@
+
+S4 x V4: Aut = [ 576, 8653 ] = S4^2, |Aut^2| = 1152, minimal normal orders = [ 16 ]
+dual [ 2 ] -> C2 : image 1 kernel 1
+dual [ 2, 2 ] -> C2 : image 6 kernel 1
+dual [ 2, 4 ] -> C4 : image 8 kernel 1
+dual [ 2, 4 ] -> C2 : image 2 kernel 4
+dual [ 4, 4 ] -> C4 : image 96 kernel 1
+dual [ 4, 4 ] -> C2 : image 6 kernel 16
+dual [ 2, 2, 2 ] -> C2 : image 168 kernel 1
+dual [ 2, 4, 8 ] -> C8 : image 2048 kernel 1
+dual [ 2, 4, 8 ] -> C2 : image 8 kernel 256
+dual [ 4, 8 ] -> C8 : image 128 kernel 1
+dual [ 4, 8 ] -> C2 : image 2 kernel 64
+dual [ 8, 8 ] -> C8 : image 1536 kernel 1
+dual [ 8, 8 ] -> C2 : image 6 kernel 256
+1: candidates 0, survivors [  ]
+2: candidates 0, survivors [  ]
+4: candidates 0, survivors [  ]
+8: candidates 1, survivors [  ]
+16: candidates 1, survivors [  ]
+32: candidates 8, survivors [  ]
+64: candidates 47, survivors [  ]
+128: candidates 384, survivors [ 45, 46, 47, 54, 55, 62, 70, 107, 109, 841, 846 ]
+scanned 2669; odd divisor [ 46, 54, 62, 70 ]; small W exponent [ [ 45, 2 ], [ 47, 2 ], [ 55, 2 ], [ 107, 2 ], [ 109, 2 ], [ 841, 2 ], [ 846, 2 ] ]
+VER1 PASS

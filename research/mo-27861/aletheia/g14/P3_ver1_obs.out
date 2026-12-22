@@ -1,0 +1,13 @@
+COUNTEREXAMPLE [ 8, 2 ]
+order 8 2-gen 3 hyp 3
+COUNTEREXAMPLE [ 16, 5 ]
+order 16 2-gen 8 hyp 5
+COUNTEREXAMPLE [ 32, 16 ]
+order 32 2-gen 19 hyp 5
+COUNTEREXAMPLE [ 64, 50 ]
+order 64 2-gen 53 hyp 5
+COUNTEREXAMPLE [ 128, 159 ]
+order 128 2-gen 162 hyp 5
+COUNTEREXAMPLE [ 256, 537 ]
+order 256 2-gen 540 hyp 5
+DONE

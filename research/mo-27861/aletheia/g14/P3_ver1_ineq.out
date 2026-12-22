@@ -1,0 +1,4 @@
+2-groups<=64 tested [ 255, 2 ]
+plus 3-groups<=729 tested [ 285, 4 ]
+plus census 128/256 tested [ 314, 9 ]
+DONE

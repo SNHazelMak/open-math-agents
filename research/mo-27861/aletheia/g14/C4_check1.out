@@ -1,0 +1,5 @@
+m=7 |P|=512 rank=2 class=3 Z=[ 64 ] |AutP|=
+512 AutP2group=true AutPisoP=true |Aut2P|=512 Aut2PisoP=true
+m=8 |P|=1024 rank=2 class=3 Z=[ 128 ] |AutP|=
+1024 AutP2group=true AutPisoP=true |Aut2P|=1024 Aut2PisoP=true
+DONE

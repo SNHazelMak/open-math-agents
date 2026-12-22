@@ -1,0 +1,33 @@
+4 groups=2 noncyclic equal=0
+  [ 8, 2 ] -> [ 8, 3 ] -> 8 fixed image
+  [ 8, 3 ] -> [ 8, 3 ] -> 8 fixed
+8 groups=5 noncyclic equal=2
+  [ 16, 5 ] -> [ 16, 11 ] -> 64 growth
+  [ 16, 6 ] -> [ 16, 11 ] -> 64 growth
+  [ 16, 8 ] -> [ 16, 11 ] -> 64 growth
+16 groups=14 noncyclic equal=3
+  [ 32, 11 ] -> [ 32, 46 ] -> 3072 growth
+  [ 32, 16 ] -> [ 32, 48 ] -> 768 growth
+  [ 32, 17 ] -> [ 32, 48 ] -> 768 growth
+32 groups=51 noncyclic equal=3
+  [ 64, 31 ] -> [ 64, 196 ] -> 4096 growth
+  [ 64, 50 ] -> [ 64, 248 ] -> 1536 growth
+  [ 64, 51 ] -> [ 64, 248 ] -> 1536 growth
+64 groups=267 noncyclic equal=3
+  [ 128, 133 ] -> [ 128, 1658 ] -> 8192 growth
+  [ 128, 159 ] -> [ 128, 2138 ] -> 3072 growth
+  [ 128, 160 ] -> [ 128, 2138 ] -> 3072 growth
+128 groups=2328 noncyclic equal=3
+  [ 256, 502 ] -> [ 256, 26417 ] -> 16384 growth
+  [ 256, 537 ] -> [ 256, 26961 ] -> 6144 growth
+  [ 256, 538 ] -> [ 256, 26961 ] -> 6144 growth
+256 groups=56092 noncyclic equal=3
+9 groups=2 odd candidates=0
+27 groups=5 odd candidates=0
+81 groups=15 odd candidates=0
+243 groups=67 odd candidates=0
+25 groups=2 odd candidates=0
+125 groups=5 odd candidates=0
+49 groups=2 odd candidates=0
+343 groups=5 odd candidates=0
+DONE

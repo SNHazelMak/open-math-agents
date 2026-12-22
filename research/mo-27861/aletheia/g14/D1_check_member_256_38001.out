@@ -1,0 +1,12 @@
+progress 40000 cand 0 t 4
+progress 42000 cand 0 t 8
+progress 44000 cand 0 t 13
+progress 46000 cand 71 t 404
+progress 48000 cand 71 t 408
+progress 50000 cand 71 t 413
+progress 52000 cand 71 t 417
+progress 54000 cand 335 t 480
+progress 56000 cand 386 t 497
+order 256 range [ 38001, 56092 ] candidates 386 census mismatches 0 survivors 0 time(s) 497
+survivor list [  ]
+DONE

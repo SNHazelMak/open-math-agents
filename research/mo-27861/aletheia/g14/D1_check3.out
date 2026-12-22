@@ -1,0 +1,28 @@
+Syntax warning: Unbound global variable in D1_check3.g:23
+  cyc := Filtered([1..Length(l)], i -> l[i] = 0);
+                                       ^
+Syntax warning: Unbound global variable in D1_check3.g:25
+  bad := Filtered([1..Length(l)], i -> l[i] <> 0 and l[i] < n);
+                                       ^
+Syntax warning: Unbound global variable in D1_check3.g:25
+  bad := Filtered([1..Length(l)], i -> l[i] <> 0 and l[i] < n);
+                                                     ^
+Syntax warning: Unbound global variable in D1_check3.g:27
+  e := Filtered([1..Length(l)], i -> l[i] = n);
+                                     ^
+Syntax warning: Unbound global variable in D1_check3.g:30
+  else tst := Set(Concatenation(e, List([1..150], k -> Random([2..Length(l)])))); fi;
+                                                                         ^
+Syntax warning: Unbound global variable in D1_check3.g:35
+        Minimum(List([2..Length(l)], i -> l[i]))/n, ", recomputed ", Length(tst), "\n");
+                                          ^
+order 4: groups 2, min |Aut|/|N| over noncyclic = 3/2, recomputed 1
+order 8: groups 5, min |Aut|/|N| over noncyclic = 1, recomputed 4
+order 16: groups 14, min |Aut|/|N| over noncyclic = 1, recomputed 13
+order 32: groups 51, min |Aut|/|N| over noncyclic = 1, recomputed 50
+order 64: groups 267, min |Aut|/|N| over noncyclic = 1, recomputed 266
+order 128: groups 2328, min |Aut|/|N| over noncyclic = 1, recomputed 148
+order 256: groups 56092, min |Aut|/|N| over noncyclic = 1, recomputed 153
+equality cases |Aut N| = |N|: [ [ 8, 2 ], [ 8, 3 ], [ 16, 5 ], [ 16, 6 ], [ 16, 8 ], [ 32, 11 ], [ 32, 16 ], [ 32, 17 ], [ 64, 31 ], [ 64, 50 ], [ 64, 51 ], 
+  [ 128, 133 ], [ 128, 159 ], [ 128, 160 ], [ 256, 502 ], [ 256, 537 ], [ 256, 538 ] ]
+CHECK3 PASS

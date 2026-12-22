@@ -1,0 +1,6 @@
+8 groups=5 nonabelian=2 pairs=2 candidates=0
+16 groups=14 nonabelian=9 pairs=9 candidates=1
+32 groups=51 nonabelian=44 pairs=30 candidates=7
+64 groups=267 nonabelian=256 pairs=144 candidates=14
+128 groups=2328 nonabelian=2313 pairs=723 candidates=15
+DONE pairs=908

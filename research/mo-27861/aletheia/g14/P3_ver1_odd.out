@@ -1,0 +1,5 @@
+p=3 groups 117 (x,y) pairs with y^p notin gamma3 264 with |Z|>p 198
+p=5 groups 42 (x,y) pairs with y^p notin gamma3 940 with |Z|>p 360
+p=7 groups 9 (x,y) pairs with y^p notin gamma3 798 with |Z|>p 546
+BZY p=5 inputs 119 exceptions to p|G| or 2|G| 0
+DONE

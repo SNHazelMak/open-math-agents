@@ -1,0 +1,6 @@
+16 class>=3 tested=3 min ratio |Aut|/bound (expB>=expZ)=1 equalities=1
+32 class>=3 tested=18 min ratio |Aut|/bound (expB>=expZ)=1 equalities=4
+64 class>=3 tested=139 min ratio |Aut|/bound (expB>=expZ)=1 equalities=19
+128 class>=3 tested=1366 min ratio |Aut|/bound (expB>=expZ)=1 equalities=161
+256 class>=3 tested=24328 min ratio |Aut|/bound (expB>=expZ)=1 equalities=7292
+DONE

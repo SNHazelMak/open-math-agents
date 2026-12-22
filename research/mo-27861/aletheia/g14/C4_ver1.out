@@ -1,0 +1,17 @@
+
+m=4 ids=[ [ 64, 31 ], [ 64, 196 ] ] R.group identical to G: true |P,Aut,Aut2|=[ 64, 64, 4096 ]
+  rank/class/derived/centre: [ [ 2, 3, 4, [ 8 ] ], [ 4, 2, 2, [ 2, 2, 4 ] ] ] Aut=P? false
+  exhaustive image pairs 16 x 4 -> 64 automorphisms
+m=5 ids=[ [ 128, 133 ], [ 128, 1658 ] ] R.group identical to G: true |P,Aut,Aut2|=[ 128, 128, 8192 ]
+  rank/class/derived/centre: [ [ 2, 3, 4, [ 16 ] ], [ 4, 2, 2, [ 2, 2, 8 ] ] ] Aut=P? false
+  exhaustive image pairs 32 x 4 -> 128 automorphisms
+m=6 ids=[ [ 256, 502 ], [ 256, 26417 ] ] R.group identical to G: true |P,Aut,Aut2|=[ 256, 256, 16384 ]
+  rank/class/derived/centre: [ [ 2, 3, 4, [ 32 ] ], [ 4, 2, 2, [ 2, 2, 16 ] ] ] Aut=P? false
+  exhaustive image pairs 64 x 4 -> 256 automorphisms
+m=7 ids=[  ] R.group identical to G: true |P,Aut,Aut2|=[ 512, 512, 32768 ]
+  rank/class/derived/centre: [ [ 2, 3, 4, [ 64 ] ], [ 4, 2, 2, [ 2, 2, 32 ] ] ] Aut=P? false
+  exhaustive image pairs 128 x 4 -> 512 automorphisms
+m=8 ids=[  ] R.group identical to G: true |P,Aut,Aut2|=[ 1024, 1024, 65536 ]
+  rank/class/derived/centre: [ [ 2, 3, 4, [ 128 ] ], [ 4, 2, 2, [ 2, 2, 64 ] ] ] Aut=P? false
+  exhaustive image pairs 256 x 4 -> 1024 automorphisms
+DONE

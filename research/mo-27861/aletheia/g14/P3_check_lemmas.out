@@ -1,0 +1,9 @@
+order 27 counts [ 5, 0, 0, 0, 0, 0, 0 ]
+order 81 counts [ 15, 4, 0, 4, 4, 0, 0 ]
+order 243 counts [ 67, 32, 0, 10, 16, 0, 0 ]
+order 729 counts [ 504, 360, 73, 21, 23, 26, 0 ]
+order 2187 counts [ 9310, 7035, 122, 31, 23, 112, 0 ]
+order 125 counts [ 5, 0, 0, 0, 0, 0, 0 ]
+order 625 counts [ 15, 4, 0, 4, 4, 0, 0 ]
+order 3125 counts [ 77, 25, 0, 4, 20, 0, 0 ]
+DONE

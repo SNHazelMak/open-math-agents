@@ -1,0 +1,11 @@
+  [ 32, 2 ] [ 2, 8 ] class rep: exp=8 |g3|=2 ab=[ 4, 4, 4 ] |Aut|=65536
+  [ 32, 2 ] [ 2, 8 ] class rep: exp=8 |g3|=2 ab=[ 4, 4, 4 ] |Aut|=32768
+  [ 32, 2 ] [ 2, 8 ] class rep: exp=8 |g3|=2 ab=[ 4, 4, 4 ] |Aut|=65536
+  [ 32, 2 ] [ 2, 8 ] class rep: exp=8 |g3|=4 ab=[ 4, 4, 4 ] |Aut|=65536
+[ 32, 2 ] [ 2, 8 ] exact-centre maps=24 classes=4 min|Aut|=32768
+  [ 128, 2 ] [ 2, 2 ] class rep: exp=16 |g3|=16 ab=[ 2, 8 ] |Aut|=4096
+  [ 128, 2 ] [ 2, 2 ] class rep: exp=8 |g3|=16 ab=[ 2, 8 ] |Aut|=8192
+  [ 128, 2 ] [ 2, 2 ] class rep: exp=16 |g3|=16 ab=[ 2, 8 ] |Aut|=4096
+  [ 128, 2 ] [ 2, 2 ] class rep: exp=16 |g3|=16 ab=[ 2, 8 ] |Aut|=4096
+[ 128, 2 ] [ 2, 2 ] exact-centre maps=24 classes=4 min|Aut|=4096
+DONE

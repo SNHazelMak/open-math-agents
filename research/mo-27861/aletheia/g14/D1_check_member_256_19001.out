@@ -1,0 +1,15 @@
+progress 20000 cand 0 t 2
+progress 22000 cand 0 t 7
+progress 24000 cand 0 t 12
+progress 26000 cand 0 t 17
+SURVIVOR [ 256, 26412, [ 2, 4 ], 4 ]
+SURVIVOR [ 256, 26413, [ 2, 4 ], 4 ]
+progress 28000 cand 361 t 433
+progress 30000 cand 387 t 455
+progress 32000 cand 387 t 459
+progress 34000 cand 387 t 464
+progress 36000 cand 387 t 469
+progress 38000 cand 387 t 473
+order 256 range [ 19001, 38000 ] candidates 387 census mismatches 0 survivors 2 time(s) 473
+survivor list [ [ 256, 26412, [ 2, 4 ], 8192, 4 ], [ 256, 26413, [ 2, 4 ], 8192, 4 ] ]
+DONE

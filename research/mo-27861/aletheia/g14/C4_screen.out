@@ -1,0 +1,11 @@
+m=4 |P|=64 cl(P)=3 |AutP|=64 cl(AutP)=2 Z(AutP)=[ 2, 2, 4 ] |Aut2P|=4096 time=
+4359
+m=5 |P|=128 cl(P)=3 |AutP|=128 cl(AutP)=2 Z(AutP)=[ 2, 2, 8 ] |Aut2P|=
+8192 time=4609
+m=6 |P|=256 cl(P)=3 |AutP|=256 cl(AutP)=2 Z(AutP)=[ 2, 2, 16 ] |Aut2P|=
+16384 time=4890
+m=7 |P|=512 cl(P)=3 |AutP|=512 cl(AutP)=2 Z(AutP)=[ 2, 2, 32 ] |Aut2P|=
+32768 time=5312
+m=8 |P|=1024 cl(P)=3 |AutP|=1024 cl(AutP)=2 Z(AutP)=[ 2, 2, 64 ] |Aut2P|=
+65536 time=5984
+SCREEN PASS

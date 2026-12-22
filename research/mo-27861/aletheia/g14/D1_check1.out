@@ -1,0 +1,67 @@
+S3 x C2  A=[ 2 ]  |Aut|=12  |K x F_A(N)|=12  iso=true
+S3 x C4  A=[ 2 ]  |Aut|=24  |K x F_A(N)|=24  iso=true
+S3 x C2^2  A=[ 2 ]  |Aut|=144  |K x F_A(N)|=144  iso=true
+S3 x D8  A=[ 2 ]  |Aut|=96  |K x F_A(N)|=96  iso=true
+S3 x Q8  A=[ 2 ]  |Aut|=288  |K x F_A(N)|=288  iso=true
+S3 x C2xC4  A=[ 2 ]  |Aut|=192  |K x F_A(N)|=192  iso=true
+S3 x C3  A=[ 2 ]  |Aut|=12  |K x F_A(N)|=12  iso=true
+S3 x C6  A=[ 2 ]  |Aut|=24  |K x F_A(N)|=24  iso=true
+S3 x C4xC4  A=[ 2 ]  |Aut|=2304  |K x F_A(N)|=2304  iso=true
+S3 x C2xD8  A=[ 2 ]  |Aut|=1536  |K x F_A(N)|=1536  iso=true
+S3 x C12  A=[ 2 ]  |Aut|=48  |K x F_A(N)|=48  iso=true
+S4 x C2  A=[ 2 ]  |Aut|=48  |K x F_A(N)|=48  iso=true
+S4 x C4  A=[ 2 ]  |Aut|=96  |K x F_A(N)|=96  iso=true
+S4 x C2^2  A=[ 2 ]  |Aut|=576  |K x F_A(N)|=576  iso=true
+S4 x D8  A=[ 2 ]  |Aut|=384  |K x F_A(N)|=384  iso=true
+S4 x Q8  A=[ 2 ]  |Aut|=1152  |K x F_A(N)|=1152  iso=true
+S4 x C2xC4  A=[ 2 ]  |Aut|=768  |K x F_A(N)|=768  iso=true
+S4 x C3  A=[ 2 ]  |Aut|=48  |K x F_A(N)|=48  iso=true
+S4 x C6  A=[ 2 ]  |Aut|=96  |K x F_A(N)|=96  iso=true
+S4 x C12  A=[ 2 ]  |Aut|=192  |K x F_A(N)|=192  iso=true
+F20 x C2  A=[ 4 ]  |Aut|=40  |K x F_A(N)|=40  iso=true
+F20 x C4  A=[ 4 ]  |Aut|=160  |K x F_A(N)|=160  iso=true
+F20 x C2^2  A=[ 4 ]  |Aut|=480  |K x F_A(N)|=480  iso=true
+F20 x D8  A=[ 4 ]  |Aut|=320  |K x F_A(N)|=320  iso=true
+F20 x Q8  A=[ 4 ]  |Aut|=960  |K x F_A(N)|=960  iso=true
+F20 x C2xC4  A=[ 4 ]  |Aut|=1280  |K x F_A(N)|=1280  iso=true
+F20 x C3  A=[ 4 ]  |Aut|=40  |K x F_A(N)|=40  iso=true
+F20 x C6  A=[ 4 ]  |Aut|=80  |K x F_A(N)|=80  iso=true
+F20 x C12  A=[ 4 ]  |Aut|=320  |K x F_A(N)|=320  iso=true
+F42 x C2  A=[ 2, 3 ]  |Aut|=84  |K x F_A(N)|=84  iso=true
+F42 x C4  A=[ 2, 3 ]  |Aut|=168  |K x F_A(N)|=168  iso=true
+F42 x C2^2  A=[ 2, 3 ]  |Aut|=1008  |K x F_A(N)|=1008  iso=true
+F42 x D8  A=[ 2, 3 ]  |Aut|=672  |K x F_A(N)|=672  iso=true
+F42 x Q8  A=[ 2, 3 ]  |Aut|=2016  |K x F_A(N)|=2016  iso=true
+F42 x C2xC4  A=[ 2, 3 ]  |Aut|=1344  |K x F_A(N)|=1344  iso=true
+F42 x C3  A=[ 2, 3 ]  |Aut|=252  |K x F_A(N)|=252  iso=true
+F42 x C6  A=[ 2, 3 ]  |Aut|=504  |K x F_A(N)|=504  iso=true
+F42 x C12  A=[ 2, 3 ]  |Aut|=1008  |K x F_A(N)|=1008  iso=true
+S3xS4 x C2  A=[ 2, 2 ]  |Aut|=576  |K x F_A(N)|=576  iso=true
+S3xS4 x C4  A=[ 2, 2 ]  |Aut|=1152  |K x F_A(N)|=1152  iso=true
+S3xS4 x C3  A=[ 2, 2 ]  |Aut|=288  |K x F_A(N)|=288  iso=true
+S3xS4 x C6  A=[ 2, 2 ]  |Aut|=1152  |K x F_A(N)|=1152  iso=true
+S3xS4 x C12  A=[ 2, 2 ]  |Aut|=2304  |K x F_A(N)|=2304  iso=true
+formula tests 43 all ok: true
+Syntax warning: Unbound global variable in D1_check1.g:77
+      Zm := Filtered(AsList(R.Z), z -> IsOne(z^m));
+                                               ^
+Syntax warning: Unbound global variable in D1_check1.g:78
+      Wm := Filtered(AsList(Centre(R.B)), b -> ForAll(Zm, z -> Image(PreImagesRepresentative(R.iso, b), z) = z));
+                                                      ^^
+Syntax warning: Unbound global variable in D1_check1.g:78
+      Wm := Filtered(AsList(Centre(R.B)), b -> ForAll(Zm, z -> Image(PreImagesRepresentative(R.iso, b), z) = z));
+                                                                                             ^
+Syntax warning: Unbound global variable in D1_check1.g:79
+      MB := Filtered(AsList(R.M), u -> ForAll(GeneratorsOfGroup(R.B), b ->
+                                                                ^
+Syntax warning: Unbound global variable in D1_check1.g:80
+              Image(Embedding(Y,2), u)^Image(Embedding(Y,1), b) = Image(Embedding(Y,2), u)));
+                              ^
+Syntax warning: Unbound global variable in D1_check1.g:80
+              Image(Embedding(Y,2), u)^Image(Embedding(Y,1), b) = Image(Embedding(Y,2), u)));
+                                                       ^
+Syntax warning: Unbound global variable in D1_check1.g:80
+              Image(Embedding(Y,2), u)^Image(Embedding(Y,1), b) = Image(Embedding(Y,2), u)));
+                                                                                  ^
+centre formula tests 105 all ok: true
+CHECK1 PASS

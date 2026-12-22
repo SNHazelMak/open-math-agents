@@ -1,0 +1,6 @@
+8 keys=1 ok=1 mismatch=0 skipped(m>100000)=0
+16 keys=3 ok=3 mismatch=0 skipped(m>100000)=0
+32 keys=10 ok=10 mismatch=0 skipped(m>100000)=0
+64 keys=27 ok=27 mismatch=0 skipped(m>100000)=0
+128 keys=88 ok=82 mismatch=0 skipped(m>2048)=6
+DONE

@@ -1,0 +1,11 @@
+(1) formula tests: 38  t=27s
+(2) centre-formula tests: 84  t=31s
+(3) divisibility pairs: 52 skipped>|F|>4096: 8  t=62s
+(4) |Aut N| >= |N| for noncyclic 2-groups <= 64  t=76s
+(5) pre-W2 candidates: 441 survivors: [ [ 128, 45 ], [ 128, 46 ], [ 128, 47 ], [ 128, 54 ], [ 128, 55 ], [ 128, 62 ], [ 128, 70 ], [ 128, 107 ], [ 128, 109 ], [ 128, 841 ], [ 128, 846 ] ]  t=124s
+(5) all order-128 survivors killed at the successor  t=137s
+(6) dual faithfulness and elementary divisors  t=138s
+(7) boundary: |Aut^2|=1152 minimal normals [ 16 ]  t=138s
+(8) hypercentre cancellation  t=139s
+(9) D8 fixed, F_1=Aut, M11 complete perfect  t=139s
+SCREEN PASS

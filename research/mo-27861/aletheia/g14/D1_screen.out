@@ -1,0 +1,32 @@
+(1) formula tests: 38  t=23s
+(2) centre-formula tests: 84  t=28s
+(3) divisibility pairs: 52 skipped>|F|>4096: 8  t=58s
+(4) |Aut N| >= |N| for noncyclic 2-groups <= 64  t=71s
+(5) pre-W2 candidates: 441 survivors: [ [ 128, 45 ], [ 128, 46 ], [ 128, 47 ], [ 128, 54 ], [ 128, 55 ], [ 128, 62 ], [ 128, 70 ], [ 128, 107 ], [ 128, 109 ], [ 128, 841 ], [ 128, 846 ] ]  t=119s
+(5) all order-128 survivors killed at the successor  t=133s
+(6) dual faithfulness and elementary divisors  t=133s
+(7) boundary: |Aut^2|=1152 minimal normals [ 16 ]  t=134s
+(8) hypercentre cancellation  t=134s
+(9) D8 fixed, F_1=Aut, M11 complete perfect  t=134s
+SCREEN PASS
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:140
+      Zm := Filtered(AsList(r.Z), z -> IsOne(z ^ m));
+                                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:142
+                     b -> ForAll(Zm, z -> Image(PreImagesRepresentative(r.iso, b), z) = z));
+                                 ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:142
+                     b -> ForAll(Zm, z -> Image(PreImagesRepresentative(r.iso, b), z) = z));
+                                                                        ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:147
+                       u -> ForAll(GeneratorsOfGroup(r.B),
+                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:148
+                                   b -> Image(Embedding(Y, 2), u) ^ Image(Embedding(Y, 1), b)
+                                                        ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:148
+                                   b -> Image(Embedding(Y, 2), u) ^ Image(Embedding(Y, 1), b)
+                                                                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g14/D1_screen.g:149
+                                        = Image(Embedding(Y, 2), u)));
+                                                          ^
