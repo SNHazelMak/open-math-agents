@@ -1,0 +1,8 @@
+
+hyperplane selector: Y id=138 |G|=1024 ranks as image sizes=[ 2, 4, 8 ]
+n=16 pairs,nonzero q,r,both (per direction)=[ 6, 0, 0, 0 ] ms=47
+n=32 pairs,nonzero q,r,both (per direction)=[ 60, 0, 0, 0 ] ms=656
+n=64 pairs,nonzero q,r,both (per direction)=[ 156, 0, 24, 0 ] ms=1641
+n=128 pairs,nonzero q,r,both (per direction)=[ 156, 0, 120, 0 ] ms=2187
+n=256 pairs,nonzero q,r,both (per direction)=[ 152, 82, 56, 32 ] ms=5282
+projection checks done

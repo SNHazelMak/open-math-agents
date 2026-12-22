@@ -1,0 +1,8 @@
+
+16: [IDs, centralizer surjective N, Case 2 iso, H types 1/2/3, G types 1, centralizer surjective iso] [ 14, 7, 0, 0, 0, 0, 0, 0 ]
+Equal centers, kernel iso: [ 32, 21 ], kernels=[ 8, 2 ], G=[ [ 16, 2 ], [ 16, 10 ], [ 16, 2 ] ]
+32: [IDs, centralizer surjective N, Case 2 iso, H types 1/2/3, G types 1, centralizer surjective iso] [ 51, 56, 80, 0, 80, 0, 0, 48 ]
+Equal centers, kernel iso: [ 64, 83 ], kernels=[ 16, 5 ], G=[ [ 32, 3 ], [ 32, 36 ], [ 32, 3 ] ]
+64: [IDs, centralizer surjective N, Case 2 iso, H types 1/2/3, G types 1, centralizer surjective iso] [ 267, 476, 568, 0, 568, 0, 0, 304 ]
+128: [IDs, centralizer surjective N, Case 2 iso, H types 1/2/3, G types 1, centralizer surjective iso] [ 9, 70, 8, 0, 8, 0, 0, 0 ]
+256: [IDs, centralizer surjective N, Case 2 iso, H types 1/2/3, G types 1, centralizer surjective iso] [ 10, 0, 0, 0, 0, 0, 0, 0 ]

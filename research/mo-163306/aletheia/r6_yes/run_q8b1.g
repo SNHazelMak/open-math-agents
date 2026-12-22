@@ -1,0 +1,1 @@
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r6_yes/q8cp.g");; t0:=Runtime();; Q8Search(64,[1..90],true); Print("ms=",Runtime()-t0,"\n"); QUIT;

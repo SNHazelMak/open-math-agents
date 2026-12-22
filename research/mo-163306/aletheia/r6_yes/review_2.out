@@ -1,0 +1,12 @@
+
+Syntax warning: Unbound global variable in ../../evolve/evaluate.g:175
+  P := Candidate();
+       ^^^^^^^^^
+EVAL {"score":10.,"max":100,"valid":false,"summary":"d(P)>5 too many N","size":1024}
+P=64 |tau|=3 orbits M,D,G1=[ 3, 3, 3 ] M~N? false
+P=128 |tau|=12 orbits M,D,G1=[ 4, 4, 3 ] M~N? false
+central product |P|=16 [products, nontrivial R, markings, derived size matches, iso]=[ 1, 0, 0, 0, 0 ]
+central product |P|=32 [products, nontrivial R, markings, derived size matches, iso]=[ 4, 0, 3, 0, 0 ]
+central product |P|=64 [products, nontrivial R, markings, derived size matches, iso]=[ 21, 0, 29, 6, 0 ]
+central product |P|=128 [products, nontrivial R, markings, derived size matches, iso]=[ 97, 17, 231, 90, 0 ]
+central product |P|=256 [products, nontrivial R, markings, derived size matches, iso]=[ 50, 18, 185, 126, 0 ]

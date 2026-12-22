@@ -1,0 +1,5 @@
+
+control 1 |P|=2048 |J|=2 action orders=[ 2, 2 ] U=[ 4, 2, 4 ] involutions=[ 64, 128, 0 ] central squares=[ 256, 512, 256 ] even pieces=[ 64, 64, 64, 64 ] |D|=128
+control 2 |P|=8192 |J|=2 action orders=[ 4, 4 ] U=[ 4, 4, 4 ] involutions=[ 0, 0, 0 ]
+control 3 |P|=8192 |J|=2 action orders=[ 2, 4 ] U=[ 4, 4, 4 ] involutions=[ 0, 0, 0 ]
+controls complete

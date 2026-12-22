@@ -3,3 +3,4 @@ Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/r
   L:=Filtered(NormalSubgroups(P),H->IsSubgroup(XX,H) and Size(H)>=4 and RankPGroup(H)=2);
                                                ^^
 n=64 reached i=267 normal H tested=283 pairs=843 bad=0 ms=10360
+n=128 reached i=2195 normal H tested=7844 pairs=46454 bad=0 ms=240297

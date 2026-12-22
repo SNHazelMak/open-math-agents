@@ -1,0 +1,12 @@
+
+control 1 |P|=16384 J=H^2/F^2/W [ false, false, false ] |A|=[ 16, 16, 16 ] |S|=[ 2, 2, 2 ] |U|=[ 1, 1, 1 ]
+control 2 |P|=16384 J=H^2/F^2/W [ false, true, false ] |A|=[ 16, 16, 16 ] |S|=[ 2, 2, 2 ] |U|=[ 1, 1, 1 ]
+control 3 |P|=8192 J=H^2/F^2/W [ false, false, true ] |A|=[ 8, 8, 8 ] |S|=[ 2, 2, 2 ] |U|=[ 1, 1, 1 ]
+control 4 |P|=16384 J=H^2/F^2/W [ true, false, false ] |A|=[ 16, 8, 16 ] |S|=[ 2, 2, 2 ] |U|=[ 1, 1, 1 ]
+control 5 |P|=4096 J=H^2/F^2/W [ false, false, false ] |A|=[ 32, 8, 32 ] |S|=[ 4, 2, 4 ] |U|=[ 4, 2, 4 ]
+control 6 |P|=4096 J=H^2/F^2/W [ false, true, false ] |A|=[ 32, 8, 32 ] |S|=[ 4, 2, 4 ] |U|=[ 4, 2, 4 ]
+control 7 |P|=2048 J=H^2/F^2/W [ false, false, true ] |A|=[ 16, 8, 16 ] |S|=[ 4, 2, 4 ] |U|=[ 4, 2, 4 ]
+control 8 |P|=4096 J=H^2/F^2/W [ true, false, false ] |A|=[ 16, 16, 16 ] |S|=[ 4, 2, 4 ] |U|=[ 4, 2, 4 ]
+control 9 |P|=8192 J=H^2/F^2/W [ true, false, false ] |A|=[ 32, 32, 32 ] |S|=[ 4, 4, 4 ] |U|=[ 4, 4, 4 ] |rad M',rad N'|=[ 2, 1 ]
+control 10 |P|=8192 J=H^2/F^2/W [ true, false, false ] |A|=[ 16, 32, 32 ] |S|=[ 4, 4, 4 ] |U|=[ 4, 4, 4 ] |rad M',rad N'|=[ 1, 1 ] center indices=[ 8, 16 ]
+all controls complete

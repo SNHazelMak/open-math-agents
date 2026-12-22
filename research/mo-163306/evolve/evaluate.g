@@ -123,9 +123,14 @@ EvEvaluate := function(P)
       if best <= 18 then best := 19; bestsum := "Case-2 pair with class(N)<=2 and N' elementary abelian (impossible by Aletheia r4)"; fi;
       continue;
     fi;
-    # Aletheia r5 Theorem 10: every witness has |M'| = |N'| >= 8.
-    if Size(DerivedSubgroup(tr[1])) < 8 then
-      if best <= 18 then best := 19; bestsum := "Case-2 pair with |N'| <= 4 (impossible by Aletheia r5 Theorem 10)"; fi;
+    # Aletheia r5 Theorem 10 / r6: every witness has |M'| = |N'| >= 16 (C8, C4xC2, C2^3, D8, Q8 excluded).
+    if Size(DerivedSubgroup(tr[1])) < 16 then
+      if best <= 18 then best := 19; bestsum := "Case-2 pair with |N'| <= 8 (impossible by Aletheia r5 Thm 10 + r6)"; fi;
+      continue;
+    fi;
+    # Aletheia r6 (review/audit): every Case-2 witness has C_P(N) = Z(N).
+    if Size(Centralizer(P, tr[1])) <> Size(Centre(tr[1])) then
+      if best <= 18 then best := 19; bestsum := "C_P(N) <> Z(N) (impossible by Aletheia r6)"; fi;
       continue;
     fi;
     # Aletheia r5 review/audit: no witness with d(M') <= 2 and (P')^2 cyclic (e.g. P' = C_{2^k} x C2^2).
@@ -135,6 +140,8 @@ EvEvaluate := function(P)
     fi;
     # Aletheia r5: every witness has M' meet N' nontrivial.
     c2 := Filtered(c2, j -> Size(Intersection(DerivedSubgroup(Ms[j]), DerivedSubgroup(tr[1]))) > 1);
+    # Aletheia r6 audit: no Case-2 witness has a central involution of P outside M.
+    c2 := Filtered(c2, j -> IsSubset(Ms[j], Omega(Centre(P), 2, 1)));
     if c2 = [] then
       if best <= 18 then best := 19; bestsum := "Case-2 pairs only with M' meet N' = 1 (impossible by Aletheia r5)"; fi;
       continue;

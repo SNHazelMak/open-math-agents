@@ -1,0 +1,13 @@
+
+small kernel IDs=[ [ 64, 115 ], [ 64, 103 ] ]
+P=256 |H|=2 |F|=2 |T|=1 abelianizations M,N=[ [ 2, 2, 8 ], [ 2, 2, 8 ] ] data=[ [ 4, 2, true, false, true, [ 2 ] ], [ 8, 2, false, true, true, [ 2 ] ], [ 8, 4, true, true, false, [ 2 ] ] ]
+P=4096 |H|=8 |F|=8 |T|=2 abelianizations M,N=[ [ 2, 2, 2, 2, 8 ], [ 2, 2, 2, 2, 8 ] ] data=[ [ 16, 4, true, false, true, [ 2, 2, 4 ] ], [ 32, 4, false, true, true, [ 2, 2, 4 ] ], [ 32, 8, true, true, false, [ 2, 2, 4 ] ] ]
+D16^2 scalar ranks=[ 2, 2, 4 ]
+central product order=128 rank=4
+high-rank control 2048 T rank=2 other ranks=[ 4, 6 ]
+intrinsic Q control 64 quotient=[ 2, 4 ] Q contains D=true Q index=2 sizes Phi(N'),Phi(Q')=[ 2, 1 ]
+cyclic maximals 16 counts noncyclic/cyclic=[ 9, 1 ]
+cyclic maximals 32 counts noncyclic/cyclic=[ 9, 1 ]
+cyclic maximals 64 counts noncyclic/cyclic=[ 9, 1 ]
+cyclic maximals 128 counts noncyclic/cyclic=[ 2, 1 ]
+cyclic maximals 256 counts noncyclic/cyclic=[ 2, 1 ]

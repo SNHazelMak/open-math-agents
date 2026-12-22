@@ -1,0 +1,5 @@
+
+n=64 nonabelian D=90 (D,u)=260 C4-kernels=1168 kernels~D=0 (K,u2) tests=0 hits=0
+  fail profile [D id, ab equal, |M'| equal, centre equal] collected: [  ]
+  D ids with tests: [  ]
+ms=129062

@@ -1,0 +1,9 @@
+
+16 groups=14 subgroups,pairs,unequal,forms,ranks,powers,nonzero corrections=[ 0, 0, 0, 3, 3, 3, 48 ] ms=31
+32 groups=51 subgroups,pairs,unequal,forms,ranks,powers,nonzero corrections=[ 12, 12, 0, 12, 12, 12, 384 ] ms=672
+64 groups=267 subgroups,pairs,unequal,forms,ranks,powers,nonzero corrections=[ 283, 843, 0, 108, 108, 97, 6400 ] ms=11406
+guard before 1856
+128 groups=265 subgroups,pairs,unequal,forms,ranks,powers,nonzero corrections=[ 987, 6229, 90, 112, 142, 86, 12960 ] ms=30157
+guard before 10185
+256 groups=104 subgroups,pairs,unequal,forms,ranks,powers,nonzero corrections=[ 1165, 29673, 550, 51, 71, 33, 10112 ] ms=30594
+done

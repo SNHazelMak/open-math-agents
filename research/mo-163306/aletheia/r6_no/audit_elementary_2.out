@@ -1,0 +1,9 @@
+
+abelian images [size,exp,fixed,commutator] [ [ [ 2, 2, 4, 2 ], 5 ], [ [ 4, 2, 2, 2 ], 1 ], [ [ 4, 2, 4, 4 ], 1 ], [ [ 4, 4, 2, 4 ], 1 ] ]
+constant support pairs by ranks: [ [ [ 0, 0 ], 1 ], [ [ 2, 0 ], 6 ] ]
+order 16 #groups=14 types=[ [ 0, 14 ] ] ms=16
+order 32 #groups=51 types=[ [ 0, 51 ] ] ms=47
+order 64 #groups=267 types=[ [ 0, 253 ], [ 1, 10 ], [ 2, 2 ], [ 3, 2 ] ] ms=391
+order 128 #groups=2328 types=[ [ 0, 1747 ], [ 1, 507 ], [ 2, 14 ], [ 3, 19 ], [ 4, 6 ], [ 5, 35 ] ] ms=6187
+order 256 #groups=2953 types=[ [ 0, 1492 ], [ 1, 1434 ], [ 2, 3 ], [ 3, 5 ], [ 4, 2 ], [ 5, 17 ] ] ms=12515
+small action checks done

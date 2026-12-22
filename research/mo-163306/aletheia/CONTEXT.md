@@ -111,6 +111,15 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - The quotient root-count argument explains all 272 invariant-matched near-miss markings (the 2+1 split). Conjecture 6 (the centraliser-line overgroup is the odd one) is still open where J != 1.
 - YES track: if MN = P, M ~ N, D abelian and a cycling automorphism (of any order) stabilises D, there is no witness. Over abelian D, a cycling automorphism must move D in an orbit of length divisible by 3.
 - OPEN: |M'| >= 8, J != 1, and either d(M') >= 3 or (P')^2 noncyclic. YES routes: nonabelian D, D moved by a cycling automorphism, or no cycling symmetry at all.
+## Round 6 results (generator opus-5.5, verifier gpt-6.3-astra, audits grok-4.7 / mai-code-2; see r6_no/ and r6_yes/ draft_2.md, review_2.md, audit.md)
+- NO Theorem 8: no witness with d(M') = 2 and Phi(M') = Phi(N') cyclic. Lemma 9: [M',N'] <= Phi(M') meet Phi(N') when d(M') = 2.
+- The review and audit exclude M' ~ C8, C4xC2, C2^3, D8 and Q8. **So every witness has |M'| = |N'| >= 16.**
+- **Descent theorem (YES track):** if the three groups strictly between D = M meet N and M are pairwise isomorphic, then (N, D, phi(D)) is a witness of order |P|/4. So a MINIMAL witness has non-isomorphic intermediate groups between D and M, and no cycling automorphism stabilising M.
+- **Every witness has C_P(N) = Z(N)** (and symmetrically C_P(M) = Z(M)).
+- **No witness has a central involution of P outside M** (Omega_1(Z(P)) <= M, and symmetrically <= N, so Omega_1(Z(P)) <= D).
+- Proposition 10's central products B o_u Q8 are impossible. Orbit control for a minimal witness with cycling automorphism of order m moving D in an orbit of length d: d | m and 3 | m. The ratios m/d in {1,2} (with 3 | d) are still open.
+- OPEN: |M'| >= 16, J != 1, d(M') >= 3, or d(M') = 2 with Phi(M') != Phi(N') or Phi(M') noncyclic. YES routes: nonabelian D; minimal asymmetric witnesses.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the
