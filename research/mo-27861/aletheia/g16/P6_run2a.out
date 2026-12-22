@@ -1,0 +1,19 @@
+RAWSURV [ 8, 333, [ 4 ], [ 8, 2 ], [ 2, 2 ], 2, 3, [ 2, 2, 2 ], 1024, 8 ]
+Error, the coset enumeration has defined more than 4096000 cosets
+*[1] Error( "the coset enumeration has defined more ", "than ", limit, 
+ " cosets\n" );
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1230
+ [2] TCENUM.CosetTableFromGensAndRels( fgens, grels, fsgens )
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1068
+ [3] CosetTableFromGensAndRels( fgens, grels, fsgens )
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1346
+ [4] TryCosetTableInWholeGroup( H )
+   @ /opt/gap-4.16.1/lib/grpfp.gi:1359
+ [5] CosetTableInWholeGroup( H )
+   @ /opt/gap-4.16.1/lib/sgpres.gi:1439
+...  at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/g16/P6_run2a.g:1
+type 'return;' if you want to continue with a new limit of 8192000 cosets,
+type 'quit;' if you want to quit the coset enumeration,
+type 'maxlimit := 0; return;' in order to continue without a limit
+[1m[34m[0m[31m

@@ -1,0 +1,30 @@
+
+through 4: 0 tensor groups, 0 satisfy bound hypotheses
+through 8: 3 tensor groups, 0 satisfy bound hypotheses
+through 16: 15 tensor groups, 0 satisfy bound hypotheses
+sharp tensor [id,|B|,m,w,h,ell,v] = [ [ 32, 3 ], 128, 4, 1, 2, 0, 3 ]
+sharp tensor [id,|B|,m,w,h,ell,v] = [ [ 32, 4 ], 128, 4, 1, 2, 0, 3 ]
+through 32: 64 tensor groups, 9 satisfy bound hypotheses
+sharp tensor [id,|B|,m,w,h,ell,v] = [ [ 64, 26 ], 256, 4, 1, 2, 0, 3 ]
+sharp tensor [id,|B|,m,w,h,ell,v] = [ [ 64, 27 ], 256, 4, 1, 2, 0, 3 ]
+sharp tensor [id,|B|,m,w,h,ell,v] = [ [ 64, 85 ], 1024, 6, 1, 3, 0, 5 ]
+through 64: 329 tensor groups, 64 satisfy bound hypotheses
+through 128: 525 tensor groups, 93 satisfy bound hypotheses
+rec(
+  direct := 74,
+  eligible := 93,
+  extra := 1,
+  lowclass := 2637,
+  m6 := 87,
+  nodirect := 368,
+  quot := 2939,
+  sharp := 8,
+  smallrank := 12,
+  special := 2,
+  split := 278,
+  splitact := 134,
+  splitout := 19,
+  strictcase := 37,
+  tensor := 525,
+  tiecase := 56 )
+T2 GROUP CHECK PASS

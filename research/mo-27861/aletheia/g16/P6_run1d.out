@@ -1,0 +1,7 @@
+RAWSURV [ 8, 14369, [ 4 ], [ 4, 2, 2, 2 ], [ 2, 2, 4 ], 4, 5, 
+  [ 2, 2, 2, 2, 4 ], 8192, 64 ]
+RAWSURV [ 8, 14843, [ 4 ], [ 4, 2, 2, 2 ], [ 2, 2, 4 ], 4, 5, 
+  [ 2, 2, 2, 2, 4 ], 8192, 64 ]
+SUMMARY m=8 ids 12001..28046 nonabelian 16042 cheap-pairs 1305 killed-new 
+300 killed-raw 1003 survivors 2
+DONE

@@ -1,0 +1,1 @@
+P6USE_NEW:=false;; Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g16/P6_check1.g"); P6Filter(8,[333..2500]); Print("DONE\n"); QUIT;

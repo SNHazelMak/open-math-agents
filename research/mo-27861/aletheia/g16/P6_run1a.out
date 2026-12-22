@@ -1,0 +1,7 @@
+SUMMARY m=7 ids 1091..2328 nonabelian 1232 cheap-pairs 68 killed-new 
+0 killed-raw 68 survivors 0
+RAWSURV [ 8, 1984, [ 4 ], [ 4, 2, 2 ], [ 2, 4 ], 3, 4, [ 2, 2, 4 ], 2048, 16 ]
+RAWSURV [ 8, 2198, [ 4 ], [ 4, 2, 2 ], [ 2, 4 ], 3, 4, [ 2, 2, 4 ], 2048, 16 ]
+SUMMARY m=8 ids 333..2500 nonabelian 2165 cheap-pairs 1182 killed-new 
+683 killed-raw 497 survivors 2
+DONE

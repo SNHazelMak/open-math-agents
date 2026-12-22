@@ -1,0 +1,5 @@
+
+through 32 [tested, nontrivial H, index equality, moved socle] = [ 2, 2, 2, 0 ]
+through 64 [tested, nontrivial H, index equality, moved socle] = [ 17, 14, 17, 5 ]
+through 128 [tested, nontrivial H, index equality, moved socle] = [ 167, 135, 148, 45 ]
+T2 ACTION CHECK PASS

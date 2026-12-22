@@ -1,0 +1,134 @@
+SELFTEST OK
+A 9 2 true 2048 8 8 fail
+B 9 2 8388608 2 fail
+A 9 5 true 4096 8 4 fail
+B 9 5 1073741824 2 fail
+A 9 6 true 2048 8 8 fail
+B 9 6 8388608 2 fail
+A 9 7 true 4096 8 4 fail
+B 9 7 536870912 2 fail
+A 10 2 true 2048 8 8 fail
+B 10 2 524288 2 fail
+A 10 4 true 2048 8 8 fail
+B 10 4 524288 2 fail
+A 10 6 true 4096 8 8 fail
+B 10 6 524288 2 fail
+A 10 8 true 4096 8 8 fail
+B 10 8 524288 2 fail
+A 11 2 true 2048 8 8 fail
+B 11 2 262144 2 fail
+A 11 5 false 4096 8 4 fail
+A 11 6 true 2048 8 8 fail
+B 11 6 262144 2 fail
+A 11 7 false 4096 8 4 fail
+A 11 10 true 2048 8 8 fail
+B 11 10 262144 2 fail
+A 11 13 false 4096 8 4 fail
+A 11 14 true 2048 8 8 fail
+B 11 14 262144 2 fail
+A 11 15 false 4096 8 4 fail
+A 12 2 true 2048 8 8 fail
+B 12 2 262144 2 fail
+A 12 4 true 2048 8 8 fail
+B 12 4 262144 2 fail
+A 12 6 true 2048 8 8 fail
+B 12 6 262144 2 fail
+A 12 8 true 2048 8 8 fail
+B 12 8 262144 2 fail
+A 12 18 true 4096 8 8 fail
+B 12 18 131072 2 fail
+A 12 21 false 4096 8 4 fail
+A 12 22 true 4096 8 8 fail
+B 12 22 131072 2 fail
+A 12 34 true 4096 8 8 fail
+B 12 34 131072 2 fail
+A 12 37 false 4096 8 4 fail
+A 12 38 true 4096 8 8 fail
+B 12 38 131072 2 fail
+A 13 2 true 4096 8 8 fail
+B 13 2 131072 2 fail
+A 13 5 false 4096 8 4 fail
+A 13 6 true 4096 8 8 fail
+B 13 6 131072 2 fail
+A 13 10 true 4096 8 8 fail
+B 13 10 131072 2 fail
+A 13 13 false 4096 8 4 fail
+A 13 14 true 4096 8 8 fail
+B 13 14 131072 2 fail
+A 14 2 true 4096 8 8 fail
+B 14 2 16777216 2 fail
+A 14 5 true 16384 8 4 fail
+B 14 5 26388279066624 2 fail
+A 14 9 true 32768 8 4 fail
+B 14 9 8589934592 2 fail
+A 14 11 true 32768 8 4 fail
+B 14 11 8589934592 2 fail
+A 14 13 true 16384 8 4 fail
+B 14 13 26388279066624 2 fail
+A 14 18 true 2048 8 8 fail
+B 14 18 268435456 2 fail
+A 14 21 true 16384 8 4 fail
+B 14 21 26388279066624 2 fail
+A 14 23 true 16384 8 4 fail
+B 14 23 26388279066624 2 fail
+A 14 25 true 16384 8 4 fail
+B 14 25 26388279066624 2 fail
+A 14 27 true 16384 8 4 fail
+B 14 27 26388279066624 2 fail
+A 14 29 true 16384 8 4 fail
+B 14 29 26388279066624 2 fail
+A 14 31 true 16384 8 4 fail
+B 14 31 26388279066624 2 fail
+A 14 34 true 4096 8 8 fail
+B 14 34 16777216 2 fail
+A 14 37 true 16384 8 4 fail
+B 14 37 26388279066624 2 fail
+A 14 41 true 32768 8 4 fail
+B 14 41 8589934592 2 fail
+A 14 43 true 32768 8 4 fail
+B 14 43 8589934592 2 fail
+A 14 45 true 16384 8 4 fail
+B 14 45 26388279066624 2 fail
+A 15 2 true 8192 8 8 fail
+B 15 2 2097152 2 fail
+A 15 5 false 4096 8 4 fail
+A 15 6 true 4096 8 8 fail
+B 15 6 2097152 2 fail
+A 15 9 false 8192 8 4 fail
+A 15 10 true 8192 8 8 fail
+B 15 10 2097152 2 fail
+A 15 18 true 8192 8 8 fail
+B 15 18 2097152 2 fail
+A 15 21 false 4096 8 4 fail
+A 15 22 true 4096 8 8 fail
+B 15 22 1048576 2 fail
+A 15 25 false 8192 8 4 fail
+A 15 26 true 8192 8 8 fail
+B 15 26 2097152 2 fail
+A 16 2 true 4096 8 8 fail
+B 16 2 2097152 2 fail
+A 16 6 true 4096 8 8 fail
+B 16 6 524288 2 fail
+A 16 10 true 4096 8 8 fail
+B 16 10 2097152 2 fail
+A 16 14 true 4096 8 8 fail
+B 16 14 524288 2 fail
+A 16 66 true 4096 8 8 fail
+B 16 66 1048576 2 fail
+A 16 70 true 4096 8 8 fail
+B 16 70 524288 2 fail
+A 16 74 true 4096 8 8 fail
+B 16 74 1048576 2 fail
+A 16 78 true 4096 8 8 fail
+B 16 78 524288 2 fail
+A 17 2 true 2048 8 8 fail
+B 17 2 524288 2 fail
+A 17 4 true 2048 8 8 fail
+B 17 4 524288 2 fail
+A 18 2 true 1024 8 4 fail
+B 18 2 32768 2 fail
+A 18 5 false 4096 8 4 fail
+A 18 7 false 4096 8 4 fail
+A 18 13 false 8192 8 2 fail
+A 18 15 false 8192 8 2 fail
+TOWERS COMPLETE [ 9 .. 18 ]

@@ -1,0 +1,8 @@
+
+q=17; admitted 1-, 2-, 3-edge lists: [ 5, 0, 0 ]
+q=18; admitted 1-, 2-, 3-edge lists: [ 18, 0, 0 ]
+q=19; admitted 1-, 2-, 3-edge lists: [ 46, 0, 0 ]
+q=20; admitted 1-, 2-, 3-edge lists: [ 105, 0, 0 ]
+q=21; admitted 1-, 2-, 3-edge lists: [ 209, 73, 0 ]
+q=22; admitted 1-, 2-, 3-edge lists: [ 392, 714, 1590 ]
+T2 ARITHMETIC PASS

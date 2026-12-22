@@ -1,0 +1,44 @@
+SELFTEST OK
+CHECK 1 pushouts with exact centre 9
+MASS 1 types 51 iso-tests 3 mass 9 good 9 min 4096
+CHECK 2 pushouts with exact centre 9
+MASS 2 types 42 iso-tests 0 mass 9 good 9 min 1024
+CHECK 3 pushouts with exact centre 1
+MASS 3 types 4 iso-tests 0 mass 1 good 1 min 1024
+CHECK 4 pushouts with exact centre 24
+MASS 4 types 56 iso-tests 10 mass 24 good 24 min 4096
+CHECK 5 pushouts with exact centre 2
+MASS 5 types 10 iso-tests 0 mass 2 good 2 min 2048
+CHECK 6 pushouts with exact centre 9
+MASS 6 types 60 iso-tests 3 mass 9 good 9 min 2048
+CHECK 7 pushouts with exact centre 1
+MASS 7 types 5 iso-tests 0 mass 1 good 1 min 1024
+CHECK 8 pushouts with exact centre 4
+MASS 8 types 7 iso-tests 0 mass 4 good 4 min 2048
+CHECK 9 pushouts with exact centre 1
+MASS 9 types 6 iso-tests 0 mass 1 good 1 min 2048
+CHECK 10 pushouts with exact centre 4
+MASS 10 types 7 iso-tests 1 mass 4 good 4 min 2048
+CHECK 11 pushouts with exact centre 2
+MASS 11 types 12 iso-tests 6 mass 2 good 2 min 2048
+CHECK 12 pushouts with exact centre 6
+MASS 12 types 18 iso-tests 2 mass 6 good 6 min 2048
+CHECK 13 pushouts with exact centre 2
+MASS 13 types 10 iso-tests 0 mass 2 good 2 min 4096
+CHECK 14 pushouts with exact centre 8
+MASS 14 types 23 iso-tests 6 mass 8 good 8 min 2048
+CHECK 15 pushouts with exact centre 4
+MASS 15 types 14 iso-tests 0 mass 4 good 4 min 4096
+CHECK 16 pushouts with exact centre 8
+MASS 16 types 18 iso-tests 2 mass 8 good 8 min 4096
+CHECK 17 pushouts with exact centre 8
+MASS 17 types 8 iso-tests 1 mass 8 good 8 min 2048
+CHECK 18 pushouts with exact centre 4
+MASS 18 types 7 iso-tests 0 mass 4 good 4 min 1024
+CHECK 19 pushouts with exact centre 24
+MASS 19 types 94 iso-tests 19 mass 24 good 24 min 8192
+CHECK 20 pushouts with exact centre 2
+MASS 20 types 5 iso-tests 0 mass 2 good 2 min 1024
+CHECK 21 pushouts with exact centre 2
+MASS 21 types 12 iso-tests 0 mass 2 good 2 min 4096
+MASS COMPLETE [ 1 .. 21 ]

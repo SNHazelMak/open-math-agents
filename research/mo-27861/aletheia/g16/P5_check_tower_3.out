@@ -1,0 +1,87 @@
+SELFTEST OK
+A 19 2 true 8192 4 4 fail
+B 19 2 2147483648 2 fail
+A 19 9 false 32768 4 2 fail
+A 19 10 true 8192 4 4 fail
+B 19 10 2147483648 2 fail
+A 19 11 false 32768 4 2 fail
+A 19 13 false 32768 4 2 fail
+A 19 15 false 32768 4 2 fail
+A 19 66 true 8192 4 4 fail
+B 19 66 1073741824 2 fail
+A 19 73 false 32768 4 2 fail
+A 19 74 true 8192 4 4 fail
+B 19 74 1073741824 2 fail
+A 19 75 false 32768 4 2 fail
+A 19 77 false 32768 4 2 fail
+A 19 79 false 32768 4 2 fail
+A 19 98 true 8192 4 4 fail
+B 19 98 1073741824 2 fail
+A 19 105 false 32768 4 2 fail
+A 19 106 true 8192 4 4 fail
+B 19 106 1073741824 2 fail
+A 19 107 false 32768 4 2 fail
+A 19 109 false 32768 4 2 fail
+A 19 111 false 32768 4 2 fail
+A 19 130 true 16384 4 4 fail
+B 19 130 67108864 2 fail
+A 19 137 false 65536 4 2 fail
+A 19 139 false 65536 4 2 fail
+A 19 141 false 65536 4 2 fail
+A 19 142 true 16384 4 4 fail
+B 19 142 67108864 2 fail
+A 19 143 false 65536 4 2 fail
+A 19 290 true 16384 4 4 fail
+B 19 290 16777216 2 fail
+A 19 297 false 32768 4 2 fail
+A 19 298 true 16384 4 4 fail
+B 19 298 16777216 2 fail
+A 19 301 false 65536 4 2 fail
+A 19 303 false 65536 4 2 fail
+A 19 322 true 16384 4 4 fail
+B 19 322 33554432 2 fail
+A 19 329 false 65536 4 2 fail
+A 19 330 true 16384 4 4 fail
+B 19 330 33554432 2 fail
+A 19 331 false 65536 4 2 fail
+A 19 333 false 65536 4 2 fail
+A 19 335 false 65536 4 2 fail
+A 19 354 true 8192 4 4 fail
+B 19 354 8589934592 2 fail
+A 19 361 false 32768 4 2 fail
+A 19 362 true 8192 4 4 fail
+B 19 362 8589934592 2 fail
+A 19 363 false 32768 4 2 fail
+A 19 365 false 32768 4 2 fail
+A 19 367 false 32768 4 2 fail
+A 19 450 true 16384 4 4 fail
+B 19 450 67108864 2 fail
+A 19 457 false 65536 4 2 fail
+A 19 458 true 16384 4 4 fail
+B 19 458 67108864 2 fail
+A 19 459 false 65536 4 2 fail
+A 19 461 false 65536 4 2 fail
+A 19 463 false 65536 4 2 fail
+A 20 2 true 1024 4 4 fail
+B 20 2 32768 2 fail
+A 20 5 true 4096 4 2 fail
+B 20 5 8388608 2 fail
+A 20 7 true 4096 4 2 fail
+B 20 7 67108864 2 fail
+A 21 2 true 4096 4 4 fail
+B 21 2 67108864 2 fail
+A 21 5 true 8192 4 2 fail
+B 21 5 268435456 2 fail
+A 21 6 true 4096 4 4 fail
+B 21 6 67108864 2 fail
+A 21 7 true 8192 4 2 fail
+B 21 7 268435456 2 fail
+A 21 10 true 4096 4 4 fail
+B 21 10 67108864 2 fail
+A 21 13 true 8192 4 2 fail
+B 21 13 2147483648 2 fail
+A 21 14 true 4096 4 4 fail
+B 21 14 67108864 2 fail
+A 21 15 true 8192 4 2 fail
+B 21 15 2147483648 2 fail
+TOWERS COMPLETE [ 19 .. 21 ]

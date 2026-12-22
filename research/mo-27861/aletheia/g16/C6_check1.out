@@ -1,0 +1,53 @@
+ROW q=2 a=7 b=1 actions=10
+ ACTION 1 cocycles=4
+ ACTION 2 cocycles=1
+ ACTION 3 cocycles=4
+ ACTION 4 cocycles=2
+ ACTION 5 cocycles=2
+ ACTION 6 cocycles=1
+ ACTION 7 cocycles=2
+ ACTION 8 cocycles=2
+ ACTION 9 cocycles=2
+ ACTION 10 cocycles=2
+SUMMARY q=2 a=7 b=1 extensions=22 nonsplit=12 eligible=3 equal_eligible=
+0 unique_hits=0
+ROW q=2 a=8 b=1 actions=10
+ ACTION 1 cocycles=4
+ ACTION 2 cocycles=2
+ ACTION 3 cocycles=4
+ ACTION 4 cocycles=2
+ ACTION 5 cocycles=2
+ ACTION 6 cocycles=2
+ ACTION 7 cocycles=2
+ ACTION 8 cocycles=2
+ ACTION 9 cocycles=1
+ ACTION 10 cocycles=1
+SUMMARY q=2 a=8 b=1 extensions=22 nonsplit=12 eligible=3 equal_eligible=
+0 unique_hits=0
+ROW q=2 a=9 b=1 actions=10
+ ACTION 1 cocycles=4
+ ACTION 2 cocycles=2
+ ACTION 3 cocycles=4
+ ACTION 4 cocycles=2
+ ACTION 5 cocycles=2
+ ACTION 6 cocycles=2
+ ACTION 7 cocycles=2
+ ACTION 8 cocycles=2
+ ACTION 9 cocycles=1
+ ACTION 10 cocycles=1
+SUMMARY q=2 a=9 b=1 extensions=22 nonsplit=12 eligible=3 equal_eligible=
+0 unique_hits=0
+ROW q=2 a=10 b=1 actions=10
+ ACTION 1 cocycles=4
+ ACTION 2 cocycles=2
+ ACTION 3 cocycles=4
+ ACTION 4 cocycles=2
+ ACTION 5 cocycles=2
+ ACTION 6 cocycles=2
+ ACTION 7 cocycles=2
+ ACTION 8 cocycles=2
+ ACTION 9 cocycles=1
+ ACTION 10 cocycles=1
+SUMMARY q=2 a=10 b=1 extensions=22 nonsplit=12 eligible=3 equal_eligible=
+0 unique_hits=0
+DONE
