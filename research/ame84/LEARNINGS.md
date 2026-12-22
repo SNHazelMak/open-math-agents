@@ -930,3 +930,13 @@ assembled nor solved: after a new exact top-kernel reduction, 7,340,032 top dire
 **Assessment:** five consecutive C3 cycles (b6f17083, 882ce4b8, a777450f, 9d65f5cb, 7faffc0a) give gaps; each excludes specific points or charts, not
 the relaxation. The full moment relaxation at the needed level is computationally out of reach here, so C3 likely needs a structural (algebraic) idea rather than a bigger SDP.
 Spend about 35,290 of 41,000. Checkpointed and asked the user how to use the remaining ~5,700.
+
+**2026-12-21 ~13:10 Pacific: user direction.** "We have lots of budget, just do what makes sense"; upgrade models: GPT-6.2 Astra → GPT-6.3 Astra (done
+via args and source defaults). Opus 5.6 is not offered in this app; Claude Opus 5.5 stays until it is. Working cap raised to **81,000**. Standing authority
+(relayed from the coordinator, verified user forward): formalize in Lean and submit per join.txt autonomously, including partial results the board accepts,
+with the step-0 duplicate check before each PR (automation_prompt.md updated).
+- **Proof:** `8e60bbc6` ame84-qed "c3-structural" (Opus 5.5 + GPT-6.3 Astra provers, cross-family verifiers, limit 5,000). It seeks a structural
+  C3 argument (twisted shadow or parity identity, a representation-theoretic invariant, or character sums), with no bigger SDP.
+- **Search:** approach #7 closed after 1 flat round (psi* isolated). **Approach #8** `71d9b8ae` (limit 2,000, 120 minutes): nongroup-bases (Hadamard
+  F4(x) × Latin-square error bases, after Fan et al.) and polar-seeds (Rather et al. polar iteration with structured seeds). Overall streak 16.
+Spend about 35,290 plus in-flight ≤7,000 of 81,000.

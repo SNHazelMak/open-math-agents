@@ -2,7 +2,7 @@
 // Args: {work, python, objective, lanes: "both" | "proof" | "search", incumbent,
 //        candidates? (per island per generation, default 4), generations? (default 1),
 //        stop_after_flat? (consecutive flat generations before the search lane stops, default 3),
-//        drafter? (proof draft model, default gpt-6.2-astra), drafter_effort? (default xhigh)}.
+//        drafter? (proof draft model, default gpt-6.3-astra), drafter_effort? (default xhigh)}.
 async (ctx) => {
   const { work, python, objective, lanes } = ctx.args;
   const incumbent = Number(ctx.args.incumbent);
@@ -10,7 +10,7 @@ async (ctx) => {
   const K = Number.isInteger(ctx.args.candidates) ? ctx.args.candidates : 4;
   const G = Number.isInteger(ctx.args.generations) ? ctx.args.generations : 1;
   const stopAfterFlat = Number.isInteger(ctx.args.stop_after_flat) ? ctx.args.stop_after_flat : 3;
-  const drafter = ctx.args.drafter || "gpt-6.2-astra";
+  const drafter = ctx.args.drafter || "gpt-6.3-astra";
   const drafterEffort = ctx.args.drafter_effort || "xhigh";
   const path = await import("node:path");
   const fs = await import("node:fs/promises");

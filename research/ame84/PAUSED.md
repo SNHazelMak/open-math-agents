@@ -1,3 +1,5 @@
+# RESUMED 2026-12-21 ~13:10 (user: plenty of budget, do what makes sense; upgrade models). Both lanes active; see LEARNINGS §7.
+
 # PAUSED 2026-12-21 ~09:20 Pacific (user: keep the 41,000 cap, stop after the current runs)
 
 State at pause

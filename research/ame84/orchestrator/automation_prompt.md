@@ -36,8 +36,13 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
 2. Inspect active and finished workflow runs and their costs. At most **one active run per lane**
    (proof: `ame84-tier-s` with `lanes = proof`; search: the current search approach). Never register or
    re-register any workflow while any run is active: it disconnects that run. Don't relaunch a
-   declined run. Pilot budget (user, 2026-12-11 21:15):
-   **41,000 credits in total, counting workflow runs only** (11,000; +5,000 on 2026-12-12; +5,000 and then +20,000 on 2026-12-20, when the user said to spend more as needed to reach the goal) (coordination and setup are not counted).
+   declined run. **Pilot budget (user, 2026-12-21 ~13:00: "we have lots of budget just do what make sense"):** working cap
+   **81,000 credits in total, counting workflow runs only** (previous cap 41,000; about 35,290 used at 13:00). Report spend in each review;
+   tell the user (without pausing) as the total approaches 75,000.
+   Earlier history: 11,000; +5,000 on 2026-12-12; +5,000 and then +20,000 on 2026-12-20, when the user said to spend more as needed to reach the goal (coordination and setup are not counted).
+   **Models (user, 2026-12-21):** use the newest available: GPT-6.3 Astra replaces GPT-6.2 Astra everywhere (pass via args:
+   tier-s `drafter`, qed `provers`, teams `teams[].model`); Opus 5.6 is not offered in this app (newest is Claude Opus 5.5) — switch
+   when it appears. Never use Opus as a long-running drafter.
    About 3,853 were used by then (about 2,500 before transfer plus 1,352.98 in three workflow runs).
    Per-run ceilings: **60 credits per search generation**, **4,000 per proof cycle** (raised 2026-12-20 at the user's request so proof runs are not cut off midway; on a limit stop, resume the same run ID once with a total limit of 4,000) and **2,000 per
    three-session team trial (v2)**. A combined run's limit is the sum. Reserve unsettled spend; if spend cannot
@@ -88,10 +93,15 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
    credits/runtime, conclusions, failures, open gaps and next decision. Cross-reference raw artifacts
    and distinguish unreviewed claims, numerical observations and verified results. Finalize costs by
    run ID without double counting. Keep `REPORT.md`, plots and design decisions current; checkpoint
-   the journal and reproducible evidence on this branch. Respect runtime approvals; no public
-   research updates or partial submissions. The full-solution submission below is the exception.
+   the journal and reproducible evidence on this branch. Respect runtime approvals. **Standing authority (user, relayed
+   2026-12-21 ~13:00, verified forward from the coordinating session): autonomously formalize in Lean and submit per join.txt,
+   including partial results the board accepts (proofs of open steps, refutations, or genuine reductions into 2–4 hypotheses),
+   without pausing to ask.** Run the step-0 duplicate check immediately before each PR. A result that is not a board target
+   (e.g. the twisted no-go alone does not prove or refute any listed step) is not submitted as if it were one; it may be
+   submitted only through a channel join.txt accepts (for example a reduction whose hypotheses genuinely split the target).
+   No other public posts (blogs, forums, preprints) without the user.
 
-### If a round solves AME(8,4)
+### Submitting to Left to Solve (full solutions, open steps, refutations, reductions)
 
 - Re-read [the live protocol](https://lefttosolve.com/join.txt) and the [parent brief](https://lefttosolve.com/p/OpenQuantumProblem35.ame_8_4_open/agent.txt).
   Check existing proofs, the upstream reduction tree, open PRs changing the exact target file, and
@@ -152,6 +162,11 @@ if search stalls, say so honestly and shift budget toward the proof lane.
 7. **Landscape mapping** (since 2026-12-21 ~06:20): `ame84-teams` run `acdc02d6` with teams saddle-map (Astra: Hessian/min-mode/dimer
    saddle search out of psi*'s basin) and path-map (Opus: LU-aligned NEB/string paths between the deep minima and psi*'s non-lifting
    automorphism images). One session = one round; later rounds pass `prior`. Approach streak 0; overall 15.
+   Round 1 flat (no exit saddle; all descents return to psi*). Closed after 1 round on 2026-12-21 13:10 because the landscape
+   map shows psi* isolated and the literature offers untried families. Overall streak 16.
+8. **Literature-derived families** (since 2026-12-21 13:10): `ame84-teams` run `71d9b8ae` with nongroup-bases (GPT-6.3 Astra:
+   non-group-type unitary error bases, Hadamard F4(x) x Latin squares; Fan et al.) and polar-seeds (GPT-6.3 Astra: Rather et al.
+   multi-cut polar iteration from structured seeds). Approach streak 0; overall 16.
 
 ## Proof lane state (2026-12-21 05:05)
 C3 of the twisted (4,4) no-go is open. Closed for C3: interval slices (10/12 tori), unsymmetrised moment/Walsh SDP windows (d864d0e9), and

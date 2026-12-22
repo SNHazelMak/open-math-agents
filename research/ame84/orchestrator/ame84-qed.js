@@ -3,12 +3,12 @@
 // target into lemmas; provers from different model families attempt each open lemma in parallel; each proof is checked by a
 // verifier from a DIFFERENT family; unproved lemmas get another round with the reviews; accepted lemmas are assembled and the
 // assembly gets a final cross-family verification. A prover may instead refute a lemma with a saved counterexample.
-// Args: {work, python, slug, target, context?, provers? (default ["claude-opus-5.5","gpt-6.2-astra"]), rounds? (2), max_lemmas? (4)}.
+// Args: {work, python, slug, target, context?, provers? (default ["claude-opus-5.5","gpt-6.3-astra"]), rounds? (2), max_lemmas? (4)}.
 async (ctx) => {
   const { work, python, slug, target } = ctx.args;
   if (![work, python, slug, target].every(s => typeof s === "string" && s.length)) throw Error("args: work, python, slug, target");
   if (!/^[a-z0-9-]{1,48}$/.test(slug)) throw Error("slug: lowercase letters, digits, dashes");
-  const provers = Array.isArray(ctx.args.provers) && ctx.args.provers.length ? ctx.args.provers : ["claude-opus-5.5", "gpt-6.2-astra"];
+  const provers = Array.isArray(ctx.args.provers) && ctx.args.provers.length ? ctx.args.provers : ["claude-opus-5.5", "gpt-6.3-astra"];
   const rounds = Number.isInteger(ctx.args.rounds) ? ctx.args.rounds : 2;
   const maxLemmas = Number.isInteger(ctx.args.max_lemmas) ? ctx.args.max_lemmas : 4;
   const verifierFor = m => (m.startsWith("claude") ? "gpt-6.2-sol" : "claude-opus-5.5");
@@ -64,7 +64,7 @@ async (ctx) => {
   if (lemmas.every(l => status[l.id].state === "proved")) {
     ctx.phase("Assemble");
     await ctx.agent(`${common}\nAssemble the accepted lemma proofs (${lemmas.map(l => `${l.id}: ${status[l.id].accepted}`).join("; ")}) and ${dir}/plan.md into one self-contained proof of the target in ${dir}/proof.md, with exact scope and a list of computations it relies on.`,
-      {label: "assemble", model: "gpt-6.2-astra", reasoningEffort: "high"});
+      {label: "assemble", model: "gpt-6.3-astra", reasoningEffort: "high"});
     final = await ctx.agent(`${common}\nYou are the FINAL VERIFIER. Check ${dir}/proof.md as a whole: the lemmas fit together, scope is exactly the target, cited computations re-run. Write ${dir}/final_review.md.`,
       {label: "final-verify", model: "gpt-6.2-sol", reasoningEffort: "high", schema: verdictSchema});
   }
