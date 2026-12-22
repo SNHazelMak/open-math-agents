@@ -34,3 +34,4 @@ R1.H2.R1.H3.R1 with a Source line.
 - The TF job for 2^64 to 2^70 was capped to 4 processes, resuming at k = 15726000000 (k up to that point is done).
   ETA is about 8 h.
 - 04:00 watchdog: the 4-process job died silently at 02:49 (its parent shell was torn down). Restarted as a detached process from k = 2.966e10. Still no factor. ETA about 9.5 h.
+- 2026-12-22 14:00: TF finished with no factor of (2^1073741827+1)/3 for any k up to 5.4976e11, so q < 2^70 is covered, with resume overlaps and no gaps. Lottery closed; nothing is running. The watchdog is cut back to the daily check.

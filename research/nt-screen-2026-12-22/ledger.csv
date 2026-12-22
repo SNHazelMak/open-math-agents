@@ -1,3 +1,4 @@
 date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_type,metric_before,metric_after
 2026-12-22,nt-triage,NT pool (MO/MSE/arXiv/Wikipedia; no OEIS/Erdos),phase0,screen+exhaustive-search probes,claude-opus-5.5,~60,0,none,1336 unsolved roots / 3309 leaf steps,0 uncontested easy targets; 8 searches no hits
 2026-12-22,wag15-tf64,Mersenne.new_mersenne_conjecture.variants.prime.R1.H2.R1.H3.R1.H2,main,trial-factoring search (local CPU),none,~0,0,none,TF none,no factor < 2^64
+2026-12-22,wag15-tf70,Mersenne.new_mersenne_conjecture.variants.prime.R1.H2.R1.H3.R1.H2,main,trial-factoring search (local CPU),none,0,0,none,no factor < 2^64,no factor < 2^70
