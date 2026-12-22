@@ -1,0 +1,19 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+markings commonInvolutions cyclicFull cyclicHalf planeModTwo transvection allLifts rankPair largerT
+control 1 order 256 [ 1, 0, 0, 1, 0, 0, 0, 0, 0 ]
+control 2 order 256 [ 1, 0, 0, 1, 0, 0, 0, 0, 0 ]
+control 3 order 128 [ 1, 0, 0, 0, 1, 1, 0, 0, 0 ]
+control 4 order 128 [ 1, 0, 1, 0, 0, 0, 0, 0, 0 ]
+control 5 order 256 [ 1, 0, 0, 0, 1, 0, 1, 0, 0 ]
+control 6 order 256 [ 1, 0, 1, 0, 0, 0, 0, 0, 1 ]
+control 7 order 128 [ 1, 0, 0, 1, 0, 0, 0, 0, 1 ]
+control 8 order 512 [ 1, 0, 0, 0, 1, 0, 1, 0, 1 ]
+order 16 IDs 14 [ 4, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 32 IDs 51 [ 40, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 64 IDs 267 [ 320, 8, 0, 0, 0, 0, 0, 0, 0 ]
+order 128 IDs 126 [ 164, 12, 0, 4, 4, 0, 0, 0, 0 ]
+order 256 IDs 113 [ 72, 0, 0, 0, 6, 0, 2, 0, 4 ]
+order 512 IDs 127 [ 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+lifts complete

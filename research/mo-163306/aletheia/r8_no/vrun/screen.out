@@ -1,0 +1,12 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+marks faithful isoKernels isoOvers FC-like rankTwo nontrivialT extraSquare noSplit allExtra
+order 16 ids visited 14 [ 4, 0, 0, 4, 4, 0, 0, 0, 0, 0 ]
+order 32 ids visited 51 [ 40, 0, 12, 12, 40, 0, 0, 0, 0, 0 ]
+order 64 ids visited 267 [ 320, 80, 20, 44, 288, 0, 0, 112, 0, 0 ]
+order 128 ids visited 215 [ 292, 132, 8, 24, 236, 2, 12, 176, 8, 0 ]
+order 256 ids visited 255 [ 180, 96, 0, 0, 144, 15, 16, 108, 8, 0 ]
+order 512 ids visited 240 [ 20, 12, 0, 0, 19, 10, 7, 8, 0, 0 ]
+screen complete
+exit=0

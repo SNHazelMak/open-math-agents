@@ -1,0 +1,7 @@
+# H1 — character indicators and the two index-four kernels
+
+I use Case 2: $D=M\cap N$, $P/D=C_4\times V$, $V=C_2^2$, $N/D=C_4$, $M/D=V$. Write $G_v$ for the preimage of $C_4\times\langle v\rangle$ for $v\ne0$. The profile FS of a group is the multiset of irreducible complex character degrees, cyclotomic conductors and the entire sequence of $2^k$-indicators up to its exponent, starting at $k=1$. Beyond the exponent the indicator equals the degree.
+
+## PROVED — index-two formula and a warning about the conductor
+
+Put $a_{v,k}(\chi)=|N|^{-1}\sum_{g\in G_v\setminus N}\chi(g^{2^k})$ for $\chi\in\operatorname{Irr}(N)$. A fixed character has two extensions (an intertwiner for an outside lift can be rescaled over $\mathbb C$ to implement its square by Schur's lemma; the two signs give the extensions). They have indicator $(\nu_{2^k}(\chi)+a_{v,k}(\chi))/2$. A two-element orbit gives one irreducible induction by Frobenius reciprocity, with degree doubled and indicator $\nu_{2^k}(\chi)+a_{v,k}(\chi)$, since every even power is in $N$ and conjugation permutes both summation domains. Squared degrees account for $|G_v|$. At $k=1$, $a_{v,1}=0$ unless $\chi^v=\bar\chi$: for fixed $\chi$ this follows from the ordinary Frobenius–Schur theorem for the extensions; for a nonfixed character the induced character has to be self-dual to have nonzero indicator. Both signs have the same conductor, but this conductor is not determined by the conductor of $\chi$ alone (a sign character of $C_2$ extends differently across $C_4$ versus $C_2^2$).

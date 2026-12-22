@@ -1,0 +1,15 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+total centralElementary centralAxis nGe4 matchingCounts commonCut oddLines compensation
+abelian control 128 [ 1, 1, 0, 1, 1, 1, 0, 0 ]
+abelian control 512 [ 1, 1, 0, 1, 1, 1, 0, 0 ]
+faithful control 256 [ 1, 1, 0, 1, 1, 1, 1, 0 ]
+order 16 IDs 14 [ 3, 3, 3, 0, 0, 0, 0, 0 ]
+order 32 IDs 51 [ 30, 30, 21, 9, 0, 0, 0, 0 ]
+order 64 IDs 267 [ 240, 159, 89, 65, 0, 0, 0, 0 ]
+order 128 IDs 111 [ 114, 39, 22, 31, 0, 0, 0, 0 ]
+order 256 IDs 111 [ 57, 9, 8, 13, 0, 0, 0, 0 ]
+order 512 IDs 117 [ 6, 0, 0, 0, 0, 0, 0, 0 ]
+threshold complete
+exit=0

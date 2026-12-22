@@ -1,0 +1,18 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/reflect/cands.g:7
+  Read(path); P := Candidate();
+                   ^^^^^^^^^
+evolve/cands/g9_A1.g |P|=1024 CPN=ZN true |C_P(M):Z(M)|=2 cell20 true
+   H5 flags [ false, true, false ] oppInvEqual [ true, true, true ] Ginv-equal-pairs [ false, true, false ]
+evolve/cands/g9_A1.g |P|=1024 CPN=ZN true |C_P(M):Z(M)|=2 cell20 true
+   H5 flags [ false, true, false ] oppInvEqual [ true, true, true ] Ginv-equal-pairs [ false, true, false ]
+evolve/cands/g8_A0.g |P|=1024 CPN=ZN true |C_P(M):Z(M)|=2 cell20 true
+   H5 flags [ false, true, false ] oppInvEqual [ true, false, true ] Ginv-equal-pairs [ false, false, false ]
+evolve/cands/g8_A0.g |P|=1024 CPN=ZN true |C_P(M):Z(M)|=2 cell20 true
+   H5 flags [ false, true, false ] oppInvEqual [ true, false, true ] Ginv-equal-pairs [ false, false, false ]
+evolve/cands/g9_B1.g |P|=2048 CPN=ZN true |C_P(M):Z(M)|=2 cell20 true
+   H5 flags [ false, true, false ] oppInvEqual [ true, true, true ] Ginv-equal-pairs [ false, true, false ]
+evolve/cands/g9_B1.g |P|=2048 CPN=ZN true |C_P(M):Z(M)|=2 cell20 true
+   H5 flags [ false, true, false ] oppInvEqual [ true, true, true ] Ginv-equal-pairs [ false, true, false ]

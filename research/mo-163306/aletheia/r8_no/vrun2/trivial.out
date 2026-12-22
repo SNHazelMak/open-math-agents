@@ -1,0 +1,12 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+trivial isoMN strict equalDerived omegaDescent cSquare active independent equalRank primitive nGe4 equalAb
+active control (unequal kernels) [ 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0 ]
+order 16 ids 14 [ 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 32 ids 51 [ 30, 6, 12, 0, 0, 12, 0, 0, 0, 0, 0, 0 ]
+order 64 ids 267 [ 138, 3, 36, 0, 0, 36, 0, 0, 0, 0, 0, 0 ]
+order 128 ids 338 [ 150, 9, 66, 30, 0, 66, 0, 0, 0, 10, 0, 0 ]
+order 256 ids 202 [ 36, 0, 24, 9, 0, 24, 0, 0, 0, 6, 0, 0 ]
+order 512 ids 247 [ 6, 0, 6, 4, 0, 6, 0, 0, 0, 4, 0, 0 ]
+trivial complete

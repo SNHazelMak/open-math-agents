@@ -1,0 +1,33 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+ORDER 256 time 350125
+rec(
+  h10 := rec(
+      ("CPN=ZN:false_idx1_cell20:true") := 133,
+      ("CPN=ZN:false_idx2_cell20:false") := 562,
+      ("CPN=ZN:false_idx2_cell20:true") := 4380,
+      ("CPN=ZN:false_idx4_cell20:false") := 704,
+      ("CPN=ZN:true_idx1_cell20:true") := 261,
+      ("CPN=ZN:true_idx2_cell20:false") := 78,
+      ("CPN=ZN:true_idx2_cell20:true") := 2792 ),
+  h10ex := [ 256, 843, 1, true ],
+  h1elig := 312,
+  h1eq := 0,
+  h1ex := [  ],
+  h2eq := 0,
+  h2ex := [  ],
+  h3bad := 0,
+  h3elig := 0,
+  h3ex := [  ],
+  h5 := rec(
+      flagfalse_oppfalse := 82,
+      flagfalse_opptrue := 7586,
+      flagtrue_oppfalse := 4762,
+      flagtrue_opptrue := 14300 ),
+  h5ex := [ 256, 828, 2 ],
+  h5flag := 19062,
+  h5viol := 4762,
+  marks := 8910,
+  niel := 0,
+  nielbad := 0 )

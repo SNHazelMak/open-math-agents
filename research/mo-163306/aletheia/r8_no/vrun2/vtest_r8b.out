@@ -1,0 +1,46 @@
+Syntax warning: Unbound global variable in aletheia/r8_no/vrun2/vtest_r8b.g:135
+  if o<=64 then ids:=[1..nr]; elif o=128 then ids:=[1..nr]; else ids:=Set(List([1..400],i->Random([1..nr]))); fi;
+                                                                                                      ^^
+order 16 done at 281ms lastid 14
+rec(
+  L20_2e_t := 108,
+  L20_Ssub_t := 9,
+  L20_collect_t := 672,
+  L20_e_t := 108,
+  L20_gt2_t := 108,
+  L20_sqcomm_t := 108,
+  L20_sqnocorr_t := 108,
+  L20_te_t := 108 )
+FAILS [  ]
+order 32 done at 2625ms lastid 51
+rec(
+  L20_2e_t := 564,
+  L20_Ssub_t := 47,
+  L20_collect_t := 2976,
+  L20_e_t := 564,
+  L20_gt2_t := 564,
+  L20_sqcomm_t := 564,
+  L20_sqnocorr_t := 564,
+  L20_te_t := 564 )
+FAILS [  ]
+order 64 done at 26375ms lastid 267
+rec(
+  L20_2e_t := 3180,
+  L20_Ssub_t := 265,
+  L20_collect_t := 14592,
+  L20_e_t := 3180,
+  L20_gt2_t := 3180,
+  L20_sqcomm_t := 3180,
+  L20_sqnocorr_t := 3180,
+  L20_te_t := 3180,
+  L22_1plusx_t := 558,
+  L22_2a_t := 558,
+  L22_Av_t := 558,
+  L22_Lstar_t := 186,
+  L22_central_t := 1872,
+  L22_even_t := 1872,
+  L22_inM_t := 1872,
+  L22_sq_t := 936,
+  T21_bimult_t := 36,
+  T21_powcomm_t := 36 )
+FAILS [  ]

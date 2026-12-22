@@ -1,0 +1,28 @@
+ORDER 32 done 263 rec(
+  cfg := 819,
+  faith := 459,
+  l1 := 819,
+  l3F := 96,
+  l4el := 296,
+  l4inv := 558,
+  l5 := 86,
+  l5a := 349,
+  l5b := 1,
+  l5b_p0 := 1,
+  l5b_pn := 0,
+  mn := 0,
+  nonfaith := 360 ) fails 0
+VDONE rec(
+  cfg := 819,
+  faith := 459,
+  l1 := 819,
+  l3F := 96,
+  l4el := 296,
+  l4inv := 558,
+  l5 := 86,
+  l5a := 349,
+  l5b := 1,
+  l5b_p0 := 1,
+  l5b_pn := 0,
+  mn := 0,
+  nonfaith := 360 ) fails 0

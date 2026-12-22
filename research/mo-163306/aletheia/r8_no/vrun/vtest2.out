@@ -1,0 +1,35 @@
+done order 16 rec(
+  L12_F0_tested := 47,
+  L12_eq_tested := 6,
+  L12_le_tested := 68,
+  L1_Av_tested := 48,
+  L4_PhiM_tested := 16,
+  L4_PhiN_tested := 16,
+  L4_dG_tested := 48,
+  L4_sadd_tested := 16 )
+done order 32 rec(
+  L12_F0_tested := 289,
+  L12_eq_tested := 16,
+  L12_le_tested := 415,
+  L1_Av_tested := 576,
+  L4_PhiM_tested := 192,
+  L4_PhiN_tested := 192,
+  L4_dG_tested := 276,
+  L4_sadd_tested := 92,
+  L5_count_tested := 60 )
+time cap at 64 220
+done order 64 rec(
+  L12_F0_tested := 1171,
+  L12_eq_tested := 36,
+  L12_le_tested := 1954,
+  L14_common_tested := 46,
+  L14_kernel_tested := 248,
+  L16_count_tested := 606,
+  L16_kerr_tested := 606,
+  L1_Av_tested := 4680,
+  L4_PhiM_tested := 1560,
+  L4_PhiN_tested := 1560,
+  L4_dG_tested := 939,
+  L4_sadd_tested := 313,
+  L5_count_tested := 174 )
+exit=124

@@ -1,0 +1,14 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+localPairs nonabelianH commonW splitW
+control [ 8, 4, 2 ] [ 1, 0, 1, 0 ]
+control [ 8, 8, 2 ] [ 1, 0, 0, 1 ]
+control [ 16, 8, 2 ] [ 1, 0, 0, 1 ]
+order 16 IDs 14 [ 0, 0, 0, 0 ]
+order 32 IDs 51 [ 56, 8, 48, 0 ]
+order 64 IDs 267 [ 215, 111, 64, 0 ]
+order 128 IDs 126 [ 41, 33, 0, 16 ]
+order 256 IDs 113 [ 0, 0, 0, 0 ]
+order 512 IDs 127 [ 0, 0, 0, 0 ]
+pairs complete

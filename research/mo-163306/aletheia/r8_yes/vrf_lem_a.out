@@ -1,0 +1,60 @@
+ORDER 2 done 0 rec(
+  cfg := 2,
+  faithW := 0,
+  l3 := 0,
+  l4el := 1,
+  l4inv := 1,
+  l5 := 2,
+  l5chain := 0,
+  l6 := 1,
+  l7 := 2,
+  mn := 0,
+  nonfaith := 2 ) fails 0
+ORDER 4 done 1 rec(
+  cfg := 15,
+  faithW := 0,
+  l3 := 0,
+  l4el := 4,
+  l4inv := 8,
+  l5 := 15,
+  l5chain := 0,
+  l6 := 6,
+  l7 := 15,
+  mn := 0,
+  nonfaith := 15 ) fails 0
+ORDER 8 done 8 rec(
+  cfg := 94,
+  faithW := 3,
+  l3 := 0,
+  l4el := 32,
+  l4inv := 58,
+  l5 := 94,
+  l5chain := 0,
+  l6 := 29,
+  l7 := 94,
+  mn := 0,
+  nonfaith := 91 ) fails 0
+ORDER 16 done 49 rec(
+  cfg := 759,
+  faithW := 42,
+  l3 := 0,
+  l4el := 207,
+  l4inv := 479,
+  l5 := 696,
+  l5chain := 0,
+  l6 := 193,
+  l7 := 759,
+  mn := 0,
+  nonfaith := 717 ) fails 0
+VDONE rec(
+  cfg := 759,
+  faithW := 42,
+  l3 := 0,
+  l4el := 207,
+  l4inv := 479,
+  l5 := 696,
+  l5chain := 0,
+  l6 := 193,
+  l7 := 759,
+  mn := 0,
+  nonfaith := 717 ) fails 0

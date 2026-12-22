@@ -1,0 +1,30 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Sym8 Sylow rec(
+  MconjN := 0,
+  MisoN := 0,
+  P := 3,
+  conjG := 0,
+  conjGnonnorm := 0,
+  ex := [  ],
+  marks := 21,
+  withM := 0 )
++GL(4,2) Sylow rec(
+  MconjN := 0,
+  MisoN := 0,
+  P := 3,
+  conjG := 0,
+  conjGnonnorm := 0,
+  ex := [  ],
+  marks := 21,
+  withM := 0 )
++Sym16 Sylow random rec(
+  MconjN := 0,
+  MisoN := 0,
+  P := 4491,
+  conjG := 0,
+  conjGnonnorm := 0,
+  ex := [  ],
+  marks := 38157,
+  withM := 0 )

@@ -1,0 +1,27 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+H11 through order 16 rec(
+  conjAll := 43,
+  cz := 0,
+  ex := [  ],
+  exCZ := [  ],
+  nonconj := 0,
+  nonconjCZ := 0,
+  trip := 43 )
+H11 through order 32 rec(
+  conjAll := 293,
+  cz := 16,
+  ex := [ [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ] ],
+  exCZ := [ [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ] ],
+  nonconj := 4,
+  nonconjCZ := 4,
+  trip := 297 )
+H11 through order 64 rec(
+  conjAll := 1677,
+  cz := 160,
+  ex := [ [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ], true ] ],
+  exCZ := [ [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ], [ 32, 32, [ 8, 2 ], [ 2, 2, 2 ] ] ],
+  nonconj := 61,
+  nonconjCZ := 61,
+  trip := 1738 )

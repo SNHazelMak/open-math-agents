@@ -1,0 +1,16 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+markings eGe4 class3 threshold noOddN spansM evenRoots smallGamma
+control 512 class 2 [ 1, 1, 0, 1, 1, 1, 0, 0 ]
+top control 128 [ 1, 1, 0, 1, 0, 0, 1, 1 ]
+top control 1024 [ 1, 1, 0, 1, 0, 0, 1, 1 ]
+control 512 class 3 [ 1, 1, 1, 1, 1, 1, 0, 0 ]
+order 16 IDs 14 [ 3, 0, 0, 3, 3, 3, 0, 0 ]
+order 32 IDs 51 [ 30, 0, 0, 21, 21, 9, 0, 0 ]
+order 64 IDs 267 [ 240, 81, 81, 170, 116, 51, 18, 0 ]
+order 128 IDs 126 [ 120, 78, 78, 95, 53, 35, 12, 0 ]
+order 256 IDs 113 [ 45, 33, 33, 39, 24, 14, 6, 0 ]
+order 512 IDs 127 [ 0, 0, 0, 0, 0, 0, 0, 0 ]
+powers complete

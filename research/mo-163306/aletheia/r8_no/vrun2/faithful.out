@@ -1,0 +1,12 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+smallImages commonImage commonKernel movedD rankTwoH asymmetricFrattini
+order 16 ids 14 [ 0, 0, 0, 0, 0, 0 ]
+order 32 ids 51 [ 0, 0, 0, 0, 0, 0 ]
+order 64 ids 267 [ 163, 75, 88, 0, 0, 0 ]
+order 128 ids 119 [ 145, 72, 73, 32, 32, 0 ]
+order 256 ids 111 [ 63, 24, 39, 64, 32, 0 ]
+order 512 ids 137 [ 1, 1, 0, 0, 0, 0 ]
+Q8 automorphism check passed
+faithful complete

@@ -1,0 +1,6 @@
+
+64 [ [ true, 8 ], [ true, 16 ], [ true, 8 ] ] : 448
+64 [ [ true, 8 ], [ true, 8 ], [ true, 16 ] ] : 12
+64 [ [ true, 16 ], [ true, 8 ], [ true, 8 ] ] : 52
+64 [ [ true, 4 ], [ false, 8 ], [ true, 4 ] ] : 40
+64 [ [ true, 4 ], [ true, 8 ], [ true, 4 ] ] : 16

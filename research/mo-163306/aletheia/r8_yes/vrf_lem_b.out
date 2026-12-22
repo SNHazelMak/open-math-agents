@@ -1,0 +1,25 @@
+TIMELIMIT at 32 15
+ORDER 32 done 439 rec(
+  cfg := 1660,
+  faithW := 8,
+  l3 := 0,
+  l4el := 0,
+  l4inv := 1259,
+  l5 := 1660,
+  l5chain := 0,
+  l6 := 364,
+  l7 := 1660,
+  mn := 0,
+  nonfaith := 1652 ) fails 0
+VDONE rec(
+  cfg := 1660,
+  faithW := 8,
+  l3 := 0,
+  l4el := 0,
+  l4inv := 1259,
+  l5 := 1660,
+  l5chain := 0,
+  l6 := 364,
+  l7 := 1660,
+  mn := 0,
+  nonfaith := 1652 ) fails 0

@@ -1,0 +1,9 @@
+normalH Tnontrivial centralElementaryTInDerived nonabelianDerived C4square extraSquare noSplit nontrivialLwithExtra
+order 16 ids 14 [ 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 32 ids 51 [ 12, 0, 12, 0, 0, 0, 0, 0 ]
+order 64 ids 267 [ 283, 64, 141, 0, 0, 64, 0, 0 ]
+order 128 ids 2328 [ 6803, 1975, 1217, 0, 120, 1121, 76, 0 ]
+order 256 ids 2439 [ 12484, 3797, 423, 0, 110, 639, 59, 23 ]
+time cap before 512 8631378
+order 512 ids 2153 [ 4225, 2039, 19, 0, 12, 46, 3, 4 ]
+local complete

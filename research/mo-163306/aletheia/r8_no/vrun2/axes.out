@@ -1,0 +1,11 @@
+centralDerivedPlane cyclicPhi scalarSquare primitiveAxis
+exponent 8 automorphisms 4 paired axes passed
+exponent 16 automorphisms 8 paired axes passed
+exponent 32 automorphisms 8 paired axes passed
+order 16 IDs 14 [ 0, 5, 2, 2 ]
+order 32 IDs 51 [ 9, 5, 2, 2 ]
+order 64 IDs 267 [ 119, 5, 2, 2 ]
+order 128 IDs 257 [ 122, 1, 0, 0 ]
+order 256 IDs 211 [ 27, 0, 0, 0 ]
+order 512 IDs 207 [ 1, 0, 0, 0 ]
+axes complete

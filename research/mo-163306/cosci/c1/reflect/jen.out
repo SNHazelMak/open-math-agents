@@ -1,0 +1,5 @@
+H9 order 16 pairs 68 notWellDefinedLHS 7 mismatches[rep,any,all] [ 18, 18, 23 ] ex [ [ 16, 2, [ 8, 2 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ], [ 16, 2, [ 8, 2 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ], [ 16, 2, [ 8, 2 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ] ]
+H9 order 32 pairs 347 notWellDefinedLHS 40 mismatches[rep,any,all] [ 78, 83, 90 ] ex [ [ 32, 2, [ 16, 10 ], [ 1, 1, 1 ], [ 4, 4, 4 ] ], [ 32, 2, [ 16, 10 ], [ 1, 1, 1 ], [ 4, 4, 4 ] ], [ 32, 2, [ 16, 10 ], [ 1, 1, 1 ], [ 4, 4, 4 ] ] ]
+H9 order 64 pairs 2419 notWellDefinedLHS 265 mismatches[rep,any,all] [ 538, 556, 602 ] ex [ [ 64, 4, [ 32, 5 ], [ 1, 1, 0 ], [ 2, 2, 0 ] ], [ 64, 4, [ 32, 22 ], [ 2, 2, 0 ], [ 4, 4, 4 ] ], [ 64, 5, [ 32, 5 ], [ 1, 1, 0 ], [ 2, 2, 0 ] ] ]
+H12 order 32 eligible marks 20 equal singular 8 ex [ [ 32, 22, [ 2, 2, 2 ], false ], [ 32, 22, [ 2, 2, 2 ], false ], [ 32, 22, [ 2, 2, 2 ], false ], [ 32, 22, [ 2, 2, 2 ], false ], [ 32, 26, [ 1, 1, 1 ], false ] ]
+H12 order 64 eligible marks 328 equal singular 116 ex [ [ 64, 57, [ 1, 1, 1 ], false ], [ 64, 57, [ 1, 1, 1 ], false ], [ 64, 57, [ 1, 1, 1 ], false ], [ 64, 57, [ 1, 1, 1 ], false ], [ 64, 57, [ 1, 1, 1 ], false ] ]

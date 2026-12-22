@@ -1,0 +1,8 @@
+maximalJ outsideInvolution elementaryRank3 IAExtension pairedMaximals activePair terminalPair
+order 16 ids 14 [ 24, 6, 1, 25, 3, 3, 0 ]
+order 32 ids 51 [ 57, 10, 0, 117, 6, 2, 0 ]
+order 64 ids 267 [ 159, 20, 0, 507, 15, 3, 0 ]
+order 128 ids 233 [ 48, 8, 0, 236, 0, 0, 0 ]
+order 256 ids 266 [ 6, 0, 0, 63, 0, 0, 0 ]
+order 512 ids 241 [ 0, 0, 0, 2, 0, 0, 0 ]
+index2 complete

@@ -1,0 +1,6 @@
+
+64 4 niso=4 inv=[ 8, 16, 8 ] compIso=[ true, true, true ] : 448
+64 4 niso=4 inv=[ 8, 8, 16 ] compIso=[ true, true, true ] : 12
+64 4 niso=4 inv=[ 16, 8, 8 ] compIso=[ true, true, true ] : 52
+64 4 niso=2 inv=[ 4, 8, 4 ] compIso=[ false, true, false ] : 40
+64 4 niso=4 inv=[ 4, 8, 4 ] compIso=[ true, true, true ] : 16

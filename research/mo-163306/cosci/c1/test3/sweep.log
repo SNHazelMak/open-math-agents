@@ -1,0 +1,17 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+rows iso / FS-equal but noniso. Columns: total faithful degree roots degree+cond degree+indicators all degree&roots
+order 16 parents 14
+summary 16 [ [ 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 61
+order 32 parents 51
+summary 32 [ [ 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 279
+order 64 parents 267
+summary 64 [ [ 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 2390
+order 128 parents 2328
+partial 500 [ [ 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 6619
+partial 1000 [ [ 4, 4, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 14955
+summary 128 [ [ 212, 212, 208, 0, 64, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 39092
+order 256 parents 3200
+partial 500 [ [ 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0 ] ] ms 49425

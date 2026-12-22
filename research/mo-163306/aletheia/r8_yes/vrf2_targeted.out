@@ -1,0 +1,15 @@
+MOD4 128 parity rank 4 orders 16 32
+MOD4 256 parity rank 5 orders 32 64
+MOD4 512 parity rank 6 orders 64 128
+CHAIN5 512 [ 2, 2, 2, 4 ] 2 3
+CYCLIC 512 pair paired 8 proper 0 derived 4
+CYCLIC 512 proper paired 32 proper 16 derived 1
+MOD4 512 rank3 rank 4 orders 64 128
+MOD4 512 rank3 rank 4 orders 64 32
+MOD4 1024 parity rank 7 orders 128 256
+CYCLIC 1024 pair paired 16 proper 0 derived 4
+CYCLIC 1024 proper paired 64 proper 32 derived 1
+MOD4 1024 parity rank 5 orders 128 256
+MOD4 1024 parity rank 5 orders 128 64
+MOD4 1024 rank3 rank 4 orders 64 128
+ALLDONE

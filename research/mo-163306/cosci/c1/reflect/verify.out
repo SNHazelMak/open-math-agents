@@ -1,0 +1,91 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:188
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c1/reflect/verify.g:10
+  Us := Set(List(Filtered(Elements(A),a->Order(a)=4),a->PreImage(hom,Subgroup(A,[a]))));
+                                                                 ^^^
+Syntax warning: Unbound global variable in cosci/c1/reflect/verify.g:10
+  Us := Set(List(Filtered(Elements(A),a->Order(a)=4),a->PreImage(hom,Subgroup(A,[a]))));
+                                                                              ^
+Syntax warning: Unbound global variable in cosci/c1/reflect/verify.g:11
+  others := Filtered(Us,u->u<>N);
+                              ^
+Syntax warning: Unbound global variable in cosci/c1/reflect/verify.g:13
+    j := First(others,u->IsSubgroup(G[k],u)); ex := Difference(others,[j]);
+                                    ^
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+----
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=1 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=2 N_k=[ 16, 2 ] G_k=[ 32, 3 ] E_opp=[ 32, 3 ] |E_opp|=32 E_opp>=D:true
+SG(64,83) M=[ 16, 5 ] N=[ 16, 5 ] k=3 N_k=[ 16, 5 ] G_k=[ 32, 36 ] E_opp=[ 32, 21 ] |E_opp|=32 E_opp>=D:true
+----
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 23 ], [ 64, 90 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 23 ], [ 64, 90 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 23 ], [ 64, 90 ], [ 64, 23 ] ] N nonabelian true
+H10 counterexample SG(128,560) M=N=[ 32, 22 ] |Z(M)|=8 |C_P(M)|=8 G=[ [ 64, 23 ], [ 64, 90 ], [ 64, 23 ] ] N nonabelian true
+H11 SG(32,32) N=[ 8, 2 ] G=[ [ 16, 4 ], [ 16, 4 ], [ 16, 4 ] ] |Aut N|=8 conj12 false conj13 false conj23 true fixed-pt sizes [ 4, 4, 4 ]
+H11 SG(32,32) N=[ 8, 2 ] G=[ [ 16, 4 ], [ 16, 4 ], [ 16, 4 ] ] |Aut N|=8 conj12 false conj13 true conj23 false fixed-pt sizes [ 4, 4, 4 ]
+H11 SG(32,32) N=[ 8, 2 ] G=[ [ 16, 4 ], [ 16, 4 ], [ 16, 4 ] ] |Aut N|=8 conj12 false conj13 false conj23 true fixed-pt sizes [ 4, 4, 4 ]
+H11 SG(32,32) N=[ 8, 2 ] G=[ [ 16, 4 ], [ 16, 4 ], [ 16, 4 ] ] |Aut N|=8 conj12 false conj13 true conj23 false fixed-pt sizes [ 4, 4, 4 ]
