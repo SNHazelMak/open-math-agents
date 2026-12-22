@@ -1006,3 +1006,5 @@ For k=4, nonlinear switch and plane families are largely dead (1,781 failed colo
 **Round 3 (final for #9)** `bdeac5f1` (limit 1,200) completes k=2 for period dimension 0–5 with large SAT budgets and checked DRAT proofs. **Proof-lane audit** `d8f768c9` (Astra, limit 2,000)
 referees the k=1 and k=2 structure lemmas and re-implements the six-period enumeration independently. This is a cheap, well-motivated exact partial result on R2.H1.
 Spend about 40,250 plus in-flight ≤3,200.
+
+**2026-12-22 ~05:00 Pacific: audit `d8f768c9` complete (325 credits, Astra + Sol). Verdict: ACCEPT.** R2.H1 has no k=1 witness, and no k=2 witness with at least six binary periods (all 5,114 frame orbits reproduced; no cliques of size four or more; UNSAT prefixes verified independently). Recorded in REPORT.md as an exact partial result. Not a board step.

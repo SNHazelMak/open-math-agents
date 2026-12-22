@@ -36,6 +36,10 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code censuses, saddle and path landscape mapping) all stall at or above
 2√3 − 3; the record's passes lead back to it and its conjugate sits at aligned overlap √3 − 1 (numerical). See LEARNINGS.md §7 and notes/dead_ends.md.
 
+**Board reduction R2.H1 (matched-rectangle support), refereed exact partial result (2026-12-22, [d8f768c9](notes/aletheia/d8f768c9-4aaa-496a-b2ab-b240658d4924/review_1.md), verdict accept):**
+R2.H1 has **no witness with k = 1** (|C| = 256), and **no witness with k = 2 (|C| = 512) having at least six independent binary periods**. All 5,114 canonical frame orbits were
+reproduced independently, with no four-cliques or larger, and the restricted CNF UNSAT prefixes were checked independently. Other k = 2 supports and k ≥ 4 remain open. This is not a refutation of R2.H1
+(k is unbounded) and does not close a board step, so it is not submitted.
 **Twisted (4,4) no-go: status of the partial result (2026-12-22, after 9 C3 cycles, ~11,700 credits).**
 *Claim (open):* no AME(8,4) state lies in V = ker(T + iI), T = D₀D₁P_π, π = (0 4 2 6)(1 3 7 5), D = diag(1,1,−1,−1) (the eigenspace of the 2√3 − 3 record).
 - **Proved and cross-verified:** L1, L2, L4; C1 (compact quadratic lift); C2 (lossless symmetry restriction); S1 (exact flat-cut sewing and rotation) and S2 (rank-two

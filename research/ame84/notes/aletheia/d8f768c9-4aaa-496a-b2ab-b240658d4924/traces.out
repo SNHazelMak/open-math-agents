@@ -1,0 +1,9 @@
+python-sat 1.9.dev25
+proof-1797931494544916100.drat.gz compressed sha256 c93d0d74bc77f963b7131edc1ca923f03953a03dd0be240bb67e0c50f67c8ea3
+partitions 66 variables 133104
+clauses 329945 sha256 (DIMACS body, LF) 1dd82c0105cdef05def64c85752655d73f34a99f8b941afc5d6427de6e8dd0fe
+lines 161485 additions 45139 root conflict True addition 27623
+proof-1797938531946658700.drat.gz compressed sha256 9308c85bd70fa6e993b49fa8baadb86850faa32b4f94d3f3a64c25fa7ccdb65d
+partitions 64 variables 251984
+clauses 627137 sha256 (DIMACS body, LF) 581bbca197f4611672f4c524a46bef89ef0c1d9e31120912f540c0ac50024993
+lines 166391 additions 40921 root conflict True addition 24744
