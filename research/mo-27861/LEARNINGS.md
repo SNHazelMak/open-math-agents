@@ -134,7 +134,7 @@ Inn = G/Z is much smaller than G and Out is small.
 | 7 | Evolve g7 (L0 gpt-6.3-astra second-level scan / D1 grok-4.7 2-group dip / X2 mai-code-2 centre-carrying quotient / M3 claude-opus-5.5 mutate best) | 6bbf64b9 (+ gemini 1b7e17c7, failed, 0 cr) | 1006 | 0.5 → 0.5 (tie: opus C2 × stretched PSL(2,8):C9; per model best: opus 0.5, gpt 0.530, grok 0.585, mai 1.956) | 511 (F_m: 255) | 0 | flat | 3/3 |
 | 8 | Evolve-x g8 (G0 gemini-4-neon xhigh necessary-condition builder / P1 gpt-6.3-astra p-groups 512–2048 / N2 claude-opus-5.5 non-solvable central products / T3 grok-4.7 twisted F_A 256–2000 / M4 mai-code-2 mutate best) | 8dffe03c (2 attempts, provider disconnect) | 493 | 0.5 → 0.5 (round best 0.6, opus PSL(2,8):C_{3^k}; gpt 0.670, mai 0.670, grok 1.4; gemini failed in about 1 s again) | 511 (F_m: 255) | 0 | flat | 4/4 |
 | 9 | Evolve-x g9 (C0 gpt class-2 / centre-in-derived / F1 opus fixed-point neighbourhood / S2 grok semidirect builder / M3 mai mutate best) | b6fb70c7 | 679 | 0.5 → 0.5 (round best 0.502, mai Hol(C7)/Hol(C11) variants; gpt 1.28, opus 1.5, grok 1.6) | 511 (F_m: 255) | 0 | flat | **5/5 → pivot to Aletheia** |
-| 10 | **Aletheia** g10 (O1 Fitting rigidity opus→gpt→grok / O2 nilpotent cycles gpt→opus / O3 prime-centre 2-cycles grok→opus→gpt / C1 twisted-cycle reduction opus (timed out at 2 h) / C2 order-preserving steps mai→gpt) | fbb9fab9 (status error: the C1 generator hit the 7200 s deadline) | 3128 | **3 verified claims** (O1, O2, O3 correct after revision; C2 trivial_or_known; C1 unverified draft) | 511 (F_m: 511 except 256) | 0 | **improved** (new metric: verified non-trivial claims) | 0/0 |
+| 10 | **Aletheia** g10 (O1 Fitting rigidity opus→gpt→grok / O2 nilpotent cycles gpt→opus / O3 prime-centre 2-cycles grok→opus→gpt / C1 twisted-cycle reduction opus (timed out at 2 h) / C2 order-preserving steps mai→gpt) | fbb9fab9 (status error: the C1 generator hit the 7200 s deadline) | 3128 | **3 verified claims** (O1, O2, O3 correct after revision; C2 trivial_or_known; C1 unverified draft) | 511 (F_m: 511 except 256; full 511 at 22:50) | 0 | **improved** (new metric: verified non-trivial claims) | 0/0 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -242,6 +242,13 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
 - **Ops:** worker processes started from the session (even with DETACHED_PROCESS or the tool's detach mode) die when the owning shell or provider
   goes away. Spawning through `Invoke-CimMethod Win32_Process Create` (outside the session job) works. The 257–511 relaunch at 20:1x
   (PIDs 12304 19968 29904 26748) finished. Before relaunching I stopped my own stale worker 30628.
+- **F_m certificate COMPLETE (22:50):** order 256 has finished, and `analyze_fm.py out 2000` reports fm orders done 511, contiguous R = 511.
+  Over **all 91,572 groups K of order 1..511** and every m ∈ {2,3,4,5,6,8,9,12,16}, there is **no nontrivial F_m cycle**. The fixed points
+  are unchanged: F_{3,5,9} has 10 and F_{2,4,6,8,12,16} has only (336,210). The fm256 workers (7776 25204 37408 32968) exited normally.
+- **Upstream check 22:50 (automation, light mode after the GitHub 429 at about 22:26):** one REST contents call for proofs/mo-27861.lean returned
+  404, and one issue search found only #11654 (closed, statement) and #213052 (unrelated). No ls-remote and no fetch. The API reports
+  solution null, pending/claimed null, liveAgents 0, steps 0. Round 11 (run c20dd464) was still running (4 live agents).
+  The literature check is not due (last done 2026-12-21).
 - **Upstream check 20:50 (automation):** proofs/mo-27861.lean is 404. Issue search finds only #11654 (closed, statement) and #213052 (unrelated). API: solution null,
   pending/claimed null, liveAgents 0, steps 0. ls-remote hits on "27861" are SHA or PR-number coincidences only.
 - **Ops 16:48:** the fm 257–511 workers died silently at about 15:26 (empty logs; cause unknown, possibly memory). They were relaunched at 16:50 (Windows
@@ -285,3 +292,5 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
   are extremely rare.
 - **Ops:** 58 concurrent GAP processes (from my workers, the mutators and sibling sessions) starved the mutator pre-scans. Ag 513–1023 is
   paused at 811 done chunks (resumable). F_m runs for K ≤ 255 and 257..511 continue on 4 + 4 workers.
+
+- **22:55:** the ag 513–1023 Aut-graph search was resumed via WMI (3,329 chunks remaining; gap PIDs 14228 34856 17016 30964, recorded).
