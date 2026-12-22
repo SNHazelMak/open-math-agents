@@ -91,5 +91,28 @@ d := ElementaryAbelianGroup(8);;
 g := GeneratorsOfGroup(d);;
 h := GroupHomomorphismByImages(d,d,g,[g[1],g[1]*g[2],g[2]*g[3]]);;
 target(DirectProduct(SemidirectProduct(Group(h),d),ElementaryAbelianGroup(4)));
+testTopPowers := function()
+  local pts,mul,reg,a,b,c,z,P,M,N,G,A,log;
+  pts:=Cartesian([0..3],[0..3],[0..1],[0..3]);
+  mul:=function(x,y)
+    return [(x[1]+y[1]) mod 4,(x[2]+y[2]) mod 4,(x[3]+y[3]) mod 2,
+      (x[4]+y[4]-x[2]*y[1]-2*x[3]*y[2]) mod 4];
+  end;
+  reg:=x->PermList(List(pts,y->Position(pts,mul(y,x))));
+  a:=reg([1,0,0,0]); b:=reg([0,1,0,0]); c:=reg([0,0,1,0]); z:=reg([0,0,0,1]);
+  P:=Group(a,b,c); M:=Group(b,c,z); N:=Group(a,b^2,z);
+  G:=List([b,c,b*c],x->ClosureGroup(N,x));
+  A:=DerivedSubgroup(P);
+  log:=[IdGroup(P),IdGroup(P/M),IdGroup(P/N),IdGroup(M),IdGroup(N),
+    Index(P,FrattiniSubgroup(P)),Exponent(A),Size(DerivedSubgroup(N)),Size(DerivedSubgroup(M)),
+    List(G,H->Exponent(DerivedSubgroup(H)))];
+  if Size(P)<>128 or NilpotencyClassOfGroup(P)<>2 or IdGroup(M)<>IdGroup(N)
+    or log{[2,3,6,7,8,9,10]}<>[[4,1],[4,2],8,4,2,2,[4,2,4]] then
+    Print("FAIL P12 exponent-four control ",log,"\n");
+  else
+    Print("P12 EXPONENT-FOUR CONTROL ",log,"\n");
+  fi;
+end;;
+testTopPowers();
 Print("TARGET DONE\n");
 QUIT;

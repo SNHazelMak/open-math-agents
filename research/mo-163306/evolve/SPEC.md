@@ -87,3 +87,10 @@ symmetry that makes the third G isomorphic as well.
     known Case 2 miss: abelianizations agree, so use it as a template.
     **Target now:** d(P) ≥ 3, class ≥ 3, non-abelian M ≅ N, P/N ≅ C2² acting faithfully on N^ab (or trivially),
     |P| ≥ 1024.
+11. **Theorem B (proved): every witness has |M'| = |N'| < |P'|.** If N' = P', the three G_i^ab are distinct. The
+    evaluator now scores such N at 18. This kills the whole (Z/2^k)^n ⋊ C4 family with an order-2 action, because
+    there |N'| = |P'| = 2. Ban those families.
+    **You need P' strictly larger than N'**: commutators between the a-direction (N/D ≅ C4) and the b,c-directions
+    (M/D ≅ C2²) must generate commutators outside both M' and N'. Small-order data: surviving Case 2 pairs have
+    |M'| = 2 and |P'| ∈ {4, 8}, with D non-central and M non-split over D. All three c_k(G_i) = #{x : x^(2^k) = 1}
+    must agree for every k. An order-2048 example had equal involution counts but fourth-power counts (512, 256, 256).

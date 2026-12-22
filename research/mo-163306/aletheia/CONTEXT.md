@@ -44,6 +44,24 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
   Case 2, so a disproof must use the actual isomorphism hypotheses: subgroup or Hom counts, characteristic
   subgroups, or induction.
 
+## Round 1, iteration 2 results (r1_no/draft_2.md, review_2.md; r1_yes/draft_2.md, review_2.md)
+- **Theorem B (both cases, proved): |M'| = |N'| < |P'|.** If M' = P', put A = P/P', E = N/P', E' = M/P'. Then
+  f(k) = |A : E + Ω_k(A)| = |2^kA : 2^kE| depends only on E's type. Since A/E' ≅ C4, f takes the value 2, and
+  Lemma 4′ gives c_k(G_i^ab) ∈ {x, x, 2x}.
+- **Theorem C:** D ≤ Z(P) is impossible (Case 2).
+- **Lemma 9 (Case 2):** K' ≤ M'N', and P'/M'N' is elementary abelian of order ≤ 4.
+- **Corollary 11:** no witness with M'N' ≤ Z(K) and exp(M'N') | 2^(m−1). Careful: 2^m is the minimum order outside N,
+  so an involution outside N means m = 1. A draft confused this with "element order 2 ⇒ m = 2".
+- **Computer-free result:** no witness of order ≤ 128 (r1_no/review_2.md, "New verified partial disproof" A, B).
+  This uses a derived-subgroup homomorphism δ: M/D → D/F with F = M' = N', and fourth-torsion counting.
+- Surviving small Case 2 pairs (escaping Theorems B, C): 16 at order 64 (all in SG(64,111)) and 1,132 at order 128
+  (43 groups). All have |M'| = 2, M non-split over D, and involution counts of G1, G2, G3 not all equal.
+- **Refuted:** "equal involution counts are impossible when |M'| = 2". An order-2048 Case 2 group (a central product
+  with D8; r1_yes/cand_equal_involutions_counterexample.g) has involution counts [48, 48, 48] but fourth-power counts
+  [512, 256, 256]. Any NO proof needs stronger invariants (c_k for k ≥ 2, Hom counts, characteristic series).
+- **Caution:** M ≅ N does not descend to quotients by M'N' or other non-canonical subgroups. Example: SG(128,696)
+  has M ≅ N ≅ SG(32,22), but with R = M'N' (|R| = 4), M/R ≅ C2³ while N/R ≅ C4×C2.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is in progress (about 10% done, no hit so far).
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

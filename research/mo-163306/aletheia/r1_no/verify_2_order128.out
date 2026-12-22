@@ -1,0 +1,13 @@
+ORDER128 TESTS rec(
+  D1_Nderived4 := 96,
+  D2_Nderived2 := 448,
+  D2_Nderived4 := 128,
+  D3_Nderived2 := 128,
+  D3_Nderived4 := 128,
+  D4_Nderived2 := 64,
+  D4_Nderived4 := 64,
+  D5_Nderived2 := 176,
+  D5_Nderived4 := 128,
+  IsoD2_Nderived2 := 48,
+  IsoD5_Nderived2 := 8,
+  cyclicLargeDerived := 96 ) failures=0

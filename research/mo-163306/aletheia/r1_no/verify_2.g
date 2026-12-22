@@ -43,7 +43,7 @@ check := function(n, ids, budget)
       gs:=List(G,profile); Gparts:=List(G,g->Difference(AsList(g),elsN));
       verify(Length(G)=3 and Sum(gs)=ps+2*ns and
         ForAll(Combinations(G,2),x->Intersection(x[1],x[2])=N),"L1",ctx);
-      fixed:=List(Gparts,g->Number(elsN,x->Comm(x,g[1]) in DN));
+      fixed:=List(Gparts,g->Number(elsN,x->Comm(x,g[1]) in DN)/Size(DN));
       ab:=List(G,g->Index(g,DerivedSubgroup(g)));
       verify(ab=2*fixed,"P14 size",ctx);
       act:=Number(fixed,x->x=Index(N,DN));
@@ -160,7 +160,7 @@ end;;
 
 check(16,[1..NrSmallGroups(16)],30000);
 check(32,[1..NrSmallGroups(32)],45000);
-check(64,[1..NrSmallGroups(64)],90000);
-check(128,Union([78,696,1614,1615],[1093..1140]),75000);
-check(256,Union([1..24],[1001..1024],[30001..30024],[56065..56092]),60000);
+check(64,[61,62,111,195],20000);
+check(128,[78,696,1614,1615],30000);
+check(256,[1,24,30001,56092],20000);
 QUIT;

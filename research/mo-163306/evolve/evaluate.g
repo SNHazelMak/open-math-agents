@@ -103,6 +103,11 @@ EvEvaluate := function(P)
       if best <= 15 then best := 16; bestsum := "only Case-2 pairs with abelian N (impossible by obstruction B)"; fi;
       continue;
     fi;
+    # Theorem B (Aletheia r1 YES track): M' = P' forces distinct G_i^ab, so a witness needs |N'| = |M'| < |P'|.
+    if Size(DerivedSubgroup(tr[1])) = Size(DerivedSubgroup(P)) then
+      if best <= 17 then best := 18; bestsum := "only Case-2 pairs with |N'| = |P'| (impossible by Theorem B)"; fi;
+      continue;
+    fi;
     # Obstruction D (Aletheia r1): P/N acts on N^ab trivially or faithfully (never with image of order 2).
     if Number(tr[2], i -> IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], tt[1][i]))) = 1 then
       if best <= 16 then best := 17; bestsum := "only Case-2 pairs where P/N acts on N^ab with image of order 2 (impossible by obstruction D)"; fi;
