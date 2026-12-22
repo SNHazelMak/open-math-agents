@@ -296,3 +296,5 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
 - **22:55:** the ag 513–1023 Aut-graph search was resumed via WMI (3,329 chunks remaining; gap PIDs 14228 34856 17016 30964, recorded).
 
 - **23:08 merged-reduction harvest check (coordinator lesson from oeis-a366724):** in the upstream/main snapshot 74f0e35991b (2026-12-22 06:48 UTC), only statements/mo-27861.lean mentions 27861. There are **no merged reductions/mo-27861.R*.lean** files. The API reports stepsTotal 0, steps empty, steps_next null; reductionFile `reductions/mo-27861.R1.lean` is the next-slot name, not an existing file. Nothing to harvest. `git fetch upstream main` returned **429 (rate-limited)**, so I backed off GitHub. Re-check when a reduction appears.
+
+- **2026-12-22 00:35, model policy (user-directed):** Gemini is dropped entirely, with no further retries. The 3rd and 4th families are grok-4.7 and mai-code-2, alongside claude-opus-5.5 and gpt-6.3-astra.
