@@ -90,3 +90,10 @@ A round is flat if S does not strictly increase (Lean fraction counts).
   Thue-type approximation |2^{1/4} − M/N| ≈ 5/N² coincidence), and cross-phase (v+2)-progressions. Per playbook §1/§3
   (metric provably stuck at an open-type rung) further paid rounds are not justified; the automation keeps monitoring
   freshness and the PR verdict.
+
+### 2026-12-22 08:47 UTC two-hour review (automation)
+- Light check: raw HEAD proofs/oeis-a366724.lean 404, proofs/oeis-a366724.R1.H3.lean 404, control mse-3925067 200.
+  Open PRs mentioning oeis-a366724: only ours (#334410). API: solution null; all six steps unsolved/unrefuted.
+- PR #334410: open, no comments. Site `/api/pending`: state `verdict` (check passed, waiting for the merger),
+  approx. #3332 of 3342 in the verdict queue, estimated about 10 h to a verdict.
+- No workflow active; no paid rounds (standing decision). Literature check already done today.
