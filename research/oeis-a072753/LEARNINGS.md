@@ -16,6 +16,8 @@ LeftToSolve agent.txt notes and dead ends; upstream reduction R1, saved as notes
   unique_exception (at most one failing N per K) and later_blocks (tail hypothesis restated) are all
   conditional on a Goldbach failure or on K; none proves H1 or H2. No free step to file.
 - 2026-12-21 22:50 PT: round 1 (Aletheia-lite, run b6b736dc) launched.
+- 2026-12-21 23:35 PT: round 1 done, 902 credits, best score 3 (two novel necessary conditions). STOPPED
+  paid rounds (see Stop decision). Failure report filed on the wiki (id 110c5808c33da1427b2d8936).
 
 ## Phase 0: freshness (2026-12-21 22:35 PT)
 
@@ -75,17 +77,50 @@ Numerics (known terms m = 3..21): 6a/p_m^2 is about 0.5 (max 0.85 at m = 6), whi
 - Pinned strict inequality: excludes the N = 2 mod 3 edge, does not exclude the N = 0, 1 mod 3 edges, and
   yields no counterexample (that needs a Goldbach failure). Report: not a misstatement; open core.
 - Playbook rule (section 3: metric provably stuck) applies in spirit: the only open rung is implied by an
-  open conjecture and no known technique reaches it. Plan: a short, bounded both-polarity attempt on H1/H2
-  under the AME(8,4) protocol, stopping at the first flat streak with no live lead.
+  open conjecture and no known technique reaches it. Plan was a short, bounded both-polarity attempt on
+  H1/H2 under the AME(8,4) protocol, stopping at the first sign of a stuck metric. Outcome: stopped after
+  round 1 (see Stop decision).
 
 ## Rounds log
 
-| Round | Architecture | Models | Credits | Result | Flat? |
+Metric pinned before round 1: best cross-family referee score of a novel result (4 closes H1 or H2,
+3 strictly narrows the residual, 2 rigorous barrier or equivalence, 1 correct but not new, 0 wrong).
+
+| Round | Architecture | Models (generator -> referee) | Credits | Result | Flat? |
 |---|---|---|---|---|---|
+| 1 | Aletheia-lite, 4 named targets, one per family | h2: gpt-6.3-astra -> opus; h1: opus -> astra; next-block: grok-4.7 -> astra; barrier: mai-code-2 -> opus | 902 | best 3: h2 accept (3), h1 minor (3), next-block major (3), barrier major (1, not new) | no |
+
+Round 1 results (files in rounds/r01, referee reports appended):
+- h1-structural (Opus, about 14 active min): Lemma 2, the first-pair inequality x + L + R + 1 <= q^2 with
+  L, R, x+L and x+R all primes >= q (sharpens extend_both). Corollary 3 gives the gap-4 normal form for H1:
+  p = 1 mod 6, x in [q^2-3q, q^2-2q-3], and x-pq, x-p^2 prime. Theorem 4 (needs the published Goldbach
+  verification to 4e18, not Lean-usable): a counterexample needs m >= 98,222,287. Barrier sketch: the H1
+  cover is a centered self-referential cover, so closing H1 needs a Conjecture 6 type bound or restricted
+  Goldbach for x. The referee called the claim that every proof must do so unsupported.
+- h2-structural (Astra, about 6 min): exterior order statistics x + s_u + s_v + 1 <= p_{m+h}^2. Moving only
+  B_p and sliding the window gives y > s_1 unless p = 5 mod 6 and x+p is prime. Accepted.
+- next-block (Grok, about 29 min, slowest): extending the free tail to q gives Delta about q/3, which still
+  kills only gap 2. The claimed sharp barrier was rejected as unproved (missed one-sided optima).
+- barrier (MAI, about 6 min): only restated known implications. Its fake-primes model was inconsistent.
+
+## Stop decision (2026-12-21 23:35 PT)
+
+Stopped after round 1 rather than running 5 to 30 rounds:
+1. join.txt: points of a narrowing reduction are held until its whole tree closes, so the round 1
+   conditions have no board value unless H1 and H2 are fully proved.
+2. Closing H1/H2 needs either 6a(m)+8 < p_m^2 + p_{m+1} for all m or Goldbach for specific unknown x. The
+   bound is Ziller-Morack Conjecture 6 territory: Iwaniec-type Jacobsthal bounds have the right order p^2
+   but an ineffective constant, and paired versions are weaker still. Using t >= 2 later primes cannot
+   help: p_{m+t}^2 - q^2 grows like 2tp log p, while gaps in the clean exterior set grow like t log^2 p.
+3. Playbook section 3: a metric stuck on a rung equivalent to an open problem is a stop signal.
+Restart only if new literature gives an explicit upper bound for the paired Jacobsthal function of
+primorials (A288815) of size below p^2, or if H1/H2 change upstream.
 
 ## Architecture comparison
 
-(fill in as rounds complete)
+| Architecture | Rounds | Credits | Best | Notes |
+|---|---|---|---|---|
+| Aletheia-lite (4 cross-family generator -> referee pairs) | 1 | 902 | 3 | Astra was the fastest and most efficient (accept in about 6 min). Opus was deepest. Grok was slow and overclaimed a barrier. MAI added nothing new. Every referee caught an overclaim or a novelty problem. |
 
 ## Dead ends (do not repeat)
 
@@ -94,3 +129,12 @@ Numerics (known terms m = 3..21): 6a/p_m^2 is about 0.5 (max 0.85 at m = 6), whi
 - Other progressions (i = 5 mod 6 when N = 1 mod 3) yield i prime and 2N - i = 3k with k rough, not a
   Goldbach pair.
 - Rescaling by units via CRT maps the sieve for 2N to sieves for other even numbers: no new information.
+- Abstract fake-primes slot models without periodic residue classes (round 1 barrier track): invalid.
+- Reflection i -> x - i in H1: a relabelling automorphism that adds no constraint.
+- Using t >= 2 later primes in the exterior extension: weaker than t = 1 asymptotically.
+- Mining merged reductions for free step proofs: only R1 exists, and none of its helpers closes H1 or H2.
+
+## Automation
+
+The 2-hourly freshness automation was cleared on 2026-12-21 at 23:40 PT, when paid work stopped (no runs left to pause). Re-create it from the coordinator's protocol if the problem is reopened.
+
