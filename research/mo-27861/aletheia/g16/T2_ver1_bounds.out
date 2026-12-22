@@ -1,0 +1,43 @@
+through 8: rec(
+  b8 := 0,
+  b9 := 0,
+  tight0 := 2,
+  tight8 := 0,
+  tight9 := 0,
+  v0 := 4 )
+through 16: rec(
+  b8 := 0,
+  b9 := 0,
+  tight0 := 5,
+  tight8 := 0,
+  tight9 := 0,
+  v0 := 14 )
+through 32: rec(
+  b8 := 3,
+  b9 := 3,
+  tight0 := 20,
+  tight8 := 0,
+  tight9 := 0,
+  v0 := 46 )
+through 64: rec(
+  b8 := 28,
+  b9 := 25,
+  tight0 := 93,
+  tight8 := 1,
+  tight9 := 1,
+  v0 := 173 )
+through 128: rec(
+  b8 := 278,
+  b9 := 241,
+  tight0 := 822,
+  tight8 := 15,
+  tight9 := 8,
+  v0 := 1134 )
+256 stride 4: rec(
+  b8 := 981,
+  b9 := 824,
+  tight0 := 8334,
+  tight8 := 41,
+  tight9 := 10,
+  v0 := 9079 )
+T2 VER1 BOUNDS DONE

@@ -1,0 +1,9 @@
+EROW [ 2, 9, 1 ] order=2048 pres=22 elemZ_eligible=8 hits=0
+EROW [ 2, 8, 2 ] order=2048 pres=44 elemZ_eligible=11 hits=0
+EROW [ 2, 7, 3 ] order=2048 pres=56 elemZ_eligible=14 hits=0
+EROW [ 4, 8, 1 ] order=2048 pres=62 elemZ_eligible=9 hits=0
+EROW [ 4, 7, 2 ] order=2048 pres=194 elemZ_eligible=19 hits=0
+EROW [ 4, 6, 3 ] order=2048 pres=298 elemZ_eligible=41 hits=0
+EROW [ "meta", 2 ] order=2048 pres=6 elemZ_eligible=3 hits=0
+EROW [ "meta", 4 ] order=2048 pres=14 elemZ_eligible=4 hits=0
+EROW [ "meta", 8 ] order=2048 pres=32 elemZ_eligible=6 hits=0

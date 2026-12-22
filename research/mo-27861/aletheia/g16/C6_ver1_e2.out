@@ -1,0 +1,5 @@
+EROW [ 2, 10, 1 ] order=4096 pres=22 elemZ_eligible=8 hits=0
+EROW [ 2, 9, 2 ] order=4096 pres=44 elemZ_eligible=11 hits=0
+EROW [ 2, 8, 3 ] order=4096 pres=56 elemZ_eligible=14 hits=0
+EROW [ "meta", 2 ] order=4096 pres=6 elemZ_eligible=3 hits=0
+EROW [ "meta", 4 ] order=4096 pres=14 elemZ_eligible=4 hits=0

@@ -1,0 +1,39 @@
+through 8: rec(
+  bs := 6,
+  elig := 0,
+  eq := 0,
+  fixtests := 1,
+  groups := 3,
+  notelig := 6,
+  notelig_bad := 3 )
+through 16: rec(
+  bs := 30,
+  elig := 0,
+  eq := 0,
+  fixtests := 8,
+  groups := 15,
+  notelig := 30,
+  notelig_bad := 12 )
+through 32: rec(
+  bs := 128,
+  elig := 9,
+  eq := 2,
+  fixtests := 41,
+  groups := 64,
+  notelig := 119,
+  notelig_bad := 36 )
+through 64: rec(
+  bs := 658,
+  elig := 64,
+  eq := 7,
+  fixtests := 207,
+  groups := 329,
+  notelig := 594,
+  notelig_bad := 147 )
+Error, Range: <last>-<first> (2327) must be divisible by <inc> (3)
+*[1] NrSmallGroups( 128 )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g16/T2_ver1_local.g:99
+<function "unknown">( <arguments> )
+ called from read-eval loop at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g16/T2_ver1_local.g:99
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

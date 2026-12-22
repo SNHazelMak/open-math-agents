@@ -39,3 +39,21 @@ VRow := function(ords,q,ctl)
   od;
   Print("VROW ords=",ords," q=",q," thetas=",Length(ths)," pairs=",tot," eligible=",elig," hits=",hit," unfiltered_equal=",raw,"\n");
 end;
+VRowSample := function(ords,q,N)
+  local A,gens,U,ths,th,z,fix,P,tot,elig,hit,m,k;
+  A:=AbelianGroup(ords); gens:=GeneratorsOfGroup(A);
+  if List(gens,Order)<>ords then Error("gens"); fi;
+  m:=Product(ords)*q; U:=AutomorphismGroup(A);
+  ths:=Filtered(Elements(U),x->IsOne(x^q));
+  tot:=0; elig:=0; hit:=0;
+  for k in [1..N] do
+    th:=Random(ths); fix:=Filtered(Elements(A),x->Image(th,x)=x); z:=Random(fix);
+    P:=VBuild(gens,ords,th,z,q); tot:=tot+1;
+    if Size(P)<>m then Error("size"); fi;
+    if NilpotencyClassOfGroup(P)>=3 and Exponent(Centre(P))>=4 and Size(P)/Size(Centre(P))>=16 then
+      elig:=elig+1;
+      if AutomorphismGroupPGroup(P).size=m then hit:=hit+1; Print("HIT\n"); fi;
+    fi;
+  od;
+  Print("VSAMPLE ords=",ords," q=",q," thetas=",Length(ths)," sampled=",tot," eligible=",elig," hits=",hit,"\n");
+end;
