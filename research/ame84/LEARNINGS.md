@@ -958,3 +958,5 @@ S3 ⇔ 1 ∈ J, where J is the complexified ideal with independent ket array X (
 even d = 2^m > 141 (affine MDS construction).
 **Next:** `4b5b13b9` (GPT-6.3 Astra, limit 3,500). Task A searches for a common complex zero of J; if one exists, every algebraic certificate is impossible and C3 needs
 positivity. Task B, only if none is found, runs a degree-bounded exact certificate search for B_{0,1} ⊆ R. Spend about 38,086 plus in-flight (≤3,500 + ≤1,200).
+
+**2026-12-21 21:07 Pacific, scheduled review.** Step 0: upstream/main e390b71 (05:05 UTC) has the same five ame_8_4 files (proofs R1.H2 and R2.H2; reductions R1, R1.H1.R1, R2); board unchanged (R1.H1 and R2.H1 open); open PRs are the known ones. Literature was checked today. No hits. Search `743b3b74` sparse-blocks at about 45 minutes: best 0.858 (median about 0.88–0.91), far above the record. Proof `4b5b13b9` (complex-zero test of J) is drafting. Streaks: approach #8 = 1, overall 17. Spend about 38,086 plus in-flight.
