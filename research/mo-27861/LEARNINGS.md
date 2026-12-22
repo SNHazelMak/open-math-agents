@@ -134,6 +134,7 @@ Inn = G/Z is much smaller than G and Out is small.
 | 7 | Evolve g7 (L0 gpt-6.3-astra second-level scan / D1 grok-4.7 2-group dip / X2 mai-code-2 centre-carrying quotient / M3 claude-opus-5.5 mutate best) | 6bbf64b9 (+ gemini 1b7e17c7, failed, 0 cr) | 1006 | 0.5 → 0.5 (tie: opus C2 × stretched PSL(2,8):C9; per model best: opus 0.5, gpt 0.530, grok 0.585, mai 1.956) | 511 (F_m: 255) | 0 | flat | 3/3 |
 | 8 | Evolve-x g8 (G0 gemini-4-neon xhigh necessary-condition builder / P1 gpt-6.3-astra p-groups 512–2048 / N2 claude-opus-5.5 non-solvable central products / T3 grok-4.7 twisted F_A 256–2000 / M4 mai-code-2 mutate best) | 8dffe03c (2 attempts, provider disconnect) | 493 | 0.5 → 0.5 (round best 0.6, opus PSL(2,8):C_{3^k}; gpt 0.670, mai 0.670, grok 1.4; gemini failed in about 1 s again) | 511 (F_m: 255) | 0 | flat | 4/4 |
 | 9 | Evolve-x g9 (C0 gpt class-2 / centre-in-derived / F1 opus fixed-point neighbourhood / S2 grok semidirect builder / M3 mai mutate best) | b6fb70c7 | 679 | 0.5 → 0.5 (round best 0.502, mai Hol(C7)/Hol(C11) variants; gpt 1.28, opus 1.5, grok 1.6) | 511 (F_m: 255) | 0 | flat | **5/5 → pivot to Aletheia** |
+| 10 | **Aletheia** g10 (O1 Fitting rigidity opus→gpt→grok / O2 nilpotent cycles gpt→opus / O3 prime-centre 2-cycles grok→opus→gpt / C1 twisted-cycle reduction opus (timed out at 2 h) / C2 order-preserving steps mai→gpt) | fbb9fab9 (status error: the C1 generator hit the 7200 s deadline) | 3128 | **3 verified claims** (O1, O2, O3 correct after revision; C2 trivial_or_known; C1 unverified draft) | 511 (F_m: 511 except 256) | 0 | **improved** (new metric: verified non-trivial claims) | 0/0 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -158,6 +159,32 @@ with `workflow_provider_disconnected` at about 17:32; it was resumed from its jo
   is a fixed point** (period 1, not a cycle). The plus type with (C3×C3):C4 grows to a centreless group.
 - Model comparison (one round, different island tasks, so confounded): opus 0.5 (13 min), gpt 0.530 (56 min), grok 0.585 (57 min), mai 1.956 (20 min).
   Credits by model are not split out by the runtime (1006 total).
+
+**Aletheia verified claims (round 10; files in aletheia/g10, log in aletheia/claims.jsonl).**
+- **O1 (Fitting-quotient rigidity; correct after 1 revision).** On a cycle G_0 → … → G_n ≅ G_0:
+  - (A) G_{i+1} = Inn(G_i)·F(G_{i+1}), so G/F(G) is the same group for every member and the Fitting height is constant. **Out(G_i) is nilpotent**, ≅ F(G_{i+1})/(F(G_i)/Z_i),
+    and |O_p(G_{i+1})| = |O_p(G_i)|·|Out G_i|_p/|Z_i|_p.
+  - (B) G/R(G) is invariant, every automorphism acts innerly on G/R(G), and the kernel is R(Aut G).
+  - (C) The soluble residual meets Z trivially and is invariant.
+  - (D) A radical-free direct factor D is complete and has multiplicity 1. If D is also perfect it splits off the cycle, so **a minimal solution has no perfect radical-free direct factor**
+    (in particular no nonabelian simple direct factor).
+  - One-step test (valid for any tower): |G/F(G)| divides |Aut G/F(Aut G)|, and a strict increase certifies that G is not on a cycle. It prunes 48.6% of the 4,099 certified nodes ≤ 511.
+  - Caveat: radical equality alone does not give the prime-by-prime formula (A4, Q8).
+- **O2 (nilpotent cycles; correct).** In a periodic Aut-sequence of finite nilpotent groups in which every Sylow subgroup has class ≤ 2 or |Z(P)| = p, the sequence is
+  constant, equal to 1 or D8. The class-≤2 groups with |Aut P| = |P| are exactly D8 and M_a, and Aut(M_a) has non-cyclic centre (Helleloid Thm 5.1; Müller via Singh–Garg).
+  So **a nilpotent cycle needs a Sylow subgroup of class ≥ 3 with |Z| ≥ p²**.
+- **O3 (prime-centre 2-cycles; correct after 1 revision).** If K ↔ L is a 2-cycle with |Z(K)|, |Z(L)| prime, then:
+  - both centres have the same prime p, are fixed pointwise by all automorphisms, and are not direct factors;
+  - the Out orders are (p,p) or (1,p²);
+  - in the (1,p²) case the Out-trivial member is non-nilpotent with Z_2/Z = C_p, and the partner has a unique normal index-p subgroup containing its centre;
+  - no such pair has a member of order ≤ 511 (27 gap candidates checked in GAP).
+- C2 (|Aut H| = |H| iff |Out H| = |Z H|; the 640 collapse) is correct but trivial or known.
+- **C1 (unverified draft; the generator timed out):** a claimed **equivalence**: MO 27861 ⇔ there is a realisable twisted cycle K_{i+1} = F_{T_i}(K_i) with step-dependent twists T_i.
+  It would be realised by G = Hol(C_N) × K_0 with Dirichlet-chosen primes. Searches claimed: no twisted cycle with members ≤ 511; no twisted 2-cycle with |K| ≤ 200 and |L| ≤ 2000.
+  Sent to verification in round 11.
+- **Trajectory note:** Aletheia moved its metric immediately (3 verified, non-trivial, apparently new necessary conditions in one round), where AlphaEvolve's D had been
+  flat for 5 rounds. Cost is high (3,128 credits; the verifiers run large GAP counter-checks). The workflow now catches per-agent failures, uses a 5,400 s agent timeout,
+  and accepts `startFile` to verify an existing draft.
 
 **Round 9 notes and the AlphaEvolve verdict.**
 - (C0, gpt) Class-2 constructions keep the order for one step, then grow ×2 or ×8. A mixed-prime stem product goes 24000 → 19200, then doubles.
