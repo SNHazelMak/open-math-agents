@@ -1,0 +1,41 @@
+{
+  "gen": 16,
+  "tasks": [
+    {
+      "id": "P5",
+      "polarity": "obstruct",
+      "generator": "gpt-6.3-astra",
+      "screener": "mai-code-2",
+      "verifier": "claude-opus-5.5",
+      "reviser": "grok-4.7",
+      "brief": "Close the explicit residue of C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\P4_rev.md (read it and P4_ver*.md). For each of the 21 pairs (I,Z) listed there (18 with m<=6, 3 with m=7), enumerate central extensions P of Z by I with Z = Z(P) exactly (H^2(I,Z) via GAP TwoCohomology/Extensions or pq-type lifting; reduce by the Aut(I)xAut(Z) action), keep only those with no abelian direct factor, exp Z >= 4 and P3/P2 constraints, and decide for each survivor whether |Aut P| = 512 and whether P can lie on a nonconstant periodic orbit (compute Aut P, Aut^2 P orders and IdGroup/isomorphism where possible). Goal: prove that no pair yields a cycle member, so the order-512 minimum reduces only to the m=7 (i>1090) and m=8 id ranges. Use resumable GAP jobs (<=4 processes, <=15 min each), record survivors exactly."
+    },
+    {
+      "id": "P6",
+      "polarity": "obstruct",
+      "generator": "claude-opus-5.5",
+      "screener": "gpt-6.3-astra",
+      "verifier": "gpt-6.3-astra",
+      "reviser": "mai-code-2",
+      "brief": "Theory to kill the remaining large-quotient cases of the order-2^9 minimum in C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\P4_rev.md: m=7 (|P:Z(P)|=128, I=SmallGroup(128,i), i>1090) and m=8 (I=SmallGroup(256,i), 333<=i<=28046), where |Aut P|=512 so |Aut P : Inn P| <= 4 or 2. Use Gaschutz/Webb (outer p-automorphisms), Hom(P/P'Z, Z) lower bounds (key lemma of P2), d(P) and centre-rank inequalities, and the structure of I (e.g. I must itself have tiny outer automorphism 2-part relative to Hom bounds) to derive invariants that cut these id ranges to an explicit small list or to nothing. Make every inequality checkable by GAP on the id ranges (a filter by d(I), |Z(I)|, abelian invariants of I is cheap). Aim: prove the order-512 minimum is impossible except for an explicit finite residue, ideally none, giving min order >= 2^10 for 2-group cycles."
+    },
+    {
+      "id": "T2",
+      "polarity": "obstruct",
+      "generator": "gpt-6.3-astra",
+      "screener": "grok-4.7",
+      "verifier": "claude-opus-5.5",
+      "reviser": "mai-code-2",
+      "brief": "Twisted 2-orbits: read C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\T1_gen.md and T1_ver1.md (verified: every member >= 2^17, d>=3, e>=max(3,a+1), rank-two centre constraints) and ../g14/D1_rev.md. Either (a) prove nonexistence of nonconstant periodic F_A-orbits for A = C_2 (the case forced when a=1) or for all cyclic A, or (b) substantially raise the order bound / centre-rank bound (e.g. show the centre rank grows along nonincreasing edges, giving a contradiction with periodicity). Exploit that F_A(N)=Hom(A,Z(N)) x| Aut N has centre U x W with U = Hom(A,Z(N))^{Aut N}; track |Z|, rank, exponent and |Out| through one full period with a potential-function argument. Check every lemma on small 2-groups with GAP."
+    },
+    {
+      "id": "C6",
+      "polarity": "construct",
+      "generator": "mai-code-2",
+      "screener": "gpt-6.3-astra",
+      "verifier": "claude-opus-5.5",
+      "reviser": "gpt-6.3-astra",
+      "brief": "Constructive search beyond split C_{2^a}xC_{2^b}-by-C_2 (C5, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\C5_rev.md, verified) for 2-groups P of order 512-4096 with Aut P a 2-group of order |P| AND Aut P NOT of the trivial shape (nonabelian centre quotient, class >=3, no abelian direct factor), satisfying the necessary conditions of P2/P3/S1 (exp Z >= 4, class >= 3, |P:Z| >= 16, no abelian direct factor). Families to try: nonsplit extensions of abelian 2-groups by C_2 or C_4, metacyclic and 2-generator class-3/4 groups, central products, Beyl-Tappe style groups. For each found P compute the tower P -> Aut P -> Aut^2 P -> Aut^3 P (orders and isomorphism types, using Image(IsomorphismPcGroup(AutomorphismGroup(G)))) and report any return, any further equal-order edge, or the first blow-up. A full witness would solve the problem; otherwise report the census precisely as a bounded classification claim."
+    }
+  ]
+}

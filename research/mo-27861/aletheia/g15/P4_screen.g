@@ -1,9 +1,12 @@
-# P4_screen.g -- self-contained mechanical screen for claim P4 (g15).
+# P4_screen.g -- self-contained mechanical screen for the revised claim P4 (g15/P4_rev.md).
 # Tests: (a) Moebius good-map count vs known P3 values and brute force on small cases;
-# (b) inequality (3) |Aut I||Aut Z| <= |Aut P| * R on ALL nonabelian groups P of order 16..32
-#     (I = P/Z(P), Z = Z(P)); in particular R >= 1 for every actual P;
-# (c) recomputation of the order-512 search for m = 3..5 with the final filter list,
-#     comparing with the survivor list stated in P4_gen.md;  (d) D8 sanity control.
+# (b) inequality (3) |Aut I||Aut Z| <= |Aut P| * R on ALL nonabelian groups P of order 16..32;
+# (c) recomputation of the order-512 search for m = 3..6 with F1, F2 and P2 (A1),
+#     compared with the 18-pair list in P4_rev.md;
+# (d) D8 sanity control;
+# (e) P2 (A1) reduces the 42 pre-(A1) pairs to the 21 pairs of the revised claim;
+# (f) the repaired count: on nonabelian groups of order 8,16,32 with exp(P/P') >= exp Z,
+#     |T| >= |Hom(U',Z)|, while D16 x C4 is a counterexample to unqualified |T|=|Hom(P/P',Z)|.
 SizeScreen([240,100]);;
 fails:=[];;
 HomCount:=function(a,z) return Product(a,x->Product(z,y->Gcd(x,y))); end;;
@@ -116,26 +119,6 @@ GoodBrute:=function(I,z)
   return q;
 end;;
 
-
-GoodBrute:=function(I,z)
-  local ep,C,K,gens,values,rows,imgs,chi,q,Z;
-  Z:=AbelianGroup(z);
-  ep:=EpimorphismSchurCover(I); C:=Source(ep); K:=Kernel(ep);
-  rows:=List(Filtered(AsList(Centre(I)),x->Order(x)=2),
-             x->List(GeneratorsOfGroup(C),y->Comm(PreImagesRepresentative(ep,x),y)));
-  if Size(K)=1 then
-    if ForAll(rows,r->ForAny(r,k->not IsOne(k))) then return 1; else return 0; fi;
-  fi;
-  gens:=IndependentGeneratorsOfAbelianGroup(K);
-  values:=List(gens,x->Filtered(AsList(Z),y->Order(x) mod Order(y)=0));
-  q:=0;
-  for imgs in Cartesian(values) do
-    chi:=GroupHomomorphismByImagesNC(K,Z,gens,imgs);
-    if ForAll(rows,r->ForAny(r,k->not IsOne(Image(chi,k)))) then q:=q+1; fi;
-  od;
-  return q;
-end;;
-
 # ---- (d) D8 control
 if IdGroup(AutomorphismGroup(DihedralGroup(8)))<>[8,3] then Add(fails,"D8"); fi;
 
@@ -199,6 +182,8 @@ P4Srch:=function(QMAX,m)
       if v+t0>QMAX then continue; fi;
       hw:=Concatenation(List(w,x->List(z,y->Gcd(x,y))));
       if not Embeds(zi,hw) then continue; fi;
+      # P2 (A1): H2 and Z(I) <> 1 force |Hom(W,Z)| < |Z|*|Z(I)|. Class >= 3 gives Z(I) <> 1.
+      if Product(zi)=1 or HomCount(w,z)>=Product(z)*Product(zi) then continue; fi;
       if mul=fail then mul:=AbelianInvariantsMultiplier(I); fi;
       if Maximum(Concatenation([1],mul))<Maximum(zi) then continue; fi;
       raw:=HomCount(mul,z);
@@ -214,14 +199,72 @@ P4Srch:=function(QMAX,m)
   return surv;
 end;;
 expected:=[[16,3,[8,4]],[16,3,[16,2]],[16,3,[32]],
-  [32,2,[8,2]],[32,6,[16]],[32,9,[8,2]],[32,9,[16]],[32,24,[16]]];;
-got:=Concatenation(List([3..5],m->P4Srch(9,m)));;
-Print("m=3..5 survivors ",got,"\n");
+  [32,2,[8,2]],[32,6,[16]],[32,9,[8,2]],[32,9,[16]],[32,24,[16]],
+  [64,8,[8]],[64,18,[8]],[64,32,[8]],[64,34,[8]],[64,35,[8]],
+  [64,67,[8]],[64,90,[8]],[64,91,[8]],[64,99,[8]],[64,123,[8]]];;
+got:=Concatenation(List([3..6],m->P4Srch(9,m)));;
+Print("m=3..6 survivors ",got,"\n");
 if Set(got)<>Set(expected) then Add(fails,["survivors",got]); fi;
 
-# control: QMAX=8 must reproduce P3 (no cyclic-Z survivor with m in 5..6 after F1)
-g8:=Filtered(Concatenation(List([5],m->P4Srch(8,m))),x->Length(x[3])=1 and LogInt(x[1]*Product(x[3]),2)>=9);;
+# control: QMAX=8 must reproduce P3 (no cyclic-Z survivor at m=5 after F1)
+g8:=Filtered(P4Srch(8,5),x->Length(x[3])=1 and LogInt(x[1]*Product(x[3]),2)>=9);;
 if g8<>[] then Add(fails,["P3repro",g8]); fi;
+
+# ---- (e) P2 (A1) on the 42 pairs that survived F1/F2 before (A1)
+preA1:=[
+  [16,[[3,[8,4]],[3,[16,2]],[3,[32]]]],
+  [32,[[2,[8,2]],[6,[16]],[9,[8,2]],[9,[16]],[24,[16]]]],
+  [64,Concatenation(List([8,12,21,38],i->[i,[4,2]]),
+                    List([8,18,32,34,35,67,90,91,99,123],i->[i,[8]]))],
+  [128,Concatenation([[2,[4,2]]],List([65,71,75,122,123,125,134,136,140,141,144,
+                    522,544,630,631,696,850,856,858],i->[i,[4]]))]
+];;
+wantA1:=[
+  [16,[[3,[8,4]],[3,[16,2]],[3,[32]]]],
+  [32,[[2,[8,2]],[6,[16]],[9,[8,2]],[9,[16]],[24,[16]]]],
+  [64,List([8,18,32,34,35,67,90,91,99,123],i->[i,[8]])],
+  [128,[[2,[4,2]],[65,[4]],[75,[4]]]]
+];;
+for ei in [1..4] do
+  left:=[];
+  for pair in preA1[ei][2] do
+    G:=SmallGroup(preA1[ei][1],pair[1]);
+    h:=Product(AbelianInvariants(G),x->Product(pair[2],y->Gcd(x,y)));
+    if h<Product(pair[2])*Size(Centre(G)) then Add(left,pair); fi;
+  od;
+  if Set(left)<>Set(wantA1[ei][2]) then Add(fails,["A1",preA1[ei][1],left]); fi;
+od;
+Print("A1 pruning checked\n");
+
+# ---- (f) repaired lower bound |T| >= |Hom(U',Z)|; identity can fail
+TSize:=function(P)
+  local Z,A,gens;
+  Z:=Centre(P); A:=AutomorphismGroup(P); gens:=GeneratorsOfGroup(P);
+  return Number(AsList(A),a->ForAll(gens,g->g^-1*Image(a,g) in Z));
+end;;
+RaisedHom:=function(P)
+  local Z,z,ez,I,w,uu;
+  Z:=Centre(P); z:=AbelianInvariants(Z); ez:=Maximum(z);
+  I:=FactorGroup(P,Z);
+  w:=Reversed(SortedList(AbelianInvariants(I)));
+  uu:=ShallowCopy(w); uu[1]:=Maximum(uu[1],ez);
+  return HomCount(uu,z);
+end;;
+nbnd:=0;;
+for N in [8,16,32] do for i in [1..NrSmallGroups(N)] do
+  P:=SmallGroup(N,i); if IsAbelian(P) then continue; fi;
+  if Maximum(AbelianInvariants(P))<Maximum(AbelianInvariants(Centre(P))) then continue; fi;
+  nbnd:=nbnd+1;
+  if TSize(P)<RaisedHom(P) then Add(fails,["Tbound",N,i]); fi;
+od; od;
+Print("T lower bound checked on ",nbnd," groups\n");
+P:=DirectProduct(DihedralGroup(16),CyclicGroup(4));
+tP:=TSize(P); homP:=HomCount(AbelianInvariants(P),AbelianInvariants(Centre(P)));
+Print("D16xC4 |Aut| ",Size(AutomorphismGroup(P))," |T| ",tP," |Hom(U,Z)| ",homP,
+      " raised ",RaisedHom(P),"\n");
+if Size(AutomorphismGroup(P))<>512 or tP<>64 or homP<>128 or tP<RaisedHom(P) then
+  Add(fails,["counterex",Size(AutomorphismGroup(P)),tP,homP]);
+fi;
 
 if fails=[] then Print("SCREEN PASS\n"); else Print("SCREEN FAIL ",fails,"\n"); fi;
 QUIT;
