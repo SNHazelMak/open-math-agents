@@ -1037,3 +1037,5 @@ Launched approach #10 round 1 as `00869ead` (h22 on Opus 5.5, h12 on GPT-6.3 Ast
 - **Streaks:** approach #10 = 1, overall 22.
 **Round 2** `2c1dc724` (limit 2,000, 100 minutes): h12-deep (larger census and alignments, deep minimax, warm releases mixed with psi*) and h33 four-wise homotopy
 (the third-ranked hypothesis, seeded from the non-MK 0.48–0.50 minima). Spend about 42,675 plus in-flight.
+
+**2026-12-22 09:13 Pacific, scheduled review.** Step 0 (light): the root, R1.H1 and R2.H1 still return 404; board unchanged; PR #328230 (R1.H1.R1.H1 translation lemma) has left the open list (R1.H1.R1.H1 proof on main: HTTP 200), and it is not an existence step. No hits. k2-close `0a3cb651`: the ledger has about 8,900 frames closed by proved filters (empty domain, empty rectangle, fifth period), 15,761 passing the filters and queued for SAT, and 1 at its SAT budget so far; no SAT frame. Search `2c1dc724` is running. Spend about 42,675 plus in-flight.
