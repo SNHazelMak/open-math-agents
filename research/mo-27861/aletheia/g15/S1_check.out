@@ -1,0 +1,4 @@
+order=64 counts=[ 267, 184, 160, 5, 0, 0 ] residual=[  ] runtime_ms=4718
+order=128 counts=[ 2328, 988, 447, 8, 0, 0 ] residual=[  ] runtime_ms=9671
+order=256 counts=[ 56092, 6721, 914, 4, 1, 0 ] residual=[  ] runtime_ms=111906
+DONE

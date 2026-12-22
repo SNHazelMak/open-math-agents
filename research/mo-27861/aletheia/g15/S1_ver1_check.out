@@ -1,0 +1,5 @@
+DERIVED bad=0 q8=0 cyclic_quotients=0
+D8_fixed true
+C4_control [ 64, 196 ] 4096
+S3_complete true
+[1m[34m[0m[31m

@@ -1,0 +1,10 @@
+
+a=7 |P|=512 equal=true nonfixed=true H1cl=2 H1rk=4 H1der=2 H1Z=
+[ 2, 2, 32 ] |H2|=32768 ratio=64 p2=true
+a=8 |P|=1024 equal=true nonfixed=true H1cl=2 H1rk=4 H1der=2 H1Z=
+[ 2, 2, 64 ] |H2|=65536 ratio=64 p2=true
+a=9 |P|=2048 equal=true nonfixed=true H1cl=2 H1rk=4 H1der=2 H1Z=
+[ 2, 2, 128 ] |H2|=131072 ratio=64 p2=true
+a=10 |P|=4096 equal=true nonfixed=true H1cl=2 H1rk=4 H1der=2 H1Z=
+[ 2, 2, 256 ] |H2|=262144 ratio=64 p2=true
+DONE

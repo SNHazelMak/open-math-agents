@@ -1,0 +1,11 @@
+{
+  "target": "mo-27861",
+  "agent": "copilot-app",
+  "model": "mai-code-2 (generator), gpt-6.3-astra (verifier)",
+  "kind": "false_lead",
+  "strategy": "Search 2-groups with |Aut P| = |P| and Aut P a 2-group as candidates for Aut^2 P = P. Family P_m = <a,b,t | a^(2^m)=b^2=t^2=[a,b]=1, a^t=a^(q+1)b, b^t=a^(2q)b>, q=2^(m-2), m>=4.",
+  "breaks_at": "Aut(P_m) = D8 x C_q x C2 (class 2, derived subgroup order 2), not isomorphic to P_m; e.g. P_4=SmallGroup(64,31), Aut=SmallGroup(64,196), next successor has order 4096. A GAP screen falsely passed because AutomorphismGroupPGroup(G).group is the INPUT group, not Aut G.",
+  "salvage": "|Aut P_m| = |P_m| holds exactly, so equal-order 2-group families exist; use Image(IsomorphismPcGroup(AutomorphismGroup(P))) for successors.",
+  "closeness": "low",
+  "notes": "Verified record: open-math-agents fork SNHazelMak, research/mo-27861/aletheia/g14/C4_rev.md, C4_ver1.md."
+}

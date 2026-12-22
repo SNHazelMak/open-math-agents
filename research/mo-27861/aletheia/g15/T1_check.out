@@ -1,0 +1,7 @@
+
+8 nonabelian=2 class>=3=0 Aut2-tested=1 kernel=1 high=1 high-noncyclic-rank2=0 action-index=0
+16 nonabelian=9 class>=3=3 Aut2-tested=7 kernel=7 high=6 high-noncyclic-rank2=0 action-index=0
+32 nonabelian=44 class>=3=18 Aut2-tested=33 kernel=33 high=23 high-noncyclic-rank2=0 action-index=0
+64 nonabelian=256 class>=3=139 Aut2-tested=207 kernel=207 high=148 high-noncyclic-rank2=0 action-index=8
+128 nonabelian=2313 class>=3=1366 Aut2-tested=380 kernel=0 high=11 high-noncyclic-rank2=11 action-index=58
+T1 CHECK PASS

@@ -1,0 +1,6 @@
+control [ 32, 9, [ 16 ], 1 ] moebius=1 brute=1
+control [ 64, 67, [ 8 ], 8 ] moebius=8 brute=8
+control [ 64, 69, [ 8 ], 2 ] moebius=2 brute=2
+control [ 128, 75, [ 4 ], 2 ] moebius=2 brute=2
+control [ 128, 611, [ 4 ], 4 ] moebius=4 brute=4
+control [ 32, 2, [ 8, 2 ], 24 ] moebius=24 brute=24

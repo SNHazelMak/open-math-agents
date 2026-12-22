@@ -1,0 +1,7 @@
+order=8 pairs=2 weak survivors=0
+order=16 pairs=9 weak survivors=1
+order=32 pairs=30 weak survivors=7
+order=64 pairs=144 weak survivors=14
+order=128 pairs=723 weak survivors=15
+maps=824 strict ties=[ [ 32, 2, [ 2, 8 ], 6144, 64, 24, [ [ 8, 2 ], [ 8, 4 ] ] ], [ 128, 2, [ 2, 2 ], 6144, 64, 24, [ [ 8, 16 ], [ 16, 16 ] ] ] ]
+DONE

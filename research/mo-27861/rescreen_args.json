@@ -1,0 +1,53 @@
+{
+  "gen": 1314,
+  "items": [
+    {
+      "id": "N1f",
+      "claim": "On every periodic automorphism tower with a nondirect component, |N_p| >= p^(2d^2-d+1) at every level; hence every member has order at least 9216. A member below 18432 must be order 9216 with |K|=72, |N|=128, and |P|=1024 over D8 or Q8.",
+      "sourceGen": 13,
+      "writer": "mai-code-2"
+    },
+    {
+      "id": "O4r2",
+      "claim": "Every finite group G of order at most 511 satisfying Aut²(G) ≅ G also satisfies Aut(G) ≅ G, without any centre restriction or bound on the partner order. The computer-assisted proof eliminates all 53,015 order-256 and 16,778 order-384 O4 residues, then extends the result to unrestricted centres using central-exponent and rank bounds. No survivors remain. The standalone GAP screen passed in 205 seconds.",
+      "sourceGen": 13,
+      "writer": "mai-code-2"
+    },
+    {
+      "id": "P2",
+      "claim": "Theorem P2 (for a nonconstant periodic Aut-orbit of finite p-groups). Choose the member P of maximum order, and among those the one with the largest centre. Write Z = Z(P) with |Z| = p^n, Z_2 = Z_2(P), W = P/ZP', d = d(P) and r = d(Z). Then P is nonabelian, of class at least 3, with |Z| >= p^2. If one member's centre is elementary abelian, g12/P1 applies; otherwise every centre has exponent at least p^2. The key lemma holds for any finite group G. The automorphisms acting trivially on both G/Z and Z form an abelian normal subgroup X, isomorphic to Hom(W,Z) and centralised by Inn G, with |X ∩ Inn| = |Z_2:Z|. Suppose |Out G| <= |Z|, with |Z(Aut G)| <= |Z| in the equality case, and Z_2 ≠ Z. Then |Hom(W,Z)| < |Z|·|Z_2:Z|, i.e. sum over i,j of min(w_i, z_j) <= n + log_p|Z_2:Z| − 1. Layered version: if Omega_1(Z) <= Phi(P), which holds automatically for odd p or cyclic Z, and dr > n, then B_1 = {b in Z_2 : [b,P] <= Omega_1 Z} satisfies log_p|B_1:Z| >= dr − n + 1. Cyclic centre C_{p^n}: n >= 2, sum_i min(w_i, n) <= n + u − 1 where u = log_p|Z_2:Z|, |Z_2:Z| = |P:C_P(Z_2)|, and d > n implies |B_1:Z| >= p^{d−n+1}. The order bound is only |P| >= p^{2r+3}. Limits: cyclic centres are constrained but not excluded, and for p = 2 with a noncyclic, non-elementary centre the condition Omega_1(Z) <= Phi(P) is unproved. P2_screen.g passes; P2_check1.g reports bad = 0 on all 2-groups of order <= 256 and 3-groups of order <= 243 with |Aut| <= |P|.",
+      "sourceGen": 13,
+      "writer": "grok-4.7"
+    },
+    {
+      "id": "C3",
+      "claim": "Exhaustive GAP enumeration shows that among the 318 two-generated groups of class at least 3 and centre order at least 9 in the SmallGroups catalogues of orders 3^6 and 3^7, exactly 49 have 3-group automorphism group, and every one satisfies |Aut(P)|>|P| (minimum ratio 3); hence no periodic automorphism orbit is wholly contained in this family.",
+      "sourceGen": 13,
+      "writer": "gpt-6.3-astra"
+    },
+    {
+      "id": "P3",
+      "claim": "Every member of a nonconstant periodic automorphism orbit of finite p-groups has order at least 2^9 for p=2 or p^8 for odd p. If one centre is elementary abelian, every member has order at least p^11. Every member is nonabelian, and a member of maximum order with maximum centre order among those has class at least three, or at least five in the elementary-centre case. All five GAP checks completed and the standalone screen passed in 373 seconds.",
+      "sourceGen": 14,
+      "writer": "mai-code-2"
+    },
+    {
+      "id": "D1",
+      "claim": "Revised Theorem D1: for finite complete K and finite nilpotent N, Aut(K×N)≅K×F_A(N) with A=K/K', and K×N≅K×N' for arbitrary finite N' iff N' is nilpotent and N≅N', via N≅Z_∞(N') and equal orders. Aut^i(K×N_0)≅K×N_i only while the preceding F_A inputs are nilpotent; S4×C2^2 shows the restriction is necessary. A non-nilpotent all-direct periodic witness exists iff a p-group witness exists or a nonconstant periodic twisted 2-orbit exists. The ordinary direction uses N1f Lemma R at Q=1. On a twisted 2-orbit the elementary-divisor orders of A are pairwise distinct, a maximum member has |Aut|≤|N|/4 and order ≥512, and every member has order ≥256.",
+      "sourceGen": 14,
+      "writer": "grok-4.7"
+    },
+    {
+      "id": "O7",
+      "claim": "Computer-assisted theorem: for every finite group G of order at most 511 and every positive integer n, Aut^n(G) ≅ G implies Aut(G) ≅ G. The proof excludes all incoming 2-group edges from orders ≥512 to orders ≤256 compatible with periodicity, using central extension orbit counts. All 908 candidate pairs were resolved, and the independent GAP screen passed.",
+      "sourceGen": 14,
+      "writer": "grok-4.7"
+    },
+    {
+      "id": "C4",
+      "claim": "Revised claim C4 is a weakened version of the original. For every m ≥ 4, let n = 2^m and q = 2^(m-2), and let P_m be defined by <a,b,t | a^n=b^2=t^2=[a,b]=1, a^t=a^(q+1)b, b^t=a^(2q)b>. (1) Unchanged: |P_m| = 2^(m+2), d(P_m) = 2, P_m has class 3, P_m' = <a^q b> is C4, and Z(P_m) = <a^2 b> is C_(2^(m-1)). (2) Unchanged: Aut(P_m) is a 2-group of order |P_m|. (3) Replacement for the false claim: Aut(P_m) is isomorphic to D8 x C_q x C2, a group of class 2 and rank 4 whose derived subgroup has order 2 and whose centre is C2 x C2 x C_q. So Aut(P_m) is not isomorphic to P_m. (4) Aut^2(P_m) is a 2-group of order 1024q = 2^(m+8) = 64|P_m|, so it is isomorphic to neither P_m nor Aut(P_m). The tower therefore returns neither at step 1 nor at step 2. For the order-512 and order-1024 cases, Aut^2 has order 32768 and 65536. The proof is algebraic: it uses the characteristic subgroup A = C(P'), identifies the four involutions outside A as c^k t, and writes down explicit automorphisms lambda and h_{i,e}. The Aut^2 order comes from the Bidwell-Curran-McCaughan formula. Longer periods are not ruled out. As exploratory data only, |Aut^3(P_m)| is 3·2^27, 3·2^36, 2^40, 2^41 and 2^42 for m = 4 to 8.",
+      "sourceGen": 14,
+      "writer": "gpt-6.3-astra"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+
+q=4 |X|=256 |Aut X|=32768 |Out X|=1024 explicit outer subgroup order=8
+q=8 |X|=2048 |Aut X|=2097152 |Out X|=16384 explicit outer subgroup order=8
+q=16 |X|=16384 |Aut X|=134217728 |Out X|=262144 explicit outer subgroup order=8
+T1 CHECK3 PASS

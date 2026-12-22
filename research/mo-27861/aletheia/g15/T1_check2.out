@@ -1,0 +1,4 @@
+
+rows contributing tests [ [ 2, 3, 2 ], [ 2, 3, 3 ], [ 2, 3, 4 ], [ 2, 4, 2 ], [ 3, 3, 2 ], [ 3, 3, 3 ] ]
+parameter comparisons=54; survivors=0; survivors if upper estimate grows by one bit=4
+T1 CHECK2 PASS

@@ -1,0 +1,32 @@
+
+CONTROL D8 |G|=8 |H1|=8 iso=true id=[ 8, 3 ]
+F a=7 b=1 |G|=512 actions=10
+ HIT j=6 c4=true clG=3 |H1|=512 clH1=2 isoG=false |H2|=32768 p2=true
+ SUMMARY a=7 b=1 hits=1
+F a=8 b=1 |G|=1024 actions=10
+ HIT j=9 c4=true clG=3 |H1|=1024 clH1=2 isoG=false |H2|=65536 p2=true
+ SUMMARY a=8 b=1 hits=1
+F a=9 b=1 |G|=2048 actions=10
+ HIT j=9 c4=true clG=3 |H1|=2048 clH1=2 isoG=false |H2|=131072 p2=true
+ SUMMARY a=9 b=1 hits=1
+F a=10 b=1 |G|=4096 actions=10
+ HIT j=9 c4=true clG=3 |H1|=4096 clH1=2 isoG=false |H2|=262144 p2=true
+ SUMMARY a=10 b=1 hits=1
+F a=6 b=2 |G|=512 actions=20
+ SUMMARY a=6 b=2 hits=0
+F a=7 b=2 |G|=1024 actions=20
+ SUMMARY a=7 b=2 hits=0
+F a=8 b=2 |G|=2048 actions=20
+ SUMMARY a=8 b=2 hits=0
+F a=9 b=2 |G|=4096 actions=20
+ SUMMARY a=9 b=2 hits=0
+F a=5 b=3 |G|=512 actions=26
+ SUMMARY a=5 b=3 hits=0
+F a=6 b=3 |G|=1024 actions=28
+ SUMMARY a=6 b=3 hits=0
+F a=7 b=3 |G|=2048 actions=28
+ SUMMARY a=7 b=3 hits=0
+F a=8 b=3 |G|=4096 actions=28
+ SUMMARY a=8 b=3 hits=0
+CONTROL P4 H1id=[ 64, 196 ] H1expected=[ 64, 196 ] |H2|=4096
+DONE
