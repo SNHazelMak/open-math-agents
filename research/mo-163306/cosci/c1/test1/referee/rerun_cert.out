@@ -1,0 +1,55 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+n=16 cnt=[ 0, 0, 0, 0, 0, 0, 0 ] ms=16 ids=0
+stats [  ]
+examples [  ]
+n=32 cnt=[ 7, 3, 3, 0, 0, 0, 0 ] ms=156 ids=0
+stats [  ]
+examples [  ]
+n=64 cnt=[ 75, 252, 76, 0, 0, 0, 0 ] ms=1657 ids=0
+stats [  ]
+examples [  ]
+n=128 cnt=[ 779, 4867, 1482, 1209, 1209, 1209, 0 ] ms=21437 ids=32
+stats [ [ [ 2, 1, 4 ], 31 ], [ [ 2, 2, 4 ], 1156 ], [ [ 2, 2, 8 ], 22 ] ]
+examples [ [ [ 128, 696, 2, 2, 8, 22, 22, [ 61, 90, 90 ] ], 2 ], [ [ 128, 696, 2, 2, 8, 22, 22, [ 90, 61, 90 ] ], 2 ], [ [ 128, 696, 2, 2, 8, 23, 22, [ 61, 90, 90 ] ], 1 ], [ [ 128, 696, 2, 2, 8, 23, 22, [ 90, 61, 90 ] ], 1 ], [ [ 128, 698, 2, 2, 8, 23, 37, [ 93, 104, 93 ] ], 4 ], [ [ 128, 698, 2, 2, 8, 23, 37, [ 104, 93, 93 ] ], 4 ], [ [ 128, 699, 2, 2, 8, 22, 37, [ 92, 104, 93 ] ], 4 ], [ [ 128, 699, 2, 2, 8, 22, 37, [ 104, 93, 92 ] ], 4 ], [ [ 128, 1044, 2, 2, 4, 22, 22, [ 60, 69, 69 ] ], 16 ], [ [ 128, 1044, 2, 2, 4, 22, 22, [ 69, 60, 69 ] ], 32 ], [ [ 128, 1044, 2, 2, 4, 22, 22, [ 69, 69, 60 ] ], 16 ], [ [ 128, 1044, 2, 2, 4, 22, 23, [ 61, 69, 69 ] ], 8 ], [ [ 128, 1044, 2, 2, 4, 22, 23, [ 69, 61, 69 ] ], 8 ], [ [ 128, 1044, 2, 2, 4, 22, 23, [ 69, 69, 61 ] ], 16 ], [ [ 128, 1045, 2, 2, 4, 23, 23, [ 61, 68, 68 ] ], 8 ], [ [ 128, 1045, 2, 2, 4, 23, 23, [ 68, 61, 68 ] ], 8 ], [ [ 128, 1045, 2, 2, 4, 23, 23, [ 68, 68, 61 ] ], 16 ], [ [ 128, 1046, 2, 2, 4, 24, 22, [ 61, 69, 69 ] ], 8 ], [ [ 128, 1046, 2, 2, 4, 24, 22, [ 69, 61, 69 ] ], 16 ], [ [ 128, 1046, 2, 2, 4, 24, 22, [ 69, 69, 61 ] ], 8 ] ]
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+fresh parents equal stored parents.dat: true count 1209
+ID 696 [ [ "two proper images", 6 ] ]
+ID 698 [ [ "derived squares", 8 ] ]
+ID 699 [ [ "derived squares", 8 ] ]
+ID 1044 [ [ "no stem", 96 ] ]
+ID 1045 [ [ "no stem", 32 ] ]
+ID 1046 [ [ "no stem", 64 ] ]
+ID 1047 [ [ "derived squares", 64 ] ]
+ID 1048 [ [ "derived squares", 64 ] ]
+ID 1049 [ [ "derived squares", 64 ] ]
+ID 1050 [ [ "no stem", 64 ] ]
+ID 1051 [ [ "no stem", 96 ] ]
+ID 1052 [ [ "no stem", 32 ] ]
+ID 1074 [ [ "derived squares", 32 ] ]
+ID 1075 [ [ "no stem", 16 ] ]
+ID 1077 [ [ "no stem", 40 ] ]
+ID 1078 [ [ "no stem", 48 ] ]
+ID 1079 [ [ "no stem", 16 ] ]
+ID 1080 [ [ "all R", 16 ] ]
+ID 1081 [ [ "derived squares", 32 ] ]
+ID 1082 [ [ "derived squares", 56 ] ]
+ID 1084 [ [ "derived squares", 16 ] ]
+ID 1085 [ [ "no stem", 32 ] ]
+ID 1086 [ [ "derived squares", 48 ] ]
+ID 1087 [ [ "no stem", 24 ] ]
+ID 1089 [ [ "no stem", 32 ] ]
+ID 1695 [ [ "no stem", 7 ] ]
+ID 1705 [ [ "no stem", 28 ] ]
+ID 1706 [ [ "no stem", 28 ] ]
+ID 1707 [ [ "no stem", 56 ] ]
+ID 1721 [ [ "no stem", 28 ] ]
+ID 1722 [ [ "no stem", 14 ] ]
+ID 1723 [ [ "no stem", 42 ] ]
+total [ [ "all R", 16 ], [ "derived squares", 392 ], [ "no stem", 795 ], [ "two proper images", 6 ] ]
+CERT OK
+EXIT 0

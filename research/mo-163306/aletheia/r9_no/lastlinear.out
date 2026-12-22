@@ -1,0 +1,5 @@
+
+dimension 1 spanning tuples / compatible actions / compatible squares / moving J [ 15, 3, 3, 0 ]
+dimension 2 spanning tuples / compatible actions / compatible squares / moving J [ 210, 42, 6, 18 ]
+order 32 IDs visited / moving normal planes / full images [ 51, 68, 68 ]
+CPU ms 1625 lastlinear complete

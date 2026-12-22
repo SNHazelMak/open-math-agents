@@ -1,0 +1,18 @@
+T1 order 16 done rec(
+  classes := 8,
+  compared := 82,
+  ext := 90,
+  ids := 14,
+  l3 := 0 ) fails 0 cpu 609
+T1 order 32 done rec(
+  classes := 43,
+  compared := 696,
+  ext := 739,
+  ids := 65,
+  l3 := 18 ) fails 0 cpu 6734
+T1 order 64 done rec(
+  classes := 266,
+  compared := 6254,
+  ext := 6520,
+  ids := 332,
+  l3 := 411 ) fails 0 cpu 104750

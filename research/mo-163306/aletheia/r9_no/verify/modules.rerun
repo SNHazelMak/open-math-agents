@@ -1,0 +1,5 @@
+dimension 2 uniform ordered pairs / one image line / fixed E / plane / regular: [ 0, 0, 0, 0, 0 ]
+dimension 3 uniform ordered pairs / one image line / fixed E / plane / regular: [ 24, 18, 6, 0, 0 ]
+dimension 4 uniform ordered pairs / one image line / fixed E / plane / regular: [ 672, 294, 42, 168, 168 ]
+rank-two pencils / common-factor cases / regular supplements / spanning tests: [ 18, 16, 4, 4 ]
+IDs visited 0 (finite linear models); CPU ms 922 modules complete

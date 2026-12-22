@@ -1,0 +1,10 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+order 16 index-two tests 438 a-vanish checks 60 bad 0
+order 32 index-two tests 4290 a-vanish checks 678 bad 0
+order 64 index-two tests 41538 a-vanish checks 7094 bad 0
+order 64 markings 0 D-law tests 0 bad 0
+order 128 markings 24 D-law tests 600 bad 0
+DONE indicators bad=0 bad2=0

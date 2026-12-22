@@ -1,0 +1,7 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+order 4096 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 4, 4, 4 ] derived [ 64, 64, 64 ] third [ 8, 8, 8 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1 ]
+plane F H K K_M C T sizes [ 32, 32, 4, 2, 2, 16 ]
+IDs visited 0 (constructed group); CPU ms 78 moreplane complete

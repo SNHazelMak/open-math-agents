@@ -1,0 +1,26 @@
+order 16 IDs visited 14 of 14 cumulative counts rec(
+   )
+order 32 IDs visited 51 of 51 cumulative counts rec(
+  ("L3.Iv") := 32,
+  ("L3.oneline") := 32,
+  ("L6.(1)") := 32,
+  ("T2.LBge2") := 32,
+  ("T2.LP") := 32,
+  ("T2.descentU") := 32,
+  ("T2.eqcase") := 32,
+  ("T2.struct") := 32,
+  configs := 32,
+  setup := 32,
+  setup3 := 32 )
+order 64 IDs visited 267 of 267 cumulative counts rec(
+  ("L3.Iv") := 296,
+  ("L3.oneline") := 296,
+  ("L6.(1)") := 296,
+  ("T2.LBge2") := 296,
+  ("T2.LP") := 200,
+  ("T2.descentU") := 200,
+  ("T2.eqcase") := 200,
+  ("T2.struct") := 200,
+  configs := 296,
+  setup := 296,
+  setup3 := 296 )

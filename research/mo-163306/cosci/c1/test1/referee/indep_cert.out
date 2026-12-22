@@ -1,0 +1,8 @@
+
+order 16 done, cumulative markings 0 ms 31
+order 32 done, cumulative markings 0 ms 2797
+order 64 done, cumulative markings 0 ms 75422
+Q [ 128, 696 ] h=7 [ [ "two proper images", 6 ] ]
+Q [ 128, 698 ] h=6 [ [ "derived squares", 8 ] ]
+Q [ 128, 699 ] h=6 [ [ "derived squares", 8 ] ]
+EXIT 124

@@ -1,0 +1,17 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+order 512 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 4, 4, 4 ] derived [ 8, 8, 8 ] third [ 2, 2, 2 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1 ]
+plane H,J,K,W: [ 4, 1, 2, 1 ] relative R: [ 1, 1, 1 ]
+order 512 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 16, 16, 16 ] third [ 2, 2, 2 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+plane H,J,K,W: [ 4, 1, 2, 1 ] relative R: [ 1, 1, 1 ]
+order 256 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 8, 8, 8 ] third [ 2, 1, 2 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+regular H,J,K: [ 2, 1, 1 ] relative R: [ 2, 1, 2 ]
+order 2048 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 4, 4, 4 ] derived [ 32, 32, 32 ] third [ 8, 4, 8 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1 ]
+plane H,J,K,W: [ 16, 4, 4, 2 ] relative R: [ 2, 1, 2 ]
+order 2048 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 4, 4, 4 ] derived [ 32, 32, 32 ] third [ 4, 4, 4 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1 ]
+plane H,J,K,W: [ 16, 4, 2, 2 ] relative R: [ 2, 2, 2 ]
+order 2048 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 64, 64, 64 ] third [ 8, 8, 8 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+plane H,J,K,W: [ 16, 4, 2, 1 ] relative R: [ 4, 4, 4 ]
+IDs visited 0 (six explicit groups); CPU ms 500 layers complete

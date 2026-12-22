@@ -1,7 +1,7 @@
 SizeScreen([4000,24]);;
 Read("evolve/evaluate.g");;
 ID4:=Y->Omega(Intersection(Centre(Y),DerivedSubgroup(Y)),2,1);;
-TestCent4:=function(P,M,N,G,S)
+TestCent4:=function(P,M,N,G,S,known)
  local H,F,J,U,D,X,A,T,E,t,a,L,m,q,s,k,phi,R,Y,w,c,Z,b,e,f,i;
  S[1]:=S[1]+1;
  H:=DerivedSubgroup(M); F:=DerivedSubgroup(N); J:=Intersection(H,F);
@@ -19,7 +19,7 @@ TestCent4:=function(P,M,N,G,S)
  phi:=NaturalHomomorphismByNormalSubgroup(P,J);
  E:=PreImage(phi,Centre(Image(phi,N)));
  Assert(0,Index(N,E)=4);
- if EvIso(Image(phi,M),Image(phi,N)) then
+ if known or EvIso(Image(phi,M),Image(phi,N)) then
   S[3]:=S[3]+1;
   Assert(0,ForAny(L,x->ForAll(Pcgs(D),d->Comm(d,x) in J)));
   if Length(Set(A,Size))=1 then
@@ -27,7 +27,7 @@ TestCent4:=function(P,M,N,G,S)
    Assert(0,Index(A[1],F)<=2);
    if not IsSubgroup(J,CommutatorSubgroup(D,M)) then Assert(0,ForAll(A,B->B=U));fi;
   fi;
-  if IsSubgroup(J,CommutatorSubgroup(D,M)) and Exponent(J)<=2 and EvIso(M,N) and ID4(M)=J and ID4(N)=J then
+  if IsSubgroup(J,CommutatorSubgroup(D,M)) and Exponent(J)<=2 and (known or EvIso(M,N)) and ID4(M)=J and ID4(N)=J then
    S[5]:=S[5]+1;
    Assert(0,EvIso(D,E) and DerivedSubgroup(D)=DerivedSubgroup(E));
    Assert(0,ClosureGroup(Intersection(D,E),Centre(D))=D);
@@ -61,7 +61,7 @@ Cent4Run:=function(n,ids)
    N:=s[1];
    for M in L do
     if Size(DerivedSubgroup(M))=Size(DerivedSubgroup(N)) and Size(ClosureGroup(M,N))=n then
-      TestCent4(P,M,N,T[1]{s[2]},S);
+      TestCent4(P,M,N,T[1]{s[2]},S,false);
     fi;
    od;
    if S[1]>=500 then break;fi;
@@ -74,11 +74,19 @@ for n4 in [16,32,64] do Cent4Run(n4,[1..NumberSmallGroups(n4)]);od;
 Cent4Run(128,Concatenation([696,698,699,1044,1080],[1000..1100]));
 Cent4Run(256,Concatenation([13875,14226,4689,14044,13632],[10000..10100]));
 Cent4Run(512,Concatenation([1..250],[10000,25000..205000]));
+RunKnown4:=function(P)
+ local a,M,N,ix,iy,phi,S;
+ a:=Pcgs(P);ix:=Difference([1..Length(a)],[3,9]);iy:=[3,4,6,5,9,8,7,11,10];
+ if Length(a)=12 then Add(iy,12);fi;
+ M:=Subgroup(P,a{ix});N:=Subgroup(P,a{[3..Length(a)]});
+ phi:=GroupHomomorphismByImages(M,N,a{ix},a{iy});
+ Assert(0,phi<>fail and IsBijective(phi) and Image(phi,Intersection(DerivedSubgroup(M),DerivedSubgroup(N)))=Intersection(DerivedSubgroup(M),DerivedSubgroup(N)));
+ S:=[0,0,0,0,0,0,0,0];
+ TestCent4(P,M,N,List([a[1],a[2],a[1]*a[2]],x->ClosureGroup(N,x)),S,true);
+ return S;
+end;;
 for f4 in ["cand_cross.g","cand_stem.g"] do
  Read(Concatenation("cosci/c1/test1/",f4));
- P4:=Candidate();a4:=Pcgs(P4); M4:=Subgroup(P4,a4{Difference([1..Length(a4)],[3,9])});N4:=Subgroup(P4,a4{[3..Length(a4)]});
- S4:=[0,0,0,0,0,0,0,0];
- TestCent4(P4,M4,N4,List([a4[1],a4[2],a4[1]*a4[2]],x->ClosureGroup(N4,x)),S4);
- Print(f4," ",S4,"\n");
+ Print(f4," ",RunKnown4(Candidate()),"\n");
 od;
 QUIT;

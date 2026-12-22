@@ -38,8 +38,9 @@ H4Powers:=function(n,ids)
  od;
  Print(n," ",s,"\n");
 end;;
+if not IsBound(OnlyPowers) then
 for n4 in [16,32,64] do H4Powers(n4,[1..NumberSmallGroups(n4)]);od;
 H4Powers(128,Concatenation([696,698,699,1044,1080],[1000..1100]));
 H4Powers(256,Concatenation([13875,14226,4689,14044,13632],[10000..10100]));
 H4Powers(512,Concatenation([1..250],[10000,25000..205000]));
-QUIT;
+fi;

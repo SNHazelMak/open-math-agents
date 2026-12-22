@@ -1,0 +1,11 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+tensor target dimension 1 choices 32 with zero sum 14
+tensor target dimension 2 choices 128 with zero sum 32
+tensor target dimension 3 choices 512 with zero sum 92
+uniform control: tested exterior lifts [ 32, 32, 32 ]
+order 1024 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 32, 32, 32 ] third [ 4, 4, 4 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+regular central control: H F J K [ 8, 8, 4, 1 ] three distinct R orders [ 4, 4, 4 ]
+IDs visited 14 triples of distinct maxima 140
+CPU ms 234 extra complete

@@ -1,0 +1,97 @@
+
+Syntax warning: Unbound global variable in cosci/c1/test3/referee/amalgam_h12.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Y=[ 256, 371 ] ab=[ 2, 8 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 372 ] ab=[ 2, 8 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 375 ] ab=[ 2, 8 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 448 ] ab=[ 2, 8 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 449 ] ab=[ 2, 8 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 450 ] ab=[ 2, 8 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 459 ] ab=[ 4, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 460 ] ab=[ 4, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 461 ] ab=[ 4, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 525 ] ab=[ 2, 4 ] |Y'|=32 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 526 ] ab=[ 2, 4 ] |Y'|=32 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 527 ] ab=[ 2, 4 ] |Y'|=32 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 533 ] ab=[ 2, 4 ] |Y'|=32 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 534 ] ab=[ 2, 4 ] |Y'|=32 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 535 ] ab=[ 2, 4 ] |Y'|=32 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1801 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1802 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1803 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1804 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1805 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1806 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1810 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1811 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 1812 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2807 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2808 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2809 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2810 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2811 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2812 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2813 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2831 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2832 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2833 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2843 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2844 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 2845 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 4659 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 4660 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 4661 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5010 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=2 built=40 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5011 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=2 built=40 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5012 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=4 built=80 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5069 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5070 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5071 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5822 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=2 built=10 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5823 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=2 built=10 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5825 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=4 built=40 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5876 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5877 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5879 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5893 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5894 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5895 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 5897 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6047 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6048 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6051 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6135 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6136 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6139 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6153 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6154 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6157 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6190 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6191 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6192 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6196 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6223 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6224 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6225 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6229 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6269 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6270 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6273 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=0 ordEqSoFar=0
+Y=[ 256, 6601 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=1 built=20 invEq(deg+orders)=0 degEqSoFar=1 ordEqSoFar=0
+Y=[ 256, 6602 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=1 built=20 invEq(deg+orders)=0 degEqSoFar=1 ordEqSoFar=0
+Y=[ 256, 6603 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=1 ordEqSoFar=0
+Y=[ 256, 6607 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=1 built=4 invEq(deg+orders)=0 degEqSoFar=2 ordEqSoFar=0
+Y=[ 256, 6619 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=1 built=10 invEq(deg+orders)=0 degEqSoFar=5 ordEqSoFar=0
+Y=[ 256, 6620 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=1 built=10 invEq(deg+orders)=0 degEqSoFar=7 ordEqSoFar=0
+Y=[ 256, 6621 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=2 built=10 invEq(deg+orders)=0 degEqSoFar=12 ordEqSoFar=0
+Y=[ 256, 6623 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=3 built=40 invEq(deg+orders)=0 degEqSoFar=14 ordEqSoFar=0
+Y=[ 256, 6637 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=14 ordEqSoFar=0
+Y=[ 256, 6638 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=14 ordEqSoFar=0
+Y=[ 256, 6639 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=14 ordEqSoFar=0
+Y=[ 256, 6643 ] ab=[ 2, 2, 4 ] |Y'|=16 pairs=0 built=0 invEq(deg+orders)=0 degEqSoFar=14 ordEqSoFar=0
+TOTAL rec(
+  Y := 88,
+  built := 334,
+  invEq := 0,
+  pairs := 26 ) degEqOnly=14 ordEqOnly=0

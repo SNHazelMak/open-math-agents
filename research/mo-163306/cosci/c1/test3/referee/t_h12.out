@@ -1,0 +1,47 @@
+
+Syntax warning: Unbound global variable in cosci/c1/test3/referee/amalgam_h12.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+Y=[ 64, 52 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 64, 53 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 64, 54 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 147 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 148 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 149 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 155 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 156 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 157 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 161 ] |Y'|=32 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 162 ] |Y'|=32 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 163 ] |Y'|=32 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 437 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 438 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 439 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 440 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 441 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 442 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 443 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 444 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 445 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 947 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 948 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 949 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 972 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 973 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 974 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 978 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 979 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 980 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 981 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 984 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 985 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 986 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 991 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 992 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 993 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+Y=[ 128, 994 ] |Y'|=16 pairs=0 thetas=0 phis=0 built=0 invEq(deg+orders)=0 capped=false
+TOTAL rec(
+  Y := 38,
+  built := 0,
+  invEq := 0,
+  tested := 0 ) degEqOnly=0 ordEqOnly=0

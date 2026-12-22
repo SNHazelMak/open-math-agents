@@ -1,0 +1,3 @@
+
+P 4096 M=N by explicit iso; F 16 J 8 central true G ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ] C^2 [ 16, 8, 16 ] centers [ [ 2, 2, 2 ], [ 2, 2, 2, 2 ], [ 2, 2, 2 ] ] involutions+1 [ 192, 320, 192 ]
+EXIT 0

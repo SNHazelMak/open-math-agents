@@ -1,0 +1,3 @@
+cand_axis1 {"score":19.,"max":100,"valid":false,"summary":"Case-2 pair with |N'| <= 8 (impossible by Aletheia r5 Thm 10 + r6)","size":2048}
+cand_axis2 {"score":19.,"max":100,"valid":false,"summary":"Case-2 pair with |N'| <= 8 (impossible by Aletheia r5 Thm 10 + r6)","size":1024}
+cand_h1weak {"score":10.,"max":100,"valid":false,"summary":"d(P)>5 too many N","size":1024}

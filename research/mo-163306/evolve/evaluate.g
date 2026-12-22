@@ -129,6 +129,19 @@ EvEvaluate := function(P)
       continue;
     fi;
     # Aletheia r6 (review/audit): every Case-2 witness has C_P(N) = Z(N).
+    # cosci c1 H4.2 (accepted): |N/N'| >= 32. H4.4 (accepted, minor): class(N) >= 3. H1.1/H1.2 (accepted): N has no abelian maximal subgroup.
+    if Index(tr[1], DerivedSubgroup(tr[1])) < 32 then
+      if best <= 18 then best := 19; bestsum := "|N/N'| < 32 (impossible by cosci c1 H4.2)"; fi;
+      continue;
+    fi;
+    if NilpotencyClassOfGroup(tr[1]) <= 2 then
+      if best <= 18 then best := 19; bestsum := "class(N) <= 2 (impossible by cosci c1 H4.4)"; fi;
+      continue;
+    fi;
+    if ForAny(MaximalSubgroupClassReps(tr[1]), IsAbelian) then
+      if best <= 18 then best := 19; bestsum := "N has an abelian maximal subgroup (impossible by cosci c1 H1.1)"; fi;
+      continue;
+    fi;
     if Size(Centralizer(P, tr[1])) <> Size(Centre(tr[1])) then
       if best <= 18 then best := 19; bestsum := "C_P(N) <> Z(N) (impossible by Aletheia r6)"; fi;
       continue;

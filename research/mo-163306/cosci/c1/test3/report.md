@@ -2,6 +2,10 @@
 
 I use Case 2: $D=M\cap N$, $P/D=C_4\times V$, $V=C_2^2$, $N/D=C_4$, $M/D=V$. Write $G_v$ for the preimage of $C_4\times\langle v\rangle$ for $v\ne0$. The profile FS of a group is the multiset of irreducible complex character degrees, cyclotomic conductors and the entire sequence of $2^k$-indicators up to its exponent, starting at $k=1$. Beyond the exponent the indicator equals the degree.
 
+**Outcome: partial NO progress; no WITNESS and no full disproof.** The strongest result using only the proposed overgroup profile is the abelian-maximal theorem below. The larger reductions use actual overgroup isomorphisms. In particular there is a finite reduction at each fixed bound on the number of distinct character degrees, and a rigid residual configuration for a gap at degree four. The proofs here are mathematical arguments, not Lean formalizations or independently refereed results.
+
+**CONJECTURED (still open).** For nonabelian isomorphic kernels and equal overgroup abelianizations, the three overgroup FS profiles cannot all coincide. Replacing actual kernel isomorphism by kernel FS equality is **false**. The order-1024 certificate below is not a counterexample to the original conjecture.
+
 ## PROVED — index-two formula and a warning about the conductor
 
 Put $a_{v,k}(\chi)=|N|^{-1}\sum_{g\in G_v\setminus N}\chi(g^{2^k})$ for $\chi\in\operatorname{Irr}(N)$. A fixed character has two extensions (an intertwiner for an outside lift can be rescaled over $\mathbb C$ to implement its square by Schur's lemma; the two signs give the extensions). They have indicator $(\nu_{2^k}(\chi)+a_{v,k}(\chi))/2$. A two-element orbit gives one irreducible induction by Frobenius reciprocity, with degree doubled and indicator $\nu_{2^k}(\chi)+a_{v,k}(\chi)$, since every even power is in $N$ and conjugation permutes both summation domains. Squared degrees account for $|G_v|$. At $k=1$, $a_{v,1}=0$ unless $\chi^v=\bar\chi$: for fixed $\chi$ this follows from the ordinary Frobenius–Schur theorem for the extensions; for a nonfixed character the induced character has to be self-dual to have nonzero indicator. Both signs have the same conductor, but this conductor is not determined by the conductor of $\chi$ alone (a sign character of $C_2$ extends differently across $C_4$ versus $C_2^2$).
@@ -192,6 +196,107 @@ On the dual of $T/B$ there are no free Klein orbits. Thus either one nontrivial 
 
 If $\sigma$ is trivial modulo $B$, then $C=B$. The map $\tau+1$ surjects $U$ onto $B$, so $B/(\tau+1)B$ is an image of $U/B$, itself a subgroup of $N'/D'$ of order at most two. On elementary $B$, $(\tau+1)^2=0$, whence $|B|\le4$. If all three fixed groups have index two, the images of $\tau-1,\sigma-1$ modulo $B$ are distinct lines (otherwise their annihilators coincide). Their mixed product is zero by commutation, and they have the same kernel there since their sum also has rank one. Every $x$ with $(\sigma-1)x\in B$ thus has $(\tau-1)x\in B$, so $(\tau-1)(\sigma-1)x=0$ since $\sigma$ fixes $B$. As $B\le C$, this shows $\tau$ fixes $B$. Then $B=(\tau+1)U$ has order at most two, since $|U:B|=2$, and $|C|\le4$. Either way $f_0=h|C|\le8$, a contradiction.
 
+### Sharpening: if the two degree-two radicals differ, they differ by one bit
+
+**Proposition.** In a Case-2 marking with isomorphic kernels but no degree four in the kernels, set $K=R_2(M)$, $J=R_2(N)$ and $I=K\cap J$. If $K\ne J$ then
+
+$$[K:I]=[J:I]=2,\qquad |N':J|\in\{4,8\},\qquad [N':D']\in\{2,4\}.$$
+
+No overgroup isomorphism is used here. Thus $KJ/I$ is a central Klein four in $P/I$. In a **smallest witness** satisfying these hypotheses the two isomorphic radicals are either elementary abelian or nonabelian. In fact $R_4(G_v)=J$ gives descent through any nontrivial subgroup defined by the same characteristic rule in $K,J$. If $K,J$ are abelian, either $K[2]\le I$ and hence $K[2]=I[2]=J[2]$ by orders, or $K=I\times C_2$ with a complementary involution, whence $K^2=I^2=J^2$ by orders. The latter must be trivial.
+
+**Proof.** The argument above shows $K,J\le D'$ and $c=|D':K|=|D':J|\ge2$. Write $h=|N':D'|$, $f_0=ch$. If $h=1$ and $D/K$ has central elementary abelian derived subgroup, a lift of the cyclic generator of $N/D$ acts trivially on the abelianization of $D/K$. It thus acts trivially on the derived subgroup (commutation is bilinear), and its square acts trivially on $D/K$. If in addition every character of $D/K$ has degree at most two, cyclic inertia and the gap imply every irreducible of $N/K$ has degree at most two, impossible since $J\not\le K$. This disposes of $f_0=2$: then $M/K$ has derived group of order two, and the representation lemma gives an abelian maximal or a central quotient of rank at most three. In the second case character degrees are at most two by $\chi(1)^2\le[X:Z(X)]$ (orthogonality), and the same bound on degrees passes to subgroups.
+
+Suppose first $M/K$ has no abelian maximal. By the representation lemma its central quotient is elementary abelian of rank at most three, hence exactly three. The alternating commutator map on the exterior square is injective: otherwise a nonzero kernel vector, necessarily decomposable in dimension three, would give a commuting plane and an abelian maximal. Thus $f_0=8$. The projection of $D/K$ to this three-space is a plane or the full space, since it is nonabelian. Full projection would give $h=1$, just excluded. Therefore $c=2,h=4$, and $KJ=D'$ gives the assertion.
+
+Otherwise $f_0>2$ gives uniqueness of the abelian maximals $A/K,L/J$. They cannot contain $D$ since $c>1$. The preceding proof applies up to and including the module calculation: none of that calculation required $f_0>8$, only $K\ne J$, $f_0>2$ and abelian maximals. In particular $h\le2$. Use its notation in $P/K$. We have
+
+$$ B=JK/K.$$
+
+Indeed every character above a $T$-character not killing $B$ has degree eight, and upon killing $B$ there are no more orbits of length eight. The degree bound $\sqrt{8r}$ and the degree-four gap then leave only degrees one and two, proving equality by separation of points by irreducibles. Also $U\not\le B$ by nilpotence as in the module argument. If $C>B$ that argument already gives $|B|=2$ and $U\not\le C$ (the two distinct image lines). If $C=B$, again $U\not\le C$. Hence $h=2$.
+
+To sharpen the latter case, return to the original group and put $T'=D\cap L$ (the prime on $T'$ here is a label only). We have $J=[T',T']$, by the following two steps. First $R_2(L)=J$ by restriction and induction across index two and absence of degree four in $N$. As $[L,L]\le J$ this says $L$ has no degree two and $[L,L]=J$. Second $L/T'$ is cyclic of order four; any nontrivial action on the dual of $T'/[T',T']$ would have an orbit of size two and hence give degree two in $L$. Trivial action gives the required equality. In particular $T'\ne A\cap D$ since the latter has derived subgroup in $K$.
+
+Modulo $K$, choose $z$ in $T'$ outside $T$, and $t\in L$ over a generator of $N/D$. Put $T_0=T\cap (T'/K)$. Then $(\sigma-1)T_0=B$ by the derived-subgroup identity, and $(\tau-1)T_0\le B$ since $[L,L]=J$. As $\sigma$ fixes $B$, commutation of the two operators gives $(\tau-1)B=0$. Now $(\tau+1)U=B$ with $|U:B|=2$ in the case $C=B$, so $|B|=2$. This proves the proposition.
+
+**A size consequence, requiring minimality.** If $K\ne J$ and $K$ is nonabelian in a smallest witness lacking degree four in $N$, then
+
+$$\dim_{\mathbb F_2} Z(I)[2]\ge6,\qquad |P|\ge 65536.$$
+
+Indeed a central involution of $K$ outside $I$ would give $K=I\times C_2$, so $K'=I'=J'$ by orders, a nontrivial descent. Likewise for $J$. Hence $Z(K)[2], Z(J)[2]$ are precisely the two fixed subspaces of $K,J$ acting on $E=Z(I)[2]$. They have equal dimensions and cannot be equal, by the same intrinsic descent. Take a complete $P$-invariant flag in $E$: a finite 2-group has a nonzero fixed vector on any nonzero binary module, by counting orbits, and one iterates on quotients. On any section of the flag of dimension at most four the acting image has order at most $2^6$ by unitriangularity. All its irreducibles have degree at most four by the degree-square sum. Consequently both $K=R_4(M)$ and $J=R_4(N)$ act trivially on each such section (apply the same bound to each subgroup image). If $\dim E=5$, differences from the identity therefore map the last one-dimensional quotient to the first one-dimensional subspace, giving at most one nonzero difference map. Equal fixed-space dimensions would again force equal fixed spaces. This proves the dimension bound, so $|K|\ge128$. And $N/K$ has an irreducible of degree at least eight because $J\not\le K$ and there is no degree four, giving $|N/K|\ge128$ and the claimed bound.
+
+There is also a strict one-step version of the degree filtration on the radicals themselves under these minimality hypotheses. If $1\ne R_d(K)=R_{2d}(K)$, the index-two sandwich implies $R_d(K)=R_d(I)$, and similarly for $J$ by isomorphism, giving descent. Thus all dyadic steps from $R_1(K)$ decrease until triviality.
+
+### Sharpening with the overgroup isomorphisms: only one residual pattern
+
+**Theorem.** Suppose $K\ne J$, the kernels lack degree four, the overgroups are isomorphic and $M'\ne N'$. Then necessarily
+
+$$[M':K]=8,\quad[D':K]=4,\quad [M':D']=2,\quad G_v'=P'=M'N',\quad R_2(G_v)=KJ.$$
+
+In particular the three groups $G_v/KJ$ are isomorphic. The extra hypothesis $M'\ne N'$ is the conclusion of the concurrent Aletheia r8 NO Theorem 18 under exactly the witness hypotheses. The proof below retains it explicitly, so no part of the calculation relies on the correctness of that external result.
+
+First suppose $c=2$, so $D'=KJ$. We have $KJ\le R_2(G_v)$: $J$ is contained by restriction, and $K=R_4(M)\le R_2(M\cap G_v)\le R_2(G_v)$ by index-two induction and restriction. There is a direction $v_0$ with a lift $a_0\in M$ centralizing $D$ modulo $K$. Indeed, if $M/K$ has an abelian maximal $A/K$, then $A$ projects onto $V$, $T=A\cap D$ has index two in $D$, and fixing $z\in D\setminus T$ gives a surjective homomorphism
+
+$$A/K\to M'/K,\quad aK\mapsto [a,z]K$$
+
+with image of $T/K$ equal to $D'/K$. Since $h=2$, a nonzero line has image zero modulo $D'$, and adjusting its lift by $T$ gives the assertion. Otherwise the projection of $D/K$ to the central quotient of $M/K$ has codimension one as proved above, so some nonzero direction comes from the center.
+
+Thus $(D\langle a_0\rangle)/KJ$ is an abelian maximal of $G_{v_0}/KJ$. All irreducibles of the latter have degree at most two, so $KJ=R_2(G_{v_0})$ and hence $KJ=R_2(G_v)$ on every line by isomorphism and inclusion. Consequently every $G_v/KJ$ has an abelian maximal. Choose a different direction $v$ with lift $a\in M$. The commutator images of $D$ with $a,t$ modulo $KJ=D'$ are respectively $M'/D'$ and $N'/D'$, both nontrivial and distinct: in the abelian-maximal case use the displayed map and take $a$ in $A$, and in the three-space case the images of $D$ and $a$ generate $M/K$ modulo its center. Since $G_v/D=C_4\times C_2$, an abelian maximal containing $D/KJ$ would require one of $a,t,at$ to centralize $D/KJ$, impossible. One not containing $D/KJ$ would require an index-two subgroup of $D/KJ$ centralizing both lifts. This is impossible for $h=4$ by the image sizes; for $h=2$ their two kernels are $T/KJ$ and $(D\cap L)/KJ$, distinct as proved above. This excludes $c=2$.
+
+Hence $c=4$, $h=2$, and both abelian maximals exist. Here $T_0=A\cap L$ in the original group has index four in $D$ because $T=A\cap D$ and $D\cap L$ are distinct maximals. In particular $P=AL$. Work modulo $KJ$. Then $T_0$ is central since $A,L$ are abelian in this quotient; $[A,L]\le T_0$ by normality. Choose $z\in(D\cap L)\setminus T$, $e\in T\setminus L$, and $t\in L$ generating $N/D$. In additive notation on the central commutators let
+
+$$p=[e,z],\qquad s=[e,t],\qquad r=[a,z],$$
+
+where $a\in A$ lifts a line with nonzero image under the displayed map modulo $D'$. These form three independent involutions: $p$ generates $D'/KJ$, the latter two are independent modulo $D'$ since $M'\ne N'$, and $s^2=r^2=1$ by $e^2,z^2\in T_0$ in multiplicative notation. Again take $a_0$ centralizing $D$ modulo $K$. Then $G_{v_0}'$ modulo $KJ$ is generated by $p,s,q_0=[a_0,t]$. Here $2q_0$ belongs to $\langle p,s\rangle$ since $a_0^2\in D$. Each of the other two derived groups contains $\langle p,s,r\rangle$. Equal sizes force all three to be exactly this three-space (the commutator $[a_0,t]$ also belongs to the sum of the other two derived groups by bilinearity). These generate the full derived subgroup since $P=AL$ and commutation is bilinear modulo $KJ$, giving the first four assertions.
+
+Finally the two subgroups of $G_{v_0}/KJ$ generated over $T_0$ by $(e,z,a_0,t^2)$ and $(e,t,a_0)$ have index two: the first omits the odd cyclic coordinate, the second omits $z$ (use $a_0^2\in T$, $t^4\in T_0$ from the order-eight quotient calculation). Their derived groups are respectively $\langle p\rangle$ and $\langle s,q_0\rangle$ and intersect trivially. Inducing their linear characters gives $R_2(G_{v_0}/KJ)=1$. As before this implies $R_2(G_v)=KJ$ on every line, proving the theorem.
+
+### A further obstruction: incompatible rank-six and rank-four central extensions
+
+**Proposition.** Under the hypotheses of the preceding theorem no kernel isomorphism preserves $I=K\cap J$. In particular $|K|\ge4$, $|N'|\ge32$, $|P|\ge2048$. Moreover $A/T_0=C_2^3$ whereas $L/T_0=C_4\times C_2$, and $L$ is characteristic in each $G_v$.
+
+Continue in the original subgroups, with notation as above. The order-two groups $KJ/J$ and $KJ/K$ are central in the respective ambient quotients. Write $T_1=D\cap L$. Then $T_1/J$ is abelian normal of index eight in $M/J$. Also $M/T_1$ is abelian as $M=AD$, $A'\le K$, $D'\le KJ$ and $[D,M]\le T_1$ by normality of $T_1$ and $[D:T_1]=2$. Every linear character of $T_1/J$ nontrivial on $KJ/J$ has a free orbit: above it, degree is at least eight since $K=R_4(M)$, and at most $\sqrt{8r}$ for orbit size $r$. Consequently for every $b\in A\setminus T_0$ the image $[T_1,b]J/J$ contains $KJ/J$ (take annihilators). If $b$ centralizes $T_0$ modulo $J$, this image has order at most two and is generated by $[z,b]J$. Thus $b$ maps to the kernel of the commutator map with $z$ modulo $KJ$ on $A/T_0$. The kernel has order two and is generated by $a_0T_0$: the image is $\langle p,r\rangle$. In particular $e$ does not centralize $T_0$ modulo $J$. Since $[A,T_0]\le K$ maps into the central subgroup of order two in $P/J$, every square from $A$ centralizes $T_0$ modulo $J$. These squares belong to $T$, so must in fact belong to $T_0$. This proves $A/T_0=C_2^3$; the type of $L/T_0$ follows from $t^4\in T_0$ and $L/T_1=C_4$.
+
+The center of $G_v/KJ$ is precisely $C/KJ$ with $C=T_0\langle t^2\rangle$. Indeed the four coordinates $e,z,t,b$ for a lift $b\in A$ of the line have trivial simultaneous commutator radical modulo $C$: commutation with $e$ forces the $z,t$ coefficients to vanish, then commutation with $z,t$ kills both remaining coefficients by independence of $p,s,r$ and $q_0\notin\langle p,s\rangle$. Thus $C$ is intrinsic on each line, as is $J=R_4(G_v)$. The centralizer of $C/J$ in $G_v/J$ contains $L/J$, and on each of the two nonexceptional lines it is exactly $L/J$: no nonidentity element of $(A\cap G_v)/T_0$ there centralizes even $T_0$ modulo $J$. Hence equality on all lines by isomorphism, also proving the characteristic assertion.
+
+If $a_0$ centralizes $T_0$ modulo $J$, in $P/J$ the commutator $[a_0,t]\in T_0/J$ commutes with $a_0$ and $t$; its square is $[a_0^2,t]=1$ since $a_0^2\in T_0$ and $L/J$ is abelian. Then $a_0$ centralizes $C/J$, impossible. Thus the pairing from $A/T_0$ to the characters of $T_0/J$ by commutation into $KJ/J$ is injective.
+
+Now $A/I$ has central derived group $K/I$ of order two, since the map to $P/J$ embeds this **derived group** in $KJ/J$. Its alternating commutator form has rank six: the abelian subgroup $T_0/I$ has index eight, and the three independent pairings above force rank at least six (equivalently the center is in $T_0/I$ and has index eight there). But $L/I$ has central derived group $J/I$ of order two, likewise detected in $P/K$. Its commutator form has rank at most four since the abelian subgroup $T_0\langle t^2\rangle/I$ has index four (squares are central). Rank two would give degree-two characters by inducing across an abelian maximal, impossible since $L$ has none. Hence the rank is four. Any kernel isomorphism maps $A$ to $L$ by the characteristic abelian maximals modulo the degree radicals; it cannot preserve $I$. This forces $I\ne1$, and $|P|\ge4\cdot128|K|$ as above.
+
+If $|K|=4$, then $K,J$ must be elementary abelian and $K\le Z(M), J\le Z(N)$, even without minimality: cyclic radicals have a unique order-two subgroup, and if $[K,M]$ is nontrivial then $[K,M]=I=[J,N]$ since $KJ/I$ is central in $P/I$. Either would force kernel isomorphisms to preserve $I$.
+
+Also $T_0$ cannot be abelian. For any isomorphism $\phi:M\to N$, the commutator form of $L/\phi(I)\cong A/I$ has rank six. If $[T_0,T_0]\le\phi(I)$ then $T_0\langle t^2\rangle$ would again give an abelian subgroup of index four there, impossible. Thus $[T_0,T_0]\le I$ but $[T_0,T_0]\not\le\phi(I)$.
+
+### COMPUTED — path forms raise the order bound to 32768 in this residual pattern
+
+Here is a small exhaustive calculation **on binary linear relations**, not a search of candidate groups. Continue with the preceding hypotheses, work modulo $KJ$, and write $Z_0=T_0/KJ$, $Z=C/KJ=Z_0\langle t^2\rangle$ in the original notation. Then $Z_0$ is central, and $Z$ is the common center of the three overgroups. Their central quotients are four-spaces. The three commutator labels $p,s,r$ are independent elements of order two even if some of them disappear modulo $2Z$.
+
+In coordinates $(e,z,t,b)$ for a lift $b\in A$, the only potentially nonzero commutations are $[e,z]=p,[e,t]=s,[z,b]=r_b,[t,b]=q_b$, with $r_{a_0}=0$, $r_a=r_{aa_0}=r$. For a binary functional on $\langle p,s,r\rangle$ the polar form is nonsingular exactly when $p q_b+s r_b=1$, evaluating letters by the functional (expand the determinant, the square of this expression). The number of nonsingular forms is invariant under isomorphism, since the derived subgroup and center are intrinsic. It is two on the exceptional line. Thus if $q_a=\alpha s+\beta r+\gamma p$, we need $\gamma=\alpha\beta$: on $p=0$ the product $sr$ takes value one exactly once, and on $p=1$ one completes the product $(s+\beta)(r+\alpha)$. Replacing $a$ by $ae^\alpha$ and $t$ by $tz^\beta$ therefore arranges $q_a=0$, relabeling $s,r$ accordingly. Applying the same argument on the last line gives $q_0=r+\eta(s+p)$, $\eta\in\{0,1\}$.
+
+The three forms now have only adjacent nonzero commutators along the paths
+
+$$ (z,e,t,a_0),\qquad(t,e,z,a),\qquad(tz,e,z,aa_0e^\eta). $$
+
+In each case the three edge labels form a basis. For each path record these labels and the four vertex squares modulo $2Z$. This is seven binary vectors in a common space. A change of path basis must preserve precisely the non-edge zero relations and have independent new edge labels. Its effect on the seven vectors is determined by bilinearity and $(xy)^2=x^2y^2[y,x]$. `pathforms.py` enumerates all 32 possible substitutions by testing ordered independent four-tuples, and compares the resulting linear relation spaces up to these substitutions. Early rejection by the two endpoint squares is valid: in these forms the endpoints are exactly the two nonzero vectors whose commutator map has rank one (or check the 32 substitutions).
+
+For reproducibility the finite parameter cut is as follows. Set $\zeta=z^2$, $\epsilon=e^2$, $u=a_0^2$, $v=a^2$, $d=t^4$ in $Z_0/2Z_0$; the same letters will also denote their images in $Z/2Z$, where $d$ vanishes and $\theta=t^2$ supplies an independent coordinate outside the image of $Z_0$. Write $[\,\cdot\,]$ for binary span. In $Z_0/2Z_0$:
+
+* Equality of overgroup abelianization types implies that $u,v$ are either **both in** $[p,s,r,\zeta,\epsilon,d]$ or **independent modulo** that span. Indeed their square groups contain the common squares of $N$ and all three commutators, and modulo these the extra vectors on the three lines are $u,v,u+v$. Both alternatives are tested.
+* Since $KJ\le D'$, the kernel abelianizations are unchanged. Comparing their square groups gives
+
+  $$|[p,r,\zeta,\epsilon,u,v]|=2|[p,s,\zeta,\epsilon,d]|.$$
+
+  Similarly $A/M'\cong L/N'$ gives $|[p,r,\epsilon,u,v]|=2|[p,s,\zeta,d]|$. The factors two come from $\theta$.
+
+In the first alternative the first size equality forces $r$ independent of $p,s,\zeta,\epsilon,d$ and $[p,r,\zeta,\epsilon,u,v]=[p,s,r,\zeta,\epsilon,d]$. Thus in $Z/2Z$ we may enumerate the first four vectors $p,s,\zeta,\epsilon$ up to basis change (each next vector is in the existing span or a new basis vector), fix $r$ as an additional independent vector, and try all $u,v$ in the joint span with the indicated equality. In the other alternative we enumerate $p,s,\zeta,\epsilon,r$ up to basis change and fix $u,v$ as two additional independent vectors. After the path equivalence check, lift back to $Z_0/2Z_0$ by either leaving $d=0$ or adjoining it as one new independent coordinate, with all possible $d$-components (the independent $r$ in the first case may be its own chosen lift). Test both size equalities above.
+
+The three independent commutation functionals on $Z_0$ from $A/T_0$ modulo $J$ vanish on $\epsilon,u,v,d$: the first three are squares in the class-two group $A/J$ with central derived group of order two, and $[t^2,A]\le KJ$ so $[t^4,A]\le J$. Hence, in the lifted space, putting $m=[p,r,\zeta,\epsilon,u,v]$, we obtain the lower bound
+
+$$|Z_0|\ \ge\ \max\{|m|,8|[\epsilon,u,v,d]|\}\cdot 8/|[p,s,r]|.$$
+
+The last factor bounds $|2Z_0|$ from below by the kernel on the original independent commutator space. `python pathforms.py` (`pathforms.log`) leaves 26 of 13,056 first-alternative patterns and 23 of 748 second-alternative patterns before lifting. Of the 640 and 995 accepted lifts, respectively, all give lower bound at least 64. Therefore $|P|=64|KJ|\,|Z_0|\ge32768$ under the residual hypotheses. **These counts describe necessary linear conditions only**, not realizable groups; the survivors do not settle the gap case.
+
+`path_unpruned.log` repeats the classification with the three endpoint rejection filters disabled; it obtains the same numbers. The order bound includes a computational step. To apply it to **all** witnesses omitting degree four in the kernels requires two external project theorems: $M'\ne N'$ (r8 NO Theorem 18), and kernel derived order at least 16 (r5–r6). Both apply to witnesses without a rank or action hypothesis. In fact, if $K=J$ then $R_4(G_v)=J$ makes $P/J$ a witness, yet the degree-four gap bound above gives its kernel derived order at most eight. Thus with those two inputs every witness of order less than 32768 needs degrees $1,2,4$ in both kernels. I have not re-proved the two external theorems here.
+
 ## PROVED — a global bound for a smallest witness in terms of abelian index
 
 These deductions use the full isomorphism requirement rather than just FS. Here “smallest” may also mean smallest among witnesses with an abelian subgroup of index at most a prescribed bound: subgroups and quotients preserve that condition by intersection and image respectively.
@@ -235,3 +340,20 @@ The bound is far too large for a search. It reduces existence at any fixed upper
 4. At most $s_*$ irreducibles are needed to separate $P'$: decrease the common kernel on $P'$ at every step, using faithfulness of the regular representation. Each irreducible representation of a finite 2-group is monomial. For a short proof, work in its image; in degree $>1$ choose a nonscalar element central modulo scalars, as in the representation lemma. Its eigenspaces form a transitive system permuted by the group. The stabilizer acts irreducibly on each chosen eigenspace (a proper invariant subspace would give a proper invariant sum of translates). Induct on dimension and transport a monomial basis along the orbit, giving a basis with matrices permuting the basis lines. Thus a subgroup of index at most $m!$ has abelian image. Intersect for the chosen irreducibles: the resulting subgroup is abelian since its commutators lie in their common kernel on $P'$. Use $k=\lceil s_*\log_2(m!)\rceil$ in the preceding abelian-index bound to get $B(l)$. In this last application no further minimization is needed since the two descents still preserve the ambient degree bound.
 
 This is a conditional size reduction, **not** an argument that $l$ is bounded in an unknown witness.
+
+## COMPUTED — additional checks, limitations, and reproduction
+
+From this directory run `.\run.ps1 <name>.g` (GAP 4.16.1, default `timeout 450`) or `python <name>.py`. Each GAP batch below used selected SmallGroups at orders 16,32,64,128,256,512, **not** all parents. Each has a same-name `.log` with the completion marker. The evaluator library emits an unbound `Candidate` syntax warning when imported by the generic probes; the evaluation entry point is not called by those probes.
+
+| Script | What was actually tested |
+|---|---|
+| `radical.g` | The restriction/induction inclusions and conditional equalities for the ordinary and exponent-restricted radicals: 18,108,108,108,108,108 chains. One free Klein-orbit implication triggered at 256; no nontrivial double plateau and no free cyclic-orbit implication triggered. |
+| `degree4.g` | Pairwise self-twist intersections, small exceptional central quotient, unique abelian maximal when forced; 15,36,29,14,3,2 groups without degree four, counting the extra dihedral controls. Four instances without a common sign. |
+| `modules.py` | Simultaneously unitriangular binary actions of the cyclic order-four and commuting involution operators in dimensions 3–5. Respectively 0,64,2624 pairs passed all input filters including the orbit and image-index conditions; all passed the image bounds. This does not test arbitrary abelian 2-groups. |
+| `breadth.g` | Transfer, central index, generator rank, and 72,120,132,132,132,132 breadth inclusions. Four proper plateaux occurred at 512 in non-witnesses. |
+| `finite.g` | Maximum-class commutator construction, degree mass, detection, and the degree-gap checks on maximals and cyclic quotients. Nontrivial commutator images in 9,17,18,19,19,19 groups; 68,79,77,55,4,1 no-four maximal checks. |
+| `adjacent.g` | Isomorphic index-two pairs in sampled groups, testing the abelian square/torsion alternative and the two central fixed spaces, plus low-dimensional actions of $R_4$ on selected sections; 153,176,239,217,105,49 pairs, including extraspecial controls at orders 128 and 512. |
+
+The full unequal-radical configuration already requires $|P|\ge1024$ from $|N/K|\ge128$ and $|K|\ge2$; the GAP samples cannot exercise it directly. The path calculation checks only the stated necessary linear implications. The three explicit controls `cand_h1weak.g`, `cand_axis1.g`, `cand_axis2.g` all define `Candidate()` and have saved `.eval` results from the local evaluator snapshot. None scores 100.
+
+**Remaining gap.** No reason is known here for the number of degrees to be bounded, or for the two radical filtrations to admit an aligned quotient in every witness. In the degree-four-gap pattern even $I=K\cap J$ is provably **not** preserved by the kernel isomorphism. Quotienting blindly by that intersection, or identifying characters by their FS tuples alone, would invalidate the argument.

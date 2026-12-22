@@ -1,0 +1,5 @@
+Syntax warning: Unbound global variable in ../../evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+SMALL [ 332, 7648, 48, 48 ] CHANGED [ 48, 48 ] 22203
+LINEAR [ 3, 15, 8022, 3, 1 ] 23969

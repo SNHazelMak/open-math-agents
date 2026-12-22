@@ -1,0 +1,18 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+sizes 128 64 lines 3 7 types [ 2, 2, 4 ] [ 2, 2, 4 ]
+common 32 [ 2, 2, 4 ] [ 32, 2, 1 ]
+sizes 128 64 lines 3 3 types [ 2, 2, 4 ] [ 2, 2, 4 ]
+common 32 [ 2, 4 ] [ 32, 4, 2, 1 ]
+sizes 128 64 lines 7 3 types [ 2, 2, 4 ] [ 2, 2, 4 ]
+common 32 [ 2, 2, 4 ] [ 32, 2, 1 ]
+sizes 1024 512 lines 15 15 types [ 2, 2, 2, 4 ] [ 2, 2, 2, 4 ]
+NONE
+sizes 1024 512 lines 15 15 types [ 2, 2, 2, 4 ] [ 2, 2, 2, 4 ]
+common 256 [ 2, 2, 2, 4 ] [ 256, 8, 2, 1 ]
+sizes 1024 512 lines 15 15 types [ 2, 2, 2, 4 ] [ 2, 2, 2, 4 ]
+NONE
+PAIRDONE
+EXIT 0

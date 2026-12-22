@@ -1,0 +1,12 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+parents, nontrivial commutator images, detecting steps, no-4 maximal tests, no-2 cyclic tests
+16 [ 14, 9, 12, 68, 54 ]
+32 [ 19, 17, 28, 79, 108 ]
+64 [ 20, 18, 38, 77, 137 ]
+128 [ 20, 19, 48, 55, 161 ]
+256 [ 20, 19, 59, 4, 29 ]
+512 [ 20, 19, 71, 1, 1 ]
+finite checks done

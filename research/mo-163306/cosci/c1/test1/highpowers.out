@@ -1,0 +1,2 @@
+
+prior g3_A3, class two, exp X=16; formula checks [ 1, 0, 1, 289, 0 ]. MN is not P, no witness inference.

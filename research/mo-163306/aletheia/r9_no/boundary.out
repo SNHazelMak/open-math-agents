@@ -1,0 +1,11 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:203
+  P := Candidate();
+       ^^^^^^^^^
+order 2048 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 64, 64, 64 ] third [ 8, 8, 8 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+control 1 F H K K_M [ 16, 16, 2, 2 ] m 3 R orders [ 8, 8, 8 ] next layers [ 2, 1, 2 ]
+order 4096 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 128, 128, 128 ] third [ 16, 16, 16 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+control 2 F H K K_M [ 32, 32, 2, 2 ] m 4 R orders [ 16, 16, 16 ] next layers [ 2, 1, 2 ]
+order 4096 ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] rank [ 3, 3, 3 ] derived [ 128, 128, 128 ] third [ 16, 16, 16 ] [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1 ]
+control 3 F H K K_M [ 32, 32, 4, 2 ] m 3 R orders [ 16, 16, 16 ] next layers [ 2, 2, 2 ]
+IDs visited 0 (constructed groups); CPU ms 266 boundary complete

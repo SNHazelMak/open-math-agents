@@ -1,0 +1,6 @@
+
+order 16 no-deg4 groups 9 with |XX':R2|>8: 0 bad 0 max|Q'| without abelian maximal 0
+order 32 no-deg4 groups 46 with |XX':R2|>8: 0 bad 0 max|Q'| without abelian maximal 0
+order 64 no-deg4 groups 173 with |XX':R2|>8: 3 bad 0 max|Q'| without abelian maximal 8
+order 128 no-deg4 groups 618 with |XX':R2|>8: 38 bad 0 max|Q'| without abelian maximal 8
+DONE replemma bad=0
