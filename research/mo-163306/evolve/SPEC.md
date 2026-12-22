@@ -105,3 +105,5 @@ symmetry that makes the third G isomorphic as well.
     φ(d) = conj by θ(d) on D_b, θ(d)^{φ(m)} = θ(d^m), and φ(m) is trivial on Y/D_a. Δ = {d·θ(d)^{-1}}.
     Building P this way makes M ≅ N automatic. Code: aletheia/r2_yes/amalgam.g. Y needs a C4-kernel isomorphic to a
     C2²-kernel. No symmetric witness has one automorphism cycling the G_i on both copies (Theorem 6).
+
+13. (Aletheia r3) Every witness has |P'| >= 16; if |M'| = 4 then M' != N'; P of class 2 with M' elementary abelian is impossible; no involution in the D-coset of N∩K centralizes M (Proposition E). The evaluator scores |P'| < 16 as 19.
