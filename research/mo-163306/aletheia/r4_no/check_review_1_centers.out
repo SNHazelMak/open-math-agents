@@ -1,0 +1,86 @@
+
+Completed 16 on 14 IDs, cumulative rec(
+  axis := 16,
+  centerFormula := 0,
+  centralLift := 16,
+  centralLiftNontrivialBeta := 0,
+  centralizer := 0,
+  forcedM := 0,
+  injective := 0,
+  lines := 48,
+  markings := 16,
+  matchedX := 0,
+  nontrivialL := 0,
+  nontrivialQ := 0,
+  outside := 48,
+  unequalKernels := 0 )
+Completed 32 on 51 IDs, cumulative rec(
+  axis := 368,
+  centerFormula := 0,
+  centralLift := 336,
+  centralLiftNontrivialBeta := 0,
+  centralizer := 0,
+  forcedM := 0,
+  injective := 0,
+  lines := 1104,
+  markings := 416,
+  matchedX := 0,
+  nontrivialL := 0,
+  nontrivialQ := 0,
+  outside := 880,
+  unequalKernels := 0 )
+[ 256, 1529 ]: 16 pairs
+[ 256, 13406 ]: 32 pairs
+[ 256, 14764 ]: 32 pairs
+[ 256, 26979 ]: 32 pairs
+Completed 256 on 4 IDs, cumulative rec(
+  axis := 416,
+  centerFormula := 48,
+  centralLift := 384,
+  centralLiftNontrivialBeta := 16,
+  centralizer := 48,
+  forcedM := 16,
+  injective := 16,
+  lines := 1248,
+  markings := 528,
+  matchedX := 16,
+  nontrivialL := 32,
+  nontrivialQ := 0,
+  outside := 1024,
+  unequalKernels := 16 )
+[ 128, 456 ]: 40 pairs
+[ 128, 462 ]: 40 pairs
+[ 128, 696 ]: 16 pairs
+[ 128, 1614 ]: 40 pairs
+[ 128, 1615 ]: 40 pairs
+[ 128, 2162 ]: 40 pairs
+Completed 128 on 6 IDs, cumulative rec(
+  axis := 544,
+  centerFormula := 176,
+  centralLift := 432,
+  centralLiftNontrivialBeta := 29,
+  centralizer := 112,
+  forcedM := 16,
+  injective := 16,
+  lines := 1632,
+  markings := 744,
+  matchedX := 16,
+  nontrivialL := 48,
+  nontrivialQ := 64,
+  outside := 1256,
+  unequalKernels := 16 )
+Guard reached at [ 64, 260 ]; cumulative rec(
+  axis := 4224,
+  centerFormula := 272,
+  centralLift := 3160,
+  centralLiftNontrivialBeta := 41,
+  centralizer := 176,
+  forcedM := 16,
+  injective := 16,
+  lines := 12672,
+  markings := 5992,
+  matchedX := 16,
+  nontrivialL := 944,
+  nontrivialQ := 320,
+  outside := 8344,
+  unequalKernels := 16 )

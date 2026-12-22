@@ -1,0 +1,51 @@
+
+Constructed P [ 256, 13945 ] kernels [ [ 64, 202 ], [ 64, 199 ] ] stats rec(
+  axis := 1,
+  centralizer := 0,
+  forcedF := 0,
+  formula := 3,
+  noBetaKernel := 0,
+  nonCE := 1,
+  nontrivialH := 3,
+  nontrivialU := 2,
+  pairs := 1,
+  z := 1,
+  zeroBeta := 0 )
+[ 256, 1529 ] tested 16 pairs
+[ 256, 14764 ] tested 32 pairs
+[ 256, 13406 ] tested 32 pairs
+[ 256, 26979 ] tested 32 pairs
+[ 128, 456 ] tested 24 pairs
+[ 128, 462 ] tested 24 pairs
+[ 128, 696 ] tested 16 pairs
+[ 128, 1614 ] tested 24 pairs
+[ 128, 1615 ] tested 24 pairs
+[ 128, 2162 ] tested 24 pairs
+[ 64, 83 ] tested 16 pairs
+[ 64, 84 ] tested 16 pairs
+[ 64, 85 ] tested 16 pairs
+[ 64, 86 ] tested 16 pairs
+[ 64, 111 ] tested 16 pairs
+[ 32, 21 ] tested 8 pairs
+[ 32, 22 ] tested 8 pairs
+[ 32, 23 ] tested 8 pairs
+[ 32, 24 ] tested 8 pairs
+[ 32, 25 ] tested 8 pairs
+[ 32, 26 ] tested 8 pairs
+[ 32, 36 ] tested 8 pairs
+[ 32, 37 ] tested 8 pairs
+[ 32, 38 ] tested 8 pairs
+[ 32, 45 ] tested 8 pairs
+[ 16, 10 ] tested 8 pairs
+Cumulative rec(
+  axis := 225,
+  centralizer := 96,
+  forcedF := 16,
+  formula := 459,
+  noBetaKernel := 144,
+  nonCE := 17,
+  nontrivialH := 51,
+  nontrivialU := 34,
+  pairs := 321,
+  z := 157,
+  zeroBeta := 72 )

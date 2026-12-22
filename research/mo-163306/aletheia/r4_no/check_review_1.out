@@ -1,0 +1,96 @@
+
+Completed 16 on 14 IDs. Cumulative: rec(
+  allLifts := 32,
+  ce := 16,
+  equal4 := 16,
+  equalI := 0,
+  lines := 48,
+  marked := 0,
+  nontrivialBeta := 0,
+  nontrivialFourth := 0,
+  nontrivialSquare := 0,
+  nonzeroBetaSplit := 0,
+  oneLine := 0,
+  pairs := 16,
+  splitFourth := 0,
+  squeezes := 16,
+  unions := 64,
+  zeroBetaSplit := 0 )
+Completed 32 on 51 IDs. Cumulative: rec(
+  allLifts := 1440,
+  ce := 368,
+  equal4 := 368,
+  equalI := 80,
+  lines := 880,
+  marked := 0,
+  nontrivialBeta := 0,
+  nontrivialFourth := 0,
+  nontrivialSquare := 0,
+  nonzeroBetaSplit := 0,
+  oneLine := 80,
+  pairs := 416,
+  splitFourth := 0,
+  squeezes := 368,
+  unions := 1664,
+  zeroBetaSplit := 0 )
+ID [ 128, 456 ] tested 18 pairs
+ID [ 128, 462 ] tested 18 pairs
+ID [ 128, 696 ] tested 16 pairs
+ID [ 128, 1614 ] tested 18 pairs
+ID [ 128, 1615 ] tested 18 pairs
+ID [ 128, 2162 ] tested 18 pairs
+Completed 128 on 6 IDs. Cumulative: rec(
+  allLifts := 2272,
+  ce := 420,
+  equal4 := 410,
+  equalI := 104,
+  lines := 982,
+  marked := 0,
+  nontrivialBeta := 32,
+  nontrivialFourth := 0,
+  nontrivialSquare := 0,
+  nonzeroBetaSplit := 0,
+  oneLine := 104,
+  pairs := 522,
+  splitFourth := 16,
+  squeezes := 454,
+  unions := 2088,
+  zeroBetaSplit := 0 )
+ID [ 256, 1529 ] tested 16 pairs
+ID [ 256, 13406 ] tested 20 pairs
+ID [ 256, 14764 ] tested 20 pairs
+ID [ 256, 26979 ] tested 20 pairs
+Completed 256 on 4 IDs. Cumulative: rec(
+  allLifts := 3424,
+  ce := 456,
+  equal4 := 446,
+  equalI := 116,
+  lines := 1090,
+  marked := 0,
+  nontrivialBeta := 80,
+  nontrivialFourth := 0,
+  nontrivialSquare := 0,
+  nonzeroBetaSplit := 0,
+  oneLine := 116,
+  pairs := 598,
+  splitFourth := 16,
+  squeezes := 530,
+  unions := 2392,
+  zeroBetaSplit := 0 )
+Guard reached during [ 64, 260 ]; partial: rec(
+  allLifts := 32632,
+  ce := 4107,
+  equal4 := 3969,
+  equalI := 1492,
+  lines := 8091,
+  marked := 0,
+  nontrivialBeta := 176,
+  nontrivialFourth := 0,
+  nontrivialSquare := 80,
+  nonzeroBetaSplit := 32,
+  oneLine := 1300,
+  pairs := 5817,
+  splitFourth := 144,
+  squeezes := 4165,
+  unions := 23268,
+  zeroBetaSplit := 48 )
