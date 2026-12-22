@@ -1,0 +1,5 @@
+
+Wreath X=[ 4, 1 ] |P|=1024 M count=4 N index histogram=[ [ 8, 6 ], [ 64, 1 ] ]
+Wreath X=[ 8, 2 ] |P|=16384 M count=8 N index histogram=[ [ 8, 15 ], [ 16, 19 ], [ 512, 1 ] ]
+Wreath X=[ 16, 4 ] |P|=262144 M count=8 N index histogram=[ [ 8, 15 ], [ 16, 19 ], [ 512, 1 ] ]
+PASS chunk 2

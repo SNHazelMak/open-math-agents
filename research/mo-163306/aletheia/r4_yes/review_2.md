@@ -1,0 +1,50 @@
+# Round 4 YES — verification of draft 2
+
+**Verdict: wrong (one empirical assertion), no solution claimed.** The numbered mathematical results hold. The reported sample has no witness, but the sentence about nilpotency class or exponent in §4.3 is false. The two corrected search totals and the retraction of Conjecture 8 are supported.
+
+## Numbered issues
+
+1. **Wrong — §4.3, lines 300–305, “the class or exponent of $M$ and $N$ differ.”** For **456** of the rows with $|M'|\ge4$, both kernels are nonabelian subgroups of a class-two group, so both have nilpotency class exactly two. In 288 of these pairs the two exponents are 4; in 168 they are 8. For instance, `s3.out` at `["96_70",32,2,30]` has $|P'|=16$, equal derived orders 4, equal exponents 4 and `sep=5`. My reconstruction gives $M=\mathrm{SG}(256,27015)$ and $N=\mathrm{SG}(256,26992)$. A **conjugacy-class profile** is not the nilpotency class. Replace the sentence by “the exponent or the multiset of (representative order, conjugacy-class size) differs in every logged near pair.” This does not invalidate the full-key rejections.
+
+2. **Minor — §4.3, line 283, “only by the computed invariant.”** All 64 rows with $|P'|=16$ have class-two $P$ and $\exp M=4$. In such an $M$, $1=(xy)^4=x^4y^4[y,x]^6$ and $[y,x]^4=1$, hence every commutator has order dividing two. They are central, so $M'$ is elementary abelian. **Theorem F already excludes all 64**; no additional GAP test is needed.
+
+3. **Minor — §4.3, lines 286–295, reproducibility.** The script rebuilds **two ambient builds accounting for all eleven pairs** (four and seven), not just two pairs. The numbers indexing `AllHomomorphismClasses` are not stable identifiers. In my full-row rerun the seven class-three pairs for $H=\mathrm{SG}(96,71)$ occurred at zero-based index 19 rather than 1. Retain the row and invariant/ID data or select by those properties, not by index alone; `cand_near_96_70.g` should check its intended invariants if reused. The evaluator score is for the best marking on its returned group, not a certificate identifying a particular marking.
+
+4. **Minor — §4, lines 218–229, and §5, lines 357–363, coverage.** Both harnesses skip $3\nmid|\mathrm{Aut}(U)|$ and rank below three, besides the time and automorphism-size guards. The rank guard is justified by Case 2. The first guard is a sampling restriction: $c$ can still act nontrivially on $Q$ when its action on $U$ is trivial. For example $U=C_2$, $H=C_4\times A_4$ gives a rotating quotient and is skipped. Also `r4.out` ends partway through `192_199`, and `s1.out` starts at `192_992`, so eligible `192_200`–`192_204` are unvisited too. Some order-128 $U$ were visited for both order-24 groups. The gaps listed in §5 are not an exact inventory. A proof restricted to the split sampled actions would not cover all cycling automorphisms.
+
+## Proved partial
+
+- **Lemmas 1, 2 and 8; Remark 2a.** The order-three action on the three lines is faithful. A stable cyclic kernel gives a 3-power-order automorphism of $C_4$, necessarily trivial. Removing the prime-to-three part preserves cycling, without guaranteeing an order-three lift. A moving orbit has size divisible by three, so the first three kernels are distinct; transport preserves the quotient and transversality, and being isomorphic to $N$ is constant on the orbit.
+- **Lemma 3.** In the referenced proof of round 2, Theorem 6(b), the centralizing supplement is constructed using the action on $N$ and $P/N$ alone. The direct and quaternion alternatives use Theorem B and the quaternion central-factor exclusion, neither needing a stable $M$. Pointwise fixation of $D$ would imply setwise stability and trivial action on $N/D\cong C_4$; each of its four stable cosets has a fixed point by coprimality, hence is fixed pointwise. This yields the contradiction even if $D$ was not assumed stable.
+- **Lemma 4.** The commutator identities hold with the stated right conjugation. The indicated generators normally generate $H'$ and their single-coordinate lifts are in $N'$, giving equality with $P'$.
+- **Theorem 5(a,b).** In the Frattini quotient, the summed base is trivial as a module for the coordinate cycle and the rotating quotient kills it. For any $F$ the restriction is a sum of identical onto maps, since the top has exponent two. Balancing in two different auxiliary coordinates proves $L'=X'^4$. The difference vectors and a generating set of the kernel in $X^{ab}$ generate $L^{ab}$ as a module, including when $a$ has order greater than four. The coinvariant dimension bounds the image of $L$ in $M/\Phi(M)$; adding the two top lifts gives $d(M)\le d(X)+4<4d(X)$ for nonabelian $X$.
+- **Lemmas 6 and 7.** $P$ is the inverse image of $Q$ under the projection, normal of index three. For each specified $C_4$-kernel the witness criterion follows from Lemma 1. Under the corrected $C_4\times A_4$ hypothesis the square $z^2$ lies in the required even coset and centralizes $V$; Proposition E therefore forces nontrivial action on $U$. Both marked kernels are stable, so Theorem 6(c) applies. The commutator containment ruled out in part 3 would make $P/N'$ abelian.
+- **Proposition 9.** The map on $Q_8$ cycles $i,j,ij$ and preserves its defining relations. The subgroup generated by $it^2,j$ is the graph of the homomorphism to $\langle t^2\rangle$ sending $i$ to $t^2$ and $j$ to 1. It centralizes and intersects $\langle k\rangle$ trivially; their product has the full kernel order. The resulting centers distinguish the kernels despite equal derived orders and abelianizations. This refutes draft 1's conjecture, not the original problem.
+
+## Stronger exclusion: arbitrary quotient markings on the regular wreath group
+
+The draft treats $N=X^4$. In fact for $P=X\wr V$, $V=C_2^2$, **no** cyclic-four kernel $M$ is isomorphic to **any** Klein-four kernel $N$, without any symmetry assumption. We have
+$$
+[P':M']=4,\qquad [P':N']\ge8.
+$$
+
+Suppose $M$ exists and put $A=X^{ab}$, $a=|A|\ge4$ by Theorem 5's surjectivity argument. For either kernel $T$ let the quotient map have target $E$. On $X^V$ it has the form $h(\sum b_v)$ in abelianized coordinates $b_v\in A$, and on $V$ write its restriction as $\ell$. The two-coordinate balancing argument applies even if $h$ is not onto: use the inverse of each original element in its auxiliary coordinate. Thus $(X')^V\le T'$ for both kernels. Factor it out throughout, so the base is $B=A^V$ and $P'=I=\{\sum b_v=0\}$, of order $a^3$: the coordinate differences generate this kernel and are commutators with $V$.
+
+Write $L=B\cap T$ and $W$ for the projection of $T$ onto $V$. Then $W=\ell^{-1}(h(A))$ and $V/W\cong E/h(A)$ by surjectivity. For $T=N$, if $h(A)=0$, we get $T=B$, giving index $a^3$. If $|h(A)|=2$, then $W=\langle w\rangle$ has order two and $T'=(w-1)L$, since $L$ is abelian and $T/L$ cyclic. The fixed vectors of $w$ are constant on two pairs, hence all belong to $L$ and number $a^2$. As $|L|=a^4/2$, this gives index $2a$.
+
+It remains to consider $h$ onto, which always holds for $M$. Here $W=V$. Put $J=[L,V]=[L,T]\le T'$ and use additive notation for $V$ with identity $0$. There is an isomorphism
+$$
+ I/J\ \longrightarrow\ V\otimes_{\mathbf F_2}(E/2E),\qquad
+ (b_v)\longmapsto\sum_v v\otimes(h(b_v)\bmod 2E).
+$$
+Indeed the moment of a translate minus its original vector is the translation vector tensored with the image of the sum, so the map kills $J$. Its inverse sends $v\otimes h(b)$ to the class of $e_v(b)-e_0(b)$. This is additive in $b$, vanishes for $b\in\ker h$ since $e_0(b)\in L$, and is additive in $v$ since translating a difference changes it by an element of $J$ ($I\le L$). Thus it factors through reduction modulo two. These differences generate $I$, proving the inverse assertion.
+
+Modulo $J$, $L$ is central in $T$, so $T'/J$ is generated by the commutator of two lifts of a basis of $V$. Their squares belong to $L$, so this commutator has order at most two. For $N$ the tensor space has order 16 and the index is at least 8. For $M$, both lifts have base sums mapping into $2C_4$ because $\ell(V)\le2C_4$. Each base part thus commutes modulo $J$ with every translation by the moment formula, and the two lifts commute modulo $J$. Hence $M'=J$ and the tensor space gives index 4. This proves the stronger exclusion.
+
+## Checks
+
+I parsed the eleven logs independently. Wave 1 has 96 completed, 15 partial and 26 untested rows, 67,768 comparisons and zero full matches. Wave 2 has 70 logged rows (23 complete), 22,744 comparisons and 787 `NEAR` records (687 moving); 11 first differ at exponent and 776 at conjugacy-class profile. The four type totals are correct. Maximal-subgroup intersection with the third-containment test enumerates the rotating quotients: three distinct maximals sharing the index-four intersection are precisely its three overgroups. Epimorphisms from the abelianization modulo sign cover all cyclic-four kernels.
+
+`review_check_2.g` uses `GQuotients` on the abelianization. Run from this directory with GAP 4.16.1 using `chunk := 1;; Read("review_check_2.g");` and similarly for chunks 2 and 3. `review_small_2.out` covers 236 cyclic kernels at orders 16–256 (177 moving transverse) and nine cube markings. `review_wreath_2.out` checks 20 cyclic and 77 Klein kernels for $X=C_4,C_4\times C_2,\mathrm{SG}(16,4)$; the derived indices agree with the stronger exclusion. I also reran `v_conj8.g` and `run_eval_near.g`: the stated IDs and score 74.29 (`valid=false`) reproduce. No `IdGroup` test exceeded order 256.
+
+`review_near_2.out` covers both full 41-action rows for $U=\mathrm{SG}(32,2)$ and $H=\mathrm{SG}(96,70),\mathrm{SG}(96,71)$, filtering to $|P'|\ge16$. It reproduces all 36 and 39 near pairs respectively. Each of the four combinations of $M$ IDs 27015 or 27021 with $N$ IDs 26992 or 26993 occurs 16 times, all class two and exponent four. For the remaining eleven, the four $M$ IDs 7668, 7676, 7687, 7688 occur with frequencies 4, 1, 3, 3 and the common $N$ ID is 10515. All additional invariants listed at lines 290–293 checked out.

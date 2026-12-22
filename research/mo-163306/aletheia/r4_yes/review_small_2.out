@@ -1,0 +1,10 @@
+
+Split order 16 C4 kernels 4 moved transverse 3
+Split order 32 C4 kernels 8 moved transverse 6
+Split order 64 C4 kernels 32 moved transverse 24
+Split order 128 C4 kernels 64 moved transverse 48
+Split order 256 C4 kernels 128 moved transverse 96
+Cube H=[ 4, 2 ] checked 3 markings
+Cube H=[ 8, 4 ] checked 3 markings
+Cube H=[ 8, 3 ] checked 3 markings
+PASS chunk 1

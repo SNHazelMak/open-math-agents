@@ -96,6 +96,14 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
   - the class-3 case with M′N′ central of exponent 2 (needs an invariant detecting whether t² is central);
   - mixed products with |B| ≥ 128 or decomposable B.
 
+## Round 4 results (generator opus-5.5, verifier gpt-6.3-astra, audit grok-4.7; see r4_no/ and r4_yes/ draft_2.md, review_2.md, audit.md)
+- **No witness has class(M) ≤ 2 with M′ elementary abelian, at any order.** This is the reviewer's further theorem in r4_no/review_2.md, re-derived by the audit, and it contains Theorem F.
+- Theorem 8 (r4_no): if the kernels have class ≤ 2 and M′ is elementary abelian, a witness would need N′ central, M′ ≠ N′, D′ ≠ 1, M′∩N′ ≠ 1, every G_v of class 3, and an injective additive map b: V → N′. Corollary 9: no witness has M′N′ central of exponent 2.
+- Proposition 11 and Corollary 12: if \|M′∩N′\| = 2 in that regime, then γ₃(G_v) ≅ C2², so \|M′\| ≠ 4.
+- Corollary 2: d(G_v) ≤ d(N) and d(P) ≤ d(N)+1.
+- YES track. Theorem 5: no witness of the form (X wr C2², M, X⁴). Regular wreath products X wr C2² never have a C4-kernel isomorphic to a C2²-kernel. Proposition 9 (P = SG(128,1082)): the centres C2×C4 and C2³ separate kernels with equal derived order and equal abelianization.
+- **Still open:** M′ ≅ C4; M′ ≅ C2² with class(M) ≥ 3; \|M′\| ≥ 8 with class(M) ≥ 3 or M′ not elementary abelian.
+- Evolve evidence (gens 8–10): the best near-misses are amalgams (Y⋊_φY)/Δ of orders 1024 to 4096 with class-3/4 kernels and \|M′\| = 8–16. They reach M ≅ N exactly, and two of the three G_i agree on every invariant. The third G_i always differs: first in Ω₁ (twice as many involutions), and when Ω₁ is equalised, in Φ(G)^ab and the class distribution. The split is persistently 2+1.
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

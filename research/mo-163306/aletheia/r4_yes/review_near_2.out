@@ -1,0 +1,10 @@
+
+H=96_70 index=19 class=3 ID histogram [ [ [ 7668, 10515 ], 4 ] ]
+H=96_70 index=30 class=2 ID histogram [ [ [ 27015, 26992 ], 16 ] ]
+H=96_70 index=33 class=2 ID histogram [ [ [ 27015, 26993 ], 16 ] ]
+H=96_70 homs=41 near=36
+H=96_71 index=19 class=3 ID histogram [ [ [ 7676, 10515 ], 1 ], [ [ 7687, 10515 ], 3 ], [ [ 7688, 10515 ], 3 ] ]
+H=96_71 index=30 class=2 ID histogram [ [ [ 27021, 26992 ], 16 ] ]
+H=96_71 index=33 class=2 ID histogram [ [ [ 27021, 26993 ], 16 ] ]
+H=96_71 homs=41 near=39
+PASS chunk 3
