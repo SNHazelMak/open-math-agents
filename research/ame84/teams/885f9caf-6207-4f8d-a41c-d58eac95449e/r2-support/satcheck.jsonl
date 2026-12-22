@@ -1,0 +1,5 @@
+{"sec": 0.86, "k": 2, "checks": [43522, 18049, 54536, 9796, 48416, 57808, 53339, 51041, 11416, 11288], "outcome": "rank_reject", "mult": 4}
+{"sec": 0.95, "encoding": 2, "checks": [43522, 18049, 54536, 9796, 48416, 57808, 11855, 46764, 6720, 49173], "partitions": 66}
+{"sec": 2.48, "encoded": 2, "variables": 133104}
+{"sec": 19.83, "proof": "proof-1797931494544916100.drat.gz", "checks": [43522, 18049, 54536, 9796, 48416, 57808, 11855, 46764, 6720, 49173], "k": 2, "lines": 161485}
+{"sec": 19.83, "k": 2, "checks": [43522, 18049, 54536, 9796, 48416, 57808, 11855, 46764, 6720, 49173], "outcome": "exhausted", "stats": {"restarts": 21, "conflicts": 1493, "decisions": 6997, "propagations": 15137031}, "counts": {"k2_sat_calls": 2, "k2_rank_reject": 1, "k2_exhausted": 1, "proofs": 1, "k2_restarts": 21, "k2_conflicts": 1493, "k2_decisions": 6997, "k2_propagations": 15137031}}

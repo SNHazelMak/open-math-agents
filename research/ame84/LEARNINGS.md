@@ -999,3 +999,10 @@ For k=4, 30 of 32 nonlinear visits failed rooted colouring and 2 failed the exac
 Spend about 40,024 plus in-flight ≤1,200.
 
 **2026-12-22 03:10 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged (live 0, forum 0); open PRs are the known ones. No hits. Search `885f9caf` at about 105 of 150 minutes: 53 frames; k=4 has 1,273 even-intersection supports, of which 1,161 failed rooted colouring and 100 failed the exact phase solve; 18 k=4 frames were exhausted; k=2 was mostly budget-limited (48 of 52). One DRAT proof was written (satcheck.jsonl). Proof lane idle. Spend about 40,024 plus in-flight.
+
+**2026-12-22 ~04:00 Pacific: approach #9 round 2 `885f9caf` complete (226 credits). Flat (no hit).** New claimed facts for k=2: no distance-two neighbours; distance-three pairs force identical
+eight-context fibres. The six-period case is enumerated (5,114 canonical frames, 0 survivors; the reduction is unreviewed). At 5,000 conflicts, k=2 SAT mostly hit its budget (74 of 79) and gave no conclusion.
+For k=4, nonlinear switch and plane families are largely dead (1,781 failed colouring and 144 failed phases among 1,947 even slices). Linear k=4 models are cosets and already refereed-excluded. **Streaks: approach #9 = 2, overall 20.**
+**Round 3 (final for #9)** `bdeac5f1` (limit 1,200) completes k=2 for period dimension 0–5 with large SAT budgets and checked DRAT proofs. **Proof-lane audit** `d8f768c9` (Astra, limit 2,000)
+referees the k=1 and k=2 structure lemmas and re-implements the six-period enumeration independently. This is a cheap, well-motivated exact partial result on R2.H1.
+Spend about 40,250 plus in-flight ≤3,200.
