@@ -146,6 +146,15 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - REFUTED (do not reuse): recovering H_v from Artin-transfer data (fails on SG(128,23) and on a Case-2 product of order 32768); equal Frobenius-Schur profiles of kernels and overgroups do not force isomorphism (order-1024 control, score 10).
 - NOT citable: H4.3 (gap in step 4); H1.4 (the |P| >= 32768 bound when N has no degree-4 character is only sketched).
 - YES: cosci/c1/test1/cand_stem.g (|P| = 4096) scores 85 with **all M/N invariants matched** but G-match 0.67 (pairwise non-isomorphic overgroups, C^2 orders [16,8,16]). It is complementary to the Aletheia r8 leaders (G-match 1.0, MN-match 0.71).
+## Round 9 results (generator gpt-6.3-astra, verifier claude-opus-5.5, audits grok-4.7 / mai-code-2; see r9_no/ and r9_yes/ draft_2.md, review_2.md, audit.md)
+- **Theorem 12 (NO r9): |P| >= 4096.** Accepted by the verifier and the grok audit.
+- **Theorem 2 / Lemma 3: d(P) <= d(N) and d(N) >= 4.**
+- **Theorem 16: if N' is elementary abelian, then |N/N'| >= 64.** At |P| = 4096 every witness has |N'| = 16, |N/N'| = 64 and d(N') >= 3.
+- Proposition 17 excludes N/N' ~ C8xC2^3 at order 4096; it needs one extra exponent-8 sentence.
+- OPEN NO cases: order 4096 with |F| = 16 and N/N' of type C4xC2^4, C4^2xC2^2 or C8xC2^3; every order > 4096.
+- YES r9, computer-assisted and conditional (r9_yes/verify*): **Theorem 5:** standard moved F1/F2 with |D| = 256, ranks 4–5, non-elementary D/D' (plus same-outer-action twists) always gives M not~ N. **Corollary 6: a standard F1/F2 witness needs |D| >= 512, so |P| >= 8192.**
+- A YES search must therefore go to |P| >= 8192 within F1/F2, or use a non-standard / non-F1/F2 construction at order 4096 that satisfies all the necessary conditions above.
+- Order-4096 near-misses at 87.14 (G-match 1.0, MN-match 0.71): r9_yes/cand_Q256.g, r9_yes/cand_R53066.g and r8_yes/cand_256_53064.g. They are standard F1/F2 and so excluded by Corollary 6. cosci/c1/test1/cand_stem.g scores 85 (MN-match 1.0, G-match 0.67).
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

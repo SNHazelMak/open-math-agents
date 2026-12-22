@@ -1,0 +1,30 @@
+order 16 stride 1 IDs visited 14 of 14 CPU ms 16
+order 32 stride 1 IDs visited 51 of 51 CPU ms 531
+order 64 stride 1 IDs visited 267 of 267 CPU ms 8328
+order 128 stride 1 IDs visited 2328 of 2328 CPU ms 212641
+order 256 stride 5 IDs visited 1483 of 56092 CPU ms 420219
+counts rec(
+  ("i:T2.LBge2") := 5546,
+  ("i:T2.Omega") := 112,
+  ("i:T2.struct") := 3648,
+  ("i:configs") := 5546,
+  ("w:L3.S") := 4556,
+  ("w:L3.core") := 4556,
+  ("w:L3.lifts") := 4556,
+  ("w:L4.dim4") := 28,
+  ("w:L4.dimW") := 28,
+  ("w:L4.hyp") := 28,
+  ("w:L4.plane") := 8,
+  ("w:L4.regular") := 20,
+  ("w:L6.hyp") := 3124,
+  ("w:L6.ids") := 3124,
+  ("w:P3a.all") := 4004,
+  ("w:P3a.hyp") := 4004,
+  ("w:T2.LBge2") := 62436,
+  ("w:T2.Omega") := 5028,
+  ("w:T2.struct") := 46964,
+  ("w:configs") := 62436,
+  ("w:exterior3") := 4556 )
+total IDs visited 4143 capped true failures 0
+first failures [  ]
+CPU ms 420219 review2_screen complete

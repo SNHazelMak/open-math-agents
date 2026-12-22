@@ -1,0 +1,22 @@
+SizeScreen([4000,24]);; LoadPackage("smallgrp");;
+start:=Runtime();; cap:=90000;;
+Read("tails.g");;
+s:=StringFile("outerA.g"); i:=PositionSublist(s,"Late9("); j:=PositionSublist(s,");",i);
+rows:=EvalString(s{[i+6..j-1]});
+row:=rows[1];
+D:=SmallGroup(256,row[1]); g:=MinimalGeneratingSet(D); e:=AsList(D);
+f:=function(l)
+  local h;
+  h:=GroupHomomorphismByImages(D,D,g,e{l});
+  if not IsBijective(h) then Error("bad"); fi;
+  return PermList(List(e,w->Position(e,Image(h,w))));
+end;
+a:=f(row[3][1]); b:=f(row[3][2]); t:=f(row[3][3]);
+r:=Tails9(D)(a,b*a^2,b^t);
+Print("ID ",row[1]," first ",Separate9(r)," j ",2^Separate9(r)," triple ",[r[1][Separate9(r)],r[2][Separate9(r)],r[3][Separate9(r)]],"\n");
+Print("HEAD L ",r[1]{[1..4]},"\n");
+Print("HEAD N ",r[2]{[1..4]},"\n");
+Print("HEAD U ",r[3]{[1..4]},"\n");
+Print("VISITED 1 CPU ",Runtime()-start,"\n");
+Print("ALLDONE\n");
+QUIT;

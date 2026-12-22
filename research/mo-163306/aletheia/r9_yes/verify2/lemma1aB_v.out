@@ -1,0 +1,9 @@
+Syntax warning: Unbound global variable in tails.g:40
+    if Runtime()-start9>cap9 then Print("LIMIT ",n," ",Length(ids),"\n"); return; fi;
+                 ^^^^^^
+Syntax warning: Unbound global variable in tails.g:40
+    if Runtime()-start9>cap9 then Print("LIMIT ",n," ",Length(ids),"\n"); return; fi;
+                        ^^^^
+Syntax warning: Unbound global variable in tails.g:62
+  Print("ALLDONE ",n," ",Length(ids)," ",Number(hist,w->w[2]=0)," unresolved ",Runtime()-start9,"\n");
+                                                                                         ^^^^^^

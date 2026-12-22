@@ -1,0 +1,5 @@
+no-exterior guard control [ 64, 55 ] Omega sizes [ 4, 4, 8, 8 ]
+mixed-lift guard control [ 32, 36 ] Phi sizes [ 1, 2 ]
+all-shift control [ 32, 38 ] kernel IDs [ [ 8, 4 ], [ 8, 1 ] ]
+IDs visited 14 plus two abelian models; fixed-line tests and distinct-line joins [ 42, 2, 10 ]
+CPU ms 297 guards complete

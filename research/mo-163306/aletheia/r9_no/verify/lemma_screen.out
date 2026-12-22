@@ -24,3 +24,31 @@ order 64 IDs visited 267 of 267 cumulative counts rec(
   configs := 296,
   setup := 296,
   setup3 := 296 )
+order 128 IDs visited 2328 of 2328 cumulative counts rec(
+  ("L3.Iv") := 3484,
+  ("L3.oneline") := 3484,
+  ("L6.(1)") := 3484,
+  ("T2.LBge2") := 3468,
+  ("T2.LP") := 2640,
+  ("T2.descentOmega") := 96,
+  ("T2.descentU") := 2544,
+  ("T2.eqcase") := 2640,
+  ("T2.struct") := 2640,
+  configs := 3468,
+  setup := 3468,
+  setup3 := 3468 )
+order 256 IDs visited 7452 of 56092 cumulative counts rec(
+  ("L3.Iv") := 10922,
+  ("L3.oneline") := 10922,
+  ("L6.(1)") := 10922,
+  ("T2.LBge2") := 11178,
+  ("T2.LP") := 5804,
+  ("T2.descentOmega") := 148,
+  ("T2.descentU") := 5656,
+  ("T2.eqcase") := 5804,
+  ("T2.struct") := 5804,
+  configs := 11178,
+  setup := 11178,
+  setup3 := 11178 )
+total IDs visited 10112 capped true failures 0
+CPU ms 480078 lemma_screen complete

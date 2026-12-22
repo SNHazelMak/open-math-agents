@@ -88,6 +88,8 @@ EvEvaluate := function(P)
   if Size(P) <= 256 then return [20, false, "|P|<=256 is excluded by the exhaustive SmallGroups search; need |P|>=512"]; fi;
   if Length(ab) < 3 then return [20, false, "d(P)=2 forces N=Phi(P) inside K=M*Phi(P) (Case 1), impossible by Theorem 4; need d(P)>=3"]; fi;
   if Length(ab) = 3 and NilpotencyClassOfGroup(P) <= 2 then return [20, false, "class<=2 with d(P)=3 is impossible (obstruction C); need class>=3 or d>=4"]; fi;
+  # Aletheia r9 Theorem 12 (review + grok audit): every witness has |P| >= 4096.
+  if Size(P) < 4096 then return [20, false, "|P| < 4096 is impossible (Aletheia r9 Thm 12)"]; fi;
   Ms := EvKernelsToC4(P);
   invMs := List(Ms, EvInv);
   tt := EvTriples(P);
@@ -140,6 +142,18 @@ EvEvaluate := function(P)
     fi;
     if ForAny(MaximalSubgroupClassReps(tr[1]), IsAbelian) then
       if best <= 18 then best := 19; bestsum := "N has an abelian maximal subgroup (impossible by cosci c1 H1.1)"; fi;
+      continue;
+    fi;
+    # Aletheia r9 Theorem 2 / Lemma 3: d(N) >= 4 and d(P) <= d(N).
+    if Length(AbelianInvariants(tr[1])) < 4 or Length(ab) > Length(AbelianInvariants(tr[1])) then
+      if best <= 18 then best := 19; bestsum := "d(N) < 4 or d(P) > d(N) (impossible by Aletheia r9 Thm 2/Lemma 3)"; fi;
+      continue;
+    fi;
+    # Aletheia r9 Theorem 16: N' elementary => |N/N'| >= 64; |P| = 4096 => |N'| = 16, |N/N'| = 64, d(N') >= 3.
+    if (IsElementaryAbelian(DerivedSubgroup(tr[1])) and Index(tr[1], DerivedSubgroup(tr[1])) < 64) or
+       (Size(P) = 4096 and (Size(DerivedSubgroup(tr[1])) <> 16 or Index(tr[1], DerivedSubgroup(tr[1])) <> 64
+                            or Length(MinimalGeneratingSet(DerivedSubgroup(tr[1]))) < 3)) then
+      if best <= 18 then best := 19; bestsum := "violates Aletheia r9 Thm 16 (elementary N' needs |N/N'|>=64; |P|=4096 needs |N'|=16, |N/N'|=64, d(N')>=3)"; fi;
       continue;
     fi;
     if Size(Centralizer(P, tr[1])) <> Size(Centre(tr[1])) then

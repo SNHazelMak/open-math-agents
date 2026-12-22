@@ -127,6 +127,31 @@ def driver(name, call):
     return literal_eval(text.split(");", 1)[0])
 
 
+def tail_audit():
+    histogram = Counter()
+    for batch in ("A", "B"):
+        rows = driver("outer" + batch, "Late9")
+        log = [line for line in lines("tails" + batch) if line]
+        counts = Counter()
+        for line in log[:-1]:
+            assert line.startswith("TAIL ")
+            (ident, j, low, target, high), n = literal_eval(line[5:])
+            assert n > 0 and j > 1 and not (j & (j - 1))
+            assert 0 <= low <= high <= 1024 and (target < low or target > high)
+            counts[ident] += n
+            histogram[j, low, target, high] += n
+        assert counts == Counter(row[0] for row in rows)
+        assert log[-1].startswith(f"ALLDONE {len(rows)} {len(counts)} 0 unresolved ")
+    checks = lines("tailscheck")
+    tags = ("GROUP ", "MATCH ", "INV ", "SIZES ", "CHECKS ")
+    original = [l for name in ("compare", "finalcheck") for l in lines(name) if l.startswith(tags)]
+    assert [l for l in checks if l.startswith(tags)] == original
+    assert sum(l.startswith("CHECKS ") and "false" not in l for l in checks) == 5
+    assert sum(l.startswith("13595 ") for l in checks) == 12
+    assert any(l.startswith("ALLDONE [ 318, 7632, 896 ]") for l in checks)
+    print("class-size bounds", sorted(histogram.items()), "rows", sum(histogram.values()))
+
+
 def diagnostics():
     results = lines("finalcheck")
     assert results[-1].startswith("ALLDONE 6 5 ")
@@ -144,6 +169,7 @@ if __name__ == "__main__":
     d4 = audit(4, b4, ["census4a", "census4b", "census4c"])
     d5 = audit(5, b5, ["census5a", "census5b", "census5c", "census5d"])
     complete = twist_audit({**d4, **d5}, ["correctedA", "correctedB"])
+    tail_audit()
     diagnostics()
     assert d4.keys() == b4 and d5.keys() == b5 and complete, "incomplete"
     print("ID and histogram audit complete")

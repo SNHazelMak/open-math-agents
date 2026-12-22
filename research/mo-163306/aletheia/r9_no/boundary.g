@@ -9,12 +9,13 @@ BuildBoundary9:=function(mode)
  local D,g,a,b,h,z,f,j,q,C,c,t,N,x,y,V,v,P,i,M,G,K,F,H,J,S,U,w,k,l,B,A,Q,W,L,Z,
        gens,gensX,gensY,dimg,diag,gg,u,aa,n,hh,ff,gs,mv,rs,km;
  n:=4; if mode<>1 then n:=5; fi;
+ if mode=4 then n:=6; fi;
  D:=DirectProduct(DihedralGroup(IsPcGroup,8),ElementaryAbelianGroup(IsPcGroup,2^n));
  a:=First(Elements(D),u->Order(u)=2 and not u in Centre(D));
  b:=First(Elements(D),u->Order(u)=2 and not Comm(a,u)=One(D));
  w:=Comm(a,b); g:=MinimalGeneratingSet(Image(Embedding(D,2)));
  h:=g[1]; f:=g[2]; j:=g[3]; z:=g[4]; l:=One(D); k:=w*z;
- if mode=2 then k:=g[5]; elif mode=3 then l:=g[5]; fi;
+ if mode=2 then k:=g[5]; elif mode=3 then l:=g[5]; elif mode=4 then k:=g[5]; l:=g[6]; fi;
  gens:=Concatenation([a,b],g);
  dimg:=Concatenation([a*f,b*j,h*k,f*z,j*l],g{[4..n]});
  q:=GroupHomomorphismByImages(D,D,gens,dimg);
@@ -30,7 +31,9 @@ BuildBoundary9:=function(mode)
  P:=SemidirectProduct(V,GroupHomomorphismByImages(V,Group(x,y),v,[x,y]),N);
  i:=Embedding(P,2); N:=Image(i); D:=Image(i,D); t:=Image(i,t);
  x:=Image(Embedding(P,1),v[1]); y:=Image(Embedding(P,1),v[2]);
- gs:=[x,y,x*y]; M:=ClosureGroup(D,[x,y*t^2]); Run9([P,M,N,gs]);
+ gs:=[x,y,x*y]; M:=ClosureGroup(D,[x,y*t^2]);
+ if IsBound(revision9) then return [P,M,N,gs,t,Image(i,h)]; fi;
+ Run9([P,M,N,gs]);
  G:=List(gs,u->ClosureGroup(N,u)); F:=DerivedSubgroup(N); H:=DerivedSubgroup(M);
  J:=Intersection(H,F); K:=BoundR9(N); km:=BoundR9(M); S:=List(G,BoundR9);
  Assert(0,AbelianInvariants(M)=AbelianInvariants(N) and IsElementaryAbelian(F) and IsElementaryAbelian(H));
@@ -56,9 +59,11 @@ BuildBoundary9:=function(mode)
  Print("control ",mode," F H K K_M ",List([F,H,K,km],Size)," m ",LogInt(Index(F,K),2),
        " R orders ",List(S,Size)," next layers ",List(W,Size),"\n");
 end;;
+if not IsBound(revision9) then
 for k in [1..3] do
  if Runtime()-start9>100000 then Error("CPU cap at control ",k); fi;
  BuildBoundary9(k);
 od;
 Print("IDs visited 0 (constructed groups); CPU ms ",Runtime()-start9," boundary complete\n");
-QUIT;
+QUIT_GAP(0);
+fi;

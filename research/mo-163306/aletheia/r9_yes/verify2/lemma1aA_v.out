@@ -1,0 +1,28 @@
+Syntax warning: Unbound global variable in tails.g:40
+    if Runtime()-start9>cap9 then Print("LIMIT ",n," ",Length(ids),"\n"); return; fi;
+                 ^^^^^^
+Syntax warning: Unbound global variable in tails.g:40
+    if Runtime()-start9>cap9 then Print("LIMIT ",n," ",Length(ids),"\n"); return; fi;
+                        ^^^^
+Syntax warning: Unbound global variable in tails.g:62
+  Print("ALLDONE ",n," ",Length(ids)," ",Number(hist,w->w[2]=0)," unresolved ",Runtime()-start9,"\n");
+                                                                                         ^^^^^^
+DONE order 16 visited 14 rec(
+  M := 71,
+  N := 19,
+  classes := 8,
+  compared := 82,
+  ext := 90,
+  ids := 14,
+  sep := 0,
+  tailsimpl := 90 ) fails 0 cpu 5687 
+DONE order 32 visited 51 rec(
+  M := 623,
+  N := 116,
+  classes := 43,
+  compared := 696,
+  ext := 739,
+  ids := 65,
+  sep := 0,
+  tailsimpl := 739 ) fails 0 cpu 44250 
+LIMIT order 64 at id 183 visited 182

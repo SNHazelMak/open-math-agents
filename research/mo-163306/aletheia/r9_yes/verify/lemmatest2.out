@@ -1,0 +1,36 @@
+J order 32 indep 8
+T2 order 4 rec(
+  D := 2,
+  built := 0,
+  dEq := 0,
+  invol := 0,
+  iso := 0,
+  l2fail := 0,
+  l4 := 0,
+  l4fail := 0,
+  l4ok := 0,
+  tuples := 0 ) cpu 15
+T2 order 8 rec(
+  D := 7,
+  built := 15,
+  dEq := 3,
+  invol := 12,
+  iso := 0,
+  l2fail := 0,
+  l4 := 21,
+  l4fail := 0,
+  l4ok := 21,
+  tuples := 15 ) cpu 734
+T2 order 16 rec(
+  D := 21,
+  built := 369,
+  dEq := 45,
+  invol := 234,
+  iso := 0,
+  l2fail := 0,
+  l4 := 1059,
+  l4fail := 0,
+  l4ok := 1059,
+  tuples := 369 ) cpu 31859
+ALL FAILS [  ]
+VISITED T1 ids 0 T2 D ids 21 cpu 31859

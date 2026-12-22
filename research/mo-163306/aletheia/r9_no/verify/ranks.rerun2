@@ -1,0 +1,11 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+pairs equalRanks maxRank thirdEqual thirdSqueeze strictThird omegaSqueeze commonOmega exterior equalExterior uniform rank1 commonImage commonKernel rank4
+order 16 IDs visited 14 [ 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0 ]
+order 32 IDs visited 51 [ 80, 40, 40, 40, 40, 0, 0, 0, 40, 0, 0, 0, 0, 0, 0 ]
+order 64 IDs visited 267 [ 640, 248, 200, 128, 64, 72, 0, 16, 176, 0, 0, 0, 0, 0, 0 ]
+order 128 IDs visited 104 [ 296, 104, 44, 24, 24, 20, 16, 8, 72, 0, 0, 0, 0, 0, 0 ]
+order 256 IDs visited 61 [ 80, 36, 24, 16, 8, 8, 0, 12, 16, 0, 0, 0, 0, 0, 0 ]
+order 512 IDs visited 43 [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+CPU ms 8516 ranks complete

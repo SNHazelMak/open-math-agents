@@ -1,0 +1,16 @@
+Syntax warning: Unbound global variable in ../../evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+LAST 1 4 15 [ 49, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+CENTRE 2
+CENTRE 3
+LAST 4 4 15 [ 98, 30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+CENTRE 5
+CENTRE 6
+LAST 7 4 15 [ 147, 45, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+CENTRE 8
+CENTRE 9
+LAST 10 4 15 [ 196, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+CENTRE 11
+CENTRE 12
+ALLDONE 12 1 256 [ 196, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] 3719
