@@ -1,0 +1,45 @@
+
+P=[ 128, 1613 ] P/M=[ 4, 1 ] P/N=[ 4, 2 ] M,N=[ [ 32, 46 ], [ 32, 6 ] ] D correct=true
+tau is bijective=true order=3 N fixed=true M moved=true action=[ 2, 3, 1 ]
+marked lines=[ [ 2 ], [ 3 ], [ 1 ] ]
+[ 8, 3 ] D=[ 4, 2 ] twisted=2 untwisted=4
+[ 8, 3 ] D=[ 4, 2 ] twisted=2 untwisted=4
+[ 8, 3 ] D=[ 4, 1 ] twisted=4 untwisted=2
+[ 8, 4 ] D=[ 4, 1 ] twisted=0 untwisted=2
+[ 8, 4 ] D=[ 4, 1 ] twisted=0 untwisted=2
+[ 8, 4 ] D=[ 4, 1 ] twisted=0 untwisted=2
+
+control 1 n=256 P=[ 256, 14226 ] |J|=2 class=3 G' orders=[ 8, 4, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+control 2 n=256 P=[ 256, 4689 ] |J|=2 class=3 G' orders=[ 16, 4, 16 ] exps=[ 8, 4, 8 ] G'^2 orders=[ 4, 2, 4 ]
+control 3 n=1024 P=large |J|=1 class=3 G' orders=[ 16, 4, 16 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 4, 2, 4 ]
+control 4 n=512 P=large |J|=2 class=3 G' orders=[ 8, 4, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+control 5 n=4096 P=large |J|=1 class=2 G' orders=[ 8, 8, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+  |M^4:D^4|,|N^4:D^4|=[ 2, 2 ] fourth counts M,N,G=[ 768, 768, 1536, 1536, 768 ]
+control 6 n=8192 P=large |J|=1 class=2 G' orders=[ 8, 8, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+  |M^4:D^4|,|N^4:D^4|=[ 2, 8 ] fourth counts M,N,G=[ 512, 512, 1024, 1024, 1024 ]
+control 7 n=8192 P=large |J|=1 class=2 G' orders=[ 8, 8, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+  |M^4:D^4|,|N^4:D^4|=[ 2, 4 ] fourth counts M,N,G=[ 512, 1024, 1024, 1024, 1024 ]
+control 8 n=1024 P=large |J|=1 class=3 G' orders=[ 8, 4, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+control 9 n=1024 P=large |J|=1 class=3 G' orders=[ 8, 8, 8 ] exps=[ 4, 4, 4 ] G'^2 orders=[ 2, 2, 2 ]
+  abelian centralizers: [ false, true, false ]
+
+n=256 H=[ 2, 2 ] |J|=2 G' sizes=[ 8, 4, 8 ] LCS=[ [ 128, 8, 2, 1 ], [ 128, 4, 2, 1 ], [ 128, 8, 2, 1 ] ]
+  P=[ 256, 13875 ], M,N=[ [ 64, 90 ], [ 64, 23 ] ]
+n=1024 H=[ 2, 2 ] |J|=1 G' sizes=[ 8, 8, 8 ] LCS=[ [ 512, 8, 2, 1 ], [ 512, 8, 2, 1 ], [ 512, 8, 2, 1 ] ]
+  outside involutions=[ 0, 48, 0 ]
+n=512 H=[ 2, 2 ] |J|=2 G' sizes=[ 4, 4, 4 ] LCS=[ [ 256, 4, 2, 1 ], [ 256, 4, 2, 1 ], [ 256, 4, 2, 1 ] ]
+n=16384 H=[ 8 ] |J|=1 G' sizes=[ 32, 16, 32 ] LCS=[ [ 8192, 32, 8, 2, 1 ], [ 8192, 16, 4, 2, 1 ], [ 8192, 32, 8, 2, 1 ] ]
+n=8192 H=[ 8 ] |J|=2 G' sizes=[ 16, 8, 16 ] LCS=[ [ 4096, 16, 4, 2, 1 ], [ 4096, 8, 4, 2, 1 ], [ 4096, 16, 4, 2, 1 ] ]
+
+g9_A1 |c|=2 marked line=2 q-zero=[ true, true, true ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 47 ], [ 4, 336 ], [ 8, 128 ] ], [ [ 1, 1 ], [ 2, 95 ], [ 4, 288 ], [ 8, 128 ] ], [ [ 1, 1 ], [ 2, 47 ], [ 4, 336 ], [ 8, 128 ] ] ] Phi-ab=[ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+M' and N' abelian? [ true, true ]
+g9_B1 |c|=2 marked line=2 q-zero=[ true, true, true ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 79 ], [ 4, 560 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 159 ], [ 4, 480 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 79 ], [ 4, 560 ], [ 8, 128 ], [ 16, 256 ] ] ] Phi-ab=[ [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ] ]
+M' and N' abelian? [ true, true ]
+g10_B2 |c|=2 marked line=2 q-zero=[ false, false, false ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 79 ], [ 4, 304 ], [ 8, 1664 ] ], [ [ 1, 1 ], [ 2, 79 ], [ 4, 688 ], [ 8, 1280 ] ], [ [ 1, 1 ], [ 2, 79 ], [ 4, 304 ], [ 8, 1664 ] ] ] Phi-ab=[ [ 4, 4, 4 ], [ 2, 2, 4, 4 ], [ 4, 4, 4 ] ]
+M' and N' abelian? [ true, true ]
+g10_A1 |c|=2 marked line=2 q-zero=[ false, true, false ] b-zero=[ true, true, true ]
+order counts=[ [ [ 1, 1 ], [ 2, 15 ], [ 4, 624 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 31 ], [ 4, 608 ], [ 8, 128 ], [ 16, 256 ] ], [ [ 1, 1 ], [ 2, 15 ], [ 4, 624 ], [ 8, 128 ], [ 16, 256 ] ] ] Phi-ab=[ [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ], [ 2, 2, 2, 8 ] ]
+M' and N' abelian? [ true, true ]

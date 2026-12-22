@@ -1,0 +1,45 @@
+
+order-8 test [ 8, 3 ] |Syl2(Aut)|=8 derived order=2 |Inn|=4
+order-8 test [ 8, 4 ] |Syl2(Aut)|=8 derived order=2 |Inn|=4
+cumulative to 16 rec(
+  fullrank := 2,
+  groups := 10,
+  nonab := 78,
+  pairs := 109,
+  proper := 5,
+  rank2 := 5 )
+cumulative to 32 rec(
+  fullrank := 5,
+  groups := 31,
+  nonab := 356,
+  pairs := 438,
+  proper := 10,
+  rank2 := 16 )
+cumulative to 64 rec(
+  fullrank := 9,
+  groups := 67,
+  nonab := 914,
+  pairs := 1067,
+  proper := 15,
+  rank2 := 137 )
+cumulative to 128 rec(
+  fullrank := 9,
+  groups := 72,
+  nonab := 994,
+  pairs := 1149,
+  proper := 15,
+  rank2 := 168 )
+cumulative to 256 rec(
+  fullrank := 9,
+  groups := 73,
+  nonab := 994,
+  pairs := 1151,
+  proper := 15,
+  rank2 := 168 )
+done rec(
+  fullrank := 26,
+  groups := 77,
+  nonab := 994,
+  pairs := 1231,
+  proper := 19,
+  rank2 := 172 )

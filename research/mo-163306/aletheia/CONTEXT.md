@@ -104,6 +104,13 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - YES track. Theorem 5: no witness of the form (X wr C2², M, X⁴). Regular wreath products X wr C2² never have a C4-kernel isomorphic to a C2²-kernel. Proposition 9 (P = SG(128,1082)): the centres C2×C4 and C2³ separate kernels with equal derived order and equal abelianization.
 - **Still open:** M′ ≅ C4; M′ ≅ C2² with class(M) ≥ 3; \|M′\| ≥ 8 with class(M) ≥ 3 or M′ not elementary abelian.
 - Evolve evidence (gens 8–10): the best near-misses are amalgams (Y⋊_φY)/Δ of orders 1024 to 4096 with class-3/4 kernels and \|M′\| = 8–16. They reach M ≅ N exactly, and two of the three G_i agree on every invariant. The third G_i always differs: first in Ω₁ (twice as many involutions), and when Ω₁ is equalised, in Φ(G)^ab and the class distribution. The split is persistently 2+1.
+## Round 5 results (generator opus-5.5, verifier gpt-6.3-astra, audit grok-4.7; see r5_no/ and r5_yes/ draft_2.md, review_2.md, audit.md)
+- Theorem 8: no witness has M' cyclic. Theorem 9: no witness has M' ~ C2^2 with class >= 3. **Theorem 10: every witness has |M'| = |N'| >= 8.**
+- Every witness has J = M' meet N' != 1, with no bound on |M'| (review section A; the operator step is repaired by the identity (1+s)h = h^2[h,x]).
+- No witness has d(M') <= 2 with (P')^2 cyclic. In particular P' is not C_{2^k} x C2^2, which excludes every 95.71 evolve near-miss (g9_A1, g9_B1, g10_B2, g11_B1).
+- The quotient root-count argument explains all 272 invariant-matched near-miss markings (the 2+1 split). Conjecture 6 (the centraliser-line overgroup is the odd one) is still open where J != 1.
+- YES track: if MN = P, M ~ N, D abelian and a cycling automorphism (of any order) stabilises D, there is no witness. Over abelian D, a cycling automorphism must move D in an orbit of length divisible by 3.
+- OPEN: |M'| >= 8, J != 1, and either d(M') >= 3 or (P')^2 noncyclic. YES routes: nonabelian D, D moved by a cycling automorphism, or no cycling symmetry at all.
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

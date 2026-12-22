@@ -1,0 +1,12 @@
+
+H=[ 4, 2 ] involutory actions=5 nonzero squared differences=0
+H=[ 4, 2, 2 ] involutory actions=43 nonzero squared differences=0
+H=[ 8, 2 ] involutory actions=11 nonzero squared differences=6
+Control 1 |P|=16384 |Y|=128 id(Y)=[ 128, 8 ] M=N abstractly: true H=[ 4 ] class M,K=[ 3, 3 ] |G'|=[ 8, 8, 8 ] |C'|=[ 2, 1, 2 ] |C' intersect gamma3|=[ 1, 1, 1 ]
+Control 2 |P|=16384 |Y|=128 id(Y)=[ 128, 8 ] M=N abstractly: true H=[ 4 ] class M,K=[ 3, 3 ] |G'|=[ 8, 8, 16 ] |C'|=[ 2, 2, 4 ] |C' intersect gamma3|=[ 1, 2, 2 ]
+Control 3 |P|=65536 |Y|=256 id(Y)=[ 256, 5 ] M=N abstractly: true H=[ 2, 4 ] class M,K=[ 3, 3 ] |G'|=[ 32, 32, 32 ] |C'|=[ 8, 4, 8 ] |C' intersect gamma3|=[ 1, 1, 1 ]
+Control 4 |P|=262144 |Y|=512 id(Y)=not tested M=N abstractly: true H=[ 2, 4 ] class M,K=[ 2, 2 ] |G'|=[ 32, 16, 32 ] |C'|=[ 32, 16, 32 ] |C' intersect gamma3|=[ 1, 1, 1 ]
+  class-2 extension |[D,M]|=4 |H^2|=2 G fourth roots=[ 32768, 65536, 32768 ]
+Control 5 |P|=65536 |Y|=256 id(Y)=[ 256, 3700 ] M=N abstractly: true H=[ 2, 2 ] class M,K=[ 2, 2 ] |G'|=[ 8, 8, 8 ] |C'|=[ 8, 8, 8 ] |C' intersect gamma3|=[ 1, 1, 1 ]
+  abelian maximal counts=[ 0, 1, 0 ]
+done

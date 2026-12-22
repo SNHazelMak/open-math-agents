@@ -1,0 +1,9 @@
+
+16 [actions,moved graphs,both auxiliary subgroups,DF cases,commutators]=[ 1, 3, 0, [ 0, 0 ], 0 ]
+32 [actions,moved graphs,both auxiliary subgroups,DF cases,commutators]=[ 1, 3, 0, [ 0, 0 ], 0 ]
+64 [actions,moved graphs,both auxiliary subgroups,DF cases,commutators]=[ 5, 15, 2, [ 2, 0 ], 24 ]
+#I  The group tested requires many generators. `AllHomomorphismClasses' often
+#I  does not perform well for such groups -- see the documentation.
+128 [actions,moved graphs,both auxiliary subgroups,DF cases,commutators]=[ 15, 45, 8, [ 8, 0 ], 192 ]
+#I  The group tested requires many generators. `AllHomomorphismClasses' often
+#I  does not perform well for such groups -- see the documentation.

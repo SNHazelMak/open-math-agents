@@ -1,0 +1,11 @@
+
+cycling |tau|=6 |orbit G|=3 |orbit M|=2 |orbit D|=2
+cycling |tau|=6 |orbit G|=3 |orbit M|=1 |orbit D|=1
+sigma on Q order=6 on Omega order=3
+Q all (C,cycling sigma) [order, restricted order]: [ [ [ 3, 3 ], 32 ], [ [ 6, 3 ], 32 ] ]
+order=16 groups=14 [D,norm fibres,marks,first orbit,both orbits,moved profile matches]=[ 1, 24, 16, 16, 16, 0 ]
+order=32 groups=51 [D,norm fibres,marks,first orbit,both orbits,moved profile matches]=[ 25, 648, 400, 268, 268, 0 ]
+order=64 groups=267 [D,norm fibres,marks,first orbit,both orbits,moved profile matches]=[ 452, 12656, 7232, 4044, 3928, 0 ]
+order=128 groups=6 [D,norm fibres,marks,first orbit,both orbits,moved profile matches]=[ 45, 1160, 720, 304, 264, 0 ]
+order=256 groups=9 [D,norm fibres,marks,first orbit,both orbits,moved profile matches]=[ 156, 4432, 2496, 1432, 1432, 0 ]
+PASS

@@ -123,6 +123,22 @@ EvEvaluate := function(P)
       if best <= 18 then best := 19; bestsum := "Case-2 pair with class(N)<=2 and N' elementary abelian (impossible by Aletheia r4)"; fi;
       continue;
     fi;
+    # Aletheia r5 Theorem 10: every witness has |M'| = |N'| >= 8.
+    if Size(DerivedSubgroup(tr[1])) < 8 then
+      if best <= 18 then best := 19; bestsum := "Case-2 pair with |N'| <= 4 (impossible by Aletheia r5 Theorem 10)"; fi;
+      continue;
+    fi;
+    # Aletheia r5 review/audit: no witness with d(M') <= 2 and (P')^2 cyclic (e.g. P' = C_{2^k} x C2^2).
+    if Length(MinimalGeneratingSet(DerivedSubgroup(tr[1]))) <= 2 and IsCyclic(Agemo(DerivedSubgroup(P), 2)) then
+      if best <= 18 then best := 19; bestsum := "d(N') <= 2 with (P')^2 cyclic (impossible by Aletheia r5)"; fi;
+      continue;
+    fi;
+    # Aletheia r5: every witness has M' meet N' nontrivial.
+    c2 := Filtered(c2, j -> Size(Intersection(DerivedSubgroup(Ms[j]), DerivedSubgroup(tr[1]))) > 1);
+    if c2 = [] then
+      if best <= 18 then best := 19; bestsum := "Case-2 pairs only with M' meet N' = 1 (impossible by Aletheia r5)"; fi;
+      continue;
+    fi;
     # Obstruction D (Aletheia r1): P/N acts on N^ab trivially or faithfully (never with image of order 2).
     if Number(tr[2], i -> IsSubset(DerivedSubgroup(tr[1]), CommutatorSubgroup(tr[1], tt[1][i]))) = 1 then
       if best <= 16 then best := 17; bestsum := "only Case-2 pairs where P/N acts on N^ab with image of order 2 (impossible by obstruction D)"; fi;

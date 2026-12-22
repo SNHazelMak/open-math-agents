@@ -1,0 +1,19 @@
+
+n=32 rec(
+  Dab := 112,
+  Fcyc_J1 := 0,
+  klein_E := 0,
+  outsideK := 112,
+  pairs := 112 )
+n=64 rec(
+  Dab := 4032,
+  Fcyc_J1 := 0,
+  klein_E := 0,
+  outsideK := 4032,
+  pairs := 4032 )
+n=128 rec(
+  Dab := 16864,
+  Fcyc_J1 := 0,
+  klein_E := 0,
+  outsideK := 19296,
+  pairs := 19296 )

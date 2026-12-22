@@ -1,0 +1,12 @@
+SizeScreen([4000,24]);;
+D := DihedralGroup(8);
+C := CyclicGroup(2);
+YY := DirectProduct(D, C);
+e1 := Embedding(YY, 1);
+e2 := Embedding(YY, 2);
+g := GeneratorsOfGroup(C)[1];
+cos := List(D, d -> Image(e1, d) * Image(e2, g));
+Print("coset size ", Length(cos), " square-1 ", Number(cos, x -> x^2 = One(YY)), "\n");
+Print("D8 square-1 ", Number(D, x -> x^2 = One(D)), "\n");
+Print("orders ", Collected(List(cos, Order)), "\n");
+QUIT;
