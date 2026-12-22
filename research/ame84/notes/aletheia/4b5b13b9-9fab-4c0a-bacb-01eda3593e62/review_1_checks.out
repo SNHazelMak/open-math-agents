@@ -1,0 +1,20 @@
+Sector: 64 length-2 and 8128 length-4 columns; 13 cut orbits cover all 70 orientations
+Cycle-preserving bundle: signed numerators [4096, -1024, -1024, 256, 256, -1024] / 16^6, sum 3/32768; padding 1/16
+0123 high shifts 128 diagonal obstruction
+0124 chart signs (-1, -1, -1) low-weight histogram [(2, 20), (4, 4)]
+  degree-two certificate: [((0, 0), 1), ((0, 3), 1), ((3, 144), -1), ((6, 144), 1), ((0, 6), -1), ((0, 0), -1)]
+0126 high shifts 128 diagonal obstruction
+0127 high shifts 64 missing fibers
+0135 chart signs (1, -1, 1) low-weight histogram [(2, 20), (4, 4)]
+  degree-two certificate: [((0, 0), 1), ((0, 3), 1), ((3, 48), -1), ((9, 48), 1), ((0, 9), -1), ((0, 0), -1)]
+0147 high shifts 128 diagonal obstruction
+0235 high shifts 64 missing fibers
+0236 high shifts 128 diagonal obstruction
+0134+0145 chart signs (-1, 1, 1) low-weight histogram [(2, 24)]
+  degree-two certificate: [((0, 0), 1), ((0, 3), 1), ((3, 96), -1), ((9, 96), -1), ((0, 9), -1), ((0, 0), -1)]
+0145+0367 chart signs (1, 1, -1) low-weight histogram [(2, 24)]
+  degree-two certificate: [((0, 0), 1), ((0, 3), 1), ((3, 48), -1), ((9, 48), -1), ((0, 9), -1), ((0, 0), -1)]
+0134+0136 chart signs (-1, 1, 1) low-weight histogram [(2, 24)]
+  degree-two certificate: [((0, 0), 1), ((0, 3), 1), ((3, 144), -1), ((6, 144), -1), ((0, 6), -1), ((0, 0), -1)]
+0136+0367 chart signs (1, -1, 1) low-weight histogram [(2, 24)]
+  degree-two certificate: [((0, 0), 1), ((0, 3), 1), ((3, 48), -1), ((6, 48), -1), ((0, 6), -1), ((0, 0), -1)]

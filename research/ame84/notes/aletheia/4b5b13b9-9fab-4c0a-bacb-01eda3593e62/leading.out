@@ -1,0 +1,16 @@
+exact six entries: [1j, (-1+0j), 0j, (-1+0j), 0j, (-1+1j)] alternating sum: (1+0j) extra pair: (4+0j)
+cycle-preserving tester: distances [5, 8, 5, 6, 5, 8, 5, 6] row+column ranks 4
+one-pair auxiliary space
+tested, columns, obstruction rank: 40320 2 2
+size 3
+tested, columns, obstruction rank: 1536 38 34
+size 4
+tested, columns, obstruction rank: 68 58 53
+size 5
+tested, columns, obstruction rank: 106 78 72
+size 6
+tested, columns, obstruction rank: 144 98 91
+size 7
+tested, columns, obstruction rank: 182 118 110
+size 8
+tested, columns, obstruction rank: 220 138 129

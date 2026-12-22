@@ -960,3 +960,13 @@ even d = 2^m > 141 (affine MDS construction).
 positivity. Task B, only if none is found, runs a degree-bounded exact certificate search for B_{0,1} ⊆ R. Spend about 38,086 plus in-flight (≤3,500 + ≤1,200).
 
 **2026-12-21 21:07 Pacific, scheduled review.** Step 0: upstream/main e390b71 (05:05 UTC) has the same five ame_8_4 files (proofs R1.H2 and R2.H2; reductions R1, R1.H1.R1, R2); board unchanged (R1.H1 and R2.H1 open); open PRs are the known ones. Literature was checked today. No hits. Search `743b3b74` sparse-blocks at about 45 minutes: best 0.858 (median about 0.88–0.91), far above the record. Proof `4b5b13b9` (complex-zero test of J) is drafting. Streaks: approach #8 = 1, overall 17. Spend about 38,086 plus in-flight.
+
+**2026-12-21 ~22:30 Pacific: proof `4b5b13b9` complete (677 credits, GPT-6.3 Astra). Verdict: gap.**
+- **Task A (numerical):** 20 twisted complex starts (Levenberg–Marquardt) found no normalized zero of J (best RMS 0.2928); the unrestricted control also failed (shallow comparison).
+  Ternary controls give approximate zeros, as expected. No conclusion about Z(J).
+- **Proved or exact:** a positivity-free proof of the seven-qubit control (no AME(7,2), complexified), so the algebraic route can work in principle. Top-degree rank bounds hold
+  through eight pairs. Twelve chart exclusions hold (but they use restrictions not valid for a general ket). Four double-orbit graph examples show the zero- and four-flip cut
+  subfamilies alone cannot give the certificate.
+- **Next:** `f4ad9e28` (limit 3,500), an unrestricted degree-bounded Nullstellensatz certificate mod p, lifted to Q(i), using all 35 cut classes, with AME(7,2)
+  positive and AME(4,3)/AME(6,4) negative controls. **If it is gap, the proof lane drops to low frequency** (C3 has taken about 10,900 credits over 8 cycles) and I report.
+Spend about 38,763 plus in-flight.
