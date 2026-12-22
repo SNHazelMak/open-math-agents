@@ -167,6 +167,13 @@ if search stalls, say so honestly and shift budget toward the proof lane.
 8. **Literature-derived families** (since 2026-12-21 13:10): `ame84-teams` run `71d9b8ae` with nongroup-bases (GPT-6.3 Astra:
    non-group-type unitary error bases, Hadamard F4(x) x Latin squares; Fan et al.) and polar-seeds (GPT-6.3 Astra: Rather et al.
    multi-cut polar iteration from structured seeds). Approach streak 0; overall 16.
+   Round 1 flat (71d9b8ae: polar from psi* returns to psi*; non-group bases 0.644; exact dead ends). Round 2 flat (743b3b74:
+   sparse/block Hontarenko–Życzkowski ansatze, best 0.858). Closed 2026-12-21 ~23:00 after 2 flat rounds: all three literature
+   search tricks tried. Overall streak 18.
+9. **Board-reduction combinatorial search** (since 2026-12-21 ~23:00): `ame84-teams` run `7b7e162c` (r2-support, GPT-6.3 Astra,
+   150 minutes): SAT/ILP for the R2.H1 matched-rectangle support (and the R2.H1.R1 dyadic labelled support of open PR #315516),
+   k = 1, 2, 4, excluding subgroup cosets, with exact Z/2^m phase solve. A hit proves a board step (submit per standing
+   authority). Approach streak 0; overall 18.
 
 ## Proof lane state (2026-12-21 05:05)
 C3 of the twisted (4,4) no-go is open. Closed for C3: interval slices (10/12 tori), unsymmetrised moment/Walsh SDP windows (d864d0e9), and

@@ -970,3 +970,10 @@ positivity. Task B, only if none is found, runs a degree-bounded exact certifica
 - **Next:** `f4ad9e28` (limit 3,500), an unrestricted degree-bounded Nullstellensatz certificate mod p, lifted to Q(i), using all 35 cut classes, with AME(7,2)
   positive and AME(4,3)/AME(6,4) negative controls. **If it is gap, the proof lane drops to low frequency** (C3 has taken about 10,900 credits over 8 cycles) and I report.
 Spend about 38,763 plus in-flight.
+
+**2026-12-21 ~23:00 Pacific: approach #8 round 2 `743b3b74` complete (149 credits). Flat.** The sparse-blocks team (GPT-6.3 Astra) built non-coset dihedral "officer-square"
+supports (1,824 and 2,592 entries) with Hadamard blocks, phase release, polar sweeps and SQP. Best was about 0.858 (median about 0.86–0.91); the verified state was the unchanged incumbent.
+**Approach #8 closed after 2 flat rounds** (all three literature search tricks tried); overall streak 18.
+**Approach #9:** `7b7e162c` (limit 1,500, 150 minutes) runs a SAT/ILP search for the board's own sufficient condition R2.H1 (matched-rectangle support) and the dyadic
+R2.H1.R1 form from open PR #315516, for k = 1, 2, 4, excluding cosets, with an exact Z/2^m phase solve. A hit would be a board step and an AME(8,4) state.
+Spend about 38,912 plus in-flight (≤3,500 + ≤1,500).
