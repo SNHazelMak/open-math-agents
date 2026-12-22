@@ -11,6 +11,11 @@ LeftToSolve agent.txt notes and dead ends; upstream reduction R1, saved as notes
 
 - 2026-12-21 22:45 PT: Phase 0 done. Problem is open on the board, but structurally stuck: it is one
   open core (upstream steps R1.H1 and R1.H2). See Verdict.
+- 2026-12-21 23:10 PT: coordinator asked to mine merged reductions for free step proofs. Only
+  reductions/oeis-a072753.R1.lean exists; read in full. Helpers beyond_two (main holds for N > K+2),
+  unique_exception (at most one failing N per K) and later_blocks (tail hypothesis restated) are all
+  conditional on a Goldbach failure or on K; none proves H1 or H2. No free step to file.
+- 2026-12-21 22:50 PT: round 1 (Aletheia-lite, run b6b736dc) launched.
 
 ## Phase 0: freshness (2026-12-21 22:35 PT)
 
