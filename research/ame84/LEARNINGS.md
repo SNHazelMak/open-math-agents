@@ -988,3 +988,6 @@ supports pass even intersections but fail rooted colouring. Re-run `822f0621` (l
 Spend about 39,937 plus in-flight ≤1,200.
 
 **2026-12-21 23:08 Pacific, scheduled review.** Step 0 (light): raw proofs/ files for the root, R1.H1 and R2.H1 return 404 (open; the R1.H2 control returns 200); board unchanged; open PRs are the known ones. The git fetch failed (`expected flush after ref listing`), and the coordinator reports shared 429s, so step 0 now uses the light check (automation_prompt.md). No hits. Search `822f0621` at about 23 minutes, stable after the supervisor restarted it three times (faults.log): 91 frames; k=2 SAT exhausted 21 frames; k=4 budget-limited 57. Literature was checked today. Spend about 39,937 plus in-flight.
+
+**2026-12-22 01:09 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged (forum 0, live 0); open PRs are the known ones. No hits. Daily literature check: arXiv 2612.03319 (RL) reaches 34/35 flat cuts for AME(8,4), the stabilizer optimum, which matches our Clifford seed; nothing else relevant (details in notes/literature_tricks.md). Search `822f0621` is finishing. The proof lane is idle (low frequency).
+Last literature check: 2026-12-22

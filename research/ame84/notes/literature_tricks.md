@@ -57,3 +57,7 @@ this before launching a proof or search cycle and cite the trick used. First pas
 - Stabilizer, graph, Z4 and CWS code censuses (approach #6): consistent with Fan, Ball and Wójcik.
 - Unsymmetrised low-order moment SDP windows (d864d0e9), matching Jung's numerically feasible level-one test.
 - Blind descent, Sinkhorn/RRR/polar calibration, saddle and path mapping.
+
+## Daily check 2026-12-22
+- **arXiv 2612.03319** (Dec 2026, RL circuit search): the AME(8,4) best is 68/70 four-party reductions maximally mixed (34/35 cuts), the stabilizer optimum for the qubit-pair register. This matches our 34/35-flat Clifford seed (dead_ends: floor 0.6753 when lifting the last cut). Not new for us. They also note no [[8,0,5]]_4 stabilizer and no AME(8,2) product route.
+- Recent AME arXiv listings (analog preparation 2612.00509, AME(5,2) teleportation, real AME(4,6) geomagic square 2610.17170): no AME(8,4) content. Palomar: no new (8,4) entry. No new MathOverflow or StackExchange threads found.
