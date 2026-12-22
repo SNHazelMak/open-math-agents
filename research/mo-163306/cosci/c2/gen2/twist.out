@@ -1,0 +1,23 @@
+
+check 1024 [ 4 ] [ 2, 2 ] 16
+G invariants equal pairs: [ false, true, false ]
+G1 Omega 64 Z [ 2, 2, 2, 2 ]
+G2 Omega 128 Z [ 2, 2, 2, 2 ]
+G3 Omega 64 Z [ 2, 2, 2, 2 ]
+central involutions in D: 7
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/gen2/twist.g:25
+  lift:=X->Image(Q,ClosureGroup(Image(e1,X),c));;
+                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/gen2/twist.g:25
+  lift:=X->Image(Q,ClosureGroup(Image(e1,X),c));;
+                                      ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/gen2/twist.g:25
+  lift:=X->Image(Q,ClosureGroup(Image(e1,X),c));;
+                                            ^
+u f6 Ghat inv eq [ false, true, false ] Mhat~Nhat inv false
+u f7 Ghat inv eq [ false, true, false ] Mhat~Nhat inv false
+u f10 Ghat inv eq [ false, true, false ] Mhat~Nhat inv true
+u f6*f7 Ghat inv eq [ false, true, false ] Mhat~Nhat inv false
+u f6*f10 Ghat inv eq [ false, true, false ] Mhat~Nhat inv false
+u f7*f10 Ghat inv eq [ false, true, false ] Mhat~Nhat inv true
+u f6*f7*f10 Ghat inv eq [ false, true, false ] Mhat~Nhat inv false

@@ -1,0 +1,5 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+g10_B2 visited 1 group. Exact kernel map true |P|=4096 quotients [ [ 4 ], [ 2, 2 ] ] Case 2 true N index 44 EvInv/RtSig types [ 2, 2 ]
+Order 64 visited 267 groups; EvInv equal but RtSig differs [ 11, 13 ]; RtSig equal but EvInv differs [ 60, 73 ]

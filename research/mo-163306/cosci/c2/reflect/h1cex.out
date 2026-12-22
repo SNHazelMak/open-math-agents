@@ -1,0 +1,38 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h1cex.g:15
+ ms:=Filtered(Ms,M->ClosureGroup(M,N)=P and IdGroup(M)=IdGroup(N));
+                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h1cex.g:15
+ ms:=Filtered(Ms,M->ClosureGroup(M,N)=P and IdGroup(M)=IdGroup(N));
+                                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h1cex.g:17
+ faith:=ForAll(G,X->not IsSubset(DerivedSubgroup(N),CommutatorSubgroup(N,X)));
+                                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h1cex.g:17
+ faith:=ForAll(G,X->not IsSubset(DerivedSubgroup(N),CommutatorSubgroup(N,X)));
+                                                                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h1cex.g:18
+ Print("N ",IdGroup(N)," #M ",Length(ms)," iso ",List(ms,M->IsomorphismGroups(M,N)<>fail)," faithful ",faith," Gab ",List(G,AbelianInvariants)," Gid ",List(G,IdGroup),"\n");
+                                                                                ^
+N [ 64, 195 ] #M 16 iso [ true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true ] faithful true Gab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] Gid [ [ 128, 1074 ], [ 128, 1017 ], [ 128, 1076 ] ]
+  P/N [ 4, 2 ] P/M [ [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ] ] N nonabelian true
+  indep sigs equal true [ [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ] ]
+N [ 64, 195 ] #M 16 iso [ true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true ] faithful true Gab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] Gid [ [ 128, 1076 ], [ 128, 1074 ], [ 128, 1017 ] ]
+  P/N [ 4, 2 ] P/M [ [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ] ] N nonabelian true
+  indep sigs equal true [ [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ] ]
+N [ 64, 195 ] #M 16 iso [ true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true ] faithful true Gab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] Gid [ [ 128, 1076 ], [ 128, 1074 ], [ 128, 1017 ] ]
+  P/N [ 4, 2 ] P/M [ [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ] ] N nonabelian true
+  indep sigs equal true [ [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ] ]
+N [ 64, 195 ] #M 16 iso [ true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true ] faithful false Gab [ [ 2, 2, 4, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] Gid [ [ 128, 1006 ], [ 128, 1012 ], [ 128, 1049 ] ]
+  P/N [ 4, 2 ] P/M [ [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ] ] N nonabelian true
+  indep sigs equal false [ [ [ [ true, 3 ], 3 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 2 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ] ]
+N [ 64, 195 ] #M 16 iso [ true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true ] faithful true Gab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] Gid [ [ 128, 1017 ], [ 128, 1076 ], [ 128, 1074 ] ]
+  P/N [ 4, 2 ] P/M [ [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ] ] N nonabelian true
+  indep sigs equal true [ [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ] ]
+N [ 64, 195 ] #M 16 iso [ true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true ] faithful false Gab [ [ 2, 2, 2, 4 ], [ 2, 2, 4, 4 ], [ 2, 2, 2, 4 ] ] Gid [ [ 128, 1049 ], [ 128, 1006 ], [ 128, 1012 ] ]
+  P/N [ 4, 2 ] P/M [ [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ], [ 4, 1 ] ] N nonabelian true
+  indep sigs equal false [ [ [ [ true, 3 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 3 ], 3 ], [ [ false, 4 ], 12 ] ], [ [ [ true, 2 ], 1 ], [ [ false, 3 ], 2 ], [ [ false, 4 ], 12 ] ] ]
+configs 6

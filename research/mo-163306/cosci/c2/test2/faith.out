@@ -1,0 +1,7 @@
+
+order 16 visited,equalPhi+invs,nonfaith,strict,strictWiso [ 14, 0, 0, 0, 0 ] CPU 16
+order 32 visited,equalPhi+invs,nonfaith,strict,strictWiso [ 51, 0, 0, 0, 0 ] CPU 250
+order 64 visited,equalPhi+invs,nonfaith,strict,strictWiso [ 267, 64, 64, 0, 0 ] CPU 3266
+order 128 visited,equalPhi+invs,nonfaith,strict,strictWiso [ 2118, 1364, 1360, 4, 0 ] CPU 48015
+order 256 visited,equalPhi+invs,nonfaith,strict,strictWiso [ 2977, 654, 522, 132, 0 ] CPU 47031
+order 512 visited,equalPhi+invs,nonfaith,strict,strictWiso [ 5000, 28, 24, 4, 0 ] CPU 46281

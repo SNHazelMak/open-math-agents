@@ -1,0 +1,13 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Control 2048 |Z|=[ 2, 2, 2 ] G1/G3 differ at [  ] G RtSig types=1 kernel equality=false
+Control 4096 |Z|=[ 4, 4, 4 ] G1/G3 differ at [  ] G RtSig types=1 kernel equality=false
+Control 4096 |Z|=[ 8, 16, 8 ] G1/G3 differ at [  ] G RtSig types=2 kernel equality=true
+Visited 3 controls. A2,B abelian quotients: [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+R1/R2/R3/C1 order 16 visited 14 groups, 16 markings, simultaneous eligible hits 0, ms 2625
+R1/R2/R3/C1 order 32 visited 51 groups, 400 markings, simultaneous eligible hits 0, ms 5672
+R1/R2/R3/C1 order 64 visited 267 groups, 7232 markings, simultaneous eligible hits 0, ms 100187

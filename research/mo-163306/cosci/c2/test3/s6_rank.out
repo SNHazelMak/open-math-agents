@@ -1,0 +1,17 @@
+
+d(G_v) in B [ 5, 5, 5 ] d(B) 5
+point stabiliser L0 inside image of G_v: [ false, true, false ]
+dim [L,B] 5  dim [L,G_v] [ 5, 5, 5 ]
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-\
+163306/cosci/c2/test3/s6_rank.g:13
+  Add(dd,[de,List(Gs,X->RankPGroup(Lift(Ex,X)))]);
+                                        ^^
+visited 
+1500 random classes of the full H^2(B,L); (d(E), d(G~_v)) distribution 
+[ [ [ 5, [ 5, 6, 5 ] ], 1108 ], [ [ 5, [ 5, 7, 5 ] ], 80 ], 
+  [ [ 5, [ 5, 7, 6 ] ], 80 ], [ [ 5, [ 6, 7, 5 ] ], 60 ], 
+  [ [ 5, [ 6, 7, 6 ] ], 33 ], [ [ 6, [ 6, 7, 6 ] ], 85 ], 
+  [ [ 6, [ 6, 7, 7 ] ], 24 ], [ [ 6, [ 7, 7, 6 ] ], 21 ], 
+  [ [ 7, [ 7, 7, 7 ] ], 9 ] ]
+Frattini classes with d(G~_2) > max(d(G~_1),d(G~_3)): 1361 of 1361

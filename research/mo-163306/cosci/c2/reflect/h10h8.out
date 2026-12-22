@@ -1,0 +1,20 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+DONE order 32
+DONE order 64
+after 64: rec(
+  c1elig := 0,
+  c1ex := [  ],
+  c1fail := 0,
+  groups := 143,
+  h10const := 0,
+  h10ex := [  ],
+  pairs := 0,
+  pat := [  ] )
+DONE order 128
+H10/H8 visited groups 1078 faithful M~N pairs 304
+H10 constant |gamma3(G_v)| triples 216 examples [ [ 128, 560, [ 2, 2, 2 ], [ 32, 22 ], [ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] ], [ 128, 560, [ 2, 2, 2 ], [ 32, 22 ], [ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] ], [ 128, 560, [ 2, 2, 2 ], [ 32, 22 ], [ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] ], [ 128, 560, [ 2, 2, 2 ], [ 32, 22 ], [ [ 64, 90 ], [ 64, 23 ], [ 64, 23 ] ] ], [ 128, 560, [ 2, 2, 2 ], [ 32, 22 ], [ [ 64, 23 ], [ 64, 90 ], [ 64, 23 ] ] ] ]
+H10 patterns [ [ [ 1, 1, 1 ], 208 ], [ [ 1, 2, 2 ], 88 ], [ [ 2, 2, 2 ], 8 ] ]
+H8 C1 eligible (equal |G_v^ab|) 304 failures 0 examples [  ]

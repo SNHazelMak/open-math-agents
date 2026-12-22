@@ -1,0 +1,52 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h9rows3.g:51
+ Gs:=Filtered(MaximalSubgroups(m[1]),X->IsSubset(X,m[3])); fa:=ForAll(Gs,X->not IsSubset(DerivedSubgroup(m[3]),CommutatorSubgroup(m[3],X))); cnt:=cnt+1; if fa then nfa:=nfa+1; if rk[1]<>rk[2]+1 then cntf:=cntf+1; fi; if cl[1]=cl[2] then cntc:=cntc+1; fi; fi;
+                                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h9rows3.g:51
+ Gs:=Filtered(MaximalSubgroups(m[1]),X->IsSubset(X,m[3])); fa:=ForAll(Gs,X->not IsSubset(DerivedSubgroup(m[3]),CommutatorSubgroup(m[3],X))); cnt:=cnt+1; if fa then nfa:=nfa+1; if rk[1]<>rk[2]+1 then cntf:=cntf+1; fi; if cl[1]=cl[2] then cntc:=cntc+1; fi; fi;
+                                                                                                         ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/reflect/h9rows3.g:51
+ Gs:=Filtered(MaximalSubgroups(m[1]),X->IsSubset(X,m[3])); fa:=ForAll(Gs,X->not IsSubset(DerivedSubgroup(m[3]),CommutatorSubgroup(m[3],X))); cnt:=cnt+1; if fa then nfa:=nfa+1; if rk[1]<>rk[2]+1 then cntf:=cntf+1; fi; if cl[1]=cl[2] then cntc:=cntc+1; fi; fi;
+                                                                                                                                  ^
+ROW 256 55627 |P| 4096 rank Phi^ab M N [ 6, 5 ] class M N [ 2, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+ROW 256 55627 |P| 4096 rank Phi^ab M N [ 5, 5 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55627 |P| 4096 rank Phi^ab M N [ 6, 5 ] class M N [ 2, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+ROW 256 55627 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 3, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55628 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55628 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55628 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55628 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55629 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 2, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55629 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 2, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+ROW 256 55629 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 2, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55629 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 2, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+ROW 256 55631 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 2 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55631 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 2 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55631 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 2 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55631 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 2, 2 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55643 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 3, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55643 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 3, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55643 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 3, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55643 |P| 4096 rank Phi^ab M N [ 5, 3 ] class M N [ 3, 4 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55646 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55646 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55646 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 55646 |P| 4096 rank Phi^ab M N [ 5, 4 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56065 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56065 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56065 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56065 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56066 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56066 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56066 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56066 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56067 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56067 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56067 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56067 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56069 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56069 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56069 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+ROW 256 56069 |P| 4096 rank Phi^ab M N [ 4, 3 ] class M N [ 3, 3 ] faithfulP/N-on-N^ab true nG 3 Gv-ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ]
+H9 faithful 40 faithful&rank-not-plus1 10 faithful&equal-class 25
+H9 markings visited 40 equal Phi^ab rank 1 equal class 25

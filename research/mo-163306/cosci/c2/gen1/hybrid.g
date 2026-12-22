@@ -1,0 +1,32 @@
+Skip1:=true;;
+Read("cosci/c2/gen1/check.g");;
+ph1:=GroupHomomorphismByImages(M1,N1,a1{[1,2,4,5,6,7,8,10,11,12]},a1{[3,4,6,5,9,8,7,11,10,12]});;
+pr1:=NaturalHomomorphismByNormalSubgroup(P1,Subgroup(P1,a1{[5,7,8,10,11,12]}));;
+Q1:=Image(pr1);; mn1:=Image(pr1,M1);; nn1:=Image(pr1,N1);;
+pg1:=List(OurG(B1),x->Image(pr1,x));;
+Print("centers in kernel ",List(OurG(B1),g->IsSubset(Kernel(pr1),Centre(g))),"\n");
+phq1:=GroupHomomorphismByImages(mn1,nn1,List(GeneratorsOfGroup(M1),x->Image(pr1,x)),List(GeneratorsOfGroup(M1),x->Image(pr1,Image(ph1,x))));;
+Print("Q ",IdGroup(Q1)," M,N ",IdGroup(mn1)," ",IdGroup(nn1)," induced ",phq1<>fail and IsBijective(phq1)," G ",List(pg1,IdGroup),"\n");
+Fin1:=function(Q,L,M,N,f,G)
+ local S,sm,sn,X,T,o,cs,p,perm,vec,H,F,dims,q,ss,Z,K,D,mg,tf,aa,V,gdim,Y,U,k,n,a,b,r;
+ S:=RightCosets(Q,L);
+ sm:=OrbitsDomain(M,S,OnRight);sn:=OrbitsDomain(N,S,OnRight);
+ if Length(sm)<>Length(sn) then return fail;fi;
+ if Collected(List(sm,O->Image(f,Stabilizer(M,O[1],OnRight))))<>Collected(List(sn,O->Stabilizer(N,O[1],OnRight))) then return fail;fi;
+ F:=GF(2);n:=Size(S);
+ if n=1 then return fail;fi;
+ V:=IdentityMat(n,F);
+ U:=List([2..n],i->V[1]+V[i]); 
+ dims:=[];
+ for X in G do
+  T:=List(GeneratorsOfGroup(X),g->List(S,s->V[Position(S,s*g)]));
+  Z:=List(T,t->t-V);
+  a:=RankMat(Concatenation(Z));b:=RankMat(Concatenation(List(Z,t->U*t))); 
+  r:=RankMat(Concatenation(List(Z,t->TransposedMat(U*t))));
+  Add(dims,[a,b,r]);
+ od;
+ return [n,Image(pr1,a1[6]) in Core(Q,L),dims];
+end;;
+cls1:=ConjugacyClassesSubgroups(Q1);;
+res1:=List(cls1,c->Fin1(Q1,Representative(c),mn1,nn1,phq1,pg1));;
+Print("visited 1 Q, subgroup classes ",Length(cls1)," congruent ",Collected(Filtered(res1,x->x<>fail)),"\n");

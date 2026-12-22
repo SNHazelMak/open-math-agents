@@ -1,0 +1,7 @@
+
+order 16 visited,intrinsicEven,evenThirdNontriv,centralB,extension,nontrivThird,noncentralLift [ 14, 2, 0, 7, 4, 0, 1 ] cpu-ms 125
+order 32 visited,intrinsicEven,evenThirdNontriv,centralB,extension,nontrivThird,noncentralLift [ 51, 10, 0, 33, 25, 6, 15 ] cpu-ms 578
+order 64 visited,intrinsicEven,evenThirdNontriv,centralB,extension,nontrivThird,noncentralLift [ 267, 58, 3, 180, 144, 64, 95 ] cpu-ms 4094
+order 128 visited,intrinsicEven,evenThirdNontriv,centralB,extension,nontrivThird,noncentralLift [ 1777, 395, 67, 1104, 815, 291, 675 ] cpu-ms 35109
+order 256 visited,intrinsicEven,evenThirdNontriv,centralB,extension,nontrivThird,noncentralLift [ 1001, 89, 33, 796, 740, 248, 698 ] cpu-ms 28235
+order 512 visited,intrinsicEven,evenThirdNontriv,centralB,extension,nontrivThird,noncentralLift [ 746, 9, 4, 554, 541, 120, 538 ] cpu-ms 30031

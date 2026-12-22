@@ -1,0 +1,7 @@
+
+W order 16 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 4, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 16
+W order 32 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 15, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 47
+W order 64 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 61, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 938
+W order 128 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 364, 1468, 1468, 0, 0, 0, 0, 0 ] cpu-ms 31250
+W order 256 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 1201, 818, 818, 80, 0, 28, 0, 0 ] cpu-ms 63016
+W order 512 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 1003, 432, 432, 0, 0, 8, 0, 0 ] cpu-ms 28203

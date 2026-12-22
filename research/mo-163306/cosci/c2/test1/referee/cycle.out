@@ -1,0 +1,14 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c2/test1/referee/cycle.g:24
+ e:=List(m{[2,3]},EvInv);Add(fails,Filtered([1..14],i->e[1][i]<>e[2][i]));
+                                                       ^
+Syntax warning: Unbound global variable in cosci/c2/test1/referee/cycle.g:24
+ e:=List(m{[2,3]},EvInv);Add(fails,Filtered([1..14],i->e[1][i]<>e[2][i]));
+                                                                ^
+S3 R4 visited 24 groups, failures by EvInv index: [ [ [ 3, 4, 9, 10, 13, 14 ], 8 ], [ [ 3, 4, 9, 10, 14 ], 12 ], [ [ 4, 9, 10, 14 ], 4 ] ]
+R4 visited A1 too; total 25 markings, ms 23766

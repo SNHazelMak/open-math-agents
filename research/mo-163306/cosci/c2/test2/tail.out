@@ -1,0 +1,2 @@
+
+n=256 input=33 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 33, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 13062

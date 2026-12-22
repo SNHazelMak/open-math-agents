@@ -1,0 +1,9 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Visited 200 groups after 8969 ms
+Visited 400 groups after 14531 ms
+Visited 600 groups after 23125 ms
+Visited 800 groups after 31078 ms
+Visited 1000 groups after 40078 ms
+order 256 visited 1013 groups, kernel type pairs (including Case 1) 2115, EvInv/RtSig/RtTree equal [ 0, 0, 0 ] time 40750

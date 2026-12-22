@@ -1,0 +1,10 @@
+
+n=16 input=14 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 14, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 31
+n=32 input=51 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 51, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 109
+n=64 input=267 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 267, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 1156
+escape n,id 128 560 inv [ 24, 16, 16 ]
+n=128 input=2328 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 2328, 80, 80, 44, 36, 8, 0, 0 ] cpu-ms 25609
+escape W n,id 256 1736 inv [ 48, 32, 32 ]
+escape n,id 256 3755 inv [ 16, 32, 16 ]
+n=256 input=3200 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 2041, 907, 907, 516, 432, 56, 28, 0 ] cpu-ms 170203
+Error, Range: <last>-<first> (10494212) must be divisible by <inc> (2027)

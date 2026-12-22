@@ -1,0 +1,13 @@
+SizeScreen([4000,24]);;
+Read("cosci/c2/test1/rootlib.g");;
+Read(InputTextString(ReplacedString(StringFile("evolve/cands/g10_B2.g"),"return Image(q);","return q;")));;
+qRef:=Candidate();;pRef:=Image(qRef);;
+gRef:=List(GeneratorsOfGroup(Source(qRef)),u->Image(qRef,u));;
+mgRef:=Concatenation(gRef{[2,3,4,5]},[gRef[1]^4]);;
+ngRef:=[gRef[1],gRef[2]^2,gRef[4],gRef[5],gRef[3]^2];;
+mRef:=Subgroup(pRef,mgRef);;nRef:=Subgroup(pRef,ngRef);;
+hRef:=GroupHomomorphismByImages(mRef,nRef,mgRef,ngRef);;
+tRef:=EvTriples(pRef);;rRef:=First(tRef[2],r->r[1]=nRef);;
+overRef:=tRef[1]{rRef[2]};;
+Print("g10_B2 visited 1 group. Exact kernel map ",hRef<>fail and IsBijective(hRef)," |P|=",Size(pRef)," quotients ",List([pRef/mRef,pRef/nRef],AbelianInvariants)," Case 2 ",CaseTwo(pRef,mRef,nRef)," N index ",Position(tRef[2],rRef)," EvInv/RtSig types ",[Length(Set(overRef,EvInv)),Length(Set(overRef,RtSig))],"\n");
+Read("cosci/c2/test1/referee/separation.g");

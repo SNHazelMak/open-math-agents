@@ -1,0 +1,9 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Progress 399 groups, 0 eligible, 2000 ms
+Progress 799 groups, 4 eligible, 7687 ms
+Progress 1199 groups, 212 eligible, 21156 ms
+Progress 1599 groups, 212 eligible, 21687 ms
+Progress 1999 groups, 212 eligible, 34000 ms
+Order 128 groups 2328 exact eligible 212 faithful 212 iso2 180 EvInv equal 0 RtSig equal 0 weak eligible 10616 simultaneous signature hits 0 ms 46421

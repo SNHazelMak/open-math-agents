@@ -1,0 +1,90 @@
+progress n=128 v=100 id=100 rec(
+   )
+progress n=128 v=200 id=200 rec(
+  case2 := 1120,
+  eqPhi := 352,
+  eqPhi_k2 := 304,
+  iso := 96,
+  iso_base := 16,
+  iso_nonfaithfulE := 96 )
+progress n=128 v=300 id=300 rec(
+  case2 := 2720,
+  eqPhi := 400,
+  eqPhi_k2 := 352,
+  iso := 96,
+  iso_base := 16,
+  iso_nonfaithfulE := 96 )
+progress n=128 v=400 id=400 rec(
+  case2 := 3152,
+  eqPhi := 736,
+  eqPhi_k2 := 688,
+  iso := 136,
+  iso_base := 36,
+  iso_nonfaithfulE := 136 )
+progress n=128 v=500 id=500 rec(
+  case2 := 5456,
+  eqPhi := 1900,
+  eqPhi_k2 := 688,
+  iso := 380,
+  iso_base := 36,
+  iso_nonfaithfulE := 380 )
+progress n=128 v=600 id=600 rec(
+  H21_escU := 8,
+  H25hyp := 4,
+  H25hyp_k4 := 4,
+  H26_escW := 24,
+  H26_tmovesU := 24,
+  case2 := 7408,
+  eqPhi := 2492,
+  eqPhi_k2 := 688,
+  iso := 444,
+  iso_base := 84,
+  iso_nonfaithfulE := 444 )
+progress n=128 v=700 id=700 rec(
+  H21_escU := 8,
+  H25hyp := 4,
+  H25hyp_k4 := 4,
+  H26_escW := 36,
+  H26_tmovesU := 36,
+  case2 := 9008,
+  eqPhi := 3464,
+  eqPhi_k2 := 688,
+  iso := 468,
+  iso_base := 96,
+  iso_nonfaithfulE := 468 )
+progress n=128 v=800 id=800 rec(
+  H21_escU := 8,
+  H25hyp := 4,
+  H25hyp_k4 := 4,
+  H26_escW := 36,
+  H26_tmovesU := 36,
+  case2 := 9504,
+  eqPhi := 3940,
+  eqPhi_k2 := 688,
+  iso := 468,
+  iso_base := 96,
+  iso_nonfaithfulE := 468 )
+progress n=128 v=900 id=900 rec(
+  H21_escU := 8,
+  H25hyp := 4,
+  H25hyp_k4 := 4,
+  H26_escW := 36,
+  H26_tmovesU := 36,
+  case2 := 10704,
+  eqPhi := 4400,
+  eqPhi_k2 := 1148,
+  iso := 524,
+  iso_base := 96,
+  iso_nonfaithfulE := 524 )
+progress n=128 v=1000 id=1000 rec(
+  H21_escU := 8,
+  H25hyp := 4,
+  H25hyp_k4 := 4,
+  H26_escW := 36,
+  H26_tmovesU := 36,
+  case2 := 13920,
+  eqPhi := 6456,
+  eqPhi_k2 := 2916,
+  iso := 2348,
+  iso_base := 96,
+  iso_nonfaithfulE := 2348 )

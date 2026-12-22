@@ -1,0 +1,3 @@
+
+ORDER64 configs 44 faithful 8 Gv 132 uniqueN 0 charN 0 pairs 30 pairsPreserveN 30
+hist64 [ [ [ true, 2 ], 8 ], [ [ true, 3 ], 16 ], [ [ false, 2 ], 30 ], [ [ false, 3 ], 52 ], [ [ false, 4 ], 4 ], [ [ false, 6 ], 4 ], [ [ false, 14 ], 18 ] ]

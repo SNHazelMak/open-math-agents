@@ -1,0 +1,11 @@
+
+order 16 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 14, 3, 3, 3, 3, 0, 14 ] cpu-ms 187
+order 32 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 51, 12, 12, 12, 10, 0, 51 ] cpu-ms 1266
+not aligned n=64 group 23 Xid [ 32, 22 ] centre ranks [ 2, 3 ] fixed 2 quotient ids [ [ 8, 2 ], [ 8, 5 ] ]
+order 64 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 267, 51, 37, 43, 29, 1, 267 ] cpu-ms 11109
+not aligned n=128 group 630 Xid [ 32, 22 ] centre ranks [ 2, 3 ] fixed 2 quotient ids [ [ 8, 5 ], [ 8, 2 ] ]
+not aligned n=128 group 696 Xid [ 32, 22 ] centre ranks [ 2, 3 ] fixed 2 quotient ids [ [ 8, 5 ], [ 8, 2 ] ]
+order 128 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 480, 75, 55, 60, 48, 2, 934 ] cpu-ms 26000
+not aligned n=256 group 3992 Xid [ 128, 1625 ] centre ranks [ 2, 3 ] fixed 2 quotient ids [ [ 32, 46 ], [ 32, 22 ] ]
+order 256 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 586, 45, 23, 29, 19, 1, 27252 ] cpu-ms 58109
+order 512 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 276, 4, 2, 2, 1, 0, 1373658 ] cpu-ms 58047

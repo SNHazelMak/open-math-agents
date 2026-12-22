@@ -1,0 +1,14 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+H1H3 order256 chunk 0 rec(
+  elig := 0,
+  ex1 := [  ],
+  ex3 := [  ],
+  gpair := 0,
+  h1elig := 0,
+  h1eq := 0,
+  h3elig := 0,
+  h3eq := 0,
+  visited := 1067 )

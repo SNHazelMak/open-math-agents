@@ -155,6 +155,26 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - YES r9, computer-assisted and conditional (r9_yes/verify*): **Theorem 5:** standard moved F1/F2 with |D| = 256, ranks 4–5, non-elementary D/D' (plus same-outer-action twists) always gives M not~ N. **Corollary 6: a standard F1/F2 witness needs |D| >= 512, so |P| >= 8192.**
 - A YES search must therefore go to |P| >= 8192 within F1/F2, or use a non-standard / non-F1/F2 construction at order 4096 that satisfies all the necessary conditions above.
 - Order-4096 near-misses at 87.14 (G-match 1.0, MN-match 0.71): r9_yes/cand_Q256.g, r9_yes/cand_R53066.g and r8_yes/cand_256_53064.g. They are standard F1/F2 and so excluded by Corollary 6. cosci/c1/test1/cand_stem.g scores 85 (MN-match 1.0, G-match 0.67).
+## Co-Scientist round c2 results (cosci/c2/; referee reports test*/referee.md)
+- These are conditions on a MINIMUM-ORDER witness. They are not evaluator filters, because a non-minimal witness could violate them; use them in proofs.
+- **H2.3 (accepted):** Sylow-aligned descent when |R| = 2. A minimum witness has noncyclic Z(P).
+- **H2.4 (accepted):** for every monotone isomorphism-invariant subgroup rule C that is nontrivial on the kernels, a minimum witness has rank(Omega1 Z(P) cap C(P)) >= 2. In particular dim(Omega1Z(P) cap P') >= 2 and dim(Omega1Z(P) cap gamma3(P)) >= 2.
+- **H2.5 (accepted, strongest):** [Phi(P):Phi(N)] >= 4, and P/N acts faithfully on E = D Phi(N)/Phi(N). Hence C_P(D) <= N, C_M(D) = Z(D) and Z(M) <= D. This holds for a minimum witness via descent.
+- H2.1/H2.2: escaping U is impossible, subsumed by Z(M) <= D. H2.6 (minor; add the step T(M) cap D = T(D)) and H2.7 heavily restrict escaping W.
+- OPEN case on this line: non-escaping W, where every elementary centre lies in D, with rank(R cap P') >= 2.
+- H3 (square-root branching signature): proved to be a function of class data with power maps, so it adds no separating power. Zero RtSig(M) = RtSig(N) matches across all order-256 Case-2 eligible markings. Dead end.
+- H4 (hybrid noncentral Frattini lift of cand_stem by the 7-dim augmentation module of Q = SG(64,194)): REFUTED. In all 1024 phi-compatible classes, G~_2 differs from the other two overgroups by centre order or generator rank. Cause: only G_2's image contains the point stabiliser, so L has more fixed points under G_2 (sizes 2,4,2). Lesson for YES: a seed module needs equal fixed-point dimensions and equal commutator dimensions under all three overgroups. Best scored candidate: cosci/c2/test*/cand_h4_frattini.g (|P| = 2^19), 76.43 (MN-match 1, G-match 0.48).
+- Screen-stage REFUTATIONS from cosci/c2/reflect/screen.json. Do not reuse:
+  - H1: cup-product rank signatures. Counterexample SG(256,27168): pairwise non-isomorphic overgroups with equal signatures.
+  - H5: G_i ~ G_j does not imply H_i ~ H_j. Counterexample SG(128,696).
+  - H6 "N-rigidity". Counterexamples SG(128,183/184/560): some isomorphism G_i -> G_j maps N to no conjugate of N.
+  - H9: class/Phi^ab parity on F1/F2 rows.
+  - H10: |gamma3(G_v)| pattern. Counterexample SG(128,560).
+  - H11: Q8-deformation of the leaders stays at 87.14 / 67.9.
+  - H12: no common quotient between the stem and the leaders.
+- Screen-stage TRUE but weak:
+  - H7 Lemma T: twisting by a central order-4 element leaves the G_v unchanged.
+  - H8 C1: the degree-1 Clifford count is a genuine consequence of M ~ N (304 faithful order-128 configurations).
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

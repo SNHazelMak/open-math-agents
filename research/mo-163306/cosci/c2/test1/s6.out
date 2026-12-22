@@ -1,0 +1,8 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+order 64: groups 267 EvInv classes 218 RtSig classes 258 joint classes 262 time 5781
+  EvInv-equal but RtSig-split examples: [ [ 143, 156, 158, 160 ], [ 172, 182 ], [ 168, 175, 179, 180, 181 ], [ 132, 164, 165 ], [ 142, 155, 157, 159 ] ]
+order 128: groups 2328 EvInv classes 1361 RtSig classes 2118 joint classes 2174 time 68000
+  EvInv-equal but RtSig-split examples: [ [ 946, 962, 963 ], [ 762, 794 ], [ 754, 776 ], [ 779, 796, 821, 822 ], [ 760, 792, 793 ] ]
+visited 2595 groups

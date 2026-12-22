@@ -1,0 +1,28 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+PROGRESS 25 [ 284, 92, 0, 0, 0 ] 5188
+PROGRESS 50 [ 4172, 132, 0, 0, 0 ] 18641
+PROGRESS 75 [ 5420, 1036, 0, 0, 0 ] 29016
+PROGRESS 100 [ 5660, 1268, 0, 0, 0 ] 35688
+PROGRESS 125 [ 5860, 1348, 0, 0, 0 ] 42438
+PROGRESS 150 [ 7316, 2132, 0, 0, 0 ] 52563
+PROGRESS 175 [ 9996, 2132, 0, 0, 0 ] 68063
+PROGRESS 200 [ 10412, 2332, 0, 0, 0 ] 75625
+PROGRESS 225 [ 11172, 2540, 0, 0, 0 ] 84235
+PROGRESS 250 [ 22668, 2540, 0, 0, 0 ] 119375
+PROGRESS 275 [ 27452, 2828, 0, 0, 0 ] 144422
+PROGRESS 300 [ 38764, 3308, 0, 0, 0 ] 189735
+PROGRESS 325 [ 48668, 3628, 0, 0, 0 ] 233250
+S1 worker 2/3 visited 338 groups, time 635125
+rec(
+  elig := 3788,
+  eligevrs := 0,
+  eligrs := 0,
+  ev := 0,
+  evrs := 0,
+  ex := [  ],
+  mark := 288076,
+  markN := 7535,
+  rs := 0,
+  rt := 0 )

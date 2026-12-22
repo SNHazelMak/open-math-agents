@@ -1,0 +1,5 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+H8 C1 without M~N: groups 854 faithful Case-2 configs 26776 with |N:[N,P]|=|M:[M,P]| 25664 ; equal-|G_v^ab| configs 19880 of which equal 19128 ex [ [ 64, 121, 8, 4, [ 16, 8 ], [ 16, 2 ] ], [ 64, 121, 8, 4, [ 16, 8 ], [ 16, 2 ] ], [ 64, 121, 8, 4, [ 16, 8 ], [ 16, 2 ] ] ]

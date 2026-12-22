@@ -1,0 +1,23 @@
+
+Z gens [ 3, 4, 3 ] pcgs lens [ 11, 11, 11 ]
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/test3/s4_delta.g:16
+  Add(Dmat,List([1..3],v->List(Zv[v],zz->DerVec(epc,zz,Gp[v]))));
+                                                ^^^
+delta data time 672
+prin dims [ 6, 5, 6 ]
+rank of c->delta (all three) 10 ; on coboundary kernel check 0
+image dim 10
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/test3/s4_delta.g:37
+    m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]});
+                                     ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/test3/s4_delta.g:37
+    m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]});
+                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/test3/s4_delta.g:37
+    m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]});
+                                                    ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c2/test3/s4_delta.g:37
+    m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]});
+                                                          ^
+visited 1024 delta-images; rank triples [ [ [ 0, 0, 0 ], 1 ], [ [ 0, 1, 0 ], 32 ], [ [ 0, 2, 0 ], 31 ], [ [ 1, 1, 1 ], 7 ], [ [ 1, 2, 1 ], 250 ], [ [ 1, 3, 1 ], 63 ], [ [ 2, 2, 2 ], 6 ], [ [ 2, 3, 2 ], 410 ], [ [ 2, 4, 2 ], 32 ], [ [ 3, 4, 3 ], 192 ] ]
+center orders |L^G_v|*|Z(G_v)|/2^rank: fixed dims [1,2,1], |Z(G_v)| [ 8, 16, 8 ]

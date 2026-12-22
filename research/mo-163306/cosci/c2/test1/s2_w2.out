@@ -1,0 +1,14 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+S2 worker 2/3 visited 1067 groups, time 366438
+rec(
+  ev := 0,
+  evrs := 0,
+  ex := [  ],
+  faith := 312,
+  faithrs := 0,
+  iso2 := 136,
+  mark := 312,
+  rs := 0,
+  rt := 0 )

@@ -1,0 +1,30 @@
+n=32 visited 51 lastid 51 cpu-ms 5781 stats rec(
+  case2 := 400,
+  eqPhi := 112,
+  eqPhi_k2 := 112,
+  iso := 80,
+  iso_nonfaithfulE := 80 )
+n=64 visited 260 lastid 261 cpu-ms 91812 stats rec(
+  H25hyp := 64,
+  case2 := 7632,
+  eqPhi := 1476,
+  eqPhi_k2 := 1332,
+  iso := 648,
+  iso_nonfaithfulE := 648,
+  k2_nonfaithful := 64 )
+Error, no method found! For debugging hints type ?Recovery from NoMethodFound
+Error, no 1st choice method found for `*' on 2 arguments
+*[1] z * D
+   @ cosci/c2/test2/referee/testB_local.g:71
+ [2] func( list[i] )
+   @ /opt/gap-4.16.1/lib/list.gi:1593
+ [3] PositionProperty( m, function ( x )
+      return x * z in D or x in z * D;
+  end )
+   @ cosci/c2/test2/referee/testB_local.g:71
+ [4] OneMarking( P, M, N );
+   @ cosci/c2/test2/referee/testB_local.g:96
+<function "RunB">( <arguments> )
+ called from read-eval loop at cosci/c2/test2/referee/testB_local.g:102
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

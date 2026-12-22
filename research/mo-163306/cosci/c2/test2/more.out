@@ -1,0 +1,6 @@
+
+escape n,id 512 [ 128, 560 ] inv [ 48, 32, 32 ]
+escape W n,id 512 [ 256, 1736 ] inv [ 96, 64, 64 ]
+n=512 input=5179 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 3129, 56, 56, 48, 8, 32, 8, 0 ] cpu-ms 67875
+escape n,id 256 13661 inv [ 16, 32, 16 ]
+n=256 input=1159 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 1126, 216, 216, 112, 64, 48, 0, 0 ] cpu-ms 140516

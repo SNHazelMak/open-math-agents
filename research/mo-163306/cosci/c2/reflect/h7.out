@@ -1,0 +1,6 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+TIMECAP 128 1656
+H7 LemmaT: groups 763 Case-2 configs 60848 with central order-4 c in (N cap K) minus D 15952 lambda tests 47856 failures 0 M~N tests 3096 M^lambda~N too 2904

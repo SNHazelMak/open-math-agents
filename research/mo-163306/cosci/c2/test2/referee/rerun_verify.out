@@ -1,0 +1,8 @@
+n=16 input=14 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 14, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 15
+n=32 input=51 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 51, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 94
+n=64 input=267 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 267, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 1203
+escape n,id 128 560 inv [ 24, 16, 16 ]
+n=128 input=2328 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 2328, 80, 80, 44, 36, 8, 0, 0 ] cpu-ms 25781
+escape n,id 512 [ 128, 560 ] inv [ 48, 32, 32 ]
+escape W n,id 512 [ 256, 1736 ] inv [ 96, 64, 64 ]
+n=512 input=3 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 3, 32, 32, 32, 0, 24, 8, 0 ] cpu-ms 3032

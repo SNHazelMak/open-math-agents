@@ -1,0 +1,14 @@
+progress n=128 v=100 id=1264 rec(
+   )
+progress n=128 v=200 id=1364 rec(
+   )
+progress n=128 v=300 id=1464 rec(
+   )
+progress n=128 v=400 id=1564 rec(
+   )
+progress n=128 v=500 id=1664 rec(
+  case2 := 17248,
+  eqPhi := 4140,
+  eqPhi_k2 := 4140,
+  iso := 432,
+  iso_nonfaithfulE := 432 )

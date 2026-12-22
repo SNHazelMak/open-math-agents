@@ -1,0 +1,11 @@
+SizeScreen([4000,24]);;
+Skip1:=true;;
+Read("cosci/c2/gen1/hybrid.g");;
+idx:=Filtered([1..Length(cls1)],i->res1[i]<>fail and res1[i][1]=8 and res1[i][2]=false);;
+L0:=Representative(cls1[idx[1]]);;
+S:=RightCosets(Q1,L0);;
+Print(List(OrbitsDomain(mn1,S,OnRight),Length)," ",List(OrbitsDomain(nn1,S,OnRight),Length),"\n");
+O:=OrbitsDomain(mn1,S,OnRight)[1];; s0:=O[1];; st:=Image(phq1,Stabilizer(mn1,s0,OnRight));;
+Print(Size(st)," ",List(S,t->Stabilizer(nn1,t,OnRight)=st),"\n");
+Print(List(S,t->Size(Stabilizer(nn1,t,OnRight))),"\n");
+QUIT;

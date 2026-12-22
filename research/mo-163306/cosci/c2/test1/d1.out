@@ -1,0 +1,52 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+P 2048 ab [ 2, 2, 2, 4 ] D [ 128, 1621 ] [M',N',J] [ 16, 16, 4 ]
+fail 4
+fail 9
+fail 10
+fail 14
+ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ] class [ 4, 5, 5, 5, 5 ] Z [ [ 2 ], [ 2 ], [ 2 ], [ 2 ], [ 2 ] ] squares' [ 2, 2, 2, 2, 2 ]
+action [ [ 2, 2 ], [ 2, 2 ], [ 2, 2 ] ]
+D intersections [ [ 2, 4 ], [ 2, 8 ], [ 2, 4 ], [ 2, 4 ], [ 2, 4 ] ]
+counts [ [ 64, 320, 512 ], [ 80, 192, 512 ], [ 112, 512, 1024 ], [ 112, 512, 1024 ], [ 112, 512, 1024 ] ]
+MN iso false
+RtSig equal M=N: false  #G types RtSig: 1
+RtTree equal M=N: false  #G types RtTree: 1
+faithful true C_P(N)=Z(N) true
+time 922
+P 4096 ab [ 2, 2, 2, 2, 4 ] D [ 256, 53064 ] [M',N',J] [ 16, 16, 4 ]
+fail 4
+fail 9
+fail 10
+fail 14
+ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ] class [ 4, 5, 5, 5, 5 ] Z [ [ 4 ], [ 4 ], [ 4 ], [ 4 ], [ 4 ] ] squares' [ 2, 2, 2, 2, 2 ]
+action [ [ 2, 2 ], [ 2, 2 ], [ 2, 2 ] ]
+D intersections [ [ 4, 8 ], [ 4, 16 ], [ 4, 8 ], [ 4, 8 ], [ 4, 8 ] ]
+counts [ [ 160, 640, 1024 ], [ 160, 640, 1024 ], [ 224, 1024, 2048 ], [ 224, 1024, 2048 ], [ 224, 1024, 2048 ] ]
+MN iso false
+RtSig equal M=N: false  #G types RtSig: 1
+RtTree equal M=N: false  #G types RtTree: 1
+faithful true C_P(N)=Z(N) true
+time 2765
+P 4096 ab [ 2, 2, 2, 2, 4 ] D [ 256, 56082 ] [M',N',J] [ 16, 16, 8 ]
+fail 3
+fail 4
+fail 8
+fail 10
+fail 11
+fail 13
+fail 14
+ab [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4 ] ] class [ 3, 3, 3, 3, 3 ] Z [ [ 2, 2, 2, 2 ], [ 2, 2, 2, 2 ], [ 2, 2, 2 ], [ 2, 2, 2, 2 ], [ 2, 2, 2 ] ] squares' [ 1, 1, 2, 1, 2 ]
+action [ [ 2, 2 ], [ 2, 2 ], [ 2, 2 ] ]
+D intersections [ [ 16, 8 ], [ 16, 16 ], [ 8, 8 ], [ 16, 8 ], [ 8, 8 ] ]
+counts [ [ 192, 512, 1024 ], [ 192, 512, 1024 ], [ 192, 512, 2048 ], [ 320, 1024, 2048 ], [ 192, 512, 2048 ] ]
+MN iso true
+RtSig equal M=N: true  #G types RtSig: 2
+RtTree equal M=N: true  #G types RtTree: 2
+faithful true C_P(N)=Z(N) true
+time 4047
+visited 3 markings

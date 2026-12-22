@@ -1,0 +1,86 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#92 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#114 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#130 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g |P|=1024 N#140 EvInv-equal M; G EvInv types 2 G RtSig types 3 RtSig(M)=RtSig(N) true inv [ 48, 96, 48 ] faithful true
+evolve/cands/g9_A1.g done, time 11610
+evolve/cands/g10_B2.g |P|=4096 N#44 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#44 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#44 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#44 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#52 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#52 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#52 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#52 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#96 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#96 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#96 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#96 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#128 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#128 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#128 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g |P|=4096 N#128 EvInv-equal M; G EvInv types 2 G RtSig types 2 RtSig(M)=RtSig(N) true inv [ 80, 80, 80 ] faithful true
+evolve/cands/g10_B2.g done, time 54484
+S4 visited 2 candidates

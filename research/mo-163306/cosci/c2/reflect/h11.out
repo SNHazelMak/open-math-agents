@@ -1,0 +1,11 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+leader 1621 fixed central involutions k in D: 1
+H11ext 1621 |P| 4096 D ok true class M N 4 5 PhiAb rank M N 5 3 MNmatch 2/7 Gmatch 1 score(marking) 67.85714285714286 failing MN comps [ 2, 4, 5, 7, 8, 9, 10, 11, 12, 14 ]
+H11id 1621 k=8 |P| 2048 D ok true class M N 4 5 PhiAb rank M N 4 3 MNmatch 5/7 Gmatch 1 score(marking) 87.14285714285714 failing MN comps [ 4, 9, 10, 14 ]
+leader 53064 fixed central involutions k in D: 1
+H11ext 53064 |P| 8192 D ok true class M N 4 5 PhiAb rank M N 5 3 MNmatch 2/7 Gmatch 1 score(marking) 67.85714285714286 failing MN comps [ 2, 4, 5, 7, 8, 9, 10, 11, 12, 14 ]
+H11id 53064 k=9 |P| 4096 D ok true class M N 4 5 PhiAb rank M N 4 3 MNmatch 5/7 Gmatch 1 score(marking) 87.14285714285714 failing MN comps [ 4, 9, 10, 14 ]
+H11 constructions visited 4

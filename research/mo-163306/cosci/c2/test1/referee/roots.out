@@ -1,0 +1,8 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+root invariant kernel equal, #types of G false 1
+root invariant kernel equal, #types of G false 1
+root invariant kernel equal, #types of G true 2
+root invariant kernel equal, #types of G false 3
+visited 2332 eligible, all equal [ 212, 0 ]

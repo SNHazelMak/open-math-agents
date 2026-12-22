@@ -1,0 +1,4 @@
+
+TIMECAP 2180
+ORDER128 configs 420 faithful 100 Gv 0 uniqueN 0 charN 0 pairs 64 pairsPreserveN 52
+bad 12 [ [ true, 12 ] ] first [ [ 128, 183, true ], [ 128, 183, true ], [ 128, 184, true ], [ 128, 184, true ], [ 128, 184, true ], [ 128, 184, true ], [ 128, 560, true ], [ 128, 560, true ] ]

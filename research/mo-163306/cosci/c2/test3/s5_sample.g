@@ -1,0 +1,25 @@
+Read("cosci/c2/test3/s5_lib.g");;
+Inv:=function(X) return [Size(Centre(X)),AbelianInvariants(X),Size(DerivedSubgroup(X)),Size(Agemo(DerivedSubgroup(X),2)),RankPGroup(X),List(LowerCentralSeries(X),Size)]; end;;
+Ranks:=function(c) local x,pos,rk,v,w,m; x:=c*FL; pos:=0; rk:=[];
+  for v in [1..3] do w:=Length(Gp[v])*dL-dL; m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]}); pos:=pos+Length(Zv[v])*w; Add(rk,RankMat(m)); od; return rk; end;;
+Reset(GlobalMersenneTwister,20261222);;
+samples:=[];; t0:=Runtime();; tried:=0;;
+while Runtime()-t0<600000 and Length(samples)<300 do
+  tried:=tried+1;
+  c:=List(Zb,z->Random(F));
+  rk:=Ranks(c);
+  if rk[2]<>rk[1]+2 or rk[3]<>rk[1] then continue; fi;
+  Ex:=Extension(B,Lm,c*Zb);
+  if RankPGroup(Ex)<>5 then continue; fi;
+  gi:=List(Gs,X->Inv(Lift(Ex,X)));
+  mi:=[Inv(Lift(Ex,M1)),Inv(Lift(Ex,N1))];
+  Add(samples,[c,rk,gi,mi]);
+od;;
+Print("tried ",tried," kept (r2=r1+2,r3=r1, Frattini) ",Length(samples)," time ",Runtime()-t0,"\n");
+Print("G all equal ",Number(samples,s->Length(Set(s[3]))=1)," MN equal ",Number(samples,s->s[4][1]=s[4][2])," both ",Number(samples,s->Length(Set(s[3]))=1 and s[4][1]=s[4][2]),"\n");
+Print("G13 equal ",Number(samples,s->s[3][1]=s[3][3]),"\n");
+Print("G patterns ",Collected(List(samples,s->List(s[3],x->x{[1..5]}))),"\n");
+Print("first differing G entry ",Collected(List(samples,s->First([1..6],i->s[3][1][i]<>s[3][2][i]))),"\n");
+Print("first differing MN entry ",Collected(List(samples,s->First([1..6],i->s[4][1][i]<>s[4][2][i]))),"\n");
+PrintTo("cosci/c2/test3/s5_samples.txt","samples:=",samples,";\n");
+QUIT;

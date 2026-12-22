@@ -1,0 +1,6 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+evolve/cands/g9_A1.g first marking 92 EvInv/RtSig types, square roots of identity: [ 2, 3, [ 48, 96, 48 ] ] exact 1
+evolve/cands/g9_A1.g visited 1 group, N 155, EvInv marks 64, exact 64, eligible 64, unexpected 0, ms 9437
+evolve/cands/g10_B2.g first marking 44 EvInv/RtSig types, square roots of identity: [ 2, 2, [ 80, 80, 80 ] ] exact 1

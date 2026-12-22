@@ -1,0 +1,6 @@
+
+escape n,id 128 560 inv [ 24, 16, 16 ]
+n=128 input=1 visited,eligible,base,equal,common,escapeU,onlyW,allOutside [ 1, 8, 8, 8, 0, 8, 0, 0 ] cpu-ms 360
+W order 256 visited,escapeW,FcentralA,nontrivPhi,indexTwo,equal,allOutside,centralD [ 1, 8, 8, 0, 0, 8, 0, 0 ] cpu-ms 188
+not aligned n=64 group 23 Xid [ 32, 22 ] centre ranks [ 2, 3 ] fixed 2 quotient ids [ [ 8, 2 ], [ 8, 5 ] ]
+order 64 visited,pairs,cyclic,derived-cyclic,sameSoc,unalignable,lastID [ 1, 1, 0, 1, 0, 1, 23 ] cpu-ms 93

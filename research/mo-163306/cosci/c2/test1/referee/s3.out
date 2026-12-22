@@ -1,0 +1,40 @@
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in cosci/c2/test1/s3body.g:6
+ t:=EvTriples(P);; G:=t[1]{First(t[2],x->x[1]=N)[2]};;
+                                              ^
+Syntax warning: Unbound global variable in cosci/c2/test1/s3body.g:9
+ Print("ROW ",row[2]," evfail ",Filtered([1..14],i->eM[i]<>eN[i])," RtSig= ",RtSig(M)=RtSig(N)," RtTree= ",RtTree(M)=RtTree(N),
+                                                    ^^
+Syntax warning: Unbound global variable in cosci/c2/test1/s3body.g:9
+ Print("ROW ",row[2]," evfail ",Filtered([1..14],i->eM[i]<>eN[i])," RtSig= ",RtSig(M)=RtSig(N)," RtTree= ",RtTree(M)=RtTree(N),
+                                                           ^^
+ROW 53064 evfail [ 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 984
+ROW 53064 evfail [ 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 2047
+ROW 53064 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 3109
+ROW 53064 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 4375
+ROW 53064 evfail [ 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 5484
+ROW 53064 evfail [ 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 6625
+ROW 53064 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 7843
+ROW 53064 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 8906
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 9984
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 11172
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 12125
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 13281
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 14343
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 15484
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 16468
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 17547
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 18515
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 19609
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 20672
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 21812
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 22797
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 23937
+ROW 53091 evfail [ 3, 4, 9, 10, 13, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 24922
+ROW 53091 evfail [ 3, 4, 9, 10, 14 ] RtSig= false RtTree= false faithful true CPN=ZN true G-RtSig types 1 t 26015
+S3 visited 24 F-family markings (|P|=4096)

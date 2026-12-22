@@ -1,0 +1,20 @@
+SizeScreen([4000,24]);;
+Read("cosci/c2/test3/s3_res.txt");;
+Read("cosci/c2/test3/reps.txt");;
+k:=First([1..Length(res)],i->res[i][2]=5 and res[i][3][1][1]=16);;
+if k=fail then k:=First([1..Length(res)],i->res[i][2]=5); fi;
+e:=res[k][1];; Print("chosen class ",e," ",res[k][3],"\n");
+c:=Sum([1..Length(reps)],i->e[i]*reps[i])+Zero(reps[1]);;
+Ex:=Extension(B,Lm,c);; epc:=Pcgs(Ex);; n:=Length(epc);;
+W:=function(v) local s,i; s:=[]; for i in [1..n] do if v[i]<>0 then Add(s,Concatenation("a[",String(i),"]")); fi; od;
+  if s=[] then return "One(F)"; fi; return JoinStringsWithSeparator(s,"*"); end;;
+out:="cosci/c2/test3/cand_h4_frattini.g";;
+PrintTo(out,"# H4 test3 Frattini compatible ext of stem B by L, class ",k,"\n");
+AppendTo(out,"Candidate:=function()\n local F,a,c;\n F:=FreeGroup(",n,");\n a:=GeneratorsOfGroup(F);\n c:=SingleCollector(a,2);\n");
+for i in [1..n] do v:=ExponentsOfPcElement(epc,epc[i]^2); if v<>0*v then AppendTo(out," SetPower(c,",i,",",W(v),");\n"); fi; od;
+for i in [1..n] do for j in [1..i-1] do v:=ExponentsOfPcElement(epc,epc[i]^epc[j]); w:=ShallowCopy(v); w[i]:=w[i]-1;
+  if w<>0*w then AppendTo(out," SetConjugate(c,",i,",",j,",",W(v),");\n"); fi; od; od;
+AppendTo(out," return GroupByRws(c);\nend;;\n");
+Read(out);; P:=Candidate();; Print("check order ",Size(P)," rank ",RankPGroup(P)," iso to Ex (IdGroup n/a) sizes equal ",Size(P)=Size(Ex),"\n");
+QUIT;
+

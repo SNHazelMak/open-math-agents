@@ -1,0 +1,23 @@
+SizeScreen([4000,24]);;
+Skip1:=true;;
+Read("cosci/c2/gen1/hybrid.g");;
+# hybrid.g defines P1,M1,N1,B1,Q1,pr1,mn1,nn1,phq1,pg1,cls1,res1
+B:=P1;; pc:=Pcgs(B);;
+idx:=Filtered([1..Length(cls1)],i->res1[i]<>fail and res1[i][1]=8 and res1[i][2]=false);;
+Print("seed class indices ",idx,"\n");
+L0:=Representative(cls1[idx[1]]);;
+S:=RightCosets(Q1,L0);; n:=Length(S);;
+F:=GF(2);; V:=IdentityMat(n,F);;
+U:=List([2..n],i->V[1]+V[i]);;
+PermMat:=g->List(S,s->V[Position(S,s*g)]);;
+ModMat:=function(g) local T; T:=PermMat(g); return List(U,u->SolutionMat(U,u*T)); end;;
+mats:=List(pc,g->ModMat(Image(pr1,g)));;
+Lm:=GModuleByMats(mats,F);;
+Print("module dim ",Lm.dimension," irreducible? ",MTX.IsIrreducible(Lm)," indecomposable? ",MTX.IsIndecomposable(Lm),"\n");
+Print("composition factors dims ",List(MTX.CompositionFactors(Lm),x->x.dimension),"\n");
+Print("d(B) ",RankPGroup(B)," |B| ",Size(B),"\n");
+t0:=Runtime();;
+tc:=TwoCohomology(B,Lm);;
+Print(tc.isPcCohomology," ",IsMapping(tc.cohom)," ",IsRecord(tc.cohom),"\n"); if IsMapping(tc.cohom) then Print("src dim ",Dimension(Source(tc.cohom))," rng dim ",Dimension(Range(tc.cohom)),"\n"); fi; if IsRecord(tc.cohom) then Print(RecNames(tc.cohom),"\n"); fi;
+SaveTC:=tc;;
+QUIT;

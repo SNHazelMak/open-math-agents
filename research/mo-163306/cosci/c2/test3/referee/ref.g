@@ -1,0 +1,214 @@
+SizeScreen([4000,24]);;
+Skip1:=true;;
+Read("cosci/c2/gen1/hybrid.g");;
+B:=P1;; pc:=Pcgs(B);; F:=GF(2);;
+Print("REF |B| ",Size(B)," d(B) ",RankPGroup(B)," classes ",Length(cls1),"\n");
+bal:=Filtered(res1,x->x<>fail);;
+Print("REF balanced classes ",Length(bal),"\n");
+deg8:=Filtered([1..Length(cls1)],i->res1[i]<>fail and res1[i][1]=8 and res1[i][2]=false);;
+Print("REF degree-8 nontrivial-w classes ",deg8,"\n");
+if Length(deg8)<>1 then Error("seed class count"); fi;
+L0:=Representative(cls1[deg8[1]]);;
+S:=RightCosets(Q1,L0);; n:=Length(S);;
+Print("REF |S| ",n,"\n");
+V:=IdentityMat(n,F);;
+U:=List([2..n],i->V[1]+V[i]);;
+PermMat:=g->List(S,s->V[Position(S,s*g)]);;
+ModMatP:=function(T) return List(U,u->SolutionMat(U,u*T)); end;;
+ModMat:=g->ModMatP(PermMat(g));;
+mats:=List(pc,g->ModMat(Image(pr1,g)));;
+Lm:=GModuleByMats(mats,F);;
+cfs:=MTX.CompositionFactors(Lm);;
+Print("REF dim ",Lm.dimension," irr ",MTX.IsIrreducible(Lm)," indec ",MTX.IsIndecomposable(Lm)," cfdims ",List(cfs,x->x.dimension),"\n");
+Gs:=OurG(B1);;
+FixDim:=function(g)
+ local gens;
+ gens:=Concatenation(List(Pcgs(g),x->ModMat(Image(pr1,x))-IdentityMat(Lm.dimension,F)));
+ return Length(NullspaceMat(TransposedMat(gens)));
+end;;
+ComDim:=function(g)
+ return RankMat(Concatenation(List(Pcgs(g),x->ModMat(Image(pr1,x))-IdentityMat(Lm.dimension,F))));
+end;;
+Print("REF fixdims ",List(Gs,FixDim)," fixB ",FixDim(B),"\n");
+Print("REF comdims ",List(Gs,ComDim)," comB ",ComDim(B),"\n");
+Print("REF orbits ",List(Gs,g->Length(OrbitsDomain(Image(pr1,g),S,OnRight))),"\n");
+Print("REF Z in ker ",List(Gs,g->IsSubset(Kernel(pr1),Centre(g)))," Zab ",List(Gs,g->AbelianInvariants(Centre(g))),"\n");
+Print("REF L0 in Gv image ",List(Gs,g->IsSubset(Image(pr1,g),L0)),"\n");
+tc:=TwoCohomology(B,Lm);;
+Zb:=BasisVectors(Basis(Source(tc.cohom)));;
+Print("REF Z2 ",Length(Zb)," H2 ",Dimension(Range(tc.cohom)),"\n");
+nB:=Length(pc);; dL:=Lm.dimension;;
+SecE:=function(epc,b) local e; e:=ExponentsOfPcElement(pc,b); return Product([1..nB],i->epc[i]^e[i]); end;;
+Lco:=function(epc,x) local e; e:=ExponentsOfPcElement(epc,x); if not IsZero(e{[1..nB]}) then Error("not in L"); fi; return e{[nB+1..nB+dL]}*One(F); end;;
+NatL:=function(E) return Subgroup(E,Pcgs(E){[nB+1..nB+dL]}); end;;
+Lift:=function(E,X) local epc; epc:=Pcgs(E); return ClosureGroup(NatL(E),List(GeneratorsOfGroup(X),x->SecE(epc,x))); end;;
+E0:=Extension(B,Lm,Zero(Zb[1]));;
+Print("REF |E0| ",Size(E0)," lift orders ",List(Gs,X->Size(Lift(E0,X))=Size(X)*2^dL),"\n");
+ph:=ph1;;
+Print("REF phi bijective ",IsBijective(ph),"\n");
+beta:=[];;
+for O in OrbitsDomain(mn1,S,OnRight) do
+  s0:=O[1]; st:=Image(phq1,Stabilizer(mn1,s0,OnRight));
+  cand:=First(S,t->Stabilizer(nn1,t,OnRight)=st and not ForAny(beta,b->b[2]=Position(S,t)));
+  for x in O do
+    m:=RepresentativeAction(mn1,s0,x,OnRight);
+    Add(beta,[Position(S,x),Position(S,cand*Image(phq1,m))]);
+  od;
+od;;
+Print("REF beta ",Length(Set(List(beta,b->b[2]))),"\n");
+BP:=List([1..n],i->V[First(beta,b->b[1]=i)[2]]);;
+Theta:=ModMatP(BP);;
+okT:=ForAll(GeneratorsOfGroup(M1),m->Theta^-1*ModMat(Image(pr1,m))*Theta=ModMat(Image(pr1,Image(ph,m))));;
+Print("REF theta equivariant ",okT,"\n");
+mpc:=Pcgs(M1);; k:=Length(mpc);;
+npc:=List(mpc,x->Image(ph,x));;
+rels:=[];;
+for i in [1..k] do Add(rels,[i,0,ExponentsOfPcElement(mpc,mpc[i]^2)]); od;
+for i in [1..k] do for j in [1..i-1] do Add(rels,[i,j,ExponentsOfPcElement(mpc,mpc[i]^mpc[j])]); od; od;
+Print("REF relators ",Length(rels),"\n");
+EvalRel:=function(g,r)
+  local lhs,rhs;
+  if r[2]=0 then lhs:=g[r[1]]^2; else lhs:=g[r[1]]^g[r[2]]; fi;
+  rhs:=Product([1..k],t->g[t]^r[3][t]);
+  return lhs*rhs^-1;
+end;;
+TVec:=function(E)
+  local epc,gm,gn,tm,tn;
+  epc:=Pcgs(E);
+  gm:=List(mpc,x->SecE(epc,x)); gn:=List(npc,x->SecE(epc,x));
+  tm:=Concatenation(List(rels,r->Lco(epc,EvalRel(gm,r))*Theta));
+  tn:=Concatenation(List(rels,r->Lco(epc,EvalRel(gn,r))));
+  return tm-tn;
+end;;
+epc0:=Pcgs(E0);;
+gn0:=List(npc,x->SecE(epc0,x));;
+base0:=Concatenation(List(rels,r->Lco(epc0,EvalRel(gn0,r))));;
+Del:=[];;
+for i in [1..k] do for a in [1..dL] do
+  g:=ShallowCopy(gn0); g[i]:=g[i]*epc0[nB+a];
+  Add(Del,Concatenation(List(rels,r->Lco(epc0,EvalRel(g,r))))-base0);
+od; od;
+Print("REF Delta rank ",RankMat(Del),"\n");
+t0:=Runtime();;
+W:=List(Zb,z->TVec(Extension(B,Lm,z)));;
+Print("REF W time ",Runtime()-t0," rank ",RankMat(W),"\n");
+zz:=Zb[3]+Zb[17]+Zb[50];;
+Print("REF linearity ",TVec(Extension(B,Lm,zz))=W[3]+W[17]+W[50],"\n");
+ns:=NullspaceMat(Concatenation(W,Del));;
+Csp:=Filtered(TriangulizedMat(List(ns,v->v{[1..Length(Zb)]})),v->not IsZero(v));;
+Ccoc:=List(Csp,a->a*Zb);;
+img:=List(Ccoc,c->ImagesRepresentative(tc.cohom,c));;
+Print("REF compatible cocycle dim ",Length(Ccoc)," H2 dim ",RankMat(img),"\n");
+Zv:=List(Gs,g->MinimalGeneratingSet(Centre(g)));;
+Gp:=List(Gs,g->Pcgs(g));;
+Print("REF Z gens ",List(Zv,Length)," pcgs ",List(Gp,Length),"\n");
+DerVec:=function(epc,z,gp) return Concatenation(List(gp,g->Lco(epc,Comm(SecE(epc,z),SecE(epc,g))))); end;;
+Prin:=List([1..3],v->List(IdentityMat(dL,F),l->Concatenation(List(Gp[v],g->l*ModMat(Image(pr1,g))-l))));;
+Dmat:=[];; t0:=Runtime();;
+for z in Zb do
+  Ex:=Extension(B,Lm,z); epc:=Pcgs(Ex);
+  Add(Dmat,List([1..3],v->List(Zv[v],zz->DerVec(epc,zz,Gp[v]))));
+od;;
+Print("REF delta data time ",Runtime()-t0,"\n");
+PB:=List([1..3],v->BasisVectors(Basis(VectorSpace(F,Prin[v]))));;
+PC:=List([1..3],v->BaseSteinitzVectors(IdentityMat(Length(Prin[v][1]),F),PB[v]).factorspace);;
+Print("REF prin dims ",List(PB,Length)," quot widths ",List(PC,Length)," buggy width ",Length(Gp[1])*dL-dL,"\n");
+Quot:=function(v,x) return SolutionMat(Concatenation(PB[v],PC[v]),x){[Length(PB[v])+1..Length(x)]}; end;;
+FL:=List([1..Length(Zb)],function(j) return Concatenation(List([1..3],v->Concatenation(List([1..Length(Zv[v])],i->Quot(v,Dmat[j][v][i]))))); end);;
+Print("REF delta rank ",RankMat(FL)," coboundary check ",RankMat(List(BasisVectors(Basis(Kernel(tc.cohom))),b->SolutionMat(Zb,b)*FL)),"\n");
+Ranks:=function(x)
+ local pos,rk,v,w,m;
+ pos:=0; rk:=[];
+ for v in [1..3] do
+  w:=Length(PC[v]);
+  m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]});
+  pos:=pos+Length(Zv[v])*w; Add(rk,RankMat(m));
+ od; return rk; end;;
+RanksBug:=function(x)
+ local pos,rk,v,w,m,need;
+ pos:=0; rk:=[];
+ for v in [1..3] do
+  w:=Length(Gp[v])*dL-dL; need:=Length(Zv[v])*w;
+  if pos+need>Length(x) then return fail; fi;
+  m:=List([1..Length(Zv[v])],i->x{[pos+(i-1)*w+1..pos+i*w]});
+  pos:=pos+need; Add(rk,RankMat(m));
+ od; return rk; end;;
+sel:=[];; imv:=[];;
+for j in [1..Length(Zb)] do if RankMat(Concatenation(imv,[FL[j]]))>Length(imv) then Add(imv,FL[j]); Add(sel,j); fi; od;;
+Print("REF delta image dim ",Length(sel),"\n");
+cnt:=[];; t0:=Runtime();;
+for e in Tuples([0,1]*One(F),Length(sel)) do Add(cnt,Ranks(e*imv)); od;;
+Print("REF correct triples ",Collected(cnt)," time ",Runtime()-t0,"\n");
+cond:=Number(cnt,rk->rk[2]=rk[1]+2 and rk[3]=rk[1]);;
+Print("REF condition count ",cond," of ",Length(cnt),"\n");
+bugcnt:=[];;
+for e in Tuples([0,1]*One(F),Length(sel)) do
+  rb:=RanksBug(e*imv);
+  if rb<>fail then Add(bugcnt,rb); fi;
+od;;
+Print("REF buggy triples defined ",Length(bugcnt),"\n");
+if Length(bugcnt)>0 then
+  Print("REF buggy collected ",Collected(bugcnt),"\n");
+  Print("REF buggy condition ",Number(bugcnt,rk->rk[2]=rk[1]+2 and rk[3]=rk[1]),"\n");
+fi;
+Reset(GlobalMersenneTwister,19);;
+okz:=0;; mism:=0;; tried:=0;; strictFail:=0;; eqBoth:=0;; seen:=[];; liftem:=0;;
+t0:=Runtime();;
+while Runtime()-t0<120000 and tried<24 do
+  tried:=tried+1;
+  c:=List(Zb,z->Random(F));
+  Ex:=Extension(B,Lm,c*Zb);
+  Gt:=List(Gs,X->Lift(Ex,X));
+  de:=RankPGroup(Ex);
+  dd:=List(Gt,RankPGroup);
+  zs:=List(Gt,X->Size(Centre(X)));
+  predR:=Ranks(c*FL);
+  predZ:=List([1..3],v->2^(FixDim(Gs[v])+Length(Zv[v])-predR[v]));
+  predOld:=List([1..3],v->2^([1,2,1][v]+Length(Zv[v])-predR[v]));
+  if zs=predZ then okz:=okz+1; else mism:=mism+1; Print("REF Z-MIS ",zs," pred ",predZ," old ",predOld," ranks ",predR," d ",de," ",dd,"\n"); fi;
+  if dd[2]<Maximum(dd[1],dd[3]) then Print("REF D-ORDER-FAIL ",de," ",dd,"\n"); fi;
+  if dd[2]=Maximum(dd[1],dd[3]) and de<>7 then strictFail:=strictFail+1; Print("REF STRICT-FAIL ",de," ",dd," Z ",zs,"\n"); fi;
+  if dd[1]=dd[2] and dd[2]=dd[3] and Length(Set(zs))=1 then eqBoth:=eqBoth+1; Print("REF EQUAL-BOTH ",de," ",dd," ",zs,"\n"); fi;
+  Add(seen,[de,dd]);
+  if not ForAll(Gt,X->Size(X)=Size(Gs[1])*2^dL or true) then liftem:=liftem+1; fi;
+  if Number(Gt,X->Size(X)=Size(Gs[1])*2^(dL))<3 then liftem:=liftem+1; Print("REF LIFT-ORDER ",List(Gt,Size),"\n"); fi;
+od;;
+Print("REF samples ",tried," Z-formula ok ",okz," mismatches ",mism," strict fails ",strictFail," equal both ",eqBoth," lift mismatches ",liftem,"\n");
+Print("REF d patterns ",Collected(seen),"\n");
+reps:=[];; im2:=[];;
+for c in Ccoc do v:=ImagesRepresentative(tc.cohom,c); if RankMat(Concatenation(im2,[v]))>Length(im2) then Add(im2,v); Add(reps,c); fi; od;;
+Print("REF compat reps ",Length(reps),"\n");
+if Length(reps)<=12 then
+  cz:=[];; diffs:=[];; deq:=0;; t0:=Runtime();;
+  for e in Tuples([0,1]*One(F),Length(reps)) do
+    cc:=Sum([1..Length(reps)],i->e[i]*reps[i]);
+    Ex:=Extension(B,Lm,cc);
+    Gt:=List(Gs,X->Lift(Ex,X));
+    zs:=List(Gt,X->Size(Centre(X)));
+    rk:=Ranks(SolutionMat(Zb,cc)*FL);
+    Add(cz,zs); Add(diffs,rk[2]-rk[1]);
+    if Length(Set(List(Gt,RankPGroup)))=1 and Length(Set(zs))=1 then deq:=deq+1; fi;
+  od;;
+  Print("REF compat centres ",Collected(cz)," diffs ",Collected(diffs)," equal-both ",deq," time ",Runtime()-t0,"\n");
+else
+  Print("REF compat dim too big\n");
+fi;
+G2b:=Image(pr1,Gs[2]);;
+Splus:=Filtered([1..n],i->Representative(S[i]) in G2b);;
+Print("REF |S+| ",Length(Splus),"\n");
+f0:=List(U,u->Sum(u{Splus}));;
+Print("REF f0 invariant ",ForAll(mats,m->m*f0=f0)," nonzero ",not IsZero(f0),"\n");
+chk:=List([1..3],v->0);; t0:=Runtime();;
+for z in Zb do
+  Ex:=Extension(B,Lm,z); epc:=Pcgs(Ex); Ls:=NatL(Ex);
+  for v in [1..3] do
+    Fr:=Intersection(FrattiniSubgroup(Lift(Ex,Gs[v])),Ls);
+    if ForAll(GeneratorsOfGroup(Fr),x->IsZero(Lco(epc,x)*f0)) then chk[v]:=chk[v]+1; fi;
+  od;
+od;;
+Print("REF f0 hits ",chk," of ",Length(Zb)," time ",Runtime()-t0,"\n");
+Read("cosci/c2/test3/cand_h4_frattini.g");;
+P:=Candidate();;
+Print("REF cand |P| ",Size(P)," d ",RankPGroup(P),"\n");
+Print("REF DONE\n");
+QUIT;

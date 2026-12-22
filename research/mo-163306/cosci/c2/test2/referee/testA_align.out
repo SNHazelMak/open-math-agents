@@ -1,0 +1,4 @@
+n=16 visited,eligibleP,pairTests,FAILS,cyclicCentreTests,higherRankRTests [ 14, 9, 36, 0, 19, 12 ] lastid 14 cpu-ms 203
+n=32 visited,eligibleP,pairTests,FAILS,cyclicCentreTests,higherRankRTests [ 51, 35, 1631, 0, 681, 567 ] lastid 51 cpu-ms 4875
+n=64 visited,eligibleP,pairTests,FAILS,cyclicCentreTests,higherRankRTests [ 262, 169, 25406, 0, 1742, 22340 ] lastid 263 cpu-ms 82094
+n=128 visited,eligibleP,pairTests,FAILS,cyclicCentreTests,higherRankRTests [ 1674, 747, 57630, 0, 11380, 39169 ] lastid 1675 cpu-ms 331234

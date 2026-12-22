@@ -1,0 +1,10 @@
+Syntax warning: Unbound global variable in cosci/c2/test2/referee/testC_adjoin.g:12
+    if ForAll(GeneratorsOfGroup(K),k->Comm(s,k) in Centre(G)) then
+                                                          ^
+n=32 groups,adjoinTests,g3FAIL,agemoTests,agemoFAIL [ 44, 1248, 0, 491, 0 ]
+n=64 groups,adjoinTests,g3FAIL,agemoTests,agemoFAIL [ 300, 10279, 0, 3693, 0 ]
+n=128 groups,adjoinTests,g3FAIL,agemoTests,agemoFAIL [ 2613, 121925, 0, 34327, 0 ]
+Error, Variable: 'X' is read only
+not in any function at cosci/c2/test2/referee/testC_adjoin.g:26
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

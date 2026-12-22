@@ -1,0 +1,40 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:216
+  P := Candidate();
+       ^^^^^^^^^
+A1621 |P| 2048 class M N 4 5
+A1621 H5: EvInv H_v pairwise equal [ true, false, false ]
+A1621 H5: IdGroup H_v [ [ 256, 14768 ], [ 256, 14768 ], [ 256, 14773 ] ] IdGroup G_v n/a size 1024
+A1621 H5: H_v invariants [ [ [ 2, 2, 2, 4 ], [ 2 ], [ 256, 8, 2, 1 ], 128 ], [ [ 2, 2, 2, 4 ], [ 2 ], [ 256, 8, 2, 1 ], 128 ], [ [ 2, 2, 2, 4 ], [ 2 ], [ 256, 8, 2, 1 ], 128 ] ]
+A1621 H9: rank Phi(M)^ab, Phi(N)^ab [ 4, 3 ] Phi^ab [ [ 2, 2, 2, 2 ], [ 2, 2, 2 ] ]
+A1621 H7: Z(P) [ 2 ] Z(P)<=D true orders in Z(P) outside D [  ]
+A1621 H7: #C4-kernels M' with M'N=P and M'cap N=D 4
+A1621 LCS M [ 512, 16, 4, 2, 1 ] N [ 512, 16, 8, 4, 2, 1 ] G [ [ 1024, 32, 8, 4, 2, 1 ], [ 1024, 32, 8, 4, 2, 1 ], [ 1024, 32, 8, 4, 2, 1 ] ]
+A1621 Z M N [ 2 ] [ 2 ]
+H12 A1621 |gamma5(N)| 2 normal true |P/g5| 1024
+A53064 |P| 4096 class M N 4 5
+A53064 H5: EvInv H_v pairwise equal [ true, false, false ]
+A53064 H5: H_v sizes [ 512, 512, 512 ]
+A53064 H5: H_v invariants [ [ [ 2, 2, 2, 2, 4 ], [ 4 ], [ 512, 8, 2, 1 ], 256 ], [ [ 2, 2, 2, 2, 4 ], [ 4 ], [ 512, 8, 2, 1 ], 256 ], [ [ 2, 2, 2, 2, 4 ], [ 4 ], [ 512, 8, 2, 1 ], 256 ] ]
+A53064 H9: rank Phi(M)^ab, Phi(N)^ab [ 4, 3 ] Phi^ab [ [ 2, 2, 2, 2 ], [ 2, 2, 2 ] ]
+A53064 H7: Z(P) [ 4 ] Z(P)<=D true orders in Z(P) outside D [  ]
+A53064 H7: #C4-kernels M' with M'N=P and M'cap N=D 4
+A53064 LCS M [ 1024, 16, 4, 2, 1 ] N [ 1024, 16, 8, 4, 2, 1 ] G [ [ 2048, 32, 8, 4, 2, 1 ], [ 2048, 32, 8, 4, 2, 1 ], [ 2048, 32, 8, 4, 2, 1 ] ]
+A53064 Z M N [ 4 ] [ 4 ]
+H12 A53064 |gamma5(N)| 2 normal true |P/g5| 2048
+H5 53064 iso H1 H2 true
+stem marking found true
+STEM |P| 4096 class M N 3 3
+STEM H5: EvInv H_v pairwise equal [ false, true, false ]
+STEM H5: H_v sizes [ 512, 512, 512 ]
+STEM H5: H_v invariants [ [ [ 2, 2, 2, 8 ], [ 2, 2, 2, 2 ], [ 512, 8, 2, 1 ], 64 ], [ [ 2, 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 2, 2 ], [ 512, 4, 1 ], 256 ], [ [ 2, 2, 2, 8 ], [ 2, 2, 2, 2 ], [ 512, 8, 2, 1 ], 64 ] ]
+STEM H9: rank Phi(M)^ab, Phi(N)^ab [ 4, 4 ] Phi^ab [ [ 2, 2, 2, 4 ], [ 2, 2, 2, 4 ] ]
+STEM H7: Z(P) [ 2, 2, 2 ] Z(P)<=D true orders in Z(P) outside D [  ]
+STEM H7: #C4-kernels M' with M'N=P and M'cap N=D 4
+STEM LCS M [ 1024, 16, 2, 1 ] N [ 1024, 16, 2, 1 ] G [ [ 2048, 64, 8, 1 ], [ 2048, 16, 2, 1 ], [ 2048, 64, 8, 1 ] ]
+STEM Z M N [ 2, 2, 2, 2 ] [ 2, 2, 2, 2 ]
+stem |gamma3(G_v)| [ 8, 2, 8 ]
+H12 stem odd gamma3 normal in P true |S/odd| 2048
+H12 compare quotients (stem/odd vs A53064/g5): ab [ 2, 2, 2, 2, 4 ] [ 2, 2, 2, 2, 4 ] rank 5 5 LCS [ 2048, 32, 4, 1 ] [ 2048, 32, 4, 2, 1 ] Z [ 2, 2, 4 ] [ 2, 2 ]
+H5 stem: H_v EvInv eq [ false, true, false ]
+visited 3 candidate groups
