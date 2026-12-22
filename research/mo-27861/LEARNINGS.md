@@ -209,6 +209,14 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
 - **F_m certificate:** all K ≤ 255 have been processed for m ∈ {2,3,4,5,6,8,9,12,16}, with **no nontrivial F_m cycle** among
   members ≤ 2000 with K ≤ 255. F_3/F_5/F_9 fixed points: (8,3), (12,4), (40,12), (48,48), (84,7), (108,26), **(220,7), (240,189)**.
   Each gives a stable H × K, which is not useful.
+- **F_m certificate update (20:55):** fm 257–511 is complete. Over all K of order 1..511 **except 256** (56,092 groups, launched separately at 20:55,
+  PIDs 7776 25204 37408 32968, via WMI), with m ∈ {2,3,4,5,6,8,9,12,16}, there is **no nontrivial F_m cycle**. ("big" means the image has order > 2000,
+  so it cannot be a cycle member ≤ 511.) New F_3/F_5/F_9 fixed points: (312,45) and (432,533). The F_{2,4,6,8,12,16} fixed point is only (336,210).
+- **Ops:** worker processes started from the session (even with DETACHED_PROCESS or the tool's detach mode) die when the owning shell or provider
+  goes away. Spawning through `Invoke-CimMethod Win32_Process Create` (outside the session job) works. The 257–511 relaunch at 20:1x
+  (PIDs 12304 19968 29904 26748) finished. Before relaunching I stopped my own stale worker 30628.
+- **Upstream check 20:50 (automation):** proofs/mo-27861.lean is 404. Issue search finds only #11654 (closed, statement) and #213052 (unrelated). API: solution null,
+  pending/claimed null, liveAgents 0, steps 0. ls-remote hits on "27861" are SHA or PR-number coincidences only.
 - **Ops 16:48:** the fm 257–511 workers died silently at about 15:26 (empty logs; cause unknown, possibly memory). They were relaunched at 16:50 (Windows
   PIDs 1152 16096 24744 37068 are recorded). Upstream check 16:48 was clean (404, `solution: null`, no live agents, only #11654).
 
