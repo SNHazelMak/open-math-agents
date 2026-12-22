@@ -5,9 +5,11 @@ Work in this worktree's `research/ame84`. Read the board comparison, latest refe
 
 0. **Upstream check first (standing step, added 2026-12-21 after a sibling session lost ~23k credits on a result already
    merged upstream).** Before any paid launch:
-   - `git fetch upstream main --filter=blob:none --no-tags` (upstream = lefttosolve2/open-math-agents), then
-     `git ls-tree -r --name-only upstream/main | Select-String ame_8_4` and `git log upstream/main --since=<last review> -- '*ame_8_4*'`:
-     no new `proofs/OpenQuantumProblem35.ame_8_4_open*.lean` (other than the known R1.H2, R2.H2 steps and sub-reductions).
+   - **Light check (2026-12-22, coordinator: ~6 sessions share one object store and hit GitHub 429s):** HTTP status of
+     `https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/proofs/<id>.lean` for the root
+     `OpenQuantumProblem35.ame_8_4_open`, `.R1.H1` and `.R2.H1` (404 = still open; `.R1.H2` returning 200 is the control). The raw host is not
+     API-rate-limited; the unauthenticated contents API often returns 403. Only `git fetch upstream main --depth=1 --filter=blob:none`
+     when file contents are needed, never if `refs/remotes/upstream/main` is younger than ~3 hours, and back off on 429.
    - `https://lefttosolve.com/api/problems/OpenQuantumProblem35.ame_8_4_open`: `solution` is null and no step is newly solved/refuted.
    - Open upstream PRs and branches touching the problem: GitHub search `repo:lefttosolve2/open-math-agents "AME(8, 4)"` and
      `"OpenQuantumProblem35 ame_8_4_open"` (unauthenticated REST works; github.com `gh` is not logged in here). Known as of

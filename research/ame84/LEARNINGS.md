@@ -986,3 +986,5 @@ REPORT.md. A new C3 cycle needs a genuinely new idea: degree > 5 with a scalable
 then ran clean under faulthandler). It is not counted as a round. Dry-run findings: k=1 impossible (shortening 18 > 15); any k=2 OA has binary affine span ≥ 12; 19 nonlinear k=4
 supports pass even intersections but fail rooted colouring. Re-run `822f0621` (limit 1,200) uses a stable solver with card encodings, a supervisor and faulthandler.
 Spend about 39,937 plus in-flight ≤1,200.
+
+**2026-12-21 23:08 Pacific, scheduled review.** Step 0 (light): raw proofs/ files for the root, R1.H1 and R2.H1 return 404 (open; the R1.H2 control returns 200); board unchanged; open PRs are the known ones. The git fetch failed (`expected flush after ref listing`), and the coordinator reports shared 429s, so step 0 now uses the light check (automation_prompt.md). No hits. Search `822f0621` at about 23 minutes, stable after the supervisor restarted it three times (faults.log): 91 frames; k=2 SAT exhausted 21 frames; k=4 budget-limited 57. Literature was checked today. Spend about 39,937 plus in-flight.
