@@ -1023,3 +1023,8 @@ minimum distance ≥ 4 and ≤ 4 binary periods (period dimensions 5 and 6 are e
 Spend about 41,367 plus in-flight (cosci ≤1,500, k2-close ≤900).
 
 **2026-12-22 07:12 Pacific, scheduled review.** Step 0 (light): raw proofs/ for the root, R1.H1 and R2.H1 return 404 (the R1.H2 control returns 200); board unchanged; open PRs are the known ones. No hits. The cosci tournament `0b78dd0f` is in its ranking phase (Opus ranker). The k2-close compute `0a3cb651` is in agent setup, with no ledger yet. Spend about 41,367 plus in-flight.
+
+**2026-12-22 ~08:45 Pacific: cosci tournament `0b78dd0f` complete (1,007 credits; GPT-6.3 Astra generator; pilots in notes/cosci/0b78dd0f/pilot/).** The top 2 hypotheses:
+- **H22 magnetic-cube sector:** an order-32 group of "magnetic" cube translations on F4 words (non-scalar central extension; 2,080 orbits). Its seed is a graph state with 32 of 35 cuts exactly flat and 3 bad cuts at √15. Noise starts reach only the 0.733 floor, so the plan screens finite character lifts of the bad cuts.
+- **H12 layered PTM zeros:** two weight-≥5 qubit stabilizer codes coupled by a non-Clifford W ∈ U(2^k). AME in this family ⇔ the PTM of W vanishes on 35 rectangles. Pilot: k=3 reached 0.753; k=2 is undecided.
+Launched approach #10 round 1 as `00869ead` (h22 on Opus 5.5, h12 on GPT-6.3 Astra, 55 minutes, limit 2,000). Spend about 42,374 plus in-flight (≤2,000 + k2-close ≤900).
