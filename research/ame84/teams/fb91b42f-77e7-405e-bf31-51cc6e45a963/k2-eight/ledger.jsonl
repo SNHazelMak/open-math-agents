@@ -1,0 +1,621 @@
+{"frame": "0-00001", "basis": [], "time": 1797988529.7518756, "result": "open", "reason": "proof_pending", "conflicts": 308772, "proof": "proof-0-00001-1797988269306675600.drat.gz"}
+{"frame": "1-00001", "basis": [21845], "time": 1797988529.7604291, "source": "k2-eight", "method": "CaDiCaL195", "budget": 10000000, "result": "checked_UNSAT", "reason": "drat_verified", "proof": "proof-1-00001-1797985158986585500.drat.gz", "proof_hash": "fe72c748e9944bb41f17693b8d0e8d6139a527c0dc7fb3284f1687156f5ce2f6", "cnf_hash": "31f1fa1cc40ae8384c1ba80c03922f830f5961e0e77ae66284616c588513d2a7", "conflicts": 459081}
+{"frame": "1-00002", "basis": [5461], "time": 1797988529.7666264, "result": "open", "reason": "queued", "prior_conflicts": 459595}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797988529.7733624, "result": "open", "reason": "queued", "prior_conflicts": 629602}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797988529.7803576, "result": "open", "reason": "queued", "prior_conflicts": 614553}
+{"frame": "2-00003", "basis": [5461, 10922], "time": 1797988529.7862518, "source": "k2-eight", "method": "CaDiCaL195", "budget": 10000000, "result": "checked_UNSAT", "reason": "drat_verified", "proof": "proof-2-00003-1797981238113066200.drat.gz", "proof_hash": "4b3393281d163401d6422fcbfc48346febd25e1d1fb5ff16b4eee475427a9d76", "cnf_hash": "5d3ef0038cfc645d293d9be78ba105cc45f647835b373fab1b159c1265f1ce43", "conflicts": 203358}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797988529.7932534, "result": "open", "reason": "queued", "prior_conflicts": 275063}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797988529.7986383, "result": "open", "reason": "queued", "prior_conflicts": 339579}
+{"frame": "0-00001", "basis": [], "time": 1797989303.9451325, "conflicts": 308772, "result": "checked_UNSAT", "reason": "drat_verified", "rc": 0, "proof": "proof-0-00001-1797988269306675600.drat.gz", "proof_hash": "90b8829e08f515cb67d75dee2669374e0f74a4177378060642e43ee19b24baf2", "cnf_hash": "cdd718f9d4451a579ec5a88a39ca44d286201a109c50b43d8e5a728844256077"}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989350.2159908, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 10004}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989399.0939705, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 20004}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989425.4628527, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 30004}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989470.075342, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 40006}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989499.7933667, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 50007}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989524.0025127, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 60009}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989575.2726645, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 70010}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989602.0678377, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 80012}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989621.4873116, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 90012}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989644.2546537, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 100015}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989676.6790183, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 110016}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989726.7488587, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 120016}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989753.3308542, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 130017}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989785.845531, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 140019}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989812.8636928, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 150021}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989836.5564468, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 160024}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989855.7050257, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 170026}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989899.2773461, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 180026}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989918.9311562, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 190026}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989933.100999, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 200027}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989964.1598535, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 210027}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797989992.4376826, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 220028}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990019.2194383, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 230029}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990045.396302, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 240034}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990121.7307985, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 250038}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990144.7397063, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 260038}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990158.5813854, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 270038}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990179.824798, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 280041}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990194.8906205, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 290041}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990207.61961, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 300042}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990221.1824245, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 310045}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990236.6323142, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 320045}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990288.1463845, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 330046}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990305.8736022, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 340046}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990316.3243513, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 350046}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990330.9739141, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 360046}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990341.607417, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 370048}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990352.6965473, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 380048}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990369.23114, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 390048}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990382.5895674, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 400048}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990395.0708895, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 410048}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990406.6097178, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 420049}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990442.002405, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 430051}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990456.9622545, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 440051}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990473.1053495, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 450051}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990499.4389327, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 460052}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990513.779777, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 470053}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990528.5416985, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 480054}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990544.0254734, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 490054}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990559.6657367, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 500055}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990575.5124223, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 510056}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990592.978823, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 520056}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990615.3995492, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 530056}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990662.7239652, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 540056}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990682.2562423, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 550057}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990697.169991, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 560057}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990712.8727815, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 570057}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990731.6396723, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 580058}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990746.298927, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 590058}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990770.6279163, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 600061}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990785.2974663, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 610062}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990802.1303093, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 620063}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990816.6475635, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 630063}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990831.9642022, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 640063}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990875.1433666, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 650064}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990891.3155525, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 660065}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990906.8692558, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 670065}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990934.2419176, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 680066}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990950.7902186, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 690067}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990965.1899078, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 700069}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797990983.1097505, "result": "open", "reason": "proof_pending", "proof": "proof-2-00001-1797990973346285500.drat.gz", "conflicts": 705693}
+{"frame": "2-00001", "basis": [21845, 43690], "time": 1797991547.0159492, "method": "CaDiCaL195", "budget": 10000000, "options": {}, "result": "checked_UNSAT", "reason": "drat_verified", "rc": 0, "proof": "proof-2-00001-1797990973346285500.drat.gz", "proof_hash": "fc5252c9b117ef2dd04db492e81035d34d31c223dcd77cffb7dc6d7d3450f954", "cnf_hash": "fc5089ff4f8e52bd175d171735ef0b4bd2eb69d5f23da6d9ad8cb821492fdf8a", "conflicts": 705693}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991586.659745, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 10000}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991630.0806503, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 20000}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991646.9399312, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 30000}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991684.3178744, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 40000}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991697.9043996, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 50002}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991717.6327658, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 60002}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991731.6450908, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 70002}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991770.637835, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 80002}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991784.2327974, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 90003}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991800.2569375, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 100003}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991827.465412, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 110003}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991869.633735, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 120003}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991886.7129834, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 130003}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991901.8493829, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 140003}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991922.2603083, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 150004}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991939.2365718, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 160004}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797991964.4377587, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 170004}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992001.8494947, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 180004}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992023.1423244, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 190004}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992037.5930133, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 200005}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992052.461019, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 210005}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992065.750679, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 220005}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992085.679092, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 230006}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992099.2821617, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 240006}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992137.732425, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 250011}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992161.1674454, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 260012}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992179.6690698, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 270012}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992201.3052094, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 280012}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992214.6202106, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 290014}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992229.2906415, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 300016}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992245.2419071, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 310016}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992259.6186967, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 320017}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992282.893406, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 330022}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992325.5734975, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 340022}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992341.195606, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 350024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992358.1883245, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 360024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992373.260384, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 370024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992389.724526, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 380024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992409.0845034, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 390024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992429.919253, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 400024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992450.9558575, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 410024}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992466.5701268, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 420025}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992502.0254943, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 430025}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992515.565923, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 440027}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992532.601606, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 450028}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992557.2060454, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 460028}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992570.8718698, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 470028}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992587.9156122, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 480028}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992607.6953187, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 490029}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992622.1100106, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 500029}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992637.3021932, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 510030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992654.561288, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 520030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992673.8985066, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 530030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992711.4427328, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 540030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992729.313891, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 550030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992747.6929452, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 560030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992764.5507536, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 570030}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992779.4095705, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 580031}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992800.1678433, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 590033}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992822.546799, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 600034}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992838.9376986, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 610035}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992855.3656378, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 620035}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992870.4126196, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 630035}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992886.9103863, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 640035}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992920.8311887, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 650038}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992937.9999645, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 660039}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992954.1174376, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 670042}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992979.9084847, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 680042}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797992995.1764894, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 690042}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993010.4249854, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 700042}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993027.7815757, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 710042}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993044.4336188, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 720043}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993059.3211017, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 730044}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993076.731733, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 740044}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993096.2242978, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 750045}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993112.5677629, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 760045}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993136.5600512, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 770046}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993174.409777, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 780047}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993194.5993917, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 790048}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993210.5109468, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 800051}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993227.92301, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 810051}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993243.4146965, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 820052}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993261.4661973, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 830053}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993276.3898845, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 840054}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993294.7643163, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 850055}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993319.1819513, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 860056}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993337.647618, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 870057}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993352.759914, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 880058}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993370.1213248, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 890058}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993386.318809, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 900059}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993411.477585, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 910059}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993430.1187444, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 920060}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993466.4705691, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 930061}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993484.1526382, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 940061}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993511.981847, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 950063}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993529.7031698, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 960063}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993545.434887, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 970063}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993562.337888, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 980063}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993578.2879584, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 990063}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993594.6793387, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1000064}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993611.601796, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1010066}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993629.429269, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1020068}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993645.9375458, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1030068}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993663.392778, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1040068}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993686.9495447, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1050068}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993704.001467, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1060069}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993721.4957423, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1070070}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993756.3377051, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1080070}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993772.9793289, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1090070}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993790.1232834, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1100071}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993806.0110981, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1110073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993822.238445, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1120073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993840.9648402, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1130073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993854.9908834, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1140073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993868.2830157, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1150073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993890.0466998, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1160073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993904.301619, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1170073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993924.9757545, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1180073}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993945.791023, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1190077}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993946.7747946, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1190578}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993947.684412, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1191078}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993948.7702377, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1191580}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993949.7661848, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1192082}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993950.4074557, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1192582}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993951.2363257, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1193082}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993952.1309144, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1193582}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993953.072859, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1194083}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993954.0479574, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1194585}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993955.219421, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1195085}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993956.1738808, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1195585}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993957.347491, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1196087}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993958.6046903, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1196589}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993959.460895, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1197089}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993960.3627958, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1197589}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993961.154262, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1198090}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993962.2315605, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1198590}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993963.4082644, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1199091}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993964.440233, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1199592}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993965.4367754, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1200093}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993967.4993527, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1200593}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993968.103398, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1201093}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993968.9294643, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1201593}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993969.9937909, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1202093}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993970.7231903, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1202595}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993971.5664558, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1203096}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993972.400219, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1203597}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993973.2034066, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1204097}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993974.0691025, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1204597}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993974.9182348, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1205099}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993975.6440425, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1205599}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993976.6977918, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1206099}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993977.8367732, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1206599}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993978.9771333, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1207099}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993979.9134195, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1207599}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993980.8009338, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1208107}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993982.0991876, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1208608}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993982.7795558, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1209108}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993983.443744, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1209609}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993984.139107, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1210111}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993985.0911412, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1210612}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993986.0317626, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1211114}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993987.6158674, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1211615}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1797993987.857759, "method": "CaDiCaL195", "budget": 10000000, "options": {}, "result": "open", "reason": "deadline", "conflicts": 1211615}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994029.6922772, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 10000}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994082.400718, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 20001}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994108.882064, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 30001}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994157.2881203, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 40004}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994180.0795588, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 50004}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994209.4295201, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 60004}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994234.3076723, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 70004}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994284.5165677, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 80004}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994310.5726626, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 90004}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994337.4856756, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 100005}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994368.6242592, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 110008}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994417.3472447, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 120010}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994443.2602026, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 130011}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994476.3395123, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 140011}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994503.659865, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 150013}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994533.8035681, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 160015}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994562.028223, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 170015}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994626.2899625, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 180016}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994657.5495958, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 190020}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994689.1154413, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 200020}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994728.1680312, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 210020}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994765.2374125, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 220021}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994815.5966043, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 230021}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994855.622613, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 240021}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994926.5561674, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 250021}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994960.9226034, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 260024}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797994992.4241152, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 270025}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995033.7669432, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 280026}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995070.2275536, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 290026}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995104.451315, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 300026}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995137.1295836, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 310026}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995173.50321, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 320029}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995218.749104, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 330030}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995296.4382968, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 340031}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995335.791683, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 350032}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995373.3555198, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 360032}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995413.0855687, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 370034}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995455.9133744, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 380034}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797995489.2368715, "result": "open", "reason": "proof_pending", "proof": "proof-2-00011-1797995480860863700.drat.gz", "conflicts": 386283}
+{"frame": "2-00011", "basis": [17749, 21162], "time": 1797996788.435779, "method": "CaDiCaL195", "budget": 10000000, "options": {}, "result": "checked_UNSAT", "reason": "drat_verified", "rc": 0, "proof": "proof-2-00011-1797995480860863700.drat.gz", "proof_hash": "f2bd131e4317bdba7b8edabaa924dabd9b53dbc69d0f19975335e83aefb0c14f", "cnf_hash": "c758b5e3bf0de2bb0d19721ad768b0ed27948fe0ba63f5588fc04b2c582600f8", "conflicts": 386283}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797996837.2899344, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 10003}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797996894.2183278, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 20005}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797996918.5327353, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 30005}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797996960.7418056, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 40006}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797996986.1214736, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 50006}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997009.8273995, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 60007}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997025.3661354, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 70007}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997090.5745056, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 80008}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997106.32296, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 90008}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997124.853633, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 100009}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997151.5437868, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 110009}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997210.0291693, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 120009}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997228.5622232, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 130009}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997258.14691, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 140010}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997299.1150672, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 150010}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997348.9240983, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 160010}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997401.4779952, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 170011}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997481.9377532, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 180014}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997513.228173, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 190014}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997541.022791, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 200015}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997582.896309, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 210015}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997617.4010525, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 220016}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997660.0527012, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 230017}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997690.2011445, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 240017}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997747.7984602, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 250018}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997777.9264925, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 260019}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997808.4894662, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 270020}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997844.6820188, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 280025}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997874.665106, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 290028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997909.7882037, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 300028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997941.2477927, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 310028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997962.3561592, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 320028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797997987.4633765, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 330031}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998050.6822102, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 340031}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998089.2769704, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 350031}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998127.7880998, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 360031}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998154.3879004, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 370031}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998177.5904698, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 380033}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998213.6867607, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 390036}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998244.2029443, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 400036}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998274.0179818, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 410036}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998300.1104686, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 420038}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998348.449448, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 430040}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998377.9115884, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 440042}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998406.1728227, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 450047}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998442.5030084, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 460048}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998465.5202441, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 470048}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998476.5168378, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 480049}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998493.4082856, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 490050}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998508.4485035, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 500050}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998535.183735, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 510053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998559.549624, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 520053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998589.9947383, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 530053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998638.3524716, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 540053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998670.4114323, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 550053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998694.9269195, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 560053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998711.5721145, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 570053}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998729.2016413, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 580055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998754.0012403, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 590055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998789.4934418, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 600055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998814.71414, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 610055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998836.932067, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 620055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998857.0492518, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 630055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998880.0648978, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 640056}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998897.167371, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 650056}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998928.9617872, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 660059}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998941.8999352, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 670059}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998964.342745, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 680060}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797998985.1381016, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 690060}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999015.2487757, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 700060}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999047.3056839, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 710062}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999080.283911, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 720062}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999099.9852066, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 730064}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999118.0480459, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 740065}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999137.3279157, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 750066}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999151.887022, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 760067}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999176.5251753, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 770069}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999177.3442514, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 770569}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999178.2238162, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 771070}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999179.0594149, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 771570}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999179.956868, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 772070}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999180.8822446, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 772571}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999181.9390862, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 773071}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999182.8115318, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 773572}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999183.7447324, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 774072}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999184.6093829, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 774573}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999185.3839126, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 775073}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999186.5856338, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 775573}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999187.4893503, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 776073}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999188.413858, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 776574}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999189.2916431, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 777075}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999189.9089246, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 777577}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999190.5195465, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 778077}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999191.1959865, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 778578}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999191.842105, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 779079}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999192.477897, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 779582}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999193.1267734, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 780082}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999193.7233357, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 780582}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999216.8597994, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 781085}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999217.8926444, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 781585}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999219.031792, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 782085}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999220.899551, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 782587}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999222.9225798, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 783090}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999224.5023196, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 783590}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999226.107251, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 784091}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999227.9248343, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 784592}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999229.0112333, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 785093}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1797999229.3619344, "method": "CaDiCaL195", "budget": 10000000, "options": {}, "result": "open", "reason": "deadline", "conflicts": 785093}
+{"frame": "1-00002", "basis": [5461], "time": 1797999294.1713827, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 10001}
+{"frame": "1-00002", "basis": [5461], "time": 1797999367.8274784, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 20001}
+{"frame": "1-00002", "basis": [5461], "time": 1797999394.4364645, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 30004}
+{"frame": "1-00002", "basis": [5461], "time": 1797999458.8047197, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 40012}
+{"frame": "1-00002", "basis": [5461], "time": 1797999487.9270177, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 50013}
+{"frame": "1-00002", "basis": [5461], "time": 1797999504.4972467, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 60014}
+{"frame": "1-00002", "basis": [5461], "time": 1797999519.4389706, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 70014}
+{"frame": "1-00002", "basis": [5461], "time": 1797999572.725767, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 80014}
+{"frame": "1-00002", "basis": [5461], "time": 1797999587.9461114, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 90017}
+{"frame": "1-00002", "basis": [5461], "time": 1797999607.9653602, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 100022}
+{"frame": "1-00002", "basis": [5461], "time": 1797999634.3277056, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 110024}
+{"frame": "1-00002", "basis": [5461], "time": 1797999655.8532317, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 120025}
+{"frame": "1-00002", "basis": [5461], "time": 1797999706.8991268, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 130025}
+{"frame": "1-00002", "basis": [5461], "time": 1797999730.8371735, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 140026}
+{"frame": "1-00002", "basis": [5461], "time": 1797999749.9660969, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 150028}
+{"frame": "1-00002", "basis": [5461], "time": 1797999774.216447, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 160030}
+{"frame": "1-00002", "basis": [5461], "time": 1797999793.1445887, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 170032}
+{"frame": "1-00002", "basis": [5461], "time": 1797999812.6844661, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 180032}
+{"frame": "1-00002", "basis": [5461], "time": 1797999862.3076956, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 190034}
+{"frame": "1-00002", "basis": [5461], "time": 1797999877.303706, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 200034}
+{"frame": "1-00002", "basis": [5461], "time": 1797999893.0731056, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 210034}
+{"frame": "1-00002", "basis": [5461], "time": 1797999904.2802174, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 220034}
+{"frame": "1-00002", "basis": [5461], "time": 1797999924.9431515, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 230035}
+{"frame": "1-00002", "basis": [5461], "time": 1797999938.8302693, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 240036}
+{"frame": "1-00002", "basis": [5461], "time": 1797999952.681612, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 250036}
+{"frame": "1-00002", "basis": [5461], "time": 1797999999.239596, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 260036}
+{"frame": "1-00002", "basis": [5461], "time": 1798000018.079444, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 270036}
+{"frame": "1-00002", "basis": [5461], "time": 1798000046.3693416, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 280036}
+{"frame": "1-00002", "basis": [5461], "time": 1798000066.34834, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 290036}
+{"frame": "1-00002", "basis": [5461], "time": 1798000082.2660115, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 300036}
+{"frame": "1-00002", "basis": [5461], "time": 1798000094.9586377, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 310037}
+{"frame": "1-00002", "basis": [5461], "time": 1798000111.1772146, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 320038}
+{"frame": "1-00002", "basis": [5461], "time": 1798000133.1450794, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 330040}
+{"frame": "1-00002", "basis": [5461], "time": 1798000147.6819959, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 340040}
+{"frame": "1-00002", "basis": [5461], "time": 1798000193.4804745, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 350041}
+{"frame": "1-00002", "basis": [5461], "time": 1798000205.901679, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 360042}
+{"frame": "1-00002", "basis": [5461], "time": 1798000222.1417997, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 370043}
+{"frame": "1-00002", "basis": [5461], "time": 1798000238.329929, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 380043}
+{"frame": "1-00002", "basis": [5461], "time": 1798000267.9722095, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 390045}
+{"frame": "1-00002", "basis": [5461], "time": 1798000289.7943606, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 400046}
+{"frame": "1-00002", "basis": [5461], "time": 1798000304.710024, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 410047}
+{"frame": "1-00002", "basis": [5461], "time": 1798000321.1044838, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 420049}
+{"frame": "1-00002", "basis": [5461], "time": 1798000336.2082977, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 430050}
+{"frame": "1-00002", "basis": [5461], "time": 1798000384.8519862, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 440053}
+{"frame": "1-00002", "basis": [5461], "time": 1798000403.776112, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 450053}
+{"frame": "1-00002", "basis": [5461], "time": 1798000432.9388833, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 460056}
+{"frame": "1-00002", "basis": [5461], "time": 1798000455.780572, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 470056}
+{"frame": "1-00002", "basis": [5461], "time": 1798000477.4144878, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 480059}
+{"frame": "1-00002", "basis": [5461], "time": 1798000497.4221168, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 490060}
+{"frame": "1-00002", "basis": [5461], "time": 1798000511.5252314, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 500061}
+{"frame": "1-00002", "basis": [5461], "time": 1798000533.607875, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 510061}
+{"frame": "1-00002", "basis": [5461], "time": 1798000547.132195, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 520061}
+{"frame": "1-00002", "basis": [5461], "time": 1798000573.3534813, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 530062}
+{"frame": "1-00002", "basis": [5461], "time": 1798000586.566277, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 540062}
+{"frame": "1-00002", "basis": [5461], "time": 1798000640.744823, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 550063}
+{"frame": "1-00002", "basis": [5461], "time": 1798000660.999037, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 560064}
+{"frame": "1-00002", "basis": [5461], "time": 1798000684.5452576, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 570064}
+{"frame": "1-00002", "basis": [5461], "time": 1798000709.1260622, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 580066}
+{"frame": "1-00002", "basis": [5461], "time": 1798000722.2547433, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 590069}
+{"frame": "1-00002", "basis": [5461], "time": 1798000747.4844253, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 600071}
+{"frame": "1-00002", "basis": [5461], "time": 1798000763.091122, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 610072}
+{"frame": "1-00002", "basis": [5461], "time": 1798000777.092866, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 620072}
+{"frame": "1-00002", "basis": [5461], "time": 1798000795.021896, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 630073}
+{"frame": "1-00002", "basis": [5461], "time": 1798000813.4127085, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 640073}
+{"frame": "1-00002", "basis": [5461], "time": 1798000840.7796745, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 650075}
+{"frame": "1-00002", "basis": [5461], "time": 1798000863.890574, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 660075}
+{"frame": "1-00002", "basis": [5461], "time": 1798000915.171688, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 670077}
+{"frame": "1-00002", "basis": [5461], "time": 1798000946.5886114, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 680078}
+{"frame": "1-00002", "basis": [5461], "time": 1798000964.6596062, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 690081}
+{"frame": "1-00002", "basis": [5461], "time": 1798000979.6433494, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 700082}
+{"frame": "1-00002", "basis": [5461], "time": 1798000992.620407, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 710082}
+{"frame": "1-00002", "basis": [5461], "time": 1798001017.073917, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 720082}
+{"frame": "1-00002", "basis": [5461], "time": 1798001041.0875263, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 730082}
+{"frame": "1-00002", "basis": [5461], "time": 1798001063.8032074, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 740083}
+{"frame": "1-00002", "basis": [5461], "time": 1798001080.4436195, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 750083}
+{"frame": "1-00002", "basis": [5461], "time": 1798001094.4598792, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 760083}
+{"frame": "1-00002", "basis": [5461], "time": 1798001119.7522163, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 770084}
+{"frame": "1-00002", "basis": [5461], "time": 1798001138.1167798, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 780084}
+{"frame": "1-00002", "basis": [5461], "time": 1798001158.8097298, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 790085}
+{"frame": "1-00002", "basis": [5461], "time": 1798001180.1640737, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 800086}
+{"frame": "1-00002", "basis": [5461], "time": 1798001233.7638528, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 810087}
+{"frame": "1-00002", "basis": [5461], "time": 1798001252.7493434, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 820088}
+{"frame": "1-00002", "basis": [5461], "time": 1798001268.7080667, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 830091}
+{"frame": "1-00002", "basis": [5461], "time": 1798001284.5680246, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 840091}
+{"frame": "1-00002", "basis": [5461], "time": 1798001298.6573884, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 850091}
+{"frame": "1-00002", "basis": [5461], "time": 1798001332.248717, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 860091}
+{"frame": "1-00002", "basis": [5461], "time": 1798001364.3126693, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 870093}
+{"frame": "1-00002", "basis": [5461], "time": 1798001387.5371585, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 880093}
+{"frame": "1-00002", "basis": [5461], "time": 1798001407.5232677, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 890093}
+{"frame": "1-00002", "basis": [5461], "time": 1798001422.946332, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 900096}
+{"frame": "1-00002", "basis": [5461], "time": 1798001442.451062, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 910096}
+{"frame": "1-00002", "basis": [5461], "time": 1798001468.359853, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 920098}
+{"frame": "1-00002", "basis": [5461], "time": 1798001479.786366, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 930098}
+{"frame": "1-00002", "basis": [5461], "time": 1798001492.4885423, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 940099}
+{"frame": "1-00002", "basis": [5461], "time": 1798001557.6812017, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 950102}
+{"frame": "1-00002", "basis": [5461], "time": 1798001576.642783, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 960102}
+{"frame": "1-00002", "basis": [5461], "time": 1798001598.9633095, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 970102}
+{"frame": "1-00002", "basis": [5461], "time": 1798001619.616234, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 980102}
+{"frame": "1-00002", "basis": [5461], "time": 1798001620.4283667, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 980602}
+{"frame": "1-00002", "basis": [5461], "time": 1798001621.3080034, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 981103}
+{"frame": "1-00002", "basis": [5461], "time": 1798001622.1752143, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 981603}
+{"frame": "1-00002", "basis": [5461], "time": 1798001623.0475152, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 982104}
+{"frame": "1-00002", "basis": [5461], "time": 1798001623.8698728, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 982604}
+{"frame": "1-00002", "basis": [5461], "time": 1798001624.8206637, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 983104}
+{"frame": "1-00002", "basis": [5461], "time": 1798001625.849918, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 983604}
+{"frame": "1-00002", "basis": [5461], "time": 1798001626.6983411, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 984104}
+{"frame": "1-00002", "basis": [5461], "time": 1798001627.587952, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 984604}
+{"frame": "1-00002", "basis": [5461], "time": 1798001628.6092136, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 985104}
+{"frame": "1-00002", "basis": [5461], "time": 1798001629.5894423, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 985604}
+{"frame": "1-00002", "basis": [5461], "time": 1798001630.4978065, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 986105}
+{"frame": "1-00002", "basis": [5461], "time": 1798001631.3412302, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 986608}
+{"frame": "1-00002", "basis": [5461], "time": 1798001632.2670069, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 987109}
+{"frame": "1-00002", "basis": [5461], "time": 1798001633.6760082, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 987611}
+{"frame": "1-00002", "basis": [5461], "time": 1798001635.1938636, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 988114}
+{"frame": "1-00002", "basis": [5461], "time": 1798001636.696323, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 988616}
+{"frame": "1-00002", "basis": [5461], "time": 1798001638.3722105, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 989117}
+{"frame": "1-00002", "basis": [5461], "time": 1798001639.9944077, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 989617}
+{"frame": "1-00002", "basis": [5461], "time": 1798001641.4844198, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 990118}
+{"frame": "1-00002", "basis": [5461], "time": 1798001643.0229714, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 990618}
+{"frame": "1-00002", "basis": [5461], "time": 1798001644.5125034, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 991119}
+{"frame": "1-00002", "basis": [5461], "time": 1798001646.0641437, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 991619}
+{"frame": "1-00002", "basis": [5461], "time": 1798001647.7016034, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 992119}
+{"frame": "1-00002", "basis": [5461], "time": 1798001648.8012545, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 992620}
+{"frame": "1-00002", "basis": [5461], "time": 1798001649.6877813, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 993121}
+{"frame": "1-00002", "basis": [5461], "time": 1798001650.8648021, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 993621}
+{"frame": "1-00002", "basis": [5461], "time": 1798001651.9865234, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 994124}
+{"frame": "1-00002", "basis": [5461], "time": 1798001653.1077888, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 994625}
+{"frame": "1-00002", "basis": [5461], "time": 1798001654.0230677, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 995125}
+{"frame": "1-00002", "basis": [5461], "time": 1798001654.8787143, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 995625}
+{"frame": "1-00002", "basis": [5461], "time": 1798001656.0402074, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 996127}
+{"frame": "1-00002", "basis": [5461], "time": 1798001657.0763566, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 996627}
+{"frame": "1-00002", "basis": [5461], "time": 1798001660.3906245, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 997128}
+{"frame": "1-00002", "basis": [5461], "time": 1798001661.3087206, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 997631}
+{"frame": "1-00002", "basis": [5461], "time": 1798001662.2606242, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 998132}
+{"frame": "1-00002", "basis": [5461], "time": 1798001663.8449543, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 998635}
+{"frame": "1-00002", "basis": [5461], "time": 1798001665.1208732, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 999136}
+{"frame": "1-00002", "basis": [5461], "time": 1798001666.7563028, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 999637}
+{"frame": "1-00002", "basis": [5461], "time": 1798001668.726169, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1000137}
+{"frame": "1-00002", "basis": [5461], "time": 1798001670.376707, "result": "open", "reason": "running", "budget": 10000000, "options": {}, "conflicts": 1000638}
+{"frame": "1-00002", "basis": [5461], "time": 1798001670.8836627, "method": "CaDiCaL195", "budget": 10000000, "options": {}, "result": "open", "reason": "deadline", "conflicts": 1000638}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001712.0241163, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 10000}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001757.791288, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 20005}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001771.2538006, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 30005}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001808.037718, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 40006}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001824.0487144, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 50006}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001843.9329562, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 60006}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001869.6995344, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 70007}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001931.978997, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 80008}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001932.9883516, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 80510}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001934.2885902, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 81010}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001935.441914, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 81511}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001936.4590845, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 82012}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001937.7114208, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 82515}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001938.9499333, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 83016}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001940.0985806, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 83516}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001940.7417636, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 84016}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001941.6047082, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 84516}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001942.7587953, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 85016}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001943.8801205, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 85517}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001945.0209496, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 86017}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001945.9178495, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 86517}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001947.2879908, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 87017}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001948.1907296, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 87517}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001949.4922593, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 88017}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001950.6324847, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 88518}
+{"frame": "2-00002", "basis": [21845, 10922], "time": 1798001950.9027958, "method": "CaDiCaL195", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "result": "open", "reason": "deadline", "conflicts": 88518}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002000.6505976, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 10004}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002064.0118005, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 20008}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002101.6132116, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 30008}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002154.5873904, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 40008}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002187.381742, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 50008}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002189.1846204, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 50509}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002190.4505868, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 51009}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002191.8016412, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 51510}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002192.9162683, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 52010}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002194.4192193, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 52524}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002196.0141504, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 53024}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002197.7471018, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 53525}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002199.2808628, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 54025}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002200.047633, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 54525}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002200.9465373, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 55026}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002201.6617792, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 55526}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002202.448708, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 56026}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002203.1745274, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 56527}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002204.0113604, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 57028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002206.5503876, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 57528}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002207.2155833, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 58028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002207.8337438, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 58528}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002208.6249154, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 59028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002209.3966005, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 59528}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002210.053003, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 60028}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002210.7934604, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 60528}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002211.4146557, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 61029}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002212.2224004, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 61529}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002213.1645775, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 62030}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002214.219064, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 62532}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002214.8721256, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 63033}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002215.5102804, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 63534}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002216.3413873, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 64034}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002217.0278172, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 64535}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002217.9278893, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 65037}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002218.8478107, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 65546}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002219.5460296, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 66047}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002220.3752441, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 66547}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002221.445294, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 67051}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002223.555402, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 67554}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002224.5145798, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 68054}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002225.3581917, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 68555}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002226.0838258, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 69055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002226.9894147, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 69555}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002227.7571054, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 70055}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002249.5175288, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 70555}
+{"frame": "2-00005", "basis": [5461, 19114], "time": 1798002249.6715198, "method": "CaDiCaL195", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "result": "open", "reason": "deadline", "conflicts": 70555}
+{"frame": "1-00002", "basis": [5461], "time": 1798002322.678579, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 10000}
+{"frame": "1-00002", "basis": [5461], "time": 1798002434.8228793, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 20000}
+{"frame": "1-00002", "basis": [5461], "time": 1798002463.0150373, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 30000}
+{"frame": "1-00002", "basis": [5461], "time": 1798002474.4897616, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 30500}
+{"frame": "1-00002", "basis": [5461], "time": 1798002476.1454506, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 31002}
+{"frame": "1-00002", "basis": [5461], "time": 1798002477.9644682, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 31502}
+{"frame": "1-00002", "basis": [5461], "time": 1798002479.7275548, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 32002}
+{"frame": "1-00002", "basis": [5461], "time": 1798002481.6000326, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 32502}
+{"frame": "1-00002", "basis": [5461], "time": 1798002483.806169, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 33003}
+{"frame": "1-00002", "basis": [5461], "time": 1798002485.489295, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 33503}
+{"frame": "1-00002", "basis": [5461], "time": 1798002486.9530058, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 34003}
+{"frame": "1-00002", "basis": [5461], "time": 1798002492.1804683, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 34504}
+{"frame": "1-00002", "basis": [5461], "time": 1798002493.1916375, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 35004}
+{"frame": "1-00002", "basis": [5461], "time": 1798002494.2130167, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 35505}
+{"frame": "1-00002", "basis": [5461], "time": 1798002540.9063935, "result": "open", "reason": "running", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "conflicts": 36005}
+{"frame": "1-00002", "basis": [5461], "time": 1798002541.273163, "method": "CaDiCaL195", "budget": 10000000, "options": {"stable": 0, "seed": 73}, "result": "open", "reason": "deadline", "conflicts": 36005}

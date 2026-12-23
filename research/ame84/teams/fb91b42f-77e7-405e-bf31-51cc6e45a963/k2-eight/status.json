@@ -1,0 +1,133 @@
+{
+  "0-00001": {
+    "frame": "0-00001",
+    "basis": [],
+    "time": 1797989303.9451325,
+    "conflicts": 308772,
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "rc": 0,
+    "proof": "proof-0-00001-1797988269306675600.drat.gz",
+    "proof_hash": "90b8829e08f515cb67d75dee2669374e0f74a4177378060642e43ee19b24baf2",
+    "cnf_hash": "cdd718f9d4451a579ec5a88a39ca44d286201a109c50b43d8e5a728844256077"
+  },
+  "1-00001": {
+    "frame": "1-00001",
+    "basis": [
+      21845
+    ],
+    "time": 1797988529.7604291,
+    "source": "k2-eight",
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "proof": "proof-1-00001-1797985158986585500.drat.gz",
+    "proof_hash": "fe72c748e9944bb41f17693b8d0e8d6139a527c0dc7fb3284f1687156f5ce2f6",
+    "cnf_hash": "31f1fa1cc40ae8384c1ba80c03922f830f5961e0e77ae66284616c588513d2a7",
+    "conflicts": 459081
+  },
+  "1-00002": {
+    "frame": "1-00002",
+    "basis": [
+      5461
+    ],
+    "time": 1798002541.273163,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "options": {
+      "stable": 0,
+      "seed": 73
+    },
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 36005
+  },
+  "2-00001": {
+    "frame": "2-00001",
+    "basis": [
+      21845,
+      43690
+    ],
+    "time": 1797991547.0159492,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "options": {},
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "rc": 0,
+    "proof": "proof-2-00001-1797990973346285500.drat.gz",
+    "proof_hash": "fc5252c9b117ef2dd04db492e81035d34d31c223dcd77cffb7dc6d7d3450f954",
+    "cnf_hash": "fc5089ff4f8e52bd175d171735ef0b4bd2eb69d5f23da6d9ad8cb821492fdf8a",
+    "conflicts": 705693
+  },
+  "2-00002": {
+    "frame": "2-00002",
+    "basis": [
+      21845,
+      10922
+    ],
+    "time": 1798001950.9027958,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "options": {
+      "stable": 0,
+      "seed": 73
+    },
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 88518
+  },
+  "2-00003": {
+    "frame": "2-00003",
+    "basis": [
+      5461,
+      10922
+    ],
+    "time": 1797988529.7862518,
+    "source": "k2-eight",
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "proof": "proof-2-00003-1797981238113066200.drat.gz",
+    "proof_hash": "4b3393281d163401d6422fcbfc48346febd25e1d1fb5ff16b4eee475427a9d76",
+    "cnf_hash": "5d3ef0038cfc645d293d9be78ba105cc45f647835b373fab1b159c1265f1ce43",
+    "conflicts": 203358
+  },
+  "2-00005": {
+    "frame": "2-00005",
+    "basis": [
+      5461,
+      19114
+    ],
+    "time": 1798002249.6715198,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "options": {
+      "stable": 0,
+      "seed": 73
+    },
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 70555
+  },
+  "2-00011": {
+    "frame": "2-00011",
+    "basis": [
+      17749,
+      21162
+    ],
+    "time": 1797996788.435779,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "options": {},
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "rc": 0,
+    "proof": "proof-2-00011-1797995480860863700.drat.gz",
+    "proof_hash": "f2bd131e4317bdba7b8edabaa924dabd9b53dbc69d0f19975335e83aefb0c14f",
+    "cnf_hash": "c758b5e3bf0de2bb0d19721ad768b0ed27948fe0ba63f5588fc04b2c582600f8",
+    "conflicts": 386283
+  }
+}

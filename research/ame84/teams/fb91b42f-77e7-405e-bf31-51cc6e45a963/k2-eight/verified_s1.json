@@ -1,0 +1,11 @@
+{
+  "team": "k2-eight",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.4641016151377557,
+  "mean_err": 0.4641016151377552,
+  "sha256": "6880649225bf4b18169d462abe08c1e53883e286d2ea35cd931cfa74a1da698e",
+  "beats_incumbent": false,
+  "hit": false
+}
