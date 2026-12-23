@@ -1083,3 +1083,5 @@ each site is special in 7 five-sets, and each fixed-triple fibre's distance-5 gr
 and give the 5 open frames about 40 minutes each. Spend about 44,495 plus in-flight.
 
 **2026-12-22 17:17 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are the known ones. No hits. k2-eight continuation `fb91b42f` started: 0-00001 proof check pending; 1-00002, 2-00001, 2-00002, 2-00005 and 2-00011 are queued; 1-00001 and 2-00003 are checked UNSAT. Search lane idle. Spend about 44,495 plus in-flight.
+
+**2026-12-22 19:18 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are now #315516 and #329107 (#328235, a duplicate R1.H1.R1.H1 lemma PR, closed). No hits. k2-eight `fb91b42f`: **checked UNSAT 0-00001 (308,772), 1-00001, 2-00001 (705,693), 2-00003**; 2-00011 UNSAT with drat check pending (386,283); 2-00002 open (deadline at 1,211,615); 1-00002 and 2-00005 queued. So 4 of 8 frames are closed, 1 is pending, and 3 are open. Search lane idle. Spend about 44,495 plus in-flight.
