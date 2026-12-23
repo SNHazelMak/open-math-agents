@@ -1,0 +1,3 @@
+# stable sigma-invariant quotient 6; MN invariant match 0.5
+# M ab=[ 2, 2, 4, 4 ], N ab=[ 2, 2, 2, 2, 4 ]
+Candidate:=function() return PcGroupCode(37578975383070243823587139667455833941116109996308645299719960917184426210511126713083977146035824350847021063,8192); end;;

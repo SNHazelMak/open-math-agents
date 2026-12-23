@@ -29,3 +29,28 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-22,acdbe211,mo-163306,main,Co-Scientist tournament (cosci; disproof-only),gpt-6.3-astra/opus-5.5/grok-4.7/mai-code-2,4610,8,theorems (min witness: escaping-W impossible; |P|>=2^16 if r=d=1 b=1 s>=2 and >=2^17 if r=d=2; every witness: H1 Thm 3 / Cor 4 common-rule escape barrier; H2.1 CD equality) + refutation (CJ1 via SG(128,479)),min-witness branches {escaping; non-escaping},min-witness: non-escaping only; open (2,1) / (1,1) s=1 / plane transport / rank-one b=2
 2026-12-23,ab4a682c,mo-163306,main,Aletheia gen-ver-rev+audit (NO-only),gpt-6.3-astra/opus-5.5,4506,10,theorems (order-8192 map: Lemma 4 N' not SG(16,13); Thm 3 O2c/O3b; Thm 6 nonabelian O5-3) + 4 unverified closures (O1/O2b/O2a m!=3/O3a-O4),order 8192 split into O1-O4 + O5-3 open,order 8192: O2a |J|=8 + abelian O5-3 open (+4 unverified closures)
 2026-12-23,88892056,mo-163306,L1-build,lean-skeleton(DSP),opus+gpt-6.3-astra+opus,729,1,lean-skeleton,sorries=NA,sorries=25(9open+16debt)
+2026-12-23,1ea0edb1,mo-163306,L2-total,lean-skeleton(per-branch attack),gpt-6.3-astra+opus+grok-4.7+mai-code-2,15264,17,lean-proofs+splits,sorries=25,sorries=21(12open+9debt)
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L3-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L6-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L7-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L8-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L9-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L10-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L11-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L12-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L13-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L14-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L15-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L16-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_L17-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-split_N12-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-split_N16-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-split_N18-lean,lean-prover,gpt-6.3-astra,~477(even split),1,lean-proof,sorry,PROVED
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O3-math+yes,aletheia+gap-yes,mixed,~954(even split),1,math-closure/split,open,math: split accepted (I.ab+II.ab closed; I.na+II.na open) encoded; yes: none
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O7-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: NO_PROOF partial; yes: none best 65.7
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O8-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: split O8a/O8b both open; yes: none best 77.5
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O9-math+yes,aletheia+gap-yes,mixed,~954(even split),1,math-closure/split,open,math: ACCEPT closed (now debt); yes: none
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O6-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: major split usable after parity fix; yes: none
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O2-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: partial no proof; yes: none best 68.9
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O1-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: split O1a-c closed O1d open (not encoded); yes: none (forces 2^17)
+2026-12-23,1ea0edb1,mo-163306,L2-leaf_O4-math+yes,aletheia+gap-yes,mixed,~954(even split),1,math-closure/split,open,math: split ACCEPT 5 closed + 4 residual open encoded; yes: none

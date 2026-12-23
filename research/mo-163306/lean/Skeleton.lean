@@ -2,7 +2,8 @@ import Mathlib
 
 /-!
 Minimum-witness tree for MathOverflow 163306. The labels and sources are those of
-`CASETREE.md`, with paths relative to `research/mo-163306`. OPEN leaves are
+`CASETREE.md`, with paths relative to `research/mo-163306` except that `L2/`
+refers to `lean/L2/`. OPEN leaves are
 mathematical gaps; the remaining placeholders require formalisation.
 -/
 
@@ -501,10 +502,1875 @@ end Witness
 
 theorem split_N2 (w : Witness P) : w.W ≤ w.D ∨ ¬ w.W ≤ w.D := Classical.em _
 
+namespace Escape
+
+set_option linter.unusedSectionVars false
+open Subgroup
+open scoped commutatorElement
+
+/-! H3.2. The intersection `L` of the largest elementary abelian subgroups
+is intrinsic. To bound their order on every line it suffices to bound it on
+one line not containing z, then transport the bound by isomorphism. -/
+
+variable {X Y A H : Subgroup P} {x y z : P}
+
+def El (X : Subgroup P) := ∀ x ∈ X, x ^ 2 = (1 : P)
+
+theorem El.comm (h : El X) (hx : x ∈ X) (hy : y ∈ X) : x * y = y * x := by
+  have inv {a : P} (ha : a ∈ X) : a⁻¹ = a :=
+    inv_eq_of_mul_eq_one_right (by rw [← sq]; exact h _ ha)
+  rw [← inv (X.mul_mem hx hy), mul_inv_rev, inv hx, inv hy]
+
+theorem card_index (h : A ≤ X) : A.relIndex X * Nat.card A = Nat.card X := by
+  rw [← Nat.card_congr (subgroupOfEquivOfLe h).toEquiv]
+  exact (A.subgroupOf X).index_mul_card
+
+theorem double_card (le : A ≤ X) (hx : x ∈ X) (hne : x ∉ A)
+    (hc : ∀ y ∈ X, y ∈ A ∨ y * x ∈ A) : Nat.card X = 2 * Nat.card A := by
+  have hi : A.relIndex X = 2 := by
+    refine relIndex_eq_two_iff.mpr ⟨x, hx, fun y hy => ?_⟩
+    rcases hc y hy with ha | ha
+    · exact Or.inr ⟨ha, fun h => hne ((A.mul_mem_cancel_left ha).mp h)⟩
+    · exact Or.inl ⟨ha, fun h => hne ((A.mul_mem_cancel_left h).mp ha)⟩
+  rw [← card_index le, hi]
+
+theorem extend (hA : El A) (hx : x ^ 2 = 1) (c : ∀ a ∈ A, a * x = x * a) (hn : x ∉ A) :
+    ∃ T : Subgroup P, El T ∧ Nat.card T = 2 * Nat.card A ∧
+      ∀ y, y ∈ T ↔ y ∈ A ∨ y * x ∈ A := by
+  have xx : x * x = 1 := by rw [← sq, hx]
+  have cancel (y : P) : y * x * x = y := by rw [mul_assoc, xx, mul_one]
+  have move (y : P) (h : y * x ∈ A) : y * x = x * y := by
+    simpa [mul_assoc, xx] using (congrArg (· * x) (c _ h))
+  let T : Subgroup P :=
+    { carrier := {y | y ∈ A ∨ y * x ∈ A}
+      one_mem' := Or.inl A.one_mem
+      mul_mem' := by
+        intro a b ha hb
+        change a * b ∈ A ∨ a * b * x ∈ A
+        rcases ha with ha | ha <;> rcases hb with hb | hb
+        · exact Or.inl (A.mul_mem ha hb)
+        · exact Or.inr (by rw [mul_assoc]; exact A.mul_mem ha hb)
+        · exact Or.inr (by rw [mul_assoc, c b hb, ← mul_assoc]; exact A.mul_mem ha hb)
+        · left
+          have := A.mul_mem ha hb
+          rwa [← mul_assoc, mul_assoc a x b, ← move b hb, ← mul_assoc, cancel] at this
+      inv_mem' := by
+        intro a ha
+        change a⁻¹ ∈ A ∨ a⁻¹ * x ∈ A
+        rcases ha with ha | ha
+        · exact Or.inl (A.inv_mem ha)
+        · right
+          have h := A.inv_mem ha
+          rwa [move a ha, mul_inv_rev, inv_eq_of_mul_eq_one_right xx] at h }
+  refine ⟨T, ?_, double_card (fun _ h => Or.inl h) (x := x)
+    (Or.inr (by rw [xx]; exact A.one_mem)) hn (fun _ h => h), fun _ => Iff.rfl⟩
+  intro y hy
+  rcases hy with hy | hy
+  · exact hA _ hy
+  · have h := hA _ hy
+    rwa [(show Commute y x from move y hy).mul_pow, hx, mul_one] at h
+
+def Best (X A : Subgroup P) : Prop :=
+  A ≤ X ∧ El A ∧ ∀ H : Subgroup P, H ≤ X → El H → Nat.card H ≤ Nat.card A
+
+theorem exists_best (X : Subgroup P) : ∃ A, Best X A := by
+  let T := {A : Subgroup P // A ≤ X ∧ El A}
+  have : Nonempty T := ⟨⟨⊥, bot_le, by intro y hy; rw [mem_bot.mp hy, one_pow]⟩⟩
+  obtain ⟨A, hA⟩ := Finite.exists_max (fun B : T => Nat.card B.val)
+  exact ⟨A.val, A.property.1, A.property.2, fun H le el => hA ⟨H, le, el⟩⟩
+
+def L (X : Subgroup P) : Subgroup P := ⨅ A, ⨅ _ : Best X A, A
+
+theorem memL : x ∈ L X ↔ ∀ A, Best X A → x ∈ A := by simp [L]
+
+theorem Lle (X : Subgroup P) : L X ≤ X := by
+  obtain ⟨A, h⟩ := exists_best X
+  exact fun _ hx => h.1 (memL.mp hx A h)
+
+theorem Lel (X : Subgroup P) : El (L X) := by
+  obtain ⟨A, h⟩ := exists_best X
+  exact fun _ hx => h.2.1 _ (memL.mp hx A h)
+
+theorem central_L (hx : x ∈ X) (h2 : x ^ 2 = 1)
+    (hc : ∀ a ∈ X, a ^ 2 = 1 → a * x = x * a) : x ∈ L X := by
+  apply memL.mpr
+  intro A ha
+  by_contra hn
+  obtain ⟨T, ht, sz, m⟩ := extend ha.2.1 h2 (fun a h => hc a (ha.1 h) (ha.2.1 _ h)) hn
+  have sub : T ≤ X := by
+    intro y hy
+    exact ((m y).mp hy).elim (fun h => ha.1 h) (fun h => (X.mul_mem_cancel_right hx).mp (ha.1 h))
+  have := ha.2.2 T sub ht
+  have : 0 < Nat.card A := Nat.card_pos
+  omega
+
+variable {Q : Type} [Group Q] [Finite Q]
+
+theorem el_map (f : P →* Q) (h : El A) : El (A.map f) := by
+  rintro _ ⟨a, ha, rfl⟩
+  rw [← map_pow, h a ha, map_one]
+
+theorem el_sub (h : El A) : El (A.subgroupOf X) := by
+  intro a ha
+  exact Subtype.ext (by rw [Subgroup.coe_pow, Subgroup.coe_one]; exact h a ha)
+
+theorem top_best (A : Subgroup X) : Best ⊤ A ↔ Best X (A.map X.subtype) := by
+  constructor
+  · intro h
+    refine ⟨map_subtype_le _, el_map _ h.2.1, ?_⟩
+    intro H le el
+    rw [card_map_of_injective X.subtype_injective, ← Nat.card_congr (subgroupOfEquivOfLe le).toEquiv]
+    exact h.2.2 _ le_top (el_sub el)
+  · intro h
+    refine ⟨le_top, ?_, ?_⟩
+    · intro a ha
+      exact X.subtype_injective (by rw [map_pow, map_one]; exact h.2.1 _ ⟨a, ha, rfl⟩)
+    · intro K _ el
+      simpa only [card_map_of_injective X.subtype_injective] using
+        h.2.2 _ (map_subtype_le K) (el_map X.subtype el)
+
+theorem top_best_iso (e : P ≃* Q) (h : Best ⊤ A) : Best ⊤ (A.map e.toMonoidHom) := by
+  refine ⟨le_top, el_map _ h.2.1, ?_⟩
+  intro H _ el
+  rw [card_map_of_injective e.injective]
+  simpa only [card_map_of_injective (f := e.symm.toMonoidHom) e.symm.injective] using
+    h.2.2 _ le_top (el_map e.symm.toMonoidHom el)
+
+def core : Rule where
+  obj G _ _ := L (⊤ : Subgroup G)
+  transport := by
+    intro G H _ _ _ _ e
+    ext y
+    rw [mem_map_equiv, memL, memL]
+    constructor
+    · intro h A ha
+      have := h _ (top_best_iso e.symm ha)
+      simpa only [mem_map_equiv, MulEquiv.symm_symm, MulEquiv.apply_symm_apply] using this
+    · intro h A ha
+      exact mem_map_equiv.mp (h _ (top_best_iso e ha))
+
+theorem core_eq (X : Subgroup P) : core.inside X = L X := by
+  ext x
+  constructor
+  · rintro ⟨a, ha, rfl⟩
+    apply memL.mpr
+    intro A h
+    exact show a ∈ A.subgroupOf X from memL.mp ha _ ((top_best _).mpr (by
+      rw [map_subgroupOf_eq_of_le h.1]; exact h))
+  · intro hx
+    let a : X := ⟨x, Lle X hx⟩
+    refine ⟨a, memL.mpr ?_, rfl⟩
+    intro A h
+    obtain ⟨b, hb, he⟩ := memL.mp hx _ ((top_best A).mp h)
+    exact (show b = a from X.subtype_injective he) ▸ hb
+
+theorem Lcard (e : X ≃* Y) : Nat.card (L X) = Nat.card (L Y) := by
+  rw [← core_eq, ← core_eq]
+  exact core.card_inside e
+
+theorem Lnormal (X : Subgroup P) [X.Normal] : (L X).Normal := by
+  rw [← core_eq]
+  exact core.inside_normal _
+
+theorem best_iso (e : X ≃* Y) (ha : Best X A) (hb : Best Y H) :
+    Nat.card A = Nat.card H := by
+  have hx : Best ⊤ (A.subgroupOf X) := (top_best _).mpr (by
+    rw [map_subgroupOf_eq_of_le ha.1]; exact ha)
+  have hy : Best ⊤ (H.subgroupOf Y) := (top_best _).mpr (by
+    rw [map_subgroupOf_eq_of_le hb.1]; exact hb)
+  have h := top_best_iso e hx
+  have eq := le_antisymm (h.2.2 _ le_top hy.2.1) (hy.2.2 _ le_top h.2.1)
+  rw [card_map_of_injective e.injective, Nat.card_congr (subgroupOfEquivOfLe ha.1).toEquiv,
+    Nat.card_congr (subgroupOfEquivOfLe hb.1).toEquiv] at eq
+  exact eq.symm
+
+-- Subtract the common part of two isomorphic finite sets by pigeonhole.
+theorem move {p : X → Prop} {q : Y → Prop} (e : X ≃* Y)
+    (ep : ∀ a, p a → q (e a)) (sub : ∀ b : Y, q b → (b : P) ∈ X →
+      ∃ a : X, p a ∧ (a : P) = b) (a : X) (ha : p a) (hne : (a : P) ∉ Y) :
+    ∃ b : Y, q b ∧ (b : P) ∉ X := by
+  by_contra! h
+  let T := {x : X // p x}
+  have ex (x : T) : ∃ y : T, (y.val : P) = e x.val := by
+    obtain ⟨y, hy, eq⟩ := sub _ (ep _ x.property) (h _ (ep _ x.property))
+    exact ⟨⟨y, hy⟩, eq⟩
+  choose f hf using ex
+  have inj : Function.Injective f := by
+    intro x y eq
+    apply Subtype.ext
+    apply e.injective
+    apply Subtype.ext
+    rw [← hf x, eq, hf y]
+  obtain ⟨y, hy⟩ := Finite.surjective_of_injective inj ⟨a, ha⟩
+  have eq := hf y
+  rw [hy] at eq
+  exact hne (eq.symm ▸ (e y.val).property)
+
+def CI (G : Type) [Group G] (x : G) : Prop := x ^ 2 = 1 ∧ ∀ y : G, y ^ 2 = 1 → y*x = x*y
+
+theorem CI_map (e : X ≃* Y) (x : X) (h : CI X x) : CI Y (e x) := by
+  refine ⟨by rw [← map_pow, h.1, map_one], ?_⟩
+  intro b hb
+  obtain ⟨a, rfl⟩ := e.surjective b
+  rw [← map_mul, ← map_mul, h.2 a (e.injective (by rw [map_pow, hb, map_one]))]
+
+theorem sq_sub {a : X} : a ^ 2 = 1 ↔ (a : P) ^ 2 = 1 := by
+  rw [← Subgroup.coe_pow, ← Subgroup.coe_one (H := X), Subtype.coe_inj]
+
+-- u is the escaping central involution of N, z the unique exterior
+-- direction of involutions in M.
+structure Axis (w : Witness P) (u z : P) : Prop where
+  hu : u ∈ w.W
+  um : u ∉ w.M
+  hz : z ∈ w.M
+  zn : z ∉ w.N
+  z2 : z ^ 2 = 1
+  zc : ∀ x ∈ w.M, x ^ 2 = 1 → x*z = z*x
+  only : ∀ x ∈ w.M, x ^ 2 = 1 → x ∈ w.N ∨ x*z ∈ w.N
+
+variable {w : Witness P} {u : P}
+
+theorem even_part (hu : u ∉ w.M) (hu2 : u ^ 2 = 1) (hx : x ^ 2 ∈ w.M) :
+    x ∈ w.M ∨ x*u ∈ w.M := by
+  obtain ⟨a, _, ka⟩ := quotient_map w.M w.cyclic.some
+  rw [← ka, ← ka, map_mul]
+  exact (by decide : ∀ i j : Four, i ≠ 1 → i ^ 2 = 1 → j ^ 2 = 1 → j = 1 ∨ j*i = 1)
+    (a u) (a x) (mt (ka _).mp hu) (by rw [← map_pow, hu2, map_one])
+    (by rw [← map_pow]; exact (ka _).mpr hx)
+
+theorem axes (escape : ¬ w.W ≤ w.D) : ∃ u z, Axis w u z := by
+  obtain ⟨u, hu, hD⟩ := SetLike.not_le_iff_exists.mp escape
+  obtain ⟨un, u2, uc⟩ := mem_B.mp hu
+  have um : u ∉ w.M := fun h => hD ⟨h, un⟩
+  have un' : CI w.N ⟨u,un⟩ :=
+    ⟨sq_sub.mpr u2, fun y _ => Subtype.ext (mem_centralizer_iff.mp uc y y.property)⟩
+  have sub (b : w.M) (hb : CI w.M b) (hn : (b : P) ∈ w.N) :
+      ∃ a : w.N, CI w.N a ∧ (a : P) = b := by
+    refine ⟨⟨b,hn⟩, ⟨sq_sub.mpr ((sq_sub (a := b)).mp hb.1), ?_⟩, rfl⟩
+    intro a ha
+    apply Subtype.ext
+    have fix (x : P) (hx : x ∈ w.M) (h2 : x ^ 2 = 1) : x*b = (b : P)*x :=
+      congrArg w.M.subtype (hb.2 ⟨x,hx⟩ (sq_sub.mpr h2))
+    have h2 := sq_sub.mp ha
+    rcases even_part um u2 (show (a : P) ^ 2 ∈ w.M by rw [h2]; exact w.M.one_mem) with h | h
+    · exact fix _ h h2
+    · have c : Commute (a : P) u := mem_centralizer_iff.mp uc _ a.property
+      have eq := fix _ h (by rw [c.mul_pow, h2, u2, mul_one])
+      rw [mul_assoc, ← mem_centralizer_iff.mp uc _ hn, ← mul_assoc, ← mul_assoc, mul_left_inj] at eq
+      exact eq
+  obtain ⟨⟨z, hz⟩, hz', zn⟩ := move w.iso.some.symm (CI_map _) sub _ un' um
+  have h2 : z ^ 2 = 1 := sq_sub.mp hz'.1
+  have hc (x : P) (hx : x ∈ w.M) (h : x ^ 2 = 1) : x*z = z*x :=
+    congrArg w.M.subtype (hz'.2 ⟨x,hx⟩ (sq_sub.mpr h))
+  refine ⟨u, z, hu, um, hz, zn, h2, hc, ?_⟩
+  let T := {a : w.N // a ^ 2 = 1}
+  let S := {a : w.M // a ^ 2 = 1}
+  let e := w.iso.some
+  have E : S ≃ T :=
+    { toFun := fun a => ⟨e a.val, by rw [← map_pow, a.property, map_one]⟩
+      invFun := fun a => ⟨e.symm a.val, by rw [← map_pow, a.property, map_one]⟩
+      left_inv := fun a => Subtype.ext (e.symm_apply_apply _)
+      right_inv := fun a => Subtype.ext (e.apply_symm_apply _) }
+  have ex (a : T) : ∃ b : S, (b.val : P) = a.val ∨
+      ((b.val : P)*z = (a.val : P)*u ∧ (b.val : P) ∉ w.N) := by
+    have ha := sq_sub.mp a.property
+    rcases even_part um u2 (show (a.val : P)^2 ∈ w.M by rw [ha]; exact w.M.one_mem) with h | h
+    · exact ⟨⟨⟨_, h⟩, sq_sub.mpr ha⟩, Or.inl rfl⟩
+    · have c : Commute (a.val : P) u := mem_centralizer_iff.mp uc _ a.val.property
+      have p : ((a.val : P)*u)^2 = 1 := by rw [c.mul_pow, ha, u2, mul_one]
+      have q : Commute ((a.val : P)*u) z := hc _ h p
+      refine ⟨⟨⟨_, w.M.mul_mem h hz⟩, sq_sub.mpr (by
+        change ((a.val : P)*u*z)^2 = 1
+        rw [q.mul_pow, p, h2, mul_one])⟩, Or.inr ⟨?_, ?_⟩⟩
+      · change (a.val : P)*u*z*z = _
+        rw [mul_assoc, ← sq, h2, mul_one]
+      · exact fun h => zn ((w.N.mul_mem_cancel_left (w.N.mul_mem a.val.property un)).mp h)
+  choose f hf using ex
+  have inj : Function.Injective (E ∘ f) := by
+    intro a b hab
+    have eq := E.injective hab
+    have h := hf a
+    rw [eq] at h
+    rcases h with h | ⟨h, n⟩ <;> rcases hf b with j | ⟨j,m⟩
+    · exact Subtype.ext (Subtype.ext (h.symm.trans j))
+    · exact (m (h.symm ▸ a.val.property)).elim
+    · exact (n (j.symm ▸ b.val.property)).elim
+    · exact Subtype.ext (Subtype.ext (mul_right_cancel (h.symm.trans j)))
+  intro x xm xp
+  let b : S := ⟨⟨x,xm⟩, sq_sub.mpr xp⟩
+  obtain ⟨a, ha⟩ := Finite.surjective_of_injective inj (E b)
+  have eq : f a = b := E.injective ha
+  have h := hf a
+  rw [eq] at h
+  rcases h with h | ⟨h, _⟩
+  · change x = _ at h
+    exact Or.inl (h.symm ▸ a.val.property)
+  · change x*z = _ at h
+    exact Or.inr (h.symm ▸ w.N.mul_mem a.val.property un)
+
+theorem pair_line (hg : w.Intermediate X) (hx : x ∈ X) (hy : y ∈ X)
+    (xn : x ∉ w.N) (yn : y ∉ w.N) : x*y ∈ w.N := by
+  obtain ⟨a, ha, h⟩ := relIndex_eq_two_iff.mp (w.index_line hg).1
+  have m : x*a ∈ w.N := ((h x hx).resolve_right (fun z => xn z.1)).1
+  have k : a⁻¹*y ∈ w.N := by
+    have yn' : y⁻¹ ∉ w.N := fun e => yn (inv_mem_iff.mp e)
+    simpa using w.N.inv_mem ((h _ (X.inv_mem hy)).resolve_right (fun z => yn' z.1)).1
+  simpa using w.N.mul_mem m k
+
+theorem product_D (w : Witness P) (m : x ∉ w.M) (n : y ∉ w.M)
+    (mx : x ^ 2 = 1) (my : y ^ 2 = 1) : x*y ∈ w.M :=
+  (even_part n my (show x ^ 2 ∈ w.M by rw [mx]; exact w.M.one_mem)).resolve_left m
+
+def Thin (w : Witness P) (X : Subgroup P) : Prop :=
+  ∀ A : Subgroup P, A ≤ X → El A → ∀ x ∈ A, x ∉ w.D → ∀ y ∈ A, y ∉ w.D → x*y ∈ w.D
+
+theorem Thin.bound (t : Thin w X) (ha : A ≤ X) (ea : El A) :
+    Nat.card A ≤ 2 * Nat.card (A ⊓ w.D : Subgroup P) := by
+  by_cases h : A ≤ w.D
+  · rw [inf_eq_left.mpr h]; omega
+  obtain ⟨x, hx, xn⟩ := SetLike.not_le_iff_exists.mp h
+  refine (double_card inf_le_left hx (fun h => xn h.2) ?_).le
+  intro y hy
+  by_cases yd : y ∈ w.D
+  · exact Or.inl ⟨hy, yd⟩
+  · exact Or.inr ⟨A.mul_mem hy hx, t _ ha ea _ hy yd _ hx xn⟩
+
+theorem Thin.max (t : Thin w X) (h : Best w.D H) (ha : A ≤ X) (ea : El A) :
+    Nat.card A ≤ 2 * Nat.card H :=
+  (t.bound ha ea).trans (Nat.mul_le_mul_left _ (h.2.2 _ inf_le_right (fun _ hx => ea _ hx.1)))
+
+theorem Thin.includeL (t : Thin w X) (h : Best w.D H)
+    (sz : ∀ A, Best X A → Nat.card A = 2 * Nat.card H) : L w.D ≤ L X := by
+  intro x hx
+  apply memL.mpr
+  intro A ha
+  have eq := sz A ha
+  have le := t.bound ha.1 ha.2.1
+  have e : Best w.D (A ⊓ w.D) := by
+    refine ⟨inf_le_right, fun _ h' => ha.2.1 _ h'.1, ?_⟩
+    intro K hk ek
+    exact (h.2.2 K hk ek).trans (by omega)
+  exact (memL.mp hx _ e).1
+
+theorem append_best (le : w.D ≤ X) (hx : x ∈ X) (hn : x ∉ w.D)
+    (h2 : x^2 = 1) (hc : ∀ a ∈ w.D, a^2 = 1 → a*x = x*a) (h : Best w.D H) :
+    ∃ T : Subgroup P, T ≤ X ∧ El T ∧ Nat.card T = 2 * Nat.card H ∧
+      ∀ y, y ∈ T ↔ y ∈ H ∨ y*x ∈ H := by
+  obtain ⟨T, e, s, m⟩ := extend h.2.1 h2 (fun a ha => hc a (h.1 ha) (h.2.1 _ ha))
+    (fun he => hn (h.1 he))
+  refine ⟨T, ?_, e, s, m⟩
+  intro y hy
+  exact ((m y).mp hy).elim (fun k => le (h.1 k)) (fun k => (X.mul_mem_cancel_right hx).mp (le (h.1 k)))
+
+theorem thin_size (t : Thin w X) (le : w.D ≤ X) (hx : x ∈ X) (hn : x ∉ w.D)
+    (h2 : x^2 = 1) (hc : ∀ a ∈ w.D, a^2 = 1 → a*x = x*a) (h : Best w.D H)
+    (A : Subgroup P) (ha : Best X A) : Nat.card A = 2 * Nat.card H := by
+  obtain ⟨T, tl, te, ts, _⟩ := append_best le hx hn h2 hc h
+  exact le_antisymm (t.max h ha.1 ha.2.1) (ts.symm.le.trans (ha.2.2 _ tl te))
+
+theorem cutL (le : w.D ≤ X) (hx : x ∈ X) (hn : x ∉ w.D)
+    (h2 : x^2 = 1) (hc : ∀ a ∈ w.D, a^2 = 1 → a*x = x*a)
+    (sz : ∀ H, Best w.D H → ∀ A, Best X A → Nat.card A = 2 * Nat.card H)
+    (hy : y ∈ L X) (yd : y ∈ w.D) : y ∈ L w.D := by
+  apply memL.mpr
+  intro H h
+  obtain ⟨T, tl, te, ts, tm⟩ := append_best le hx hn h2 hc h
+  obtain ⟨B, hb⟩ := exists_best X
+  have ht : Best X T := ⟨tl, te, fun K kl ke => (hb.2.2 K kl ke).trans_eq
+    ((sz H h B hb).trans ts.symm)⟩
+  exact ((tm y).mp (memL.mp hy _ ht)).resolve_right (fun h' =>
+    hn ((w.D.mul_mem_cancel_left yd).mp (h.1 h')))
+
+namespace Axis
+
+variable (a : Axis w u z)
+include a
+
+theorem un : u ∈ w.N := (mem_B.mp a.hu).1
+theorem u2 : u ^ 2 = 1 := (mem_B.mp a.hu).2.1
+theorem uc (hx : x ∈ w.N) : x*u = u*x := mem_centralizer_iff.mp (mem_B.mp a.hu).2.2 _ hx
+theorem ud : u ∉ w.D := fun h => a.um h.1
+theorem zd : z ∉ w.D := fun h => a.zn h.2
+theorem uD : ∀ x ∈ w.D, x^2 = 1 → x*u = u*x := fun _ hx _ => a.uc hx.2
+theorem zD : ∀ x ∈ w.D, x^2 = 1 → x*z = z*x := fun _ hx => a.zc _ hx.1
+
+theorem thinN : Thin w w.N := by
+  intro A le el x hx xd y hy yd
+  exact ⟨product_D w (fun h => xd ⟨h, le hx⟩) (fun h => yd ⟨h, le hy⟩) (el _ hx) (el _ hy),
+    le (A.mul_mem hx hy)⟩
+
+theorem thinM : Thin w w.M := by
+  intro A le el x hx xd y hy yd
+  have xm := (a.only _ (le hx) (el _ hx)).resolve_left (fun n => xd ⟨le hx,n⟩)
+  have ym := (a.only _ (le hy) (el _ hy)).resolve_left (fun n => yd ⟨le hy,n⟩)
+  refine ⟨le (A.mul_mem hx hy), ?_⟩
+  have h := w.N.mul_mem xm ym
+  rwa [← mul_assoc, mul_assoc x z y, ← a.zc y (le hy) (el _ hy), ← mul_assoc, mul_assoc,
+    ← sq, a.z2, mul_one] at h
+
+theorem off (hg : w.Intermediate X) (ho : z ∉ X) (hx : x ∈ X) (xn : x ∉ w.N)
+    (h2 : x ^ 2 = 1) : x ∉ w.M := by
+  intro xm
+  exact ho ((X.mul_mem_cancel_left hx).mp (hg.1.le ((a.only _ xm h2).resolve_left xn)))
+
+theorem thinOff (hg : w.Intermediate X) (ho : z ∉ X) : Thin w X := by
+  intro A le el
+  by_cases h : A ≤ w.N
+  · exact a.thinN _ h el
+  obtain ⟨v, hv, vn⟩ := SetLike.not_le_iff_exists.mp h
+  have out (b : P) (hb : b ∈ A) (bn : b ∉ w.N) := a.off hg ho (le hb) bn (el _ hb)
+  have mn (b : P) (hb : b ∈ A) (bd : b ∉ w.D) : b ∉ w.N := by
+    intro bn
+    exact out _ (A.mul_mem hb hv) (fun h => vn ((w.N.mul_mem_cancel_left bn).mp h))
+      (product_D w (fun h => bd ⟨h,bn⟩) (out v hv vn) (el _ hb) (el _ hv))
+  intro x hx xd y hy yd
+  have xn := mn x hx xd
+  have yn := mn y hy yd
+  exact ⟨product_D w (out _ hx xn) (out _ hy yn) (el _ hx) (el _ hy),
+    pair_line hg (le hx) (le hy) xn yn⟩
+
+theorem sizeN (H : Subgroup P) (h : Best w.D H) (A : Subgroup P) (ha : Best w.N A) :
+    Nat.card A = 2 * Nat.card H := thin_size a.thinN inf_le_right a.un a.ud a.u2 a.uD h A ha
+
+theorem sizeM (H : Subgroup P) (h : Best w.D H) (A : Subgroup P) (ha : Best w.M A) :
+    Nat.card A = 2 * Nat.card H := thin_size a.thinM inf_le_left a.hz a.zd a.z2 a.zD h A ha
+
+theorem inclN : L w.D ≤ L w.N := by
+  obtain ⟨H,h⟩ := exists_best w.D
+  exact a.thinN.includeL h (a.sizeN _ h)
+
+theorem inclM : L w.D ≤ L w.M := by
+  obtain ⟨H,h⟩ := exists_best w.D
+  exact a.thinM.includeL h (a.sizeM _ h)
+
+theorem cutN (hx : x ∈ L w.N) (hd : x ∈ w.D) : x ∈ L w.D :=
+  cutL inf_le_right a.un a.ud a.u2 a.uD a.sizeN hx hd
+
+theorem cutM (hx : x ∈ L w.M) (hd : x ∈ w.D) : x ∈ L w.D :=
+  cutL inf_le_left a.hz a.zd a.z2 a.zD a.sizeM hx hd
+
+theorem uL : u ∈ L w.N := central_L a.un a.u2 (fun _ h _ => a.uc h)
+theorem zL : z ∈ L w.M := central_L a.hz a.z2 a.zc
+
+theorem partsN (hx : x ∈ L w.N) : x ∈ L w.D ∨ x*u ∈ L w.D := by
+  have n := Lle _ hx
+  rcases even_part a.um a.u2 (show x^2 ∈ w.M by rw [Lel _ _ hx]; exact w.M.one_mem) with m | m
+  · exact Or.inl (a.cutN hx ⟨m,n⟩)
+  · exact Or.inr (a.cutN ((L _).mul_mem hx a.uL) ⟨m,w.N.mul_mem n a.un⟩)
+
+theorem partsM (hx : x ∈ L w.M) : x ∈ L w.D ∨ x*z ∈ L w.D := by
+  have m := Lle _ hx
+  rcases a.only x m (Lel _ _ hx) with n | n
+  · exact Or.inl (a.cutM hx ⟨m,n⟩)
+  · exact Or.inr (a.cutM ((L _).mul_mem hx a.zL) ⟨w.M.mul_mem m a.hz,n⟩)
+
+theorem offLine : ∃ G, w.Intermediate G ∧ z ∉ G := by
+  obtain ⟨G,hg,zg⟩ := w.covered z
+  obtain ⟨x,_,xn⟩ := SetLike.exists_of_lt hg.2
+  obtain ⟨H,hh,xh⟩ := w.covered x
+  refine ⟨H,hh, fun zh => xn ?_⟩
+  exact (G.mul_mem_cancel_right zg).mp (hg.1.le
+    (pair_line hh xh zh (fun h => xn (hg.1.le h)) a.zn))
+
+theorem sizeG (hg : w.Intermediate X) (H : Subgroup P) (h : Best w.D H)
+    (A : Subgroup P) (ha : Best X A) : Nat.card A = 2 * Nat.card H := by
+  obtain ⟨G,g,o⟩ := a.offLine
+  obtain ⟨K,k⟩ := exists_best G
+  obtain ⟨e⟩ := w.overIso _ _ hg.1 hg.2 g.1 g.2
+  rw [best_iso e ha k]
+  exact thin_size (a.thinOff g o) (inf_le_right.trans g.1.le) (g.1.le a.un) a.ud a.u2 a.uD h K k
+
+theorem onL (hg : w.Intermediate X) (hz : z ∈ X) : L X ≤ L w.D := by
+  intro b hb
+  have bn : b ∈ w.N := by
+    obtain ⟨K,k⟩ := exists_best w.N
+    obtain ⟨H,h⟩ := exists_best w.D
+    have kt : Best X K := ⟨k.1.trans hg.1.le, k.2.1, by
+      intro T tl te
+      obtain ⟨A,ha⟩ := exists_best X
+      exact (ha.2.2 T tl te).trans_eq ((a.sizeG hg H h A ha).trans (a.sizeN H h K k).symm)⟩
+    exact k.1 (memL.mp hb _ kt)
+  obtain ⟨H,h⟩ := exists_best w.D
+  have le : w.D ≤ X := inf_le_right.trans hg.1.le
+  obtain ⟨T, tl, te, ts, tm⟩ := append_best le hz a.zd a.z2 a.zD h
+  obtain ⟨A,ha⟩ := exists_best X
+  have ht : Best X T := ⟨tl,te, fun K kl ke =>
+    (ha.2.2 K kl ke).trans_eq ((a.sizeG hg H h A ha).trans ts.symm)⟩
+  have bd := h.1 (((tm b).mp (memL.mp hb _ ht)).resolve_right
+    (fun h' => a.zn ((w.N.mul_mem_cancel_left bn).mp (h.1 h').2)))
+  exact cutL le hz a.zd a.z2 a.zD (a.sizeG hg) hb bd
+
+theorem commonL (hg : w.Intermediate X) : L X = L w.D := by
+  obtain ⟨G,g,o⟩ := a.offLine
+  obtain ⟨Y,k,zy⟩ := w.covered z
+  obtain ⟨H,h⟩ := exists_best w.D
+  have inc := (a.thinOff g o).includeL h (a.sizeG g H h)
+  by_cases hz : z ∈ X
+  · obtain ⟨i⟩ := w.overIso _ _ g.1 g.2 hg.1 hg.2
+    exact eq_of_le_of_card_ge (a.onL hg hz) ((card_le_of_le inc).trans_eq (Lcard i))
+  · obtain ⟨i⟩ := w.overIso _ _ hg.1 hg.2 k.1 k.2
+    exact (eq_of_le_of_card_ge ((a.thinOff hg hz).includeL h (a.sizeG hg H h))
+      ((Lcard i).le.trans (card_le_of_le (a.onL k zy)))).symm
+
+end Axis
+
+theorem bracket (hx : x ∈ X) (hy : y ∈ Y) : ⁅x,y⁆ ∈ ⁅X,Y⁆ :=
+  commutator_le.mp le_rfl _ hx _ hy
+
+theorem norm_bracket (X : Subgroup P) [X.Normal] (hx : x ∈ X) (y : P) : ⁅y,x⁆ ∈ X :=
+  commutator_le_right ⊤ X (bracket (mem_top _) hx)
+
+theorem old (w : Witness P) (x y : P) : ⁅x,y⁆ ∈ w.D := by
+  obtain ⟨a, _, ka⟩ := quotient_map w.M w.cyclic.some
+  obtain ⟨b, _, kb⟩ := quotient_map w.N w.klein.some
+  refine ⟨(ka _).mp ?_, (kb _).mp ?_⟩ <;>
+    rw [map_commutatorElement, commutatorElement_eq_one_iff_mul_comm, mul_comm]
+
+theorem split2 (hg : w.Intermediate X) (hx : x ∉ X) (y : P) : y ∈ X ∨ y*x ∈ X := by
+  by_cases hy : y ∈ X
+  · exact Or.inl hy
+  obtain ⟨a,h⟩ := index_eq_two_iff.mp (w.index_line hg).2
+  have m : y*a ∈ X := ((h y).resolve_right (fun z => hy z.1)).1
+  have k : a⁻¹*x ∈ X := by
+    have xn : x⁻¹ ∉ X := fun e => hx (inv_mem_iff.mp e)
+    simpa using X.inv_mem ((h _).resolve_right (fun z => xn z.1)).1
+  exact Or.inr (by simpa using X.mul_mem m k)
+
+theorem rule_mem (A : Rule) (e : X ≃* Y) (x : X) :
+    (e x : P) ∈ A.inside Y ↔ (x : P) ∈ A.inside X := by
+  change e x ∈ (A.inside Y).subgroupOf Y ↔ x ∈ (A.inside X).subgroupOf X
+  rw [A.inside_subgroupOf, A.inside_subgroupOf, ← A.transport e, mem_map_equiv, e.symm_apply_apply]
+
+theorem Lmem (e : X ≃* Y) (x : X) :
+    (e x : P) ∈ L Y ↔ (x : P) ∈ L X := by
+  rw [← core_eq, ← core_eq]; exact rule_mem _ _ _
+
+def Fix (x : P) (A : Subgroup P) := ∀ l ∈ A, l*x = x*l
+
+theorem Fix.mul (hx : Fix x A) (hy : Fix y A) : Fix (x*y) A := by
+  intro a ha
+  rw [← mul_assoc, hx _ ha, mul_assoc, hy _ ha, mul_assoc]
+
+theorem Fix.inv (hx : Fix x A) : Fix x⁻¹ A := by
+  intro a ha
+  exact (show Commute a x from hx _ ha).inv_right
+
+theorem fix_map (e : X ≃* Y) (x : X) (h : Fix (x : P) (L X)) : Fix (e x : P) (L Y) := by
+  intro l hl
+  obtain ⟨y, he⟩ := e.surjective ⟨l,Lle _ hl⟩
+  have eq : (e y : P) = l := congrArg Y.subtype he
+  rw [← eq] at hl ⊢
+  have c : y*x = x*y := Subtype.ext (h _ ((Lmem e _).mp hl))
+  exact congrArg Y.subtype (by rw [← map_mul, ← map_mul, c] : e y * e x = e x * e y)
+
+def Test (X : Subgroup P) (x : P) :=
+  x ^ 2 = 1 ∧ Fix x (L X) ∧ ∀ g ∈ X, ⁅g,x⁆ ∈ L X
+
+theorem test_map (e : X ≃* Y) (x : X) (t : Test X x) : Test Y (e x) := by
+  refine ⟨sq_sub.mp (by rw [← map_pow, (sq_sub (a := x)).mpr t.1, map_one]), fix_map e x t.2.1, ?_⟩
+  intro g hg
+  obtain ⟨b, he⟩ := e.surjective ⟨g,hg⟩
+  have h := (Lmem e ⁅b,x⁆).mpr (by
+    change X.subtype ⁅b,x⁆ ∈ L X
+    rw [map_commutatorElement]; exact t.2.2 _ b.property)
+  change Y.subtype (e ⁅b,x⁆) ∈ L Y at h
+  rw [map_commutatorElement, map_commutatorElement, he] at h
+  exact h
+
+theorem mul_bracket (x y z : P) : ⁅x*y,z⁆ = x*⁅y,z⁆*x⁻¹ * ⁅x,z⁆ := by
+  simp only [commutatorElement_def]; group
+
+theorem bracket_mul (x y z : P) : ⁅x,y*z⁆ = ⁅x,y⁆ * (y*⁅x,z⁆*y⁻¹) := by
+  simp only [commutatorElement_def]; group
+
+theorem flip_mem (h : ⁅x,y⁆ ∈ A) : ⁅y,x⁆ ∈ A :=
+  commutatorElement_inv x y ▸ A.inv_mem h
+
+/-! H3.3–4. The central lifts give square containment. Comparing the
+orders of `F X = Φ(X) L(X)` on the kernels avoids choosing a generator
+of N/D in the split quotient. Squaring F again gives a common descent. -/
+
+structure Nice (w : Witness P) (x : P) : Prop where
+  sq : x ^ 2 ∈ L w.D
+  fix : Fix x (L w.D)
+  central : ∀ g : P, ⁅g,x⁆ ∈ L w.D
+
+theorem Nice.mul (h : Nice w x) (k : Nice w y) : Nice w (x*y) := by
+  have := Lnormal w.D
+  let π := QuotientGroup.mk' (L w.D)
+  have ker (v : P) : π v = 1 ↔ v ∈ L w.D := QuotientGroup.eq_one_iff _
+  refine ⟨?_, h.fix.mul k.fix, ?_⟩
+  · have hc : Commute (π x) (π y) := commutatorElement_eq_one_iff_mul_comm.mp (by
+      rw [← map_commutatorElement]; exact (ker _).mpr (k.central x))
+    rw [← ker, map_pow, map_mul, hc.mul_pow, ← map_pow, ← map_pow,
+      (ker _).mpr h.sq, (ker _).mpr k.sq, mul_one]
+  · intro g
+    rw [bracket_mul]
+    exact (L w.D).mul_mem (h.central g) ((Lnormal w.D).conj_mem _ (k.central g) x)
+
+namespace Axis
+variable (a : Axis w u z)
+include a
+
+theorem znice : Nice w z := by
+  refine ⟨by rw [a.z2]; exact (L _).one_mem, fun l hl => a.zD l (Lle _ hl) (Lel _ l hl), ?_⟩
+  intro g
+  have := Lnormal w.M
+  exact a.cutM (norm_bracket _ a.zL _) (old w _ _)
+
+theorem unice : Nice w u := by
+  refine ⟨by rw [a.u2]; exact (L _).one_mem, fun l hl => a.uc (Lle _ hl).2, ?_⟩
+  intro g
+  have := Lnormal w.N
+  exact a.cutN (norm_bracket _ a.uL _) (old w _ _)
+
+theorem ztest (hg : w.Intermediate X) : Test X z := by
+  unfold Test
+  rw [a.commonL hg]
+  exact ⟨a.z2,a.znice.fix,fun g _ => a.znice.central g⟩
+
+theorem move_line (hg : w.Intermediate X) (ho : z ∉ X)
+    (p : Subgroup P → P → Prop)
+    (tr : ∀ {G H : Subgroup P}, w.Intermediate G → w.Intermediate H → (e : G ≃* H) →
+      ∀ b : G, p G b → p H (e b))
+    (src : ∀ {G}, w.Intermediate G → p G z)
+    (back : ∀ {G}, w.Intermediate G → z ∈ G → ∀ b ∈ w.N, p X b → p G b) :
+    ∃ b ∈ X, b ∉ w.N ∧ p X b := by
+  obtain ⟨G,k,zh⟩ := w.covered z
+  obtain ⟨e⟩ := w.overIso _ _ k.1 k.2 hg.1 hg.2
+  have sub (b : X) (hb : p X b) (bg : (b : P) ∈ G) :
+      ∃ c : G, p G c ∧ (c : P) = b := by
+    have bn : (b : P) ∈ w.N := by
+      by_contra bn
+      exact ho ((X.mul_mem_cancel_left b.property).mp
+        (hg.1.le (pair_line k bg zh bn a.zn)))
+    exact ⟨⟨b,bg⟩, back k zh _ bn hb,rfl⟩
+  obtain ⟨b,hb,bo⟩ := move e (tr k hg e) sub ⟨z,zh⟩ (src k) ho
+  exact ⟨b,b.property,fun h => bo (k.1.le h),hb⟩
+
+theorem backTest (hg : w.Intermediate X) (hk : w.Intermediate Y)
+    (hy : z ∈ Y) (hb : Test X x) : Test Y x := by
+  unfold Test at hb ⊢
+  rw [a.commonL hg] at hb
+  rw [a.commonL hk]
+  refine ⟨hb.1,hb.2.1,?_⟩
+  intro g h
+  by_cases n : g ∈ w.N
+  · exact hb.2.2 _ (hg.1.le n)
+  have hgz := hb.2.2 _ (hg.1.le (pair_line hk h hy n a.zn))
+  rw [mul_bracket] at hgz
+  exact ((L w.D).mul_mem_cancel_left
+    ((Lnormal w.D).conj_mem _ (flip_mem (a.znice.central x)) g)).mp hgz
+
+theorem liftTest (hg : w.Intermediate X) (ho : z ∉ X) :
+    ∃ b ∈ X, b ∉ w.N ∧ Test X b :=
+  a.move_line hg ho Test (fun _ _ e => test_map e) (fun h => a.ztest h)
+    (fun h hz _ _ => a.backTest hg h hz)
+
+theorem off_noncomm (hg : w.Intermediate X) (ho : z ∉ X) (hx : x ∈ X)
+    (xn : x ∉ w.N) (xp : x ^ 2 = 1) (yn : y ∈ w.N) (ym : y ∉ w.M) (yp : y ^ 2 = 1) :
+    x*y ≠ y*x := by
+  intro c
+  have m := product_D w (a.off hg ho hx xn xp) ym xp yp
+  exact a.off hg ho (X.mul_mem hx (hg.1.le yn))
+    (fun n => xn ((w.N.mul_mem_cancel_right yn).mp n))
+    (by rw [(show Commute x y from c).mul_pow, xp, yp, mul_one]) m
+
+theorem uz : z*u ≠ u*z := by
+  obtain ⟨G,g,o⟩ := a.offLine
+  obtain ⟨H,k,zh⟩ := w.covered z
+  obtain ⟨b,bg,bn,bt⟩ := a.liftTest g o
+  have incl : B G ≤ B H := by
+    intro x hx
+    obtain ⟨xg,x2,c⟩ := mem_B.mp hx
+    have xn : x ∈ w.N := by
+      by_contra xn
+      exact a.off_noncomm g o xg xn x2 a.un a.um a.u2 (mem_centralizer_iff.mp c u (g.1.le a.un)).symm
+    have xm : x ∈ w.M := by
+      by_contra xm
+      exact a.off_noncomm g o bg bn bt.1 xn xm x2 (mem_centralizer_iff.mp c b bg)
+    refine mem_B.mpr ⟨k.1.le xn,x2,mem_centralizer_iff.mpr ?_⟩
+    intro y yh
+    by_cases yn : y ∈ w.N
+    · exact mem_centralizer_iff.mp c _ (g.1.le yn)
+    have e := mem_centralizer_iff.mp c _ (g.1.le (pair_line k yh zh yn a.zn))
+    rw [mul_assoc y, ← a.zc _ xm x2, ← mul_assoc, ← mul_assoc, mul_left_inj] at e
+    exact e
+  obtain ⟨e⟩ := w.overIso _ _ k.1 k.2 g.1 g.2
+  have eq := eq_of_le_of_card_ge incl (centerRule.card_inside e).le
+  intro c
+  have uh : u ∈ B H := by
+    refine mem_B.mpr ⟨k.1.le a.un,a.u2,mem_centralizer_iff.mpr ?_⟩
+    intro y yh
+    by_cases yn : y ∈ w.N
+    · exact a.uc yn
+    have t := a.uc (pair_line k yh zh yn a.zn)
+    rw [mul_assoc y, c, ← mul_assoc, ← mul_assoc, mul_left_inj] at t
+    exact t
+  have ug : u ∈ B G := eq.symm ▸ uh
+  exact a.off_noncomm g o bg bn bt.1 a.un a.um a.u2
+    (mem_centralizer_iff.mp (mem_B.mp ug).2.2 _ bg)
+
+theorem globalTest (hg : w.Intermediate X) (ho : z ∉ X) (t : Test X x) :
+    Nice w x := by
+  unfold Test at t
+  rw [a.commonL hg] at t
+  refine ⟨by rw [t.1]; exact (L _).one_mem,t.2.1,?_⟩
+  intro y
+  rcases split2 hg ho y with hy | hy
+  · exact t.2.2 _ hy
+  have h := t.2.2 _ hy
+  rw [mul_bracket] at h
+  exact ((L w.D).mul_mem_cancel_left
+    ((Lnormal w.D).conj_mem _ (flip_mem (a.znice.central x)) y)).mp h
+
+theorem niceG (hg : w.Intermediate X) : ∃ x ∈ X, x ∉ w.N ∧ Nice w x := by
+  by_cases h : z ∈ X
+  · exact ⟨z,h,a.zn,a.znice⟩
+  obtain ⟨b,bg,bn,bt⟩ := a.liftTest hg h
+  exact ⟨b,bg,bn,a.globalTest hg h bt⟩
+
+theorem niceM (x : P) (hx : x ∈ w.M) :
+    ∃ b ∈ w.M, Nice w b ∧ x*b ∈ w.D := by
+  by_cases xn : x ∈ w.N
+  · exact ⟨1,w.M.one_mem,⟨by simp,by intro l _; simp,by intro g; simp [commutatorElement_def]⟩,
+      by rw [mul_one]; exact ⟨hx,xn⟩⟩
+  obtain ⟨G,g,xg⟩ := w.covered x
+  obtain ⟨b,bg,bn,bt⟩ := a.niceG g
+  have n := pair_line g xg bg xn bn
+  rcases even_part a.um a.u2 (Lle _ bt.sq).1 with m | m
+  · exact ⟨b,m,bt,w.M.mul_mem hx m,n⟩
+  · exact ⟨b*u,m,bt.mul a.unice,w.M.mul_mem hx m,by rw [← mul_assoc]; exact w.N.mul_mem n a.un⟩
+
+end Axis
+
+theorem Nice.square (h : Nice w x) (y : P) (hl : L w.D ≤ A) :
+    (y*x)^2 ∈ A ↔ y^2 ∈ A := by
+  have := Lnormal w.D
+  let π := QuotientGroup.mk' (L w.D)
+  have c : Commute (π y) (π x) := commutatorElement_eq_one_iff_mul_comm.mp (by
+    rw [← map_commutatorElement]; exact (QuotientGroup.eq_one_iff _).mpr (h.central y))
+  have eq : π ((y*x)^2) = π (y^2) := by
+    rw [map_pow,map_mul,c.mul_pow,← map_pow,← map_pow,
+      show π (x^2) = 1 from (QuotientGroup.eq_one_iff _).mpr h.sq,mul_one]
+  have mem := hl (QuotientGroup.eq.mp eq)
+  constructor
+  · intro k
+    exact (A.mul_mem_cancel_left (A.inv_mem k)).mp mem
+  · intro k
+    exact inv_mem_iff.mp ((A.mul_mem_cancel_right k).mp mem)
+
+def joinRule (A C : Rule) : Rule where
+  obj G _ _ := A.obj G ⊔ C.obj G
+  transport := by
+    intro G H _ _ _ _ e
+    rw [Subgroup.map_sup, A.transport e, C.transport e]
+
+abbrev F (X : Subgroup P) := squareRule.inside X ⊔ L X
+
+theorem F_eq (X : Subgroup P) : (joinRule squareRule core).inside X = F X := by
+  unfold F
+  rw [← core_eq]
+  exact Subgroup.map_sup _ _ _
+
+theorem F_le (X : Subgroup P) : F X ≤ X := sup_le (squareRule.inside_le _) (Lle X)
+theorem Fs (hx : x ∈ X) : x^2 ∈ F X := mem_sup_left (square_le.mp le_rfl _ hx)
+theorem Fl (hx : x ∈ L X) : x ∈ F X := mem_sup_right hx
+
+theorem Fcard (e : X ≃* Y) : Nat.card (F X) = Nat.card (F Y) := by
+  rw [← F_eq, ← F_eq]; exact Rule.card_inside _ e
+
+namespace Axis
+variable (a : Axis w u z)
+include a
+
+theorem fdn : F w.D ≤ F w.N := by
+  refine sup_le (square_le.mpr ?_) (a.inclN.trans le_sup_right)
+  exact fun _ hx => Fs hx.2
+
+theorem fdm : F w.D ≤ F w.M := by
+  refine sup_le (square_le.mpr ?_) (a.inclM.trans le_sup_right)
+  exact fun _ hx => Fs hx.1
+
+theorem sqM : squareRule.inside w.M ≤ F w.D := by
+  apply square_le.mpr
+  intro x hx
+  obtain ⟨b,_,bt,bd⟩ := a.niceM x hx
+  exact (bt.square x le_sup_right).mp (Fs bd)
+
+theorem partsFM (hx : x ∈ F w.M) : x ∈ F w.D ∨ x*z ∈ F w.D := by
+  have := Lnormal w.M
+  obtain ⟨b,hb,c,hc,rfl⟩ := mem_sup_of_normal_right.mp hx
+  rcases a.partsM hc with h | h
+  · exact Or.inl ((F _).mul_mem (a.sqM hb) (Fl h))
+  · exact Or.inr (by rw [mul_assoc]; exact (F _).mul_mem (a.sqM hb) (Fl h))
+
+theorem partsFN (hx : x ∈ F w.N) : x ∈ F w.D ∨ x*u ∈ F w.D := by
+  have msz := double_card a.fdm (Fl a.zL) (fun h => a.zd (F_le _ h)) (fun _ h => a.partsFM h)
+  have sz := (Fcard w.iso.some).symm.trans msz
+  by_cases d : x ∈ F w.D
+  · exact Or.inl d
+  let T := F w.D
+  have hi : T.relIndex (F w.N) = 2 := Nat.eq_of_mul_eq_mul_right
+    (show 0 < Nat.card T from Nat.card_pos) ((card_index a.fdn).trans sz)
+  obtain ⟨b,_,k⟩ := relIndex_eq_two_iff.mp hi
+  have ub : u⁻¹*b ∈ T := ((k _ ((F _).inv_mem (Fl a.uL))).resolve_right
+    (fun h => a.ud (F_le _ (inv_mem_iff.mp h.1)))).1
+  have xb : x*b ∈ T := ((k _ hx).resolve_right (fun h => d h.1)).1
+  exact Or.inr (by simpa using T.mul_mem xb (T.inv_mem ub))
+
+theorem squareG (hg : w.Intermediate X) : squareRule.inside X ≤ F w.N := by
+  apply square_le.mpr
+  intro x hx
+  by_cases xn : x ∈ w.N
+  · exact Fs xn
+  obtain ⟨b,bg,bn,bt⟩ := a.niceG hg
+  exact (bt.square x (a.inclN.trans le_sup_right)).mp (Fs (pair_line hg hx bg xn bn))
+
+theorem commonF (hg : w.Intermediate X) : F X = F w.N := by
+  have le := a.squareG hg
+  have l := a.commonL hg
+  apply le_antisymm (sup_le le (l.le.trans (a.inclN.trans le_sup_right)))
+  have fin : F w.D ≤ F X := by
+    refine sup_le (square_le.mpr ?_) (l.ge.trans le_sup_right)
+    exact fun _ h => Fs (hg.1.le h.2)
+  have sqn : squareRule.inside w.N ≤ F X := square_le.mpr (fun _ h => Fs (hg.1.le h))
+  have fu : u ∈ F X := by
+    obtain ⟨t,tn,tm⟩ := w.square_outside (by
+      by_contra h
+      exact leaf_L2 w w.ne h)
+    have ft : t^2 ∈ F X := Fs (hg.1.le tn)
+    have td := (a.partsFN (Fs tn)).resolve_left (fun h => tm (F_le _ h).1)
+    exact ((F X).mul_mem_cancel_left ft).mp (fin td)
+  refine sup_le sqn ?_
+  intro x hx
+  rcases a.partsN hx with h | h
+  · exact fin (Fl h)
+  · exact ((F X).mul_mem_cancel_right fu).mp (fin (Fl h))
+
+end Axis
+
+def squareOn (A : Rule) : Rule where
+  obj G _ _ := Subgroup.closure {x | ∃ y ∈ A.obj G, y^2 = x}
+  transport := by
+    intro G H _ _ _ _ e
+    rw [MonoidHom.map_closure, ← A.transport e]
+    congr 1
+    ext x
+    constructor
+    · rintro ⟨_,⟨y,hy,rfl⟩,rfl⟩
+      exact ⟨e y,mem_map_of_mem _ hy,(map_pow e y 2).symm⟩
+    · rintro ⟨_,⟨y,hy,rfl⟩,rfl⟩
+      exact ⟨y^2,⟨y,hy,rfl⟩,map_pow e.toMonoidHom y 2⟩
+
+theorem squareOn_le (A : Rule) :
+    (squareOn A).inside X ≤ Y ↔ ∀ x ∈ A.inside X, x^2 ∈ Y := by
+  change (Subgroup.closure {x | ∃ y ∈ A.obj X, y^2 = x}).map X.subtype ≤ Y ↔ _
+  rw [map_le_iff_le_comap, closure_le]
+  constructor
+  · rintro h _ ⟨x,hx,rfl⟩
+    rw [← map_pow]
+    exact h (show x^2 ∈ {x | ∃ y ∈ A.obj X, y^2 = x} from ⟨x,hx,rfl⟩)
+  · rintro h _ ⟨x,hx,rfl⟩
+    change X.subtype (x^2) ∈ Y
+    rw [map_pow]
+    exact h _ ⟨x,hx,rfl⟩
+
+abbrev FR := joinRule squareRule core
+
+theorem squareF_le : (squareOn FR).inside X ≤ Y ↔ ∀ x ∈ F X, x^2 ∈ Y := by
+  rw [squareOn_le, F_eq]
+
+theorem common_zero (w : Witness P) (hm : IsMinWitness w) (A : Rule)
+    (hg : ∀ G, w.Intermediate G → A.inside G = A.inside w.N)
+    (inc : A.inside w.M ≤ A.inside w.N ∨ A.inside w.N ≤ A.inside w.M) :
+    A.inside w.N = ⊥ := by
+  have eq : A.inside w.M = A.inside w.N := by
+    rcases inc with h | h
+    · exact eq_of_le_of_card_ge h (A.card_inside w.iso.some).ge
+    · exact (eq_of_le_of_card_ge h (A.card_inside w.iso.some).le).symm
+  exact Classical.byContradiction fun he => descent w hm A A _ he eq rfl hg
+
+theorem Axis.fel (a : Axis w u z) (hm : IsMinWitness w) : El (F w.N) := by
+  have he : (squareOn FR).inside w.N = ⊥ := by
+    apply common_zero w hm
+    · intro G hg
+      apply le_antisymm
+      · rw [squareF_le, a.commonF hg]; exact squareF_le.mp le_rfl
+      · rw [squareF_le, ← a.commonF hg]; exact squareF_le.mp le_rfl
+    · right
+      refine squareF_le.mpr (fun x hx => ?_)
+      rcases a.partsFN hx with h | h
+      · exact squareF_le.mp le_rfl _ (a.fdm h)
+      · have k := squareF_le.mp (le_refl ((squareOn FR).inside w.M)) _ (a.fdm h)
+        rw [(show Commute x u from a.uc (F_le _ hx)).mul_pow, a.u2, mul_one] at k
+        exact k
+  exact fun x hx => mem_bot.mp (squareF_le.mp he.le _ hx)
+
+theorem Axis.zF (a : Axis w u z) (hm : IsMinWitness w) : Fix z (F w.D) :=
+  fun l hl => a.zD _ (F_le _ hl) (a.fel hm l (a.fdn hl))
+
+/-! H3.5–6. In the centralizer of L, the intrinsic commutator subgroup
+`Delta` separates the two off-axis directions. Including centrality
+modulo L in the transferred test avoids a separate derived-group bound. -/
+
+def centralRule (A : Rule) : Rule where
+  obj G _ _ := Subgroup.centralizer (A.obj G : Set G)
+  transport := by
+    intro G H _ _ _ _ e
+    ext y
+    rw [mem_map_equiv, mem_centralizer_iff, mem_centralizer_iff, ← A.transport e]
+    constructor
+    · rintro h _ ⟨x,hx,rfl⟩
+      apply e.symm.injective
+      rw [map_mul,map_mul]
+      change e.symm (e x) * _ = _ * e.symm (e x)
+      rw [e.symm_apply_apply]; exact h _ hx
+    · intro h x hx
+      apply e.injective
+      rw [map_mul,map_mul,e.apply_symm_apply]
+      exact h _ ⟨x,hx,rfl⟩
+
+def bracketRule (A C : Rule) : Rule where
+  obj G _ _ := ⁅A.obj G, C.obj G⁆
+  transport := by
+    intro G H _ _ _ _ e
+    rw [map_commutator, A.transport e, C.transport e]
+
+abbrev J (X : Subgroup P) := (centralRule core).inside X
+abbrev DR := bracketRule (centralRule core) FR
+abbrev Delta (X : Subgroup P) := DR.inside X
+
+theorem memJ : x ∈ J X ↔ x ∈ X ∧ Fix x (L X) := by
+  rw [← core_eq]
+  constructor
+  · rintro ⟨y,hy,rfl⟩
+    refine ⟨y.property,?_⟩
+    rintro _ ⟨l,hl,rfl⟩
+    exact congrArg X.subtype (mem_centralizer_iff.mp hy _ hl)
+  · rintro ⟨hx,hc⟩
+    refine ⟨⟨x,hx⟩,mem_centralizer_iff.mpr ?_,rfl⟩
+    intro l hl
+    exact Subtype.ext (hc _ ⟨l,hl,rfl⟩)
+
+theorem delta_eq (X : Subgroup P) : Delta X = ⁅J X,F X⁆ := by
+  rw [← F_eq]
+  exact map_commutator _ _ _
+
+theorem delta_in (h : x ∈ J X) (k : y ∈ F X) : ⁅x,y⁆ ∈ Delta X := by
+  rw [delta_eq]; exact bracket h k
+
+theorem delta_le : Delta X ≤ Y ↔ ∀ x ∈ J X, ∀ y ∈ F X, ⁅x,y⁆ ∈ Y := by
+  rw [delta_eq, commutator_le]
+
+namespace Axis
+variable (a : Axis w u z)
+include a
+
+theorem memJN : x ∈ J w.N ↔ x ∈ w.N ∧ Fix x (L w.D) := by
+  rw [memJ]
+  refine ⟨fun h => ⟨h.1,fun _ hl => h.2 _ (a.inclN hl)⟩, ?_⟩
+  rintro ⟨xn,xc⟩
+  refine ⟨xn,?_⟩
+  intro l hl
+  rcases a.partsN hl with h | h
+  · exact xc _ h
+  · have c := xc _ h
+    rwa [mul_assoc, ← a.uc xn, ← mul_assoc, ← mul_assoc, mul_left_inj] at c
+
+theorem deltaSub (hg : w.Intermediate X) : Delta w.N ≤ Delta X := by
+  rw [delta_eq,delta_eq,a.commonF hg]
+  refine commutator_mono ?_ le_rfl
+  intro x hx
+  rw [memJ,a.commonL hg]
+  exact ⟨hg.1.le (a.memJN.mp hx).1,(a.memJN.mp hx).2⟩
+
+theorem deltaM (hg : w.Intermediate X) (ho : z ∉ X) (hm : IsMinWitness w) :
+    Delta w.M ≤ Delta X := by
+  apply delta_le.mpr
+  intro x hx y hy
+  have xl : Fix x (L w.D) := fun _ hl => (memJ.mp hx).2 _ (a.inclM hl)
+  have xz := (memJ.mp hx).2 _ a.zL
+  have red (b : P) (hb : b ∈ F w.D) : ⁅x,b⁆ ∈ Delta X := by
+    have bf : b ∈ F X := by rw [a.commonF hg]; exact a.fdn hb
+    rcases split2 hg ho x with h | h
+    · exact delta_in (memJ.mpr ⟨h,by rw [a.commonL hg]; exact xl⟩) bf
+    · have k := delta_in (memJ.mpr ⟨h,by rw [a.commonL hg]; exact xl.mul a.znice.fix⟩) bf
+      rwa [mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (a.zF hm _ hb).symm,
+        mul_one,mul_inv_cancel,one_mul] at k
+  rcases a.partsFM hy with h | h
+  · exact red _ h
+  · have k := red _ h
+    rwa [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr xz.symm,
+      mul_one,mul_inv_cancel,mul_one] at k
+
+theorem delta_strict (hg : w.Intermediate X) (hm : IsMinWitness w) :
+    ¬ Delta X ≤ Delta w.N := by
+  intro le
+  have common (G : Subgroup P) (k : w.Intermediate G) : Delta G = Delta w.N := by
+    obtain ⟨e⟩ := w.overIso _ _ k.1 k.2 hg.1 hg.2
+    exact (eq_of_le_of_card_ge (a.deltaSub k)
+      ((DR.card_inside e).le.trans (card_le_of_le le))).symm
+  obtain ⟨G,g,o⟩ := a.offLine
+  have zero := common_zero w hm DR common (Or.inl ((a.deltaM g o hm).trans (common G g).le))
+  obtain ⟨H,k,zh⟩ := w.covered z
+  have t := delta_in (memJ.mpr ⟨zh,by rw [a.commonL k]; exact a.znice.fix⟩)
+    (show u ∈ F H by rw [a.commonF k]; exact Fl a.uL)
+  rw [common H k, show Delta w.N = ⊥ from zero, mem_bot] at t
+  exact a.uz (commutatorElement_eq_one_iff_mul_comm.mp t)
+
+end Axis
+
+def OneImage (x : P) (A : Subgroup P) :=
+  ∀ a ∈ A, ∀ b ∈ A, ⁅x,a⁆ = 1 ∨ ⁅x,b⁆ = 1 ∨ ⁅x,a⁆ = ⁅x,b⁆
+
+theorem oneMap (R : Rule) (e : X ≃* Y) (x : X) (h : OneImage (x : P) (R.inside X)) :
+    OneImage (e x : P) (R.inside Y) := by
+  intro a ha b hb
+  obtain ⟨y,he⟩ := e.surjective ⟨a,R.inside_le _ ha⟩
+  obtain ⟨t,ke⟩ := e.surjective ⟨b,R.inside_le _ hb⟩
+  have ey : (e y : P) = a := congrArg Y.subtype he
+  have et : (e t : P) = b := congrArg Y.subtype ke
+  rw [← ey] at ha ⊢
+  rw [← et] at hb ⊢
+  have k := h _ ((rule_mem R e _).mp ha) _ ((rule_mem R e _).mp hb)
+  change ⁅X.subtype x,X.subtype y⁆ = 1 ∨ ⁅X.subtype x,X.subtype t⁆ = 1 ∨
+      ⁅X.subtype x,X.subtype y⁆ = ⁅X.subtype x,X.subtype t⁆ at k
+  let f := Y.subtype.comp e.toMonoidHom
+  change ⁅f x,f y⁆ = 1 ∨ ⁅f x,f t⁆ = 1 ∨ ⁅f x,f y⁆ = ⁅f x,f t⁆
+  simp only [← map_commutatorElement] at k ⊢
+  rcases k with k | k | k
+  · left
+    rw [X.subtype_injective (k.trans (map_one X.subtype).symm),map_one]
+  · right; left
+    rw [X.subtype_injective (k.trans (map_one X.subtype).symm),map_one]
+  · exact Or.inr (Or.inr (congrArg f (X.subtype_injective k)))
+
+structure Direction (w : Witness P) (u x : P) : Prop where
+  out : x ∉ w.N
+  inv : x^2 = 1
+  nice : Nice w x
+  nonzero : ⁅x,u⁆ ≠ 1
+  small : ∀ f ∈ F w.N, ⁅x,f⁆ = 1 ∨ ⁅x,f⁆ = ⁅x,u⁆
+
+theorem reduced (h : x * y = y * x) : x * y * x⁻¹ = y := by rw [h,mul_inv_cancel_right]
+
+theorem oneImage_of_two (A : Subgroup P) (r : P)
+    (h : ∀ a ∈ A, ⁅x,a⁆ = 1 ∨ ⁅x,a⁆ = r) : OneImage x A := by
+  intro y hy z hz
+  rcases h _ hy with h₁ | h₁
+  · exact Or.inl h₁
+  rcases h _ hz with h₂ | h₂
+  · exact Or.inr (Or.inl h₂)
+  · exact Or.inr (Or.inr (h₁.trans h₂.symm))
+
+namespace Axis
+variable (a : Axis w u z)
+include a
+
+theorem zdir (hm : IsMinWitness w) : Direction w u z := by
+  refine ⟨a.zn,a.z2,a.znice,mt commutatorElement_eq_one_iff_mul_comm.mp a.uz,?_⟩
+  intro f hf
+  rcases a.partsFN hf with h | h
+  · exact Or.inl (commutatorElement_eq_one_iff_mul_comm.mpr (a.zF hm _ h).symm)
+  · right
+    have eq : f*u*u = f := by rw [mul_assoc, ← sq, a.u2,mul_one]
+    have c : (f*u)*⁅z,u⁆ = ⁅z,u⁆*(f*u) :=
+      (a.fel hm).comm ((F _).mul_mem hf (Fl a.uL)) (a.fdn (Fl (a.unice.central z)))
+    conv_lhs => rw [← eq]
+    rw [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr (a.zF hm _ h).symm,
+      reduced c,one_mul]
+
+theorem directions (hg : w.Intermediate X) (hm : IsMinWitness w) :
+    ∃ b ∈ X, Direction w u b := by
+  by_cases h : z ∈ X
+  · exact ⟨z,h,a.zdir hm⟩
+  let p := fun (G : Subgroup P) (b : P) => Test G b ∧ OneImage b (F G)
+  have tr {G H : Subgroup P} (_ : w.Intermediate G) (_ : w.Intermediate H) (e : G ≃* H)
+      (b : G) (t : p G b) : p H (e b) := by
+    refine ⟨test_map e b t.1,?_⟩
+    rw [← F_eq]; apply oneMap FR e b
+    rw [F_eq]; exact t.2
+  have src {G : Subgroup P} (k : w.Intermediate G) : p G z := by
+    refine ⟨a.ztest k,?_⟩
+    rw [a.commonF k]
+    exact oneImage_of_two _ _ (a.zdir hm).small
+  have back {G : Subgroup P} (k : w.Intermediate G) (gz : z ∈ G) (b : P) (_ : b ∈ w.N)
+      (t : p X b) : p G b := by
+    refine ⟨a.backTest hg k gz t.1,?_⟩
+    rw [a.commonF k,← a.commonF hg]; exact t.2
+  obtain ⟨b,bg,bn,bt,bo⟩ := a.move_line hg h p tr src back
+  have nz := mt commutatorElement_eq_one_iff_mul_comm.mp
+    (a.off_noncomm hg h bg bn bt.1 a.un a.um a.u2)
+  refine ⟨b,bg,bn,bt.1,a.globalTest hg h bt,nz,?_⟩
+  rw [a.commonF hg] at bo
+  intro f hf
+  exact (bo f hf u (Fl a.uL)).imp_right (fun k => k.resolve_left nz)
+
+theorem delta_bound (hg : w.Intermediate X) (hx : x ∈ X) (r : Direction w u x)
+    (sub : Delta w.N ≤ A) (rx : ⁅x,u⁆ ∈ A) : Delta X ≤ A := by
+  apply delta_le.mpr
+  intro y hy f hf
+  rw [a.commonF hg] at hf
+  rw [memJ, a.commonL hg] at hy
+  by_cases n : y ∈ w.N
+  · exact sub (delta_in (a.memJN.mpr ⟨n,hy.2⟩) hf)
+  have j := a.memJN.mpr ⟨pair_line hg hy.1 hx n r.out,hy.2.mul r.nice.fix⟩
+  have k := sub (delta_in j hf)
+  have fx := flip_mem (r.nice.central f)
+  have c : y*⁅x,f⁆ = ⁅x,f⁆*y := (hy.2 _ fx).symm
+  rw [mul_bracket, reduced c] at k
+  have k' : ⁅x,f⁆ ∈ A := (r.small _ hf).elim
+    (fun e => e.symm ▸ A.one_mem) (fun e => e.symm ▸ rx)
+  exact (A.mul_mem_cancel_left k').mp k
+
+theorem notDelta (hg : w.Intermediate X) (hm : IsMinWitness w) (hx : x ∈ X)
+    (r : Direction w u x) : ⁅x,u⁆ ∉ Delta w.N :=
+  fun h => a.delta_strict hg hm (a.delta_bound hg hx r le_rfl h)
+
+theorem deltaParts (hg : w.Intermediate X) (hm : IsMinWitness w) (hx : x ∈ X)
+    (r : Direction w u x) (h : y ∈ Delta X) :
+    y ∈ Delta w.N ∨ y*⁅x,u⁆ ∈ Delta w.N := by
+  have sub : Delta w.N ≤ F w.N := by
+    have : (F w.N).Normal := by rw [← F_eq]; exact Rule.inside_normal _ _
+    rw [delta_eq]; exact commutator_le_right _ _
+  have rx := a.fdn (Fl (a.unice.central x))
+  obtain ⟨T,_,_,m⟩ := extend (A := Delta w.N) (fun _ h => a.fel hm _ (sub h))
+    (a.fel hm _ rx) (fun _ hd => (a.fel hm).comm (sub hd) rx) (a.notDelta hg hm hx r)
+  have le : Delta w.N ≤ T := fun _ hd => (m _).mpr (Or.inl hd)
+  have rt : ⁅x,u⁆ ∈ T := (m _).mpr (Or.inr (by
+    rw [← sq,a.fel hm _ rx]; exact (Delta _).one_mem))
+  exact (m _).mp (a.delta_bound hg hx r le rt h)
+
+theorem offF (hg : w.Intermediate X) (ho : z ∉ X) (hm : IsMinWitness w) (hx : x ∈ X)
+    (r : Direction w u x) : Fix x (F w.D) ∧ ⁅x,u⁆ ≠ ⁅z,u⁆ := by
+  obtain ⟨H,k,bh⟩ := w.covered (x*z)
+  have bn : x*z ∉ w.N := fun n => ho ((X.mul_mem_cancel_left hx).mp (hg.1.le n))
+  obtain ⟨y,yh,q⟩ := a.directions k hm
+  have rx := a.fdn (Fl (a.unice.central x))
+  have rz := a.fdn (Fl (a.unice.central z))
+  have ry := a.fdn (Fl (a.unice.central y))
+  have eq : ⁅x,u⁆*⁅y,u⁆ = ⁅z,u⁆ := by
+    have n := pair_line k bh yh bn q.out
+    have h : ⁅x*z*y,u⁆ = 1 := commutatorElement_eq_one_iff_mul_comm.mpr (a.uc n)
+    rw [mul_bracket,reduced (((r.nice.fix.mul a.znice.fix) _ (a.unice.central y)).symm),
+      mul_bracket,reduced ((r.nice.fix _ (a.unice.central z)).symm),
+      (a.fel hm).comm rz rx, ← mul_assoc] at h
+    have yy := a.fel hm _ rz
+    rw [sq] at yy
+    exact ((a.fel hm).comm rx ry).trans (mul_right_cancel (h.trans yy.symm))
+  have no : ⁅x,u⁆ ∉ Delta H := by
+    intro d
+    rcases a.deltaParts k hm yh q d with d | d
+    · exact a.notDelta hg hm hx r d
+    · rw [eq] at d
+      obtain ⟨G,g,zh⟩ := w.covered z
+      exact a.notDelta g hm zh (a.zdir hm) d
+  constructor
+  · intro f hf
+    have h := (r.small f (a.fdn hf)).resolve_right (by
+      intro e
+      have j : x*z ∈ J H := memJ.mpr ⟨bh,by
+        rw [a.commonL k]; exact r.nice.fix.mul a.znice.fix⟩
+      have d := delta_in j (show f ∈ F H by rw [a.commonF k]; exact a.fdn hf)
+      rw [mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (a.zF hm _ hf).symm,
+        mul_one,mul_inv_cancel,one_mul,e] at d
+      exact no d)
+    exact (commutatorElement_eq_one_iff_mul_comm.mp h).symm
+  · intro e
+    exact q.nonzero (mul_left_cancel (eq.trans (e.symm.trans (mul_one _).symm)))
+
+end Axis
+
+theorem br_mul (x y z : P) :
+    ⁅x*y,z⁆ = ⁅x,⁅y,z⁆⁆ * (⁅y,z⁆ * ⁅x,z⁆) := by
+  rw [mul_bracket,commutatorElement_def x ⁅y,z⁆]; group
+
+theorem action_mul (hx : x ∈ X) (hy : y ∈ X) : ⁅x,y⁆ ∈ F X := by
+  have eq : ⁅x,y⁆ = x^2 * (x⁻¹*y)^2 * (y^2)⁻¹ := by
+    simp only [commutatorElement_def,sq]; group
+  rw [eq]
+  exact (F X).mul_mem ((F X).mul_mem (Fs hx) (Fs (X.mul_mem (X.inv_mem hx) hy)))
+    ((F X).inv_mem (Fs hy))
+
+def Sym (w : Witness P) (u x : P) : Prop :=
+  (∀ n ∈ w.N, ⁅n,x⁆ ∈ L w.D) ∧
+  (∀ n ∈ w.N, ∀ m ∈ w.N, ⁅n,⁅m,x⁆⁆ = ⁅m,⁅n,x⁆⁆) ∧
+  (∀ n ∈ w.N, n^2 ∈ w.M → ⁅n,⁅n,x⁆⁆ = 1) ∧
+  (∀ n ∈ w.N, n^2 ∉ w.M → ⁅n,⁅n,x⁆⁆ = ⁅x,u⁆)
+
+theorem cutF (a : Axis w u z) (h : x ∈ F w.N) (m : x ∈ w.M) : x ∈ F w.D := by
+  rcases a.partsFN h with k | k
+  · exact k
+  · exact (a.um ((w.M.mul_mem_cancel_left m).mp (F_le _ k).1)).elim
+
+theorem symm_dir (a : Axis w u z) (hm : IsMinWitness w) (r : Direction w u x)
+    (f : Fix x (F w.D)) : Sym w u x := by
+  have fix (y : P) (h : y ∈ F w.D) (m : P) : ⁅y*m,x⁆ = ⁅m,x⁆ := by
+    rw [mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (f _ h),mul_one]
+    exact reduced ((a.fel hm).comm (a.fdn h) (a.fdn (Fl (r.nice.central m))))
+  have diag (n : P) : ⁅n,⁅n,x⁆⁆ = ⁅n^2,x⁆ := by
+    rw [sq,br_mul,← sq,Lel _ _ (r.nice.central n),mul_one]
+  refine ⟨fun n _ => r.nice.central n,?_,?_,?_⟩
+  · intro n hn m hm'
+    have h := fix _ (cutF a (action_mul hn hm') (old w n m).1) (m*n)
+    rw [show ⁅n,m⁆*(m*n) = n*m by rw [commutatorElement_def]; group,
+      br_mul n,br_mul m,(Lel w.D).comm (r.nice.central m) (r.nice.central n),mul_left_inj] at h
+    exact h
+  · intro n hn he
+    rw [diag,commutatorElement_eq_one_iff_mul_comm]
+    exact f _ (cutF a (Fs hn) he)
+  · intro n hn ho
+    have v := (a.partsFN (Fs hn)).resolve_left (fun h => ho (F_le _ h).1)
+    have eq := fix _ v u
+    rw [mul_assoc, ← sq, a.u2, mul_one] at eq
+    rw [diag,eq,← commutatorElement_inv x u]
+    exact inv_eq_of_mul_eq_one_right (by rw [← sq]; exact Lel _ _ (a.unice.central x))
+
+abbrev C (w : Witness P) (X : Subgroup P) :=
+  X ⊓ Subgroup.centralizer (L w.D : Set P)
+
+theorem memC : x ∈ C w X ↔ x ∈ X ∧ Fix x (L w.D) :=
+  ⟨fun h => ⟨h.1,mem_centralizer_iff.mp h.2⟩,fun h => ⟨h.1,mem_centralizer_iff.mpr h.2⟩⟩
+
+theorem even_J (a : Axis w u z) (hm : IsMinWitness w) (h : x ∈ J w.N) :
+    x^2 ∈ w.M := by
+  obtain ⟨n,c⟩ := a.memJN.mp h
+  by_contra ho
+  have eq := (symm_dir a hm (a.zdir hm) (a.zF hm)).2.2.2 _ n ho
+  exact (a.zdir hm).nonzero (eq.symm.trans
+    (commutatorElement_eq_one_iff_mul_comm.mpr (c _ (a.znice.central x)).symm))
+
+namespace Axis
+variable (a : Axis w u z)
+include a
+
+theorem sizeJ (hm : IsMinWitness w) : Nat.card (J w.N) = 2 * Nat.card (C w w.D) := by
+  have le : C w w.D ≤ J w.N := by
+    intro x hx
+    exact a.memJN.mpr ⟨(memC.mp hx).1.2,(memC.mp hx).2⟩
+  refine double_card le (a.memJN.mpr ⟨a.un,a.unice.fix⟩) (fun h => a.ud (memC.mp h).1) ?_
+  intro x hx
+  obtain ⟨n,c⟩ := a.memJN.mp hx
+  rcases even_part a.um a.u2 (even_J a hm hx) with m | m
+  · exact Or.inl (memC.mpr ⟨⟨m,n⟩,c⟩)
+  · exact Or.inr (memC.mpr ⟨⟨m,w.N.mul_mem n a.un⟩,c.mul a.unice.fix⟩)
+
+theorem sizeC (full : w.M ⊔ w.N = ⊤) :
+    Nat.card (C w w.M) = 4 * Nat.card (C w w.D) := by
+  have sup : C w w.M ⊔ w.N = ⊤ := by
+    apply top_unique
+    rw [← full]
+    refine sup_le ?_ le_sup_right
+    intro x hx
+    obtain ⟨b,bm,bt,bd⟩ := a.niceM _ hx
+    exact ((C w w.M ⊔ w.N).mul_mem_cancel_right (mem_sup_left (memC.mpr ⟨bm,bt.fix⟩))).mp
+      (mem_sup_right bd.2)
+  have eq : w.N ⊓ C w w.M = C w w.D := by
+    unfold C Witness.D
+    ac_rfl
+  have i : w.N.relIndex (C w w.M) = 4 := by
+    rw [← relIndex_sup_right,sup,relIndex_top_right,w.indexN]
+  have hi : (C w w.D).relIndex (C w w.M) = 4 := by
+    rw [← eq,← relIndex_inf_mul_relIndex,inf_idem,relIndex_eq_one.mpr le_rfl,mul_one,i]
+  exact (card_index (show C w w.D ≤ C w w.M by rw [← eq]; exact inf_le_right)).symm.trans
+    (by rw [hi])
+
+theorem memJM : x ∈ J w.M ↔ x ∈ C w w.M ∧ ⁅x,z⁆ = 1 := by
+  rw [memJ,memC,commutatorElement_eq_one_iff_mul_comm]
+  refine ⟨fun h => ⟨⟨h.1,fun _ hl => h.2 _ (a.inclM hl)⟩,(h.2 _ a.zL).symm⟩,?_⟩
+  rintro ⟨⟨xm,xc⟩,cz⟩
+  refine ⟨xm,?_⟩
+  intro l hl
+  rcases a.partsM hl with h | h
+  · exact xc _ h
+  · have c := xc _ h
+    rwa [mul_assoc, ← cz, ← mul_assoc, ← mul_assoc, mul_left_inj] at c
+
+theorem kernel (full : w.M ⊔ w.N = ⊤) (hm : IsMinWitness w) :
+    ∃ s ∈ C w w.M, ⁅s,z⁆ ≠ 1 ∧ ∀ x ∈ C w w.M, ⁅x,z⁆ = 1 ∨ ⁅x,z⁆ = ⁅s,z⁆ := by
+  have le : J w.M ≤ C w w.M := fun _ h => (a.memJM.mp h).1
+  have size : Nat.card (C w w.M) = 2 * Nat.card (J w.M) := by
+    have e : Nat.card (J w.M) = Nat.card (J w.N) := Rule.card_inside _ w.iso.some
+    rw [a.sizeC full,e,a.sizeJ hm]; ring
+  have idx : (J w.M).relIndex (C w w.M) = 2 :=
+    Nat.eq_of_mul_eq_mul_right Nat.card_pos ((card_index le).trans size)
+  obtain ⟨s,hs,h⟩ := relIndex_eq_two_iff.mp idx
+  have sn : s ∉ J w.M := by
+    intro j
+    rcases h 1 (C w w.M).one_mem with k | k
+    · exact k.2 (J w.M).one_mem
+    · exact k.2 (by simpa using j)
+  refine ⟨s,hs,fun e => sn (a.memJM.mpr ⟨hs,e⟩),?_⟩
+  intro x hx
+  rcases h x hx with k | k
+  · have v := (a.memJM.mp k.1).2
+    rw [mul_bracket,reduced ((memC.mp hx).2 _ (a.znice.central s)).symm] at v
+    right
+    exact (inv_eq_of_mul_eq_one_right v).symm.trans
+      (inv_eq_of_mul_eq_one_right (by rw [← sq]; exact Lel _ _ (a.znice.central s)))
+  · exact Or.inl (a.memJM.mp k.1).2
+
+end Axis
+
+/-! H3.7. The kernel line cannot be generated by rank-one images on
+`L N`: otherwise `lines` is a common nontrivial characteristic value. -/
+
+theorem OneImage.map {x : P} (h : OneImage x A) (f : P →* Q) :
+    OneImage (f x) (A.map f) := by
+  rintro _ ⟨y,hy,rfl⟩ _ ⟨t,ht,rfl⟩
+  simp only [← map_commutatorElement]
+  rcases h _ hy _ ht with e | e | e
+  · exact Or.inl (by rw [e,map_one])
+  · exact Or.inr (Or.inl (by rw [e,map_one]))
+  · exact Or.inr (Or.inr (by rw [e]))
+
+theorem OneImage.pull (f : P →* Q) (hf : Function.Injective f) (h : OneImage (f x) (A.map f)) :
+    OneImage x A := by
+  intro y hy t ht
+  have u := h _ (mem_map_of_mem f hy) _ (mem_map_of_mem f ht)
+  simp only [← map_commutatorElement] at u
+  rcases u with e | e | e
+  · exact Or.inl (hf (e.trans (map_one f).symm))
+  · exact Or.inr (Or.inl (hf (e.trans (map_one f).symm)))
+  · exact Or.inr (Or.inr (hf e))
+
+def lines : Rule where
+  obj G _ _ := Subgroup.closure {v | ∃ x : G, OneImage x (core.obj G) ∧
+    ∃ y ∈ core.obj G, ⁅x,y⁆ = v}
+  transport := by
+    intro G H _ _ _ _ e
+    rw [MonoidHom.map_closure, ← core.transport e]
+    congr 1
+    ext v
+    constructor
+    · rintro ⟨_,⟨x,h,y,hy,rfl⟩,rfl⟩
+      exact ⟨e x,h.map e.toMonoidHom,e y,mem_map_of_mem _ hy,
+        (map_commutatorElement e.toMonoidHom _ _).symm⟩
+    · rintro ⟨x,h,_,⟨y,hy,rfl⟩,rfl⟩
+      obtain ⟨b,rfl⟩ := e.surjective x
+      exact ⟨⁅b,y⁆,⟨b,OneImage.pull e.toMonoidHom e.injective h,y,hy,rfl⟩,
+        map_commutatorElement e.toMonoidHom _ _⟩
+
+theorem lines_le : lines.inside X ≤ A ↔
+    ∀ x ∈ X, OneImage x (L X) → ∀ y ∈ L X, ⁅x,y⁆ ∈ A := by
+  rw [← core_eq]
+  change (Subgroup.closure {v | ∃ x : X, OneImage x (core.obj X) ∧
+    ∃ y ∈ core.obj X, ⁅x,y⁆ = v}).map X.subtype ≤ A ↔ _
+  rw [map_le_iff_le_comap, closure_le]
+  constructor
+  · rintro h x hx o _ ⟨y,hy,rfl⟩
+    let b : X := ⟨x,hx⟩
+    have u : OneImage b (core.obj X) := OneImage.pull X.subtype X.subtype_injective o
+    change ⁅X.subtype b,X.subtype y⁆ ∈ A
+    rw [← map_commutatorElement]
+    exact h (show ⁅b,y⁆ ∈ {v | ∃ x : X, OneImage x (core.obj X) ∧
+      ∃ y ∈ core.obj X, ⁅x,y⁆ = v} from ⟨b,u,y,hy,rfl⟩)
+  · rintro h _ ⟨b,u,y,hy,rfl⟩
+    change X.subtype ⁅b,y⁆ ∈ A
+    rw [map_commutatorElement]
+    exact h _ b.property (u.map X.subtype) _ (mem_map_of_mem _ hy)
+
+theorem lines_in (hx : x ∈ X) (o : OneImage x (L X)) (hy : y ∈ L X) :
+    ⁅x,y⁆ ∈ lines.inside X := lines_le.mp le_rfl _ hx o _ hy
+
+theorem fix_shift (h : Fix y A) (x : P) (l : P) (hl : l ∈ A) : ⁅x*y,l⁆ = ⁅x,l⁆ := by
+  rw [mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (h l hl).symm,
+    mul_one,mul_inv_cancel,one_mul]
+
+theorem OneImage.shift (h : OneImage x A) (k : Fix y A) : OneImage (x*y) A := by
+  intro l hl t ht
+  rw [fix_shift k _ _ hl,fix_shift k _ _ ht]
+  exact h _ hl _ ht
+
+theorem OneImage.restrict (h : OneImage x X) (le : A ≤ X) : OneImage x A :=
+  fun _ hl _ ht => h _ (le hl) _ (le ht)
+
+theorem action_z (a : Axis w u z) (h : Fix x (L w.D)) (hl : y ∈ L w.M) :
+    ⁅x,y⁆ = 1 ∨ ⁅x,y⁆ = ⁅x,z⁆ := by
+  rcases a.partsM hl with k | k
+  · exact Or.inl (commutatorElement_eq_one_iff_mul_comm.mpr (h _ k).symm)
+  · right
+    have eq : y*z*z = y := by rw [mul_assoc,← sq,a.z2,mul_one]
+    conv_lhs => rw [← eq]
+    rw [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr (h _ k).symm,
+      reduced ((Lel w.D).comm k (a.znice.central x)),one_mul]
+
+namespace Axis
+variable (a : Axis w u z)
+include a
+
+theorem oneN (xn : x ∈ w.N) (h : OneImage x (L w.D)) : OneImage x (L w.N) := by
+  have reduce (y : P) (hy : y ∈ L w.N) : ∃ b ∈ L w.D, ⁅x,y⁆ = ⁅x,b⁆ := by
+    rcases a.partsN hy with k | k
+    · exact ⟨y,k,rfl⟩
+    · exact ⟨y*u,k,by rw [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr (a.uc xn),
+        mul_one,mul_inv_cancel,mul_one]⟩
+  intro y hy b hb
+  obtain ⟨l,hl,ey⟩ := reduce y hy
+  obtain ⟨m,hk,eb⟩ := reduce b hb
+  rw [ey,eb]; exact h l hl m hk
+
+theorem linesG (hg : w.Intermediate X) : lines.inside X = lines.inside w.N := by
+  apply le_antisymm
+  · rw [lines_le,a.commonL hg]
+    intro b bg o l hl
+    by_cases n : b ∈ w.N
+    · exact lines_in n (a.oneN n o) (a.inclN hl)
+    obtain ⟨y,yg,yn,ynice⟩ := a.niceG hg
+    have n' := pair_line hg bg yg n yn
+    rw [← fix_shift ynice.fix b _ hl]
+    exact lines_in n' (a.oneN n' (o.shift ynice.fix)) (a.inclN hl)
+  · apply lines_le.mpr
+    intro b bn o l hl
+    have h (t : P) (ht : t ∈ L w.D) : ⁅b,t⁆ ∈ lines.inside X :=
+      lines_in (hg.1.le bn) (by rw [a.commonL hg]; exact o.restrict a.inclN)
+        (by rw [a.commonL hg]; exact ht)
+    rcases a.partsN hl with k | k
+    · exact h l k
+    · have eq := h _ k
+      rwa [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr (a.uc bn),
+        mul_one,mul_inv_cancel,mul_one] at eq
+
+theorem line_forbidden (full : w.M ⊔ w.N = ⊤) (hm : IsMinWitness w) :
+    ∃ s ∈ C w w.M, ⁅s,z⁆ ≠ 1 ∧ (∀ x ∈ C w w.M, ⁅x,z⁆ = 1 ∨ ⁅x,z⁆ = ⁅s,z⁆) ∧
+      ⁅s,z⁆ ∉ lines.inside w.N := by
+  obtain ⟨s,hs,sn,sk⟩ := a.kernel full hm
+  refine ⟨s,hs,sn,sk,?_⟩
+  intro sin
+  have le : lines.inside w.M ≤ lines.inside w.N := by
+    apply lines_le.mpr
+    intro x xm o y hy
+    by_cases c : Fix x (L w.D)
+    · rcases action_z a c hy with k | k
+      · rw [k]; exact (lines.inside _).one_mem
+      rw [k]
+      exact (sk x (memC.mpr ⟨xm,c⟩)).elim (fun e => e.symm ▸ (lines.inside w.N).one_mem)
+        (fun e => e.symm ▸ sin)
+    unfold Fix at c
+    push Not at c
+    obtain ⟨l,hl,ne⟩ := c
+    have nz : ⁅x,l⁆ ≠ 1 := fun e => ne (commutatorElement_eq_one_iff_mul_comm.mp e).symm
+    rcases (o y hy l (a.inclM hl)).imp_right (fun k => k.resolve_left nz) with e | e
+    · rw [e]; exact (lines.inside _).one_mem
+    obtain ⟨b,_,bt,bd⟩ := a.niceM _ xm
+    rw [e,← fix_shift bt.fix x _ hl]
+    exact lines_in bd.2 (a.oneN bd.2 ((o.restrict a.inclM).shift bt.fix)) (a.inclN hl)
+  have zero := common_zero w hm lines (fun _ h => a.linesG h) (Or.inl le)
+  rw [zero,mem_bot] at sin
+  exact sn sin
+
+end Axis
+
+/-! The operator flag. `T` is projection along u followed by the kernel
+isomorphism. We keep actual representatives in N instead of quotienting
+by the kernel of the conjugation action. -/
+
+def Shift (w : Witness P) (ψ T : P → P) (g d : P) :=
+  ∀ v ∈ L w.N, ⁅g,T v⁆ = ψ ⁅d,v⁆
+
+structure Frame (w : Witness P) where
+  ψ : P → P
+  T : P → P
+  s : P
+  p : P
+  ne : p ≠ 1
+  sn : s ∈ w.N
+  one : ψ 1 = 1
+  inj : ∀ x ∈ L w.D, ∀ y, ψ x = ψ y → x = y ∨ x = 1
+  toV : ∀ v ∈ L w.N, T v ∈ L w.N
+  down : ∀ n ∈ w.N, ∃ d ∈ w.N, Shift w ψ T n d
+  up : ∀ n ∈ w.N, n^2 ∈ w.M → ∃ g ∈ w.N, Shift w ψ T g n
+  even : ∀ n ∈ w.N, Fix n (L w.N) → n^2 ∈ w.M
+  sp : p ∈ T '' (L w.N : Set P)
+  kill : ∀ v ∈ L w.N, ⁅s,T v⁆ = 1
+  act : ∀ v ∈ L w.N, v ∉ T '' (L w.N : Set P) → ⁅s,v⁆ = p
+  proper : ∃ v ∈ L w.N, v ∉ T '' (L w.N : Set P)
+  coset : ∀ v ∈ L w.N, v ∉ T '' (L w.N : Set P) →
+    ∀ y ∈ L w.N, y ∉ T '' (L w.N : Set P) → y*v ∈ T '' (L w.N : Set P)
+  ker : ∀ n ∈ w.N, (∀ v ∈ L w.N, ⁅n,T v⁆ = 1) →
+    ∀ v ∈ L w.N, ⁅n,v⁆ = 1 ∨ ⁅n,v⁆ = p
+  forbidden : ∀ x ∈ lines.inside w.N, ψ x ≠ p
+  output : ∀ {n v : P}, n ∈ w.N → v ∈ L w.N → ⁅n,v⁆ ∈ L w.D
+  inside : ∀ {l : P}, l ∈ L w.D → ψ l ∈ T '' (L w.N : Set P)
+  incl : L w.D ≤ L w.N
+
+theorem Axis.frame (a : Axis w u z) (hm : IsMinWitness w) (full : w.M ⊔ w.N = ⊤) :
+    Nonempty (Frame w) := by
+  classical
+  obtain ⟨s,sc,sn,sk,forbid⟩ := a.line_forbidden full hm
+  obtain ⟨sm,sl⟩ := memC.mp sc
+  let e := w.iso.some
+  let ψ := fun b : P => if h : b ∈ w.M then (e ⟨b,h⟩ : P) else 1
+  have val (b : P) (h : b ∈ w.M) : ψ b = e ⟨b,h⟩ := dif_pos h
+  have inj {b c : P} (hb : b ∈ w.M) (hc : c ∈ w.M) (h : ψ b = ψ c) : b = c := by
+    rw [val b hb,val c hc] at h
+    exact congrArg w.M.subtype (e.injective (Subtype.ext h))
+  have one : ψ 1 = 1 := by
+    rw [val 1 w.M.one_mem]
+    change (e 1 : P) = 1
+    rw [map_one,Subgroup.coe_one]
+  have nonzero {b : P} (hb : b ∈ w.M) (hn : b ≠ 1) : ψ b ≠ 1 :=
+    fun h => hn (inj hb w.M.one_mem (h.trans one.symm))
+  have mul {b c : P} (hb : b ∈ w.M) (hc : c ∈ w.M) : ψ (b*c) = ψ b * ψ c := by
+    rw [val _ (w.M.mul_mem hb hc),val _ hb,val _ hc]
+    exact congrArg w.N.subtype (map_mul e ⟨b,hb⟩ ⟨c,hc⟩)
+  have br {b c : P} (hb : b ∈ w.M) (hc : c ∈ w.M) : ⁅ψ b,ψ c⁆ = ψ ⁅b,c⁆ := by
+    rw [val _ (old w b c).1,val _ hb,val _ hc]
+    exact congrArg w.N.subtype (map_commutatorElement e ⟨b,hb⟩ ⟨c,hc⟩).symm
+  have nn {b : P} (hb : b ∈ w.M) : ψ b ∈ w.N := by
+    rw [val _ hb]; exact (e ⟨b,hb⟩).property
+  have sur {b : P} (hb : b ∈ w.N) : ∃ m ∈ w.M, ψ m = b := by
+    obtain ⟨m,k⟩ := e.surjective ⟨b,hb⟩
+    exact ⟨m,m.property,(val _ m.property).trans (congrArg w.N.subtype k)⟩
+  have lmem {b : P} (hb : b ∈ w.M) : ψ b ∈ L w.N ↔ b ∈ L w.M := by
+    rw [val _ hb]; exact Lmem e _
+  let pr := fun v : P => if v ∈ L w.D then v else v*u
+  let T := fun v : P => ψ (pr v)
+  have pl {v : P} (hv : v ∈ L w.N) : pr v ∈ L w.D := by
+    unfold pr
+    split
+    · assumption
+    · exact (a.partsN hv).resolve_left (by assumption)
+  have tl {v : P} (hv : v ∈ L w.D) : T v = ψ v := by simp [T,pr,hv]
+  have tin {v : P} (hv : v ∈ L w.D) : ψ v ∈ T '' (L w.N : Set P) :=
+    ⟨v,a.inclN hv,tl hv⟩
+  have pre {v : P} (hv : v ∈ L w.N) (vo : v ∉ T '' (L w.N : Set P)) :
+      ∃ b ∈ L w.M, ψ b = v ∧ b*z ∈ L w.D := by
+    obtain ⟨b,bm,rfl⟩ := sur (Lle _ hv)
+    have bl := (lmem bm).mp hv
+    exact ⟨b,bl,rfl,(a.partsM bl).resolve_left (fun h => vo (tin h))⟩
+  have shift {m d : P} (h : m ∈ w.M) (n : d ∈ w.N)
+      (eq : ∀ l ∈ L w.D, ⁅d,l⁆ = ⁅m,l⁆) : Shift w ψ T (ψ m) d := by
+    intro v hv
+    change ⁅ψ m,ψ (pr v)⁆ = _
+    rw [br h (Lle _ (pl hv)).1,← eq _ (pl hv)]
+    unfold pr
+    split
+    · rfl
+    · rw [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr (a.uc n),
+        mul_one,mul_inv_cancel,mul_one]
+  have pL := a.znice.central s
+  have pn := nonzero (Lle _ pL).1 sn
+  have kill (v : P) (hv : v ∈ L w.N) : ⁅ψ s,T v⁆ = 1 := by
+    change ⁅ψ s,ψ (pr v)⁆ = _
+    rw [br sm (Lle _ (pl hv)).1,commutatorElement_eq_one_iff_mul_comm.mpr
+      (sl _ (pl hv)).symm,one]
+  refine ⟨⟨ψ,T,ψ s,ψ ⁅s,z⁆,pn,nn sm,one,?_,?_,?_,?_,?_,tin pL,kill,?_,?_,?_,?_,?_,?_,
+    fun {_} h => tin h,a.inclN⟩⟩
+  · intro x hx y eq
+    by_cases m : y ∈ w.M
+    · exact Or.inl (inj (Lle _ hx).1 m eq)
+    · exact Or.inr (inj (Lle _ hx).1 w.M.one_mem (eq.trans ((dif_neg m).trans one.symm)))
+  · intro v hv
+    exact (lmem (Lle _ (pl hv)).1).mpr (a.inclM (pl hv))
+  · intro n hn
+    obtain ⟨m,h,rfl⟩ := sur hn
+    obtain ⟨b,_,bt,d⟩ := a.niceM m h
+    exact ⟨m*b,d.2,shift h d.2 (fun _ hl => fix_shift bt.fix _ _ hl)⟩
+  · intro n hn he
+    rcases even_part a.um a.u2 he with m | m
+    · exact ⟨ψ n,nn m,shift m hn (fun _ _ => rfl)⟩
+    · exact ⟨ψ (n*u),nn m,shift m hn (fun _ h => (fix_shift a.unice.fix _ _ h).symm)⟩
+  · intro n hn c
+    exact even_J a hm (memJ.mpr ⟨hn,c⟩)
+  · intro v hv vo
+    obtain ⟨b,hb,rfl,bz⟩ := pre hv vo
+    have e' : b*z*z = b := by rw [mul_assoc,← sq,a.z2,mul_one]
+    rw [br sm (Lle _ hb)]
+    congr 1
+    conv_lhs => rw [← e']
+    rw [bracket_mul,commutatorElement_eq_one_iff_mul_comm.mpr (sl _ bz).symm,
+      reduced ((Lel w.D).comm bz pL),one_mul]
+  · refine ⟨ψ z,(lmem a.hz).mpr a.zL,?_⟩
+    rintro ⟨v,hv,eq⟩
+    exact pn ((br sm a.hz).symm.trans (eq ▸ kill v hv))
+  · intro v hv vo y hy yo
+    obtain ⟨b,hb,rfl,bz⟩ := pre hv vo
+    obtain ⟨d,hd,rfl,dz⟩ := pre hy yo
+    rw [← mul (Lle _ hd) (Lle _ hb)]
+    apply tin
+    have k := (L w.D).mul_mem dz bz
+    rwa [← mul_assoc,mul_assoc d z b,← (Lel w.M).comm hb a.zL,
+      ← mul_assoc,mul_assoc,← sq,a.z2,mul_one] at k
+  · intro n hn h v hv
+    obtain ⟨m,hmm,rfl⟩ := sur hn
+    have c : Fix m (L w.D) := by
+      intro l hl
+      have k := h l (a.inclN hl)
+      rw [tl hl,br hmm (Lle _ hl).1] at k
+      exact (commutatorElement_eq_one_iff_mul_comm.mp
+        (inj (old w m l).1 w.M.one_mem (k.trans one.symm))).symm
+    obtain ⟨b,bm,rfl⟩ := sur (Lle _ hv)
+    rw [br hmm bm]
+    rcases action_z a c ((lmem bm).mp hv) with k | k
+    · exact Or.inl (by rw [k,one])
+    · rw [k]
+      rcases sk m (memC.mpr ⟨hmm,c⟩) with j | j
+      · exact Or.inl (by rw [j,one])
+      · exact Or.inr (congrArg ψ j)
+  · intro b hb eq
+    by_cases m : b ∈ w.M
+    · exact forbid ((inj m (Lle _ pL).1 eq) ▸ hb)
+    · exact pn (eq.symm.trans (dif_neg m))
+  · intro n v _ hv
+    have := Lnormal w.N
+    exact a.cutN (norm_bracket _ hv n) (old w _ _)
+
+namespace Frame
+
+variable (f : Frame w) {i j : ℕ} {n v b : P}
+
+/-! H3.7–8. Work with the entire increasing sequence of pointwise
+stabilizers K of the descending images V. The first K containing an odd
+operator determines the same nonzero diagonal for every direction. -/
+
+def V : ℕ → Set P
+  | 0 => L w.N
+  | k+1 => f.T '' V k
+
+def K (i : ℕ) : Set P := {n | n ∈ w.N ∧ ∀ v ∈ f.V i, ⁅n,v⁆ = 1}
+
+def Even (i : ℕ) : Prop := ∀ n ∈ f.K i, n^2 ∈ w.M
+
+def coeff : ℕ → P
+  | 0 => f.p
+  | k+1 => f.ψ (coeff k)
+
+theorem coeff_succ (i : ℕ) : f.coeff (i+1) = f.ψ (f.coeff i) := rfl
+
+theorem vdec (i : ℕ) : f.V (i+1) ⊆ f.V i := by
+  induction i with
+  | zero =>
+    rintro _ ⟨v,h,rfl⟩; exact f.toV v h
+  | succ i ih => exact Set.image_mono ih
+
+theorem vsub (h : v ∈ f.V i) : v ∈ L w.N := by
+  induction i with
+  | zero => exact h
+  | succ i ih => exact ih (f.vdec i h)
+
+theorem kmono : Monotone f.K := by
+  apply monotone_nat_of_le_succ
+  intro i n h
+  exact ⟨h.1,fun v hv => h.2 v (f.vdec i hv)⟩
+
+theorem subeven (h : f.Even i) (le : j ≤ i) : f.Even j :=
+  fun _ k => h _ (f.kmono le k)
+
+theorem base_even : f.Even 0 := by
+  intro n h
+  exact f.even n h.1 (fun v hv => (commutatorElement_eq_one_iff_mul_comm.mp (h.2 v hv)).symm)
+
+theorem unψ (hx : x ∈ L w.D) (h : f.ψ x = 1) : x = 1 :=
+  (f.inj _ hx 1 (h.trans f.one.symm)).elim id id
+
+theorem stepK (hn : n ∈ w.N) (hb : b ∈ w.N) (h : Shift w f.ψ f.T n b) :
+    n ∈ f.K (i+1) ↔ b ∈ f.K i := by
+  constructor
+  · intro k
+    refine ⟨hb,?_⟩
+    intro v hv
+    apply f.unψ (f.output hb (f.vsub hv))
+    rw [← h _ (f.vsub hv)]
+    exact k.2 _ ⟨v,hv,rfl⟩
+  · intro k
+    refine ⟨hn,?_⟩
+    rintro _ ⟨v,hv,rfl⟩
+    rw [h _ (f.vsub hv),k.2 _ hv,f.one]
+
+theorem sk : f.s ∈ f.K 1 := by
+  refine ⟨f.sn,?_⟩
+  rintro _ ⟨v,hv,rfl⟩
+  exact f.kill _ hv
+
+theorem new_op (h : f.Even i) : ∃ n ∈ f.K (i+1), n ∉ f.K i := by
+  induction i with
+  | zero =>
+    obtain ⟨v,hv,vo⟩ := f.proper
+    exact ⟨f.s,f.sk,fun hk => f.ne ((f.act _ hv vo).symm.trans (hk.2 _ hv))⟩
+  | succ i ih =>
+    obtain ⟨d,k,dk⟩ := ih (f.subeven h (Nat.le_succ i))
+    obtain ⟨g,gn,u⟩ := f.up _ k.1 (h _ k)
+    exact ⟨g,(f.stepK gn k.1 u).mpr k,fun hk => dk ((f.stepK gn k.1 u).mp hk)⟩
+
+theorem first_odd : ∃ i, f.Even i ∧ ∃ n ∈ f.K (i+1), n^2 ∉ w.M := by
+  classical
+  have ex : ∃ i, ∃ n ∈ f.K i, n^2 ∉ w.M := by
+    by_contra! h
+    have strict : StrictMono f.K := by
+      apply strictMono_nat_of_lt_succ
+      intro i
+      obtain ⟨n,k,o⟩ := f.new_op (i := i) (h i)
+      exact ⟨f.kmono (Nat.le_succ i),fun le => o (le k)⟩
+    obtain ⟨i,j,ne,eq⟩ := Finite.exists_ne_map_eq_of_infinite f.K
+    exact ne (strict.injective eq)
+  have spec := Nat.find_spec ex
+  cases he : Nat.find ex with
+  | zero =>
+    rw [he] at spec
+    obtain ⟨n,k,o⟩ := spec
+    exact (o (f.base_even _ k)).elim
+  | succ i =>
+    rw [he] at spec
+    refine ⟨i,?_,spec⟩
+    intro n hn
+    exact Classical.byContradiction fun o =>
+      Nat.find_min ex (show i < Nat.find ex by rw [he]; omega) ⟨n,hn,o⟩
+
+theorem diag_line (k : n ∈ f.K (i+1)) (h : v ∈ f.V i) :
+    ⁅n,v⁆ = 1 ∨ ⁅n,v⁆ = f.coeff i := by
+  induction i generalizing n v with
+  | zero =>
+    exact f.ker _ k.1 (fun y hy => k.2 _ ⟨y,hy,rfl⟩) _ h
+  | succ i ih =>
+    obtain ⟨d,dn,r⟩ := f.down _ k.1
+    obtain ⟨b,hb,rfl⟩ := h
+    rw [r _ (f.vsub hb),coeff_succ]
+    rcases ih ((f.stepK k.1 dn r).mp k) hb with eq | eq
+    · exact Or.inl ((congrArg f.ψ eq).trans f.one)
+    · exact Or.inr (congrArg f.ψ eq)
+
+theorem next (k : n ∈ f.K (i+1)) (o : n ∉ f.K i)
+    (h : v ∈ f.V i) (c : ⁅n,v⁆ = 1) : v ∈ f.V (i+1) := by
+  induction i generalizing n v with
+  | zero =>
+    by_contra vo
+    apply o
+    refine ⟨k.1,?_⟩
+    intro y hy
+    by_cases yo : y ∈ f.V 1
+    · exact k.2 _ yo
+    have u := k.2 _ (f.coset _ h vo _ hy yo)
+    rwa [bracket_mul,c,mul_one,mul_inv_cancel,mul_one] at u
+  | succ i ih =>
+    obtain ⟨d,dn,r⟩ := f.down _ k.1
+    obtain ⟨b,hb,rfl⟩ := h
+    rw [r _ (f.vsub hb)] at c
+    have eq := f.unψ (f.output dn (f.vsub hb)) c
+    exact ⟨b,ih ((f.stepK k.1 dn r).mp k) (fun h => o ((f.stepK k.1 dn r).mpr h)) hb eq,rfl⟩
+
+-- If a whole kernel has at most the binary line p as its image on an
+-- exterior vector, one can correct successive lifts by s to fix that vector.
+theorem correct (hv : v ∈ L w.N) (vo : v ∉ f.V 1) (gn : n ∈ w.N) (dn : b ∈ w.N)
+    (r : Shift w f.ψ f.T n b) (h : ⁅n,v⁆ = 1 ∨ ⁅n,v⁆ = f.p) :
+    ∃ g ∈ w.N, Shift w f.ψ f.T g b ∧ ⁅g,v⁆ = 1 := by
+  rcases h with h | h
+  · exact ⟨n,gn,r,h⟩
+  refine ⟨f.s*n,w.N.mul_mem f.sn gn,?_,?_⟩
+  · intro y hy
+    rw [br_mul,r _ hy,f.sk.2 _ (f.inside (f.output dn hy)),f.kill _ hy,mul_one,one_mul]
+  · have h2 := Lel _ _ (f.vsub (i := 1) f.sp)
+    rw [br_mul,h,f.sk.2 _ f.sp,f.act _ hv vo,one_mul,← sq,h2]
+
+theorem realize (he : f.Even i) (hv : v ∈ L w.N) (vo : v ∉ f.V 1)
+    (u : ∀ n ∈ f.K (i+1), ⁅n,v⁆ = 1 ∨ ⁅n,v⁆ = f.p) :
+    ∃ n ∈ f.K (i+1), (∀ y ∈ L w.N, ⁅n,y⁆ = 1 ∨ ⁅n,y⁆ = f.coeff i) ∧
+      ∃ y ∈ L w.N, ⁅n,y⁆ = f.coeff i := by
+  induction i with
+  | zero =>
+    exact ⟨f.s,f.sk,fun y hy => f.diag_line (i := 0) f.sk hy,v,hv,f.act _ hv vo⟩
+  | succ i ih =>
+    obtain ⟨d,dk,h,t,ht,et⟩ := ih (f.subeven he (Nat.le_succ i))
+      (fun n k => u n (f.kmono (Nat.le_succ _) k))
+    obtain ⟨g,gn,r⟩ := f.up _ dk.1 (he _ dk)
+    obtain ⟨m,mn,q,c⟩ := f.correct hv vo gn dk.1 r (u g ((f.stepK gn dk.1 r).mpr dk))
+    refine ⟨m,(f.stepK mn dk.1 q).mpr dk,?_,f.T t,f.toV _ ht,?_⟩
+    · have small (y : P) (hy : y ∈ f.V 1) : ⁅m,y⁆ = 1 ∨ ⁅m,y⁆ = f.coeff (i+1) := by
+        obtain ⟨l,hl,rfl⟩ := hy
+        rw [q _ hl,coeff_succ]
+        rcases h l hl with e | e
+        · exact Or.inl (by rw [e,f.one])
+        · exact Or.inr (congrArg f.ψ e)
+      intro y hy
+      by_cases yo : y ∈ f.V 1
+      · exact small _ yo
+      have k := small _ (f.coset _ hv vo _ hy yo)
+      rwa [bracket_mul,c,mul_one,mul_inv_cancel,mul_one] at k
+    · rw [q _ ht,et,coeff_succ]
+
+theorem no_jump (he : f.Even i) (hv : v ∈ L w.N)
+    (h : ∀ n ∈ f.K (i+1), ⁅n,v⁆ = 1 ∨ ⁅n,v⁆ = f.coeff (i+1)) : v ∈ f.V (i+1) := by
+  induction i generalizing v with
+  | zero =>
+    by_contra vo
+    have eq := (h _ f.sk).resolve_left (by rw [f.act _ hv vo]; exact f.ne)
+    have e := (f.act _ hv vo).symm.trans eq
+    obtain ⟨n,k,o,y,hy,ey⟩ := f.realize he hv vo (fun n k => (h n k).imp_right
+      (fun a => a.trans e.symm))
+    exact f.forbidden _ (lines_in k.1 (oneImage_of_two _ _ o) hy) ((congrArg f.ψ ey).trans e.symm)
+  | succ i ih =>
+    by_cases m : v ∈ f.V 1
+    · obtain ⟨b,hb,rfl⟩ := m
+      refine ⟨b,ih (f.subeven he (Nat.le_succ i)) hb ?_,rfl⟩
+      intro n k
+      obtain ⟨g,gn,r⟩ := f.up _ k.1 (he _ k)
+      have a := h _ ((f.stepK gn k.1 r).mpr k)
+      rw [r _ hb,coeff_succ _ (i+1)] at a
+      rcases a with e | e
+      · exact Or.inl (f.unψ (f.output k.1 hb) e)
+      · exact (f.inj _ (f.output k.1 hb) _ e).symm
+    · have eq := (h _ (f.kmono (by omega : 1 ≤ i+1+1) f.sk)).resolve_left
+        (by rw [f.act _ hv m]; exact f.ne)
+      have e := (f.act _ hv m).symm.trans eq
+      obtain ⟨n,k,o,y,hy,ey⟩ := f.realize he hv m (fun n k => (h n k).imp_right
+        (fun a => a.trans e.symm))
+      exact (f.forbidden _ (lines_in k.1 (oneImage_of_two _ _ o) hy)
+        ((congrArg f.ψ ey).trans e.symm)).elim
+
+theorem level (sym : Sym w u x) (he : f.Even i)
+    (prev : ∀ n ∈ f.K i, ⁅n,x⁆ ∈ f.V i) (n : P) (kn : n ∈ f.K (i+1)) :
+    ⁅n,x⁆ ∈ f.V i := by
+  cases i with
+  | zero => exact f.incl (sym.1 _ kn.1)
+  | succ j =>
+    apply f.no_jump (f.subeven he (Nat.le_succ j)) (f.incl (sym.1 _ kn.1))
+    intro y ky
+    rw [sym.2.1 _ ky.1 _ kn.1]
+    exact f.diag_line kn (prev _ ky)
+
+-- The symmetry and vanishing diagonal force all even commutators into
+-- the next flag term, independently of the choice of exterior lift.
+theorem lower (sym : Sym w u x) (he : f.Even i) : ∀ n ∈ f.K i, ⁅n,x⁆ ∈ f.V i := by
+  induction i with
+  | zero =>
+    intro n k
+    exact f.incl (sym.1 _ k.1)
+  | succ i ih =>
+    have e := f.subeven he (Nat.le_succ i)
+    have red := f.level sym e (ih e)
+    intro n kn
+    by_cases old : n ∈ f.K i
+    · obtain ⟨m,k,o⟩ := f.new_op e
+      apply f.next k o (red _ kn)
+      rw [sym.2.1 _ k.1 _ kn.1]
+      exact old.2 _ (red _ k)
+    · exact f.next kn old (red _ kn) (sym.2.2.1 _ kn.1 (he _ kn))
+
+theorem odd (sym : Sym w u x) (r : Direction w u x) (he : f.Even i)
+    (k : n ∈ f.K (i+1)) (o : n^2 ∉ w.M) : ⁅x,u⁆ = f.coeff i := by
+  have d := f.diag_line k (f.level sym he (f.lower sym he) _ k)
+  rw [sym.2.2.2 _ k.1 o] at d
+  exact d.resolve_left r.nonzero
+
+theorem contradiction (f : Frame w) (a : Axis w u z) (hm : IsMinWitness w) : False := by
+  obtain ⟨i,he,n,k,o⟩ := f.first_odd
+  obtain ⟨G,hg,ho⟩ := a.offLine
+  obtain ⟨b,hb,r⟩ := a.directions hg hm
+  obtain ⟨fix,ne⟩ := a.offF hg ho hm hb r
+  have d := f.odd (symm_dir a hm r fix) r he k o
+  have t := f.odd (symm_dir a hm (a.zdir hm) (a.zF hm)) (a.zdir hm) he k o
+  exact ne (d.trans t.symm)
+
+end Frame
+end Escape
+
 /-- [CLOSED-VERIFIED] cosci/c4/test3/report.md H3.2–H3.8, escaping W. -/
 theorem leaf_L3 (w : Witness P) (hmin : IsMinWitness w) (h : w.M ⊔ w.N = ⊤)
     (escape : ¬ w.W ≤ w.D) : False := by
-  sorry
+  obtain ⟨u,z,a⟩ := Escape.axes escape
+  obtain ⟨f⟩ := a.frame hmin h
+  exact f.contradiction a hmin
 
 theorem split_N3 (w : Witness P) : w.r = 0 ∨ 1 ≤ w.r := by omega
 
@@ -618,10 +2484,208 @@ theorem split_N5 (w : Witness P) (hr : 1 ≤ w.r) (hd : 1 ≤ w.d) :
   unfold Witness.Rank
   omega
 
+namespace L6
+
+-- No exponent restriction is needed: use the subgroup generated by all
+-- abelian subgroups whose order reaches a fixed threshold.
+def abelian (A : Subgroup P) : Prop := A ≤ Subgroup.centralizer (A : Set P)
+
+omit [Finite P] in
+theorem abelian_map {Q : Type} [Group Q] (f : P →* Q) {A : Subgroup P}
+    (ha : abelian A) : abelian (A.map f) := by
+  rintro _ ⟨x, hx, rfl⟩
+  apply Subgroup.mem_centralizer_iff.mpr
+  rintro _ ⟨y, hy, rfl⟩
+  rw [← map_mul, ← map_mul, Subgroup.mem_centralizer_iff.mp (ha hx) y hy]
+
+def generated (n : ℕ) (G : Type) [Group G] : Subgroup G :=
+  ⨆ A : Subgroup G, ⨆ _ : abelian A ∧ n ≤ Nat.card A, A
+
+omit [Finite P] in
+theorem generated_map {Q : Type} [Group Q] (n : ℕ) (e : P ≃* Q) :
+    (generated n P).map e.toMonoidHom ≤ generated n Q := by
+  unfold generated
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro A
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro ha
+  have hm : abelian (A.map e.toMonoidHom) ∧ n ≤ Nat.card (A.map e.toMonoidHom) :=
+    ⟨abelian_map _ ha.1, by rw [Subgroup.card_map_of_injective e.injective]; exact ha.2⟩
+  exact le_iSup_of_le _ (le_iSup_of_le hm le_rfl)
+
+def rule (n : ℕ) : Rule where
+  obj G _ _ := generated n G
+  transport := by
+    intro G H _ _ _ _ e
+    apply le_antisymm (generated_map n e)
+    have h := Subgroup.map_le_iff_le_comap.mp (generated_map n e.symm)
+    intro x hx
+    exact Subgroup.mem_map_equiv.mpr (h hx)
+
+theorem inside_le {n : ℕ} {X Y : Subgroup P} :
+    (rule n).inside X ≤ Y ↔ ∀ A : Subgroup P, A ≤ X → abelian A → n ≤ Nat.card A → A ≤ Y := by
+  change (generated n X).map X.subtype ≤ Y ↔ _
+  unfold generated
+  rw [Subgroup.map_iSup, iSup_le_iff]
+  constructor
+  · intro h A hAX ha hn
+    have ha' : abelian (A.subgroupOf X) := by
+      intro x hx
+      exact Subgroup.mem_centralizer_iff.mpr fun y hy =>
+        Subtype.ext (Subgroup.mem_centralizer_iff.mp (ha hx) y hy)
+    have hc : n ≤ Nat.card (A.subgroupOf X) := by
+      rw [← Subgroup.card_map_of_injective X.subtype_injective,
+        Subgroup.map_subgroupOf_eq_of_le hAX]
+      exact hn
+    have hh := h (A.subgroupOf X)
+    rw [Subgroup.map_iSup, iSup_le_iff] at hh
+    simpa only [Subgroup.map_subgroupOf_eq_of_le hAX] using hh ⟨ha', hc⟩
+  · intro h A
+    rw [Subgroup.map_iSup, iSup_le_iff]
+    intro ha
+    exact h _ (Subgroup.map_subtype_le A) (abelian_map _ ha.1)
+      (by rw [Subgroup.card_map_of_injective X.subtype_injective]; exact ha.2)
+
+omit [Finite P] in
+theorem card_rel {X Y : Subgroup P} (h : X ≤ Y) :
+    Nat.card X * X.relIndex Y = Nat.card Y := by
+  have c := (X.subgroupOf Y).card_mul_index
+  rw [← Subgroup.card_map_of_injective Y.subtype_injective,
+    Subgroup.map_subgroupOf_eq_of_le h] at c
+  exact c
+
+-- The gain from adjoining W to the intersection dominates the cost of
+-- intersecting with N, unless the initial subgroup was too small.
+theorem replacement (w : Witness P) {n : ℕ}
+    (bound : ∀ B : Subgroup P, B ≤ w.N → abelian B → Nat.card B ≤ n)
+    {A : Subgroup P} (ha : abelian A) (hn : n ≤ Nat.card A) :
+    A.relIndex w.W ≤ w.N.relIndex A := by
+  let C := w.N ⊓ A
+  have cn : C ≤ w.N := inf_le_left
+  have ca : C ≤ A := inf_le_right
+  have wn : w.W ≤ w.N := centerRule.inside_le _
+  have wc : w.W ≤ Subgroup.centralizer (w.N : Set P) :=
+    fun _ hz => (mem_B.mp hz).2.2
+  have ab : abelian (C ⊔ w.W) := by
+    apply sup_le
+    · apply Subgroup.le_centralizer_iff.mpr
+      exact sup_le (ca.trans (ha.trans (Subgroup.centralizer_le ca)))
+        (wc.trans (Subgroup.centralizer_le cn))
+    · exact wc.trans (Subgroup.centralizer_le (sup_le cn wn))
+  have hle := (bound _ (sup_le cn wn) ab).trans hn
+  rw [← card_rel (show C ≤ C ⊔ w.W from le_sup_left), ← card_rel ca] at hle
+  have ci : C.relIndex (C ⊔ w.W) ≤ C.relIndex A :=
+    Nat.le_of_mul_le_mul_left hle Nat.card_pos
+  have eq : C.relIndex A = w.N.relIndex A := rel_inf_of_le le_rfl
+  rw [eq] at ci
+  exact (Subgroup.relIndex_le_of_le_left ca (rel_ne_zero _ _)).trans
+    ((Subgroup.relIndex_le_of_le_right le_sup_right (rel_ne_zero _ _)).trans ci)
+
+theorem fixed_le (w : Witness P) {A G : Subgroup P} (ha : abelian A)
+    (h : G ≤ A ⊔ w.N) : (w.fixed G).relIndex w.W ≤ A.relIndex w.W := by
+  have incl : A ⊓ w.W ≤ w.fixed G := by
+    intro z hz
+    have c : A ⊔ w.N ≤ Subgroup.centralizer ({z} : Set P) := by
+      apply sup_le
+      · intro x hx
+        exact Subgroup.mem_centralizer_singleton_iff.mpr
+          (Subgroup.mem_centralizer_iff.mp (ha hz.1) x hx)
+      · intro x hx
+        exact Subgroup.mem_centralizer_singleton_iff.mpr
+          (Subgroup.mem_centralizer_iff.mp (mem_B.mp hz.2).2.2 x hx)
+    exact ⟨hz.2, Subgroup.mem_centralizer_iff.mpr fun _ hx =>
+      Subgroup.mem_centralizer_singleton_iff.mp (c (h hx))⟩
+  have hi := Subgroup.relIndex_le_of_le_left incl (rel_ne_zero _ w.W)
+  rwa [rel_inf_of_le le_rfl] at hi
+
+theorem high_line (w : Witness P) (hd : 2 ≤ w.d) :
+    ∃ G, w.Intermediate G ∧ 2 < (w.fixed G).relIndex w.W := by
+  by_contra! low
+  have h : w.d ≤ 1 := by
+    apply w.lineMax_le
+    intro G hg
+    exact (Nat.log_mono_right (low G hg)).trans (by decide)
+  omega
+
+theorem on_lines (w : Witness P) (hd : 2 ≤ w.d) {n : ℕ}
+    (bound : ∀ B : Subgroup P, B ≤ w.N → abelian B → Nat.card B ≤ n) :
+    ∀ G, w.Intermediate G → (rule n).inside G = (rule n).inside w.N := by
+  obtain ⟨H, hh, high⟩ := high_line w hd
+  have incl : (rule n).inside H ≤ (rule n).inside w.N := by
+    apply inside_le.mpr
+    intro A ah ha hn
+    have an : A ≤ w.N := by
+      by_contra out
+      have sub : A ⊔ w.N ≤ H := sup_le ah hh.1.le
+      have line : w.Intermediate (A ⊔ w.N) :=
+        ⟨⟨le_sup_right, fun le => out (le_sup_left.trans le)⟩, sub.trans_lt hh.2⟩
+      have prod := Subgroup.relIndex_mul_index sub
+      rw [(w.index_line hh).2, (w.index_line line).2] at prod
+      have gen : H ≤ A ⊔ w.N := Subgroup.relIndex_eq_one.mp (by omega)
+      have hi := (fixed_le w ha gen).trans (replacement w bound ha hn)
+      exact high.not_ge (hi.trans ((Subgroup.relIndex_le_of_le_right ah
+        (rel_ne_zero _ _)).trans (w.index_line hh).1.le))
+    exact inside_le.mp le_rfl A an ha hn
+  -- One line suffices: transport the cardinality to the others, which
+  -- already contain the same subgroup generated inside N.
+  intro G hg
+  have le : (rule n).inside w.N ≤ (rule n).inside G := by
+    apply inside_le.mpr
+    intro A an ha hn
+    exact inside_le.mp le_rfl A (an.trans hg.1.le) ha hn
+  obtain ⟨e⟩ := w.overIso G H hg.1 hg.2 hh.1 hh.2
+  exact (Subgroup.eq_of_le_of_card_ge le
+    (((rule n).card_inside e).le.trans (Subgroup.card_le_of_le incl))).symm
+
+theorem no_plane (w : Witness P) (hr : 3 ≤ w.r) {n : ℕ}
+    (bound : ∀ B : Subgroup P, B ≤ w.N → abelian B → Nat.card B ≤ n)
+    {A : Subgroup P} (ha : abelian A) (hn : n ≤ Nat.card A) (plane : A ⊔ w.N = ⊤) :
+    False := by
+  have cent : w.fixed ⊤ ≤ w.R := by
+    intro z hz
+    exact mem_B.mpr ⟨Subgroup.mem_top _, (mem_B.mp hz.1).2.1, hz.2⟩
+  have cost : w.N.relIndex A = 4 := by
+    rw [← Subgroup.relIndex_sup_right, plane, Subgroup.relIndex_top_right, w.indexN]
+  have hi := (Subgroup.relIndex_le_of_le_left cent (rel_ne_zero _ w.W)).trans
+    ((fixed_le w ha plane.ge).trans (replacement w bound ha hn))
+  rw [cost] at hi
+  have h : w.r ≤ 2 := (Nat.log_mono_right hi).trans (by decide)
+  omega
+
+end L6
+
 /-- [CLOSED-VERIFIED] cosci/c3/test1/report.md H5.1, bounded-exponent maximizers. -/
 theorem leaf_L6 (w : Witness P) (hmin : IsMinWitness w) (h : w.M ⊔ w.N = ⊤)
     (safe : w.W ≤ w.D) (large : 2 ≤ w.d ∧ 3 ≤ w.r) : False := by
-  sorry
+  let S := {A : Subgroup P | A ≤ w.N ∧ L6.abelian A}
+  have wn : w.W ≤ w.N := safe.trans inf_le_right
+  have ws : w.W ∈ S := ⟨wn, fun _ hz =>
+    Subgroup.centralizer_le wn (mem_B.mp hz).2.2⟩
+  obtain ⟨T, ht⟩ := Set.Finite.exists_maximalFor (fun A : Subgroup P => Nat.card A) S
+    (Set.toFinite S) ⟨_, ws⟩
+  let n := Nat.card T
+  have bound (A : Subgroup P) (an : A ≤ w.N) (ha : L6.abelian A) : Nat.card A ≤ n :=
+    le_of_not_gt fun lt => lt.not_ge (ht.2 (show A ∈ S from ⟨an, ha⟩) lt.le)
+  have lines := L6.on_lines w large.1 bound
+  let J := (L6.rule n).inside w.N
+  have nt : J ≠ ⊥ := by
+    have tj : T ≤ J := L6.inside_le.mp le_rfl T ht.1.1 ht.1.2 le_rfl
+    have wt := ((w.W.one_lt_card_iff_ne_bot).mpr (w.W_nontrivial h)).trans_le
+      (bound _ wn ws.2)
+    exact J.one_lt_card_iff_ne_bot.mp (wt.trans_le (Subgroup.card_le_of_le tj))
+  have incl : (L6.rule n).inside w.M ≤ J := by
+    apply L6.inside_le.mpr
+    intro A _ ha hn
+    by_cases an : A ≤ w.N
+    · exact L6.inside_le.mp le_rfl A an ha hn
+    have line : w.Intermediate (A ⊔ w.N) :=
+      ⟨⟨le_sup_right, fun le => an (le_sup_left.trans le)⟩,
+        lt_top_iff_ne_top.mpr (L6.no_plane w large.2 bound ha hn)⟩
+    exact L6.inside_le.mp (lines _ line).le A le_sup_left ha hn
+  have eq := Subgroup.eq_of_le_of_card_ge incl ((L6.rule n).card_inside w.iso.some).ge
+  exact descent w hmin (L6.rule n) (L6.rule n) J nt eq rfl lines
 
 /-! ### Chermak–Delgado extremes (CASETREE §1.4) -/
 
@@ -782,10 +2846,544 @@ end Witness
 
 theorem split_N6 (w : Witness P) : w.HM ≤ w.D ∨ ¬ w.HM ≤ w.D := Classical.em _
 
+namespace Stationary
+
+open Subgroup
+
+omit [Finite P] in
+private theorem card_idx {A X : Subgroup P} (h : A ≤ X) :
+    Nat.card A * A.relIndex X = Nat.card X := by
+  have e := (A.subgroupOf X).card_mul_index
+  rw [Nat.card_congr (subgroupOfEquivOfLe h).toEquiv] at e
+  exact e
+
+private theorem prod_bound (A B : Subgroup P) :
+    Nat.card A * Nat.card B ≤ Nat.card (A ⊔ B : Subgroup P) * Nat.card (A ⊓ B : Subgroup P) := by
+  have h := relIndex_le_of_le_right (show B ≤ A ⊔ B from le_sup_right) (rel_ne_zero A _)
+  calc
+    _ = Nat.card A * ((Nat.card (A ⊓ B : Subgroup P)) * A.relIndex B) := by
+      rw [← inf_relIndex_right, card_idx inf_le_right]
+    _ ≤ Nat.card A * (Nat.card (A ⊓ B : Subgroup P) * A.relIndex (A ⊔ B)) :=
+      Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ h)
+    _ = _ := by rw [← mul_assoc, mul_right_comm, card_idx le_sup_left]
+
+private theorem max_join {A B : Subgroup P} (ha : CD.MaximalWeight A)
+    (hb : CD.MaximalWeight B) : CD.MaximalWeight (A ⊔ B) := by
+  let C := centralizer (A : Set P)
+  let E := centralizer (B : Set P)
+  have h₁ : C ⊓ E ≤ centralizer (↑(A ⊔ B : Subgroup P) : Set P) :=
+    le_centralizer_iff.mpr (sup_le
+      (le_centralizer_iff.mp (show C ⊓ E ≤ C from inf_le_left))
+      (le_centralizer_iff.mp (show C ⊓ E ≤ E from inf_le_right)))
+  have h₂ : C ⊔ E ≤ centralizer (↑(A ⊓ B : Subgroup P) : Set P) :=
+    sup_le (centralizer_le (fun _ h => h.1)) (centralizer_le (fun _ h => h.2))
+  have bound : CD.weight A * CD.weight B ≤ CD.weight (A ⊔ B) * CD.weight (A ⊓ B) := by
+    unfold CD.weight
+    rw [mul_mul_mul_comm, mul_mul_mul_comm (Nat.card ↥(A ⊔ B : Subgroup P))]
+    refine Nat.mul_le_mul (prod_bound A B) ((prod_bound C E).trans ?_)
+    rw [mul_comm]
+    exact Nat.mul_le_mul (card_le_of_le h₁) (card_le_of_le h₂)
+  intro Y
+  apply (ha Y).trans
+  exact Nat.le_of_mul_le_mul_right (bound.trans (Nat.mul_le_mul_left _ (hb _)))
+    (Nat.mul_pos Nat.card_pos Nat.card_pos)
+
+private theorem greatest_max : CD.MaximalWeight (CD.greatest P) := by
+  classical
+  let _ := Fintype.ofFinite (Subgroup P)
+  obtain ⟨A, _, ha⟩ := Finset.exists_max_image Finset.univ (@CD.weight P _)
+    Finset.univ_nonempty
+  have ma : CD.MaximalWeight A := fun X => ha X (Finset.mem_univ _)
+  let S := Finset.univ.filter (@CD.MaximalWeight P _)
+  obtain ⟨B, hb, mb⟩ := Finset.exists_max_image S (fun X => Nat.card X)
+    ⟨A, Finset.mem_filter.mpr ⟨Finset.mem_univ _, ma⟩⟩
+  have b : CD.MaximalWeight B := (Finset.mem_filter.mp hb).2
+  have eq : CD.greatest P = B := by
+    unfold CD.greatest
+    refine le_antisymm ?_ (le_iSup_of_le B (by rw [iSup_pos b]))
+    apply iSup_le
+    intro X
+    apply iSup_le
+    intro hx
+    have h := mb (X ⊔ B) (Finset.mem_filter.mpr ⟨Finset.mem_univ _, max_join hx b⟩)
+    exact le_sup_left.trans (eq_of_le_of_card_ge le_sup_right h).ge
+  rw [eq]
+  exact b
+
+private abbrev comm (A B : Subgroup P) := B ≤ centralizer (A : Set P)
+
+private theorem kcomm (X : Subgroup P) : comm (cdH X) (cdK X) := by
+  rintro _ ⟨b, hb, rfl⟩
+  apply mem_centralizer_iff.mpr
+  rintro _ ⟨a, ha, rfl⟩
+  exact congrArg X.subtype (mem_centralizer_iff.mp hb a ha)
+
+private def val (X : Subgroup P) := Nat.card (cdH X) * Nat.card (cdK X)
+
+private theorem pair {A B X : Subgroup P} (a : A ≤ X) (b : B ≤ X) (hc : comm A B) :
+    Nat.card A * Nat.card B ≤ val X ∧
+      (val X ≤ Nat.card A * Nat.card B → A ≤ cdH X ∧ B ≤ cdH X) := by
+  have side {Y Z : Subgroup P} (y : Y ≤ X) (z : Z ≤ X) (yz : comm Y Z) :
+      Nat.card Y * Nat.card Z ≤ CD.weight (Y.subgroupOf X) := by
+    have h : Z.subgroupOf X ≤ centralizer (Y.subgroupOf X : Set X) := by
+      intro u hu
+      exact mem_centralizer_iff.mpr fun v hv =>
+        Subtype.ext (mem_centralizer_iff.mp (yz hu) v hv)
+    unfold CD.weight
+    rw [Nat.card_congr (subgroupOfEquivOfLe y).toEquiv,
+      ← Nat.card_congr (subgroupOfEquivOfLe z).toEquiv]
+    exact Nat.mul_le_mul_left _ (card_le_of_le h)
+  have ve : val X = CD.weight (CD.greatest X) := by
+    unfold val cdH cdK Rule.inside
+    rw [card_map_of_injective X.subtype_injective, card_map_of_injective X.subtype_injective]
+    rfl
+  have sub {Y : Subgroup P} (y : Y ≤ X) (hy : val X ≤ CD.weight (Y.subgroupOf X)) :
+      Y ≤ cdH X := by
+    rw [ve] at hy
+    have m : CD.MaximalWeight (Y.subgroupOf X) := fun V => (greatest_max V).trans hy
+    have l : Y.subgroupOf X ≤ CD.greatest X := by
+      unfold CD.greatest
+      exact le_iSup_of_le _ (by rw [iSup_pos m])
+    exact (map_subgroupOf_eq_of_le y).symm.le.trans (map_mono l)
+  refine ⟨(side a b hc).trans ((greatest_max _).trans ve.ge), fun h =>
+    ⟨sub a (h.trans (side a b hc)), sub b ?_⟩⟩
+  rw [mul_comm] at h
+  exact h.trans (side b a (le_centralizer_iff.mp hc))
+
+private theorem val_pair (X : Subgroup P) :
+    cdK X ≤ cdH X := ((pair (CD.topRule.inside_le X)
+      (CD.bottomRule.inside_le X) (kcomm X)).2 le_rfl).2
+
+private theorem intoK {X A : Subgroup P} (a : A ≤ X) (h : comm (cdH X) A) :
+    A ≤ cdK X := by
+  intro z hz
+  refine ⟨⟨z, a hz⟩, mem_centralizer_iff.mpr ?_, rfl⟩
+  intro u hu
+  exact Subtype.ext (mem_centralizer_iff.mp (h hz) u ⟨u, hu, rfl⟩)
+
+private theorem centerK (X : Subgroup P) : B X ≤ cdK X := by
+  apply intoK (centerRule.inside_le X)
+  exact fun _ h => centralizer_le (CD.topRule.inside_le X) (mem_B.mp h).2.2
+
+private theorem stationary_eq (w : Witness P) (h : w.HM ≤ w.D) :
+    w.HM = w.HN ∧ cdK w.M = cdK w.N := by
+  have e := CD.topRule.card_inside w.iso.some
+  have f := CD.bottomRule.card_inside w.iso.some
+  have hn : w.HM ≤ w.N := h.trans inf_le_right
+  have kn := (val_pair _).trans hn
+  have l := (pair hn kn (kcomm _)).2 (by unfold val; exact (congrArg₂ (· * ·) e f).ge)
+  have eq : w.HM = w.HN := eq_of_le_of_card_ge l.1 e.ge
+  exact ⟨eq, eq_of_le_of_card_ge (intoK kn (by change comm w.HN _; rw [← eq]; exact kcomm _)) f.ge⟩
+
+private theorem line_gen (w : Witness P) {G A : Subgroup P} (hg : w.Intermediate G)
+    (a : A ≤ G) (out : ¬ A ≤ w.N) : A ⊔ w.N = G := by
+  have le := sup_le a hg.1.le
+  have e := relIndex_mul_relIndex w.N (A ⊔ w.N) G le_sup_right le
+  rw [(w.index_line hg).1] at e
+  have ne : w.N.relIndex (A ⊔ w.N) ≠ 1 :=
+    fun h => out (le_sup_left.trans (relIndex_eq_one.mp h))
+  have ht := (Nat.dvd_prime Nat.prime_two).mp (show w.N.relIndex (A ⊔ w.N) ∣ 2 from
+    ⟨_, e.symm⟩)
+  rw [ht.resolve_left ne] at e
+  exact le_antisymm le (relIndex_eq_one.mp (by omega))
+
+-- An extra central involution on one line forces equality of the square
+-- subgroups on every line, which is incompatible with the cyclic quotient.
+private theorem no_extra (w : Witness P) (c : w.Safe) {G : Subgroup P}
+    (hg : w.Intermediate G) : B G ≤ w.N := by
+  by_contra ex
+  have sg := w.squares_of_extra_center hg ex
+  have sm : squareRule.inside w.M ≤ squareRule.inside w.N := by
+    apply square_le.mpr
+    intro x _
+    obtain ⟨H, hh, hx⟩ := w.covered x
+    have sub : squareRule.inside w.N ≤ squareRule.inside H :=
+      square_le.mpr fun y hy => square_le.mp le_rfl y (hh.1.le hy)
+    have e := (w.overIso H G hh.1 hh.2 hg.1 hg.2).some
+    have eq := eq_of_le_of_card_ge sub
+      ((squareRule.card_inside e).le.trans (card_le_of_le sg))
+    exact eq.ge (square_le.mp le_rfl x hx)
+  have e := eq_of_le_of_card_ge sm (squareRule.card_inside w.iso.some).ge
+  obtain ⟨x, hx, h⟩ := w.square_outside c.full
+  exact h (square_le.mp (e.ge.trans (squareRule.inside_le _)) x hx)
+
+private theorem moves (w : Witness P) (c : w.Safe) (hr : 1 ≤ w.r)
+    {G : Subgroup P} (hg : w.Intermediate G) : ¬ comm G w.W := by
+  intro h
+  have inc : w.W ≤ B G := fun z hz =>
+    mem_B.mpr ⟨hg.1.le (centerRule.inside_le _ hz), (mem_B.mp hz).2.1, h hz⟩
+  have all (H : Subgroup P) (hh : w.Intermediate H) : B H = w.W := by
+    have sub : B H ≤ w.W := fun z hz =>
+      mem_B.mpr ⟨no_extra w c hh hz, (mem_B.mp hz).2.1,
+        centralizer_le hh.1.le (mem_B.mp hz).2.2⟩
+    exact eq_of_le_of_card_ge sub ((card_le_of_le inc).trans
+      (centerRule.card_inside (w.overIso G H hg.1 hg.2 hh.1 hh.2).some).le)
+  have r0 : w.W ≤ w.R := by
+    intro z hz
+    refine mem_B.mpr ⟨mem_top _, (mem_B.mp hz).2.1, mem_centralizer_iff.mpr ?_⟩
+    intro x _
+    obtain ⟨H, hh, hx⟩ := w.covered x
+    exact mem_centralizer_iff.mp (mem_B.mp ((all H hh).ge hz)).2.2 x hx
+  unfold Witness.r at hr
+  rw [relIndex_eq_one.mpr r0] at hr
+  exact (by decide : ¬ 1 ≤ Nat.log 2 1) hr
+
+private theorem fixed_only (w : Witness P) (c : w.Safe) (hr : 1 ≤ w.r)
+    {G A : Subgroup P} (hg : w.Intermediate G) (a : A ≤ G) (h : comm A w.W) :
+    A ≤ w.N := by
+  by_contra out
+  apply moves w c hr hg
+  rw [← line_gen w hg a out]
+  apply le_centralizer_iff.mpr
+  exact sup_le (le_centralizer_iff.mp h) (le_centralizer_iff.mp
+    (show comm w.N w.W from fun _ hz => (mem_B.mp hz).2.2))
+
+private def repl (w : Witness P) (A : Subgroup P) := (w.N ⊓ A) ⊔ w.W
+
+private theorem line_eq (w : Witness P) (c : w.Safe) (hr : 1 ≤ w.r)
+    {G : Subgroup P} (hg : w.Intermediate G) :
+    val G = val w.N ∧ w.N ⊓ cdH G = w.HN ∧ cdK G ≤ cdK w.N ∧ cdK G ⊔ w.W = cdK w.N := by
+  have hW := centerRule.inside_le w.N
+  have wc : comm w.N w.W := fun _ hz => (mem_B.mp hz).2.2
+  have into (A : Subgroup P) : repl w A ≤ w.N := sup_le inf_le_left hW
+  have gain {A B : Subgroup P} (a : A ≤ G) (ab : comm A B) :
+      w.N.relIndex A ≤ (w.N ⊓ B).relIndex (repl w B) := by
+    have pos := rel_ne_zero (w.N ⊓ B) (repl w B)
+    by_cases sub : A ≤ w.N
+    · rw [relIndex_eq_one.mpr sub]
+      omega
+    have ne : (w.N ⊓ B).relIndex (repl w B) ≠ 1 := by
+      intro e
+      have wb : w.W ≤ B := le_sup_right.trans ((relIndex_eq_one.mp e).trans inf_le_right)
+      exact sub (fixed_only w c hr hg a (wb.trans ab))
+    have bound := relIndex_le_of_le_right a (rel_ne_zero w.N _)
+    rw [(w.index_line hg).1] at bound
+    omega
+  have p : comm (repl w (cdH G)) (repl w (cdK G)) := by
+    apply sup_le _ (wc.trans (centralizer_le (into _)))
+    apply le_centralizer_iff.mpr
+    refine sup_le ?_ (wc.trans (centralizer_le inf_le_left))
+    exact inf_le_right.trans ((le_centralizer_iff.mp (kcomm G)).trans
+      (centralizer_le inf_le_right))
+  have hv := pair (into _) (into _) p
+  have lower : val G ≤ Nat.card (repl w (cdH G)) * Nat.card (repl w (cdK G)) := by
+    have hk := gain (CD.topRule.inside_le G) (kcomm G)
+    have hh := gain (CD.bottomRule.inside_le G) (le_centralizer_iff.mp (kcomm G))
+    have cards (A : Subgroup P) : Nat.card A = Nat.card (w.N ⊓ A : Subgroup P) * w.N.relIndex A :=
+      by rw [← inf_relIndex_right, card_idx inf_le_right]
+    unfold val
+    rw [cards (cdH G), cards (cdK G), ← card_idx (show w.N ⊓ cdH G ≤ repl w (cdH G) from le_sup_left),
+      ← card_idx (show w.N ⊓ cdK G ≤ repl w (cdK G) from le_sup_left), mul_mul_mul_comm,
+      mul_mul_mul_comm (Nat.card ↥(w.N ⊓ cdH G : Subgroup P)) _ (Nat.card ↥(w.N ⊓ cdK G : Subgroup P))
+        ((w.N ⊓ cdK G).relIndex (repl w (cdK G)))]
+    exact Nat.mul_le_mul_left _ (by rw [mul_comm]; exact Nat.mul_le_mul hh hk)
+  have hn := (CD.topRule.inside_le w.N).trans hg.1.le
+  have kn := (CD.bottomRule.inside_le w.N).trans hg.1.le
+  have best := pair hn kn (kcomm w.N)
+  have eq : val G = val w.N := le_antisymm (lower.trans hv.1) best.1
+  have l := (best.2 eq.le).1
+  have sub := (hv.2 (eq.ge.trans lower)).1
+  have he : w.N ⊓ cdH G = w.HN := le_antisymm (le_sup_left.trans sub)
+    (le_inf (CD.topRule.inside_le _) l)
+  have kg := kcomm G
+  have kn' : cdK G ≤ w.N := fixed_only w c hr hg (CD.bottomRule.inside_le G)
+    ((centerK _).trans ((val_pair _).trans (l.trans (le_centralizer_iff.mp kg))))
+  have kl : cdK G ≤ cdK w.N := intoK kn' (kg.trans (centralizer_le l))
+  have top : repl w (cdH G) = w.HN := le_antisymm sub (he.ge.trans le_sup_left)
+  rw [top] at lower
+  have bot : repl w (cdK G) = cdK G ⊔ w.W := by unfold repl; rw [inf_eq_right.mpr kn']
+  rw [bot, eq] at lower
+  exact ⟨eq, he, kl, eq_of_le_of_card_ge (sup_le kl (centerK _))
+    (Nat.le_of_mul_le_mul_left lower Nat.card_pos)⟩
+
+-- An element fixing even an index-two subgroup of the least member
+-- already belongs to the greatest member.
+private theorem strict {X A : Subgroup P} (a : A ≤ cdK X) (idx : A.relIndex (cdK X) ≤ 2)
+    {x : P} (hx : x ∈ X) (ha : x ∈ centralizer (A : Set P)) : x ∈ cdH X := by
+  let T := X ⊓ centralizer (A : Set P)
+  have ht : cdH X ≤ T := le_inf (CD.topRule.inside_le _)
+    (le_centralizer_iff.mp (a.trans (kcomm X)))
+  have xt : x ∈ T := ⟨hx, ha⟩
+  by_cases le : T ≤ cdH X
+  · exact le xt
+  have nz := rel_ne_zero (cdH X) T
+  have ne : (cdH X).relIndex T ≠ 1 := mt relIndex_eq_one.mp le
+  have hi : A.relIndex (cdK X) ≤ (cdH X).relIndex T := by omega
+  have p := pair (show T ≤ X from inf_le_left) (a.trans (CD.bottomRule.inside_le _))
+    (le_centralizer_iff.mp (show T ≤ centralizer (A : Set P) from inf_le_right))
+  apply (p.2 ?_).1 xt
+  unfold val
+  rw [← card_idx ht, ← card_idx a, ← mul_assoc, mul_right_comm]
+  exact Nat.mul_le_mul_right _ (Nat.mul_le_mul_left _ hi)
+
+private structure Line (w : Witness P) (G : Subgroup P) : Prop where
+  inter : w.Intermediate G
+  meet : w.N ⊓ cdH G = w.HN
+  sub : cdK G ≤ cdK w.N
+  span : cdK G ⊔ w.W = cdK w.N
+  index : (cdK G).relIndex (cdK w.N) ≤ 2
+  out : ¬ cdH G ≤ w.N
+  gen : cdH G ⊔ w.N = G
+
+private theorem lines (w : Witness P) (c : w.Safe) (hr : 1 ≤ w.r) (ek : cdK w.M = cdK w.N)
+    {G : Subgroup P} (hg : w.Intermediate G) : Line w G := by
+  obtain ⟨eq, he, kl, span⟩ := line_eq w c hr hg
+  have hi : (cdK G).relIndex (cdK w.N) = w.N.relIndex (cdH G) := by
+    have card : Nat.card w.HN * w.N.relIndex (cdH G) = Nat.card (cdH G) := by
+      rw [← he, ← inf_relIndex_right, card_idx inf_le_right]
+    change Nat.card (cdH G) * Nat.card (cdK G) = Nat.card w.HN * Nat.card (cdK w.N) at eq
+    rw [← card, ← card_idx kl, mul_right_comm, mul_assoc] at eq
+    exact (Nat.eq_of_mul_eq_mul_left Nat.card_pos
+      (Nat.eq_of_mul_eq_mul_left Nat.card_pos eq)).symm
+  have bound := relIndex_le_of_le_right (CD.topRule.inside_le G) (rel_ne_zero w.N G)
+  rw [(w.index_line hg).1, ← hi] at bound
+  have out : ¬ cdH G ≤ w.N := by
+    intro ll
+    have kg := le_antisymm kl (relIndex_eq_one.mp (hi.trans (relIndex_eq_one.mpr ll)))
+    have nz : cdK w.N ≠ ⊥ := fun h =>
+      w.W_nontrivial c.full (eq_bot_iff.mpr ((centerK _).trans h.le))
+    apply descent w c.minimal CD.bottomRule CD.bottomRule (cdK w.N) nz ek rfl
+    intro H hh
+    have e := CD.bottomRule.card_inside (w.overIso G H hg.1 hg.2 hh.1 hh.2).some
+    exact eq_of_le_of_card_ge (line_eq w c hr hh).2.2.1
+      ((congrArg (fun A : Subgroup P => Nat.card A) kg.symm).trans e).le
+  exact ⟨hg, he, kl, span, bound, out, line_gen w hg (CD.topRule.inside_le G) out⟩
+
+open scoped commutatorElement
+
+omit [Finite P] in
+private theorem comm_join {A B C T : Subgroup P} [T.Normal]
+    (a : ⁅A, C⁆ ≤ T) (b : ⁅B, C⁆ ≤ T) : ⁅A ⊔ B, C⁆ ≤ T := by
+  let f := QuotientGroup.mk' T
+  have iff (X : Subgroup P) : ⁅X, C⁆ ≤ T ↔ X.map f ≤ centralizer (C.map f : Set (P ⧸ T)) := by
+    rw [← commutator_eq_bot_iff_le_centralizer, ← map_commutator, Subgroup.map_eq_bot_iff,
+      QuotientGroup.ker_mk']
+  rw [iff, Subgroup.map_sup]
+  exact sup_le ((iff _).mp a) ((iff _).mp b)
+
+omit [Finite P] in
+private theorem comm_join' {A B C T : Subgroup P} [T.Normal]
+    (a : ⁅C, A⁆ ≤ T) (b : ⁅C, B⁆ ≤ T) : ⁅C, A ⊔ B⁆ ≤ T := by
+  rw [commutator_comm] at a b ⊢
+  exact comm_join a b
+
+private def commRule : Rule where
+  obj G _ _ := ⁅(⊤ : Subgroup G), CD.bottomRule.obj G⁆
+  transport := by
+    intro G H _ _ _ _ e
+    rw [map_commutator, CD.bottomRule.transport e, map_top_of_surjective _ e.surjective]
+
+private theorem commRule_eq (X : Subgroup P) :
+    commRule.inside X = ⁅X, cdK X⁆ := by
+  change (⁅(⊤ : Subgroup X), CD.bottomRule.obj X⁆).map X.subtype = _
+  rw [map_commutator, ← MonoidHom.range_eq_map, range_subtype]
+  rfl
+
+private theorem line_comm {w : Witness P} {G : Subgroup P} (l : Line w G) :
+    ⁅G, cdK G⁆ = ⁅w.N, cdK w.N⁆ := by
+  have : G.Normal := normal_of_index_eq_two (w.index_line l.inter).2
+  have : (cdK G).Normal := CD.bottomRule.inside_normal _
+  have : (cdK w.N).Normal := CD.bottomRule.inside_normal _
+  apply le_antisymm
+  · have h : ⁅cdH G, cdK G⁆ = ⊥ :=
+      commutator_eq_bot_iff_le_centralizer.mpr (le_centralizer_iff.mp (kcomm G))
+    have le := comm_join (h.le.trans (bot_le : (⊥ : Subgroup P) ≤ ⁅w.N, cdK w.N⁆))
+      (commutator_mono le_rfl l.sub)
+    rwa [l.gen] at le
+  · have h : ⁅w.N, w.W⁆ = ⊥ := commutator_eq_bot_iff_le_centralizer.mpr
+      (le_centralizer_iff.mp (show comm w.N w.W from fun _ hz => (mem_B.mp hz).2.2))
+    rw [← l.span]
+    exact comm_join' (commutator_mono l.inter.1.le le_rfl) (h.le.trans bot_le)
+
+private def delta (w : Witness P) (x : P) : cdK w.N →* P where
+  toFun a := ⁅x, (a : P)⁆
+  map_one' := by simp [commutatorElement_def]
+  map_mul' := by
+    intro a b
+    have hb := (CD.bottomRule.inside_normal w.N).conj_mem b b.property x
+    have h : Commute (a : P)⁻¹ ⁅x, (b : P)⁆ :=
+      mem_centralizer_iff.mp (kcomm _ ((cdK w.N).mul_mem hb ((cdK w.N).inv_mem b.property)))
+        _ (val_pair _ ((cdK w.N).inv_mem a.property))
+    change ⁅x, (a : P) * b⁆ = ⁅x, (a : P)⁆ * ⁅x, (b : P)⁆
+    rw [commutatorElement_def x (a : P), mul_assoc _ (a : P)⁻¹, h.eq]
+    simp only [commutatorElement_def]
+    group
+
+private theorem delta_card (w : Witness P) (x : P) :
+    Nat.card (delta w x).range = (centralizer ({x} : Set P)).relIndex (cdK w.N) := by
+  have h : (delta w x).ker = (centralizer ({x} : Set P)).subgroupOf (cdK w.N) := by
+    ext a
+    rw [MonoidHom.mem_ker, mem_subgroupOf, mem_centralizer_singleton_iff]
+    exact commutatorElement_eq_one_iff_mul_comm.trans eq_comm
+  rw [← index_ker, h]
+  rfl
+
+private theorem delta_small {w : Witness P} {G : Subgroup P} (l : Line w G)
+    {x : P} (hx : x ∈ cdH G) : Nat.card (delta w x).range ≤ 2 := by
+  have le : cdK G ≤ centralizer ({x} : Set P) := fun _ h =>
+    mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp (kcomm G h) x hx).symm
+  rw [delta_card]
+  exact (relIndex_le_of_le_left le (rel_ne_zero _ _)).trans l.index
+
+private theorem delta_large (w : Witness P) {x : P} (hx : x ∈ w.N) (out : x ∉ w.HN) :
+    2 < Nat.card (delta w x).range := by
+  rw [delta_card]
+  by_contra! small
+  have h := strict (show centralizer ({x} : Set P) ⊓ cdK w.N ≤ cdK w.N from inf_le_right)
+    (by rw [inf_relIndex_right]; exact small) hx
+  exact out (h (mem_centralizer_iff.mpr fun _ hy => mem_centralizer_singleton_iff.mp hy.1))
+
+private theorem line_bound {w : Witness P} {G : Subgroup P} (l : Line w G) :
+    Nat.card (⁅G, w.W⁆ : Subgroup P) ≤ 2 := by
+  obtain ⟨x, hx, out⟩ := SetLike.not_le_iff_exists.mp l.out
+  have xg := CD.topRule.inside_le G hx
+  apply le_trans _ (delta_small l hx)
+  apply card_le_of_le
+  apply commutator_le.mpr
+  intro g hg z hz
+  have wc := (mem_B.mp hz).2.2
+  by_cases gn : g ∈ w.N
+  · rw [commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp wc g gn)]
+    exact one_mem _
+  obtain ⟨a, _, ha⟩ := relIndex_eq_two_iff.mp (w.index_line l.inter).1
+  have coset (t : P) (ht : t ∈ G) (nt : t ∉ w.N) : t⁻¹ * a ∈ w.N := by
+    rcases ha _ (G.inv_mem ht) with h | h
+    · exact h.1
+    · exact (nt (inv_mem_iff.mp h.1)).elim
+  have n : x⁻¹ * g ∈ w.N := by
+    have h := w.N.mul_mem (coset x xg out) (w.N.inv_mem (coset g hg gn))
+    simpa [mul_assoc] using h
+  have cz : Commute (x⁻¹ * g) z := mem_centralizer_iff.mp wc _ n
+  refine MonoidHom.mem_range.mpr ⟨⟨z, centerK _ hz⟩, ?_⟩
+  change ⁅x, z⁆ = ⁅g, z⁆
+  have eq := congrArg (fun t : P => x * t * x⁻¹) cz.mul_inv_cancel
+  simp only [mul_inv_rev, inv_inv] at eq
+  group at eq
+  simp only [zpow_neg_one] at eq
+  rw [commutatorElement_def, commutatorElement_def, eq]
+
+-- The three lines together move W in a subgroup of order at most four:
+-- two suffice to generate P, and each contributes at most two.
+private theorem total_bound (w : Witness P) (ls : ∀ G, w.Intermediate G → Line w G) :
+    Nat.card (⁅(⊤ : Subgroup P), w.W⁆ : Subgroup P) ≤ 4 := by
+  obtain ⟨G, H, hg, hh, gen⟩ := w.two_lines
+  have : G.Normal := normal_of_index_eq_two (w.index_line hg).2
+  have : H.Normal := normal_of_index_eq_two (w.index_line hh).2
+  have : w.W.Normal := centerRule.inside_normal _
+  let A := ⁅G, w.W⁆
+  let C := ⁅H, w.W⁆
+  have le : ⁅(⊤ : Subgroup P), w.W⁆ ≤ A ⊔ C := by
+    rw [← gen]
+    exact comm_join le_sup_left le_sup_right
+  have idx : A.relIndex (A ⊔ C) ≤ Nat.card C := by
+    rw [relIndex_sup_left, ← inf_relIndex_right]
+    exact Nat.le_of_dvd Nat.card_pos ⟨Nat.card (A ⊓ C : Subgroup P),
+      by rw [mul_comm, card_idx inf_le_right]⟩
+  exact (card_le_of_le le).trans (by
+    rw [← card_idx (show A ≤ A ⊔ C from le_sup_left)]
+    exact Nat.mul_le_mul (line_bound (ls _ hg)) (idx.trans (line_bound (ls _ hh))))
+
+private theorem line_action {w : Witness P} {G : Subgroup P} (l : Line w G) :
+    ⁅cdH G, cdK w.N⁆ ≤ ⁅(⊤ : Subgroup P), w.W⁆ := by
+  have : w.W.Normal := centerRule.inside_normal _
+  have h : ⁅cdH G, cdK G⁆ = ⊥ :=
+    commutator_eq_bot_iff_le_centralizer.mpr (le_centralizer_iff.mp (kcomm G))
+  rw [← l.span]
+  exact comm_join' (h.le.trans bot_le) (commutator_mono le_top le_rfl)
+
+-- All exterior lifts in the three greatest members have the same nonzero
+-- even image in P/M. Their product lies in N but not in its greatest member.
+private theorem triple (w : Witness P) (h : w.HM ≤ w.D) (eh : w.HM = w.HN)
+    (ek : cdK w.M = cdK w.N) (ls : ∀ G, w.Intermediate G → Line w G) :
+    ∃ y ∈ w.N, y ∉ w.HN ∧ (delta w y).range ≤ ⁅(⊤ : Subgroup P), w.W⁆ := by
+  obtain ⟨f, hf, kf⟩ := quotient_map w.N w.klein.some
+  obtain ⟨a, _, ka⟩ := quotient_map w.M w.cyclic.some
+  have hn : w.HN ≤ w.M := eh.ge.trans (h.trans inf_le_left)
+  have lift (u : Klein) (hu : u ≠ 1) :
+      ∃ G x, Line w G ∧ x ∈ cdH G ∧ f x = u ∧ a x ≠ 1 ∧ a x ^ 2 = 1 := by
+    obtain ⟨G, hg, mem⟩ := klein_line w f hf kf u hu
+    have l := ls G hg
+    obtain ⟨x, hx, out⟩ := SetLike.not_le_iff_exists.mp l.out
+    have fx := ((mem x).mp (CD.topRule.inside_le G hx)).resolve_left (mt (kf x).mp out)
+    refine ⟨G, x, l, hx, fx, ?_, ?_⟩
+    · intro one
+      have km : cdK G ≤ cdK w.M := l.sub.trans ek.ge
+      have idx : (cdK G).relIndex (cdK w.M) ≤ 2 := by rw [ek]; exact l.index
+      have xm := strict km idx ((ka x).mp one) (le_centralizer_iff.mp (kcomm G) hx)
+      exact out (h xm).2
+    · have n : x ^ 2 ∈ w.N := (kf _).mp (by
+        rw [map_pow]; exact (by decide : ∀ z : Klein, z ^ 2 = 1) _)
+      rw [← map_pow]
+      exact (ka _).mpr (hn (l.meet.le ⟨n, (cdH G).pow_mem hx _⟩))
+  obtain ⟨u, v, hu, hv, huv⟩ : ∃ u v : Klein, u ≠ 1 ∧ v ≠ 1 ∧ u * v ≠ 1 := by decide
+  obtain ⟨G, x, lx, hx, fx, ax, sx⟩ := lift u hu
+  obtain ⟨H, z, lz, hz, fz, az, sz⟩ := lift v hv
+  obtain ⟨L, t, lt, ht, ft, at', st⟩ := lift (u * v) huv
+  refine ⟨x * z * t, (kf _).mp ?_, ?_, ?_⟩
+  · rw [map_mul, map_mul, fx, fz, ft]
+    exact (by decide : ∀ k : Klein, k * k = 1) _
+  · intro mem
+    have e := (ka _).mpr (hn mem)
+    rw [map_mul, map_mul] at e
+    exact (by decide : ∀ b c d : Four, b ≠ 1 → b ^ 2 = 1 → c ≠ 1 → c ^ 2 = 1 →
+      d ≠ 1 → d ^ 2 = 1 → b * c * d ≠ 1) _ _ _ ax sx az sz at' st e
+  · have : w.W.Normal := centerRule.inside_normal _
+    have le := comm_join (comm_join (line_action lx) (line_action lz)) (line_action lt)
+    have y : x * z * t ∈ (cdH G ⊔ cdH H) ⊔ cdH L :=
+      mul_mem (mem_sup_left (mul_mem (mem_sup_left hx) (mem_sup_right hz))) (mem_sup_right ht)
+    rintro _ ⟨b, rfl⟩
+    exact le (commutator_mem_commutator y b.property)
+
+private theorem transport (w : Witness P) (ls : ∀ G, w.Intermediate G → Line w G)
+    {y : P} (yn : y ∈ w.N) (out : y ∉ w.HN)
+    (le : (delta w y).range ≤ ⁅(⊤ : Subgroup P), w.W⁆) :
+    ⁅w.M, cdK w.N⁆ ≤ ⁅w.N, cdK w.N⁆ := by
+  have large := delta_large w yn out
+  have bound := total_bound w ls
+  have e : (delta w y).range = ⁅(⊤ : Subgroup P), w.W⁆ := by
+    have i := card_idx le
+    have nz := rel_ne_zero (delta w y).range ⁅(⊤ : Subgroup P), w.W⁆
+    apply le_antisymm le
+    apply relIndex_eq_one.mp
+    by_contra ne
+    have hi : 2 ≤ (delta w y).range.relIndex ⁅(⊤ : Subgroup P), w.W⁆ := by omega
+    have m := Nat.mul_le_mul (show 3 ≤ Nat.card (delta w y).range from large) hi
+    omega
+  have act : ⁅(⊤ : Subgroup P), w.W⁆ ≤ ⁅w.N, cdK w.N⁆ := by
+    rw [← e]
+    rintro _ ⟨b, rfl⟩
+    exact commutator_mem_commutator yn b.property
+  have : (cdK w.N).Normal := CD.bottomRule.inside_normal _
+  apply commutator_le.mpr
+  intro x _ b hb
+  obtain ⟨G, hg, hx⟩ := w.covered x
+  have l := ls G hg
+  have le' := comm_join ((line_action l).trans act) (le_refl ⁅w.N, cdK w.N⁆)
+  rw [l.gen] at le'
+  exact le' (commutator_mem_commutator hx hb)
+
+end Stationary
+
+open Stationary in
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.8 ¶1–2, stationary kernel. -/
 theorem leaf_L7 (w : Witness P) (c : w.Safe) (small : w.SmallRanks)
     (stationary : w.HM ≤ w.D) : False := by
-  sorry
+  -- The order bound on [P,W] avoids a split into the individual rank patterns.
+  have hr : 1 ≤ w.r := by unfold Witness.SmallRanks Witness.Rank at small; omega
+  obtain ⟨eh, ek⟩ := stationary_eq w stationary
+  have ls : ∀ G, w.Intermediate G → Line w G := fun _ hg => lines w c hr ek hg
+  obtain ⟨y, yn, out, le⟩ := triple w stationary eh ek ls
+  have nz : commRule.inside w.N ≠ ⊥ := by
+    rw [commRule_eq]
+    intro h
+    have cy := Subgroup.commutator_eq_bot_iff_le_centralizer.mp h yn
+    exact out (strict le_rfl (by rw [Subgroup.relIndex_eq_one.mpr le_rfl]; decide) yn cy)
+  apply descent w c.minimal commRule commRule (commRule.inside w.N) nz _ rfl
+  · intro G hg
+    rw [commRule_eq, commRule_eq, line_comm (ls G hg)]
+  · apply Subgroup.eq_of_le_of_card_ge _ (commRule.card_inside w.iso.some).ge
+    rw [commRule_eq, commRule_eq, ek]
+    exact transport w ls yn out le
 
 theorem split_N7 (w : Witness P) (small : w.SmallRanks) :
     w.Rank 2 2 ∨ w.Rank 2 1 ∨ w.Rank 1 1 := small
@@ -793,23 +3391,873 @@ theorem split_N7 (w : Witness P) (small : w.SmallRanks) :
 theorem split_N8 (w : Witness P) (c : w.Branch 2 2) :
     w.Intermediate (w.HM ⊔ w.N) ∨ w.HM ⊔ w.N = ⊤ := w.imageM_cases c.moving
 
+namespace L8
+
+omit [Finite P] in
+private theorem card_rel {X Y : Subgroup P} (h : X ≤ Y) :
+    Nat.card X * X.relIndex Y = Nat.card Y := by
+  have eq := (X.subgroupOf Y).card_mul_index
+  rw [Nat.card_congr (Subgroup.subgroupOfEquivOfLe h).toEquiv] at eq
+  exact eq
+
+private theorem span_line (w : Witness P) {G X : Subgroup P} (hg : w.Intermediate G)
+    (hx : X ≤ G) (out : ¬ X ≤ w.N) : X ⊔ w.N = G := by
+  have le := sup_le hx hg.1.le
+  have line : w.Intermediate (X ⊔ w.N) :=
+    ⟨⟨le_sup_right, fun h => out (le_sup_left.trans h)⟩, le.trans_lt hg.2⟩
+  have i := Subgroup.relIndex_mul_index le
+  rw [(w.index_line hg).2, (w.index_line line).2] at i
+  exact le_antisymm le (Subgroup.relIndex_eq_one.mp (by omega))
+
+-- A line with an extra central involution acts trivially on W. On any other
+-- line the elementary centre equals its fixed space, so compare via overIso.
+private theorem fixed_index (w : Witness P) (hd : w.d = 2) {G : Subgroup P}
+    (hg : w.Intermediate G) : 4 ≤ (w.fixed G).relIndex w.W := by
+  have ub : w.d ≤ Nat.log 2 ((w.fixed G).relIndex w.W) := by
+    apply w.lineMax_le
+    intro H hh
+    by_cases inside : B H ≤ w.N
+    · have hH : B H ≤ w.fixed H := by
+        intro z hz
+        obtain ⟨_, h2, hc⟩ := mem_B.mp hz
+        exact ⟨mem_B.mpr ⟨inside hz, h2, Subgroup.centralizer_le hh.1.le hc⟩, hc⟩
+      have hG : w.fixed G ≤ B G := by
+        intro z hz
+        obtain ⟨hn, h2, _⟩ := mem_B.mp hz.1
+        exact mem_B.mpr ⟨hg.1.le hn, h2, hz.2⟩
+      obtain ⟨e⟩ := w.overIso G H hg.1 hg.2 hh.1 hh.2
+      have cmp := ((Subgroup.card_le_of_le hG).trans_eq (centerRule.card_inside e)).trans
+        (Subgroup.card_le_of_le hH)
+      apply Nat.log_mono_right
+      apply Nat.le_of_mul_le_mul_left _ (Nat.card_pos (α := w.fixed G))
+      exact ((Nat.mul_le_mul_right _ cmp).trans_eq
+        (card_rel (show w.fixed H ≤ w.W from inf_le_left))).trans_eq
+          (card_rel (show w.fixed G ≤ w.W from inf_le_left)).symm
+    · have comm : w.W ≤ Subgroup.centralizer (H : Set P) := by
+        apply Subgroup.le_centralizer_iff.mpr
+        rw [← span_line w hh (centerRule.inside_le _) inside]
+        apply sup_le
+        · exact fun z hz => Subgroup.centralizer_le
+            ((centerRule.inside_le w.N).trans hh.1.le) (mem_B.mp hz).2.2
+        · exact Subgroup.le_centralizer_iff.mp fun z hz => (mem_B.mp hz).2.2
+      have fix : w.W ≤ w.fixed H := le_inf le_rfl comm
+      rw [Subgroup.relIndex_eq_one.mpr fix]
+      simp
+  rw [hd] at ub
+  exact (Nat.pow_le_pow_right (by decide : 0 < 2) ub).trans
+    (Nat.pow_log_le_self _ (rel_ne_zero _ _))
+
+private def replaceIn (w : Witness P) (X : Subgroup P) := (w.N ⊓ X) ⊔ w.W
+
+private def gain (w : Witness P) (X : Subgroup P) :=
+  (w.N ⊓ X).relIndex (replaceIn w X)
+
+-- An exterior coordinate costs two on restriction to N, but adjoining W
+-- to the opposite coordinate gains at least four.
+private theorem strict_gain (w : Witness P) (hd : w.d = 2) {G X Y : Subgroup P}
+    (hg : w.Intermediate G) (hx : X ≤ G) (out : ¬ X ≤ w.N)
+    (comm : Y ≤ Subgroup.centralizer (X : Set P)) :
+    w.N.relIndex X < gain w Y := by
+  have incl : (w.N ⊓ Y) ⊓ w.W ≤ w.fixed G := by
+    intro z hz
+    refine ⟨hz.2, ?_⟩
+    have h : G ≤ Subgroup.centralizer ({z} : Set P) := by
+      rw [← span_line w hg hx out]
+      exact sup_le
+        (fun x h => Subgroup.mem_centralizer_singleton_iff.mpr
+          (Subgroup.mem_centralizer_iff.mp (comm hz.1.2) x h))
+        (fun x h => Subgroup.mem_centralizer_singleton_iff.mpr
+          (Subgroup.mem_centralizer_iff.mp (mem_B.mp hz.2).2.2 x h))
+    exact Subgroup.mem_centralizer_iff.mpr fun x hx' =>
+      Subgroup.mem_centralizer_singleton_iff.mp (h hx')
+  have i := Subgroup.relIndex_le_of_le_left incl (rel_ne_zero _ w.W)
+  rw [rel_inf_of_le le_rfl] at i
+  have cost := Subgroup.relIndex_le_of_le_right hx (rel_ne_zero w.N _)
+  rw [(w.index_line hg).1] at cost
+  exact (lt_of_le_of_lt cost (by decide : 2 < 4)).trans_le
+    (((fixed_index w hd hg).trans i).trans
+      (Subgroup.relIndex_le_of_le_right le_sup_right (rel_ne_zero _ _)))
+
+private theorem improve (w : Witness P) (hd : w.d = 2) {G X Y : Subgroup P}
+    (hg : w.Intermediate G) (hx : X ≤ G) (hy : Y ≤ G) (out : ¬ X ≤ w.N)
+    (comm : Y ≤ Subgroup.centralizer (X : Set P)) :
+    Nat.card X * Nat.card Y < Nat.card (replaceIn w X) * Nat.card (replaceIn w Y) := by
+  have ix := strict_gain w hd hg hx out comm
+  have iy : w.N.relIndex Y ≤ gain w X := by
+    by_cases h : Y ≤ w.N
+    · rw [Subgroup.relIndex_eq_one.mpr h]
+      exact Nat.pos_of_ne_zero (rel_ne_zero _ _)
+    exact (strict_gain w hd hg hy h (Subgroup.le_centralizer_iff.mp comm)).le
+  have old (Z : Subgroup P) : Nat.card ↥(w.N ⊓ Z) * w.N.relIndex Z = Nat.card Z := by
+    have eq := card_rel (show w.N ⊓ Z ≤ Z from inf_le_right)
+    rw [rel_inf_of_le le_rfl] at eq
+    exact eq
+  have new (Z : Subgroup P) :
+      Nat.card ↥(w.N ⊓ Z) * gain w Z = Nat.card (replaceIn w Z) :=
+    card_rel (show w.N ⊓ Z ≤ replaceIn w Z from le_sup_left)
+  rw [← old X, ← old Y, ← new X, ← new Y, mul_mul_mul_comm,
+    mul_mul_mul_comm _ (gain w X), mul_comm (gain w X)]
+  exact Nat.mul_lt_mul_of_pos_left
+    (Nat.mul_lt_mul_of_lt_of_le ix iy (Nat.pos_of_ne_zero (rel_ne_zero _ _)))
+    (Nat.mul_pos Nat.card_pos Nat.card_pos)
+
+private theorem bound (w : Witness P) {T : Subgroup w.M} (ht : CD.MaximalWeight T)
+    {X Y : Subgroup P} (hx : X ≤ w.N) (hy : Y ≤ w.N)
+    (comm : Y ≤ Subgroup.centralizer (X : Set P)) :
+    Nat.card X * Nat.card Y ≤ CD.weight T := by
+  have sub : Y.subgroupOf w.N ≤ Subgroup.centralizer (X.subgroupOf w.N : Set w.N) := by
+    intro y hy'
+    exact Subgroup.mem_centralizer_iff.mpr fun x hx' =>
+      Subtype.ext (Subgroup.mem_centralizer_iff.mp (comm hy') x hx')
+  rw [← Nat.card_congr (Subgroup.subgroupOfEquivOfLe hx).toEquiv,
+    ← Nat.card_congr (Subgroup.subgroupOfEquivOfLe hy).toEquiv]
+  refine (Nat.mul_le_mul_left _ (Subgroup.card_le_of_le sub)).trans ?_
+  change CD.weight (X.subgroupOf w.N) ≤ CD.weight T
+  rw [← CD.weight_map w.iso.some.symm]
+  exact ht _
+
+private theorem replacement_comm (w : Witness P) {X Y : Subgroup P}
+    (comm : Y ≤ Subgroup.centralizer (X : Set P)) :
+    replaceIn w Y ≤ Subgroup.centralizer (replaceIn w X : Set P) := by
+  have cent : w.W ≤ Subgroup.centralizer (w.N : Set P) :=
+    fun z hz => (mem_B.mp hz).2.2
+  apply sup_le
+  · apply Subgroup.le_centralizer_iff.mpr
+    exact sup_le
+      (inf_le_right.trans ((Subgroup.le_centralizer_iff.mp comm).trans
+        (Subgroup.centralizer_le inf_le_right)))
+      (cent.trans (Subgroup.centralizer_le inf_le_left))
+  · exact cent.trans (Subgroup.centralizer_le (show replaceIn w X ≤ w.N from
+      sup_le inf_le_left (centerRule.inside_le _)))
+
+end L8
+
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.6 ¶1 via H2.1–H2.2. -/
 theorem leaf_L8 (w : Witness P) (c : w.Branch 2 2)
     (line : w.Intermediate (w.HM ⊔ w.N)) : False := by
-  sorry
+  apply c.moving
+  refine le_inf (CD.topRule.inside_le _) ?_
+  change (CD.greatest w.M).map w.M.subtype ≤ w.N
+  rw [Subgroup.map_le_iff_le_comap]
+  apply iSup_le
+  intro T
+  apply iSup_le
+  intro ht
+  rw [← Subgroup.map_le_iff_le_comap]
+  by_contra out
+  let S := Subgroup.centralizer (T : Set w.M)
+  have hs : CD.MaximalWeight S := by
+    have dual : T ≤ Subgroup.centralizer (S : Set w.M) :=
+      Subgroup.le_centralizer_iff.mp (show S ≤ Subgroup.centralizer (T : Set w.M) from le_rfl)
+    intro Z
+    apply (ht Z).trans
+    change Nat.card T * Nat.card S ≤ Nat.card S * _
+    rw [mul_comm]
+    exact Nat.mul_le_mul_left _ (Subgroup.card_le_of_le dual)
+  have le (V : Subgroup w.M) (hv : CD.MaximalWeight V) :
+      V.map w.M.subtype ≤ w.HM ⊔ w.N := by
+    have top : V ≤ CD.greatest w.M := le_iSup_of_le V (le_iSup_of_le hv le_rfl)
+    exact (Subgroup.map_mono top).trans le_sup_left
+  have comm : S.map w.M.subtype ≤ Subgroup.centralizer (T.map w.M.subtype : Set P) := by
+    rintro _ ⟨s, hs', rfl⟩
+    apply Subgroup.mem_centralizer_iff.mpr
+    rintro _ ⟨t, ht', rfl⟩
+    exact congrArg w.M.subtype (Subgroup.mem_centralizer_iff.mp hs' t ht')
+  have better := L8.improve w c.rank.2 line (le T ht) (le S hs) out comm
+  rw [Subgroup.card_map_of_injective w.M.subtype_injective,
+    Subgroup.card_map_of_injective w.M.subtype_injective] at better
+  have sub (X : Subgroup P) : L8.replaceIn w X ≤ w.N :=
+    sup_le inf_le_left (centerRule.inside_le _)
+  exact better.not_ge (L8.bound w ht (sub _) (sub _) (L8.replacement_comm w comm))
 
 theorem split_N9 (w : Witness P) (c : w.Branch 2 2) :
     w.HN ≤ w.D ∨ w.HN ⊔ w.D = w.N ∨ w.imageN = 2 := w.imageN_cases c.full
 
+namespace CD
+
+private theorem maximal_centralizer {X : Subgroup P} (hx : MaximalWeight X) :
+    MaximalWeight (Subgroup.centralizer (X : Set P)) := by
+  let C := Subgroup.centralizer (X : Set P)
+  have h : X ≤ Subgroup.centralizer (C : Set P) := by
+    intro x hX
+    exact Subgroup.mem_centralizer_iff.mpr fun y hy =>
+      (Subgroup.mem_centralizer_iff.mp hy x hX).symm
+  intro Y
+  apply (hx Y).trans
+  unfold weight
+  rw [mul_comm (Nat.card X)]
+  exact Nat.mul_le_mul_left _ (Subgroup.card_le_of_le h)
+
+private theorem into_cdH {N : Subgroup P} {X : Subgroup N} (hx : MaximalWeight X) :
+    X.map N.subtype ≤ cdH N := by
+  apply Subgroup.map_mono
+  change X ≤ greatest N
+  exact le_iSup_of_le X (le_iSup_of_le hx le_rfl)
+
+/-- If the greatest CD member of N lies in an isomorphic subgroup M, every
+optimal pair of N is also a commuting pair of full weight in M. -/
+private theorem cdH_eq_of_le_iso {M N : Subgroup P} (e : M ≃* N) (h : cdH N ≤ M) :
+    cdH N = cdH M := by
+  apply Subgroup.eq_of_le_of_card_ge _ (topRule.card_inside e).le
+  change (greatest N).map N.subtype ≤ cdH M
+  unfold greatest
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro X
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro hx
+  let C := Subgroup.centralizer (X : Set N)
+  let A := X.map N.subtype
+  let B := C.map N.subtype
+  have ha : A ≤ M := (into_cdH hx).trans h
+  have hb : B ≤ M := (into_cdH (maximal_centralizer hx)).trans h
+  have comm : B.subgroupOf M ≤ Subgroup.centralizer (A.subgroupOf M : Set M) := by
+    intro y hy
+    apply Subgroup.mem_centralizer_iff.mpr
+    intro x hX
+    obtain ⟨u, hu, eu⟩ := Subgroup.mem_map.mp (Subgroup.mem_subgroupOf.mp hX)
+    obtain ⟨v, hv, ev⟩ := Subgroup.mem_map.mp (Subgroup.mem_subgroupOf.mp hy)
+    apply Subtype.ext
+    rw [Subgroup.coe_mul, Subgroup.coe_mul, ← eu, ← ev]
+    exact congrArg N.subtype (Subgroup.mem_centralizer_iff.mp hv u hu)
+  have hmax : MaximalWeight (A.subgroupOf M) := by
+    intro Y
+    rw [← weight_map e Y]
+    apply (hx _).trans
+    have ca : Nat.card (A.subgroupOf M) = Nat.card X :=
+      (Nat.card_congr (Subgroup.subgroupOfEquivOfLe ha).toEquiv).trans
+        (Subgroup.card_map_of_injective N.subtype_injective)
+    have cb : Nat.card (B.subgroupOf M) = Nat.card C :=
+      (Nat.card_congr (Subgroup.subgroupOfEquivOfLe hb).toEquiv).trans
+        (Subgroup.card_map_of_injective N.subtype_injective)
+    unfold weight
+    rw [ca]
+    exact Nat.mul_le_mul_left _ (cb.ge.trans (Subgroup.card_le_of_le comm))
+  have incl := into_cdH hmax
+  rw [Subgroup.map_subgroupOf_eq_of_le ha] at incl
+  exact incl
+
+end CD
+
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.3 application via H2.6. -/
 theorem leaf_L9 (w : Witness P) (c : w.Branch 2 2)
     (plane : w.HM ⊔ w.N = ⊤) (trivial : w.HN ≤ w.D) : False := by
-  sorry
+  have eq : w.HN = w.HM := CD.cdH_eq_of_le_iso w.iso.some (trivial.trans inf_le_left)
+  exact c.moving (eq.ge.trans trivial)
+
+namespace L10
+
+open Subgroup
+
+variable {X Y A T C E : Subgroup P} {m n : ℕ}
+
+omit [Finite P] in
+private theorem card_restrict (A X : Subgroup P) :
+    Nat.card (A.subgroupOf X) = Nat.card ↥(A ⊓ X) := by
+  rw [← subgroupOf_map_subtype, card_map_of_injective X.subtype_injective]
+
+omit [Finite P] in
+private theorem card_cut (X A : Subgroup P) :
+    Nat.card ↥(A ⊓ X) * X.relIndex A = Nat.card A := by
+  rw [inf_comm, ← card_restrict]
+  exact (X.subgroupOf A).card_mul_index
+
+private theorem card_join (A C : Subgroup P) :
+    Nat.card A * Nat.card C ≤ Nat.card ↥(A ⊔ C) * Nat.card ↥(A ⊓ C) := by
+  have h := relIndex_le_of_le_right (show A ≤ A ⊔ C from le_sup_left)
+    (rel_ne_zero C _)
+  calc
+    _ = (Nat.card ↥(A ⊓ C) * C.relIndex A) * Nat.card C := by rw [card_cut]
+    _ ≤ (Nat.card ↥(A ⊓ C) * C.relIndex (A ⊔ C)) * Nat.card C :=
+      Nat.mul_le_mul_right _ (Nat.mul_le_mul_left _ h)
+    _ = (Nat.card C * C.relIndex (A ⊔ C)) * Nat.card ↥(A ⊓ C) := by ac_rfl
+    _ = _ := by
+      have hh := card_cut C (A ⊔ C)
+      rw [inf_eq_right.mpr le_sup_right] at hh
+      rw [hh]
+
+private theorem card_strict (h : A < C) : Nat.card A < Nat.card C :=
+  lt_of_not_ge fun he => h.ne (eq_of_le_of_card_ge h.le he)
+
+private structure Pair (X A T : Subgroup P) : Prop where
+  left : A ≤ X
+  right : T ≤ X
+  cent : T ≤ centralizer (A : Set P)
+
+private structure Opt (X : Subgroup P) (m : ℕ) (A T : Subgroup P) : Prop
+    extends Pair X A T where
+  eq : Nat.card A * Nat.card T = m
+
+private def Bound (X : Subgroup P) (m : ℕ) : Prop :=
+  ∀ ⦃A T⦄, Pair X A T → Nat.card A * Nat.card T ≤ m
+
+omit [Finite P] in
+private theorem Opt.flip (h : Opt X m A T) : Opt X m T A :=
+  ⟨⟨h.right, h.left, le_centralizer_iff.mp h.cent⟩, (mul_comm _ _).trans h.eq⟩
+
+omit [Finite P] in
+private theorem Opt.enlarge (h : Opt X m A T) (l : X ≤ Y) : Opt Y m A T :=
+  ⟨⟨h.left.trans l, h.right.trans l, h.cent⟩, h.eq⟩
+
+omit [Finite P] in
+private theorem Pair.combine (h : Pair X A T) (k : Pair X C E) :
+    Pair X (A ⊔ C) (T ⊓ E) :=
+  ⟨sup_le h.left k.left, inf_le_left.trans h.right, le_centralizer_iff.mpr
+    (sup_le (le_centralizer_iff.mpr (inf_le_left.trans h.cent))
+      (le_centralizer_iff.mpr (inf_le_right.trans k.cent)))⟩
+
+private theorem Opt.join (h : Opt X m A T) (k : Opt X m C E) (b : Bound X m) :
+    Opt X m (A ⊔ C) (T ⊓ E) := by
+  have p := h.toPair.combine k.toPair
+  refine ⟨p, le_antisymm (b p) ?_⟩
+  have mp : 0 < m := h.eq ▸ Nat.mul_pos Nat.card_pos Nat.card_pos
+  apply Nat.le_of_mul_le_mul_right _ mp
+  calc
+    m * m = (Nat.card A * Nat.card C) * (Nat.card T * Nat.card E) := by
+      conv_lhs => lhs; rw [← h.eq]
+      conv_lhs => rhs; rw [← k.eq]
+      ac_rfl
+    _ ≤ _ := Nat.mul_le_mul (card_join A C) (card_join T E)
+    _ = (Nat.card ↥(A ⊔ C) * Nat.card ↥(T ⊓ E)) *
+        (Nat.card ↥(T ⊔ E) * Nat.card ↥(A ⊓ C)) := by ac_rfl
+    _ ≤ _ := Nat.mul_le_mul_left _ (b (h.flip.toPair.combine k.flip.toPair))
+
+private def send (e : X ≃* Y) (A : Subgroup P) : Subgroup P :=
+  (A.subgroupOf X).map (Y.subtype.comp e.toMonoidHom)
+
+omit [Finite P] in
+private theorem send_card (e : X ≃* Y) (h : A ≤ X) :
+    Nat.card (send e A) = Nat.card A := by
+  unfold send
+  have inj : Function.Injective (Y.subtype.comp e.toMonoidHom) :=
+    fun _ _ hxy => e.injective (Y.subtype_injective hxy)
+  rw [card_map_of_injective inj, card_restrict,
+    inf_eq_left.mpr h]
+
+omit [Finite P] in
+private theorem Pair.send (h : Pair X A T) (e : X ≃* Y) :
+    Pair Y (L10.send e A) (L10.send e T) := by
+  refine ⟨?_, ?_, ?_⟩
+  · rintro _ ⟨a, _, rfl⟩
+    exact (e a).property
+  · rintro _ ⟨t, _, rfl⟩
+    exact (e t).property
+  · rintro _ ⟨t, ht, rfl⟩
+    apply mem_centralizer_iff.mpr
+    rintro _ ⟨a, ha, rfl⟩
+    rw [← map_mul, ← map_mul]
+    exact congrArg _ (Subtype.ext (mem_centralizer_iff.mp (h.cent ht) _ ha) : a * t = t * a)
+
+omit [Finite P] in
+private theorem Opt.send (h : Opt X m A T) (e : X ≃* Y) :
+    Opt Y m (L10.send e A) (L10.send e T) := by
+  refine ⟨h.toPair.send e, ?_⟩
+  rw [send_card e h.left, send_card e h.right, h.eq]
+
+private theorem abstract_bound {Z : Subgroup X} (h : CD.MaximalWeight Z) :
+    Bound X (CD.weight Z) := by
+  intro A T p
+  have le : T.subgroupOf X ≤ centralizer (A.subgroupOf X : Set X) := by
+    intro t ht
+    exact mem_centralizer_iff.mpr fun a ha =>
+      Subtype.ext (mem_centralizer_iff.mp (p.cent ht) _ ha)
+  apply le_trans _ (h (A.subgroupOf X))
+  unfold CD.weight
+  have hh := Nat.mul_le_mul_left (Nat.card (A.subgroupOf X)) (card_le_of_le le)
+  rw [card_restrict, card_restrict, inf_eq_left.mpr p.left, inf_eq_left.mpr p.right] at hh
+  rw [card_restrict, inf_eq_left.mpr p.left]
+  exact hh
+
+omit [Finite P] in
+private theorem abstract_opt (Z : Subgroup X) :
+    Opt X (CD.weight Z) (Z.map X.subtype) ((centralizer (Z : Set X)).map X.subtype) := by
+  refine ⟨⟨map_subtype_le _, map_subtype_le _, ?_⟩, ?_⟩
+  · rintro _ ⟨t, ht, rfl⟩
+    apply mem_centralizer_iff.mpr
+    rintro _ ⟨a, ha, rfl⟩
+    exact congrArg X.subtype (mem_centralizer_iff.mp ht a ha)
+  · rw [card_map_of_injective X.subtype_injective, card_map_of_injective X.subtype_injective]
+    rfl
+
+variable {w : Witness P}
+
+private theorem fixed_large (c : w.Branch 2 2) {G : Subgroup P} (hg : w.Intermediate G) :
+    4 ≤ (w.fixed G).relIndex w.W := by
+  have ex : ∃ H, w.Intermediate H ∧ 4 ≤ (w.fixed H).relIndex w.W := by
+    by_contra! hn
+    have h : w.d ≤ 1 := by
+      apply w.lineMax_le
+      intro H hh
+      have hi := (Nat.le_log_iff_pow_le (by decide : 1 < 2)
+        (rel_ne_zero (w.fixed H) w.W) (x := 2)).not.mpr (not_le.mpr (hn H hh))
+      omega
+    rw [c.rank.2] at h
+    contradiction
+  obtain ⟨H, hh, h4⟩ := ex
+  have bh : B H ≤ w.fixed H := by
+    have le : B H ≤ w.N := by
+      by_contra out
+      have hi : B H ⊔ w.N ≤ H := sup_le (centerRule.inside_le _) hh.1.le
+      have e := relIndex_mul_relIndex w.N (B H ⊔ w.N) H le_sup_right hi
+      rw [(w.index_line hh).1] at e
+      have ne : w.N.relIndex (B H ⊔ w.N) ≠ 1 :=
+        fun he => out (le_sup_left.trans (relIndex_eq_one.mp he))
+      have eq : H ≤ B H ⊔ w.N := by
+        apply relIndex_eq_one.mp
+        have d : (B H ⊔ w.N).relIndex H ∣ 2 := ⟨_, e.symm.trans (mul_comm _ _)⟩
+        rcases (Nat.dvd_prime Nat.prime_two).mp d with h | h
+        · exact h
+        rw [h] at e
+        omega
+      have all : w.W ≤ w.fixed H := by
+        intro z hz
+        have zH := hh.1.le (centerRule.inside_le _ hz)
+        refine ⟨hz, mem_centralizer_iff.mpr fun a ha => ?_⟩
+        have la : B H ⊔ w.N ≤ centralizer ({z} : Set P) := by
+          refine sup_le ?_ ?_
+          · exact fun x hx => mem_centralizer_singleton_iff.mpr
+              (mem_centralizer_iff.mp (mem_B.mp hx).2.2 z zH).symm
+          · exact fun x hx => mem_centralizer_singleton_iff.mpr
+              (mem_centralizer_iff.mp (mem_B.mp hz).2.2 x hx)
+        exact mem_centralizer_singleton_iff.mp (la (eq ha))
+      rw [relIndex_eq_one.mpr all] at h4
+      contradiction
+    intro z hz
+    obtain ⟨_, hz2, hzH⟩ := mem_B.mp hz
+    exact ⟨mem_B.mpr ⟨le hz, hz2, centralizer_le hh.1.le hzH⟩, hzH⟩
+  have fg : w.fixed G ≤ B G := by
+    intro z hz
+    exact mem_B.mpr ⟨hg.1.le (centerRule.inside_le _ hz.1), (mem_B.mp hz.1).2.1, hz.2⟩
+  have cmp := (card_le_of_le fg).trans
+    ((centerRule.card_inside (w.overIso G H hg.1 hg.2 hh.1 hh.2).some).le.trans
+      (card_le_of_le bh))
+  have i := card_cut (w.fixed H) w.W
+  have j := card_cut (w.fixed G) w.W
+  rw [inf_eq_right.mpr (show w.fixed H ≤ w.W from inf_le_left)] at i
+  rw [inf_eq_right.mpr (show w.fixed G ≤ w.W from inf_le_left)] at j
+  apply h4.trans
+  apply Nat.le_of_mul_le_mul_left _ (Nat.card_pos (α := ↥(w.fixed G)))
+  exact (Nat.mul_le_mul_right _ cmp).trans (i.trans j.symm).le
+
+private theorem gain (c : w.Branch 2 2) (out : ¬ A ≤ w.N)
+    (comm : T ≤ centralizer (A : Set P)) : 4 ≤ T.relIndex w.W := by
+  obtain ⟨G, hg, le⟩ : ∃ G, w.Intermediate G ∧ G ≤ w.N ⊔ A := by
+    by_cases h : w.N ⊔ A = ⊤
+    · obtain ⟨G, hg, _⟩ := w.covered 1
+      exact ⟨G, hg, h ▸ le_top⟩
+    exact ⟨_, ⟨⟨le_sup_left, fun hl => out (le_sup_right.trans hl)⟩,
+      lt_top_iff_ne_top.mpr h⟩, le_rfl⟩
+  have le' : T ⊓ w.W ≤ w.fixed G := by
+    intro z hz
+    have incl : w.N ⊔ A ≤ centralizer ({z} : Set P) :=
+      sup_le (fun x hx => mem_centralizer_singleton_iff.mpr
+        (mem_centralizer_iff.mp (mem_B.mp hz.2).2.2 x hx))
+        (fun x hx => mem_centralizer_singleton_iff.mpr
+          (mem_centralizer_iff.mp (comm hz.1) x hx))
+    exact ⟨hz.2, mem_centralizer_iff.mpr fun x hx =>
+      mem_centralizer_singleton_iff.mp (incl (le hx))⟩
+  have h := relIndex_le_of_le_left le' (rel_ne_zero _ w.W)
+  rw [inf_relIndex_right] at h
+  exact (fixed_large c hg).trans h
+
+private theorem u_inside (c : w.Branch 2 2) : w.U ≤ w.N := by
+  by_contra out
+  have h := gain c out (T := w.W) (le_centralizer_iff.mpr
+    (fun _ hx => centralizer_le (c.safe.trans inf_le_left) (mem_B.mp hx).2.2))
+  rw [relIndex_eq_one.mpr le_rfl] at h
+  contradiction
+
+private def cut (w : Witness P) (A : Subgroup P) := (A ⊓ w.N) ⊔ w.W
+
+private def cost (w : Witness P) (A : Subgroup P) : ℕ := by
+  classical
+  exact if A ≤ w.N then 1 else 4
+
+private theorem cost_pos (w : Witness P) (A : Subgroup P) : 0 < cost w A := by
+  unfold cost
+  split <;> decide
+
+private theorem cut_lower (c : w.Branch 2 2) (p : Pair w.M A T) :
+    Nat.card A * cost w T ≤ Nat.card (cut w A) * cost w A := by
+  have loss : w.N.relIndex A ≤ cost w A := by
+    unfold cost
+    split
+    · next h => exact (relIndex_eq_one.mpr h).le
+    · have h := relIndex_le_of_le_right (show A ≤ ⊤ from le_top) (rel_ne_zero w.N _)
+      rwa [relIndex_top_right, w.indexN] at h
+  have extra : cost w T ≤ (A ⊓ w.N).relIndex w.W := by
+    unfold cost
+    split
+    · exact Nat.pos_of_ne_zero (rel_ne_zero _ _)
+    · next h => exact gain c h (le_centralizer_iff.mpr (p.cent.trans
+        (centralizer_le inf_le_left)))
+  have h : Nat.card ↥(A ⊓ w.N) * (A ⊓ w.N).relIndex w.W ≤ Nat.card (cut w A) := by
+    apply Nat.le_of_mul_le_mul_right _ (Nat.card_pos (α := ↥((A ⊓ w.N) ⊓ w.W)))
+    calc
+      _ = Nat.card ↥(A ⊓ w.N) * (Nat.card ↥(w.W ⊓ (A ⊓ w.N)) *
+          (A ⊓ w.N).relIndex w.W) := by rw [inf_comm w.W]; ac_rfl
+      _ ≤ _ := by rw [card_cut]; exact card_join _ _
+  calc
+    _ = Nat.card ↥(A ⊓ w.N) * w.N.relIndex A * cost w T := by rw [card_cut]
+    _ = Nat.card ↥(A ⊓ w.N) * cost w T * w.N.relIndex A := by ac_rfl
+    _ ≤ _ := Nat.mul_le_mul ((Nat.mul_le_mul_left _ extra).trans h) loss
+
+private theorem cut_pair (c : w.Branch 2 2) (p : Pair w.M A T) :
+    Pair w.D (cut w A) (cut w T) := by
+  have wn : w.W ≤ centralizer (w.N : Set P) := fun _ hx => (mem_B.mp hx).2.2
+  have cle : cut w A ≤ w.N := sup_le inf_le_right (centerRule.inside_le _)
+  refine ⟨sup_le (inf_le_inf_right _ p.left) c.safe,
+    sup_le (inf_le_inf_right _ p.right) c.safe, sup_le ?_ (wn.trans (centralizer_le cle))⟩
+  exact le_centralizer_iff.mpr (sup_le
+    (inf_le_left.trans ((le_centralizer_iff.mp p.cent).trans (centralizer_le inf_le_left)))
+    (wn.trans (centralizer_le inf_le_right)))
+
+private theorem cut_opt (c : w.Branch 2 2) (b : Bound w.M m) (p : Opt w.M m A T) :
+    Opt w.D m (cut w A) (cut w T) ∧
+      Nat.card A * cost w T = Nat.card (cut w A) * cost w A := by
+  have q := cut_pair c p.toPair
+  have up := b (A := cut w A) (T := cut w T)
+    ⟨q.left.trans inf_le_left, q.right.trans inf_le_left, q.cent⟩
+  have l := cut_lower c p.toPair
+  have r := cut_lower c p.flip.toPair
+  have le : (Nat.card (cut w A) * cost w A) * (Nat.card (cut w T) * cost w T) ≤
+      (Nat.card A * cost w T) * (Nat.card T * cost w A) := by
+    calc
+      _ = (Nat.card (cut w A) * Nat.card (cut w T)) * (cost w A * cost w T) := by ac_rfl
+      _ ≤ (Nat.card A * Nat.card T) * (cost w A * cost w T) :=
+        Nat.mul_le_mul_right _ (up.trans p.eq.ge)
+      _ = _ := by ac_rfl
+  refine ⟨⟨q, le_antisymm up ?_⟩, le_antisymm l ?_⟩
+  · apply Nat.le_of_mul_le_mul_right _ (Nat.mul_pos (cost_pos w A) (cost_pos w T))
+    rw [← p.eq]
+    calc
+      _ = (Nat.card A * cost w T) * (Nat.card T * cost w A) := by ac_rfl
+      _ ≤ _ := Nat.mul_le_mul l r
+      _ = _ := by ac_rfl
+  · exact Nat.le_of_mul_le_mul_right ((Nat.mul_le_mul_left _ r).trans le)
+      (Nat.mul_pos Nat.card_pos (cost_pos w A))
+
+/- A strict chain of optimal pairs. Cutting a chain down from M to D can
+lose at most two steps: one when each coordinate crosses N. -/
+private inductive Chain (X : Subgroup P) (m : ℕ) (A T : Subgroup P) :
+    ℕ → Subgroup P → Subgroup P → Prop where
+  | start (p : Opt X m A T) : Chain X m A T 0 A T
+  | step {n C E Y Z} (s : Chain X m A T n C E) (p : Opt X m Y Z)
+      (inc : C < Y) (dec : Z ≤ E) : Chain X m A T (n+1) Y Z
+
+variable {Y' Z : Subgroup P}
+
+omit [Finite P] in
+private theorem Chain.ends (s : Chain X m A T n C E) : Opt X m A T ∧ Opt X m C E := by
+  induction s with
+  | start p => exact ⟨p, p⟩
+  | step _ p _ _ ih => exact ⟨ih.1, p⟩
+
+omit [Finite P] in
+private theorem Chain.pre (s : Chain X m A T n C E) (p : Opt X m Y' Z)
+    (i : Y' < A) (d : T ≤ Z) : Chain X m Y' Z (n+1) C E := by
+  induction s with
+  | start q => exact (Chain.start p).step q i d
+  | step _ q j f ih => exact ih.step q j f
+
+omit [Finite P] in
+private theorem Chain.enlarge (s : Chain X m A T n C E) (l : X ≤ Y) :
+    Chain Y m A T n C E := by
+  induction s with
+  | start p => exact .start (p.enlarge l)
+  | step _ p i d ih => exact ih.step (p.enlarge l) i d
+
+private theorem Chain.length (s : Chain X m A T n C E) : n ≤ Nat.card C := by
+  induction s with
+  | start => exact Nat.zero_le _
+  | step _ _ i _ ih => exact Nat.succ_le_of_lt (ih.trans_lt (card_strict i))
+
+private theorem Chain.send (s : Chain X m A T n C E) (e : X ≃* Y) :
+    Chain Y m (L10.send e A) (L10.send e T) n (L10.send e C) (L10.send e E) := by
+  induction s with
+  | start p => exact .start (p.send e)
+  | step t p i d ih =>
+    refine ih.step (p.send e) ⟨map_mono (subgroupOf_mono _ i.le), ?_⟩
+      (map_mono (subgroupOf_mono _ d))
+    intro h
+    have le := card_le_of_le h
+    rw [send_card e p.left, send_card e t.ends.2.left] at le
+    exact (card_strict i).not_ge le
+
+private def stage (w : Witness P) (A T : Subgroup P) : ℕ := by
+  classical
+  exact (if A ≤ w.N then 0 else 1) + (if T ≤ w.N then 1 else 0)
+
+private theorem stage_le (w : Witness P) (A T : Subgroup P) : stage w A T ≤ 2 := by
+  unfold stage
+  split_ifs <;> decide
+
+private theorem stage_step (i : A ≤ C) (d : E ≤ T) (w : Witness P) :
+    stage w A T ≤ stage w C E ∧
+    (stage w A T = stage w C E → cost w A = cost w C ∧ cost w T = cost w E) := by
+  classical
+  have a : C ≤ w.N → A ≤ w.N := i.trans
+  have t : T ≤ w.N → E ≤ w.N := d.trans
+  unfold stage cost
+  split_ifs <;> simp_all
+
+private theorem Chain.project (s : Chain w.M m A T n C E) (c : w.Branch 2 2)
+    (b : Bound w.M m) :
+    ∃ k, Chain w.D m (cut w A) (cut w T) k (cut w C) (cut w E) ∧
+      n ≤ k + stage w C E := by
+  induction s with
+  | start p => exact ⟨0, .start (cut_opt c b p).1, Nat.zero_le _⟩
+  | @step j C E Y Z s p i d ih =>
+    obtain ⟨k, t, lk⟩ := ih
+    obtain ⟨q, eq⟩ := cut_opt c b p
+    have ia : cut w C ≤ cut w Y := sup_le_sup_right (inf_le_inf_right _ i.le) _
+    have ib : cut w Z ≤ cut w E := sup_le_sup_right (inf_le_inf_right _ d) _
+    obtain ⟨ls, hs⟩ := stage_step i.le d w
+    rcases ia.eq_or_lt with he | lt
+    · have hb : cut w Z = cut w E := by
+        apply eq_of_le_of_card_ge ib
+        have e := t.ends.2.eq.trans q.eq.symm
+        rw [he] at e
+        exact (Nat.eq_of_mul_eq_mul_left Nat.card_pos e).le
+      have hlt : stage w C E < stage w Y Z := by
+        apply lt_of_le_of_ne ls
+        intro heq
+        obtain ⟨ha, ht⟩ := hs heq
+        have r := (cut_opt c b s.ends.2).2
+        rw [he, ha, ht, ← eq] at r
+        exact (Nat.mul_lt_mul_of_pos_right (card_strict i) (cost_pos w Z)).ne r
+      rw [← he, hb]
+      exact ⟨k, t, by omega⟩
+    · exact ⟨k+1, t.step q lt ib, by omega⟩
+
+/- The cyclic projection has an intermediate optimal pair. An element
+of U moved by t but fixed by t² supplies the extra centralizer factor. -/
+private def even (f : P →* Four) : Subgroup P where
+  carrier := {x | f x ^ 2 = 1}
+  one_mem' := by simp
+  mul_mem' := by
+    intro x y hx hy
+    change f (x * y) ^ 2 = 1
+    rw [map_mul, mul_pow, show f x ^ 2 = 1 from hx, show f y ^ 2 = 1 from hy, one_mul]
+  inv_mem' := by
+    intro x hx
+    change f x⁻¹ ^ 2 = 1
+    rw [map_inv, inv_pow, show f x ^ 2 = 1 from hx, inv_one]
+
+private theorem odd_opt (c : w.Branch 2 2) (cyclic : w.HN ⊔ w.D = w.N)
+    (f : P →* Four) (ker : ∀ x, f x = 1 ↔ x ∈ w.M) :
+    ∃ m H K, Bound w.N m ∧ Opt w.N m H K ∧ ∃ t ∈ H, f t ^ 2 ≠ 1 := by
+  by_contra hn
+  have le : w.HN ≤ even f := by
+    change (CD.greatest w.N).map w.N.subtype ≤ even f
+    unfold CD.greatest
+    rw [Subgroup.map_iSup]
+    apply iSup_le
+    intro Z
+    rw [Subgroup.map_iSup]
+    apply iSup_le
+    intro hZ x hx
+    exact (show f x ^ 2 = 1 from by
+      by_contra odd
+      exact hn ⟨_, _, _, abstract_bound hZ, abstract_opt Z, x, hx, odd⟩)
+  have nle : w.N ≤ even f := by
+    rw [← cyclic]
+    exact sup_le le fun x hx => show f x ^ 2 = 1 by rw [(ker x).mpr hx.1, one_pow]
+  obtain ⟨x, hx, out⟩ := w.square_outside c.full
+  exact out ((ker _).mp (by rw [map_pow]; exact nle hx))
+
+private theorem moved (c : w.Branch 2 2) (f : P →* Four)
+    (ker : ∀ x, f x = 1 ↔ x ∈ w.M) {t : P} (odd : f t ^ 2 ≠ 1) :
+    ∃ u ∈ w.U, MulAut.conj t u ≠ u := by
+  by_contra! h
+  have uw : w.U ≤ w.W := by
+    intro u hu
+    obtain ⟨_, h2, hc⟩ := mem_B.mp hu
+    let L := centralizer ({u} : Set P)
+    have ml : w.M ≤ L := fun x hx =>
+      mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp hc x hx)
+    have tl : t ∈ L := by
+      apply mem_centralizer_singleton_iff.mpr
+      have he := h u hu
+      rw [MulAut.conj_apply] at he
+      exact mul_inv_eq_iff_eq_mul.mp he
+    refine mem_B.mpr ⟨u_inside c hu, h2, mem_centralizer_iff.mpr ?_⟩
+    intro y _
+    apply mem_centralizer_singleton_iff.mp
+    have lift (z : P) (hz : z ∈ L) (he : f y = f z) : y ∈ L := by
+      apply (L.mul_mem_cancel_right (L.inv_mem hz)).mp
+      exact ml ((ker _).mp (by rw [map_mul, map_inv, he, mul_inv_cancel]))
+    rcases (by decide : ∀ a b : Four, a ^ 2 ≠ 1 →
+      b = 1 ∨ b = a ∨ b = a ^ 2 ∨ b = a ^ 3) (f t) (f y) odd with h0 | h1 | h2 | h3
+    · exact ml ((ker _).mp h0)
+    · exact lift _ tl h1
+    · exact lift _ (L.pow_mem tl 2) (by rw [map_pow, h2])
+    · exact lift _ (L.pow_mem tl 3) (by rw [map_pow, h3])
+  have eq : w.U = w.W := eq_of_le_of_card_ge uw (centerRule.card_inside w.iso.some).ge
+  have out : ¬ w.M ≤ w.N := fun le =>
+    c.moving (le_inf (CD.topRule.inside_le _) ((CD.topRule.inside_le _).trans le))
+  have g := gain c out (T := w.W) (by
+    rw [← eq]
+    exact fun _ hx => (mem_B.mp hx).2.2)
+  rw [relIndex_eq_one.mpr le_rfl] at g
+  contradiction
+
+private theorem moved_even (c : w.Branch 2 2) (f : P →* Four)
+    (ker : ∀ x, f x = 1 ↔ x ∈ w.M) {t : P} (odd : f t ^ 2 ≠ 1) :
+    ∃ u ∈ w.U, t * u ≠ u * t ∧ t ^ 2 * u = u * t ^ 2 := by
+  let g := MulAut.conj t
+  let δ := fun x : P => g x * x
+  have norm := centerRule.inside_normal w.M
+  have mem (x : P) (hx : x ∈ w.U) : δ x ∈ w.U :=
+    w.U.mul_mem (norm.conj_mem x hx t) hx
+  have sq (x : P) (hx : x ∈ w.U) : x * x = 1 := by
+    rw [← pow_two]
+    exact (mem_B.mp hx).2.1
+  have twice (x : P) (hx : x ∈ w.U) :
+      δ (δ x) = MulAut.conj (t ^ 2) x * x := by
+    have gs : g x * g x = 1 := by rw [← map_mul, sq x hx, map_one]
+    unfold δ g
+    rw [map_mul, pow_two, map_mul, MulAut.mul_apply, mul_assoc, ← mul_assoc _ _ x, gs, one_mul]
+  have four (x : P) (hx : x ∈ w.U) : δ (δ (δ (δ x))) = 1 := by
+    have tm : (t ^ 2) ^ 2 ∈ w.M := (ker _).mp (by
+      rw [map_pow, map_pow]
+      exact (by decide : ∀ a : Four, (a ^ 2) ^ 2 = 1) _)
+    have tc : MulAut.conj ((t ^ 2) ^ 2) x = x := by
+      rw [MulAut.conj_apply]
+      exact mul_inv_eq_iff_eq_mul.mpr (mem_centralizer_iff.mp (mem_B.mp hx).2.2 _ tm)
+    have gs : MulAut.conj (t ^ 2) x * MulAut.conj (t ^ 2) x = 1 := by
+      rw [← map_mul, sq x hx, map_one]
+    rw [twice _ (mem _ (mem _ hx)), twice x hx, map_mul, mul_assoc, ← mul_assoc _ _ x, gs,
+      one_mul, ← MulAut.mul_apply, ← map_mul, ← pow_two, tc, sq x hx]
+  by_contra! h
+  have back (x : P) (hx : x ∈ w.U) (he : δ (δ x) = 1) : δ x = 1 := by
+    rw [twice x hx] at he
+    have eq : MulAut.conj (t ^ 2) x = x := mul_right_cancel (he.trans (sq x hx).symm)
+    rw [MulAut.conj_apply, mul_inv_eq_iff_eq_mul] at eq
+    have tx : t * x = x * t := Classical.byContradiction fun ne => h x hx ne eq
+    unfold δ g
+    rw [MulAut.conj_apply, tx, mul_inv_cancel_right, sq x hx]
+  obtain ⟨x, hx, ne⟩ := moved c f ker odd
+  have eq := back _ hx (back _ (mem _ hx) (back _ (mem _ (mem _ hx)) (four _ hx)))
+  exact ne (mul_right_cancel (eq.trans (sq x hx).symm))
+
+private theorem intermediate (c : w.Branch 2 2) (f : P →* Four)
+    (ker : ∀ x, f x = 1 ↔ x ∈ w.M) (b : Bound w.N m) (p : Opt w.N m A T)
+    {t : P} (ht : t ∈ A) (odd : f t ^ 2 ≠ 1) :
+    ∃ S, Opt w.N m (A ⊓ even f) S ∧ T ≤ S := by
+  obtain ⟨u, hu, moved, fixed⟩ := moved_even c f ker odd
+  have central : u ∈ centralizer (↑(A ⊓ even f) : Set P) := by
+    apply mem_centralizer_iff.mpr
+    intro x hx
+    have ev : f x ^ 2 = 1 := hx.2
+    rcases (by decide : ∀ a b : Four, a ^ 2 ≠ 1 → b ^ 2 = 1 →
+      b = 1 ∨ b = a ^ 2) (f t) (f x) odd ev with hx | hx
+    · exact mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ ((ker _).mp hx)
+    · let L := centralizer ({u} : Set P)
+      have l : t ^ 2 ∈ L := mem_centralizer_singleton_iff.mpr fixed
+      have xmem : x * (t ^ 2)⁻¹ ∈ w.M := (ker _).mp
+        (by rw [map_mul, map_inv, map_pow, hx, mul_inv_cancel])
+      apply mem_centralizer_singleton_iff.mp
+      exact (L.mul_mem_cancel_right (L.inv_mem l)).mp (mem_centralizer_singleton_iff.mpr
+        (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ xmem))
+  let S := w.N ⊓ centralizer (↑(A ⊓ even f) : Set P)
+  have lt : T < S := by
+    refine ⟨le_inf p.right (p.cent.trans (centralizer_le inf_le_left)), ?_⟩
+    intro h
+    exact moved (mem_centralizer_iff.mp (p.cent (h ⟨u_inside c hu, central⟩)) _ ht)
+  have dbl : Nat.card T * 2 ≤ Nat.card S := by
+    have nz := rel_ne_zero T S
+    have ne : T.relIndex S ≠ 1 := fun h => lt.not_ge (relIndex_eq_one.mp h)
+    have eq := card_cut T S
+    rw [inf_eq_right.mpr lt.le] at eq
+    exact (Nat.mul_le_mul_left _ (show 2 ≤ T.relIndex S by omega)).trans eq.le
+  have half : Nat.card ↥(A ⊓ even f) * 2 = Nat.card A := by
+    have idx : (even f).relIndex A = 2 := by
+      apply relIndex_eq_two_iff.mpr
+      refine ⟨t, ht, fun x _ => ?_⟩
+      change Xor (f (x * t) ^ 2 = 1) (f x ^ 2 = 1)
+      rw [map_mul]
+      exact (by decide : ∀ a b : Four, a ^ 2 ≠ 1 →
+        Xor ((b * a) ^ 2 = 1) (b ^ 2 = 1)) _ _ odd
+    rw [← idx, card_cut]
+  have q : Pair w.N (A ⊓ even f) S :=
+    ⟨inf_le_left.trans p.left, inf_le_left, inf_le_right⟩
+  refine ⟨S, ⟨q, le_antisymm (b q) ?_⟩, lt.le⟩
+  calc
+    m = Nat.card ↥(A ⊓ even f) * 2 * Nat.card T := by rw [half, p.eq]
+    _ = Nat.card ↥(A ⊓ even f) * (Nat.card T * 2) := by ac_rfl
+    _ ≤ _ := Nat.mul_le_mul_left _ dbl
+
+private theorem extend_chain (c : w.Branch 2 2) (f : P →* Four)
+    (ker : ∀ x, f x = 1 ↔ x ∈ w.M) (b : Bound w.N m) (p : Opt w.N m Y Z)
+    {t : P} (ht : t ∈ Y) (odd : f t ^ 2 ≠ 1) (s : Chain w.D m A T n C E) :
+    ∃ A' T' C' E', Chain w.N m A' T' (n+3) C' E' := by
+  have l : w.D ≤ w.N := inf_le_right
+  have tn : t ^ 2 ∉ w.M := fun h => odd (by rw [← map_pow]; exact (ker _).mpr h)
+  have tm : t ∉ w.M := fun h => tn (w.M.pow_mem h 2)
+  have ss := s.enlarge l
+  have low := (ss.ends.1.flip.join p b).flip
+  have dec : A ⊓ Z < A := by
+    refine lt_of_le_of_ne inf_le_left ?_
+    intro eq
+    have eq' := low.eq.trans ss.ends.1.eq.symm
+    rw [eq] at eq'
+    have lt : T < T ⊔ Y := ⟨le_sup_left, fun h =>
+      tm (s.ends.1.right (h (mem_sup_right ht))).1⟩
+    exact (card_strict lt).ne (Nat.eq_of_mul_eq_mul_left Nat.card_pos eq').symm
+  have high := ss.ends.2.join p b
+  have ht' : t ∈ C ⊔ Y := mem_sup_right ht
+  obtain ⟨S, mid, le⟩ := intermediate c f ker b high ht' odd
+  have first : C < (C ⊔ Y) ⊓ even f := by
+    refine ⟨le_inf le_sup_left (fun x hx => show f x ^ 2 = 1 by
+      rw [(ker _).mpr (s.ends.2.left hx).1, one_pow]), ?_⟩
+    intro h
+    have even2 : t ^ 2 ∈ even f := by
+      change f (t ^ 2) ^ 2 = 1
+      rw [map_pow]
+      exact (by decide : ∀ a : Four, (a ^ 2) ^ 2 = 1) _
+    exact tn (s.ends.2.left (h ⟨(C ⊔ Y).pow_mem ht' 2, even2⟩)).1
+  have last : (C ⊔ Y) ⊓ even f < C ⊔ Y :=
+    ⟨inf_le_left, fun h => odd (h ht').2⟩
+  have down : S ≤ E := by
+    have o := ss.ends.2
+    have incl : E ⊔ S ≤ centralizer (C : Set P) :=
+      sup_le o.cent (mid.cent.trans (centralizer_le first.le))
+    have h := b (A := C) (T := E ⊔ S) ⟨o.left, sup_le o.right mid.right, incl⟩
+    have l' := Nat.le_of_mul_le_mul_left (h.trans o.eq.ge) Nat.card_pos
+    exact le_sup_right.trans (eq_of_le_of_card_ge le_sup_left l').ge
+  exact ⟨_, _, _, _, ((ss.pre low dec le_sup_left).step mid first down).step high last le⟩
+
+private theorem contradiction_of_cyclic (c : w.Branch 2 2)
+    (cyclic : w.HN ⊔ w.D = w.N) : False := by
+  obtain ⟨f, _, ker⟩ := quotient_map w.M w.cyclic.some
+  obtain ⟨m, H, K, b, p, t, ht, odd⟩ := odd_opt c cyclic f ker
+  let e := w.iso.some
+  have bm : Bound w.M m := by
+    intro A T q
+    have h := b (q.send e)
+    rwa [send_card e q.left, send_card e q.right] at h
+  -- Transporting the three extra steps back to M and cutting loses at most two.
+  have unbounded (j : ℕ) : ∃ n A T C E, Chain w.D m A T n C E ∧ j ≤ n := by
+    induction j with
+    | zero =>
+      exact ⟨0, _, _, _, _, .start (cut_opt c bm (p.send e.symm)).1, le_rfl⟩
+    | succ j ih =>
+      obtain ⟨n, A, T, C, E, s, l⟩ := ih
+      obtain ⟨A', T', C', E', r⟩ := extend_chain c f ker b p ht odd s
+      obtain ⟨k, q, hk⟩ := (r.send e.symm).project c bm
+      have h := stage_le w (send e.symm C') (send e.symm E')
+      exact ⟨k, _, _, _, _, q, by omega⟩
+  obtain ⟨n, _, _, C, _, s, hn⟩ := unbounded (Nat.card P + 1)
+  exact (Nat.not_succ_le_self _) (hn.trans (s.length.trans C.card_le_card_group))
+
+end L10
 
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.3 cover lemma via H2.6. -/
 theorem leaf_L10 (w : Witness P) (c : w.Branch 2 2)
     (plane : w.HM ⊔ w.N = ⊤) (cyclic : w.HN ⊔ w.D = w.N) : False := by
-  sorry
+  exact L10.contradiction_of_cyclic c cyclic
 
 /-- [OPEN] c4/test1/report.md H2.6: plane transport at r = 2. -/
 theorem leaf_O1 (w : Witness P) (c : w.Branch 2 2)
@@ -818,10 +4266,71 @@ theorem leaf_O1 (w : Witness P) (c : w.Branch 2 2)
 
 theorem split_N10 (w : Witness P) : w.HP ≤ w.N ∨ ¬ w.HP ≤ w.N := Classical.em _
 
+namespace CD
+
+private theorem maximal_le_top_inside {A : Subgroup P} (hA : MaximalWeight A) :
+    A ≤ cdH (⊤ : Subgroup P) := by
+  let e : (⊤ : Subgroup P) ≃* P := Subgroup.topEquiv
+  change A ≤ (topRule.obj (⊤ : Subgroup P)).map e.toMonoidHom
+  rw [topRule.transport e]
+  exact le_iSup_of_le A (le_iSup_of_le hA le_rfl)
+
+private theorem weight_le_ambient (X : Subgroup P) (A : Subgroup X) :
+    weight A ≤ weight (A.map X.subtype) := by
+  unfold weight
+  rw [Subgroup.card_map_of_injective X.subtype_injective]
+  apply Nat.mul_le_mul_left
+  rw [← Subgroup.card_map_of_injective X.subtype_injective]
+  apply Subgroup.card_le_of_le
+  rintro _ ⟨x, hx, rfl⟩
+  apply Subgroup.mem_centralizer_iff.mpr
+  rintro _ ⟨y, hy, rfl⟩
+  exact congrArg X.subtype (Subgroup.mem_centralizer_iff.mp hx y hy)
+
+private theorem weight_le_inside {A X : Subgroup P} (ha : A ≤ X)
+    (hc : Subgroup.centralizer (A : Set P) ≤ X) :
+    weight A ≤ weight (A.subgroupOf X) := by
+  unfold weight
+  apply Nat.mul_le_mul
+  · rw [← Subgroup.card_map_of_injective X.subtype_injective]
+    exact Subgroup.card_le_of_le fun x hx => ⟨⟨x, ha hx⟩, hx, rfl⟩
+  · rw [← Subgroup.card_map_of_injective X.subtype_injective]
+    apply Subgroup.card_le_of_le
+    intro x hx
+    refine ⟨⟨x, hc hx⟩, Subgroup.mem_centralizer_iff.mpr ?_, rfl⟩
+    intro y hy
+    exact Subtype.ext (Subgroup.mem_centralizer_iff.mp hx y hy)
+
+end CD
+
 /-- [CLOSED-VERIFIED] c3/test1/report.md H5.6: H_P ≤ N forces H_M ≤ D. -/
 theorem leaf_L11 (w : Witness P) (c : w.Branch 2 1) (stationary : w.HP ≤ w.N) :
     False := by
-  sorry
+  classical
+  let _ := Fintype.ofFinite (Subgroup P)
+  obtain ⟨A, _, h⟩ := Finset.exists_max_image (Finset.univ : Finset (Subgroup P))
+    CD.weight Finset.univ_nonempty
+  have hA : CD.MaximalWeight A := fun Y => h Y (Finset.mem_univ Y)
+  -- A maximizing pair in P lies entirely in N, so M attains the ambient maximum too.
+  have bound := CD.weight_le_inside ((CD.maximal_le_top_inside hA).trans stationary)
+    ((CD.maximal_le_top_inside (CD.maximal_centralizer hA)).trans stationary)
+  apply c.moving
+  refine le_inf (CD.topRule.inside_le _) ?_
+  change (CD.greatest w.M).map w.M.subtype ≤ w.N
+  unfold CD.greatest
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro B
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro hB
+  apply le_trans _ stationary
+  apply CD.maximal_le_top_inside
+  intro Y
+  apply (hA Y).trans
+  apply bound.trans
+  rw [← CD.weight_map w.iso.some.symm (A.subgroupOf w.N)]
+  exact (hB _).trans (CD.weight_le_ambient w.M B)
 
 theorem split_N11 (w : Witness P) :
     w.HP ⊔ w.M ≠ ⊤ ∨ (w.HP ⊔ w.M = ⊤ ∧ w.HP < ⊤) ∨ w.HP = ⊤ := by
@@ -836,61 +4345,1650 @@ theorem leaf_O2 (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
     (proper : w.HP ⊔ w.M ≠ ⊤) : False := by
   sorry
 
+namespace L12
+
+private abbrev cent (A : Subgroup P) := Subgroup.centralizer (A : Set P)
+
+omit [Finite P] in
+private theorem card_rel (A B : Subgroup P) :
+    Nat.card (A ⊓ B : Subgroup P) * A.relIndex B = Nat.card B := by
+  rw [← Subgroup.subgroupOf_map_subtype, Subgroup.card_map_of_injective B.subtype_injective]
+  exact (A.subgroupOf B).card_mul_index
+
+private theorem card_join (A B : Subgroup P) :
+    Nat.card A * Nat.card B ≤
+      Nat.card (A ⊓ B : Subgroup P) * Nat.card (A ⊔ B : Subgroup P) := by
+  have h := Subgroup.relIndex_le_of_le_right (show B ≤ A ⊔ B from le_sup_right)
+    (rel_ne_zero A _)
+  have k := card_rel A (A ⊔ B)
+  rw [inf_eq_left.mpr le_sup_left] at k
+  calc
+    _ = Nat.card A * (Nat.card (A ⊓ B : Subgroup P) * A.relIndex B) := by rw [card_rel]
+    _ ≤ Nat.card A * (Nat.card (A ⊓ B : Subgroup P) * A.relIndex (A ⊔ B)) :=
+      Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ h)
+    _ = _ := by rw [mul_left_comm, k]
+
+omit [Finite P] in
+private theorem cent_join {A B C : Subgroup P} (ha : A ≤ cent C) (hb : A ≤ cent B) :
+    A ≤ cent (C ⊔ B) :=
+  Subgroup.le_centralizer_iff.mpr (sup_le (Subgroup.le_centralizer_iff.mp ha)
+    (Subgroup.le_centralizer_iff.mp hb))
+
+private theorem max_join {A B : Subgroup P} (ha : CD.MaximalWeight A)
+    (hb : CD.MaximalWeight B) : CD.MaximalWeight (A ⊔ B) := by
+  have h₁ : cent A ⊓ cent B ≤ cent (A ⊔ B) := cent_join inf_le_left inf_le_right
+  have h₂ : cent A ⊔ cent B ≤ cent (A ⊓ B) :=
+    sup_le (Subgroup.centralizer_le (show (↑(A ⊓ B) : Set P) ⊆ A from fun _ h => h.1))
+      (Subgroup.centralizer_le (show (↑(A ⊓ B) : Set P) ⊆ B from fun _ h => h.2))
+  have h := Nat.mul_le_mul (card_join A B) ((card_join (cent A) (cent B)).trans
+    (Nat.mul_le_mul (Subgroup.card_le_of_le h₁) (Subgroup.card_le_of_le h₂)))
+  have prod : CD.weight A * CD.weight B ≤ CD.weight (A ⊔ B) * CD.weight (A ⊓ B) := by
+    unfold CD.weight
+    calc
+      _ = (Nat.card A * Nat.card B) * (Nat.card (cent A) * Nat.card (cent B)) := by
+        unfold cent; ring
+      _ ≤ _ := h
+      _ = _ := by unfold cent; ring
+  intro X
+  refine (ha X).trans (Nat.le_of_mul_le_mul_right
+    (prod.trans (Nat.mul_le_mul_left _ (hb _))) ?_)
+  exact Nat.mul_pos Nat.card_pos Nat.card_pos
+
+private theorem greatest_max (T : Type) [Group T] [Finite T] :
+    CD.MaximalWeight (CD.greatest T) := by
+  obtain ⟨A, ha⟩ := Finite.exists_max (CD.weight (P := T))
+  have : Nonempty {X : Subgroup T // CD.MaximalWeight X} := ⟨⟨A, ha⟩⟩
+  obtain ⟨⟨B, hb⟩, hB⟩ := Finite.exists_max fun X : {X : Subgroup T // CD.MaximalWeight X} =>
+    Nat.card X.val
+  have eq : CD.greatest T = B := by
+    unfold CD.greatest
+    refine le_antisymm (iSup_le fun X => iSup_le fun hx => ?_)
+      (le_iSup_of_le B (le_iSup_of_le hb le_rfl))
+    have he : B = B ⊔ X := Subgroup.eq_of_le_of_card_ge le_sup_left
+      (hB ⟨B ⊔ X, max_join hb hx⟩)
+    exact le_sup_right.trans he.ge
+  rw [eq]
+  exact hb
+
+private def mass (X : Subgroup P) := CD.weight (CD.greatest X)
+
+private structure Pair (X A C : Subgroup P) : Prop where
+  left : A ≤ X
+  right : C ≤ X
+  comm : C ≤ cent A
+
+private theorem optimal (X : Subgroup P) :
+    Pair X (cdH X) (cdK X) ∧ Nat.card (cdH X) * Nat.card (cdK X) = mass X := by
+  refine ⟨⟨CD.topRule.inside_le _, CD.bottomRule.inside_le _, ?_⟩, ?_⟩
+  · rintro _ ⟨c, hc, rfl⟩
+    apply Subgroup.mem_centralizer_iff.mpr
+    rintro _ ⟨a, ha, rfl⟩
+    exact congrArg X.subtype (Subgroup.mem_centralizer_iff.mp
+      (show c ∈ cent (CD.greatest X) from hc) a ha)
+  · unfold cdH cdK Rule.inside
+    rw [Subgroup.card_map_of_injective X.subtype_injective,
+      Subgroup.card_map_of_injective X.subtype_injective]
+    rfl
+
+private theorem pair_bound {X A C : Subgroup P} (h : Pair X A C) :
+    Nat.card A * Nat.card C ≤ mass X ∧
+      (mass X ≤ Nat.card A * Nat.card C → A ≤ cdH X) := by
+  have hc : C.subgroupOf X ≤ cent (A.subgroupOf X) := by
+    intro c hC
+    apply Subgroup.mem_centralizer_iff.mpr
+    intro a hA
+    exact Subtype.ext (Subgroup.mem_centralizer_iff.mp
+      (h.comm (Subgroup.mem_subgroupOf.mp hC)) _ (Subgroup.mem_subgroupOf.mp hA))
+  have bd : Nat.card A * Nat.card C ≤ CD.weight (A.subgroupOf X) := by
+    unfold CD.weight
+    rw [Nat.card_congr (Subgroup.subgroupOfEquivOfLe h.left).toEquiv,
+      ← Nat.card_congr (Subgroup.subgroupOfEquivOfLe h.right).toEquiv]
+    exact Nat.mul_le_mul_left _ (Subgroup.card_le_of_le hc)
+  refine ⟨bd.trans (greatest_max X _), fun he => ?_⟩
+  have ha : CD.MaximalWeight (A.subgroupOf X) := fun Y =>
+    (greatest_max X Y).trans (he.trans bd)
+  have le : A.subgroupOf X ≤ CD.greatest X :=
+    le_iSup_of_le _ (le_iSup_of_le ha le_rfl)
+  intro a hA
+  exact ⟨⟨a, h.left hA⟩, le (Subgroup.mem_subgroupOf.mpr hA), rfl⟩
+
+private theorem mass_inclusion {X Y : Subgroup P} (h : Y ≤ X) :
+    mass Y ≤ mass X ∧ (mass X ≤ mass Y → cdH Y ≤ cdH X) := by
+  obtain ⟨⟨ha, hc, comm⟩, he⟩ := optimal Y
+  have p : Pair X (cdH Y) (cdK Y) := ⟨ha.trans h, hc.trans h, comm⟩
+  rw [← he]
+  exact pair_bound p
+
+omit [Finite P] in
+private theorem fills {Y X A : Subgroup P} (hy : Y ≤ X)
+    (hi : Y.relIndex X = 2) (ha : A ≤ X) (out : ¬ A ≤ Y) : A ⊔ Y = X := by
+  have le := sup_le ha hy
+  have h := Subgroup.relIndex_mul_relIndex Y (A ⊔ Y) X le_sup_right le
+  rw [hi] at h
+  rcases Nat.prime_two.eq_one_or_self_of_dvd _ ⟨_, h.symm⟩ with h₁ | h₂
+  · exact (out (le_sup_left.trans (Subgroup.relIndex_eq_one.mp h₁))).elim
+  · rw [h₂] at h
+    exact le_antisymm le (Subgroup.relIndex_eq_one.mp (by omega))
+
+-- Across an index-two inclusion Y ≤ X, any central subgroup Z of Y moved
+-- by X compensates on the opposite side of a commuting pair for leaving Y.
+private theorem wall {X Y Z : Subgroup P} [Y.Normal] (hy : Y ≤ X)
+    (hi : Y.relIndex X = 2) (hz : Z ≤ Y) (hc : Z ≤ cent Y) (hm : ¬ Z ≤ cent X) :
+    mass X = mass Y ∧ cdH X ⊓ Y = cdH Y := by
+  have cost {A C : Subgroup P} (ha : A ≤ X) (comm : C ≤ cent A) :
+      Y.relIndex A ≤ (Y ⊓ C).relIndex ((Y ⊓ C) ⊔ Z) := by
+    have nz := rel_ne_zero (Y ⊓ C) ((Y ⊓ C) ⊔ Z)
+    by_cases h : A ≤ Y
+    · rw [Subgroup.relIndex_eq_one.mpr h]
+      omega
+    have ne : (Y ⊓ C).relIndex ((Y ⊓ C) ⊔ Z) ≠ 1 := by
+      intro e
+      have le : Z ≤ C := le_sup_right.trans ((Subgroup.relIndex_eq_one.mp e).trans inf_le_right)
+      apply hm
+      rw [← fills hy hi ha h]
+      exact cent_join (le.trans comm) hc
+    have ub := Subgroup.relIndex_le_of_le_right ha (rel_ne_zero Y X)
+    omega
+  have gain (A : Subgroup P) :
+      Nat.card (Y ⊓ A : Subgroup P) * (Y ⊓ A).relIndex ((Y ⊓ A) ⊔ Z) =
+        Nat.card ((Y ⊓ A) ⊔ Z : Subgroup P) := by
+    simpa only [inf_eq_left.mpr (show Y ⊓ A ≤ (Y ⊓ A) ⊔ Z from le_sup_left)] using
+      card_rel (Y ⊓ A) ((Y ⊓ A) ⊔ Z)
+  obtain ⟨⟨ha, hb, comm⟩, he⟩ := optimal X
+  let A := cdH X
+  let C := cdK X
+  have rev : A ≤ cent C := Subgroup.le_centralizer_iff.mp comm
+  have hpair : Pair Y ((Y ⊓ A) ⊔ Z) ((Y ⊓ C) ⊔ Z) := by
+    refine ⟨sup_le inf_le_left hz, sup_le inf_le_left hz, sup_le ?_ ?_⟩
+    · apply cent_join
+      · exact (inf_le_right.trans comm).trans
+          (Subgroup.centralizer_le (show (↑(Y ⊓ A) : Set P) ⊆ A from fun _ h => h.2))
+      · exact inf_le_left.trans (Subgroup.le_centralizer_iff.mp hc)
+    · exact hc.trans (Subgroup.centralizer_le
+        (show (↑((Y ⊓ A) ⊔ Z) : Set P) ⊆ Y from sup_le inf_le_left hz))
+  have ge : mass X ≤ Nat.card ((Y ⊓ A) ⊔ Z : Subgroup P) *
+      Nat.card ((Y ⊓ C) ⊔ Z : Subgroup P) := by
+    calc
+      _ = (Nat.card (Y ⊓ A : Subgroup P) * Nat.card (Y ⊓ C : Subgroup P)) *
+          (Y.relIndex C * Y.relIndex A) := by
+        rw [mul_comm (Y.relIndex C), mul_mul_mul_comm, card_rel, card_rel]
+        exact he.symm
+      _ ≤ _ := Nat.mul_le_mul_left _ (Nat.mul_le_mul (cost hb rev) (cost ha comm))
+      _ = _ := by rw [mul_mul_mul_comm, gain, gain]
+  obtain ⟨bound, incl⟩ := pair_bound hpair
+  obtain ⟨mono, incl'⟩ := mass_inclusion hy
+  have eq := le_antisymm (ge.trans bound) mono
+  refine ⟨eq, le_antisymm ?_ (le_inf (incl' eq.le) (CD.topRule.inside_le _))⟩
+  rw [inf_comm]
+  exact le_sup_left.trans (incl (mono.trans ge))
+
+private theorem restrict_lines (w : Witness P) (rank : w.Rank 2 1)
+    {G : Subgroup P} (hg : w.Intermediate G) :
+    mass (⊤ : Subgroup P) = mass G ∧ w.HP ⊓ G = cdH G := by
+  have : G.Normal := Subgroup.normal_of_index_eq_two (w.index_line hg).2
+  refine wall (Z := w.fixed G) le_top (by
+    rw [Subgroup.relIndex_top_right, (w.index_line hg).2])
+    (inf_le_left.trans ((centerRule.inside_le w.N).trans hg.1.le)) inf_le_right ?_
+  intro hc
+  have le : w.fixed G ≤ w.R := fun z hz =>
+    mem_B.mpr ⟨Subgroup.mem_top _, (mem_B.mp hz.1).2.1, hc hz⟩
+  have h : w.r ≤ w.d := (Nat.log_mono_right
+    (Subgroup.relIndex_le_of_le_left le (rel_ne_zero _ w.W))).trans
+    (w.le_lineMax (fun H => Nat.log 2 ((w.fixed H).relIndex w.W)) hg)
+  rw [rank.1, rank.2] at h
+  omega
+
+private theorem restrict_kernel (w : Witness P) (rank : w.Rank 2 1) :
+    mass (⊤ : Subgroup P) = mass w.N ∧ w.HP ⊓ w.N = w.HN := by
+  have ex : ∃ G, w.Intermediate G ∧ ¬ w.W ≤ cent G := by
+    by_contra! h
+    have hd : w.d ≤ 0 := by
+      apply w.lineMax_le
+      intro G hg
+      have e : (w.fixed G).relIndex w.W = 1 :=
+        Subgroup.relIndex_eq_one.mpr (le_inf le_rfl (h G hg))
+      simp [e]
+    rw [rank.2] at hd
+    omega
+  obtain ⟨G, hg, hm⟩ := ex
+  obtain ⟨m, e⟩ := restrict_lines w rank hg
+  obtain ⟨m', e'⟩ := wall hg.1.le (w.index_line hg).1 (centerRule.inside_le w.N)
+    (fun _ hz => (mem_B.mp hz).2.2) hm
+  refine ⟨m.trans m', ?_⟩
+  rw [← e, inf_assoc, inf_eq_right.mpr hg.1.le] at e'
+  exact e'
+
+private theorem plane (w : Witness P) (rank : w.Rank 2 1) (moves : ¬ w.HP ≤ w.N) :
+    w.HP ⊔ w.N = ⊤ := by
+  by_contra h
+  let G := w.HP ⊔ w.N
+  have hg : w.Intermediate G := ⟨⟨le_sup_right, fun hle => moves (le_sup_left.trans hle)⟩,
+    lt_top_iff_ne_top.mpr h⟩
+  obtain ⟨x, _, hx⟩ := SetLike.exists_of_lt hg.2
+  obtain ⟨H, hh, hxH⟩ := w.covered x
+  have e := (restrict_lines w rank hg).2
+  rw [inf_eq_left.mpr (show w.HP ≤ G from le_sup_left)] at e
+  have iso := CD.topRule.card_inside (w.overIso G H hg.1 hg.2 hh.1 hh.2).some
+  have le : cdH H ≤ w.HP := (restrict_lines w rank hh).2.ge.trans inf_le_left
+  have eq : cdH H = w.HP := Subgroup.eq_of_le_of_card_ge le
+    ((congrArg (fun A : Subgroup P => Nat.card A) e).trans iso).le
+  have incl : G ≤ H := sup_le (eq.ge.trans (CD.topRule.inside_le _)) hh.1.le
+  have hH := fills (show G ≤ (⊤ : Subgroup P) from le_top)
+    (by rw [Subgroup.relIndex_top_right, (w.index_line hg).2])
+    (show H ≤ ⊤ from le_top) (fun k => hx (k hxH))
+  rw [sup_eq_left.mpr incl] at hH
+  exact hh.2.ne hH
+
+private theorem restrict_M (w : Witness P) (rank : w.Rank 2 1)
+    (onto : w.HP ⊔ w.M = ⊤) (full : w.HP ⊔ w.N = ⊤) : w.HP ⊓ w.M = w.HM := by
+  obtain ⟨m, e⟩ := restrict_kernel w rank
+  have hm : mass w.M = mass w.N := by
+    rw [← (optimal w.M).2, ← (optimal w.N).2]
+    exact congrArg₂ (· * ·) (CD.topRule.card_inside w.iso.some)
+      (CD.bottomRule.card_inside w.iso.some)
+  have le := (mass_inclusion (show w.M ≤ (⊤ : Subgroup P) from le_top)).2
+    (m.trans hm.symm).le
+  symm
+  refine Subgroup.eq_of_le_of_card_ge (le_inf le (CD.topRule.inside_le w.M)) ?_
+  have hm' := card_rel w.M w.HP
+  have hn' := card_rel w.N w.HP
+  rw [inf_comm, ← Subgroup.relIndex_sup_right, onto, Subgroup.relIndex_top_right,
+    w.indexM] at hm'
+  rw [inf_comm, e, ← Subgroup.relIndex_sup_right, full, Subgroup.relIndex_top_right,
+    w.indexN] at hn'
+  exact (Nat.le_of_mul_le_mul_right (hm'.trans hn'.symm).le (by decide)).trans
+    (CD.topRule.card_inside w.iso.some).ge
+
+private def cutEquiv {X G : Subgroup P} (h : X ⊓ G = cdH G) :
+    G.subgroupOf X ≃* CD.topRule.obj G := by
+  have eq : (G.subgroupOf X).map X.subtype = cdH G := by
+    rw [Subgroup.subgroupOf_map_subtype, inf_comm, h]
+  exact ((G.subgroupOf X).equivMapOfInjective X.subtype X.subtype_injective).trans
+    ((MulEquiv.subgroupCongr eq).trans
+      ((CD.topRule.obj G).equivMapOfInjective G.subtype G.subtype_injective).symm)
+
+private theorem cut_iso {X G H : Subgroup P} (hg : X ⊓ G = cdH G)
+    (hh : X ⊓ H = cdH H) (e : G ≃* H) :
+    Nonempty (G.subgroupOf X ≃* H.subgroupOf X) := by
+  have t := CD.topRule.transport e
+  exact ⟨(cutEquiv hg).trans (((e.subgroupMap (CD.topRule.obj G)).trans
+    (MulEquiv.subgroupCongr t)).trans (cutEquiv hh).symm)⟩
+
+omit [Finite P] in
+private def quotientCut (X Y : Subgroup P) [Y.Normal] (full : X ⊔ Y = ⊤) :
+    X ⧸ Y.subgroupOf X ≃* P ⧸ Y := by
+  let f := (QuotientGroup.mk' Y).comp X.subtype
+  have ker : f.ker = Y.subgroupOf X := by
+    ext x
+    exact QuotientGroup.eq_one_iff (x : P)
+  have onto : Function.Surjective f := by
+    intro q
+    obtain ⟨x, rfl⟩ := QuotientGroup.mk'_surjective Y q
+    obtain ⟨a, ha, b, hb, rfl⟩ := Subgroup.mem_sup_of_normal_right.mp
+      (show x ∈ X ⊔ Y by rw [full]; exact Subgroup.mem_top _)
+    refine ⟨⟨a, ha⟩, ?_⟩
+    rw [map_mul, show (QuotientGroup.mk' Y) b = 1 from (QuotientGroup.eq_one_iff b).mpr hb,
+      mul_one]
+    rfl
+  exact (QuotientGroup.quotientMulEquivOfEq ker.symm).trans
+    (QuotientGroup.quotientKerEquivOfSurjective _ onto)
+
+private theorem lift_line (w : Witness P) {X : Subgroup P} {T : Subgroup X}
+    (lo : w.N.subgroupOf X < T) (hi : T < ⊤) :
+    ∃ G, w.Intermediate G ∧ G.subgroupOf X = T := by
+  let G := T.map X.subtype ⊔ w.N
+  have eq : G.subgroupOf X = T := by
+    ext x
+    constructor
+    · intro hx
+      obtain ⟨_, ⟨a, ha, rfl⟩, b, hb, he⟩ :=
+        Subgroup.mem_sup_of_normal_right.mp (Subgroup.mem_subgroupOf.mp hx)
+      have k : a⁻¹ * x ∈ w.N.subgroupOf X := by
+        rw [Subgroup.mem_subgroupOf, Subgroup.coe_mul, Subgroup.coe_inv, ← he]
+        change (a : P)⁻¹ * ((a : P) * b) ∈ w.N
+        rwa [inv_mul_cancel_left]
+      simpa using T.mul_mem ha (lo.le k)
+    · intro hx
+      exact Subgroup.mem_subgroupOf.mpr (Subgroup.mem_sup_left
+        (Subgroup.mem_map.mpr ⟨x, hx, rfl⟩))
+  refine ⟨G, ⟨⟨le_sup_right, ?_⟩, ⟨le_top, ?_⟩⟩, eq⟩
+  · intro h
+    apply lo.not_ge
+    rw [← eq]
+    exact fun _ hx => Subgroup.mem_subgroupOf.mpr (h (Subgroup.mem_subgroupOf.mp hx))
+  · intro h
+    exact hi.ne (eq.symm.trans (Subgroup.subgroupOf_eq_top.mpr (le_top.trans h)))
+
+end L12
+
 /-- [CLOSED-VERIFIED] c3/test1/report.md H5.6, proper sub-witness on H_P. -/
 theorem leaf_L12 (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
     (onto : w.HP ⊔ w.M = ⊤) (proper : w.HP < ⊤) : False := by
+  have full := L12.plane w c.rank moves
+  have m := L12.restrict_M w c.rank onto full
+  have n := (L12.restrict_kernel w c.rank).2
+  have smaller : Nat.card w.HP < Nat.card P := by
+    by_contra! h
+    exact proper.ne (Subgroup.eq_of_le_of_card_ge le_top (by rwa [Subgroup.card_top]))
+  refine c.minimal w.HP smaller
+    { M := w.M.subgroupOf w.HP
+      N := w.N.subgroupOf w.HP
+      normalM := inferInstance
+      normalN := inferInstance
+      two := w.two.to_subgroup w.HP
+      iso := L12.cut_iso m n w.iso.some
+      cyclic := ⟨(L12.quotientCut w.HP w.M onto).trans w.cyclic.some⟩
+      klein := ⟨(L12.quotientCut w.HP w.N full).trans w.klein.some⟩
+      overIso := ?_ }
+  intro T U ht hT hu hU
+  obtain ⟨G, hg, rfl⟩ := L12.lift_line w ht hT
+  obtain ⟨H, hh, rfl⟩ := L12.lift_line w hu hU
+  exact L12.cut_iso (L12.restrict_lines w c.rank hg).2 (L12.restrict_lines w c.rank hh).2
+    (w.overIso G H hg.1 hg.2 hh.1 hh.2).some
+
+/-! ### O3: transport of the common intersection (L2/leaf_O3_draft.md, O3.7) -/
+
+def Witness.transportedJoin (w : Witness P) (f : w.M ≃* w.N) : Subgroup P :=
+  w.D ⊔ (w.D.subgroupOf w.M).map (w.N.subtype.comp f.toMonoidHom)
+
+def Witness.abelianD (w : Witness P) : Prop := ∀ x y : w.D, x * y = y * x
+
+/-- For a fixed kernel isomorphism, D f(D) is N or the middle subgroup of N/D.
+It cannot be D, since squares of M lie in D whereas some square of N does not. -/
+theorem split_O3 (w : Witness P) (c : w.Branch 2 1) (f : w.M ≃* w.N) :
+    (w.transportedJoin f = w.N ∧ w.abelianD) ∨
+    (w.transportedJoin f = w.N ∧ ¬ w.abelianD) ∨
+    (w.D < w.transportedJoin f ∧ w.transportedJoin f < w.N ∧ w.abelianD) ∨
+    (w.D < w.transportedJoin f ∧ w.transportedJoin f < w.N ∧ ¬ w.abelianD) := by
+  have upper : w.transportedJoin f ≤ w.N := by
+    refine sup_le inf_le_right ?_
+    rintro _ ⟨y, _, rfl⟩
+    exact (f y).property
+  have lower : w.D < w.transportedJoin f := by
+    refine ⟨le_sup_left, fun le => ?_⟩
+    obtain ⟨x, hx, hx2⟩ := w.square_outside c.full
+    obtain ⟨y, hy⟩ := f.surjective ⟨x, hx⟩
+    obtain ⟨g, _, hk⟩ := quotient_map w.N w.klein.some
+    have hd : y ^ 2 ∈ w.D.subgroupOf w.M := by
+      refine ⟨(y ^ 2 : w.M).property, (hk _).mp ?_⟩
+      rw [map_pow, map_pow]
+      exact (by decide : ∀ z : Klein, z ^ 2 = 1) _
+    apply hx2
+    have hmem : x ^ 2 ∈ w.transportedJoin f := by
+      refine Subgroup.mem_sup_right ⟨y ^ 2, hd, ?_⟩
+      change (f (y ^ 2) : P) = x ^ 2
+      rw [map_pow, hy, Subgroup.coe_pow]
+    exact (le hmem).1
+  rcases upper.eq_or_lt with full | mid
+  · exact (Classical.em w.abelianD).elim (fun h => .inl ⟨full, h⟩)
+      (fun h => .inr (.inl ⟨full, h⟩))
+  · exact .inr (.inr ((Classical.em w.abelianD).imp (fun h => ⟨lower, mid, h⟩)
+      (fun h => ⟨lower, mid, h⟩)))
+
+/-- [CLOSED-VERIFIED] L2/leaf_O3_draft.md O3.I.ab; L2/leaf_O3_review.md. -/
+theorem leaf_O3_I_ab (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
+    (allP : w.HP = ⊤) (f : w.M ≃* w.N) (full : w.transportedJoin f = w.N)
+    (ab : w.abelianD) : False := by
   sorry
 
-/-- [OPEN] c3/test1/report.md H5.6: H_P = P in the (2,1) branch. -/
+/-- [OPEN] L2/leaf_O3_review.md, O3.I.na: full transport, nonabelian D. -/
+theorem leaf_O3_I_na (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
+    (allP : w.HP = ⊤) (f : w.M ≃* w.N) (full : w.transportedJoin f = w.N)
+    (na : ¬ w.abelianD) : False := by
+  sorry
+
+/-- [CLOSED-VERIFIED] L2/leaf_O3_review.md, additional closure O3.II.ab. -/
+theorem leaf_O3_II_ab (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
+    (allP : w.HP = ⊤) (f : w.M ≃* w.N) (lo : w.D < w.transportedJoin f)
+    (hi : w.transportedJoin f < w.N) (ab : w.abelianD) : False := by
+  sorry
+
+/-- [OPEN] L2/leaf_O3_review.md, O3.II.na: middle transport, nonabelian D. -/
+theorem leaf_O3_II_na (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
+    (allP : w.HP = ⊤) (f : w.M ≃* w.N) (lo : w.D < w.transportedJoin f)
+    (hi : w.transportedJoin f < w.N) (na : ¬ w.abelianD) : False := by
+  sorry
+
+/-- O3 assembly, retaining the original branch statement. -/
 theorem leaf_O3 (w : Witness P) (c : w.Branch 2 1) (moves : ¬ w.HP ≤ w.N)
     (allP : w.HP = ⊤) : False := by
-  sorry
+  obtain ⟨f⟩ := w.iso
+  rcases split_O3 w c f with ⟨full, ab⟩ | ⟨full, na⟩ | ⟨lo, hi, ab⟩ | ⟨lo, hi, na⟩
+  · exact leaf_O3_I_ab w c moves allP f full ab
+  · exact leaf_O3_I_na w c moves allP f full na
+  · exact leaf_O3_II_ab w c moves allP f lo hi ab
+  · exact leaf_O3_II_na w c moves allP f lo hi na
+
+namespace N12
+
+open CD
+
+omit [Finite P] in
+private theorem index_card {A X : Subgroup P} (h : A ≤ X) :
+    A.relIndex X * Nat.card A = Nat.card X := by
+  rw [← Nat.card_congr (Subgroup.subgroupOfEquivOfLe h).toEquiv]
+  exact Subgroup.index_mul_card _
+
+omit [Finite P] in
+private theorem index_card_inf (A X : Subgroup P) :
+    A.relIndex X * Nat.card ↥(A ⊓ X) = Nat.card X := by
+  rw [← rel_inf_of_le (X := A) (Y := X) le_rfl]
+  exact index_card inf_le_right
+
+private theorem card_sup_inf (A C : Subgroup P) :
+    Nat.card A * Nat.card C ≤ Nat.card ↥(A ⊔ C) * Nat.card ↥(A ⊓ C) := by
+  calc
+    _ = Nat.card A * (A.relIndex C * Nat.card ↥(A ⊓ C)) := by rw [index_card_inf]
+    _ ≤ Nat.card A * (A.relIndex (A ⊔ C) * Nat.card ↥(A ⊓ C)) :=
+      Nat.mul_le_mul_left _ (Nat.mul_le_mul_right _
+        (Subgroup.relIndex_le_of_le_right le_sup_right (rel_ne_zero _ _)))
+    _ = _ := by rw [← mul_assoc, mul_comm (Nat.card A), index_card le_sup_left]
+
+private theorem weight_sup_inf (A C : Subgroup P) :
+    weight A * weight C ≤ weight (A ⊔ C) * weight (A ⊓ C) := by
+  let Z (T : Subgroup P) := Subgroup.centralizer (T : Set P)
+  have hi : Z A ⊓ Z C ≤ Z (A ⊔ C) := by
+    apply Subgroup.le_centralizer_iff.mpr
+    exact sup_le (Subgroup.le_centralizer_iff.mp inf_le_left)
+      (Subgroup.le_centralizer_iff.mp inf_le_right)
+  have hs : Z A ⊔ Z C ≤ Z (A ⊓ C) :=
+    sup_le (Subgroup.centralizer_le (show A ⊓ C ≤ A from inf_le_left))
+      (Subgroup.centralizer_le (show A ⊓ C ≤ C from inf_le_right))
+  have hc : Nat.card (Z A) * Nat.card (Z C) ≤ Nat.card (Z (A ⊔ C)) * Nat.card (Z (A ⊓ C)) := by
+    rw [mul_comm (Nat.card (Z (A ⊔ C)))]
+    exact (card_sup_inf _ _).trans
+      (Nat.mul_le_mul (Subgroup.card_le_of_le hs) (Subgroup.card_le_of_le hi))
+  unfold weight
+  rw [mul_mul_mul_comm, mul_mul_mul_comm (Nat.card ↥(A ⊔ C))]
+  exact Nat.mul_le_mul (card_sup_inf A C) hc
+
+-- A largest-order maximizer contains every maximizer, by joining the two.
+private theorem greatest_max (G : Type) [Group G] [Finite G] :
+    MaximalWeight (greatest G) := by
+  obtain ⟨Y, hY⟩ := Finite.exists_max (weight (P := G))
+  let _ : Nonempty {A : Subgroup G // MaximalWeight A} := ⟨⟨Y, hY⟩⟩
+  obtain ⟨⟨A, hA⟩, h⟩ := Finite.exists_max fun X : {A : Subgroup G // MaximalWeight A} =>
+    Nat.card X.val
+  suffices greatest G = A by rwa [this]
+  refine le_antisymm (iSup_le fun C => iSup_le fun hC => ?_)
+    (le_iSup_of_le A (le_iSup_of_le hA le_rfl))
+  have hsup : MaximalWeight (A ⊔ C) := by
+    intro T
+    apply (hA T).trans
+    have pos : 0 < weight C := Nat.mul_pos Nat.card_pos Nat.card_pos
+    exact Nat.le_of_mul_le_mul_right
+      ((weight_sup_inf A C).trans (Nat.mul_le_mul_left _ (hC _))) pos
+  have he : A = A ⊔ C := Subgroup.eq_of_le_of_card_ge le_sup_left (h ⟨_, hsup⟩)
+  exact le_sup_right.trans he.ge
+
+private theorem commute_HK (X : Subgroup P) :
+    cdK X ≤ Subgroup.centralizer (cdH X : Set P) := by
+  rintro _ ⟨b, hb, rfl⟩
+  apply Subgroup.mem_centralizer_iff.mpr
+  rintro _ ⟨a, ha, rfl⟩
+  change b ∈ Subgroup.centralizer (topRule.obj X : Set X) at hb
+  exact congrArg X.subtype (Subgroup.mem_centralizer_iff.mp hb a ha)
+
+private theorem pair_bound {A C X : Subgroup P} (ha : A ≤ X) (hc : C ≤ X)
+    (comm : C ≤ Subgroup.centralizer (A : Set P)) :
+    Nat.card A * Nat.card C ≤ Nat.card (cdH X) * Nat.card (cdK X) ∧
+    (Nat.card (cdH X) * Nat.card (cdK X) ≤ Nat.card A * Nat.card C → A ≤ cdH X) := by
+  have cent : C.subgroupOf X ≤ Subgroup.centralizer (A.subgroupOf X : Set X) := by
+    intro b hb
+    apply Subgroup.mem_centralizer_iff.mpr
+    intro a ha'
+    exact Subtype.ext (Subgroup.mem_centralizer_iff.mp (comm hb) _ ha')
+  have le : Nat.card A * Nat.card C ≤ weight (A.subgroupOf X) := by
+    rw [← Nat.card_congr (Subgroup.subgroupOfEquivOfLe ha).toEquiv,
+      ← Nat.card_congr (Subgroup.subgroupOfEquivOfLe hc).toEquiv]
+    exact Nat.mul_le_mul_left _ (Subgroup.card_le_of_le cent)
+  have eq : Nat.card (cdH X) * Nat.card (cdK X) = weight (greatest X) := by
+    unfold cdH cdK Rule.inside
+    rw [Subgroup.card_map_of_injective X.subtype_injective,
+      Subgroup.card_map_of_injective X.subtype_injective]
+    rfl
+  rw [eq]
+  refine ⟨le.trans (greatest_max X _), fun h => ?_⟩
+  have hmax : MaximalWeight (A.subgroupOf X) :=
+    fun T => (greatest_max X T).trans (h.trans le)
+  have hle : A.subgroupOf X ≤ greatest X :=
+    le_iSup_of_le _ (le_iSup_of_le hmax le_rfl)
+  exact (Subgroup.map_subgroupOf_eq_of_le ha).ge.trans (Subgroup.map_mono hle)
+
+private theorem replacement (w : Witness P) {G : Subgroup P} (hg : w.Intermediate G)
+    (move : ¬ w.W ≤ Subgroup.centralizer (G : Set P)) :
+    Nat.card (cdH G) * Nat.card (cdK G) ≤ Nat.card w.HN * Nat.card (cdK w.N) ∧
+    Nat.card (cdH G) ≤ 2 * Nat.card w.HN := by
+  let F (A : Subgroup P) := (w.N ⊓ A) ⊔ w.W
+  have sub (A) : F A ≤ w.N := sup_le inf_le_left (centerRule.inside_le _)
+  have central : w.W ≤ Subgroup.centralizer (w.N : Set P) :=
+    fun _ hz => (mem_B.mp hz).2.2
+  have comm : F (cdK G) ≤ Subgroup.centralizer (F (cdH G) : Set P) := by
+    refine sup_le (Subgroup.le_centralizer_iff.mpr ?_) (central.trans (Subgroup.centralizer_le (sub _)))
+    apply sup_le
+    · exact inf_le_right.trans ((Subgroup.le_centralizer_iff.mp (commute_HK G)).trans
+        (Subgroup.centralizer_le (show w.N ⊓ cdK G ≤ cdK G from inf_le_right)))
+    · exact central.trans (Subgroup.centralizer_le (show w.N ⊓ cdK G ≤ w.N from inf_le_left))
+  -- Each loss from intersecting one side is paid for by adjoining W to the other.
+  have cost {A C : Subgroup P} (ha : A ≤ G) (hc : C ≤ Subgroup.centralizer (A : Set P)) :
+      w.N.relIndex A ≤ (w.N ⊓ C).relIndex (F C) := by
+    by_cases hn : A ≤ w.N
+    · rw [Subgroup.relIndex_eq_one.mpr hn]
+      exact Nat.one_le_iff_ne_zero.mpr (rel_ne_zero _ _)
+    have eq : w.N ⊔ A = G := by
+      have hi := sup_le hg.1.le ha
+      have lo : w.N < w.N ⊔ A := ⟨le_sup_left, fun h => hn (le_sup_right.trans h)⟩
+      have i := (w.index_line (G := w.N ⊔ A) ⟨lo, hi.trans_lt hg.2⟩).2
+      have p := Subgroup.relIndex_mul_index hi
+      rw [i, (w.index_line hg).2] at p
+      exact le_antisymm hi (Subgroup.relIndex_eq_one.mp (by omega))
+    have ne : (w.N ⊓ C).relIndex (F C) ≠ 1 := by
+      intro h
+      have wc : w.W ≤ C := le_sup_right.trans ((Subgroup.relIndex_eq_one.mp h).trans inf_le_right)
+      apply move
+      rw [← eq]
+      exact Subgroup.le_centralizer_iff.mpr (sup_le (Subgroup.le_centralizer_iff.mp central)
+        (Subgroup.le_centralizer_iff.mp (wc.trans hc)))
+    have nz := rel_ne_zero (w.N ⊓ C) (F C)
+    have i := Subgroup.relIndex_le_of_le_right ha (rel_ne_zero w.N G)
+    rw [(w.index_line hg).1] at i
+    omega
+  have gain : Nat.card (cdH G) * Nat.card (cdK G) ≤
+      Nat.card (F (cdH G)) * Nat.card (F (cdK G)) := by
+    have h := Nat.mul_le_mul (cost (topRule.inside_le _) (commute_HK G))
+      (cost (bottomRule.inside_le _) (Subgroup.le_centralizer_iff.mp (commute_HK G)))
+    have p := Nat.mul_le_mul_right (Nat.card ↥(w.N ⊓ cdH G) * Nat.card ↥(w.N ⊓ cdK G)) h
+    rw [mul_mul_mul_comm, index_card_inf, index_card_inf, mul_comm _ ((w.N ⊓ cdH G).relIndex _),
+      mul_mul_mul_comm, index_card le_sup_left, index_card le_sup_left] at p
+    exact p
+  obtain ⟨bound, optimal⟩ := pair_bound (sub _) (sub _) comm
+  have back := (pair_bound ((topRule.inside_le w.N).trans hg.1.le)
+    ((bottomRule.inside_le w.N).trans hg.1.le) (commute_HK _)).1
+  have inc : w.N ⊓ cdH G ≤ w.HN := le_sup_left.trans (optimal (back.trans gain))
+  refine ⟨gain.trans bound, ?_⟩
+  have i := Subgroup.relIndex_le_of_le_right (topRule.inside_le G) (rel_ne_zero w.N G)
+  rw [(w.index_line hg).1] at i
+  exact (index_card_inf w.N (cdH G)).ge.trans (Nat.mul_le_mul i (Subgroup.card_le_of_le inc))
+
+end N12
 
 /-- [CLOSED-VERIFIED] c3/test1/report.md H5.7, replacement in each overgroup. -/
 theorem split_N12 (w : Witness P) (c : w.Branch 1 1) : w.b = 1 ∨ w.b = 2 := by
-  sorry
+  have moves : ∃ G, w.Intermediate G ∧ ¬ w.W ≤ Subgroup.centralizer (G : Set P) := by
+    by_contra! h
+    have hd : w.d ≤ 0 := by
+      apply w.lineMax_le
+      intro G hg
+      have he : (w.fixed G).relIndex w.W = 1 :=
+        Subgroup.relIndex_eq_one.mpr (le_inf le_rfl (h G hg))
+      rw [he, Nat.log_one_right]
+    exact (by omega : ¬ (1 : ℕ) ≤ 0) (c.rank.2 ▸ hd)
+  obtain ⟨G, hg, move⟩ := moves
+  obtain ⟨bound, size⟩ := N12.replacement w hg move
+  have upper : w.b ≤ 2 := by
+    apply w.lineMax_le
+    intro H hh
+    obtain ⟨e⟩ := w.overIso H G hh.1 hh.2 hg.1 hg.2
+    have inc : w.HN ≤ cdH H := by
+      apply (N12.pair_bound ((CD.topRule.inside_le w.N).trans hh.1.le)
+        ((CD.bottomRule.inside_le w.N).trans hh.1.le) (N12.commute_HK _)).2
+      rw [CD.topRule.card_inside e, CD.bottomRule.card_inside e]
+      exact bound
+    apply Nat.le_of_mul_le_mul_right _ (Nat.card_pos (α := w.HN))
+    rw [N12.index_card inc, CD.topRule.card_inside e]
+    exact size
+  have lower := w.le_lineMax (fun H => w.HN.relIndex (cdH H)) hg
+  change w.HN.relIndex (cdH G) ≤ w.b at lower
+  have nz := rel_ne_zero w.HN (cdH G)
+  omega
 
 theorem split_N13 (w : Witness P) (c : w.Branch 1 1) :
     w.Intermediate (w.HM ⊔ w.N) ∨ w.HM ⊔ w.N = ⊤ := w.imageM_cases c.moving
 
+private theorem L13_max_le {X : Subgroup P} {A : Subgroup X} (ha : CD.MaximalWeight A) :
+    A.map X.subtype ≤ cdH X := by
+  apply Subgroup.map_mono
+  change A ≤ CD.greatest X
+  exact le_iSup_of_le A (le_iSup_of_le ha le_rfl)
+
+-- Both members of a maximizing pair lie in the greatest subgroup.
+-- If it lies in Y, we can realize the same pair inside Y.
+private theorem L13_transfer {X Y : Subgroup P} (h : cdH X ≤ Y)
+    {A : Subgroup X} (ha : CD.MaximalWeight A) :
+    ∃ A' : Subgroup Y, A'.map Y.subtype = A.map X.subtype ∧ CD.weight A ≤ CD.weight A' := by
+  let C := Subgroup.centralizer (A : Set X)
+  have hc : CD.MaximalWeight C := by
+    have hd : A ≤ Subgroup.centralizer (C : Set X) := by
+      intro a ha'
+      exact Subgroup.mem_centralizer_iff.mpr fun c hc' =>
+        (Subgroup.mem_centralizer_iff.mp hc' a ha').symm
+    intro T
+    apply (ha T).trans
+    change Nat.card A * Nat.card C ≤ Nat.card C * _
+    rw [Nat.mul_comm]
+    exact Nat.mul_le_mul_left _ (Subgroup.card_le_of_le hd)
+  let A' := (A.map X.subtype).subgroupOf Y
+  have he : A'.map Y.subtype = A.map X.subtype := by
+    ext a
+    constructor
+    · rintro ⟨y, hy, rfl⟩
+      exact hy
+    · intro hy
+      exact ⟨⟨a, h (L13_max_le ha hy)⟩, hy, rfl⟩
+  have hle : C.map X.subtype ≤ (Subgroup.centralizer (A' : Set Y)).map Y.subtype := by
+    rintro _ ⟨x, hx, rfl⟩
+    refine ⟨⟨x.val, h (L13_max_le hc ⟨x, hx, rfl⟩)⟩, Subgroup.mem_centralizer_iff.mpr ?_, rfl⟩
+    intro y hy
+    obtain ⟨a, ha', he'⟩ := Subgroup.mem_map.mp
+      (show y.val ∈ A.map X.subtype from hy)
+    change X.subtype a = Y.subtype y at he'
+    apply Y.subtype_injective
+    rw [map_mul, map_mul, ← he']
+    exact congrArg X.subtype (Subgroup.mem_centralizer_iff.mp hx a ha')
+  refine ⟨A', he, ?_⟩
+  have hcard := congrArg (fun T : Subgroup P => Nat.card T) he
+  have hcentral := Subgroup.card_le_of_le hle
+  simp only [Subgroup.card_map_of_injective Y.subtype_injective,
+    Subgroup.card_map_of_injective X.subtype_injective] at hcard hcentral
+  exact Nat.mul_le_mul hcard.ge hcentral
+
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.2, ambient CD equality. -/
 theorem leaf_L13 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
     (line : w.Intermediate (w.HM ⊔ w.N)) : False := by
-  sorry
+  classical
+  let G := w.HM ⊔ w.N
+  have hi : w.HN.relIndex (cdH G) ≤ 1 :=
+    (w.le_lineMax (fun T => w.HN.relIndex (cdH T)) line).trans hb.le
+  have hg : cdH G ≤ w.N := by
+    have hn := rel_ne_zero w.HN (cdH G)
+    exact (Subgroup.relIndex_eq_one.mp (show w.HN.relIndex (cdH G) = 1 by omega)).trans
+      (CD.topRule.inside_le w.N)
+  have hm : w.HM ≤ w.N := by
+    change (CD.greatest w.M).map w.M.subtype ≤ w.N
+    unfold CD.greatest
+    rw [Subgroup.map_iSup]
+    apply iSup_le
+    intro A
+    rw [Subgroup.map_iSup]
+    apply iSup_le
+    intro ha
+    obtain ⟨A', he, hle⟩ := L13_transfer (Y := G) (X := w.M) le_sup_left ha
+    have ha' : CD.MaximalWeight A' := by
+      let _ := Fintype.ofFinite (Subgroup G)
+      obtain ⟨T, _, ht⟩ := Finset.exists_max_image Finset.univ
+        (CD.weight (P := G)) Finset.univ_nonempty
+      have ht' : CD.MaximalWeight T := fun S => ht S (Finset.mem_univ S)
+      obtain ⟨U, _, hu⟩ := L13_transfer hg ht'
+      intro S
+      apply (ht' S).trans
+      apply hu.trans
+      rw [← CD.weight_map w.iso.some.symm U]
+      exact (ha _).trans hle
+    rw [← he]
+    exact (L13_max_le ha').trans hg
+  exact line.1.not_ge (sup_le hm le_rfl)
 
 theorem split_N14 (w : Witness P) (c : w.Branch 1 1) : w.s = 1 ∨ 2 ≤ w.s := by
   have := c.toSafe.r_le_s
   have := c.rank.1
   omega
 
-/-- [OPEN] c4/test1/report.md H2.4–H2.5: b = s = 1. -/
+/-! ### O4: weight and index split (L2/leaf_O4_draft.md, equations (1)–(2)
+and "Exhaustive residual split"). Here j is `w.imageN`; a is not `w.q`. -/
+
+namespace O4
+
+variable (w : Witness P)
+
+def measure (X : Subgroup P) := sSup (Set.range (fun A : Subgroup X => CD.weight A))
+def equalWeight := measure (⊤ : Subgroup P) = measure w.D
+def strictWeight := measure (⊤ : Subgroup P) = 4 * measure w.D
+def e := w.HM.relIndex w.M
+def a := (w.HM ⊓ w.HN).relIndex (w.HM ⊓ w.D)
+def I := cdK w.M ⊓ cdK w.N
+
+def fixedRestriction : Prop :=
+  cdK w.N ⊓ Subgroup.centralizer (↑(w.HM ⊓ w.D) : Set P) = I w ⊔ w.W ∧
+  cdK w.M ⊓ Subgroup.centralizer (↑(w.HN ⊓ w.D) : Set P) =
+    (if w.imageN = 2 then I w else I w ⊔ w.U)
+
+def centerD := w.D ⊓ Subgroup.centralizer (w.D : Set P)
+
+def equalSmall : Prop := equalWeight w ∧ e w ≤ 2
+def equalMixedTwo : Prop := equalWeight w ∧ w.imageN = 4 ∧ a w = 2
+def strictTwo : Prop := strictWeight w ∧ e w = 2
+def strictMixedSmall : Prop := strictWeight w ∧ w.imageN = 4 ∧ a w < 4
+def strictFour : Prop :=
+  strictWeight w ∧ e w = 4 ∧
+    ((w.imageN = 2 ∧ (a w = 1 ∨ a w = 2)) ∨ (w.imageN = 4 ∧ a w = 4))
+
+def equalEven : Prop :=
+  equalWeight w ∧ 4 ≤ e w ∧ w.imageN = 2 ∧ 1 ≤ a w ∧ (1 < a w → fixedRestriction w)
+def equalMixed : Prop :=
+  equalWeight w ∧ 4 ≤ e w ∧ w.imageN = 4 ∧ 4 ≤ a w ∧ fixedRestriction w
+def strictEven : Prop :=
+  strictWeight w ∧ 8 ≤ e w ∧ w.imageN = 2 ∧ 1 ≤ a w ∧ 2 * a w ≤ e w ∧
+    (2 * a w = e w → I w = w.U ∧ centerD w = w.U ⊔ w.W)
+def strictMixed : Prop :=
+  strictWeight w ∧ 8 ≤ e w ∧ w.imageN = 4 ∧ 4 ≤ a w ∧ a w ≤ e w ∧
+    (a w = e w → 4 ≤ (I w).relIndex (cdK w.M ⊓ w.HN) ∧ I w = w.R ∧ centerD w = w.U ⊔ w.W)
+
+end O4
+
+/-- [CLOSED-VERIFIED] L2/leaf_O4_draft.md, setup, (1)–(2), D = FL and residual
+split; L2/leaf_O4_review.md §§3–5. The strict mixed small-a case precedes e = 4. -/
+theorem split_O4 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) :
+    O4.equalSmall w ∨ O4.equalMixedTwo w ∨ O4.strictTwo w ∨ O4.strictMixedSmall w ∨
+    O4.strictFour w ∨ O4.equalEven w ∨ O4.equalMixed w ∨ O4.strictEven w ∨ O4.strictMixed w := by
+  sorry
+
+/-- [CLOSED-VERIFIED] L2/leaf_O4_draft.md, equal weight, q = 4 and D = L;
+L2/leaf_O4_review.md §4(b) for e = 1. -/
+theorem leaf_O4_equalSmall (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.equalSmall w) : False := by
+  sorry
+
+/-- [CLOSED-VERIFIED] L2/leaf_O4_draft.md, no equal weight with a = 2, j = 4. -/
+theorem leaf_O4_equalMixedTwo (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.equalMixedTwo w) : False := by
+  sorry
+
+/-- [CLOSED-VERIFIED] L2/leaf_O4_draft.md, strict weight, central-layer comparison. -/
+theorem leaf_O4_strictTwo (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.strictTwo w) : False := by
+  sorry
+
+/-- [CLOSED-VERIFIED] L2/leaf_O4_draft.md, mixed projection j = 4 forces a ≥ 4. -/
+theorem leaf_O4_strictMixedSmall (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.strictMixedSmall w) : False := by
+  sorry
+
+/-- [CLOSED-VERIFIED] L2/leaf_O4_draft.md, excluding e = 4, j = 2 and
+the remaining index-four case j = 4 (scalar triple ranks). -/
+theorem leaf_O4_strictFour (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.strictFour w) : False := by
+  sorry
+
+/-- [OPEN] L2/leaf_O4_draft.md, residual equal weight, e ≥ 4, j = 2. -/
+theorem leaf_O4_equalEven (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.equalEven w) : False := by
+  sorry
+
+/-- [OPEN] L2/leaf_O4_draft.md, residual equal weight, e ≥ 4, j = 4. -/
+theorem leaf_O4_equalMixed (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.equalMixed w) : False := by
+  sorry
+
+/-- [OPEN] L2/leaf_O4_draft.md, residual strict weight, e ≥ 8, j = 2. -/
+theorem leaf_O4_strictEven (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.strictEven w) : False := by
+  sorry
+
+/-- [OPEN] L2/leaf_O4_draft.md, residual strict weight, e ≥ 8, j = 4. -/
+theorem leaf_O4_strictMixed (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
+    (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.strictMixed w) : False := by
+  sorry
+
+/-- O4 assembly, retaining the original branch statement. -/
 theorem leaf_O4 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
     (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) : False := by
-  sorry
+  rcases split_O4 w c hb plane hs with h | h | h | h | h | h | h | h | h
+  · exact leaf_O4_equalSmall w c hb plane hs h
+  · exact leaf_O4_equalMixedTwo w c hb plane hs h
+  · exact leaf_O4_strictTwo w c hb plane hs h
+  · exact leaf_O4_strictMixedSmall w c hb plane hs h
+  · exact leaf_O4_strictFour w c hb plane hs h
+  · exact leaf_O4_equalEven w c hb plane hs h
+  · exact leaf_O4_equalMixed w c hb plane hs h
+  · exact leaf_O4_strictEven w c hb plane hs h
+  · exact leaf_O4_strictMixed w c hb plane hs h
 
 theorem split_N15 (w : Witness P) (c : w.Branch 1 1) :
     w.HN ≤ w.D ∨ w.HN ⊔ w.D = w.N ∨ w.imageN = 2 := w.imageN_cases c.full
 
+-- If all optimal subgroups of N lie in M, both coordinates of every optimal
+-- commuting pair transfer to M, whose maximum weight is the same.
+private theorem cdH_transfer_L14 {M N : Subgroup P} (e : M ≃* N) (h : cdH N ≤ M) :
+    cdH N ≤ cdH M := by
+  have inside {A : Subgroup N} (ha : CD.MaximalWeight A) : A.map N.subtype ≤ M :=
+    (Subgroup.map_mono (show A ≤ CD.greatest N from
+      le_iSup_of_le A (le_iSup_of_le ha le_rfl))).trans h
+  change (CD.greatest N).map N.subtype ≤ cdH M
+  unfold CD.greatest
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro X
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro hx
+  let C := Subgroup.centralizer (X : Set N)
+  have hd : X ≤ Subgroup.centralizer (C : Set N) := by
+    intro x hX
+    exact Subgroup.mem_centralizer_iff.mpr fun z hz =>
+      (Subgroup.mem_centralizer_iff.mp hz x hX).symm
+  have hc : CD.MaximalWeight C := by
+    intro A
+    refine (hx A).trans ?_
+    change Nat.card X * Nat.card C ≤ Nat.card C * _
+    rw [mul_comm]
+    exact Nat.mul_le_mul_left _ (Subgroup.card_le_of_le hd)
+  let Y := (X.map N.subtype).subgroupOf M
+  let Z := (C.map N.subtype).subgroupOf M
+  have yz : Z ≤ Subgroup.centralizer (Y : Set M) := by
+    intro z hz
+    apply Subgroup.mem_centralizer_iff.mpr
+    intro y hy
+    obtain ⟨a, ha, ea⟩ := Subgroup.mem_map.mp (Subgroup.mem_subgroupOf.mp hy)
+    obtain ⟨b, hb, eb⟩ := Subgroup.mem_map.mp (Subgroup.mem_subgroupOf.mp hz)
+    apply Subtype.ext
+    rw [Subgroup.coe_mul, Subgroup.coe_mul, ← ea, ← eb]
+    exact congrArg N.subtype (Subgroup.mem_centralizer_iff.mp hb a ha)
+  have card {A : Subgroup N} (ha : CD.MaximalWeight A) :
+      Nat.card ((A.map N.subtype).subgroupOf M) = Nat.card A := by
+    rw [Nat.card_congr (Subgroup.subgroupOfEquivOfLe (inside ha)).toEquiv,
+      Subgroup.card_map_of_injective N.subtype_injective]
+  have hy : CD.MaximalWeight Y := by
+    intro A
+    rw [← CD.weight_map e A]
+    refine (hx _).trans ?_
+    change Nat.card X * Nat.card C ≤ Nat.card Y * _
+    exact Nat.mul_le_mul (card hx).ge ((card hc).ge.trans (Subgroup.card_le_of_le yz))
+  have m : Y ≤ CD.greatest M := le_iSup_of_le Y (le_iSup_of_le hy le_rfl)
+  calc
+    X.map N.subtype = Y.map M.subtype := (Subgroup.map_subgroupOf_eq_of_le (inside hx)).symm
+    _ ≤ cdH M := Subgroup.map_mono m
+
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.3 application, as in L9. -/
 theorem leaf_L14 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
     (plane : w.HM ⊔ w.N = ⊤) (hs : 2 ≤ w.s) (trivial : w.HN ≤ w.D) : False := by
-  sorry
+  have le : w.HN ≤ w.HM := cdH_transfer_L14 w.iso.some (trivial.trans inf_le_left)
+  have eq := Subgroup.eq_of_le_of_card_ge le (CD.topRule.card_inside w.iso.some).le
+  exact c.moving (eq.ge.trans trivial)
+
+namespace L15
+
+open Subgroup
+
+variable {A B' C E X Y : Subgroup P}
+
+omit [Finite P] in
+private theorem size_inf (A C : Subgroup P) :
+    Nat.card (A ⊓ C : Subgroup P) * C.relIndex A = Nat.card A := by
+  have h := relIndex_mul_relIndex ⊥ (A ⊓ C) A bot_le inf_le_left
+  rwa [relIndex_bot_left, relIndex_bot_left, inf_relIndex_left] at h
+
+private theorem size_le (A C : Subgroup P) :
+    Nat.card A * A.relIndex C ≤ Nat.card (A ⊔ C : Subgroup P) := by
+  have h := size_inf (A ⊔ C) A
+  rw [inf_eq_right.mpr le_sup_left] at h
+  exact (Nat.mul_le_mul_left _ (relIndex_le_of_le_right le_sup_right
+    (rel_ne_zero A (A ⊔ C)))).trans h.le
+
+private theorem size_prod (A C : Subgroup P) :
+    Nat.card A * Nat.card C ≤ Nat.card (A ⊔ C : Subgroup P) * Nat.card (A ⊓ C : Subgroup P) := by
+  calc
+    _ = Nat.card A * A.relIndex C * Nat.card (A ⊓ C : Subgroup P) := by
+      rw [mul_assoc, mul_comm (A.relIndex C), inf_comm A C, size_inf]
+    _ ≤ _ := Nat.mul_le_mul_right _ (size_le _ _)
+
+private theorem greatest_max (G : Type) [Group G] [Finite G] :
+    CD.MaximalWeight (CD.greatest G) := by
+  classical
+  let _ := Fintype.ofFinite (Subgroup G)
+  obtain ⟨T, _, ht⟩ := Finset.exists_max_image Finset.univ
+    (CD.weight (P := G)) Finset.univ_nonempty
+  have ht' : CD.MaximalWeight T := fun Z => ht Z (Finset.mem_univ _)
+  let s := Finset.univ.filter (CD.MaximalWeight (P := G))
+  obtain ⟨A, ha, hmax⟩ := Finset.exists_max_image s (fun Z => Nat.card Z)
+    ⟨T, Finset.mem_filter.mpr ⟨Finset.mem_univ _, ht'⟩⟩
+  have opt := (Finset.mem_filter.mp ha).2
+  suffices CD.greatest G = A from this.symm ▸ opt
+  have la : A ≤ CD.greatest G := le_iSup_of_le A
+    (le_iSup (fun _ : CD.MaximalWeight A => A) opt)
+  refine le_antisymm ?_ la
+  apply iSup_le
+  intro C
+  apply iSup_le
+  intro hc
+  let a := centralizer (A : Set G)
+  let c := centralizer (C : Set G)
+  have h₁ : a ⊓ c ≤ centralizer ((A ⊔ C : Subgroup G) : Set G) :=
+    le_centralizer_iff.mpr (sup_le
+      (le_centralizer_iff.mp (show a ⊓ c ≤ a from inf_le_left))
+      (le_centralizer_iff.mp (show a ⊓ c ≤ c from inf_le_right)))
+  have h₂ : a ⊔ c ≤ centralizer ((A ⊓ C : Subgroup G) : Set G) :=
+    sup_le (centralizer_le (show (↑(A ⊓ C : Subgroup G) : Set G) ⊆ A from fun _ h => h.1))
+      (centralizer_le (show (↑(A ⊓ C : Subgroup G) : Set G) ⊆ C from fun _ h => h.2))
+  have hprod : CD.weight A * CD.weight C ≤ CD.weight (A ⊔ C) * CD.weight C := by
+    refine le_trans ?_ (Nat.mul_le_mul_left _ (hc (A ⊓ C)))
+    refine le_trans ?_ (Nat.mul_le_mul (Nat.mul_le_mul_left _ (card_le_of_le h₁))
+      (Nat.mul_le_mul_left _ (card_le_of_le h₂)))
+    unfold CD.weight
+    rw [mul_mul_mul_comm, mul_mul_mul_comm (Nat.card ↥(A ⊔ C : Subgroup G)),
+      mul_comm (Nat.card ↥(a ⊓ c : Subgroup G))]
+    exact Nat.mul_le_mul (size_prod A C) (size_prod a c)
+  have hs : CD.MaximalWeight (A ⊔ C) := fun Z =>
+    (opt Z).trans (Nat.le_of_mul_le_mul_right hprod (Nat.mul_pos Nat.card_pos Nat.card_pos))
+  have eq := eq_of_le_of_card_ge (show A ≤ A ⊔ C from le_sup_left)
+    (hmax _ (Finset.mem_filter.mpr ⟨Finset.mem_univ _, hs⟩))
+  exact le_sup_right.trans eq.ge
+
+private structure Pair (X A E : Subgroup P) : Prop where
+  left : A ≤ X
+  right : E ≤ X
+  comm : E ≤ centralizer (A : Set P)
+
+omit [Finite P] in
+private theorem Pair.swap (h : Pair X A E) : Pair X E A :=
+  ⟨h.right, h.left, le_centralizer_iff.mp h.comm⟩
+
+private def mass (X : Subgroup P) := Nat.card (cdH X) * Nat.card (cdK X)
+
+private structure Opt (X A E : Subgroup P) : Prop extends Pair X A E where
+  eq : Nat.card A * Nat.card E = mass X
+
+private theorem Opt.swap (h : Opt X A E) : Opt X E A :=
+  ⟨h.toPair.swap, (mul_comm _ _).trans h.eq⟩
+
+omit [Finite P] in
+private theorem size_sub (h : A ≤ X) : Nat.card (A.subgroupOf X) = Nat.card A := by
+  rw [← card_map_of_injective X.subtype_injective, map_subgroupOf_eq_of_le h]
+
+private theorem mass_eq (X : Subgroup P) : mass X = CD.weight (CD.greatest X) := by
+  unfold mass cdH cdK Rule.inside
+  rw [card_map_of_injective X.subtype_injective, card_map_of_injective X.subtype_injective]
+  rfl
+
+private theorem Pair.bound (h : Pair X A E) :
+    Nat.card A * Nat.card E ≤ CD.weight (A.subgroupOf X) := by
+  have he : E.subgroupOf X ≤ centralizer (A.subgroupOf X : Set X) := by
+    intro e he
+    exact mem_centralizer_iff.mpr fun a ha =>
+      Subtype.ext (mem_centralizer_iff.mp (h.comm he) _ ha)
+  rw [← size_sub h.left, ← size_sub h.right]
+  exact Nat.mul_le_mul_left _ (card_le_of_le he)
+
+private theorem Pair.le (h : Pair X A E) :
+    Nat.card A * Nat.card E ≤ mass X :=
+  h.bound.trans ((greatest_max X _).trans (mass_eq X).ge)
+
+private theorem Pair.opt (h : Pair X A E) (hi : mass X ≤ Nat.card A * Nat.card E) :
+    Opt X A E := ⟨h, le_antisymm h.le hi⟩
+
+private theorem Opt.top (h : Opt X A E) : A ≤ cdH X := by
+  have ho : CD.MaximalWeight (A.subgroupOf X) := fun Z =>
+    (greatest_max X Z).trans ((mass_eq X).ge.trans (h.eq.ge.trans h.bound))
+  have le : A.subgroupOf X ≤ CD.greatest X :=
+    le_iSup_of_le _ (le_iSup_of_le ho le_rfl)
+  exact (map_subgroupOf_eq_of_le h.left).ge.trans (map_mono le)
+
+private theorem biggest (X : Subgroup P) : Opt X (cdH X) (cdK X) := by
+  refine ⟨⟨CD.topRule.inside_le X, CD.bottomRule.inside_le X, ?_⟩, rfl⟩
+  rintro _ ⟨e, he, rfl⟩
+  apply mem_centralizer_iff.mpr
+  rintro _ ⟨a, ha, rfl⟩
+  exact congrArg X.subtype (mem_centralizer_iff.mp he a ha)
+
+private theorem Opt.enlarge (h : Opt X A E) (p : Pair X C E) (le : A ≤ C) :
+    C ≤ A :=
+  (eq_of_le_of_card_ge le (Nat.le_of_mul_le_mul_right (p.le.trans h.eq.ge) Nat.card_pos)).ge
+
+private theorem Opt.bottom (h : Opt X A E) : cdK X ≤ A := by
+  refine le_sup_right.trans (h.enlarge ?_ le_sup_left)
+  exact ⟨sup_le h.left (biggest X).right, h.right, le_centralizer_iff.mpr
+    (sup_le h.toPair.swap.comm ((biggest X).comm.trans (centralizer_le h.swap.top)))⟩
+
+private theorem mass_mono (h : X ≤ Y) : mass X ≤ mass Y :=
+  Pair.le (X := Y) (A := cdH X) (E := cdK X)
+    ⟨(biggest X).left.trans h, (biggest X).right.trans h, (biggest X).comm⟩
+
+private theorem mass_iso (e : X ≃* Y) : mass X = mass Y := by
+  unfold mass cdH cdK
+  rw [CD.topRule.card_inside e, CD.bottomRule.card_inside e]
+
+private theorem Opt.extend (h : Opt X A E) (le : X ≤ Y) (eq : mass X = mass Y) :
+    Opt Y A E :=
+  ⟨⟨h.left.trans le, h.right.trans le, h.comm⟩, h.eq.trans eq⟩
+
+private theorem Opt.join (h : Opt X A E) (k : Opt X C B') :
+    Opt X (A ⊔ C) (E ⊓ B') := by
+  have p : Pair X (A ⊔ C) (E ⊓ B') :=
+    ⟨sup_le h.left k.left, inf_le_left.trans h.right, le_centralizer_iff.mpr
+      (sup_le (le_centralizer_iff.mp (inf_le_left.trans h.comm))
+        (le_centralizer_iff.mp (inf_le_right.trans k.comm)))⟩
+  have q : Pair X (E ⊔ B') (A ⊓ C) :=
+    ⟨sup_le h.right k.right, inf_le_left.trans h.left, le_centralizer_iff.mpr
+      (sup_le (le_centralizer_iff.mp (inf_le_left.trans h.swap.comm))
+        (le_centralizer_iff.mp (inf_le_right.trans k.swap.comm)))⟩
+  apply p.opt
+  apply Nat.le_of_mul_le_mul_right (c := mass X)
+  · refine le_trans ?_ (Nat.mul_le_mul_left _ q.le)
+    calc
+      _ = (Nat.card A * Nat.card E) * (Nat.card C * Nat.card B') := by rw [h.eq, k.eq]
+      _ = (Nat.card A * Nat.card C) * (Nat.card E * Nat.card B') := by ring
+      _ ≤ _ := Nat.mul_le_mul (size_prod A C) (size_prod E B')
+      _ = _ := by ring
+  · exact Nat.mul_pos Nat.card_pos Nat.card_pos
+
+private theorem Opt.center (h : Opt X A E) : B X ≤ A := by
+  refine le_sup_right.trans (h.enlarge ?_ le_sup_left)
+  exact ⟨sup_le h.left (centerRule.inside_le _), h.right, le_centralizer_iff.mpr
+    (sup_le h.swap.comm fun _ hz => centralizer_le h.right (mem_B.mp hz).2.2)⟩
+
+variable (w : Witness P)
+
+private theorem line_bound (hb : w.b = 1) {G : Subgroup P} (line : w.Intermediate G)
+    (h : Pair G A E) (lo : mass w.M ≤ Nat.card A * Nat.card E) : A ≤ w.N := by
+  have le : cdH G ≤ w.N := by
+    have hi : w.HN.relIndex (cdH G) ≤ w.b :=
+      w.le_lineMax (fun L => w.HN.relIndex (cdH L)) line
+    rw [hb] at hi
+    have nz := rel_ne_zero w.HN (cdH G)
+    exact (relIndex_eq_one.mp (by omega : w.HN.relIndex (cdH G) = 1)).trans
+      (CD.topRule.inside_le _)
+  have hi : mass G ≤ mass w.M := by
+    rw [mass_iso w.iso.some]
+    have hk := (biggest G).swap.top.trans le
+    exact Pair.le (X := w.N) (A := cdH G) (E := cdK G)
+      ⟨le, hk, (biggest G).comm⟩
+  exact (h.opt (hi.trans lo)).top.trans le
+
+private theorem no_line (hb : w.b = 1) (h : Opt w.M A E)
+    (hD : mass w.D = mass w.M) (line : w.Intermediate (A ⊔ w.N)) : False := by
+  let G := A ⊔ w.N
+  have k := h.join ((biggest w.D).extend inf_le_left hD)
+  have d : w.D ≤ G := inf_le_right.trans le_sup_right
+  have p : Pair G (A ⊔ cdH w.D) (E ⊓ cdK w.D) :=
+    ⟨sup_le le_sup_left ((biggest w.D).left.trans d),
+     inf_le_right.trans ((biggest w.D).right.trans d), k.comm⟩
+  have ext := line_bound w hb line p k.eq.ge
+  exact line.1.not_ge (sup_le (le_sup_left.trans ext) le_rfl)
+
+private theorem gen_M (h : A ≤ w.M) (full : A ⊔ w.N = ⊤) : w.M ≤ A ⊔ w.D := by
+  intro x hx
+  obtain ⟨a, ha, n, hn, rfl⟩ := mem_sup_of_normal_right.mp
+    (show x ∈ A ⊔ w.N by rw [full]; exact mem_top x)
+  exact mul_mem (mem_sup_left ha) (mem_sup_right
+    (show n ∈ w.D from ⟨(w.M.mul_mem_cancel_left (h ha)).mp hx, hn⟩))
+
+private theorem gain_full (hs : 2 ≤ w.s) (h : Pair w.M A E)
+    (full : E ⊔ w.N = ⊤) : 4 ≤ A.relIndex w.SD := by
+  have hu : A ⊓ w.SD ≤ w.U := by
+    intro z hz
+    obtain ⟨_, h2, hc⟩ := mem_B.mp hz.2
+    have co : E ⊔ w.D ≤ centralizer ({z} : Set P) := sup_le
+      (fun x hx => mem_centralizer_singleton_iff.mpr
+        (mem_centralizer_iff.mp (h.swap.comm hz.1) x hx))
+      (fun x hx => mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp hc x hx))
+    exact mem_B.mpr ⟨h.left hz.1, h2, mem_centralizer_iff.mpr fun x hx =>
+      mem_centralizer_singleton_iff.mp (co (gen_M w h.right full hx))⟩
+  have hi := relIndex_le_of_le_left hu (rel_ne_zero _ w.SD)
+  rw [inf_relIndex_right] at hi
+  have hh := Nat.pow_log_le_self 2 (rel_ne_zero w.U w.SD)
+  exact (Nat.pow_le_pow_right (by decide : 0 < 2) hs).trans (hh.trans hi)
+
+private theorem gain (hs : 2 ≤ w.s) (h : Pair w.M A E)
+    (proj : E ≤ w.D ∨ E ⊔ w.N = ⊤) :
+    w.D.relIndex E ≤ (A ⊓ w.D : Subgroup P).relIndex w.SD := by
+  rw [rel_inf_of_le (centerRule.inside_le _)]
+  rcases proj with le | full
+  · rw [relIndex_eq_one.mpr le]
+    exact Nat.pos_of_ne_zero (rel_ne_zero _ _)
+  have hD : w.D.relIndex E = 4 := by
+    unfold Witness.D
+    rw [inf_comm, rel_inf_of_le h.right, ← relIndex_sup_right, full,
+      relIndex_top_right, w.indexN]
+  rw [hD]
+  exact gain_full w hs h full
+
+private def cut (A : Subgroup P) := (A ⊓ w.D) ⊔ w.SD
+
+private theorem retract_pair (hs : 2 ≤ w.s) (h : Opt w.M A E)
+    (a : A ≤ w.D ∨ A ⊔ w.N = ⊤) (e : E ≤ w.D ∨ E ⊔ w.N = ⊤) :
+    Opt w.D (cut w A) (cut w E) ∧ mass w.D = mass w.M := by
+  have ss : w.SD ≤ w.D := centerRule.inside_le _
+  have sc : w.SD ≤ centralizer (w.D : Set P) := fun _ hz => (mem_B.mp hz).2.2
+  have p : Pair w.D (cut w A) (cut w E) := by
+    refine ⟨sup_le inf_le_right ss, sup_le inf_le_right ss,
+      sup_le (le_centralizer_iff.mpr (sup_le ?_ ?_)) ?_⟩
+    · exact inf_le_left.trans (h.swap.comm.trans (centralizer_le
+        (show (↑(E ⊓ w.D : Subgroup P) : Set P) ⊆ E from fun _ hz => hz.1)))
+    · exact sc.trans (centralizer_le (show (↑(E ⊓ w.D : Subgroup P) : Set P) ⊆ w.D
+        from fun _ hz => hz.2))
+    · exact sc.trans (centralizer_le (show (↑(cut w A) : Set P) ⊆ w.D from
+        (show cut w A ≤ w.D from sup_le inf_le_right ss)))
+  have lo : mass w.M ≤ Nat.card (cut w A) * Nat.card (cut w E) := by
+    rw [← h.eq, ← size_inf A w.D, ← size_inf E w.D]
+    rw [mul_comm (Nat.card ↥(E ⊓ w.D : Subgroup P)), mul_mul_mul_comm,
+      mul_comm (w.D.relIndex A)]
+    exact Nat.mul_le_mul
+      ((Nat.mul_le_mul_left _ (gain w hs h.toPair e)).trans (size_le _ _))
+      ((Nat.mul_le_mul_left _ (gain w hs h.swap.toPair a)).trans (size_le _ _))
+  exact ⟨p.opt ((mass_mono inf_le_left).trans lo),
+    le_antisymm (mass_mono inf_le_left) (lo.trans p.le)⟩
+
+private theorem mass_D (hb : w.b = 1) (hs : 2 ≤ w.s) (plane : w.HM ⊔ w.N = ⊤) :
+    mass w.D = mass w.M := by
+  have h := biggest w.M
+  have a : w.HM ≤ w.D ∨ w.HM ⊔ w.N = ⊤ := Or.inr plane
+  by_cases hK : cdK w.M ≤ w.D
+  · exact (retract_pair w hs h a (Or.inl hK)).2
+  by_cases full : cdK w.M ⊔ w.N = ⊤
+  · exact (retract_pair w hs h a (Or.inr full)).2
+  let G := cdK w.M ⊔ w.N
+  have line : w.Intermediate G :=
+    ⟨⟨le_sup_right, fun l => hK (le_inf h.right (le_sup_left.trans l))⟩,
+      lt_top_iff_ne_top.mpr full⟩
+  have d : w.D ≤ G := inf_le_right.trans le_sup_right
+  have p : Pair G (cdK w.M ⊔ w.SD) (w.HM ⊓ w.D) := by
+    refine ⟨sup_le le_sup_left ((centerRule.inside_le _).trans d), inf_le_right.trans d,
+      le_centralizer_iff.mpr (sup_le ?_ ?_)⟩
+    · exact h.comm.trans (centralizer_le (show (↑(w.HM ⊓ w.D : Subgroup P) : Set P)
+        ⊆ w.HM from fun _ hz => hz.1))
+    · exact fun z hz => centralizer_le (show (↑(w.HM ⊓ w.D : Subgroup P) : Set P)
+        ⊆ w.D from fun _ hy => hy.2) (mem_B.mp hz).2.2
+  have g := gain w hs h.swap.toPair a
+  rw [rel_inf_of_le (centerRule.inside_le _)] at g
+  have ext : cdK w.M ⊔ w.SD ≤ w.N := by
+    apply line_bound w hb line p
+    rw [← h.swap.eq, ← size_inf w.HM w.D, mul_comm (Nat.card ↥(w.HM ⊓ w.D : Subgroup P)),
+      ← mul_assoc]
+    exact Nat.mul_le_mul_right _ ((Nat.mul_le_mul_left _ g).trans (size_le _ _))
+  exact (hK (le_inf h.right (le_sup_left.trans ext))).elim
+
+private theorem proj_cases (hb : w.b = 1) (hD : mass w.D = mass w.M) (h : Opt w.M A E) :
+    A ≤ w.D ∨ A ⊔ w.N = ⊤ := by
+  by_cases a : A ≤ w.D
+  · exact Or.inl a
+  exact Or.inr (Classical.byContradiction fun b => no_line w hb h hD
+    ⟨⟨le_sup_right, fun le => a (le_inf h.left (le_sup_left.trans le))⟩,
+      lt_top_iff_ne_top.mpr b⟩)
+
+private theorem big_center (c : w.Branch 1 1) (hs : 2 ≤ w.s) : ¬ w.SD ≤ w.W := by
+  intro h
+  have le : w.R ⊓ w.W ≤ w.U := by
+    intro z hz
+    obtain ⟨_, h2, hc⟩ := mem_B.mp hz.1
+    exact mem_B.mpr ⟨(c.safe hz.2).1, h2,
+      centralizer_le (show (w.M : Set P) ⊆ ↑(⊤ : Subgroup P) from fun _ _ => mem_top _) hc⟩
+  have hi := relIndex_le_of_le_left le (rel_ne_zero _ w.W)
+  rw [inf_relIndex_right] at hi
+  have b : w.s ≤ w.r :=
+    Nat.log_mono_right ((relIndex_le_of_le_right h (rel_ne_zero w.U w.W)).trans hi)
+  rw [c.rank.1] at b
+  omega
+
+-- A cyclic group acting on an elementary abelian 2-group has a larger
+-- fixed space for the square of its generator, unless it acts trivially.
+omit [Finite P] in
+private theorem extra_fixed (X : Subgroup P) [n : X.Normal] (t : P)
+    (comm : ∀ x ∈ X, ∀ y ∈ X, x * y = y * x)
+    (e : ∀ x ∈ X, x ^ 2 = 1) (four : ∀ x ∈ X, Commute (t ^ 4) x)
+    (moves : ¬ ∀ x ∈ X, Commute t x) :
+    ∃ z ∈ X, Commute (t ^ 2) z ∧ ¬ Commute t z := by
+  let f := MulAut.conj t
+  have fx {x : P} (hx : x ∈ X) : f x ∈ X := n.conj_mem x hx t
+  have sq (x : P) : Commute (t ^ 2) x ↔ f (f x) = x := by
+    change t ^ 2 * x = x * t ^ 2 ↔ t * (t * x * t⁻¹) * t⁻¹ = x
+    rw [← mul_inv_eq_iff_eq_mul]
+    simp only [pow_two, mul_inv_rev, mul_assoc]
+  have one (x : P) : Commute t x ↔ f x = x := by
+    change t * x = x * t ↔ t * x * t⁻¹ = x
+    rw [mul_inv_eq_iff_eq_mul]
+  by_contra! no
+  have fix {x : P} (hx : x ∈ X) (h : f (f x) = x) : f x = x :=
+    (one x).mp (no x hx ((sq x).mpr h))
+  have step {x : P} (hx : x ∈ X) (h : f (f x * x) = f x * x) : f (f x) = x := by
+    rw [map_mul] at h
+    exact mul_right_cancel (h.trans (comm _ (fx hx) _ hx))
+  apply moves
+  intro x hx
+  have h4 : f (f (f (f x))) = x := by
+    change t * (t * (t * (t * x * t⁻¹) * t⁻¹) * t⁻¹) * t⁻¹ = x
+    calc
+      _ = t ^ 4 * x * (t ^ 4)⁻¹ := by simp only [pow_succ, pow_zero, one_mul,
+          mul_inv_rev, mul_assoc]
+      _ = x := mul_inv_eq_iff_eq_mul.mpr (four x hx)
+  have h₁ : f (f (f x * x)) = f x * x := by
+    have y := X.mul_mem (fx hx) hx
+    have h₂ : f (f (f (f x * x) * (f x * x))) = f (f x * x) * (f x * x) := by
+      have hh : f (f x * x) * (f x * x) = f (f x) * x := by
+        rw [map_mul, mul_assoc, ← mul_assoc (f x), ← pow_two, e _ (fx hx), one_mul]
+      rw [hh, map_mul, map_mul, h4]
+      exact comm _ hx _ (fx (fx hx))
+    exact step y (fix (X.mul_mem (fx y) y) h₂)
+  exact (one x).mpr (fix hx (step hx (fix (X.mul_mem (fx hx) hx) h₁)))
+
+private theorem moving_element (c : w.Branch 1 1) (hs : 2 ≤ w.s)
+    (cyclic : w.HN ⊔ w.D = w.N) :
+    ∃ t ∈ w.HN, t ^ 2 ∉ w.D ∧ ∃ z ∈ w.SD, Commute (t ^ 2) z ∧ ¬ Commute t z := by
+  obtain ⟨f, hf, hk⟩ := quotient_map w.M w.cyclic.some
+  obtain ⟨u, hu⟩ := (by decide : ∃ u : Four, u ^ 2 ≠ 1)
+  have gen : w.M ⊔ w.HN = ⊤ := by
+    apply top_unique
+    rw [← c.full]
+    refine sup_le le_sup_left ?_
+    rw [← cyclic]
+    exact sup_le le_sup_right (inf_le_left.trans le_sup_left)
+  obtain ⟨x, hx⟩ := hf u
+  obtain ⟨m, hm, t, ht, rfl⟩ := mem_sup_of_normal_left.mp
+    (show x ∈ w.M ⊔ w.HN by rw [gen]; exact mem_top _)
+  rw [map_mul, (hk _).mpr hm, one_mul] at hx
+  refine ⟨t, ht, fun h => hu ?_, ?_⟩
+  · rw [← hx, ← map_pow]; exact (hk _).mpr h.1
+  have nt := (biggest w.N).left ht
+  have t4 : t ^ 4 ∈ w.D :=
+    ⟨(hk _).mp (by rw [map_pow]; exact (by decide : ∀ a : Four, a ^ 4 = 1) _),
+      w.N.pow_mem nt _⟩
+  let _ := centerRule.inside_normal w.D
+  refine extra_fixed w.SD t (fun a ha b hb => mem_centralizer_iff.mp (mem_B.mp hb).2.2
+    a (mem_B.mp ha).1) (fun a ha => (mem_B.mp ha).2.1)
+    (fun a ha => mem_centralizer_iff.mp (mem_B.mp ha).2.2 _ t4) ?_
+  intro all
+  apply big_center w c hs
+  intro a ha
+  obtain ⟨hd, he, hc⟩ := mem_B.mp ha
+  refine mem_B.mpr ⟨hd.2, he, mem_centralizer_iff.mpr ?_⟩
+  intro y hy
+  obtain ⟨k, hky⟩ : ∃ k : ℕ, f y = f t ^ k := by
+    rw [hx]
+    have q := (by decide : ∀ v u : Four, u ^ 2 ≠ 1 →
+      v = 1 ∨ v = u ∨ v = u ^ 2 ∨ v = u ^ 3) (f y) u hu
+    rcases q with q | q | q | q
+    · exact ⟨0, by simpa using q⟩
+    · exact ⟨1, by simpa using q⟩
+    · exact ⟨2, q⟩
+    · exact ⟨3, q⟩
+  have hd' : y * (t ^ k)⁻¹ ∈ w.D :=
+    ⟨(hk _).mp (by rw [map_mul, map_inv, map_pow, hky, mul_inv_cancel]),
+      w.N.mul_mem hy (w.N.inv_mem (w.N.pow_mem nt k))⟩
+  have com : Commute (y * (t ^ k)⁻¹) a := mem_centralizer_iff.mp hc _ hd'
+  simpa using (com.mul_left ((all a ha).pow_left k)).eq
+
+private theorem middle_N (c : w.Branch 1 1) (hs : 2 ≤ w.s)
+    (cyclic : w.HN ⊔ w.D = w.N) :
+    ∃ J L, Opt w.N J L ∧ J < w.HN ∧
+      ∀ A E, Opt w.D A E → A ≤ w.HN → cdK w.N ≤ A → cdK w.N < A ∧ A < J := by
+  obtain ⟨t, ht, h2, z, hz, z2, zn⟩ := moving_element w c hs cyclic
+  let J := w.HN ⊓ centralizer ({z} : Set P)
+  let L := cdK w.N ⊔ zpowers z
+  have jt : t ∉ J := fun h => zn (mem_centralizer_singleton_iff.mp h.2)
+  have j2 : t ^ 2 ∈ J := ⟨w.HN.pow_mem ht _, mem_centralizer_singleton_iff.mpr z2⟩
+  have jl : J < w.HN := ⟨inf_le_left, fun le => jt (le ht)⟩
+  have zk : z ∉ cdK w.N := fun h => zn (mem_centralizer_iff.mp ((biggest w.N).comm h) t ht)
+  have le : cdK w.N ≤ L := le_sup_left
+  have gain : 2 ≤ (cdK w.N).relIndex L := by
+    have nz := rel_ne_zero (cdK w.N) L
+    have ne : (cdK w.N).relIndex L ≠ 1 := fun he =>
+      zk (relIndex_eq_one.mp he (mem_sup_right (mem_zpowers z)))
+    omega
+  have cost : J.relIndex w.HN ≤ 2 := by
+    have le' : w.HN ⊓ w.D ≤ J := le_inf inf_le_left (fun x hx =>
+      mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp (mem_B.mp hz).2.2 _ hx.2))
+    have four : w.D.relIndex w.HN = 4 := by
+      rw [← relIndex_sup_right, cyclic, rel_inf_of_le le_rfl, ← relIndex_sup_left,
+        c.full, relIndex_top_right, w.indexM]
+    have prod := relIndex_mul_relIndex _ _ _ le' jl.le
+    rw [inf_relIndex_left w.HN w.D, four] at prod
+    have ne : (w.HN ⊓ w.D : Subgroup P).relIndex J ≠ 1 := fun he =>
+      h2 (relIndex_eq_one.mp he j2).2
+    have nz := rel_ne_zero (w.HN ⊓ w.D) J
+    have b := Nat.mul_le_mul_right (J.relIndex w.HN)
+      (show 2 ≤ (w.HN ⊓ w.D : Subgroup P).relIndex J by omega)
+    omega
+  have p : Pair w.N J L := by
+    refine ⟨jl.le.trans (biggest w.N).left, sup_le (biggest w.N).right
+      (zpowers_le.mpr (mem_B.mp hz).1.2), sup_le
+        ((biggest w.N).comm.trans (centralizer_le jl.le)) (zpowers_le.mpr ?_)⟩
+    exact mem_centralizer_iff.mpr fun x hx => mem_centralizer_singleton_iff.mp hx.2
+  have opt : Opt w.N J L := by
+    apply p.opt
+    have c₁ := size_inf w.HN J
+    rw [inf_eq_right.mpr jl.le] at c₁
+    have c₂ := size_inf L (cdK w.N)
+    rw [inf_eq_right.mpr le] at c₂
+    unfold mass
+    rw [← c₁, ← c₂, mul_assoc, mul_comm (J.relIndex w.HN)]
+    exact Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ (cost.trans gain))
+  refine ⟨J, L, opt, jl, ?_⟩
+  intro A E h ha hk
+  exact ⟨⟨hk, fun l => zk (l (h.center hz))⟩,
+    ⟨le_inf ha (fun x hx => mem_centralizer_singleton_iff.mpr
+      (mem_centralizer_iff.mp (mem_B.mp hz).2.2 _ (h.left hx))),
+      fun l => h2 (h.left (l j2))⟩⟩
+
+private theorem Opt.reverse (h : Opt X A E) (k : Opt X C B') (le : A ≤ C) :
+    B' ≤ E := by
+  refine le_sup_right.trans (h.swap.enlarge ?_ le_sup_left)
+  exact ⟨sup_le h.right k.right, h.left, le_centralizer_iff.mpr
+    (sup_le h.comm (k.comm.trans (centralizer_le le)))⟩
+
+private theorem card_strict (h : A < C) : Nat.card A < Nat.card C :=
+  lt_of_not_ge fun hi => h.ne (eq_of_le_of_card_ge h.le hi)
+
+-- Instead of constructing the graded CD lattice, use the least possible
+-- upper bound on a strictly increasing natural-number labelling of its pairs.
+private def Ranked (X : Subgroup P) (n : ℕ) : Prop :=
+  ∃ r : Subgroup P → Subgroup P → ℕ,
+    (∀ A E, Opt X A E → r A E ≤ n) ∧
+    ∀ A E C F, Opt X A E → Opt X C F → A < C → r A E < r C F
+
+private theorem can_rank (X : Subgroup P) : ∃ n, Ranked X n :=
+  ⟨Nat.card X, fun A _ => Nat.card A, fun _ _ h => card_le_of_le h.left,
+    fun _ _ _ _ _ _ lt => card_strict lt⟩
+
+private def send (e : X ≃* Y) (A : Subgroup P) :=
+  ((A.subgroupOf X).map e.toMonoidHom).map Y.subtype
+
+omit [Finite P] in
+private theorem send_card (e : X ≃* Y) (h : A ≤ X) :
+    Nat.card (send e A) = Nat.card A := by
+  unfold send
+  rw [card_map_of_injective Y.subtype_injective, card_map_of_injective e.injective, size_sub h]
+
+private theorem send_opt (e : X ≃* Y) (h : Opt X A E) : Opt Y (send e A) (send e E) := by
+  refine ⟨⟨map_subtype_le _, map_subtype_le _, ?_⟩, ?_⟩
+  · rintro _ ⟨_, ⟨b, hb, rfl⟩, rfl⟩
+    apply mem_centralizer_iff.mpr
+    rintro _ ⟨_, ⟨a, ha, rfl⟩, rfl⟩
+    have com : a * b = b * a := Subtype.ext (mem_centralizer_iff.mp (h.comm hb) _ ha)
+    rw [← map_mul, ← map_mul, ← map_mul, ← map_mul, com]
+  · rw [send_card e h.left, send_card e h.right, h.eq, mass_iso e]
+
+private theorem ranked_iso {n : ℕ} (e : X ≃* Y) (h : Ranked Y n) : Ranked X n := by
+  obtain ⟨r, bound, strict⟩ := h
+  refine ⟨fun A E => r (send e A) (send e E),
+    fun _ _ h => bound _ _ (send_opt e h), ?_⟩
+  intro A E C F h k lt
+  apply strict _ _ _ _ (send_opt e h) (send_opt e k)
+  refine ⟨map_mono (map_mono ?_), ?_⟩
+  · exact fun _ ha => lt.le ha
+  · intro le
+    have hi := card_le_of_le le
+    rw [send_card e h.left, send_card e k.left] at hi
+    exact (card_strict lt).not_ge hi
+
+private theorem cut_size (hs : 2 ≤ w.s) (h : Opt w.M A E)
+    (a : A ≤ w.D ∨ A ⊔ w.N = ⊤) (e : E ≤ w.D ∨ E ⊔ w.N = ⊤) :
+    Nat.card (cut w A) = Nat.card (A ⊓ w.D : Subgroup P) * w.D.relIndex E := by
+  have lo := (Nat.mul_le_mul_left (Nat.card ↥(A ⊓ w.D : Subgroup P))
+    (gain w hs h.toPair e)).trans (size_le _ _)
+  have lo' := (Nat.mul_le_mul_left (Nat.card ↥(E ⊓ w.D : Subgroup P))
+    (gain w hs h.swap.toPair a)).trans (size_le _ _)
+  obtain ⟨p, hd⟩ := retract_pair w hs h a e
+  refine le_antisymm ?_ lo
+  apply Nat.le_of_mul_le_mul_right (c := Nat.card (cut w E))
+  · rw [p.eq, hd, ← h.eq]
+    refine le_trans ?_ (Nat.mul_le_mul_left _ lo')
+    rw [← size_inf A w.D, ← size_inf E w.D]
+    exact le_of_eq (by ring)
+  · exact Nat.card_pos
+
+private theorem proj_eq (h : Opt w.M A E) (a : A ≤ w.D ∨ A ⊔ w.N = ⊤) :
+    w.D.relIndex A = 1 ∨ w.D.relIndex A = 4 := by
+  rcases a with a | a
+  · exact Or.inl (relIndex_eq_one.mpr a)
+  · right
+    unfold Witness.D
+    rw [inf_comm, rel_inf_of_le h.left, ← relIndex_sup_right, a, relIndex_top_right, w.indexN]
+
+private theorem rank_M (hb : w.b = 1) (hs : 2 ≤ w.s) (hd : mass w.D = mass w.M)
+    {n : ℕ} (rank : Ranked w.D n) : Ranked w.M (n + 2) := by
+  obtain ⟨r, bound, strict⟩ := rank
+  have proj := fun {A E} (h : Opt w.M A E) => proj_cases w hb hd h
+  have cutopt := fun {A E} (h : Opt w.M A E) =>
+    (retract_pair w hs h (proj h) (proj h.swap)).1
+  refine ⟨fun A E => r (cut w A) (cut w E) + (if w.D.relIndex A = 1 then 0 else 1)
+      + (if w.D.relIndex E = 1 then 1 else 0), ?_, ?_⟩
+  · intro A E h
+    have b := bound _ _ (cutopt h)
+    dsimp only
+    split_ifs <;> omega
+  intro A E C F h k lt
+  dsimp only
+  have ac : cut w A ≤ cut w C := sup_le_sup (inf_le_inf_right _ lt.le) le_rfl
+  have ac' := relIndex_le_of_le_right lt.le (rel_ne_zero w.D C)
+  have fe' := relIndex_le_of_le_right (h.reverse k lt.le) (rel_ne_zero w.D E)
+  have ia := proj_eq w h (proj h)
+  have ic := proj_eq w k (proj k)
+  have ie := proj_eq w h.swap (proj h.swap)
+  have jf := proj_eq w k.swap (proj k.swap)
+  rcases ac.eq_or_lt with eq | slt
+  · have eq' := le_antisymm ((cutopt h).reverse (cutopt k) eq.le)
+      ((cutopt k).reverse (cutopt h) eq.ge)
+    have notboth : ¬ (w.D.relIndex A = w.D.relIndex C ∧ w.D.relIndex E = w.D.relIndex F) := by
+      rintro ⟨ea, ee⟩
+      have card := congrArg (fun Z : Subgroup P => Nat.card Z) eq
+      rw [cut_size w hs h (proj h) (proj h.swap), cut_size w hs k (proj k) (proj k.swap),
+        ee] at card
+      have eqinf := Nat.eq_of_mul_eq_mul_right (Nat.pos_of_ne_zero (rel_ne_zero _ _)) card
+      have less := card_strict lt
+      rw [← size_inf A w.D, ← size_inf C w.D, eqinf, ea] at less
+      exact lt_irrefl _ less
+    rw [eq, eq']
+    split_ifs <;> omega
+  · have sl := strict _ _ _ _ (cutopt h) (cutopt k) slt
+    split_ifs <;> omega
+
+private theorem rank_D (c : w.Branch 1 1) (hs : 2 ≤ w.s)
+    (cyclic : w.HN ⊔ w.D = w.N) (hd : mass w.D = mass w.N)
+    {n : ℕ} (rank : Ranked w.N (n + 2)) : 0 < n ∧ Ranked w.D (n - 1) := by
+  obtain ⟨J, L, j, jl, between⟩ := middle_N w c hs cyclic
+  obtain ⟨r, bound, strict⟩ := rank
+  have range (A E : Subgroup P) (h : Opt w.D A E) : 1 ≤ r A E ∧ r A E ≤ n := by
+    have opt := h.extend inf_le_right hd
+    obtain ⟨lt, gt⟩ := between A E h opt.top opt.bottom
+    have lo := strict _ _ _ _ (biggest w.N).swap opt lt
+    have hi := strict _ _ _ _ opt j gt
+    have hi' := strict _ _ _ _ j (biggest w.N) jl
+    have b := bound _ _ (biggest w.N)
+    omega
+  have hn := range _ _ (biggest w.D)
+  refine ⟨hn.1.trans hn.2,
+    fun A E => r A E - 1, ?_, ?_⟩
+  · intro A E h
+    have := range _ _ h
+    dsimp only
+    omega
+  · intro A E C F h k lt
+    have := range _ _ h
+    have sl := strict _ _ _ _ (h.extend inf_le_right hd) (k.extend inf_le_right hd) lt
+    dsimp only
+    omega
+
+end L15
 
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.3 cover lemma, as in L10. -/
 theorem leaf_L15 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
     (plane : w.HM ⊔ w.N = ⊤) (hs : 2 ≤ w.s) (cyclic : w.HN ⊔ w.D = w.N) : False := by
-  sorry
+  classical
+  have hd := L15.mass_D w hb hs plane
+  have h := L15.can_rank w.D
+  have m := L15.rank_M w hb hs hd (Nat.find_spec h)
+  have n := L15.ranked_iso w.iso.some.symm m
+  obtain ⟨pos, shorter⟩ := L15.rank_D w c hs cyclic (hd.trans (L15.mass_iso w.iso.some)) n
+  exact Nat.find_min h (Nat.sub_lt pos (by decide : 0 < 1)) shorter
 
 /-- [OPEN] c4/test1/report.md H2.3 and H2.6: plane transport at r = 1. -/
 theorem leaf_O5 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)
     (plane : w.HM ⊔ w.N = ⊤) (hs : 2 ≤ w.s) (middle : w.imageN = 2) : False := by
   sorry
 
+namespace N16
+
+open Subgroup
+
+omit [Finite P] in
+private theorem card_rel (X Y : Subgroup P) :
+    Nat.card (X ⊓ Y : Subgroup P) * X.relIndex Y = Nat.card Y := by
+  have h := (X.subgroupOf Y).card_mul_index
+  have e : X.subgroupOf Y = (X ⊓ Y).subgroupOf Y := by
+    ext y
+    exact ⟨fun hy => ⟨hy, y.property⟩, fun hy => hy.1⟩
+  have hc : Nat.card (X.subgroupOf Y) = Nat.card (X ⊓ Y : Subgroup P) := by
+    rw [e]
+    exact Nat.card_congr (subgroupOfEquivOfLe inf_le_right).toEquiv
+  rw [hc] at h
+  exact h
+
+private theorem card_lattice (X Y : Subgroup P) :
+    Nat.card X * Nat.card Y ≤
+      Nat.card (X ⊔ Y : Subgroup P) * Nat.card (X ⊓ Y : Subgroup P) := by
+  have h := relIndex_le_of_le_right (show Y ≤ X ⊔ Y from le_sup_right) (rel_ne_zero X _)
+  have hX := card_rel X (X ⊔ Y)
+  rw [inf_eq_left.mpr le_sup_left] at hX
+  rw [← card_rel X Y, ← hX, ← mul_assoc, mul_right_comm]
+  exact Nat.mul_le_mul_right _ (Nat.mul_le_mul_left _ h)
+
+private theorem weight_sup {X Y : Subgroup P} (hx : CD.MaximalWeight X)
+    (hy : CD.MaximalWeight Y) : CD.MaximalWeight (X ⊔ Y) := by
+  have h₁ : centralizer (X : Set P) ⊔ centralizer (Y : Set P) ≤
+      centralizer ((X ⊓ Y : Subgroup P) : Set P) :=
+    sup_le (centralizer_le (show (↑(X ⊓ Y : Subgroup P) : Set P) ⊆ ↑X from inf_le_left))
+      (centralizer_le (show (↑(X ⊓ Y : Subgroup P) : Set P) ⊆ ↑Y from inf_le_right))
+  have h₂ : centralizer (X : Set P) ⊓ centralizer (Y : Set P) ≤
+      centralizer ((X ⊔ Y : Subgroup P) : Set P) :=
+    le_centralizer_iff.mpr (sup_le (le_centralizer_iff.mp inf_le_left)
+      (le_centralizer_iff.mp inf_le_right))
+  have prod : CD.weight X * CD.weight Y ≤ CD.weight (X ⊔ Y) * CD.weight (X ⊓ Y) := by
+    unfold CD.weight
+    rw [mul_mul_mul_comm, mul_mul_mul_comm (Nat.card (X ⊔ Y : Subgroup P)), mul_comm
+      (Nat.card (centralizer ((X ⊔ Y : Subgroup P) : Set P)))]
+    exact Nat.mul_le_mul (card_lattice X Y) ((card_lattice _ _).trans
+      (Nat.mul_le_mul (card_le_of_le h₁) (card_le_of_le h₂)))
+  intro Z
+  apply (hx Z).trans
+  exact Nat.le_of_mul_le_mul_right (prod.trans (Nat.mul_le_mul_left _ (hy _)))
+    (Nat.mul_pos Nat.card_pos Nat.card_pos)
+
+-- A maximal member among the maximizers contains all of them, by closure under joins.
+private theorem greatest_max (G : Type) [Group G] [Finite G] :
+    CD.MaximalWeight (CD.greatest G) := by
+  classical
+  let _ := Fintype.ofFinite (Subgroup G)
+  obtain ⟨X, _, hX⟩ := Finset.univ.exists_max_image
+    (CD.weight (P := G)) Finset.univ_nonempty
+  have mx : CD.MaximalWeight X := fun Y => hX Y (Finset.mem_univ _)
+  let S := Finset.univ.filter (CD.MaximalWeight (P := G))
+  have mem (Y : Subgroup G) : Y ∈ S ↔ CD.MaximalWeight Y := by simp [S]
+  obtain ⟨A, ha, largest⟩ := S.exists_max_image (fun Y => Nat.card Y) ⟨X, (mem X).mpr mx⟩
+  have ma := (mem A).mp ha
+  have e : CD.greatest G = A := by
+    apply le_antisymm
+    · refine iSup_le fun Y => iSup_le fun hY => ?_
+      have eq : A = A ⊔ Y := eq_of_le_of_card_ge le_sup_left
+        (largest _ ((mem _).mpr (weight_sup ma hY)))
+      exact le_sup_right.trans eq.ge
+    · exact le_iSup_of_le A (le_iSup_of_le ma le_rfl)
+  exact e.symm ▸ ma
+
+private theorem comm (G : Subgroup P) :
+    cdH G ≤ centralizer (cdK G : Set P) := by
+  apply le_centralizer_iff.mpr
+  rintro _ ⟨x, hx, rfl⟩
+  apply mem_centralizer_iff.mpr
+  rintro _ ⟨y, hy, rfl⟩
+  exact congrArg G.subtype (mem_centralizer_iff.mp
+    (show x ∈ centralizer (CD.greatest G : Set G) from hx) y hy)
+
+-- A commuting pair in G that matches both cardinalities must be the extreme pair.
+private theorem bottom_eq {G X Y : Subgroup P} (hx : X ≤ G) (hy : Y ≤ G)
+    (hc : X ≤ centralizer (Y : Set P)) (hX : Nat.card (cdH G) ≤ Nat.card X)
+    (hY : Nat.card (cdK G) ≤ Nat.card Y) : Y = cdK G := by
+  have sub : Y.subgroupOf G ≤ centralizer (X.subgroupOf G : Set G) := by
+    intro y h
+    apply mem_centralizer_iff.mpr
+    intro x h'
+    exact Subtype.ext (mem_centralizer_iff.mp ((le_centralizer_iff.mp hc) h) _ h')
+  have m : CD.MaximalWeight (X.subgroupOf G) := by
+    intro Z
+    apply (greatest_max G Z).trans
+    change Nat.card ((CD.greatest G).map G.subtype) ≤ _ at hX
+    change Nat.card ((centralizer (CD.greatest G : Set G)).map G.subtype) ≤ _ at hY
+    rw [card_map_of_injective G.subtype_injective,
+      ← Nat.card_congr (subgroupOfEquivOfLe hx).toEquiv] at hX
+    rw [card_map_of_injective G.subtype_injective,
+      ← Nat.card_congr (subgroupOfEquivOfLe hy).toEquiv] at hY
+    exact Nat.mul_le_mul hX (hY.trans (card_le_of_le sub))
+  have le : X.subgroupOf G ≤ CD.greatest G :=
+    le_iSup_of_le _ (le_iSup_of_le m le_rfl)
+  have eq : X = cdH G := eq_of_le_of_card_ge (by
+    rw [← map_subgroupOf_eq_of_le hx]
+    exact map_mono le) hX
+  subst X
+  apply eq_of_le_of_card_ge _ hY
+  intro y h
+  refine ⟨⟨y, hy h⟩, ?_, rfl⟩
+  apply mem_centralizer_iff.mpr
+  intro x h'
+  exact Subtype.ext (mem_centralizer_iff.mp ((le_centralizer_iff.mp hc) h) _
+    ⟨x, h', rfl⟩)
+
+private theorem meet_lines (w : Witness P) {G H : Subgroup P} (hg : w.Intermediate G)
+    (hh : w.Intermediate H) (ne : G ≠ H) : G ⊓ H ≤ w.N := by
+  have lo : w.N ≤ G ⊓ H := le_inf hg.1.le hh.1.le
+  have hi : G ⊓ H ≤ G := inf_le_left
+  have p := relIndex_mul_relIndex _ _ _ lo hi
+  rw [(w.index_line hg).1] at p
+  rcases (Nat.dvd_prime Nat.prime_two).mp
+    (show w.N.relIndex (G ⊓ H) ∣ 2 from ⟨_, p.symm⟩) with e | e
+  · exact relIndex_eq_one.mp e
+  rw [e] at p
+  have le : G ≤ H := (show G ≤ G ⊓ H from relIndex_eq_one.mp (by omega)).trans inf_le_right
+  exact (ne (eq_of_le_of_card_ge le
+    (Nat.card_congr (w.overIso _ _ hg.1 hg.2 hh.1 hh.2).some.toEquiv).ge)).elim
+
+private theorem card_meet {C L T : Subgroup P} (hn : ¬ C ≤ L) (ht : T.index = 2) :
+    Nat.card (L ⊓ C : Subgroup P) ≤ Nat.card (T ⊓ C : Subgroup P) := by
+  have hl : L.relIndex C ≠ 1 := mt relIndex_eq_one.mp hn
+  have nz := rel_ne_zero L C
+  have hi := relIndex_le_of_le_right (show C ≤ ⊤ from le_top) (rel_ne_zero T _)
+  rw [relIndex_top_right, ht] at hi
+  apply Nat.le_of_mul_le_mul_right _ (Nat.pos_of_ne_zero (rel_ne_zero T C))
+  exact (Nat.mul_le_mul_left _ (show T.relIndex C ≤ L.relIndex C by omega)).trans
+    ((card_rel L C).trans (card_rel T C).symm).le
+
+-- If two distinct lines share K, their common ambient centralizer meets every
+-- line in at least |H_G| elements: it lies in N or loses at most a factor two.
+private theorem propagate (w : Witness P) {G H : Subgroup P} (hg : w.Intermediate G)
+    (hh : w.Intermediate H) (ne : G ≠ H) (eq : cdK G = cdK H)
+    (T : Subgroup P) (ht : w.Intermediate T) : cdK G = cdK T := by
+  let C := centralizer (cdK G : Set P)
+  have kn : cdK G ≤ w.N := (le_inf (CD.bottomRule.inside_le G)
+    (eq.le.trans (CD.bottomRule.inside_le H))).trans (meet_lines w hg hh ne)
+  have g : cdH G ≤ G ⊓ C := le_inf (CD.topRule.inside_le _) (comm G)
+  have h : cdH H ≤ H ⊓ C := le_inf (CD.topRule.inside_le _) (by
+    unfold C
+    rw [eq]
+    exact comm H)
+  have e := (w.overIso T G ht.1 ht.2 hg.1 hg.2).some
+  refine bottom_eq (X := T ⊓ C) inf_le_left (kn.trans ht.1.le) inf_le_right ?_
+    (CD.bottomRule.card_inside e).le
+  by_cases cg : C ≤ G
+  · by_cases ch : C ≤ H
+    · have ct := ((le_inf cg ch).trans (meet_lines w hg hh ne)).trans ht.1.le
+      exact (CD.topRule.card_inside e).le.trans
+        (card_le_of_le (g.trans (inf_le_right.trans (le_inf ct le_rfl))))
+    · have f := (w.overIso T H ht.1 ht.2 hh.1 hh.2).some
+      exact (CD.topRule.card_inside f).le.trans
+        ((card_le_of_le h).trans (card_meet ch (w.index_line ht).2))
+  · exact (CD.topRule.card_inside e).le.trans
+      ((card_le_of_le g).trans (card_meet cg (w.index_line ht).2))
+
+end N16
+
 /-- [CLOSED-VERIFIED] c3/test1/report.md H5.7; c4/test1/report.md H2.7.
 Exactly two equal character kernels are excluded. -/
 theorem split_N16 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2) :
     w.Independent ∨ w.Common := by
-  sorry
+  by_cases hi : w.Independent
+  · exact Or.inl hi
+  unfold Witness.Independent at hi
+  push Not at hi
+  obtain ⟨G, H, hg, hh, ne, eq⟩ := hi
+  have all := N16.propagate w hg hh ne eq
+  exact Or.inr fun X Y hx hy => (all X hx).symm.trans (all Y hy)
 
 /-- [OPEN] c4/test1/report.md H2.7 alternative 1: independent characters. -/
 theorem leaf_O6 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
@@ -905,23 +6003,824 @@ theorem leaf_O7 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
     (common : w.Common) (hs : w.s = 1) : False := by
   sorry
 
+namespace N18
+
+open Subgroup
+
+omit [Finite P] in
+private theorem card_inf_index (A B : Subgroup P) :
+    Nat.card ↥(A ⊓ B) * A.relIndex B = Nat.card B := by
+  rw [← subgroupOf_map_subtype, card_map_of_injective B.subtype_injective]
+  exact card_mul_index _
+
+private theorem growth (A B : Subgroup P) :
+    Nat.card A * A.relIndex B ≤ Nat.card ↥(A ⊔ B) := by
+  have h := card_inf_index A (A ⊔ B)
+  rw [inf_eq_left.mpr le_sup_left] at h
+  exact (Nat.mul_le_mul_left _ (relIndex_le_of_le_right le_sup_right
+    (rel_ne_zero A (A ⊔ B)))).trans_eq h
+
+private theorem card_product (A B : Subgroup P) :
+    Nat.card A * Nat.card B ≤ Nat.card ↥(A ⊔ B) * Nat.card ↥(A ⊓ B) := by
+  calc
+    _ = Nat.card A * A.relIndex B * Nat.card ↥(A ⊓ B) := by
+      rw [mul_assoc, mul_comm (A.relIndex B), card_inf_index]
+    _ ≤ _ := Nat.mul_le_mul_right _ (growth A B)
+
+private theorem weight_product (A B : Subgroup P) :
+    CD.weight A * CD.weight B ≤ CD.weight (A ⊔ B) * CD.weight (A ⊓ B) := by
+  let CA := centralizer (A : Set P)
+  let CB := centralizer (B : Set P)
+  have h₁ : CA ⊓ CB ≤ centralizer (↑(A ⊔ B) : Set P) :=
+    le_centralizer_iff.mpr (sup_le (le_centralizer_iff.mp inf_le_left)
+      (le_centralizer_iff.mp inf_le_right))
+  have h₂ : CA ⊔ CB ≤ centralizer (↑(A ⊓ B) : Set P) :=
+    sup_le (centralizer_le (show (↑(A ⊓ B) : Set P) ⊆ ↑A from fun _ h => h.1))
+      (centralizer_le (show (↑(A ⊓ B) : Set P) ⊆ ↑B from fun _ h => h.2))
+  have hc := card_product CA CB
+  rw [mul_comm (Nat.card ↥(CA ⊔ CB))] at hc
+  unfold CD.weight
+  rw [mul_mul_mul_comm, mul_mul_mul_comm (Nat.card ↥(A ⊔ B))]
+  exact Nat.mul_le_mul (card_product A B) (hc.trans
+    (Nat.mul_le_mul (card_le_of_le h₁) (card_le_of_le h₂)))
+
+private theorem greatest_max (G : Type) [Group G] [Finite G] :
+    CD.MaximalWeight (CD.greatest G) := by
+  obtain ⟨T, ht⟩ := Finite.exists_max (CD.weight (P := G))
+  let _ : Nonempty {X : Subgroup G // CD.MaximalWeight X} := ⟨⟨T, ht⟩⟩
+  obtain ⟨⟨A, ha⟩, hmax⟩ := Finite.exists_max
+    (fun X : {X : Subgroup G // CD.MaximalWeight X} => Nat.card X.val)
+  have eq : CD.greatest G = A := by
+    unfold CD.greatest
+    refine le_antisymm (iSup_le fun B => iSup_le fun hb => ?_)
+      (le_iSup_of_le A (le_iSup_of_le ha le_rfl))
+    have hle : CD.weight A ≤ CD.weight (A ⊔ B) := by
+      have pos : 0 < CD.weight B := Nat.mul_pos Nat.card_pos Nat.card_pos
+      exact Nat.le_of_mul_le_mul_right ((weight_product A B).trans
+        (Nat.mul_le_mul_left _ (hb (A ⊓ B)))) pos
+    have hs : CD.MaximalWeight (A ⊔ B) := fun X => (ha X).trans hle
+    have he := eq_of_le_of_card_ge (show A ≤ A ⊔ B from le_sup_left) (hmax ⟨_, hs⟩)
+    exact le_sup_right.trans he.ge
+  rw [eq]
+  exact ha
+
+private theorem cd_pair (X : Subgroup P) :
+    ∃ K : Subgroup P, K ≤ X ∧ cdH X ≤ centralizer (K : Set P) ∧
+      ∀ A B : Subgroup P, A ≤ X → B ≤ X → A ≤ centralizer (B : Set P) →
+        Nat.card A * Nat.card B ≤ Nat.card (cdH X) * Nat.card K ∧
+        (Nat.card (cdH X) * Nat.card K ≤ Nat.card A * Nat.card B → A ≤ cdH X) := by
+  let H := CD.greatest X
+  let C := centralizer (H : Set X)
+  let K := C.map X.subtype
+  refine ⟨K, map_subtype_le _, le_centralizer_iff.mpr ?_, ?_⟩
+  · rintro _ ⟨y, hy, rfl⟩
+    apply mem_centralizer_iff.mpr
+    rintro _ ⟨x, hx, rfl⟩
+    exact congrArg X.subtype (mem_centralizer_iff.mp hy x hx)
+  intro A B ha hb hc
+  have incl : B.subgroupOf X ≤ centralizer (A.subgroupOf X : Set X) := by
+    intro y hy
+    exact mem_centralizer_iff.mpr fun x hx =>
+      Subtype.ext (mem_centralizer_iff.mp (le_centralizer_iff.mp hc hy) x hx)
+  have hw : Nat.card (cdH X) * Nat.card K = CD.weight H := by
+    change Nat.card ↥(H.map X.subtype) * Nat.card ↥(C.map X.subtype) = _
+    rw [card_map_of_injective X.subtype_injective, card_map_of_injective X.subtype_injective]
+    rfl
+  have bound : Nat.card A * Nat.card B ≤ CD.weight (A.subgroupOf X) := by
+    rw [← Nat.card_congr (subgroupOfEquivOfLe ha).toEquiv,
+      ← Nat.card_congr (subgroupOfEquivOfLe hb).toEquiv]
+    exact Nat.mul_le_mul_left _ (card_le_of_le incl)
+  rw [hw]
+  refine ⟨bound.trans (greatest_max X _), fun hcard => ?_⟩
+  have hmax : CD.MaximalWeight (A.subgroupOf X) :=
+    fun Y => (greatest_max X Y).trans (hcard.trans bound)
+  have sub : A.subgroupOf X ≤ CD.greatest X :=
+    le_iSup_of_le _ (le_iSup_of_le hmax le_rfl)
+  exact (map_subgroupOf_eq_of_le ha).ge.trans (map_mono sub)
+
+private theorem line_moves (w : Witness P) (hd : w.d = 1) {G : Subgroup P}
+    (hg : w.Intermediate G) (fixed : w.W ≤ centralizer (G : Set P)) : False := by
+  have wg : w.W ≤ B G := by
+    intro z hz
+    obtain ⟨hn, h2, _⟩ := mem_B.mp hz
+    exact mem_B.mpr ⟨hg.1.le hn, h2, fixed hz⟩
+  have all_fixed (T : Subgroup P) (ht : w.Intermediate T) :
+      w.W ≤ centralizer (T : Set P) := by
+    by_cases h : B T ≤ w.N
+    · have sub : B T ≤ w.W := by
+        intro z hz
+        exact mem_B.mpr ⟨h hz, (mem_B.mp hz).2.1, centralizer_le ht.1.le (mem_B.mp hz).2.2⟩
+      obtain ⟨e⟩ := w.overIso G T hg.1 hg.2 ht.1 ht.2
+      have eq := eq_of_le_of_card_ge sub
+        ((card_le_of_le wg).trans (centerRule.card_inside e).le)
+      exact fun _ hz => (mem_B.mp (eq.ge hz)).2.2
+    · have hi : B T ⊔ w.N ≤ T := sup_le (centerRule.inside_le T) ht.1.le
+      have prod := relIndex_mul_relIndex w.N (B T ⊔ w.N) T le_sup_right hi
+      rw [(w.index_line ht).1] at prod
+      have div : w.N.relIndex (B T ⊔ w.N) ∣ 2 := ⟨_, prod.symm⟩
+      rcases (Nat.dvd_prime Nat.prime_two).mp div with he | he
+      · exact (h (le_sup_left.trans (relIndex_eq_one.mp he))).elim
+      rw [he] at prod
+      have le : T ≤ B T ⊔ w.N := relIndex_eq_one.mp (by omega)
+      apply le_centralizer_iff.mpr
+      apply le.trans
+      refine sup_le ?_ (le_centralizer_iff.mp fun _ hz => (mem_B.mp hz).2.2)
+      exact fun _ hz => centralizer_le ((centerRule.inside_le w.N).trans ht.1.le)
+        (mem_B.mp hz).2.2
+  have zero : w.d ≤ 0 := by
+    apply w.lineMax_le
+    intro T ht
+    have le : w.W ≤ w.fixed T := le_inf le_rfl (all_fixed T ht)
+    rw [relIndex_eq_one.mpr le]
+    decide
+  omega
+
+private theorem gain (w : Witness P) (c : w.Branch 1 1) (hs : 2 ≤ w.s)
+    {A T : Subgroup P} (ht : T ≤ w.M) (hc : A ≤ centralizer (T : Set P)) :
+    w.N.relIndex T ≤ A.relIndex w.SD := by
+  have nz := rel_ne_zero A w.SD
+  by_cases tn : T ≤ w.N
+  · rw [relIndex_eq_one.mpr tn]
+    omega
+  have moved : w.N < T ⊔ w.N :=
+    ⟨le_sup_right, fun h => tn (le_sup_left.trans h)⟩
+  rw [← relIndex_sup_right]
+  by_cases plane : T ⊔ w.N = ⊤
+  · rw [plane, relIndex_top_right, w.indexN]
+    have full : T ⊔ w.D = w.M := by
+      apply le_antisymm (sup_le ht inf_le_left)
+      intro x hx
+      obtain ⟨t, ht', n, hn, rfl⟩ := mem_sup_of_normal_right.mp
+        (show x ∈ T ⊔ w.N by rw [plane]; exact mem_top _)
+      exact mul_mem (mem_sup_left ht') (mem_sup_right ⟨(w.M.mul_mem_cancel_left (ht ht')).mp hx, hn⟩)
+    have incl : A ⊓ w.SD ≤ w.U := by
+      intro z hz
+      obtain ⟨hD, h2, hZ⟩ := mem_B.mp hz.2
+      refine mem_B.mpr ⟨hD.1, h2, ?_⟩
+      have le : T ⊔ w.D ≤ centralizer ({z} : Set P) :=
+        sup_le (fun x hx => mem_centralizer_singleton_iff.mpr
+          (mem_centralizer_iff.mp (hc hz.1) x hx))
+          (fun x hx => mem_centralizer_singleton_iff.mpr
+          (mem_centralizer_iff.mp hZ x hx))
+      rw [full] at le
+      exact mem_centralizer_iff.mpr fun _ hx => mem_centralizer_singleton_iff.mp (le hx)
+    have hi := relIndex_le_of_le_left incl (rel_ne_zero _ w.SD)
+    rw [rel_inf_of_le le_rfl] at hi
+    exact ((Nat.le_log_iff_pow_le (by decide : 1 < 2)
+      (rel_ne_zero w.U w.SD)).mp hs).trans hi
+  · have hg : w.Intermediate (T ⊔ w.N) := ⟨moved, lt_top_iff_ne_top.mpr plane⟩
+    rw [(w.index_line hg).1]
+    by_contra! small
+    have sa : w.SD ≤ A := relIndex_eq_one.mp (by omega)
+    have ws : w.W ≤ w.SD := by
+      intro z hz
+      exact mem_B.mpr ⟨c.safe hz, (mem_B.mp hz).2.1, centralizer_le
+        (show (w.D : Set P) ⊆ w.N from fun _ h => h.2) (mem_B.mp hz).2.2⟩
+    apply line_moves w c.rank.2 hg
+    exact le_centralizer_iff.mpr (sup_le (le_centralizer_iff.mp (ws.trans (sa.trans hc)))
+      (le_centralizer_iff.mp fun _ hz => (mem_B.mp hz).2.2))
+
+private abbrev replace (w : Witness P) (A : Subgroup P) := (A ⊓ w.D) ⊔ w.SD
+
+private theorem replace_le (w : Witness P) (A : Subgroup P) : replace w A ≤ w.D :=
+  sup_le inf_le_right (centerRule.inside_le _)
+
+private theorem replace_commute (w : Witness P) {A T : Subgroup P}
+    (hc : A ≤ centralizer (T : Set P)) :
+    replace w A ≤ centralizer (replace w T : Set P) := by
+  have cent (X : Subgroup P) (hx : X ≤ w.D) : w.SD ≤ centralizer (X : Set P) :=
+    fun _ hz => centralizer_le hx (mem_B.mp hz).2.2
+  refine sup_le (le_centralizer_iff.mpr ?_) (cent _ (replace_le w T))
+  refine sup_le ?_ (cent _ inf_le_right)
+  exact (inf_le_left.trans (le_centralizer_iff.mp hc)).trans
+    (centralizer_le (show (↑(A ⊓ w.D) : Set P) ⊆ A from fun _ h => h.1))
+
+private theorem replace_bound (w : Witness P) (c : w.Branch 1 1) (hs : 2 ≤ w.s)
+    {A T : Subgroup P} (ha : A ≤ w.M) (ht : T ≤ w.M)
+    (hc : A ≤ centralizer (T : Set P)) :
+    Nat.card A * Nat.card T ≤ Nat.card (replace w A) * Nat.card (replace w T) := by
+  have loss (X : Subgroup P) (hx : X ≤ w.M) :
+      Nat.card ↥(X ⊓ w.D) * w.N.relIndex X = Nat.card X := by
+    have hi : w.D.relIndex X = w.N.relIndex X := by
+      rw [show w.D = w.N ⊓ w.M from inf_comm _ _, rel_inf_of_le hx]
+    rw [inf_comm X w.D, ← hi, card_inf_index]
+  have grow (X Y : Subgroup P) (hy : Y ≤ w.M) (hxy : X ≤ centralizer (Y : Set P)) :
+      Nat.card ↥(X ⊓ w.D) * w.N.relIndex Y ≤ Nat.card (replace w X) :=
+    (Nat.mul_le_mul_left _ (gain w c hs hy (inf_le_left.trans hxy))).trans
+      (growth (X ⊓ w.D) w.SD)
+  calc
+    _ = (Nat.card ↥(A ⊓ w.D) * w.N.relIndex T) *
+        (Nat.card ↥(T ⊓ w.D) * w.N.relIndex A) := by
+      rw [← loss A ha, ← loss T ht]
+      ac_rfl
+    _ ≤ _ := Nat.mul_le_mul (grow A T ht hc) (grow T A ha (le_centralizer_iff.mp hc))
+
+private theorem meet_le (w : Witness P) (c : w.Branch 1 1) (hs : 2 ≤ w.s) :
+    w.HM ⊓ w.D ≤ w.HD := by
+  obtain ⟨K, hk, hc, optM⟩ := cd_pair w.M
+  obtain ⟨L, hl, hd, optD⟩ := cd_pair w.D
+  have h₁ := (optM w.HD L ((CD.topRule.inside_le w.D).trans inf_le_left)
+    (hl.trans inf_le_left) hd).1
+  have h₂ := replace_bound w c hs (CD.topRule.inside_le w.M) hk hc
+  exact le_sup_left.trans ((optD _ _ (replace_le w w.HM) (replace_le w K)
+    (replace_commute w hc)).2 (h₁.trans h₂))
+
+end N18
+
 /-- [CLOSED-VERIFIED] c3/test1/report.md H5.5, H_M ∩ D = H_D and H_M ≰ D. -/
 theorem split_N18 (w : Witness P) (c : w.Branch 1 1) (hs : 2 ≤ w.s) :
     w.q = 2 ∨ w.q = 4 := by
-  sorry
+  have incl : w.N ⊓ w.HM ≤ w.HD := by
+    apply le_trans _ (N18.meet_le w c hs)
+    exact le_inf inf_le_right (le_inf (inf_le_right.trans (CD.topRule.inside_le w.M))
+      inf_le_left)
+  have bound := Subgroup.relIndex_le_of_le_left incl (rel_ne_zero _ w.HM)
+  rw [rel_inf_of_le le_rfl] at bound
+  have upper : w.q ≤ 4 := by
+    have hi := Subgroup.relIndex_le_of_le_right (show w.HM ≤ ⊤ from le_top)
+      (rel_ne_zero w.N _)
+    rw [Subgroup.relIndex_top_right, w.indexN] at hi
+    exact bound.trans hi
+  have ne : w.q ≠ 1 := fun he =>
+    c.moving ((Subgroup.relIndex_eq_one.mp he).trans (CD.topRule.inside_le w.D))
+  obtain ⟨k, hk⟩ := (w.two.to_subgroup w.HM).index (w.HD.subgroupOf w.HM)
+  change w.q = 2 ^ k at hk
+  have small : k ≤ 2 := by
+    have h := Nat.log_mono_right (b := 2) (hk.ge.trans upper)
+    rw [Nat.log_pow (by decide : 1 < 2)] at h
+    exact h
+  interval_cases k <;> simp_all
 
+namespace L16
+
+open Subgroup
+
+/- Work with commuting pairs in the ambient group. The join inequality shows
+that the largest maximizer is itself optimal, so an optimal pair in G has
+both coordinates inside cdH G. -/
+private abbrev C (X : Subgroup P) := centralizer (X : Set P)
+
+private theorem card_rel {X Y : Subgroup P} (h : X ≤ Y) :
+    Nat.card X * X.relIndex Y = Nat.card Y := by
+  apply Nat.eq_of_mul_eq_mul_right (Nat.pos_of_ne_zero (index_ne_zero_of_finite (H := Y)))
+  rw [mul_assoc, relIndex_mul_index h, card_mul_index, card_mul_index]
+
+private theorem card_inf (X Y : Subgroup P) :
+    Nat.card (X ⊓ Y : Subgroup P) * X.relIndex Y = Nat.card Y := by
+  simpa only [rel_inf_of_le (le_refl Y)] using
+    card_rel (show X ⊓ Y ≤ Y from inf_le_right)
+
+private theorem twice {X Y : Subgroup P} (h : X < Y) :
+    2 * Nat.card X ≤ Nat.card Y := by
+  have hn := rel_ne_zero X Y
+  have he : X.relIndex Y ≠ 1 := mt relIndex_eq_one.mp h.not_ge
+  rw [mul_comm]
+  exact (Nat.mul_le_mul_left _ (show 2 ≤ X.relIndex Y by omega)).trans_eq (card_rel h.le)
+
+private theorem join_bound (X Y : Subgroup P) :
+    Nat.card X * Nat.card Y ≤ Nat.card (X ⊔ Y : Subgroup P) * Nat.card (X ⊓ Y : Subgroup P) := by
+  have hi : X.relIndex Y ≤ X.relIndex (X ⊔ Y) :=
+    relIndex_le_of_le_right le_sup_right (rel_ne_zero _ _)
+  calc
+    _ = Nat.card X * X.relIndex Y * Nat.card (X ⊓ Y : Subgroup P) := by
+      rw [mul_assoc, mul_comm (X.relIndex Y), card_inf]
+    _ ≤ _ := Nat.mul_le_mul_right _ ((Nat.mul_le_mul_left _ hi).trans_eq (card_rel le_sup_left))
+
+private theorem maximal_join {X Y : Subgroup P} (hx : CD.MaximalWeight X)
+    (hy : CD.MaximalWeight Y) : CD.MaximalWeight (X ⊔ Y) := by
+  have c₁ : C X ⊓ C Y ≤ C (X ⊔ Y) :=
+    le_centralizer_iff.mpr (sup_le (le_centralizer_iff.mp inf_le_left)
+      (le_centralizer_iff.mp inf_le_right))
+  have c₂ : C X ⊔ C Y ≤ C (X ⊓ Y) :=
+    sup_le (centralizer_le (show (↑(X ⊓ Y : Subgroup P) : Set P) ⊆ X from fun _ h => h.1))
+      (centralizer_le (show (↑(X ⊓ Y : Subgroup P) : Set P) ⊆ Y from fun _ h => h.2))
+  have cp : Nat.card (C X) * Nat.card (C Y) ≤
+      Nat.card (C (X ⊔ Y)) * Nat.card (C (X ⊓ Y)) := by
+    rw [mul_comm (Nat.card (C (X ⊔ Y)))]
+    exact (join_bound _ _).trans (Nat.mul_le_mul (card_le_of_le c₂) (card_le_of_le c₁))
+  intro Z
+  apply Nat.le_of_mul_le_mul_right _ (show 0 < CD.weight Y from Nat.mul_pos Nat.card_pos Nat.card_pos)
+  calc
+    _ ≤ CD.weight X * CD.weight Y := Nat.mul_le_mul_right _ (hx Z)
+    _ ≤ CD.weight (X ⊔ Y) * CD.weight (X ⊓ Y) := by
+      unfold CD.weight
+      rw [mul_mul_mul_comm, mul_mul_mul_comm (Nat.card (X ⊔ Y : Subgroup P))]
+      exact Nat.mul_le_mul (join_bound X Y) cp
+    _ ≤ _ := Nat.mul_le_mul_left _ (hy _)
+
+private theorem greatest_max (G : Type) [Group G] [Finite G] :
+    CD.MaximalWeight (CD.greatest G) := by
+  obtain ⟨T, ht⟩ := Finite.exists_max (CD.weight (P := G))
+  let _ : Nonempty {X : Subgroup G // CD.MaximalWeight X} := ⟨⟨T, ht⟩⟩
+  obtain ⟨⟨X, hx⟩, hcard⟩ := Finite.exists_max
+    (fun X : {X : Subgroup G // CD.MaximalWeight X} => Nat.card X.val)
+  have eq : CD.greatest G = X := by
+    unfold CD.greatest
+    refine le_antisymm (iSup_le fun Y => iSup_le fun hy => ?_)
+      (le_iSup_of_le X (le_iSup_of_le hx le_rfl))
+    have e : X = X ⊔ Y := eq_of_le_of_card_ge le_sup_left (hcard ⟨_, maximal_join hx hy⟩)
+    exact le_sup_right.trans e.ge
+  rwa [eq]
+
+private abbrev mass (G : Subgroup P) := Nat.card (cdH G) * Nat.card (cdK G)
+
+private theorem mass_pos (G : Subgroup P) : 0 < mass G := Nat.mul_pos Nat.card_pos Nat.card_pos
+
+private theorem mass_eq (G : Subgroup P) : mass G = CD.weight (CD.greatest G) := by
+  unfold mass cdH cdK Rule.inside
+  rw [card_map_of_injective G.subtype_injective, card_map_of_injective G.subtype_injective]
+  rfl
+
+private theorem pair {X Y G : Subgroup P} (hx : X ≤ G) (hy : Y ≤ G) (hc : X ≤ C Y) :
+    Nat.card X * Nat.card Y ≤ mass G ∧
+    (mass G ≤ Nat.card X * Nat.card Y → X ≤ cdH G) := by
+  have sub : Y.subgroupOf G ≤ centralizer (X.subgroupOf G : Set G) := by
+    intro y h
+    exact mem_centralizer_iff.mpr fun x h' =>
+      Subtype.ext (mem_centralizer_iff.mp (le_centralizer_iff.mp hc h) _ h')
+  have b : Nat.card X * Nat.card Y ≤ CD.weight (X.subgroupOf G) := by
+    have a : Nat.card X = Nat.card (X.subgroupOf G) := by
+      simpa only [map_subgroupOf_eq_of_le hx] using
+        (show Nat.card ((X.subgroupOf G).map G.subtype) = _ from card_map_of_injective G.subtype_injective)
+    have d : Nat.card Y = Nat.card (Y.subgroupOf G) := by
+      simpa only [map_subgroupOf_eq_of_le hy] using
+        (show Nat.card ((Y.subgroupOf G).map G.subtype) = _ from card_map_of_injective G.subtype_injective)
+    exact Nat.mul_le_mul a.le (d.le.trans (card_le_of_le sub))
+  rw [mass_eq]
+  refine ⟨b.trans (greatest_max G _), fun h => ?_⟩
+  have hm : CD.MaximalWeight (X.subgroupOf G) :=
+    fun Z => (greatest_max G Z).trans (h.trans b)
+  have e : X.subgroupOf G ≤ CD.greatest G :=
+    le_iSup_of_le (X.subgroupOf G) (le_iSup_of_le hm le_rfl)
+  exact (map_subgroupOf_eq_of_le hx).ge.trans (map_mono e)
+
+private theorem hle (X : Subgroup P) : cdH X ≤ X := CD.topRule.inside_le X
+private theorem kle (X : Subgroup P) : cdK X ≤ X := CD.bottomRule.inside_le X
+
+private theorem k_eq (G : Subgroup P) : cdK G = G ⊓ C (cdH G) := by
+  apply le_antisymm
+  · refine le_inf (kle _) ?_
+    rintro _ ⟨x, hx, rfl⟩
+    apply mem_centralizer_iff.mpr
+    rintro _ ⟨y, hy, rfl⟩
+    exact congrArg G.subtype (mem_centralizer_iff.mp hx y hy)
+  · intro x hx
+    refine ⟨⟨x, hx.1⟩, mem_centralizer_iff.mpr ?_, rfl⟩
+    intro y hy
+    exact Subtype.ext (mem_centralizer_iff.mp hx.2 _ ⟨y, hy, rfl⟩)
+
+private theorem hc (G : Subgroup P) : cdH G ≤ C (cdK G) := by
+  rw [k_eq]
+  exact le_centralizer_iff.mpr inf_le_right
+
+private theorem h_eq (G : Subgroup P) : cdH G = G ⊓ C (cdK G) := by
+  have h := le_inf (hle G) (hc G)
+  exact le_antisymm h ((pair inf_le_left (kle G) inf_le_right).2
+    (Nat.mul_le_mul_right _ (card_le_of_le h)))
+
+private theorem bk (G : Subgroup P) : B G ≤ cdK G := by
+  rw [k_eq]
+  exact le_inf (centerRule.inside_le _) ((show B G ≤ C G from fun _ h =>
+    (mem_B.mp h).2.2).trans (centralizer_le (hle G)))
+
+private theorem mass_mono {X G : Subgroup P} (h : X ≤ G) : mass X ≤ mass G :=
+  (pair ((hle _).trans h) ((kle _).trans h) (hc X)).1
+
+private theorem h_mono {X G : Subgroup P} (h : X ≤ G) (m : mass G ≤ mass X) :
+    cdH X ≤ cdH G :=
+  (pair ((hle _).trans h) ((kle _).trans h) (hc X)).2 m
+
+private theorem kh (G : Subgroup P) : cdK G ≤ cdH G :=
+  (pair (kle G) (hle G) (le_centralizer_iff.mp (hc G))).2 (mul_comm _ _).le
+
+omit [Finite P] in
+private theorem sup_cent {X Y U V : Subgroup P}
+    (a : X ≤ C U) (b : X ≤ C V) (c : Y ≤ C U) (d : Y ≤ C V) :
+    X ⊔ Y ≤ C (U ⊔ V) :=
+  le_centralizer_iff.mpr (sup_le (le_centralizer_iff.mp (sup_le a c))
+    (le_centralizer_iff.mp (sup_le b d)))
+
+private theorem gain {X Y D W : Subgroup P} (idx : D.relIndex X ≤ 2)
+    (move : W ≤ Y → X ≤ D) :
+    Nat.card (D ⊓ Y : Subgroup P) * D.relIndex X ≤ Nat.card ((D ⊓ Y) ⊔ W : Subgroup P) := by
+  by_cases h : X ≤ D
+  · rw [relIndex_eq_one.mpr h, mul_one]
+    exact card_le_of_le le_sup_left
+  have lt : D ⊓ Y < (D ⊓ Y) ⊔ W :=
+    ⟨le_sup_left, fun e => h (move (le_sup_right.trans (e.trans inf_le_right)))⟩
+  exact (Nat.mul_le_mul_left _ idx).trans (by rw [mul_comm]; exact twice lt)
+
+-- Intersect both coordinates with D and adjoin W. Each loss of a factor
+-- of two on one side forces a gain of at least two on the other.
+private theorem replace_pair {G D W : Subgroup P} (hw : W ≤ D) (cw : W ≤ C D)
+    (hi : D.relIndex (cdH G) ≤ 2)
+    (move : ∀ X : Subgroup P, X ≤ G → W ≤ C X → X ≤ D) : mass G ≤ mass D := by
+  let X := cdH G
+  let Y := cdK G
+  have a := gain (Y := Y) (W := W) hi (fun h =>
+    move X (hle G) (h.trans (le_centralizer_iff.mp (hc G))))
+  have b := gain (X := Y) (Y := X) (D := D) (W := W)
+    ((relIndex_le_of_le_right (kh G) (rel_ne_zero _ _)).trans hi)
+    (fun h => move Y (kle G) (h.trans (hc G)))
+  have cc : D ⊓ X ≤ C (D ⊓ Y) := inf_le_right.trans ((hc G).trans
+    (centralizer_le (show (↑(D ⊓ Y : Subgroup P) : Set P) ⊆ Y from fun _ h => h.2)))
+  have co : (D ⊓ X) ⊔ W ≤ C ((D ⊓ Y) ⊔ W) :=
+    sup_cent cc (inf_le_left.trans (le_centralizer_iff.mp cw))
+      (le_centralizer_iff.mp (inf_le_left.trans (le_centralizer_iff.mp cw)))
+      (hw.trans (le_centralizer_iff.mp cw))
+  refine le_trans ?_ ((pair (sup_le inf_le_left hw) (sup_le inf_le_left hw) co).1)
+  refine le_trans ?_ (Nat.mul_le_mul b a)
+  change Nat.card X * Nat.card Y ≤ _
+  rw [← card_inf D X, ← card_inf D Y]
+  exact le_of_eq (by dsimp only [X, Y]; ac_rfl)
+
+private theorem line_gen (w : Witness P) {G X : Subgroup P} (g : w.Intermediate G)
+    (hx : X ≤ G) (hn : ¬ X ≤ w.N) : X ⊔ w.N = G := by
+  have sub : X ⊔ w.N ≤ G := sup_le hx g.1.le
+  have a := relIndex_mul_relIndex _ _ _ le_sup_right sub
+  rw [(w.index_line g).1] at a
+  have div : w.N.relIndex (X ⊔ w.N) ∣ 2 := ⟨_, a.symm⟩
+  rcases (Nat.dvd_prime Nat.prime_two).mp div with h | h
+  · exact (hn (le_sup_left.trans (relIndex_eq_one.mp h))).elim
+  · rw [h] at a
+    exact le_antisymm sub (relIndex_eq_one.mp (by omega))
+
+private theorem line_pair (w : Witness P) (hb : w.b = 2) (common : w.Common)
+    {I : Subgroup P} (ci : ∀ G, w.Intermediate G → cdK G = I) :
+    I ≤ w.N ∧ ∀ G, w.Intermediate G → cdH G ⊔ w.N = G := by
+  obtain ⟨G, H, g, h, gen⟩ := w.two_lines
+  have k (T : Subgroup P) (t : w.Intermediate T) : I ≤ T := (ci T t).ge.trans (kle T)
+  have ni : I ≤ w.N := by
+    by_contra hn
+    have eq := (line_gen w g (k G g) hn).symm.trans (line_gen w h (k H h) hn)
+    rw [eq, sup_idem] at gen
+    exact h.2.ne gen
+  refine ⟨ni, fun T t => line_gen w t (hle T) ?_⟩
+  intro stat
+  have all_stat (U : Subgroup P) (u : w.Intermediate U) : cdH U ≤ w.N := by
+    have e : cdH T ≤ cdH U := by
+      rw [h_eq U, common U T u t]
+      exact le_inf (stat.trans u.1.le) (hc T)
+    have eq : cdH T = cdH U :=
+      eq_of_le_of_card_ge e (CD.topRule.card_inside (w.overIso _ _ t.1 t.2 u.1 u.2).some).ge
+    exact eq.ge.trans stat
+  have b : w.b ≤ 1 := by
+    apply w.lineMax_le
+    intro U u
+    have sub := (ci U u).le.trans ni
+    have le := (pair (all_stat U u) sub (hc U)).2 (mass_mono u.1.le)
+    exact (relIndex_eq_one.mpr le).le
+  omega
+
+private theorem moving (w : Witness P) (hr : w.r = 1)
+    {I : Subgroup P} (ci : ∀ G, w.Intermediate G → cdK G = I)
+    (gen : ∀ G, w.Intermediate G → cdH G ⊔ w.N = G) :
+    ∀ X : Subgroup P, w.W ≤ C X → X ≤ w.N := by
+  have wn : w.W ≤ C w.N := fun _ h => (mem_B.mp h).2.2
+  have ne : ¬ w.W ≤ I := by
+    intro h
+    have wr : w.W ≤ w.R := by
+      intro z hz
+      refine mem_B.mpr ⟨mem_top _, (mem_B.mp hz).2.1, mem_centralizer_iff.mpr ?_⟩
+      intro x _
+      obtain ⟨G, g, hx⟩ := w.covered x
+      have central : G ≤ C w.W := by
+        rw [← gen G g]
+        exact sup_le (le_centralizer_iff.mp ((h.trans (ci G g).ge).trans
+          (le_centralizer_iff.mp (hc G)))) (le_centralizer_iff.mp wn)
+      exact (mem_centralizer_iff.mp (central hx) _ hz).symm
+    unfold Witness.r at hr
+    rw [relIndex_eq_one.mpr wr, Nat.log_one_right] at hr
+    contradiction
+  intro X hx x h
+  by_contra hn
+  obtain ⟨G, g, hxg⟩ := w.covered x
+  have cent : G ≤ C w.W := by
+    rw [← line_gen w g (show X ⊓ G ≤ G from inf_le_right)
+      (fun le => hn (le ⟨h, hxg⟩))]
+    exact sup_le (inf_le_left.trans (le_centralizer_iff.mp hx)) (le_centralizer_iff.mp wn)
+  apply ne
+  rw [← ci G g, k_eq]
+  exact le_inf ((centerRule.inside_le _).trans g.1.le)
+    (le_centralizer_iff.mpr ((hle _).trans cent))
+
+private theorem k_mono {X G : Subgroup P} (h : X ≤ G) (m : mass G ≤ mass X) :
+    cdK G ≤ cdK X := by
+  have a : cdK G ≤ C (cdH X) := le_centralizer_iff.mpr ((h_mono h m).trans (hc G))
+  have b : cdK X ⊔ cdK G ≤ C (cdH X) := sup_le (le_centralizer_iff.mp (hc X)) a
+  have p := (pair (sup_le ((kle X).trans h) (kle G)) ((hle X).trans h) b).1
+  have eq : cdK X = cdK X ⊔ cdK G := eq_of_le_of_card_ge le_sup_left
+    (Nat.le_of_mul_le_mul_right ((p.trans m).trans_eq (mul_comm _ _)) Nat.card_pos)
+  exact le_sup_right.trans eq.ge
+
+private theorem mass_iso {G H : Subgroup P} (e : G ≃* H) : mass G = mass H := by
+  unfold mass cdH cdK
+  rw [CD.topRule.card_inside e, CD.bottomRule.card_inside e]
+
+private theorem base (w : Witness P) (hm : ¬ w.HM ≤ w.D) (hq : w.q = 2)
+    (safe : w.W ≤ w.D) (mv : ∀ X : Subgroup P, w.W ≤ C X → X ≤ w.N) :
+    mass w.M = mass w.D ∧ w.D.relIndex w.HM = 2 ∧ Nat.card (cdK w.D) = 2 * Nat.card (cdK w.M) := by
+  have idx : w.D.relIndex w.HM = 2 := by
+    have le := relIndex_le_of_le_left (hle w.D) (rel_ne_zero _ w.HM)
+    have nz := rel_ne_zero w.D w.HM
+    have ne : w.D.relIndex w.HM ≠ 1 := mt relIndex_eq_one.mp hm
+    change w.HD.relIndex w.HM = 2 at hq
+    change w.D.relIndex w.HM ≤ w.HD.relIndex w.HM at le
+    omega
+  have c : w.W ≤ C w.D :=
+    le_centralizer_iff.mpr (inf_le_right.trans (le_centralizer_iff.mp
+      (show w.W ≤ C w.N from fun _ h => (mem_B.mp h).2.2)))
+  have m : mass w.M = mass w.D :=
+    le_antisymm (replace_pair safe c idx.le (fun X hx hc => le_inf hx (mv X hc)))
+      (mass_mono inf_le_left)
+  have h := card_rel (h_mono inf_le_left m.le)
+  change w.HD.relIndex w.HM = 2 at hq
+  rw [hq] at h
+  refine ⟨m, idx, Nat.eq_of_mul_eq_mul_left (show 0 < Nat.card w.HD from Nat.card_pos) ?_⟩
+  rw [← mul_assoc, h]
+  exact m.symm
+
+private theorem line_data (w : Witness P) {I : Subgroup P}
+    (ci : ∀ G, w.Intermediate G → cdK G = I)
+    (gen : ∀ G, w.Intermediate G → cdH G ⊔ w.N = G)
+    (mv : ∀ X : Subgroup P, w.W ≤ C X → X ≤ w.N)
+    {G : Subgroup P} (g : w.Intermediate G) :
+    mass G = mass w.N ∧ I ≤ cdK w.N ∧ cdK w.N = I ⊔ w.W ∧
+    Nat.card (cdK w.N) = 2 * Nat.card I := by
+  have idx : w.N.relIndex (cdH G) = 2 := by
+    rw [← relIndex_sup_right, gen _ g]
+    exact (w.index_line g).1
+  have wn : w.W ≤ C w.N := fun _ h => (mem_B.mp h).2.2
+  have m : mass G = mass w.N :=
+    le_antisymm (replace_pair (centerRule.inside_le _) wn idx.le (fun X _ => mv X))
+      (mass_mono g.1.le)
+  have ik := (ci G g).ge.trans (k_mono g.1.le m.le)
+  have nw : ¬ w.W ≤ I := by
+    intro h
+    have eq := relIndex_eq_one.mpr (mv _ ((h.trans (ci G g).ge).trans
+      (le_centralizer_iff.mp (hc G))))
+    omega
+  have t := twice (show I < I ⊔ w.W from
+    ⟨le_sup_left, fun h => nw (le_sup_right.trans h)⟩)
+  have hg : w.N ⊓ cdH G ≤ C (I ⊔ w.W) := by
+    apply le_centralizer_iff.mpr
+    apply sup_le
+    · rw [← ci G g]
+      exact le_centralizer_iff.mp (inf_le_right.trans (hc G))
+    · exact le_centralizer_iff.mp (inf_le_left.trans (le_centralizer_iff.mp wn))
+  have hn : w.N ⊓ cdH G ≤ w.HN := by
+    apply (pair inf_le_left ((sup_le ik (bk w.N)).trans (kle _)) hg).2
+    rw [← m]
+    unfold mass
+    rw [ci _ g, ← card_inf w.N (cdH G), idx, mul_assoc]
+    exact Nat.mul_le_mul_left _ t
+  have card : Nat.card (cdK w.N) ≤ 2 * Nat.card I := by
+    apply Nat.le_of_mul_le_mul_left _ (show 0 < Nat.card w.HN from Nat.card_pos)
+    change mass w.N ≤ _
+    rw [← m]
+    unfold mass
+    rw [ci _ g, ← card_inf w.N (cdH G), idx, mul_assoc]
+    exact Nat.mul_le_mul_right _ (card_le_of_le hn)
+  have le := sup_le ik (bk w.N)
+  exact ⟨m, ik, (eq_of_le_of_card_ge le (card.trans t)).symm,
+    le_antisymm card (t.trans (card_le_of_le le))⟩
+
+-- On the line containing H_M, the pair (H_M ⊔ H_N, K_M ⊓ K_N) optimizes.
+private theorem common_le (w : Witness P) (hm : ¬ w.HM ≤ w.D) {I : Subgroup P}
+    (md : mass w.M = mass w.D) (km : Nat.card (cdK w.D) = 2 * Nat.card (cdK w.M))
+    (ik : I ≤ cdK w.N)
+    {G : Subgroup P} (g : w.Intermediate G) (hg : w.HM ≤ G)
+    (mg : mass G = mass w.N) (ci : cdK G = I) : I ≤ cdK w.M := by
+  have mn := mass_iso w.iso.some
+  have nd := mn.symm.trans md
+  have kmd : cdK w.M ≤ cdK w.D := k_mono inf_le_left md.le
+  have knd : cdK w.N ≤ cdK w.D := k_mono inf_le_right nd.le
+  let J := cdK w.M ⊓ cdK w.N
+  have half : Nat.card (cdK w.N) ≤ 2 * Nat.card J := by
+    apply Nat.le_of_mul_le_mul_left _ (show 0 < Nat.card (cdK w.M) from Nat.card_pos)
+    have sub := card_le_of_le (sup_le kmd knd)
+    rw [km] at sub
+    refine (join_bound _ _).trans ((Nat.mul_le_mul_right _ sub).trans ?_)
+    rw [mul_comm 2, mul_assoc]
+  have large : 2 * Nat.card w.HN ≤ Nat.card (w.HM ⊔ w.HN : Subgroup P) :=
+    twice ⟨le_sup_right, fun e => hm (le_inf (hle _) (le_sup_left.trans (e.trans (hle _))))⟩
+  have commute : w.HM ⊔ w.HN ≤ C J := by
+    apply sup_le
+    · exact le_centralizer_iff.mp (inf_le_left.trans (le_centralizer_iff.mp (hc w.M)))
+    · exact le_centralizer_iff.mp (inf_le_right.trans (le_centralizer_iff.mp (hc w.N)))
+  have le : w.HM ⊔ w.HN ≤ cdH G := by
+    apply (pair (sup_le hg ((hle _).trans g.1.le))
+      (inf_le_right.trans ((kle _).trans g.1.le)) commute).2
+    rw [mg]
+    refine (Nat.mul_le_mul_left (Nat.card w.HN) half).trans ?_
+    rw [← mul_assoc, mul_comm (Nat.card w.HN)]
+    exact Nat.mul_le_mul_right _ large
+  rw [k_eq w.M]
+  refine le_inf (ik.trans (knd.trans ((kle _).trans inf_le_left))) ?_
+  rw [← ci]
+  exact le_centralizer_iff.mp (le_sup_left.trans (le.trans (hc G)))
+
+private theorem fixed_eq {X I : Subgroup P} (hi : I ≤ cdK X)
+    (hcard : Nat.card (cdK X) = 2 * Nat.card I) : X ⊓ C I = cdH X := by
+  have h : cdH X ≤ X ⊓ C I :=
+    le_inf (hle X) (le_centralizer_iff.mpr (hi.trans (le_centralizer_iff.mp (hc X))))
+  apply le_antisymm _ h
+  by_contra hn
+  have t := twice (lt_of_le_not_ge h hn)
+  apply hn
+  apply (pair inf_le_left (hi.trans (kle X)) inf_le_right).2
+  unfold mass
+  rw [hcard, ← mul_assoc, mul_comm (Nat.card (cdH X))]
+  exact Nat.mul_le_mul_right _ t
+
+-- Rather than choosing odd lifts, use C(I) directly: it projects onto P/N,
+-- and its intersections with M and N have equal orders, so it supplements both.
+private theorem supplements (w : Witness P) {I : Subgroup P}
+    (ci : ∀ G, w.Intermediate G → cdK G = I)
+    (gen : ∀ G, w.Intermediate G → cdH G ⊔ w.N = G)
+    (em : w.M ⊓ C I = w.HM) (en : w.N ⊓ C I = w.HN) :
+    w.N ⊔ C I = ⊤ ∧ w.M ⊔ C I = ⊤ := by
+  have n : w.N ⊔ C I = ⊤ := by
+    apply top_unique
+    intro x _
+    obtain ⟨G, g, hx⟩ := w.covered x
+    have le : G ≤ w.N ⊔ C I := by
+      rw [← gen G g, ← ci G g]
+      exact sup_le ((hc G).trans le_sup_right) le_sup_left
+    exact le hx
+  refine ⟨n, ?_⟩
+  have hi : w.N.relIndex (C I) = 4 := by
+    rw [← relIndex_sup_left, n, relIndex_top_right, w.indexN]
+  have h := (card_inf w.M (C I)).trans (card_inf w.N (C I)).symm
+  have iso : Nat.card w.HM = Nat.card w.HN := CD.topRule.card_inside w.iso.some
+  rw [em, en, iso, hi] at h
+  have idx := Nat.eq_of_mul_eq_mul_left Nat.card_pos h
+  have prod := relIndex_mul_index (show w.M ≤ w.M ⊔ C I from le_sup_left)
+  rw [relIndex_sup_left, idx, w.indexM] at prod
+  exact index_eq_one.mp (by omega)
+
+private def derivedK : Rule where
+  obj G _ _ := ⁅(⊤ : Subgroup G), CD.bottomRule.obj G⁆
+  transport := by
+    intro G H _ _ _ _ e
+    rw [map_commutator, CD.bottomRule.transport e, map_top_of_surjective _ e.surjective]
+
+private theorem derived_eq (G : Subgroup P) : derivedK.inside G = ⁅G, cdK G⁆ := by
+  change (⁅(⊤ : Subgroup G), CD.bottomRule.obj G⁆ : Subgroup G).map G.subtype = _
+  have t : (⊤ : Subgroup G).map G.subtype = G := by
+    apply le_antisymm (map_subtype_le _)
+    exact fun x hx => ⟨⟨x, hx⟩, mem_top _, rfl⟩
+  rw [map_commutator, t]
+  rfl
+
+omit [Finite P] in
+private theorem same_comm {T X I : Subgroup P} (h : X ≤ T)
+    (gen : ∀ z ∈ T, ∃ x ∈ X, ∃ y ∈ C I, x * y = z) : ⁅T, I⁆ = ⁅X, I⁆ := by
+  refine le_antisymm (commutator_le.mpr ?_) (commutator_mono h le_rfl)
+  intro z hz i hi
+  obtain ⟨x, hx, y, hy, rfl⟩ := gen z hz
+  have v := commutator_mem_commutator hx hi
+  rw [commutatorElement_def] at v ⊢
+  rw [mul_inv_rev, mul_assoc x y i, ← mem_centralizer_iff.mp hy _ hi,
+    ← mul_assoc x i y, mul_assoc (x * i) y, ← mul_assoc y, mul_inv_cancel, one_mul]
+  exact v
+
+omit [Finite P] in
+private theorem supplement_comm {X I : Subgroup P} [X.Normal] (gen : X ⊔ C I = ⊤) :
+    ⁅X, I⁆ = ⁅(⊤ : Subgroup P), I⁆ := by
+  exact (same_comm le_top fun z hz => mem_sup_of_normal_left.mp (gen.ge hz)).symm
+
+-- Thus [P,I] is the same characteristic subgroup [X,K_X] in both kernels
+-- and in each overgroup, contradicting minimality.
+private theorem descend (w : Witness P) (c : w.Branch 1 1) {I : Subgroup P}
+    (ci : ∀ G, w.Intermediate G → cdK G = I)
+    (kn : cdK w.N = I ⊔ w.W) (ik : I ≤ cdK w.M)
+    (em : w.M ⊓ C I = w.HM) (idx : w.D.relIndex w.HM = 2)
+    (n : w.N ⊔ C I = ⊤) (m : w.M ⊔ C I = ⊤) : False := by
+  let J := ⁅(⊤ : Subgroup P), I⁆
+  have ne : J ≠ ⊥ := by
+    intro eq
+    have top := commutator_eq_bot_iff_le_centralizer.mp eq
+    have t : w.HM = w.M := em.symm.trans (inf_eq_left.mpr (le_top.trans top))
+    rw [t, Witness.D, inf_comm, rel_inf_of_le le_rfl, ← relIndex_sup_right, c.full,
+      relIndex_top_right, w.indexN] at idx
+    contradiction
+  have dn : derivedK.inside w.N = J := by
+    rw [derived_eq, kn, commutator_comm]
+    have ce : w.W ≤ C w.N := fun _ h => (mem_B.mp h).2.2
+    have : w.W.Normal := centerRule.inside_normal w.N
+    have e : ⁅I ⊔ w.W, w.N⁆ = ⁅I, w.N⁆ := by
+      apply same_comm le_sup_left
+      intro z hz
+      obtain ⟨x, hx, y, hy, he⟩ := mem_sup_of_normal_right.mp hz
+      exact ⟨x, hx, y, ce hy, he⟩
+    rw [e, commutator_comm]
+    exact supplement_comm n
+  have dm : derivedK.inside w.M = J := by
+    have sub : J ≤ derivedK.inside w.M := by
+      rw [derived_eq]
+      exact (supplement_comm m).ge.trans (commutator_mono le_rfl ik)
+    exact (eq_of_le_of_card_ge sub ((derivedK.card_inside w.iso.some).trans
+      (congrArg (fun X : Subgroup P => Nat.card X) dn)).le).symm
+  apply descent w c.minimal derivedK derivedK J ne dm dn
+  intro G g
+  have : G.Normal := normal_of_index_eq_two (w.index_line g).2
+  rw [derived_eq, ci _ g]
+  exact supplement_comm (top_unique (n.ge.trans (sup_le_sup_right g.1.le _)))
+
+end L16
+
+open L16 in
 /-- [CLOSED-VERIFIED] c4/test1/report.md H2.8 ¶3–4: a line needs independent characters. -/
 theorem leaf_L16 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
     (common : w.Common) (hs : 2 ≤ w.s) (hq : w.q = 2) : False := by
-  sorry
+  obtain ⟨T, t, _⟩ := w.covered 1
+  let I := cdK T
+  have ci : ∀ G, w.Intermediate G → cdK G = I := fun G g => common G T g t
+  obtain ⟨_, gen⟩ := line_pair w hb common ci
+  have mv := moving w c.rank.1 ci gen
+  obtain ⟨md, idx, km⟩ := base w c.moving hq c.safe mv
+  have g : w.Intermediate (w.HM ⊔ w.N) := by
+    rcases w.imageM_cases c.moving with g | g
+    · exact g
+    rw [Witness.D, inf_comm, rel_inf_of_le (hle w.M), ← Subgroup.relIndex_sup_right, g,
+      Subgroup.relIndex_top_right, w.indexN] at idx
+    contradiction
+  obtain ⟨mg, ik, kn, nk⟩ := line_data w ci gen mv g
+  have im := common_le w c.moving md km ik g le_sup_left mg (ci _ g)
+  have em := fixed_eq im ((CD.bottomRule.card_inside w.iso.some).trans nk)
+  have en := fixed_eq ik nk
+  obtain ⟨n, m⟩ := supplements w ci gen em en
+  exact descend w c ci kn im em idx n m
 
 theorem split_N19 (w : Witness P) (c : w.Branch 1 1) :
     w.HN ≤ w.D ∨ w.HN ⊔ w.D = w.N ∨ w.imageN = 2 := w.imageN_cases c.full
 
+/-- If the greatest CD subgroup lies in an isomorphic subgroup, both coordinates
+of every optimal commuting pair transfer there, so the two extremes agree. -/
+private theorem cdH_eq_of_le_iso {X Y : Subgroup P} (e : Y ≃* X) (h : cdH X ≤ Y) :
+    cdH X = cdH Y := by
+  refine Subgroup.eq_of_le_of_card_ge ?_ (CD.topRule.card_inside e).le
+  let lift (A : Subgroup X) := (A.map X.subtype).subgroupOf Y
+  have lift_map (A : Subgroup X) (hA : CD.MaximalWeight A) :
+      (lift A).map Y.subtype = A.map X.subtype := by
+    have le : A ≤ CD.greatest X := le_iSup_of_le A (le_iSup_of_le hA le_rfl)
+    have sub : A.map X.subtype ≤ Y := (Subgroup.map_mono le).trans h
+    apply le_antisymm
+    · rintro _ ⟨x, hx, rfl⟩
+      exact hx
+    · intro x hx
+      exact ⟨⟨x, sub hx⟩, hx, rfl⟩
+  have lift_card (A : Subgroup X) (hA : CD.MaximalWeight A) :
+      Nat.card (lift A) = Nat.card A := by
+    have hc := congrArg (fun S : Subgroup P => Nat.card S) (lift_map A hA)
+    simpa only [Subgroup.card_map_of_injective Y.subtype_injective,
+      Subgroup.card_map_of_injective X.subtype_injective] using hc
+  change (CD.greatest X).map X.subtype ≤ (CD.greatest Y).map Y.subtype
+  unfold CD.greatest
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro A
+  rw [Subgroup.map_iSup]
+  apply iSup_le
+  intro hA
+  let C := Subgroup.centralizer (A : Set X)
+  have hC : CD.MaximalWeight C := by
+    intro Z
+    apply (hA Z).trans
+    have le : A ≤ Subgroup.centralizer (C : Set X) := by
+      intro a ha
+      exact Subgroup.mem_centralizer_iff.mpr fun c hc =>
+        (Subgroup.mem_centralizer_iff.mp hc a ha).symm
+    unfold CD.weight
+    rw [mul_comm (Nat.card C)]
+    exact Nat.mul_le_mul_right _ (Subgroup.card_le_of_le le)
+  have comm : lift C ≤ Subgroup.centralizer (lift A : Set Y) := by
+    intro c hc
+    apply Subgroup.mem_centralizer_iff.mpr
+    intro a ha
+    change Y.subtype a ∈ A.map X.subtype at ha
+    change Y.subtype c ∈ C.map X.subtype at hc
+    obtain ⟨x, hx, ex⟩ := Subgroup.mem_map.mp ha
+    obtain ⟨z, hz, ez⟩ := Subgroup.mem_map.mp hc
+    apply Y.subtype_injective
+    rw [map_mul, map_mul, ← ex, ← ez, ← map_mul, ← map_mul,
+      Subgroup.mem_centralizer_iff.mp hz x hx]
+  have maximal : CD.MaximalWeight (lift A) := by
+    intro Z
+    rw [← CD.weight_map e Z]
+    apply (hA _).trans
+    unfold CD.weight
+    rw [lift_card A hA]
+    exact Nat.mul_le_mul_left _ ((lift_card C hC).ge.trans (Subgroup.card_le_of_le comm))
+  rw [← lift_map A hA]
+  exact Subgroup.map_mono (le_iSup_of_le (lift A) (le_iSup_of_le maximal le_rfl))
+
 /-- [CLOSED-VERIFIED] c3/test1/report.md H5.5; c4/test1/report.md H2.3 interval lemma. -/
 theorem leaf_L17 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
     (common : w.Common) (hs : 2 ≤ w.s) (hq : w.q = 4) (trivial : w.HN ≤ w.D) : False := by
-  sorry
+  have eq : w.HN = w.HM := cdH_eq_of_le_iso w.iso.some (trivial.trans inf_le_left)
+  exact c.moving (eq.ge.trans trivial)
 
 /-- [OPEN] CASETREE O8, implicit gap after c4/test1/report.md H2.9: cyclic projection. -/
 theorem leaf_O8 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
@@ -929,7 +6828,8 @@ theorem leaf_O8 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
     False := by
   sorry
 
-/-- [OPEN] CASETREE O9, implicit gap after c3/test1/report.md H5.5: b = 2 plane transport. -/
+/-- [CLOSED-VERIFIED] L2/leaf_O9_draft.md, common-character obstruction;
+L2/leaf_O9_review.md §2, steps 1–8. -/
 theorem leaf_O9 (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 2)
     (common : w.Common) (hs : 2 ≤ w.s) (hq : w.q = 4) (middle : w.imageN = 2) :
     False := by

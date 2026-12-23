@@ -1,0 +1,10 @@
+SizeScreen([2000, 12]);
+LoadPackage("polycyclic");
+F := FreeGroup(6);
+col := SingleCollector(F, [2,2,4,2,2,2]);
+SetPower(col, 3, F.4);
+SetCommutator(col, 5, 2, F.6);
+SetCommutator(col, 6, 1, F.6);
+G := GroupByRwsNC(col);
+Print("size ", Size(G), " class ", NilpotencyClassOfGroup(G), " ab ", AbelianInvariants(G), " pc ", IsPcGroup(G), "\n");
+QUIT;

@@ -1,0 +1,12 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L2/leaf_O6_cdcheck.g:26
+            and ForAll(dX.opt, A -> A in dY.opt)
+                                         ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L2/leaf_O6_cdcheck.g:27
+            and Set(Filtered(dY.opt, A -> IsSubgroup(dX.H, A) and IsSubgroup(A, dX.K))) = Set(dX.opt)
+                                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L2/leaf_O6_cdcheck.g:27
+            and Set(Filtered(dY.opt, A -> IsSubgroup(dX.H, A) and IsSubgroup(A, dX.K))) = Set(dX.opt)
+                                                                                ^^
+order 16 tests 21 fails 0
+order 32 tests 186 fails 0
