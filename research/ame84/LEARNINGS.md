@@ -1105,3 +1105,5 @@ phases are excluded at full support. L4 is a gap: block rigidity and distance-th
 **search approach #11: full-support dyadic-phase states via L2's exact histogram test (L3)**. Spend about 49,136.
 
 **2026-12-23 ~02:40 Pacific: launched** proof-lane compute `63c704de` (k3-exclude: rank-0-style CNF using L1's k=3 structure, drat-checked; 240 minutes, limit 1,000) and **search approach #11** `efa1985e` (dyadic-phase full-support states via the exact L2/L3 test; 150 minutes, limit 1,500). The search lane restarts because the proof lane produced a materially new, exact finite formulation (L2/L3). Spend about 49,136 plus in-flight ≤2,500.
+
+**2026-12-23 03:22 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are the known ones. No hits. Dyadic-phase `efa1985e` at about 100 minutes: exact discrete families are far from AME (best max_err: parity-16 1.29, parity-8 1.51, plane-8 1.59); continuous release from them reaches 0.640–0.667, above 2√3−3. k3-exclude `63c704de` is running (see run.log). Spend about 49,136 plus in-flight.
