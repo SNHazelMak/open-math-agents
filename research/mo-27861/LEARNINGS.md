@@ -417,3 +417,10 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
     - P8 is drafted (34 kB).
   - **Upstream:** 404 / 200 control / API null, steps 0 / only #335764. No change.
   - GAP ag513–1023 PIDs are alive.
+- **Watchdog 22:58 PST:**
+  - Round 18 run 65b746f3 halted a 2nd time (19 agents, 3,952 cr). Resumed.
+  - **Interim verdicts:**
+    - **P8 ver1 correct:** no member of a 2-group cycle has order 2048, so all 2-group members are ≥ 4096. The 8 ties are at m=7, I = 128#170–178 with Z = (8,2), and are killed by |Z(A)| ≥ 32.
+    - A2 ver1 fixable, now revised. D1 quantifier repair; bounds unchanged.
+    - G1 and N3 ver1 correct.
+  - Upstream unchanged (404 / 200 / null / #335764 only). GAP PIDs alive.
