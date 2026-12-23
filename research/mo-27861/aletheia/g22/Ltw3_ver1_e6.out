@@ -1,0 +1,19 @@
+SELFTEST OK
+K=C2xC2 ab=[ 2, 2 ]
+# [ 4, 1 ]
+through 4 weak=1 agree=1 strict=0 non2=0 minGap=infinity skipped=0 ties=[  ]
+# [ 8, 1 ]
+# [ 8, 2 ]
+# [ 8, 3 ]
+through 8 weak=4 agree=1 strict=0 non2=0 minGap=infinity skipped=1 ties=[  ]
+# [ 16, 1 ]
+# [ 16, 3 ]
+# [ 16, 4 ]
+# [ 16, 5 ]
+# [ 16, 6 ]
+# [ 16, 7 ]
+# [ 16, 8 ]
+# [ 16, 9 ]
+# [ 16, 11 ]
+through 16 weak=13 agree=1 strict=0 non2=0 minGap=infinity skipped=8 ties=[  ]
+DONE OK

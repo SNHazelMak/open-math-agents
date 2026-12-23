@@ -1,0 +1,52 @@
+SELFTEST OK
+  Q=[ 32, 7 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 17,
+  crit3ok := 17,
+  noJ := 17,
+  nonH_gamma3fixed := 17 )
+third class>=3 group of order 32: [ 32, 8 ]
+  Q=[ 32, 8 ] class 3 N=[ 8, 3 ] actions 17 rec(
+  ZRinFplusOK := 34,
+  crit3ok := 34,
+  gamma3fixedOK := 17,
+  localCovers := 8,
+  noJ := 26,
+  nonH_gamma3fixed := 17,
+  out1OK := 17,
+  outputFequalsN := 17 )
+  Q=[ 32, 8 ] class 3 N=[ 8, 4 ] actions 12 rec(
+  ZRinFplusOK := 46,
+  crit3ok := 46,
+  gamma3fixedOK := 29,
+  localCovers := 13,
+  noJ := 33,
+  nonH_gamma3fixed := 17,
+  out1OK := 29,
+  outputFequalsN := 29 )
+  Q=[ 32, 8 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 49,
+  crit3ok := 49,
+  gamma3fixedOK := 29,
+  localCovers := 13,
+  noJ := 36,
+  nonH_gamma3fixed := 20,
+  out1OK := 29,
+  outputFequalsN := 29 )
+  Q=[ 32, 8 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 66,
+  crit3ok := 66,
+  gamma3fixedOK := 29,
+  localCovers := 13,
+  noJ := 53,
+  nonH_gamma3fixed := 37,
+  out1OK := 29,
+  outputFequalsN := 29 )
+CHECK4 DONE rec(
+  ZRinFplusOK := 66,
+  crit3ok := 66,
+  gamma3fixedOK := 29,
+  localCovers := 13,
+  noJ := 53,
+  nonH_gamma3fixed := 37,
+  out1OK := 29,
+  outputFequalsN := 29 )

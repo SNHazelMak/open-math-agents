@@ -1,0 +1,32 @@
+SELFTEST OK
+grp [ 54, 1 ] tot=0 strict=0 viol=0
+grp [ 54, 2 ] tot=1 strict=0 viol=0
+grp [ 54, 3 ] tot=9 strict=0 viol=0
+grp [ 54, 4 ] tot=15 strict=0 viol=0
+grp [ 54, 5 ] tot=24 strict=0 viol=0
+grp [ 54, 6 ] tot=29 strict=0 viol=0
+grp [ 54, 7 ] tot=35 strict=0 viol=0
+grp [ 54, 8 ] tot=39 strict=0 viol=0
+grp [ 54, 9 ] tot=44 strict=0 viol=0
+grp [ 54, 10 ] tot=69 strict=2 viol=0
+grp [ 54, 11 ] tot=85 strict=4 viol=0
+grp [ 54, 12 ] tot=102 strict=6 viol=0
+grp [ 54, 13 ] tot=122 strict=6 viol=0
+grp [ 54, 14 ] tot=131 strict=6 viol=0
+grp [ 54, 15 ] tot=144 strict=6 viol=0
+order 54 done tot=184 strict=32 eqBound=32 skips=71 second=0 viol=0
+grp [ 81, 1 ] tot=184 strict=32 viol=0
+grp [ 81, 2 ] tot=187 strict=32 viol=0
+grp [ 81, 3 ] tot=203 strict=36 viol=0
+grp [ 81, 4 ] tot=210 strict=40 viol=0
+grp [ 81, 5 ] tot=217 strict=44 viol=0
+grp [ 81, 6 ] tot=228 strict=46 viol=0
+grp [ 81, 7 ] tot=236 strict=48 viol=0
+grp [ 81, 8 ] tot=237 strict=49 viol=0
+grp [ 81, 9 ] tot=238 strict=50 viol=0
+grp [ 81, 10 ] tot=239 strict=51 viol=0
+grp [ 81, 11 ] tot=240 strict=52 viol=0
+grp [ 81, 12 ] tot=262 strict=74 viol=0
+grp [ 81, 13 ] tot=266 strict=78 viol=0
+grp [ 81, 14 ] tot=279 strict=91 viol=0
+grp [ 81, 15 ] tot=289 strict=101 viol=0

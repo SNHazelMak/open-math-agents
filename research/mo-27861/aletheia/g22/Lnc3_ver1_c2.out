@@ -1,0 +1,15 @@
+SELFTEST OK
+N=8 cumulative cases=24
+N=9 cumulative cases=51
+N=10 cumulative cases=105
+N=11 cumulative cases=195
+N=12 cumulative cases=273
+N=13 cumulative cases=297
+N=14 cumulative cases=327
+TOTAL cases=327 ratios=[ [ [ [ 16, 7 ], 4 ], 25 ], [ [ [ 16, 7 ], 8 ], 34 ], 
+  [ [ [ 16, 7 ], 16 ], 36 ], [ [ [ 16, 7 ], 32 ], 16 ], 
+  [ [ [ 16, 8 ], 4 ], 25 ], [ [ [ 16, 8 ], 8 ], 34 ], 
+  [ [ [ 16, 8 ], 16 ], 34 ], [ [ [ 16, 8 ], 32 ], 16 ], 
+  [ [ [ 16, 9 ], 4 ], 23 ], [ [ [ 16, 9 ], 8 ], 36 ], 
+  [ [ [ 16, 9 ], 16 ], 32 ], [ [ [ 16, 9 ], 32 ], 16 ] ] noninc=[  ]
+VER DONE

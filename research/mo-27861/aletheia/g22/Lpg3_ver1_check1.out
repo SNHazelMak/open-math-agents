@@ -1,0 +1,574 @@
+
+SELFTEST OK
+CASE [ 8, 2 ] p=2 a=2 d=2 r=2 s=1 t=1 cl=1 dimB=2 bound=2 strict=false drop=fa\
+lse aAut=2 |Aut|=8
+CASE [ 8, 3 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=2 dimB=2 bound=2 strict=false drop=fa\
+lse aAut=2 |Aut|=8
+TOTAL n=8 groups=2 ok=2 strict=0 droplocus=0 exact=2 exactdrops=0
+CASE [ 16, 3 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=2 dimB=4 bound=4 strict=true drop=fa\
+lse aAut=4 |Aut|=32
+CASE [ 16, 4 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=fa\
+lse aAut=4 |Aut|=32
+CASE [ 16, 5 ] p=2 a=2 d=2 r=2 s=1 t=1 cl=1 dimB=2 bound=2 strict=false drop=f\
+alse aAut=3 |Aut|=16
+CASE [ 16, 6 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=2 dimB=2 bound=2 strict=false drop=f\
+alse aAut=3 |Aut|=16
+CASE [ 16, 7 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=2 strict=false drop=f\
+alse aAut=3 |Aut|=32
+CASE [ 16, 8 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=2 strict=false drop=f\
+alse aAut=3 |Aut|=16
+CASE [ 16, 9 ] p=2 a=1 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=true drop=fa\
+lse aAut=3 |Aut|=32
+CASE [ 16, 11 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse aAut=4 |Aut|=64
+TOTAL n=16 groups=8 ok=8 strict=4 droplocus=0 exact=8 exactdrops=0
+CASE [ 32, 3 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=1 dimB=4 bound=4 strict=true drop=fa\
+lse aAut=5 |Aut|=128
+CASE [ 32, 4 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=fa\
+lse aAut=5 |Aut|=128
+CASE [ 32, 5 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=2 dimB=4 bound=4 strict=true drop=fa\
+lse aAut=5 |Aut|=64
+CASE [ 32, 6 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=3 strict=false drop=f\
+alse aAut=4 |Aut|=64
+CASE [ 32, 7 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=3 strict=false drop=f\
+alse aAut=4 |Aut|=128
+CASE [ 32, 8 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop=f\
+alse aAut=4 |Aut|=128
+CASE [ 32, 9 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=true drop=fa\
+lse aAut=5 |Aut|=64
+CASE [ 32, 10 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=64
+CASE [ 32, 11 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=2 strict=false drop=\
+false aAut=4 |Aut|=32
+CASE [ 32, 12 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=64
+CASE [ 32, 13 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=128
+CASE [ 32, 14 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=128
+CASE [ 32, 15 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop=\
+false aAut=4 |Aut|=64
+CASE [ 32, 16 ] p=2 a=2 d=2 r=2 s=1 t=1 cl=1 dimB=2 bound=2 strict=false drop=\
+false aAut=3 |Aut|=32
+CASE [ 32, 17 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=2 dimB=2 bound=2 strict=false drop=\
+false aAut=3 |Aut|=32
+CASE [ 32, 18 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=2 strict=false drop=\
+false aAut=3 |Aut|=128
+CASE [ 32, 19 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=2 strict=false drop=\
+false aAut=3 |Aut|=64
+CASE [ 32, 20 ] p=2 a=1 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=true drop=f\
+alse aAut=3 |Aut|=128
+CASE [ 32, 22 ] p=2 a=4 d=3 r=3 s=1 t=2 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=512
+CASE [ 32, 23 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=512
+CASE [ 32, 24 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=256
+CASE [ 32, 25 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=128
+CASE [ 32, 28 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=128
+CASE [ 32, 29 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=128
+CASE [ 32, 30 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=128
+CASE [ 32, 31 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=256
+CASE [ 32, 32 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=256
+CASE [ 32, 35 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse aAut=6 |Aut|=512
+CASE [ 32, 37 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=128
+CASE [ 32, 39 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=3 dimB=5 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=256
+CASE [ 32, 40 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=3 dimB=5 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=128
+CASE [ 32, 41 ] p=2 a=2 d=3 r=2 s=1 t=1 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse aAut=5 |Aut|=256
+CASE [ 32, 42 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=3 bound=3 strict=true drop=f\
+alse aAut=4 |Aut|=64
+CASE [ 32, 43 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse aAut=4 |Aut|=64
+CASE [ 32, 44 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=3 bound=3 strict=true drop=f\
+alse aAut=4 |Aut|=64
+TOTAL n=32 groups=35 ok=35 strict=26 droplocus=0 exact=35 exactdrops=0
+CASE [ 64, 3 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=fa\
+lse
+CASE [ 64, 4 ] p=2 a=4 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=false drop=f\
+alse
+CASE [ 64, 5 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=fa\
+lse
+CASE [ 64, 6 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=true drop=fa\
+lse
+CASE [ 64, 7 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=fa\
+lse
+CASE [ 64, 8 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=true drop=fa\
+lse
+CASE [ 64, 9 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=fa\
+lse
+CASE [ 64, 10 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 11 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 12 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 13 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 14 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 15 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 16 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 17 ] p=2 a=3 d=2 r=3 s=0 t=0 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 18 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=2 dimB=2 bound=2 strict=false drop=\
+true
+CASE [ 64, 20 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 21 ] p=2 a=3 d=2 r=3 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 22 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 23 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=false drop=\
+false
+CASE [ 64, 24 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 25 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop=\
+true
+CASE [ 64, 26 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=1 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 27 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 28 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=2 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 29 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 30 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=3 strict=false drop=\
+false
+CASE [ 64, 31 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=2 strict=false drop=\
+false
+CASE [ 64, 32 ] p=2 a=4 d=2 r=1 s=0 t=1 cl=4 dimB=4 bound=4 strict=false drop=\
+false
+CASE [ 64, 33 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop=\
+true
+CASE [ 64, 34 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false drop=\
+false
+CASE [ 64, 35 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop=\
+true
+CASE [ 64, 36 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false drop=\
+false
+CASE [ 64, 37 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 38 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=4 dimB=5 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 39 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 40 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=2 strict=false drop=\
+false
+CASE [ 64, 41 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=2 strict=false drop=\
+false
+CASE [ 64, 42 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false drop=\
+false
+CASE [ 64, 43 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 44 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 45 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 46 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 47 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 48 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 49 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 50 ] p=2 a=2 d=2 r=2 s=1 t=1 cl=1 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 51 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=2 dimB=2 bound=2 strict=false drop=\
+false
+CASE [ 64, 52 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=5 dimB=3 bound=2 strict=false drop=\
+false
+CASE [ 64, 53 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=5 dimB=3 bound=2 strict=false drop=\
+false
+CASE [ 64, 54 ] p=2 a=1 d=2 r=1 s=0 t=0 cl=5 dimB=2 bound=2 strict=true drop=f\
+alse
+CASE [ 64, 58 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 59 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 61 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 62 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 63 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 66 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 67 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 68 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 69 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 70 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 71 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 72 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 75 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 78 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 79 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 81 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop=f\
+alse
+CASE [ 64, 83 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=1 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 84 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 85 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 86 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 87 ] p=2 a=4 d=3 r=3 s=1 t=2 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 88 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 89 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 90 ] p=2 a=4 d=3 r=2 s=1 t=2 cl=3 dimB=5 bound=4 strict=false drop=\
+false
+CASE [ 64, 91 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false drop=\
+false
+CASE [ 64, 92 ] p=2 a=4 d=3 r=2 s=1 t=2 cl=3 dimB=5 bound=4 strict=false drop=\
+false
+CASE [ 64, 93 ] p=2 a=3 d=3 r=2 s=1 t=1 cl=3 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 64, 94 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false drop=\
+false
+CASE [ 64, 95 ] p=2 a=4 d=3 r=3 s=1 t=2 cl=3 dimB=7 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 96 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 97 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 98 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 99 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=6 strict=true drop=f\
+alse
+CASE [ 64, 100 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 101 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=3 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 64, 102 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 64, 103 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 104 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 105 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 106 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 107 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 108 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 109 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 110 ] p=2 a=3 d=3 r=2 s=1 t=1 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 64, 111 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=3 bound=3 strict=false drop\
+=false
+CASE [ 64, 112 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 113 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 114 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 115 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 116 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 117 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 118 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 119 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 120 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 121 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 122 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 123 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 124 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=true drop=\
+false
+CASE [ 64, 125 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=true drop=\
+false
+CASE [ 64, 127 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=2 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 128 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 129 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 130 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 131 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 132 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 133 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 134 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=3 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 64, 135 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false drop\
+=false
+CASE [ 64, 136 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=3 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 64, 137 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=true drop=\
+false
+CASE [ 64, 140 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 141 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 142 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 143 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 144 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 145 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 146 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 147 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 148 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 149 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 150 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 151 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 152 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false drop\
+=false
+CASE [ 64, 153 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false drop\
+=false
+CASE [ 64, 154 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=true drop=\
+false
+CASE [ 64, 155 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 156 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 157 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 158 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 159 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 160 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 161 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 162 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 163 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 164 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 165 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 166 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 167 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 168 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 169 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 170 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 171 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 172 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 173 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 174 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 175 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 176 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 177 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 178 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 179 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 180 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 181 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 182 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 184 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=2 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 64, 186 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=4 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 64, 187 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=4 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 64, 188 ] p=2 a=2 d=3 r=2 s=1 t=1 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 64, 189 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=true drop=\
+false
+CASE [ 64, 190 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 64, 191 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=true drop=\
+false
+CASE [ 64, 195 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 196 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 199 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 203 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 204 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 205 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 206 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 207 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 208 ] p=2 a=3 d=4 r=3 s=1 t=1 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 210 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 212 ] p=2 a=3 d=4 r=3 s=1 t=1 cl=2 dimB=9 bound=9 strict=true drop=\
+false
+CASE [ 64, 213 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 214 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 215 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 216 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 217 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 218 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 219 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 220 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 221 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 222 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 223 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 225 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 226 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 227 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 228 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 232 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 233 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 234 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 235 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 236 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 237 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 240 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 243 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 244 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true drop=\
+false
+CASE [ 64, 253 ] p=2 a=3 d=4 r=2 s=1 t=2 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 254 ] p=2 a=4 d=4 r=2 s=1 t=3 cl=3 dimB=7 bound=6 strict=true drop=\
+false
+CASE [ 64, 255 ] p=2 a=3 d=4 r=2 s=1 t=2 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 64, 256 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+TOTAL n=64 groups=210 ok=210 strict=178 droplocus=4 exact=0 exactdrops=0
+CASE [ 729, 31 ] p=3 a=3 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop\
+=true
+CASE [ 729, 41 ] p=3 a=3 d=2 r=2 s=0 t=1 cl=4 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 729, 46 ] p=3 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop\
+=true
+CASE [ 729, 50 ] p=3 a=3 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 729, 53 ] p=3 a=3 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 729, 69 ] p=3 a=4 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=3 strict=false drop\
+=true
+CASE [ 729, 90 ] p=3 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop\
+=true
+CASE [ 729, 92 ] p=3 a=2 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop\
+=false
+CASE [ 729, 135 ] p=3 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 729, 173 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 178 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 181 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 183 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 184 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 186 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 209 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 211 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 213 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 215 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 224 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 232 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 234 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 351 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 361 ] p=3 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 362 ] p=3 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 729, 363 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 377 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 729, 387 ] p=3 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+TOTAL n=729 groups=28 ok=28 strict=23 droplocus=4 exact=0 exactdrops=0
+DONE

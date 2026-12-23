@@ -1,0 +1,3 @@
+SELFTEST OK
+order 8 done tot=30 strict=10 eqBound=10 skips=0 second=30 viol=0
+order 12 done tot=59 strict=10 eqBound=10 skips=0 second=59 viol=0

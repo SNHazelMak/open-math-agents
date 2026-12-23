@@ -1,0 +1,274 @@
+SELFTEST OK
+  Q=[ 16, 7 ] class 3 N=[ 8, 3 ] actions 15 rec(
+  ZRinFplusOK := 15,
+  crit3ok := 15,
+  gamma3fixedOK := 15,
+  localCovers := 6,
+  noJ := 9,
+  out1OK := 15,
+  outputFequalsN := 15 )
+  Q=[ 16, 7 ] class 3 N=[ 8, 4 ] actions 10 rec(
+  ZRinFplusOK := 25,
+  crit3ok := 25,
+  gamma3fixedOK := 25,
+  localCovers := 9,
+  noJ := 16,
+  out1OK := 25,
+  outputFequalsN := 25 )
+  Q=[ 16, 7 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 28,
+  crit3ok := 28,
+  gamma3fixedOK := 25,
+  localCovers := 9,
+  noJ := 19,
+  nonH_gamma3fixed := 3,
+  out1OK := 25,
+  outputFequalsN := 25 )
+  Q=[ 16, 7 ] class 3 N=[ 8, 2 ] actions 15 rec(
+  ZRinFplusOK := 43,
+  crit3ok := 43,
+  gamma3fixedOK := 25,
+  localCovers := 9,
+  noJ := 34,
+  nonH_gamma3fixed := 18,
+  out1OK := 25,
+  outputFequalsN := 25 )
+  Q=[ 16, 8 ] class 3 N=[ 8, 3 ] actions 15 rec(
+  ZRinFplusOK := 58,
+  crit3ok := 58,
+  gamma3fixedOK := 40,
+  localCovers := 15,
+  noJ := 43,
+  nonH_gamma3fixed := 18,
+  out1OK := 40,
+  outputFequalsN := 40 )
+  Q=[ 16, 8 ] class 3 N=[ 8, 4 ] actions 10 rec(
+  ZRinFplusOK := 68,
+  crit3ok := 68,
+  gamma3fixedOK := 50,
+  localCovers := 18,
+  noJ := 50,
+  nonH_gamma3fixed := 18,
+  out1OK := 50,
+  outputFequalsN := 50 )
+  Q=[ 16, 8 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 71,
+  crit3ok := 71,
+  gamma3fixedOK := 50,
+  localCovers := 18,
+  noJ := 53,
+  nonH_gamma3fixed := 21,
+  out1OK := 50,
+  outputFequalsN := 50 )
+  Q=[ 16, 8 ] class 3 N=[ 8, 2 ] actions 15 rec(
+  ZRinFplusOK := 86,
+  crit3ok := 86,
+  gamma3fixedOK := 50,
+  localCovers := 18,
+  noJ := 68,
+  nonH_gamma3fixed := 36,
+  out1OK := 50,
+  outputFequalsN := 50 )
+  Q=[ 16, 9 ] class 3 N=[ 8, 3 ] actions 15 rec(
+  ZRinFplusOK := 101,
+  crit3ok := 101,
+  gamma3fixedOK := 65,
+  localCovers := 24,
+  noJ := 77,
+  nonH_gamma3fixed := 36,
+  out1OK := 65,
+  outputFequalsN := 65 )
+  Q=[ 16, 9 ] class 3 N=[ 8, 4 ] actions 10 rec(
+  ZRinFplusOK := 111,
+  crit3ok := 111,
+  gamma3fixedOK := 75,
+  localCovers := 27,
+  noJ := 84,
+  nonH_gamma3fixed := 36,
+  out1OK := 75,
+  outputFequalsN := 75 )
+  Q=[ 16, 9 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 114,
+  crit3ok := 114,
+  gamma3fixedOK := 75,
+  localCovers := 27,
+  noJ := 87,
+  nonH_gamma3fixed := 39,
+  out1OK := 75,
+  outputFequalsN := 75 )
+  Q=[ 16, 9 ] class 3 N=[ 8, 2 ] actions 15 rec(
+  ZRinFplusOK := 129,
+  crit3ok := 129,
+  gamma3fixedOK := 75,
+  localCovers := 27,
+  noJ := 102,
+  nonH_gamma3fixed := 54,
+  out1OK := 75,
+  outputFequalsN := 75 )
+  Q=[ 32, 6 ] class 3 N=[ 8, 3 ] actions 17 rec(
+  ZRinFplusOK := 146,
+  crit3ok := 146,
+  gamma3fixedOK := 92,
+  localCovers := 35,
+  noJ := 111,
+  nonH_gamma3fixed := 54,
+  out1OK := 92,
+  outputFequalsN := 92 )
+  Q=[ 32, 6 ] class 3 N=[ 8, 4 ] actions 12 rec(
+  ZRinFplusOK := 158,
+  crit3ok := 158,
+  gamma3fixedOK := 104,
+  localCovers := 40,
+  noJ := 118,
+  nonH_gamma3fixed := 54,
+  out1OK := 104,
+  outputFequalsN := 104 )
+  Q=[ 32, 6 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 161,
+  crit3ok := 161,
+  gamma3fixedOK := 104,
+  localCovers := 40,
+  noJ := 121,
+  nonH_gamma3fixed := 57,
+  out1OK := 104,
+  outputFequalsN := 104 )
+  Q=[ 32, 6 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 178,
+  crit3ok := 178,
+  gamma3fixedOK := 104,
+  localCovers := 40,
+  noJ := 138,
+  nonH_gamma3fixed := 73,
+  nonH_gamma3moved := 1,
+  out1OK := 104,
+  outputFequalsN := 104 )
+  Q=[ 32, 7 ] class 3 N=[ 8, 3 ] actions 17 rec(
+  ZRinFplusOK := 195,
+  crit3ok := 195,
+  gamma3fixedOK := 121,
+  localCovers := 48,
+  noJ := 147,
+  nonH_gamma3fixed := 73,
+  nonH_gamma3moved := 1,
+  out1OK := 121,
+  outputFequalsN := 121 )
+  Q=[ 32, 7 ] class 3 N=[ 8, 4 ] actions 12 rec(
+  ZRinFplusOK := 207,
+  crit3ok := 207,
+  gamma3fixedOK := 133,
+  localCovers := 53,
+  noJ := 154,
+  nonH_gamma3fixed := 73,
+  nonH_gamma3moved := 1,
+  out1OK := 133,
+  outputFequalsN := 133 )
+  Q=[ 32, 7 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 210,
+  crit3ok := 210,
+  gamma3fixedOK := 133,
+  localCovers := 53,
+  noJ := 157,
+  nonH_gamma3fixed := 76,
+  nonH_gamma3moved := 1,
+  out1OK := 133,
+  outputFequalsN := 133 )
+  Q=[ 32, 7 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 227,
+  crit3ok := 227,
+  gamma3fixedOK := 133,
+  localCovers := 53,
+  noJ := 174,
+  nonH_gamma3fixed := 93,
+  nonH_gamma3moved := 1,
+  out1OK := 133,
+  outputFequalsN := 133 )
+  Q=[ 32, 8 ] class 3 N=[ 8, 3 ] actions 17 rec(
+  ZRinFplusOK := 244,
+  crit3ok := 244,
+  gamma3fixedOK := 150,
+  localCovers := 61,
+  noJ := 183,
+  nonH_gamma3fixed := 93,
+  nonH_gamma3moved := 1,
+  out1OK := 150,
+  outputFequalsN := 150 )
+  Q=[ 32, 8 ] class 3 N=[ 8, 4 ] actions 12 rec(
+  ZRinFplusOK := 256,
+  crit3ok := 256,
+  gamma3fixedOK := 162,
+  localCovers := 66,
+  noJ := 190,
+  nonH_gamma3fixed := 93,
+  nonH_gamma3moved := 1,
+  out1OK := 162,
+  outputFequalsN := 162 )
+  Q=[ 32, 8 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 259,
+  crit3ok := 259,
+  gamma3fixedOK := 162,
+  localCovers := 66,
+  noJ := 193,
+  nonH_gamma3fixed := 96,
+  nonH_gamma3moved := 1,
+  out1OK := 162,
+  outputFequalsN := 162 )
+  Q=[ 32, 8 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 276,
+  crit3ok := 276,
+  gamma3fixedOK := 162,
+  localCovers := 66,
+  noJ := 210,
+  nonH_gamma3fixed := 113,
+  nonH_gamma3moved := 1,
+  out1OK := 162,
+  outputFequalsN := 162 )
+p=2 DONE rec(
+  ZRinFplusOK := 276,
+  crit3ok := 276,
+  gamma3fixedOK := 162,
+  localCovers := 66,
+  noJ := 210,
+  nonH_gamma3fixed := 113,
+  nonH_gamma3moved := 1,
+  out1OK := 162,
+  outputFequalsN := 162 )
+  Q=[ 81, 7 ] class 3 N=[ 27, 3 ] actions 25 rec(
+  ZRinFplusOK := 301,
+  crit3ok := 301,
+  gamma3fixedOK := 187,
+  localCovers := 66,
+  noJ := 210,
+  nonH_gamma3fixed := 113,
+  nonH_gamma3moved := 1,
+  out1OK := 187,
+  outputFequalsN := 186 )
+  Q=[ 81, 7 ] class 3 N=[ 27, 4 ] actions 56 rec(
+  ZRinFplusOK := 357,
+  crit3ok := 357,
+  gamma3fixedOK := 243,
+  localCovers := 66,
+  noJ := 210,
+  nonH_gamma3fixed := 113,
+  nonH_gamma3moved := 1,
+  out1OK := 243,
+  outputFequalsN := 242 )
+  Q=[ 81, 7 ] class 3 N=[ 9, 2 ] actions 4 rec(
+  ZRinFplusOK := 361,
+  crit3ok := 361,
+  gamma3fixedOK := 243,
+  localCovers := 66,
+  noJ := 210,
+  nonH_gamma3fixed := 117,
+  nonH_gamma3moved := 1,
+  out1OK := 243,
+  outputFequalsN := 242 )
+  Q=[ 81, 8 ] class 3 N=[ 27, 3 ] actions 25 rec(
+  ZRinFplusOK := 386,
+  crit3ok := 386,
+  gamma3fixedOK := 268,
+  localCovers := 66,
+  noJ := 210,
+  nonH_gamma3fixed := 117,
+  nonH_gamma3moved := 1,
+  out1OK := 268,
+  outputFequalsN := 266 )

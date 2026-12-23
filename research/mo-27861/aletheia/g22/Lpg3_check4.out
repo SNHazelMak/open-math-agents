@@ -1,0 +1,37 @@
+SELFTEST OK
+CASE [ 128, 59 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop\
+=true aAut=5 |Aut|=512
+CASE [ 128, 74 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop\
+=true aAut=5 |Aut|=512
+CASE [ 128, 110 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=512
+CASE [ 128, 116 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=2048
+CASE [ 128, 146 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=256
+CASE [ 128, 60 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop\
+=true aAut=5 |Aut|=512
+CASE [ 128, 72 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop\
+=true aAut=5 |Aut|=512
+CASE [ 128, 117 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=2048
+CASE [ 128, 120 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=1024
+CASE [ 128, 123 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false dro\
+p=true aAut=6 |Aut|=1024
+CASE [ 128, 141 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=1024
+CASE [ 128, 144 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=512
+CASE [ 128, 121 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=1024
+CASE [ 128, 124 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false dro\
+p=true aAut=6 |Aut|=1024
+CASE [ 128, 127 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false dro\
+p=true aAut=6 |Aut|=512
+CASE [ 128, 136 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=256
+CASE [ 128, 139 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true aAut=5 |Aut|=512
+TOTAL n=128 groups=17 ok=17 strict=0 droplocus=17 exact=17 exactdrops=0
+DONE

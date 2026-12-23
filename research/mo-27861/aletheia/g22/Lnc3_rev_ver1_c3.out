@@ -1,0 +1,14 @@
+
+SELFTEST OK
+N=1 cumulative cases=0
+N=2 cumulative cases=96
+N=3 cumulative cases=144
+N=4 cumulative cases=240
+N=5 cumulative cases=288
+TOTAL cases=288 ratios=[ [ [ [ 81, 7 ], 9 ], 24 ], [ [ [ 81, 7 ], 18 ], 40 ], 
+  [ [ [ 81, 7 ], 54 ], 8 ], [ [ [ 81, 8 ], 9 ], 24 ], 
+  [ [ [ 81, 8 ], 18 ], 46 ], [ [ [ 81, 8 ], 54 ], 2 ], 
+  [ [ [ 81, 9 ], 9 ], 24 ], [ [ [ 81, 9 ], 18 ], 42 ], 
+  [ [ [ 81, 9 ], 54 ], 6 ], [ [ [ 81, 10 ], 9 ], 24 ], 
+  [ [ [ 81, 10 ], 18 ], 48 ] ] noninc=[  ]
+VER DONE

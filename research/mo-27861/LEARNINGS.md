@@ -502,3 +502,16 @@ L2p2 (class<=2 without cyclic centre + class induction; opus gen), L2c2 (non-inc
   - Class two enters Lnp2 only through the twisted section psi_q(n s(x)) = n s(q x q^-1). It is an automorphism only if the conjugation action alpha of s(Q) on N kills Q'. Cycle 3 targets exactly that step.
 - L_two and L_odd are the core of the original MO question (p-group towers). Two cycles each gave only subclass theorems. I'm deprioritising them for proof attempts; only cheap counterexample probes from now on.
 - Lesson: per-leaf parallel cycles produced the first *unbounded* structural theorem (Lnp2) since the R_direct reduction. Asking for "strictly monotone integer along the orbit" (descent) is the productive brief shape for periodicity problems. Gain/size bounds alone were not.
+
+### Per-leaf cycle 3 result (gen 22 5b8ffc3b, 3893 cr, 21 agents; completed 2026-12-23 ~07:40 PST)
+| task | leaf/dir | verdict | content |
+|---|---|---|---|
+| Lnd3a | L_nondirect proof | correct | Lnp2 extended to ALL finite Q under hypothesis (H): a section s with [s(Q'),N]=1, [s(Q),Z(N)]=1. (H) propagates along T_Q, so one (H)-level forces the orbit direct. Open: an (H)-level must exist over class>=3 Q |
+| Lnd3b | L_nondirect proof | correct | integer m_p (largest elementary E<=N with pi(C_P(E))=Q): |V| m_p(pi+) >= |V|^d m_p(pi). Periodic, d>=2 => p does not divide |Z(P) cap N|; periodic p-group covers of noncyclic p-groups have trivial kernel |
+| Lnc3 | L_nondirect cex | correct (negative) | 2,637 covers with class>=3 quotient (|P| 32,64,243,729): all strictly increasing; ratios >= 4 (p=2), 9 (p=3) |
+| **Ltw3** | L_twist proof | **correct** | **L_twist reduces to L_odd.** Binary elementary rank a is weakly increasing along F_A and strictly increasing at nonabelian 2-groups (centre-fixing involutory shift), so no nonconstant twisted 2-orbit; the 2-part is <= C2, Hom(A,Z(T)) trivial, and the odd Hall part has an ordinary periodic tower |
+| Lpg3 | L_two/L_odd proof | correct | p-rank (A)-(D): a(Aut P) >= a + (t-s-1) r and >= (d-s) r; drop locus Delta; a nonconstant orbit meets Delta or is constant-rank and non-strict. Not a closure |
+
+**Metric: sorries 4 -> 4 (flat round 3/5)**, but Ltw3 is a verified *reduction* L_twist => L_odd. Formalising it as `twist_to_odd` (new stub lean/stubs/twist_to_odd.lean, meta-tested: sorried file typechecks, gate FAILs on sorry) closes the L_twist sorry. **Nexus round 23 launched: run 3bc053df**, 3 parallel routes (A literal / B Sylow-wise / C 2-orbit lemma first), models gpt-6.3-astra, claude-opus-5.5, mai-code-2. A gate PASS gives sorries 4 -> 3.
+- Lesson (confirmed again): elementary-rank potentials (Lop2, Ltw3, Lpg3) plus an explicit *strictness witness* (a centre-fixing outer involution) are the working descent shape. Ltw3 succeeded where Ltw2's order/Inn budgets failed because rank is monotone while order is not.
+- Upstream check 07:01: raw 404 / control 200 / API solution null / desk board empty / only #335764 (unchanged).

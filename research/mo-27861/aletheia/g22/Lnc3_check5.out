@@ -1,0 +1,8 @@
+SELFTEST OK
+BASE [ 16, 7 ] quotientsToD8=1
+CASE 1 Q=[ 16, 7 ] P=[ 128, 351 ] |P|=128 moversQPrime=2 |R|=32 gain=2 Rpgroup=true
+BASE [ 16, 8 ] quotientsToD8=1
+CASE 2 Q=[ 16, 8 ] P=[ 128, 361 ] |P|=128 moversQPrime=2 |R|=32 gain=2 Rpgroup=true
+BASE [ 16, 9 ] quotientsToD8=1
+CASE 3 Q=[ 16, 9 ] P=[ 128, 364 ] |P|=128 moversQPrime=2 |R|=32 gain=2 Rpgroup=true
+LNC3 CHECK5 PASS cases=3

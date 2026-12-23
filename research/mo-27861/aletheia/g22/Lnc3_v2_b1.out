@@ -1,0 +1,18 @@
+SELFTEST OK
+N=1 |Aut|=8 cumulative=0
+N=2 |Aut|=96 cumulative=36
+N=3 |Aut|=32 cumulative=72
+N=4 |Aut|=32 cumulative=108
+N=5 |Aut|=16 cumulative=132
+N=6 |Aut|=16 cumulative=156
+N=7 |Aut|=32 cumulative=183
+N=8 |Aut|=16 cumulative=207
+N=9 |Aut|=32 cumulative=234
+N=10 |Aut|=192 cumulative=288
+TOTAL 288 freq [ [ [ [ 16, 7 ], 4 ], 42 ], [ [ [ 16, 7 ], 8 ], 40 ], 
+  [ [ [ 16, 7 ], 16 ], 16 ], [ [ [ 16, 7 ], 32 ], 2 ], 
+  [ [ [ 16, 8 ], 4 ], 42 ], [ [ [ 16, 8 ], 8 ], 37 ], 
+  [ [ [ 16, 8 ], 16 ], 15 ], [ [ [ 16, 8 ], 32 ], 2 ], 
+  [ [ [ 16, 9 ], 4 ], 38 ], [ [ [ 16, 9 ], 8 ], 38 ], 
+  [ [ [ 16, 9 ], 16 ], 14 ], [ [ [ 16, 9 ], 32 ], 2 ] ]
+DONE

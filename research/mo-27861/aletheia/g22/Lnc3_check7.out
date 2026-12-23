@@ -1,0 +1,26 @@
+SELFTEST OK
+NROW 1 cumulativeCases=0 minRatio=100000
+CASE 1 N=2 Q=[ 81, 7 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 2 N=2 Q=[ 81, 8 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 3 N=2 Q=[ 81, 9 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 4 N=2 Q=[ 81, 10 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+NROW 2 cumulativeCases=4 minRatio=18
+CASE 5 N=3 Q=[ 81, 7 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 6 N=3 Q=[ 81, 8 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 7 N=3 Q=[ 81, 9 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 8 N=3 Q=[ 81, 10 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+NROW 3 cumulativeCases=8 minRatio=18
+CASE 9 N=4 Q=[ 81, 7 ] H=[ 27, 3 ] |P|=2187 R=243 ratio=9
+CASE 10 N=4 Q=[ 81, 8 ] H=[ 27, 3 ] |P|=2187 R=243 ratio=9
+CASE 11 N=4 Q=[ 81, 9 ] H=[ 27, 3 ] |P|=2187 R=243 ratio=9
+CASE 12 N=4 Q=[ 81, 10 ] H=[ 27, 3 ] |P|=2187 R=243 ratio=9
+NROW 4 cumulativeCases=12 minRatio=9
+CASE 13 N=5 Q=[ 81, 7 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 14 N=5 Q=[ 81, 8 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+CASE 15 N=5 Q=[ 81, 9 ] H=[ 27, 3 ] |P|=2187 R=1458 ratio=54
+CASE 16 N=5 Q=[ 81, 10 ] H=[ 27, 3 ] |P|=2187 R=486 ratio=18
+NROW 5 cumulativeCases=16 minRatio=9
+SUMMARY odd splitDPrimeNontrivial cases=16 minimumRatio=9 nonincreasing=[  ]
+BASEPROFILE [ [ [ [ 81, 7 ], 9, true ], 1 ], [ [ [ 81, 7 ], 18, false ], 3 ], [ [ [ 81, 8 ], 9, true ], 1 ], [ [ [ 81, 8 ], 18, false ], 3 ], [ [ [ 81, 9 ], 9, true ], 1 ], 
+  [ [ [ 81, 9 ], 18, false ], 2 ], [ [ [ 81, 9 ], 54, false ], 1 ], [ [ [ 81, 10 ], 9, true ], 1 ], [ [ [ 81, 10 ], 18, false ], 3 ] ]
+LNC3 CHECK7 COMPLETE

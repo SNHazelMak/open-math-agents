@@ -1,0 +1,50 @@
+SELFTEST OK
+NROW 1 cumulativeCases=0 minGain=100000
+CASE 1 N=2 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5142 ] R=64 gain=2
+CASE 2 N=2 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5170 ] R=64 gain=2
+CASE 3 N=2 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5246 ] R=64 gain=2
+CASE 4 N=2 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5144 ] R=128 gain=3
+CASE 5 N=2 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5238 ] R=128 gain=3
+CASE 6 N=2 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5248 ] R=128 gain=3
+CASE 7 N=2 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 2287 ] R=128 gain=3
+CASE 8 N=2 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 2289 ] R=128 gain=3
+CASE 9 N=2 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 2285 ] R=128 gain=3
+CASE 10 N=2 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 3000 ] R=128 gain=3
+CASE 11 N=2 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 3002 ] R=128 gain=3
+CASE 12 N=2 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 3005 ] R=128 gain=3
+CASE 13 N=2 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5140 ] R=128 gain=3
+CASE 14 N=2 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5234 ] R=128 gain=3
+CASE 15 N=2 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5244 ] R=128 gain=3
+CASE 16 N=2 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5143 ] R=64 gain=2
+CASE 17 N=2 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5237 ] R=64 gain=2
+CASE 18 N=2 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5247 ] R=64 gain=2
+NROW 2 cumulativeCases=18 minGain=2
+CASE 19 N=3 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5139 ] R=64 gain=2
+CASE 20 N=3 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5233 ] R=64 gain=2
+CASE 21 N=3 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5241 ] R=64 gain=2
+CASE 22 N=3 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5136 ] R=64 gain=2
+CASE 23 N=3 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5164 ] R=64 gain=2
+CASE 24 N=3 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5240 ] R=64 gain=2
+CASE 25 N=3 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 2265 ] R=64 gain=2
+CASE 26 N=3 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 2263 ] R=64 gain=2
+CASE 27 N=3 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 2264 ] R=64 gain=2
+CASE 28 N=3 Q=[ 16, 7 ] H=[ 8, 3 ] P=[ 256, 5136 ] R=64 gain=2
+CASE 29 N=3 Q=[ 16, 8 ] H=[ 8, 3 ] P=[ 256, 5166 ] R=64 gain=2
+CASE 30 N=3 Q=[ 16, 9 ] H=[ 8, 3 ] P=[ 256, 5242 ] R=64 gain=2
+NROW 3 cumulativeCases=36 minGain=2
+NROW 4 cumulativeCases=54 minGain=2
+NROW 5 cumulativeCases=66 minGain=2
+NROW 6 cumulativeCases=78 minGain=2
+NROW 7 cumulativeCases=97 minGain=2
+NROW 8 cumulativeCases=109 minGain=2
+NROW 9 cumulativeCases=128 minGain=2
+NROW 10 cumulativeCases=173 minGain=2
+NROW 11 cumulativeCases=218 minGain=2
+NROW 12 cumulativeCases=263 minGain=2
+NROW 13 cumulativeCases=275 minGain=2
+NROW 14 cumulativeCases=320 minGain=2
+SUMMARY splitDPrimeNontrivial cases=320 minimumGain=2 nonincreasing=[  ]
+BASEPROFILE [ [ [ [ 16, 7 ], 2, true ], 26 ], [ [ [ 16, 7 ], 3, true ], 34 ], [ [ [ 16, 7 ], 4, true ], 33 ], [ [ [ 16, 7 ], 5, true ], 15 ], [ [ [ 16, 8 ], 2, true ], 29 ], 
+  [ [ [ 16, 8 ], 3, true ], 32 ], [ [ [ 16, 8 ], 4, true ], 32 ], [ [ [ 16, 8 ], 5, true ], 15 ], [ [ [ 16, 9 ], 2, true ], 24 ], [ [ [ 16, 9 ], 3, true ], 35 ], 
+  [ [ [ 16, 9 ], 4, true ], 30 ], [ [ [ 16, 9 ], 5, true ], 15 ] ]
+LNC3 CHECK6 COMPLETE

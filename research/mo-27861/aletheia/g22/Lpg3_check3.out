@@ -1,0 +1,20 @@
+SELFTEST OK
+CASE [ 64, 18 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=2 dimB=2 bound=2 strict=false drop=\
+true aAut=5 |Aut|=512
+CASE [ 64, 25 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop=\
+true aAut=5 |Aut|=256
+CASE [ 64, 33 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop=\
+true aAut=5 |Aut|=128
+CASE [ 64, 35 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop=\
+true aAut=5 |Aut|=256
+TOTAL n=64 groups=4 ok=4 strict=0 droplocus=4 exact=4 exactdrops=0
+CASE [ 729, 31 ] p=3 a=3 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false drop\
+=true aAut=5 |Aut|=19683
+CASE [ 729, 46 ] p=3 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop\
+=true aAut=6 |Aut|=6561
+CASE [ 729, 69 ] p=3 a=4 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=3 strict=false drop\
+=true aAut=6 |Aut|=19683
+CASE [ 729, 90 ] p=3 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false drop\
+=true aAut=4 |Aut|=2187
+TOTAL n=729 groups=4 ok=4 strict=0 droplocus=4 exact=4 exactdrops=0
+DONE

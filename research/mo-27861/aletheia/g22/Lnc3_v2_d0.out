@@ -1,0 +1,13 @@
+progress 32 50
+ORDER 32 idx [ 1, 51 ] class3=17 class4=0 total=17 ratios=[ [ 2, 17 ] ]
+progress 64 50
+progress 64 100
+progress 64 150
+progress 64 200
+progress 64 250
+ORDER 64 idx [ 1, 267 ] class3=406 class4=17 total=423 ratios=
+[ [ 2, 140 ], [ 4, 221 ], [ 8, 50 ], [ 24, 12 ] ]
+progress 243 50
+ORDER 243 idx [ 1, 67 ] class3=61 class4=0 total=61 ratios=
+[ [ 3, 49 ], [ 6, 12 ] ]
+DONE

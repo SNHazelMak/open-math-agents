@@ -1,0 +1,12 @@
+
+SELFTEST OK
+Q=7 surjection classes 2
+  id=[ 128, 351 ] |Q'image|=2 R(subgroupProperty)=32 R(permAut brute)=32
+  id=[ 128, 351 ] |Q'image|=2 R(subgroupProperty)=32 R(permAut brute)=32
+Q=8 surjection classes 2
+  id=[ 128, 361 ] |Q'image|=2 R(subgroupProperty)=32 R(permAut brute)=32
+  id=[ 128, 354 ] |Q'image|=2 R(subgroupProperty)=32 R(permAut brute)=32
+Q=9 surjection classes 2
+  id=[ 128, 364 ] |Q'image|=2 R(subgroupProperty)=32 R(permAut brute)=32
+  id=[ 128, 364 ] |Q'image|=2 R(subgroupProperty)=32 R(permAut brute)=32
+VER A DONE

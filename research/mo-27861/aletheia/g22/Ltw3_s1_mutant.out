@@ -1,0 +1,5 @@
+SELFTEST OK
+TwoRank controls ok
+T0 ok 5485
+T1 ok cases=482 t=181328
+SCREEN FAIL T2 a(F_A(Y))<a(Y)+1 P=[ 2, 1 ] A=C2 |Y|=2

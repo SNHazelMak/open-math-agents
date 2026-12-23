@@ -1,0 +1,9 @@
+SELFTEST OK
+V=[ 8, 5 ] split=16 class>=3=6 SD=[ [ 128, 328 ], [ 128, 333 ] 
+ ] minimum relative p-part / |V|=4
+V=[ 8, 2 ] split=16 class>=3=6 SD=[ [ 128, 331 ], [ 128, 336 ] 
+ ] minimum relative p-part / |V|=4
+SmallGroups covers=32 nonsplit=24
+V=[ 27, 5 ] split=96 class>=3=48 SD=[  ] minimum relative p-part / |V|=9
+V=[ 27, 2 ] split=192 class>=3=96 SD=[  ] minimum relative p-part / |V|=9
+SCREEN PASS

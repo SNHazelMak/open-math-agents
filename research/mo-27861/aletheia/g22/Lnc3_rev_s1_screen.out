@@ -1,0 +1,13 @@
+
+SELFTEST OK
+control 351 active complement classes 16
+control 361 active complement classes 16
+control 364 active complement classes 8
+prime 3 actions 16 ratios [ [ 9, 4 ], [ 18, 11 ], [ 54, 1 ] ]
+prime 2 actions 320 ratios [ [ 4, 108 ], [ 8, 190 ], [ 16, 10 ], [ 32, 12 ] ]
+order 32 covers 17 ratios [ [ 2, 17 ] ]
+order 64 covers 423 ratios [ [ 2, 140 ], [ 4, 221 ], [ 8, 50 ], [ 24, 12 ] ]
+order 243 covers 61 ratios [ [ 3, 49 ], [ 6, 12 ] ]
+order 729 covers 2136 ratios [ [ 3, 379 ], [ 6, 180 ], [ 9, 932 ], 
+  [ 18, 66 ], [ 27, 354 ], [ 54, 189 ], [ 432, 36 ] ]
+SCREEN PASS

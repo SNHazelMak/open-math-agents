@@ -1,0 +1,32 @@
+SELFTEST OK
+C2 P=[ 2, 1 ] T=[ 3, 1 ] F(N)=[ 4, 2 ] F(P)=[ 2, 1 ] F(T)=
+[ 2, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=1
+C2 P=[ 4, 1 ] T=[ 3, 1 ] F(N)=[ 8, 5 ] F(P)=[ 4, 2 ] F(T)=
+[ 2, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=1
+C2 P=[ 8, 3 ] T=[ 3, 1 ] F(N)=[ 32, 46 ] F(P)=[ 16, 11 ] F(T)=
+[ 2, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=1
+C2 P=[ 2, 1 ] T=[ 9, 1 ] F(N)=[ 12, 5 ] F(P)=[ 2, 1 ] F(T)=
+[ 6, 2 ] split=true |F(T)| odd=false Hom(A,Z(T))=1
+C2 P=[ 2, 1 ] T=[ 27, 3 ] F(N)=[ 864, 4661 ] F(P)=[ 2, 1 ] F(T)=
+[ 432, 734 ] split=true |F(T)| odd=false Hom(A,Z(T))=1
+C2 P=[ 8, 4 ] T=[ 5, 1 ] F(N)=[ 192, 1469 ] F(P)=[ 48, 48 ] F(T)=
+[ 4, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=1
+C6 P=[ 2, 1 ] T=[ 3, 1 ] F(N)=[ 12, 4 ] F(P)=[ 2, 1 ] F(T)=
+[ 6, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=3
+C6 P=[ 4, 1 ] T=[ 3, 1 ] F(N)=[ 24, 14 ] F(P)=[ 4, 2 ] F(T)=
+[ 6, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=3
+C6 P=[ 8, 3 ] T=[ 3, 1 ] F(N)=[ 96, 209 ] F(P)=[ 16, 11 ] F(T)=
+[ 6, 1 ] split=true |F(T)| odd=false Hom(A,Z(T))=3
+C6 P=[ 2, 1 ] T=[ 9, 1 ] F(N)=[ 36, 12 ] F(P)=[ 2, 1 ] F(T)=
+[ 18, 3 ] split=true |F(T)| odd=false Hom(A,Z(T))=3
+Error, the group identification for groups of size 2592 is not available
+*[1] Error( "the group identification for groups of size ", size, 
+ " is not available" );
+   @ /opt/gap-4.16.1/pkg/smallgrp/gap/small.gi:954
+ [2] IdGroup( YN )
+   @ Ltw3_ver1_b.g:14
+<function "unknown">( <arguments> )
+ called from read-eval loop at Ltw3_ver1_b.g:23
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+[1m[34m[0m[31m

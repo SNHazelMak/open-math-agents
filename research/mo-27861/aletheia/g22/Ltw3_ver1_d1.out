@@ -1,0 +1,6 @@
+SELFTEST OK
+K=C2 |K|=6 ab=[ 2 ]
+through 2 weak=1 strict=0 non2=0 skipped=0 ties=[ [ 2, 1 ] ]
+through 4 weak=3 strict=0 non2=0 skipped=0 ties=[ [ 2, 1 ], [ 4, 2 ] ]
+  P=[ 8, 3 ] |Y|=16 |Y2|=256 2grp=true ranks 2,3,6
+through 8 weak=8 strict=1 non2=0 skipped=0 ties=[ [ 2, 1 ], [ 4, 2 ] ]

@@ -1,0 +1,187 @@
+SELFTEST OK
+TARGETS p=2 through 16: [ [ 16, 7, [ 16, 7 ] ], [ 16, 8, [ 16, 8 ] ], [ 16, 9, [ 16, 9 ] ] ]
+SOURCE [ 32, 9 ] matchingKernels=2
+SOURCE [ 32, 10 ] matchingKernels=2
+SOURCE [ 32, 13 ] matchingKernels=2
+SOURCE [ 32, 14 ] matchingKernels=2
+SOURCE [ 32, 18 ] matchingKernels=1
+SOURCE [ 32, 19 ] matchingKernels=1
+SOURCE [ 32, 20 ] matchingKernels=1
+SOURCE [ 32, 39 ] matchingKernels=2
+SOURCE [ 32, 40 ] matchingKernels=2
+SOURCE [ 32, 41 ] matchingKernels=2
+SUMMARY p=2 source=32 targets=3 covers=17 minGain=1 gains=[ [ 1, 17 ] ] nonincreasing=0
+BASEPROFILE [ [ [ [ 16, 7 ], true, 1 ], 7 ], [ [ [ 16, 8 ], true, 1 ], 6 ], [ [ [ 16, 9 ], true, 1 ], 4 ] ]
+NONINCREASING [  ]
+TARGETS p=2 through 32: [ [ 16, 7, [ 16, 7 ] ], [ 16, 8, [ 16, 8 ] ], [ 16, 9, [ 16, 9 ] ], [ 32, 6, [ 32, 6 ] ], [ 32, 7, [ 32, 7 ] ], [ 32, 8, [ 32, 8 ] ], 
+  [ 32, 9, [ 32, 9 ] ], [ 32, 10, [ 32, 10 ] ], [ 32, 11, [ 32, 11 ] ], [ 32, 13, [ 32, 13 ] ], [ 32, 14, [ 32, 14 ] ], [ 32, 15, [ 32, 15 ] ], [ 32, 18, [ 32, 18 ] ], 
+  [ 32, 19, [ 32, 19 ] ], [ 32, 20, [ 32, 20 ] ], [ 32, 39, [ 32, 39 ] ], [ 32, 40, [ 32, 40 ] ], [ 32, 41, [ 32, 41 ] ], [ 32, 42, [ 32, 42 ] ], [ 32, 43, [ 32, 43 ] ], 
+  [ 32, 44, [ 32, 44 ] ] ]
+SOURCE [ 64, 4 ] matchingKernels=2
+SOURCE [ 64, 5 ] matchingKernels=2
+SOURCE [ 64, 6 ] matchingKernels=4
+SOURCE [ 64, 7 ] matchingKernels=4
+SOURCE [ 64, 8 ] matchingKernels=5
+SOURCE [ 64, 9 ] matchingKernels=5
+SOURCE [ 64, 10 ] matchingKernels=3
+SOURCE [ 64, 11 ] matchingKernels=3
+SOURCE [ 64, 12 ] matchingKernels=7
+SOURCE [ 64, 13 ] matchingKernels=7
+SOURCE [ 64, 14 ] matchingKernels=7
+SOURCE [ 64, 15 ] matchingKernels=4
+SOURCE [ 64, 16 ] matchingKernels=4
+SOURCE [ 64, 20 ] matchingKernels=2
+SOURCE [ 64, 21 ] matchingKernels=10
+SOURCE [ 64, 22 ] matchingKernels=2
+SOURCE [ 64, 23 ] matchingKernels=2
+SOURCE [ 64, 24 ] matchingKernels=2
+SOURCE [ 64, 32 ] matchingKernels=1
+SOURCE [ 64, 33 ] matchingKernels=1
+SOURCE [ 64, 34 ] matchingKernels=1
+SOURCE [ 64, 35 ] matchingKernels=1
+SOURCE [ 64, 36 ] matchingKernels=1
+SOURCE [ 64, 37 ] matchingKernels=1
+SOURCE [ 64, 38 ] matchingKernels=5
+SOURCE [ 64, 39 ] matchingKernels=5
+SOURCE [ 64, 40 ] matchingKernels=3
+SOURCE [ 64, 41 ] matchingKernels=3
+SOURCE [ 64, 42 ] matchingKernels=3
+SOURCE [ 64, 43 ] matchingKernels=3
+SOURCE [ 64, 46 ] matchingKernels=3
+SOURCE [ 64, 47 ] matchingKernels=5
+SOURCE [ 64, 48 ] matchingKernels=5
+SOURCE [ 64, 49 ] matchingKernels=3
+SOURCE [ 64, 52 ] matchingKernels=2
+SOURCE [ 64, 53 ] matchingKernels=2
+SOURCE [ 64, 54 ] matchingKernels=2
+SOURCE [ 64, 90 ] matchingKernels=2
+SOURCE [ 64, 92 ] matchingKernels=2
+SOURCE [ 64, 93 ] matchingKernels=2
+SOURCE [ 64, 95 ] matchingKernels=10
+SOURCE [ 64, 96 ] matchingKernels=10
+SOURCE [ 64, 97 ] matchingKernels=2
+SOURCE [ 64, 98 ] matchingKernels=2
+SOURCE [ 64, 99 ] matchingKernels=2
+SOURCE [ 64, 100 ] matchingKernels=2
+SOURCE [ 64, 101 ] matchingKernels=2
+SOURCE [ 64, 106 ] matchingKernels=10
+SOURCE [ 64, 107 ] matchingKernels=10
+SOURCE [ 64, 108 ] matchingKernels=2
+SOURCE [ 64, 109 ] matchingKernels=2
+SOURCE [ 64, 110 ] matchingKernels=2
+SOURCE [ 64, 118 ] matchingKernels=4
+SOURCE [ 64, 119 ] matchingKernels=4
+SOURCE [ 64, 120 ] matchingKernels=4
+SOURCE [ 64, 121 ] matchingKernels=2
+SOURCE [ 64, 122 ] matchingKernels=2
+SOURCE [ 64, 123 ] matchingKernels=2
+SOURCE [ 64, 128 ] matchingKernels=4
+SOURCE [ 64, 129 ] matchingKernels=4
+SOURCE [ 64, 130 ] matchingKernels=2
+SOURCE [ 64, 131 ] matchingKernels=4
+SOURCE [ 64, 132 ] matchingKernels=4
+SOURCE [ 64, 133 ] matchingKernels=2
+SOURCE [ 64, 140 ] matchingKernels=4
+SOURCE [ 64, 141 ] matchingKernels=4
+SOURCE [ 64, 142 ] matchingKernels=4
+SOURCE [ 64, 143 ] matchingKernels=4
+SOURCE [ 64, 144 ] matchingKernels=2
+SOURCE [ 64, 145 ] matchingKernels=2
+SOURCE [ 64, 146 ] matchingKernels=4
+SOURCE [ 64, 147 ] matchingKernels=4
+SOURCE [ 64, 148 ] matchingKernels=4
+SOURCE [ 64, 149 ] matchingKernels=2
+SOURCE [ 64, 150 ] matchingKernels=2
+SOURCE [ 64, 151 ] matchingKernels=2
+SOURCE [ 64, 155 ] matchingKernels=4
+SOURCE [ 64, 156 ] matchingKernels=4
+SOURCE [ 64, 157 ] matchingKernels=4
+SOURCE [ 64, 158 ] matchingKernels=4
+SOURCE [ 64, 159 ] matchingKernels=2
+SOURCE [ 64, 160 ] matchingKernels=2
+SOURCE [ 64, 161 ] matchingKernels=4
+SOURCE [ 64, 162 ] matchingKernels=4
+SOURCE [ 64, 163 ] matchingKernels=2
+SOURCE [ 64, 164 ] matchingKernels=4
+SOURCE [ 64, 165 ] matchingKernels=4
+SOURCE [ 64, 166 ] matchingKernels=2
+SOURCE [ 64, 167 ] matchingKernels=6
+SOURCE [ 64, 168 ] matchingKernels=6
+SOURCE [ 64, 169 ] matchingKernels=2
+SOURCE [ 64, 170 ] matchingKernels=2
+SOURCE [ 64, 171 ] matchingKernels=2
+SOURCE [ 64, 172 ] matchingKernels=2
+SOURCE [ 64, 173 ] matchingKernels=6
+SOURCE [ 64, 174 ] matchingKernels=6
+SOURCE [ 64, 175 ] matchingKernels=6
+SOURCE [ 64, 176 ] matchingKernels=2
+SOURCE [ 64, 177 ] matchingKernels=2
+SOURCE [ 64, 178 ] matchingKernels=2
+SOURCE [ 64, 179 ] matchingKernels=6
+SOURCE [ 64, 180 ] matchingKernels=2
+SOURCE [ 64, 181 ] matchingKernels=6
+SOURCE [ 64, 182 ] matchingKernels=2
+SOURCE [ 64, 186 ] matchingKernels=5
+SOURCE [ 64, 187 ] matchingKernels=5
+SOURCE [ 64, 188 ] matchingKernels=5
+SOURCE [ 64, 189 ] matchingKernels=3
+SOURCE [ 64, 190 ] matchingKernels=3
+SOURCE [ 64, 191 ] matchingKernels=3
+SOURCE [ 64, 250 ] matchingKernels=10
+SOURCE [ 64, 251 ] matchingKernels=10
+SOURCE [ 64, 252 ] matchingKernels=10
+SOURCE [ 64, 253 ] matchingKernels=2
+SOURCE [ 64, 254 ] matchingKernels=2
+SOURCE [ 64, 255 ] matchingKernels=2
+SUMMARY p=2 source=64 targets=21 covers=423 minGain=1 gains=[ [ 1, 140 ], [ 2, 221 ], [ 3, 50 ], [ 4, 12 ] ] nonincreasing=0
+BASEPROFILE [ [ [ [ 16, 7 ], true, 1 ], 12 ], [ [ [ 16, 7 ], true, 2 ], 25 ], [ [ [ 16, 7 ], true, 3 ], 18 ], [ [ [ 16, 7 ], false, 4 ], 4 ], [ [ [ 16, 8 ], true, 1 ], 14 ], 
+  [ [ [ 16, 8 ], true, 2 ], 28 ], [ [ [ 16, 8 ], true, 3 ], 20 ], [ [ [ 16, 8 ], false, 4 ], 4 ], [ [ [ 16, 9 ], true, 1 ], 8 ], [ [ [ 16, 9 ], true, 2 ], 14 ], 
+  [ [ [ 16, 9 ], true, 3 ], 12 ], [ [ [ 16, 9 ], false, 4 ], 4 ], [ [ [ 32, 6 ], true, 1 ], 14 ], [ [ [ 32, 7 ], true, 1 ], 7 ], [ [ [ 32, 8 ], true, 1 ], 6 ], 
+  [ [ [ 32, 9 ], true, 1 ], 17 ], [ [ [ 32, 10 ], true, 1 ], 11 ], [ [ [ 32, 11 ], true, 1 ], 12 ], [ [ [ 32, 13 ], true, 1 ], 7 ], [ [ [ 32, 14 ], true, 1 ], 9 ], 
+  [ [ [ 32, 15 ], true, 1 ], 6 ], [ [ [ 32, 18 ], true, 1 ], 7 ], [ [ [ 32, 19 ], true, 1 ], 6 ], [ [ [ 32, 20 ], true, 1 ], 4 ], [ [ [ 32, 39 ], true, 2 ], 24 ], 
+  [ [ [ 32, 40 ], true, 2 ], 26 ], [ [ [ 32, 41 ], true, 2 ], 18 ], [ [ [ 32, 42 ], true, 2 ], 26 ], [ [ [ 32, 43 ], true, 2 ], 30 ], [ [ [ 32, 44 ], true, 2 ], 30 ] ]
+NONINCREASING [  ]
+TARGETS p=3 through 27: [  ]
+SUMMARY p=3 source=81 targets=0 covers=0 minGain=1000000 gains=[  ] nonincreasing=0
+BASEPROFILE [  ]
+NONINCREASING [  ]
+TARGETS p=3 through 81: [ [ 81, 7, [ 81, 7 ] ], [ 81, 8, [ 81, 8 ] ], [ 81, 9, [ 81, 9 ] ], [ 81, 10, [ 81, 10 ] ] ]
+SOURCE [ 243, 3 ] matchingKernels=4
+SOURCE [ 243, 4 ] matchingKernels=4
+SOURCE [ 243, 5 ] matchingKernels=4
+SOURCE [ 243, 6 ] matchingKernels=4
+SOURCE [ 243, 7 ] matchingKernels=4
+SOURCE [ 243, 8 ] matchingKernels=4
+SOURCE [ 243, 9 ] matchingKernels=4
+SOURCE [ 243, 13 ] matchingKernels=3
+SOURCE [ 243, 14 ] matchingKernels=3
+SOURCE [ 243, 15 ] matchingKernels=3
+SOURCE [ 243, 17 ] matchingKernels=3
+SOURCE [ 243, 18 ] matchingKernels=3
+SOURCE [ 243, 25 ] matchingKernels=1
+SOURCE [ 243, 26 ] matchingKernels=1
+SOURCE [ 243, 27 ] matchingKernels=1
+SOURCE [ 243, 28 ] matchingKernels=1
+SOURCE [ 243, 29 ] matchingKernels=1
+SOURCE [ 243, 30 ] matchingKernels=1
+SOURCE [ 243, 51 ] matchingKernels=3
+SOURCE [ 243, 52 ] matchingKernels=3
+SOURCE [ 243, 53 ] matchingKernels=3
+SOURCE [ 243, 54 ] matchingKernels=3
+SUMMARY p=3 source=243 targets=4 covers=61 minGain=1 gains=[ [ 1, 61 ] ] nonincreasing=0
+BASEPROFILE [ [ [ [ 81, 7 ], true, 1 ], 14 ], [ [ [ 81, 7 ], false, 1 ], 3 ], [ [ [ 81, 8 ], true, 1 ], 15 ], [ [ [ 81, 8 ], false, 1 ], 3 ], [ [ [ 81, 9 ], true, 1 ], 12 ], 
+  [ [ [ 81, 9 ], false, 1 ], 3 ], [ [ [ 81, 10 ], true, 1 ], 8 ], [ [ [ 81, 10 ], false, 1 ], 3 ] ]
+NONINCREASING [  ]
+LNC3 CHECK1 COMPLETE [ rec(
+      covers := 17,
+      minGain := 1,
+      noninc := [  ] ), rec(
+      covers := 423,
+      minGain := 1,
+      noninc := [  ] ), rec(
+      covers := 0,
+      minGain := 1000000,
+      noninc := [  ] ), rec(
+      covers := 61,
+      minGain := 1,
+      noninc := [  ] ) ]

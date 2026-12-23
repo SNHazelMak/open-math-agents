@@ -1,0 +1,30 @@
+SELFTEST OK
+through 2: rec(
+  n := 3,
+  shifts := [ 0, 0 ],
+  tie := 2 )
+through 4: rec(
+  n := 6,
+  shifts := [ 0, 0 ],
+  tie := 2 )
+branch 2 P=[ 8, 3 ] twist=[ 2 ] |Y|=16 ranks=2,3,>=4
+branch 2 P=[ 8, 3 ] twist=[ 4 ] |Y|=16 ranks=2,3,>=4
+through 8: rec(
+  n := 15,
+  shifts := [ 0, 3 ],
+  tie := 2 )
+branch 1 P=[ 16, 3 ] twist=[ 2 ] |Y|=128 ranks=3,6,>=7
+branch 1 P=[ 16, 3 ] twist=[ 4 ] |Y|=128 ranks=3,6,>=7
+through 16: rec(
+  n := 41,
+  shifts := [ 6, 17 ],
+  tie := 2 )
+through 32: rec(
+  n := 107,
+  shifts := [ 20, 62 ],
+  tie := 2 )
+through 64: rec(
+  n := 194,
+  shifts := [ 28, 135 ],
+  tie := 2 )
+SCREEN PASS

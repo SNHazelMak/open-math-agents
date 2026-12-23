@@ -1,0 +1,9 @@
+SELFTEST OK
+K=C6 ab=[ 2, 3 ]
+through 2 weak=1 agree=1 strict=0 non2=0 minGap=infinity skipped=0 ties=
+[ [ 2, 1 ] ]
+through 4 weak=2 agree=2 strict=0 non2=0 minGap=infinity skipped=0 ties=
+[ [ 2, 1 ] ]
+  P=[ 8, 3 ] |Y|=16 |Y2|=256 2grp=true ranks 2,3,6
+through 8 weak=5 agree=5 strict=1 non2=0 minGap=3 skipped=0 ties=[ [ 2, 1 ] ]
+  P=[ 16, 6 ] |Y|=32 |Y2|=24576 2grp=false ranks 2,4,9

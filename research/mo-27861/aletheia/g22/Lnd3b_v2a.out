@@ -1,0 +1,39 @@
+SELFTEST OK
+grp [ 16, 1 ] tot=0 strict=0 viol=0
+grp [ 16, 2 ] tot=3 strict=0 viol=0
+grp [ 16, 3 ] tot=16 strict=4 viol=0
+grp [ 16, 4 ] tot=25 strict=8 viol=0
+grp [ 16, 5 ] tot=34 strict=12 viol=0
+grp [ 16, 6 ] tot=43 strict=14 viol=0
+grp [ 16, 7 ] tot=50 strict=16 viol=0
+grp [ 16, 8 ] tot=55 strict=18 viol=0
+grp [ 16, 9 ] tot=60 strict=20 viol=0
+grp [ 16, 10 ] tot=65 strict=22 viol=0
+grp [ 16, 11 ] tot=89 strict=36 viol=0
+grp [ 16, 12 ] tot=106 strict=46 viol=0
+grp [ 16, 13 ] tot=123 strict=56 viol=0
+grp [ 16, 14 ] tot=138 strict=64 viol=0
+order 16 done tot=153 strict=79 eqBound=51 skips=51 second=0 viol=0
+grp [ 24, 1 ] tot=153 strict=79 viol=0
+grp [ 24, 2 ] tot=160 strict=79 viol=0
+grp [ 24, 3 ] tot=168 strict=79 viol=0
+grp [ 24, 4 ] tot=170 strict=79 viol=0
+grp [ 24, 5 ] tot=181 strict=81 viol=0
+grp [ 24, 6 ] tot=196 strict=83 viol=0
+grp [ 24, 7 ] tot=207 strict=85 viol=0
+grp [ 24, 8 ] tot=224 strict=87 viol=0
+grp [ 24, 9 ] tot=235 strict=89 viol=0
+grp [ 24, 10 ] tot=255 strict=91 viol=0
+grp [ 24, 11 ] tot=269 strict=93 viol=0
+grp [ 24, 12 ] tot=283 strict=95 viol=0
+grp [ 24, 13 ] tot=286 strict=95 viol=0
+grp [ 24, 14 ] tot=291 strict=95 viol=0
+grp [ 24, 15 ] tot=322 strict=101 viol=0
+order 24 done tot=365 strict=115 eqBound=69 skips=54 second=0 viol=0
+grp [ 27, 1 ] tot=365 strict=115 viol=0
+grp [ 27, 2 ] tot=367 strict=115 viol=0
+grp [ 27, 3 ] tot=375 strict=116 viol=0
+grp [ 27, 4 ] tot=380 strict=117 viol=0
+grp [ 27, 5 ] tot=385 strict=118 viol=0
+order 27 done tot=398 strict=131 eqBound=85 skips=67 second=0 viol=0
+VERIFIER V1 PASS

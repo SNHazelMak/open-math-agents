@@ -1,0 +1,5 @@
+SELFTEST OK
+K=C2xC2 |K|=144 ab=[ 2, 2 ]
+through 2 weak=1 strict=0 non2=0 skipped=0 ties=[  ]
+through 4 weak=3 strict=0 non2=0 skipped=0 ties=[  ]
+through 8 weak=8 strict=0 non2=0 skipped=1 ties=[  ]

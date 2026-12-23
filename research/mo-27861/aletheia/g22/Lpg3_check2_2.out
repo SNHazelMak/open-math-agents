@@ -1,0 +1,1381 @@
+SELFTEST OK
+CASE [ 128, 3 ] p=2 a=3 d=2 r=3 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=f\
+alse
+CASE [ 128, 7 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=f\
+alse
+CASE [ 128, 10 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 13 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 16 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=false drop\
+=false
+CASE [ 128, 19 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 22 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 25 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=false drop\
+=false
+CASE [ 128, 28 ] p=2 a=3 d=2 r=3 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop=\
+false
+CASE [ 128, 31 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 34 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 38 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=false drop\
+=false
+CASE [ 128, 43 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=2 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 46 ] p=2 a=4 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=false drop\
+=false
+CASE [ 128, 49 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=4 dimB=5 bound=4 strict=false drop\
+=false
+CASE [ 128, 52 ] p=2 a=4 d=2 r=1 s=0 t=1 cl=4 dimB=4 bound=4 strict=false drop\
+=false
+CASE [ 128, 55 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 58 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=4 dimB=5 bound=4 strict=false drop\
+=false
+CASE [ 128, 61 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=3 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 128, 64 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 67 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=2 strict=false drop\
+=false
+CASE [ 128, 70 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 73 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false drop\
+=false
+CASE [ 128, 76 ] p=2 a=4 d=2 r=2 s=0 t=0 cl=4 dimB=5 bound=4 strict=false drop\
+=false
+CASE [ 128, 79 ] p=2 a=3 d=2 r=2 s=0 t=1 cl=4 dimB=5 bound=4 strict=true drop=\
+false
+CASE [ 128, 82 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 85 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 88 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false drop\
+=false
+CASE [ 128, 91 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false drop\
+=false
+CASE [ 128, 94 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 97 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop=\
+false
+CASE [ 128, 100 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 103 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 106 ] p=2 a=3 d=2 r=3 s=0 t=0 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 109 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=3 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 112 ] p=2 a=3 d=2 r=3 s=0 t=0 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 115 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 118 ] p=2 a=3 d=2 r=2 s=0 t=0 cl=4 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 121 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=2 bound=2 strict=false dro\
+p=true
+CASE [ 128, 124 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false dro\
+p=true
+CASE [ 128, 127 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=4 dimB=3 bound=2 strict=false dro\
+p=true
+CASE [ 128, 130 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=2 dimB=2 bound=2 strict=false dro\
+p=false
+CASE [ 128, 133 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=3 dimB=3 bound=2 strict=false dro\
+p=false
+CASE [ 128, 136 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true
+CASE [ 128, 139 ] p=2 a=3 d=2 r=1 s=0 t=0 cl=5 dimB=3 bound=2 strict=false dro\
+p=true
+CASE [ 128, 142 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=5 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 145 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=5 dimB=2 bound=2 strict=false dro\
+p=false
+CASE [ 128, 148 ] p=2 a=2 d=2 r=2 s=0 t=0 cl=5 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 151 ] p=2 a=3 d=2 r=1 s=0 t=1 cl=5 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 154 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=3 dimB=2 bound=2 strict=false dro\
+p=false
+CASE [ 128, 157 ] p=2 a=2 d=2 r=1 s=0 t=0 cl=5 dimB=2 bound=2 strict=false dro\
+p=false
+CASE [ 128, 160 ] p=2 a=2 d=2 r=1 s=0 t=1 cl=2 dimB=2 bound=2 strict=false dro\
+p=false
+CASE [ 128, 163 ] p=2 a=1 d=2 r=1 s=0 t=0 cl=6 dimB=2 bound=2 strict=true drop\
+=false
+CASE [ 128, 167 ] p=2 a=4 d=3 r=4 s=0 t=0 cl=2 dimB=12 bound=12 strict=true dr\
+op=false
+CASE [ 128, 171 ] p=2 a=5 d=3 r=4 s=0 t=1 cl=2 dimB=12 bound=12 strict=true dr\
+op=false
+CASE [ 128, 174 ] p=2 a=4 d=3 r=4 s=0 t=0 cl=2 dimB=12 bound=12 strict=true dr\
+op=false
+CASE [ 128, 181 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 184 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 189 ] p=2 a=4 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 192 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 195 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 198 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 201 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 204 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 207 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 210 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 213 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 216 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 219 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 222 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 225 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 228 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 231 ] p=2 a=4 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 234 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 237 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 240 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 243 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 246 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 249 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 252 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 255 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 258 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 261 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 264 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 267 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 270 ] p=2 a=4 d=3 r=3 s=1 t=2 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 273 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 276 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 279 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 282 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 285 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 288 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 291 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 294 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 297 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 300 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 303 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 306 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 309 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 312 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 315 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 318 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 321 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 324 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 327 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=8 bound=6 strict=true drop\
+=false
+CASE [ 128, 330 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 333 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=8 bound=6 strict=true drop\
+=false
+CASE [ 128, 336 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 339 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=8 bound=6 strict=true drop\
+=false
+CASE [ 128, 342 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 345 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=8 bound=6 strict=true drop\
+=false
+CASE [ 128, 348 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 351 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=8 bound=6 strict=true drop\
+=false
+CASE [ 128, 354 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 357 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 360 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 363 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 366 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 369 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 372 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 375 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 378 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 381 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 384 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 388 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 392 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 395 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 398 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 401 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 404 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 407 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 410 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 413 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 416 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 419 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 422 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 425 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 428 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 431 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 434 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 438 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 441 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 446 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 449 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 452 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 455 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 460 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 464 ] p=2 a=4 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 467 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 470 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 473 ] p=2 a=4 d=3 r=3 s=1 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 476 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 480 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 483 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 486 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 489 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 492 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 495 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 498 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 501 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 504 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 507 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 510 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 515 ] p=2 a=5 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=7 strict=true drop\
+=false
+CASE [ 128, 518 ] p=2 a=5 d=3 r=3 s=0 t=2 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 521 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 526 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=3 dimB=5 bound=4 strict=true drop\
+=false
+CASE [ 128, 529 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 532 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 535 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 538 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 541 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 544 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 547 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 550 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 553 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 556 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 559 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 562 ] p=2 a=3 d=3 r=1 s=0 t=0 cl=3 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 565 ] p=2 a=3 d=3 r=1 s=0 t=0 cl=3 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 568 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 573 ] p=2 a=3 d=3 r=1 s=0 t=0 cl=3 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 578 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 581 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 584 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 587 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 590 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 593 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 596 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 599 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 602 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 605 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 608 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 611 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 614 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 617 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 620 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 623 ] p=2 a=4 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=4 strict=false dro\
+p=false
+CASE [ 128, 626 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 629 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 632 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 635 ] p=2 a=4 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=4 strict=false dro\
+p=false
+CASE [ 128, 638 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 641 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 644 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 647 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 650 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 653 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 656 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 659 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 662 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 665 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 668 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 671 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 674 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 677 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 680 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 683 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 686 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 689 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 692 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 695 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 698 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 701 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 704 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 707 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 710 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 713 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 716 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=2 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 719 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 722 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 725 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 728 ] p=2 a=4 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 731 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 734 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 737 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 740 ] p=2 a=4 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=4 strict=false dro\
+p=false
+CASE [ 128, 743 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 746 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 750 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 753 ] p=2 a=5 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 756 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 759 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 765 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 768 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 771 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 774 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 777 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 780 ] p=2 a=4 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=4 strict=false dro\
+p=false
+CASE [ 128, 783 ] p=2 a=4 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 786 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 789 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 792 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 796 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 799 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 804 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 807 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 810 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=3 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 813 ] p=2 a=4 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=4 strict=false dro\
+p=false
+CASE [ 128, 816 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 819 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 822 ] p=2 a=3 d=3 r=2 s=0 t=0 cl=3 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 826 ] p=2 a=4 d=3 r=3 s=0 t=1 cl=3 dimB=10 bound=9 strict=true dro\
+p=false
+CASE [ 128, 829 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 832 ] p=2 a=3 d=3 r=3 s=0 t=0 cl=3 dimB=9 bound=9 strict=true drop\
+=false
+CASE [ 128, 835 ] p=2 a=3 d=3 r=1 s=0 t=0 cl=3 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 839 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 842 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=2 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 845 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 848 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=3 dimB=5 bound=4 strict=true drop\
+=false
+CASE [ 128, 851 ] p=2 a=4 d=3 r=2 s=1 t=1 cl=4 dimB=5 bound=4 strict=false dro\
+p=false
+CASE [ 128, 854 ] p=2 a=4 d=3 r=1 s=0 t=1 cl=4 dimB=5 bound=4 strict=false dro\
+p=false
+CASE [ 128, 857 ] p=2 a=4 d=3 r=2 s=1 t=1 cl=4 dimB=5 bound=4 strict=false dro\
+p=false
+CASE [ 128, 860 ] p=2 a=4 d=3 r=1 s=0 t=2 cl=4 dimB=5 bound=5 strict=true drop\
+=false
+CASE [ 128, 863 ] p=2 a=3 d=3 r=2 s=1 t=1 cl=4 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 866 ] p=2 a=4 d=3 r=1 s=0 t=2 cl=4 dimB=5 bound=5 strict=true drop\
+=false
+CASE [ 128, 869 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 872 ] p=2 a=4 d=3 r=2 s=0 t=2 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 875 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=4 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 878 ] p=2 a=4 d=3 r=2 s=1 t=2 cl=4 dimB=5 bound=4 strict=false dro\
+p=false
+CASE [ 128, 881 ] p=2 a=3 d=3 r=3 s=1 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 884 ] p=2 a=3 d=3 r=2 s=1 t=1 cl=3 dimB=4 bound=4 strict=true drop\
+=false
+CASE [ 128, 887 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 890 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 893 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=3 bound=3 strict=false dro\
+p=false
+CASE [ 128, 896 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 899 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 902 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=3 dimB=4 bound=3 strict=true drop\
+=false
+CASE [ 128, 905 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 908 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 911 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=4 dimB=4 bound=3 strict=true drop\
+=false
+CASE [ 128, 915 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=2 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 918 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 921 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 924 ] p=2 a=3 d=3 r=1 s=0 t=2 cl=4 dimB=5 bound=4 strict=true drop\
+=false
+CASE [ 128, 927 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=4 dimB=4 bound=3 strict=true drop\
+=false
+CASE [ 128, 930 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=5 bound=3 strict=false dro\
+p=false
+CASE [ 128, 933 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=5 bound=3 strict=false dro\
+p=false
+CASE [ 128, 938 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 941 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 944 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 947 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 950 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 953 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 956 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 959 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 962 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=4 dimB=4 bound=3 strict=true drop\
+=false
+CASE [ 128, 965 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 968 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 971 ] p=2 a=3 d=3 r=1 s=0 t=1 cl=4 dimB=4 bound=3 strict=false dro\
+p=false
+CASE [ 128, 974 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 977 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 980 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 983 ] p=2 a=3 d=3 r=2 s=0 t=1 cl=4 dimB=7 bound=6 strict=true drop\
+=false
+CASE [ 128, 986 ] p=2 a=2 d=3 r=2 s=0 t=0 cl=4 dimB=6 bound=6 strict=true drop\
+=false
+CASE [ 128, 991 ] p=2 a=3 d=3 r=2 s=1 t=2 cl=5 dimB=5 bound=4 strict=true drop\
+=false
+CASE [ 128, 994 ] p=2 a=2 d=3 r=1 s=0 t=1 cl=5 dimB=3 bound=3 strict=true drop\
+=false
+CASE [ 128, 1000 ] p=2 a=5 d=4 r=4 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1006 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1012 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1017 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1020 ] p=2 a=4 d=4 r=4 s=1 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1023 ] p=2 a=4 d=4 r=4 s=1 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1026 ] p=2 a=4 d=4 r=4 s=1 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1029 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1033 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1037 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1041 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1044 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1047 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1050 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1053 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1056 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1059 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1062 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1065 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1068 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1071 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1076 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1079 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1084 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1087 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1090 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1093 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1096 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1099 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1102 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1105 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1109 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1113 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1122 ] p=2 a=5 d=4 r=4 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1126 ] p=2 a=4 d=4 r=4 s=1 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1130 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1135 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1138 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1141 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1144 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1147 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1150 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1153 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1156 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1159 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1162 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1165 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1168 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1171 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1174 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1177 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1180 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1183 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1186 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1189 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1192 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1195 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1198 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1201 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1204 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1207 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1210 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1213 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1216 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1219 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1222 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1225 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1228 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1231 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1234 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1237 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1240 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1243 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1246 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1249 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1252 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1255 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1258 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1261 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1264 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1267 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1270 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1273 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1276 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1279 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1282 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1285 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1288 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1291 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1294 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1297 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1300 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1303 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1306 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1309 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1312 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1315 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1318 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1321 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1324 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1327 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1330 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1333 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1336 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1339 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1342 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1345 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1351 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1354 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1357 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1360 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1363 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1366 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1369 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1372 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1378 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1381 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1384 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1387 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1393 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1396 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1399 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1402 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1405 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1409 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1413 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1416 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1419 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1422 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1425 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1428 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1431 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1434 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1437 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1440 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1443 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1446 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1449 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1452 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1455 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1458 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1461 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1464 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1467 ] p=2 a=5 d=4 r=3 s=0 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1471 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1474 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1477 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1480 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1483 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1486 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1489 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1493 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1496 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1499 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1502 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1505 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1508 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1511 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1514 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1518 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1521 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1524 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1527 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1530 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1534 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1537 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1540 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1546 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1549 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1553 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1558 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1561 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1564 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1569 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1573 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1583 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1587 ] p=2 a=4 d=4 r=3 s=0 t=1 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1591 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1596 ] p=2 a=3 d=4 r=3 s=0 t=0 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 1605 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1611 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1619 ] p=2 a=4 d=4 r=2 s=1 t=2 cl=3 dimB=7 bound=6 strict=true dro\
+p=false
+CASE [ 128, 1626 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1632 ] p=2 a=4 d=4 r=2 s=1 t=3 cl=3 dimB=7 bound=6 strict=true dro\
+p=false
+CASE [ 128, 1637 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1643 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1650 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1653 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1656 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1659 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=2 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1662 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1665 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1668 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1671 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1674 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1677 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1680 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1683 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1686 ] p=2 a=3 d=4 r=2 s=1 t=2 cl=3 dimB=7 bound=6 strict=true dro\
+p=false
+CASE [ 128, 1689 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=3 dimB=5 bound=4 strict=true dro\
+p=false
+CASE [ 128, 1693 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1698 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1701 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1705 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1708 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1711 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1715 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1719 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1724 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1727 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=2 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1730 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1733 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1736 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1739 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1742 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1745 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1748 ] p=2 a=4 d=4 r=2 s=1 t=2 cl=3 dimB=7 bound=6 strict=true dro\
+p=false
+CASE [ 128, 1751 ] p=2 a=4 d=4 r=1 s=0 t=3 cl=3 dimB=6 bound=6 strict=true dro\
+p=false
+CASE [ 128, 1754 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=3 dimB=6 bound=4 strict=true dro\
+p=false
+CASE [ 128, 1763 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1766 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1769 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1772 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1775 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1778 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1781 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1784 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1787 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1790 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1793 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1796 ] p=2 a=4 d=4 r=2 s=1 t=2 cl=3 dimB=7 bound=6 strict=true dro\
+p=false
+CASE [ 128, 1799 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=3 dimB=5 bound=4 strict=true dro\
+p=false
+CASE [ 128, 1802 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1805 ] p=2 a=3 d=4 r=3 s=1 t=1 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1808 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1811 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1814 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1817 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1820 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1823 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1826 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1829 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1832 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1835 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1838 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1841 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1844 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1847 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1850 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1853 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1856 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1859 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1862 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1865 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1868 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1871 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1874 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1877 ] p=2 a=3 d=4 r=3 s=1 t=1 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1880 ] p=2 a=4 d=4 r=3 s=1 t=2 cl=3 dimB=10 bound=9 strict=true dr\
+op=false
+CASE [ 128, 1883 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1886 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1889 ] p=2 a=3 d=4 r=3 s=1 t=1 cl=3 dimB=9 bound=9 strict=true dro\
+p=false
+CASE [ 128, 1892 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1895 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1898 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1901 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1904 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1907 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1910 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1913 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1916 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1919 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1922 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1925 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1928 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1931 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1934 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1937 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1940 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1943 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1946 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1949 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1952 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1955 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1958 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1961 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1964 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1967 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1970 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1973 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1976 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1979 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1982 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1985 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1988 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1991 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1994 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 1997 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2000 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2003 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2006 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2009 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2012 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2015 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2018 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2021 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=3 dimB=6 bound=4 strict=true dro\
+p=false
+CASE [ 128, 2024 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=3 dimB=6 bound=4 strict=true dro\
+p=false
+CASE [ 128, 2027 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2030 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2033 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2036 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2039 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2042 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2045 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2048 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2051 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2054 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2057 ] p=2 a=4 d=4 r=2 s=0 t=2 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2060 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2063 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2066 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2069 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2072 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2075 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2078 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2081 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2084 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2087 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2092 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2097 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2100 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2103 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2106 ] p=2 a=2 d=4 r=2 s=0 t=0 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2109 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2115 ] p=2 a=2 d=4 r=2 s=0 t=0 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2118 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2121 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2126 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2130 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2133 ] p=2 a=3 d=4 r=2 s=0 t=1 cl=3 dimB=9 bound=8 strict=true dro\
+p=false
+CASE [ 128, 2143 ] p=2 a=3 d=4 r=2 s=1 t=2 cl=4 dimB=6 bound=6 strict=true dro\
+p=false
+CASE [ 128, 2146 ] p=2 a=3 d=4 r=1 s=0 t=2 cl=4 dimB=4 bound=4 strict=true dro\
+p=false
+CASE [ 128, 2171 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2177 ] p=2 a=5 d=5 r=3 s=1 t=3 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2180 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2183 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2186 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2192 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2195 ] p=2 a=5 d=5 r=3 s=1 t=3 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2202 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2205 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2211 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2217 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2224 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2227 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2237 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2240 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2243 ] p=2 a=3 d=5 r=2 s=0 t=1 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2246 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2252 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2260 ] p=2 a=4 d=5 r=3 s=1 t=2 cl=2 dimB=12 bound=12 strict=true d\
+rop=false
+CASE [ 128, 2267 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2270 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2273 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2276 ] p=2 a=3 d=5 r=2 s=0 t=1 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2279 ] p=2 a=3 d=5 r=2 s=0 t=1 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2283 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2286 ] p=2 a=3 d=5 r=2 s=0 t=1 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2290 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2293 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2296 ] p=2 a=4 d=5 r=2 s=0 t=2 cl=2 dimB=10 bound=10 strict=true d\
+rop=false
+CASE [ 128, 2312 ] p=2 a=4 d=5 r=2 s=1 t=3 cl=3 dimB=8 bound=8 strict=true dro\
+p=false
+TOTAL n=128 groups=689 ok=689 strict=634 droplocus=5 exact=0 exactdrops=0
+DONE

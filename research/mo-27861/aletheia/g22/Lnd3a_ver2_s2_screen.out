@@ -1,0 +1,15 @@
+
+SELFTEST OK
+Step 256 over 16: R=512
+gamma_3 size 2, movers of derived section 256
+Step 108 over 6: R=18
+Admissible J sizes [ 3, 1 ], movers 12, sharp 12
+Step 81 over 3: R=1296
+Noncentral induced twists for [ 81, 12 ]: 24
+Step 81 over 3: R=162
+Noncentral induced twists for [ 81, 13 ]: 0
+Step 24 over 8: R=6
+Step 48 over 8: R=6
+Step 48 over 8: R=6
+Fixed cover checked over Q
+SCREEN PASS

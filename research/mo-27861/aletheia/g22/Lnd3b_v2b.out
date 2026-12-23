@@ -1,0 +1,6 @@
+SELFTEST OK
+grp [ 32, 26 ] tot=0 strict=0 viol=0
+grp [ 32, 27 ] tot=20 strict=16 viol=0
+grp [ 32, 28 ] tot=34 strict=30 viol=0
+grp [ 32, 29 ] tot=52 strict=44 viol=0
+grp [ 32, 30 ] tot=70 strict=58 viol=0

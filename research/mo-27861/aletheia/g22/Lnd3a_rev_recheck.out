@@ -1,0 +1,32 @@
+SELFTEST OK
+inner test [ 81, 7 ] rec(
+  ZRinFplusOK := 1,
+  crit3ok := 1,
+  gamma3fixedOK := 1,
+  out1OK := 1 )
+DIRECT via alternate section |Q|=81 |image|=81 |image cap N|=1 |[image,N]|=
+1 |<image,N>|=2187 |R|=
+3888 twisted section noncentral; successor centralizing section OK
+Q=[ 81, 7 ] actions=25 full inner=1 twisted noncentral=1
+inner test [ 81, 8 ] rec(
+  ZRinFplusOK := 1,
+  crit3ok := 1,
+  gamma3fixedOK := 1,
+  out1OK := 1 )
+DIRECT via alternate section |Q|=81 |image|=81 |image cap N|=1 |[image,N]|=
+1 |<image,N>|=2187 |R|=
+3888 twisted section noncentral; successor centralizing section OK
+Q=[ 81, 8 ] actions=25 full inner=1 twisted noncentral=1
+  Q=[ 32, 6 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 17,
+  crit3ok := 17,
+  noJ := 17,
+  nonH_gamma3fixed := 16,
+  nonH_gamma3moved := 1 )
+NEGCTRL OK nonH_gamma3moved=1 rec(
+  ZRinFplusOK := 17,
+  crit3ok := 17,
+  noJ := 17,
+  nonH_gamma3fixed := 16,
+  nonH_gamma3moved := 1 )
+REV RECHECK DONE

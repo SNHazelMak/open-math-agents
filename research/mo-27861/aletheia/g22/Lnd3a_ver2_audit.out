@@ -1,0 +1,9 @@
+
+SELFTEST OK
+ODD 7 Q/gamma3=[ 27, 3 ] induced |Aut|=48
+ODD 8 Q/gamma3=[ 27, 3 ] induced |Aut|=48
+LOCAL |P|=324 |R|=324 |F|=18 admissible=[ 9, 3, 3, 3, 3, 1 ] movers=216 tests=
+7776 left sharp>1=0 right gap=1=648 moved J pairs=432
+DIH 24 |L|=3 |R|=512 movers=256 |F+|=256 |J+|=4 individual tests=12288
+DIH 40 |L|=5 |R|=512 movers=256 |F+|=256 |J+|=4 individual tests=20480
+INDEPENDENT PASS

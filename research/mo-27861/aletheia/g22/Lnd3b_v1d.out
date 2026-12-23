@@ -1,0 +1,5 @@
+SELFTEST OK
+progress 64 25 tot=257 viol=0
+progress 64 50 tot=447 viol=0
+progress 64 75 tot=763 viol=0
+progress 64 100 tot=1085 viol=0

@@ -1,0 +1,16 @@
+
+SELFTEST OK
+B: |P|=972 |C|=1 |F|=6 J sizes=[ 3, 1 ] movers=288 sharp=612 unit gap=144
+B: |P|=216 |C|=2 |F|=12 J sizes=[ 6, 3, 2, 1 ] movers=48 sharp=0 unit gap=96
+A: |P|=512 |gamma3|=2 moved=4096/6144
+A: |P|=128 |gamma3|=2 moved=0/32
+A: |P|=128 |gamma3|=2 moved=0/32
+C: verified period one over [ 6, 1 ]
+C: verified period one over [ 16, 7 ]
+C: [ 16, 7 ] level 1 size 32 H classes 16
+C: [ 16, 7 ] level 2 size 768 H classes 63
+C: [ 16, 7 ] level 3 size 4608 H classes 43
+C: [ 16, 9 ] level 1 size 32 H classes 16
+C: [ 16, 9 ] level 2 size 768 H classes 63
+C: [ 16, 9 ] level 3 size 4608 H classes 43
+SCREEN PASS

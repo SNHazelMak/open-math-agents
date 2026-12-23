@@ -1,0 +1,48 @@
+SELFTEST OK
+  Q=[ 81, 7 ] class 3 N=[ 27, 3 ] actions 25 rec(
+  ZRinFplusOK := 25,
+  crit3ok := 25,
+  gamma3fixedOK := 25,
+  out1OK := 25,
+  outputFequalsN := 24 )
+  Q=[ 81, 7 ] class 3 N=[ 27, 4 ] actions 56 rec(
+  ZRinFplusOK := 81,
+  crit3ok := 81,
+  gamma3fixedOK := 81,
+  out1OK := 81,
+  outputFequalsN := 80 )
+  Q=[ 81, 7 ] class 3 N=[ 9, 2 ] actions 4 rec(
+  ZRinFplusOK := 85,
+  crit3ok := 85,
+  gamma3fixedOK := 81,
+  nonH_gamma3fixed := 4,
+  out1OK := 81,
+  outputFequalsN := 80 )
+  Q=[ 81, 8 ] class 3 N=[ 27, 3 ] actions 25 rec(
+  ZRinFplusOK := 110,
+  crit3ok := 110,
+  gamma3fixedOK := 106,
+  nonH_gamma3fixed := 4,
+  out1OK := 106,
+  outputFequalsN := 104 )
+  Q=[ 81, 8 ] class 3 N=[ 27, 4 ] actions 56 rec(
+  ZRinFplusOK := 166,
+  crit3ok := 166,
+  gamma3fixedOK := 162,
+  nonH_gamma3fixed := 4,
+  out1OK := 162,
+  outputFequalsN := 160 )
+  Q=[ 81, 8 ] class 3 N=[ 9, 2 ] actions 4 rec(
+  ZRinFplusOK := 170,
+  crit3ok := 170,
+  gamma3fixedOK := 162,
+  nonH_gamma3fixed := 8,
+  out1OK := 162,
+  outputFequalsN := 160 )
+CHECK5 DONE rec(
+  ZRinFplusOK := 170,
+  crit3ok := 170,
+  gamma3fixedOK := 162,
+  nonH_gamma3fixed := 8,
+  out1OK := 162,
+  outputFequalsN := 160 )

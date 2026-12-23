@@ -1,0 +1,58 @@
+
+SELFTEST OK
+inner test [ 81, 7 ] rec(
+  ZRinFplusOK := 1,
+  crit3ok := 1,
+  gamma3fixedOK := 1,
+  out1OK := 1 )
+NONFIXED twisted section; alternate input section |Q|=81 |image|=
+81 |image cap N|=1 |[image,N]|=1 |<image,N>|=2187 |R|=
+3888 successor centralizing section OK
+Q=[ 81, 7 ] actions=25 full inner=1 twisted noncentral=1
+inner test [ 81, 8 ] rec(
+  ZRinFplusOK := 1,
+  crit3ok := 1,
+  gamma3fixedOK := 1,
+  out1OK := 1 )
+NONFIXED twisted section; alternate input section |Q|=81 |image|=
+81 |image cap N|=1 |[image,N]|=1 |<image,N>|=2187 |R|=
+3888 successor centralizing section OK
+Q=[ 81, 8 ] actions=25 full inner=1 twisted noncentral=1
+  Q=[ 16, 7 ] class 3 N=[ 8, 3 ] actions 15 rec(
+  ZRinFplusOK := 15,
+  crit3ok := 15,
+  gamma3fixedOK := 15,
+  localCovers := 6,
+  noJ := 9,
+  out1OK := 15,
+  outputFequalsN := 15 )
+  Q=[ 16, 7 ] class 3 N=[ 4, 2 ] actions 3 rec(
+  ZRinFplusOK := 18,
+  crit3ok := 18,
+  gamma3fixedOK := 15,
+  localCovers := 6,
+  noJ := 12,
+  nonH_gamma3fixed := 3,
+  out1OK := 15,
+  outputFequalsN := 15 )
+  Q=[ 32, 6 ] class 3 N=[ 8, 2 ] actions 17 rec(
+  ZRinFplusOK := 35,
+  crit3ok := 35,
+  gamma3fixedOK := 15,
+  localCovers := 6,
+  noJ := 29,
+  nonH_gamma3fixed := 19,
+  nonH_gamma3moved := 1,
+  out1OK := 15,
+  outputFequalsN := 15 )
+  Q=[ 32, 8 ] class 3 N=[ 8, 4 ] actions 12 rec(
+  ZRinFplusOK := 47,
+  crit3ok := 47,
+  gamma3fixedOK := 27,
+  localCovers := 11,
+  noJ := 36,
+  nonH_gamma3fixed := 19,
+  nonH_gamma3moved := 1,
+  out1OK := 27,
+  outputFequalsN := 27 )
+RECHECK DONE

@@ -1,0 +1,70 @@
+SELFTEST OK
+|Aut D8| brute=8
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g22/Lnc3_v2_a.g:12
+    Nl := List(AsList(N), n -> Image(e2,n)); Ql := AsList(Q);
+                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g22/Lnc3_v2_a.g:26
+    pred := Filtered(Ql, q -> ForAll(Ql, x -> ForAll(Nl, n -> Image(e1,q*x/q/x\
+)*n/Image(e1,q*x/q/x) = n)));
+                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g22/Lnc3_v2_a.g:26
+    pred := Filtered(Ql, q -> ForAll(Ql, x -> ForAll(Nl, n -> Image(e1,q*x/q/x\
+)*n/Image(e1,q*x/q/x) = n)));
+                                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g22/Lnc3_v2_a.g:26
+    pred := Filtered(Ql, q -> ForAll(Ql, x -> ForAll(Nl, n -> Image(e1,q*x/q/x\
+)*n/Image(e1,q*x/q/x) = n)));
+                                                                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g22/Lnc3_v2_a.g:26
+    pred := Filtered(Ql, q -> ForAll(Ql, x -> ForAll(Nl, n -> Image(e1,q*x/q/x\
+)*n/Image(e1,q*x/q/x) = n)));
+                                                                              \
+          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g22/Lnc3_v2_a.g:27
+    Print("  id=", IdGroup(P), " R=", c.R, " |alpha(Q')|=", Size(Group(List(Ge\
+neratorsOfGroup(DerivedSubgroup(Q)), g->Image(e1,g)))) , " #bad q=", Length(ba\
+d), " (8)agree=", Set(Difference(Ql,bad)) = Set(pred), "\n");
+                                                                              \
+                                              ^^
+Q=7 surjection classes=2
+  id=[ 128, 351 ] R=32 |alpha(Q')|=4 #bad q=12 (8)agree=true
+  id=[ 128, 351 ] R=32 |alpha(Q')|=4 #bad q=12 (8)agree=true
+Q=8 surjection classes=2
+  id=[ 128, 354 ] R=32 |alpha(Q')|=4 #bad q=12 (8)agree=true
+  id=[ 128, 361 ] R=32 |alpha(Q')|=4 #bad q=12 (8)agree=true
+Q=9 surjection classes=2
+  id=[ 128, 364 ] R=32 |alpha(Q')|=4 #bad q=12 (8)agree=true
+  id=[ 128, 364 ] R=32 |alpha(Q')|=4 #bad q=12 (8)agree=true
+sanity [ 16, 3, [ 16, 7 ] ] mine=64 stab=64
+sanity [ 16, 3, [ 16, 7 ] ] mine=64 stab=64
+sanity [ 16, 3, [ 16, 7 ] ] mine=64 stab=64
+sanity [ 16, 3, [ 16, 7 ] ] mine=64 stab=64
+sanity [ 16, 14, [ 16, 9 ] ] mine=512 stab=512
+sanity [ 16, 14, [ 16, 9 ] ] mine=512 stab=512
+sanity [ 16, 14, [ 16, 9 ] ] mine=64 stab=64
+sanity [ 16, 14, [ 16, 9 ] ] mine=256 stab=256
+sanity [ 27, 3, [ 81, 8 ] ] mine=486 stab=486
+sanity [ 27, 3, [ 81, 8 ] ] mine=486 stab=486
+sanity [ 27, 3, [ 81, 8 ] ] mine=486 stab=486
+sanity [ 27, 3, [ 81, 8 ] ] mine=486 stab=486
+sanity [ 27, 5, [ 81, 10 ] ] mine=486 stab=486
+sanity [ 27, 5, [ 81, 10 ] ] mine=486 stab=486
+sanity [ 27, 5, [ 81, 10 ] ] mine=486 stab=486
+sanity [ 27, 5, [ 81, 10 ] ] mine=486 stab=486
+sanity [ 16, 6, [ 16, 8 ] ] mine=128 stab=128
+sanity [ 16, 6, [ 16, 8 ] ] mine=64 stab=64
+sanity [ 16, 6, [ 16, 8 ] ] mine=128 stab=128
+sanity [ 16, 6, [ 16, 8 ] ] mine=256 stab=256
+V2A DONE

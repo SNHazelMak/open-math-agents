@@ -1,0 +1,8 @@
+SELFTEST OK
+TwoRank controls ok
+T0 ok 5219
+T1 ok cases=482 t=177797
+T2 ok cases=44 (F_A(Y) not a 2-group: 12, skipped 46) t=226047
+T3 ok orbit steps=241 t=242766
+T4 ok t=247531
+SCREEN PASS
