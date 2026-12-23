@@ -1,0 +1,43 @@
+
+4 rec(
+  L1 := 15,
+  L2escape := 3,
+  equal := 1,
+  identity := 15,
+  rows := 5 )
+8 rec(
+  L1 := 396,
+  L2escape := 57,
+  equal := 19,
+  identity := 1515,
+  involution := 24,
+  positiveT := 33,
+  rows := 137 )
+16 rec(
+  L1 := 9030,
+  L2escape := 841,
+  equal := 272,
+  identity := 136827,
+  involution := 1236,
+  positiveT := 1278,
+  rows := 3134 )
+32 rec(
+  L1 := 12895,
+  L2escape := 5462,
+  equal := 1724,
+  identity := 319035,
+  involution := 52144,
+  onlyWeakZ := 28,
+  positiveT := 3897,
+  rows := 5334,
+  weakZ := 76 )
+DONE rec(
+  L1 := 13522,
+  L2escape := 6171,
+  equal := 1933,
+  identity := 348783,
+  involution := 57712,
+  onlyWeakZ := 28,
+  positiveT := 4293,
+  rows := 5614,
+  weakZ := 136 )

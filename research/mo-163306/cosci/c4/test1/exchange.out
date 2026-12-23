@@ -1,0 +1,8 @@
+
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 64, 16, 16, 4, 4, 1, 1 ]
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 128, 32, 32, 8, 4, 1, 1 ]
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 256, 64, 64, 16, 4, 1, 1 ]
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 512, 128, 32, 32, 4, 1, 1 ]
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 1024, 256, 32, 64, 4, 2, 2 ]
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 2048, 512, 32, 128, 4, 4, 4 ]
+exchange |H,A,C,B,[C,E],gamma3,Frattini^2| [ 4096, 1024, 64, 256, 4, 1, 1 ]

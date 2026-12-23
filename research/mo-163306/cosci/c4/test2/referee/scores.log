@@ -1,0 +1,15 @@
+cand_128_1621.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":2048}
+cand_256_53064.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":4096}
+cand_256_53089.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":4096}
+cand_chain_22.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":512}
+cand_chain_24.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":2048}
+cand_chain_42.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":1024}
+cand_chain_44.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":4096}
+cand_Q128.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":2048}
+cand_Q256.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":4096}
+cand_R53066.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":4096}
+cand_cross.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":2048}
+cand_stem.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":4096}
+cand_axis1.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":2048}
+cand_axis2.g {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":1024}
+cand_h1weak.g {"score":10.,"max":100,"valid":false,"summary":"d(P)>5 too many N","size":1024}

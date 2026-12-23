@@ -1,0 +1,12 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+Stats: escape, noncommuting pair, L>I, all L-lines, off L-lines, centralizer guard, off+guard, full L
+size of 512 ID list 9177
+progress 512 [ 500, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 14625
+progress 512 [ 1000, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 17547
+progress 512 [ 1500, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 20625
+progress 512 [ 2000, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 23453
+progress 512 [ 2500, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 26703
+progress 512 [ 3000, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 29594
+progress 512 [ 3500, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 32610
+progress 512 [ 4000, 168, 120, 0, 120, 120, 120, 120, 0, 120, 120, 0, 0, 0, 120 ] cpu-ms 35781
+progress 512 [ 4500, 4392, 4344, 0, 504, 4344, 4344, 4344, 0, 504, 504, 0, 0, 0, 4344 ] cpu-ms 135610

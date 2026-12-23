@@ -1,0 +1,49 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+DONE N-screen order 16 cpu 422 stats rec(
+  L1_allesc := 23,
+  L1_cases := 27,
+  L1_eqsz := 23,
+  L1_eqsz_allesc := 23,
+  TW_allesc := 2,
+  TW_cases := 5,
+  TW_eqsz := 2,
+  TW_eqsz_allesc := 2 )
+DONE N-screen order 32 cpu 6469 stats rec(
+  L1_allesc := 305,
+  L1_cases := 373,
+  L1_eqsz := 309,
+  L1_eqsz_allesc := 305,
+  TW_allesc := 81,
+  TW_cases := 111,
+  TW_eqsz := 84,
+  TW_eqsz_allesc := 81 )
+DONE N-screen order 64 cpu 103046 stats rec(
+  L1T_allesc := 160,
+  L1T_cases := 184,
+  L1T_eqsz := 160,
+  L1T_eqsz_allesc := 160,
+  L1_allesc := 3599,
+  L1_cases := 4601,
+  L1_eqsz := 3679,
+  L1_eqsz_allesc := 3599,
+  TW_allesc := 1496,
+  TW_cases := 2038,
+  TW_eqsz := 1529,
+  TW_eqsz_allesc := 1496 )
+CAP reached at 128 1178
+DONE N-screen order 128 cpu 481375 stats rec(
+  L1T_allesc := 160,
+  L1T_cases := 682,
+  L1T_eqsz := 190,
+  L1T_eqsz_allesc := 160,
+  L1_allesc := 10264,
+  L1_cases := 16863,
+  L1_eqsz := 11910,
+  L1_eqsz_allesc := 10264,
+  TW_allesc := 7395,
+  TW_cases := 11658,
+  TW_eqsz := 8277,
+  TW_eqsz_allesc := 7395 )

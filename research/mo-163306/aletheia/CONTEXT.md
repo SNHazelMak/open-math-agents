@@ -203,6 +203,19 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - **Near-miss diagnostic:** hyperplane abelianisation separates every G-matched near-miss: H and L have elementary abelianisations of rank 7 vs 6 for both order-4096 leaders, and 6 vs 5 for cand_128_1621. Any future YES candidate should be checked for equal hyperplane abelianisation ranks first.
 - YES flat for the third cosci round, so the cosci YES track is retired.
 
+## Round 12 results (NO; generator claude-opus-5.5, verifier gpt-6.3-astra, audit grok-4.7; see r12_no/draft_2.md §9, review_2.md, audit.md)
+
+- The |P| >= 8192 bound (r11 Thm 18) stays conditionally supported, but the r12 consolidation FAILED review. Do NOT cite these r12 steps: Lemma 6's criterion (it cannot distinguish rows 7 and 9); Remark 9.1 (the L6/E_0 transfer to O3 is false, with an order-256 counterexample model); Lemma 18 (the cyclic-quotient centrality argument does not transfer to a plane); Lemma 27 (missing radical/square transport); Lemma 31's printed sentence (the claim is true, by exhaustive lifts).
+- **Lemma 31 (audited):** no regular action of C4^2 x C2^2 lifts to three commuting involutory automorphisms with equal eta-image orders (64 triples, orders always 8,4,8).
+- **Proposition 33 (audited):** at order 8192, d(N') = 2 forces N' ~ M' ~ C4^2, |J| = 2, M'/J ~ C4 x C2, and D/N' non-elementary.
+- **O5-2 excluded (audited; least witness):** every least witness of order 8192 has d(N') >= 3. The proof needs the Hall identity [d, m_v m_w] = [d, m_w][d, m_v]^{m_w}.
+- **Open classes at order 8192** (F = N', Y = N/N'):
+  - **O1:** |F| = 64, Y ~ C4 x C2^3, D/F ~ C2^3.
+  - **O2:** |F| = 32, Y ~ C4 x C2^4, d(F) >= 3.
+  - **O3:** |F| = 32, Y ~ C4^2 x C2^2, plane action with S = O; O3a has |Q| = 4, |J| = 8 and O3b has |Q| = 8, |J| = 4.
+  - **O4:** |F| = 32, Y ~ C8 x C2^3, plane action, |J| = 8.
+  - **O5-3:** |F| = 16, |Y| = 128, F in {C4xC2^2, C2xD8, C2xQ8, SG(16,13), C2^4}.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

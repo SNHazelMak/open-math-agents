@@ -1,0 +1,7 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+n=16 cumulative extensions,split,centralizing,nontrivial,forced,centralPhi [ 15, 6, 6, 0, 6, 5, 0 ]
+n=32 cumulative extensions,split,centralizing,nontrivial,forced,centralPhi [ 89, 53, 40, 6, 34, 25, 0 ]
+n=64 cumulative extensions,split,centralizing,nontrivial,forced,centralPhi [ 520, 291, 247, 88, 157, 113, 0 ]
+n=128 cumulative extensions,split,centralizing,nontrivial,forced,centralPhi [ 890, 596, 518, 191, 306, 162, 0 ]
+n=256 cumulative extensions,split,centralizing,nontrivial,forced,centralPhi [ 1302, 846, 756, 325, 365, 162, 0 ]
+n=512 cumulative extensions,split,centralizing,nontrivial,forced,centralPhi [ 2178, 1253, 960, 335, 550, 319, 0 ]

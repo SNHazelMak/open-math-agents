@@ -1,0 +1,18 @@
+orders [ 4, 4, 2, 2 ] |Y| 64
+Fr size 4 inv [ 2, 2 ]
+lifting
+|Lx| 16 |Ly| 16
+eta Lx [ [ 8, 16 ] ]
+eta Ly [ [ 4, 16 ] ]
+commuting regular lifts 64 equal 0 unequal 64
+examples [ [ 8, 4, 8 ], [ 8, 4, 8 ], [ 8, 4, 8 ], [ 8, 4, 8 ], [ 8, 4, 8 ], [ 8, 4, 8 ], [ 8, 4, 8 ], [ 8, 4, 8 ] ]
+---- rank-two noncyclic Phi, order 16 ----
+2 C4 x C4 Phi C2 x C2 abelian true
+3 (C4 x C2) : C2 Phi C2 x C2 abelian false
+4 C4 : C4 Phi C2 x C2 abelian false
+SG(16,2) C4 x C4
+  quot C4 x C2
+  quot C4 x C2
+  quot C4 x C2
+elementary quotients order>=8 : 0 / 154
+AUDIT_L31 DONE

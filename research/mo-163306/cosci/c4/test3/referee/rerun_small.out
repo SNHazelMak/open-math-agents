@@ -1,0 +1,8 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+order 16 of 4 [ 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 16
+order 32 of 15 [ 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 62
+order 64 of 61 [ 61, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 1016
+order 128 of 364 [ 364, 1612, 1468, 0, 980, 0, 0, 0, 0, 0, 0, 0, 488, 0, 0 ] cpu-ms 23266
+progress 256 [ 500, 1302, 350, 0, 190, 0, 0, 0, 0, 0, 0, 0, 160, 0, 0 ] cpu-ms 23531
+progress 256 [ 1000, 1658, 590, 0, 422, 0, 0, 0, 0, 0, 0, 0, 168, 0, 0 ] cpu-ms 43375
+progress 256 [ 1500, 7454, 5686, 0, 2102, 164, 164, 164, 0, 124, 124, 0, 3544, 0, 164 ] cpu-ms 104547

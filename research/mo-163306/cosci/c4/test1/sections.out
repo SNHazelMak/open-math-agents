@@ -1,0 +1,7 @@
+
+section order 16 visited 9 [sections,equal,cover4,elementary,rank1,escapingK] [ 33, 0, 0, 0, 0, 0 ] ms 281
+section order 32 visited 44 [sections,equal,cover4,elementary,rank1,escapingK] [ 410, 45, 0, 0, 11, 11 ] ms 3875
+section order 64 visited 211 [sections,equal,cover4,elementary,rank1,escapingK] [ 2455, 297, 0, 0, 55, 29 ] ms 30328
+section order 128 visited 188 [sections,equal,cover4,elementary,rank1,escapingK] [ 3904, 295, 0, 0, 15, 11 ] ms 55234
+section order 256 visited 87 [sections,equal,cover4,elementary,rank1,escapingK] [ 2485, 128, 0, 0, 11, 11 ] ms 55407
+section order 512 visited 40 [sections,equal,cover4,elementary,rank1,escapingK] [ 1560, 15, 0, 0, 11, 11 ] ms 55641

@@ -1,0 +1,7 @@
+
+phi 16 visited 0 [equalPhi,equalCentral,insideR,r1,moved] [ 0, 0, 0, 0, 0 ]
+phi 32 visited 7 [equalPhi,equalCentral,insideR,r1,moved] [ 0, 0, 0, 0, 0 ]
+phi 64 visited 75 [equalPhi,equalCentral,insideR,r1,moved] [ 188, 40, 40, 0, 0 ]
+phi 128 visited 318 [equalPhi,equalCentral,insideR,r1,moved] [ 2152, 588, 480, 8, 0 ]
+phi 256 visited 314 [equalPhi,equalCentral,insideR,r1,moved] [ 6288, 4324, 4196, 376, 0 ]
+phi 512 visited 27 [equalPhi,equalCentral,insideR,r1,moved] [ 1089, 464, 392, 28, 0 ]

@@ -1,0 +1,10 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+Stats: escape, noncommuting pair, L>I, all L-lines, off L-lines, centralizer guard, off+guard, full L
+cosci/c1/test1/cand_cross.g order 2048 escape false kernel classes [ 3, 3 ] B sizes [ 16, 16 ]
+cosci/c1/test1/cand_stem.g order 4096 escape false kernel classes [ 3, 3 ] B sizes [ 16, 16 ]
+h1weak order 1024 escape true kernel classes [ 2, 2 ] B sizes [ 8, 16 ]
+aletheia/r8_yes/cand_chain_22.g order 512 escape false kernel classes [ 2, 3 ] B sizes [ 16, 8 ]
+aletheia/r8_yes/cand_chain_24.g order 2048 escape false kernel classes [ 3, 3 ] B sizes [ 16, 8 ]
+aletheia/r8_yes/cand_chain_42.g order 1024 escape false kernel classes [ 2, 3 ] B sizes [ 16, 16 ]
+aletheia/r8_yes/cand_chain_44.g order 4096 escape false kernel classes [ 3, 3 ] B sizes [ 16, 16 ]
+aletheia/r8_yes/cand_256_53089.g order 4096 escape false kernel classes [ 3, 3 ] B sizes [ 32, 16 ]

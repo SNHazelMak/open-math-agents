@@ -1,0 +1,7 @@
+
+operator |K_M| 16 [maps,rank2 squares,independent-map inputs commuting,exceptions] [ 32, 8, 2, 0 ]
+operator |K_M| 32 [maps,rank2 squares,independent-map inputs commuting,exceptions] [ 128, 32, 4, 0 ]
+operator |K_M| 64 [maps,rank2 squares,independent-map inputs commuting,exceptions] [ 512, 128, 8, 0 ]
+operator |K_M| 128 [maps,rank2 squares,independent-map inputs commuting,exceptions] [ 2048, 512, 16, 0 ]
+operator |K_M| 256 [maps,rank2 squares,independent-map inputs commuting,exceptions] [ 8192, 2048, 32, 0 ]
+operator |K_M| 512 [maps,rank2 squares,independent-map inputs commuting,exceptions] [ 32768, 8192, 64, 0 ]

@@ -1,0 +1,7 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+n=16 cumulative tests,split,elementary,central,noncentral [ 17, 7, 7, 7, 0, 0, 0, 0, 0 ]
+n=32 cumulative tests,split,elementary,central,noncentral [ 91, 43, 43, 43, 0, 0, 0, 0, 0 ]
+n=64 cumulative tests,split,elementary,central,noncentral [ 439, 205, 205, 205, 0, 0, 0, 0, 0 ]
+n=128 cumulative tests,split,elementary,central,noncentral [ 784, 361, 361, 354, 7, 0, 0, 0, 0 ]
+n=256 cumulative tests,split,elementary,central,noncentral [ 1228, 483, 483, 458, 25, 0, 0, 0, 0 ]
+n=512 cumulative tests,split,elementary,central,noncentral [ 1539, 684, 684, 658, 26, 0, 0, 0, 0 ]

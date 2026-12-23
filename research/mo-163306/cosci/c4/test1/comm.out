@@ -1,0 +1,9 @@
+
+comm control 64 quotient [ 2, 2 ] [K_X,X] size 1
+comm control 256 quotient [ 2, 2 ] [K_X,X] size 1
+comm control 512 quotient [ 2, 2 ] [K_X,X] size 1
+comm control 1024 quotient [ 2, 2 ] [K_X,X] size 4
+comm control 32 quotient [ 4 ] [K_X,X] size 1
+comm control 128 quotient [ 4 ] [K_X,X] size 1
+comm control 256 quotient [ 4 ] [K_X,X] size 1
+comm control 512 quotient [ 4 ] [K_X,X] size 4

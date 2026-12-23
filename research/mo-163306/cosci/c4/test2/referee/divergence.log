@@ -1,0 +1,6 @@
+
+DONE 64 [ 592, 42, 4, 12, 6, 8, 0, 0 ]
+Example [ 128, 462 ] [ [ 64, 32, false, false ], [ 64, 32, false, false ], [ 32, 32, false, false ] ]
+Example [ 128, 475 ] [ [ 64, 32, false, false ], [ 32, 32, false, false ], [ 32, 32, false, false ] ]
+Example [ 128, 479 ] [ [ 32, 16, false, true ], [ 32, 16, false, true ], [ 32, 16, false, true ] ]
+DONE 128 [ 5228, 305, 42, 129, 51, 74, 12, 5 ]

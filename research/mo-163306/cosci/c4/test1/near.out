@@ -1,0 +1,11 @@
+
+start cosci/c1/test1/cand_cross.g
+near cosci/c1/test1/cand_cross.g 2048 polar 537 [P D M N G...] m,H,K,count [ [ 16384, 512, 32, 25 ], [ 16384, 128, 128, 1 ], [ 16384, 256, 64, 5 ], [ 16384, 256, 64, 5 ], [ 16384, 256, 64, 5 ], [ 16384, 512, 32, 25 ], [ 16384, 256, 64, 5 ] ] local,one,both,full=[ 2, 160, 368, 0 ]
+start cosci/c1/test1/cand_stem.g
+near cosci/c1/test1/cand_stem.g 4096 polar 137 [P D M N G...] m,H,K,count [ [ 65536, 1024, 64, 25 ], [ 65536, 256, 256, 1 ], [ 65536, 512, 128, 5 ], [ 65536, 512, 128, 5 ], [ 65536, 512, 128, 5 ], [ 65536, 1024, 64, 25 ], [ 65536, 512, 128, 5 ] ] local,one,both,full=[ 2, 36, 48, 0 ]
+start cosci/c1/test3/cand_axis1.g
+near cosci/c1/test3/cand_axis1.g 2048 polar 19 [P D M N G...] m,H,K,count [ [ 1048576, 1024, 1024, 1 ], [ 4096, 64, 64, 1 ], [ 65536, 256, 256, 1 ], [ 65536, 256, 256, 1 ], [ 262144, 512, 512, 1 ], [ 262144, 512, 512, 1 ], [ 262144, 512, 512, 1 ] ] local,one,both,full=[ 0, 0, 0, 0 ]
+start cosci/c1/test3/cand_axis2.g
+near cosci/c1/test3/cand_axis2.g 1024 polar 19 [P D M N G...] m,H,K,count [ [ 262144, 512, 512, 1 ], [ 4096, 64, 64, 1 ], [ 16384, 128, 128, 1 ], [ 16384, 128, 128, 1 ], [ 65536, 256, 256, 1 ], [ 65536, 256, 256, 1 ], [ 65536, 256, 256, 1 ] ] local,one,both,full=[ 0, 0, 0, 0 ]
+start cosci/c1/test3/cand_h1weak.g
+near cosci/c1/test3/cand_h1weak.g 1024 polar 261 [P D M N G...] m,H,K,count [ [ 16384, 1024, 16, 19 ], [ 1024, 64, 16, 5 ], [ 4096, 128, 32, 5 ], [ 4096, 256, 16, 15 ], [ 16384, 128, 128, 1 ], [ 8192, 512, 16, 4 ], [ 16384, 128, 128, 1 ] ] local,one,both,full=[ 0, 0, 0, 0 ]

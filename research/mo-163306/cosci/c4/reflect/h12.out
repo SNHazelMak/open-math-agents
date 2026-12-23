@@ -1,0 +1,14 @@
+plain rec(
+  Geq := 0,
+  GeqMN := 0,
+  Geven := 0,
+  conf := 3,
+  ord := 3,
+  tried := 129 ) cpu 922
+DONE rec(
+  Geq := 0,
+  GeqMN := 0,
+  Geven := 0,
+  conf := 18,
+  ord := 18,
+  tried := 174 ) cpu 5688

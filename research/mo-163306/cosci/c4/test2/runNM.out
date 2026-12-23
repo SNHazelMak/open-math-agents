@@ -1,0 +1,309 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c4/test2/runNM.g:6
+  Candidate:=fail; Read(path); P:=Candidate();
+  ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c4/test2/runNM.g:6
+  Candidate:=fail; Read(path); P:=Candidate();
+                                  ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c4/test2/runNM.g:21
+        " h83=",IsSubset(Intersection(K,N),Z2)," |W:R|=",When2(IsSubset(W,R),Size(W)/Size(R))," bgr=",bgr,
+                                                         ^^^^^
+== c1621 |P|=2048 d=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c1621 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+c1621 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+c1621 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+c1621 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+cpu 1843 stats rec(
+  TW_cases := 10,
+  TW_eqsz := 4 )
+== stem |P|=4096 d=5
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 2, 3 ], 2, [ true, true ] ]
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=true cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=2 bgr=false BGsizes=[ 8, 16, 8 ] tower=[ [ 3, 2, 3 ], 1, [ true ] ] g3N=2
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 3, 3 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+stem Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 2 ], 2, [ true, true ] ]
+cpu 3204 stats rec(
+  TW_cases := 42,
+  TW_eqsz := 4 )
+== c53064 |P|=4096 d=5
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+c53064 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+c53064 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+c53064 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+c53064 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+cpu 4031 stats rec(
+  TW_cases := 52,
+  TW_eqsz := 8 )
+== R53066 |P|=4096 d=5
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+R53066 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 2, 2, 2 ], 0, [ true, true ] ]
+cpu 8281 stats rec(
+  TW_allesc := 28,
+  TW_cases := 80,
+  TW_eqsz := 36,
+  TW_eqsz_allesc := 28 )
+== Q256 |P|=4096 d=5
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=false MNcheap=true escW=false cpn=true h83=true |W:R|=1 bgr=true BGsizes=[ 2, 2, 2 ] tower=[ [ 4, 5, 5 ], 2, [ true, true ] ] g3N=4
+Q256 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+Q256 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+Q256 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+Q256 Gmatch=true (no cheap-matched M) bgr=true tower=[ [ 3, 3, 3 ], 2, [ true, true ] ]
+cpu 3984 stats rec(
+  TW_allesc := 28,
+  TW_cases := 90,
+  TW_eqsz := 40,
+  TW_eqsz_allesc := 28 )
