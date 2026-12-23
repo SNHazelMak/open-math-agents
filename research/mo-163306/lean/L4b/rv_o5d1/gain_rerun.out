@@ -1,0 +1,9 @@
+planes, gain-four, covers, intermediate optima, all lines moving S
+8: [ 2, 0, 0, 0, 0 ]
+16: [ 24, 0, 0, 0, 0 ]
+32: [ 298, 7, 0, 21, 7 ]
+64: [ 300, 6, 2, 12, 6 ]
+optimal-pair shift 1 passed
+optimal-pair shift 2 passed
+optimal-pair shift 3 passed
+rc=0

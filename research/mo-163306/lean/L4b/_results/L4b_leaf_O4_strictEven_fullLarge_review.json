@@ -1,0 +1,14 @@
+{
+ "leaf": "leaf_O4_strictEven_fullLarge",
+ "kind": "review",
+ "verdict": {
+  "verdict": "major",
+  "summary": "The leaf is not closed: the draft handles only k=4. The Skeleton leaf allows every k>=4. Every section (§2 [T_0,L] not in U, §3 f(C_0) not in FJ, §4 Q elementary, §5 Q not elementary) is titled and argued for k=4 only. The opening step T_0=S_M with A of order 4 comes from L3 §8, which needs k<=4. §§4-5 also use rank-2 coordinates p,q and a two-element basis g,h. Nothing treats or rules out k>=8, and the draft never declares a split. The k=4 argument itself checks out: §1, §2 (gamma4 descent), §3.1-3.4 (I hand-checked table (4)), §4.1-4.3 (including the flat-case three-subgroup step, where z lies in [C,N,N]<=[J,N,N]) and §5/§5.1 (Phi(D)<=J, C_C(T)=C_1W from the fixed-index bound, f(Z)=Z descent). I re-ran the GAP script: all Asserts pass and the outputs match the claims (rank table 28 allowed; FLSmall stopped at its 240 s time cap at SmallGroup(64,203)). These are only small-group models, not proofs. Citations are limited to accepted L2/L3 facts (L3 §§1-5, 7-8) and the descent convention; L3 §9 is not used and nothing on the do-not-cite lists appears. Minor slips: the §5 heading says 'T_0 not elementary' where the case is 'Q not elementary', and the k-specific remark 'a>=8>k' holds only for k=4. Review written to lean/L4b/leaf_O4_strictEven_fullLarge_review.md.",
+  "closed_subbranches": [
+   "fullLarge k=4 (2a=e>=16, k=4): draft §§1-5"
+  ],
+  "new_open_subbranches": [
+   "fullLarge k>=8 (2a=e>=16, k>=8; n=1, j=2, full product)"
+  ]
+ }
+}

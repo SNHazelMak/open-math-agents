@@ -1,0 +1,38 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-\
+163306/evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-\
+163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+## family A build ms 16
+# A |Y|=2048 d(Y)=4 |Y'|=64 class=4 #Da=7 #Db=28
+# A stats rec(
+  best := 0,
+  built := 0,
+  iso := 0,
+  pairs := 196,
+  thmB := 0 )
+## family A total ms 406
+## family B build ms 0
+# B |Y|=2048 d(Y)=3 |Y'|=64 class=6 #Da=3 #Db=4
+# B stats rec(
+  best := 0,
+  built := 0,
+  iso := 0,
+  pairs := 12,
+  thmB := 0 )
+## family B total ms 282
+## family E5 build ms 15
+# E5 |Y|=2048 d(Y)=4 |Y'|=32 class=4 #Da=7 #Db=28
+# E5 stats rec(
+  best := 0,
+  built := 0,
+  iso := 0,
+  pairs := 196,
+  thmB := 0 )
+## family E5 total ms 484

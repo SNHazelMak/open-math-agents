@@ -1,0 +1,9 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/leaf_O4_strictEven_partialOne_check.g:13
+    ab:=Filtered(NormalSubgroups(P),x->IsAbelian(x) and Centralizer(P,x)=x);
+                                                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/leaf_O4_strictEven_partialOne_check.g:27
+      for N in Filtered(NormalSubgroups(P),x->Index(P,x)=4) do
+                                                    ^
+order 32 S1 tests 720 fails 0 S2 tests 868 fails 0
+order 64 S1 tests 5706 fails 0 S2 tests 14600 fails 0

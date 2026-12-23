@@ -1,0 +1,15 @@
+{
+ "leaf": "leaf_O5d_1",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 91.42857142857143,
+  "best_candidate": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\lean\\L4b\\yes_leaf_O5d_1\\cand_12.g",
+  "summary": "P/D is forced to be C4×C2², with M/D≅C2² and N/D≅C4.\nO5d-1 requires H_G≤H_N for every overgroup and H_MN=P with an index-four plane H_M/A.\nThe invariant-tied candidates have |P|=8192, d(P)=5, MNmatch=13/14 and Gmatch=37/42.\ncand_12 achieves the plane condition but its overgroup CD tops still escape H_N, so b=2 rather than b=1.\nNo construction counterexampled the uniform NO lemma; the full candidate log is research/mo-163306/lean/L4b/leaf_O5d_1_yes.md.",
+  "no_side_lemmas": [
+   "If some overgroup G has an optimal first coordinate outside H_N, then b≠1, so that marking cannot refute leaf_O5d_1; proof: the CD top of G strictly extends H_G∩H_N.",
+   "In cand_12, transporting the g6 cost to g2 makes H_MN=P, but explicit centralizer-weight computation leaves g1g4 and g3 maximal outside H_N; plane attainment alone therefore does not yield the b=1 branch."
+  ]
+ },
+ "witnessCheck": null
+}

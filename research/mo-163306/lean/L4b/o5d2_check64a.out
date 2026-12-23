@@ -1,0 +1,16 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/o5d2_check64a.g:30
+    for N in Filtered(MaximalSubgroups(M),x->Index(M,x)=2) do
+                                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/o5d2_check64a.g:41
+      gain:=Y->Index(S,Centralizer(S,Y));
+                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/o5d2_check64a.g:41
+      gain:=Y->Index(S,Centralizer(S,Y));
+                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/o5d2_check64a.g:53
+      if ForAll(Filtered(Elements(M),x->not x in D), x->Centralizer(S,x)<>S)
+                                                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/o5d2_check64a.g:53
+      if ForAll(Filtered(Elements(M),x->not x in D), x->Centralizer(S,x)<>S)
+                                                                          ^
+order 64: T1 tests=2733 nontrivial-cost=1693 fails=0 | T2 tests=5 fails=0 plane=5 planefails=0 | T3 tests=51 fails=0

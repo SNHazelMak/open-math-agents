@@ -1,0 +1,20 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "math",
+ "gen": "I did not prove `leaf_O6_plane_s1_eq`. I split it into 7 exhaustive sub-branches, closed 2, and left 5 open. The write-up is `lean\\L4b\\leaf_O6_plane_s1_eq_draft.md`.\n\n1. **Proved for the whole leaf, no order assumption:**\n   - **Lemma 1:** [N,H_M] ≤ L_M, and M/L_M ≅ D/L_M × C2². In the image-4 case, N/L_N ≅ D/L_N × C4. So by Krull–Schmidt no isomorphism M→N maps L_M to L_N. Also L_M ⊄ Φ(N).\n   - **Lemma 2:** when q=4, L_M = A.\n2. **Closed:** E4a (image 4, q=4, A abelian) and E2a (image 2, q=4, A abelian, H/A cyclic). Both follow from the cyclic-top obstruction from the earlier L4b round, which I re-derived step by step as Proposition 3.\n3. **Still open:**\n   - E4b: image 4, q=4, A nonabelian.\n   - E4c: image 4, q≥8.\n   - E2b: image 2, q=4, H/A ≅ C2². This is the shape of the L4b candidates. Order 8192 is excluded only by the earlier L4b computer check, which I did not re-audit.\n   - E2c: image 2, q=4, A nonabelian, H/A cyclic.\n   - E2d: image 2, q≥8.\n4. **GAP:** all Lemma 1 claims held on the five order-8192 candidates from the L4b round (`o6eq_check\\lemma1.out`). In the four image-2 candidates D ≤ H, which suggests a route for E2b–E2d but is not proved.\n5. **Failed:** making L_M, A or Y = L_M·L_N isomorphism-invariant, which would close all of image 4.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted for the two claimed sub-branch closures only. The draft itself says the leaf is not closed, so leaf_O6_plane_s1_eq stays OPEN and its sorry remains. Reran o6eq_check/lemma1.g: output matches lemma1.out. Independent screen: the x^2=1 count separates QxC2^2 from QxC4 for all 74 groups of order <=32, and 0 of 451 abelian-normal C4-quotients through order 64 have both C_H(E)=E and H' central of exponent 2. Citations used for the closures are L3 O6 sections 1 and 8 (review-accepted), c4 H2.1, and Case 2 from CONTEXT; none is on a do-not-cite list. The index chain q=[E:B] was re-derived. Proposition 3 is complete, so E4a and E2a are impossible. Lemma 1(c) is a reduction, not a closure; Lemma 1(d) is worded loosely but its conclusions are right and unused by the closures. Do not cite the unaudited order-8192 exclusion or r11 Theorem 18 from this draft.",
+  "closed_subbranches": [
+   "E4a: imageN=4, q=4, A abelian",
+   "E2a: imageN=2, q=4, A abelian, H/A cyclic"
+  ],
+  "new_open_subbranches": [
+   "E4b: imageN=4, q=4, A nonabelian",
+   "E4c: imageN=4, q>=8",
+   "E2b: imageN=2, q=4, H/A isomorphic to C2^2 (A arbitrary)",
+   "E2c: imageN=2, q=4, A nonabelian, H/A cyclic",
+   "E2d: imageN=2, q>=8"
+  ]
+ }
+}

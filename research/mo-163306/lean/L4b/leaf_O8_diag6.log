@@ -1,0 +1,129 @@
+949:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.twoCoset`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2005:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2006:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2043:41: warning: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+2070:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Path.le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2109:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Path.append`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2182:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.send_iff`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2196:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.send_le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2216:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.self_le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2283:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.drop_factor`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2340:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.singleton_hit`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2478:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2479:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2492:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.sum_delta`:
+  [Group P]
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group P] [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2507:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2515:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.sum_change`:
+  [Group P]
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group P] [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2697:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2764:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2764:53: warning: Unused tactic linter: `contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2883:41: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RESULT rc=0 errors=0 sorries=0

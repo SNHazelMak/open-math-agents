@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "review",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "Leaf stays open. Non-elementary C with C^2<=B^2 is closed by F5. S2/S4a/S4b exhaust the leaf only after repairing L4 steps 4 and 7; the printed transfer to planeEqual is false.",
+  "closed_subbranches": [
+   "C non-elementary and C^2 <= B^2"
+  ],
+  "new_open_subbranches": [
+   "S2 imageN=2",
+   "S4a imageN=4 and [B:I]=4",
+   "S4b imageN=4 and [B:I]>=8"
+  ]
+ }
+}

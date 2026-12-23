@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O4_strictMixed",
+ "kind": "review",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted as an exhaustive split only. The fullFour closure is proved in both cases, and GAP reproduced all reported counts with zero failures. An independent module test refutes the speculative fullEight square-action inference, which is unnecessary for the closure. Review saved.",
+  "closed_subbranches": [
+   "strictMixed_fullFour"
+  ],
+  "new_open_subbranches": [
+   "strictMixed_fullEight",
+   "strictMixed_fullLarge",
+   "strictMixed_partial"
+  ]
+ }
+}

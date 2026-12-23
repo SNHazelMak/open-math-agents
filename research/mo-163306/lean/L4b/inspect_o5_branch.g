@@ -1,0 +1,20 @@
+Read("evolve/evaluate.g");
+Read("lean/L2/yes_leaf_O6/inspect.g");
+Read("lean/L4b/yes_leaf_O5d_1/cand_1.g");
+dat:=O6Mark11();
+p:=dat[1]; m:=dat[2]; n:=dat[3]; d:=Intersection(m,n);
+gs:=List(dat[4],x->ClosureGroup(n,x));
+xs:=Concatenation([p,d,m,n],gs);
+ex:=O6Extrema(p,xs);
+hh:=List(ex,t->t[2]); kk:=List(ex,t->t[3]);
+pc:=Pcgs(p);
+Print("HM generators ",List(Pcgs(hh[3]),x->ExponentsOfPcElement(pc,x)),"\n");
+Print("HN generators ",List(Pcgs(hh[4]),x->ExponentsOfPcElement(pc,x)),"\n");
+Print("A generators ",List(Pcgs(hh[2]),x->ExponentsOfPcElement(pc,x)),"\n");
+Print("KM generators ",List(Pcgs(kk[3]),x->ExponentsOfPcElement(pc,x)),"\n");
+Print("KN generators ",List(Pcgs(kk[4]),x->ExponentsOfPcElement(pc,x)),"\n");
+Print("HGi generators ",List([5..7],i->List(Pcgs(hh[i]),x->ExponentsOfPcElement(pc,x))),"\n");
+Print("HGi intersects N ",List([5..7],i->Index(hh[i],Intersection(hh[i],n))),"\n");
+Print("H_M projection ",Index(hh[3],Intersection(hh[3],d)),
+  " H_N projection ",Index(hh[4],Intersection(hh[4],d)),"\n");
+QUIT;

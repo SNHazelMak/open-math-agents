@@ -1,0 +1,174 @@
+949:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.twoCoset`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+1757:18: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  w.HD
+in the target expression
+  Nat.card ↥w.D * Nat.card ↥(C w.D) ≤ Nat.card ↥(cdH w.D) * Nat.card ↥(cdK w.D)
+
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+c : w.Branch 1 1
+hb : w.b = 2
+common : w.Common
+hs : 2 ≤ w.s
+cyclic : w.HN ⊔ w.D = w.N
+T : Subgroup P
+t : w.Intermediate T
+right✝ : 1 ∈ T
+I : Subgroup P := cdK T
+ci : ∀ (G : Subgroup P), w.Intermediate G → cdK G = I
+left✝ : I ≤ w.N
+gen : ∀ (G : Subgroup P), w.Intermediate G → cdH G ⊔ w.N = G
+mv : ∀ (X : Subgroup P), w.W ≤ C X → X ≤ w.N
+lines :
+  ∀ {G : Subgroup P},
+    w.Intermediate G → mass G = mass w.N ∧ I ≤ cdK w.N ∧ cdK w.N = I ⊔ w.W ∧ Nat.card ↥(cdK w.N) = 2 * Nat.card ↥I
+md : mass w.M = mass w.D
+nd : mass w.N = mass w.D
+size : Nat.card ↥(cdH (w.M ⊓ w.N)) * 4 = Nat.card ↥(cdH w.M)
+hq : w.HD.relIndex w.HM = 4
+iso : Nat.card ↥w.HM = Nat.card ↥w.HN
+full : w.HM ⊔ w.D = w.M
+big : 4 ≤ w.U.relIndex w.SD
+km : cdK (w.M ⊓ w.N) = cdK w.M ⊔ B (w.M ⊓ w.N)
+idx : (B w.M).relIndex (B (w.M ⊓ w.N)) = 4
+uw : w.U ≤ w.SD
+ww : w.W ≤ w.SD
+idxN : w.W.relIndex w.SD = 4
+kn : cdK (w.M ⊓ w.N) = cdK w.N ⊔ B (w.M ⊓ w.N)
+gl : ∀ (G : Subgroup P), w.Intermediate G → cdK w.N = cdK G ⊔ w.W
+dz : ⁅w.N, cdK w.N⁆ = ⊥
+hn : cdH w.N = w.N
+hm : w.HM = w.M
+hg : ∀ (G : Subgroup P), w.Intermediate G → cdH G = G
+hd : w.HD = w.D
+Q : Rule := Escape.squareOn CD.bottomRule
+sq : Q.inside w.N = ⊥
+el : ∀ {X : Subgroup P}, cdH X = X → Q.inside X = ⊥ → cdK X = B X
+kd' : cdK w.D = B w.D
+km' : cdK w.M = B w.M
+kn' : cdK w.N = B w.N
+kg : ∀ (G : Subgroup P), w.Intermediate G → cdK G = w.R
+rw' : w.R.relIndex w.W = 2
+cn : C w.D ≤ w.N
+le : w.SD ≤ C w.D
+b : Nat.card ↥w.D * Nat.card ↥(C w.D) ≤ Nat.card ↥(cdH w.D) * Nat.card ↥(cdK w.D)
+⊢ C w.D = w.SD
+2005:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2006:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2043:41: warning: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+2070:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Path.le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2078:2: error: Invalid alternative name `h`: Expected `ind`
+2077:2: error: Alternative `ind` has not been provided
+2109:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Path.append`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2182:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.send_iff`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2196:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.send_le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2216:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.self_le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2254:10: error: failed to synthesize instance of type class
+  Decidable (↑(e a) ∈ send e L ∧ ↑(e a) ≠ 1)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+2282:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.drop_factor`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2339:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.singleton_hit`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2477:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2478:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2491:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.sum_delta`:
+  [Group P]
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group P] [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2506:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2514:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.sum_change`:
+  [Group P]
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group P] [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2544:2: error: Unknown constant `Subgroup.closure_le.mpr`
+2561:8: error: Unknown constant `Subgroup.closure_le.mpr`
+2562:2: error: No goals to be solved
+RESULT rc=1 errors=7 sorries=0

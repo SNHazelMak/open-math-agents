@@ -1,0 +1,30 @@
+cand_1 q=4 image=2 [LM:A]=1 [LN:A]=2 Aab=true
+  [N,HM]<=LM: true  [M,HN]<=LN: true
+  M/LM=[ 8, 5 ] D/LM=[ 2, 1 ] N/LN=[ 4, 1 ] D/LN=[ 1, 1 ]
+  M/Y=[ 4, 2 ] N/Y=[ 4, 1 ] D/Y=[ 1, 1 ]
+  LM<=Phi(N): false LM<=N': false LN<=Phi(N): false LM<=Phi(M): false
+  |HM'|=8 |HN'|=4 HN/A=[ 4, 2 ] HM/A=[ 4, 2 ] d(M),d(N)=[ 6, 5 ]
+cand_2 q=4 image=4 [LM:A]=1 [LN:A]=1 Aab=true
+  [N,HM]<=LM: true  [M,HN]<=LN: true
+  M/LM=[ 8, 5 ] D/LM=[ 2, 1 ] N/LN=[ 8, 2 ] D/LN=[ 2, 1 ]
+  M/Y=[ 8, 5 ] N/Y=[ 8, 2 ] D/Y=[ 2, 1 ]
+  LM<=Phi(N): false LM<=N': false LN<=Phi(N): false LM<=Phi(M): false
+  |HM'|=8 |HN'|=4 HN/A=[ 4, 1 ] HM/A=[ 4, 2 ] d(M),d(N)=[ 6, 5 ]
+cand_3 q=4 image=2 [LM:A]=1 [LN:A]=2 Aab=true
+  [N,HM]<=LM: true  [M,HN]<=LN: true
+  M/LM=[ 8, 5 ] D/LM=[ 2, 1 ] N/LN=[ 4, 1 ] D/LN=[ 1, 1 ]
+  M/Y=[ 4, 2 ] N/Y=[ 4, 1 ] D/Y=[ 1, 1 ]
+  LM<=Phi(N): false LM<=N': false LN<=Phi(N): false LM<=Phi(M): false
+  |HM'|=4 |HN'|=16 HN/A=[ 4, 2 ] HM/A=[ 4, 2 ] d(M),d(N)=[ 4, 4 ]
+cand_4 q=4 image=2 [LM:A]=1 [LN:A]=2 Aab=true
+  [N,HM]<=LM: true  [M,HN]<=LN: true
+  M/LM=[ 8, 5 ] D/LM=[ 2, 1 ] N/LN=[ 4, 1 ] D/LN=[ 1, 1 ]
+  M/Y=[ 4, 2 ] N/Y=[ 4, 1 ] D/Y=[ 1, 1 ]
+  LM<=Phi(N): false LM<=N': false LN<=Phi(N): false LM<=Phi(M): false
+  |HM'|=8 |HN'|=8 HN/A=[ 4, 2 ] HM/A=[ 4, 2 ] d(M),d(N)=[ 5, 4 ]
+cand_5 q=4 image=2 [LM:A]=1 [LN:A]=2 Aab=true
+  [N,HM]<=LM: true  [M,HN]<=LN: true
+  M/LM=[ 8, 5 ] D/LM=[ 2, 1 ] N/LN=[ 4, 1 ] D/LN=[ 1, 1 ]
+  M/Y=[ 4, 2 ] N/Y=[ 4, 1 ] D/Y=[ 1, 1 ]
+  LM<=Phi(N): false LM<=N': false LN<=Phi(N): false LM<=Phi(M): false
+  |HM'|=4 |HN'|=8 HN/A=[ 4, 2 ] HM/A=[ 4, 2 ] d(M),d(N)=[ 5, 5 ]

@@ -1,0 +1,15 @@
+
+Seed [D:A],q,exp(A)=[ 2, 2, 4 ] top lift even=[ false, true, true ] roots=[ 128, 192, 192, 192, 384 ]
+order 4 unique central involution / both odd / mixed = [ 1, 2, 4 ]
+order 8 unique central involution / both odd / mixed = [ 3, 6, 12 ]
+order 16 unique central involution / both odd / mixed = [ 6, 12, 24 ]
+order 32 unique central involution / both odd / mixed = [ 16, 32, 64 ]
+order 64 unique central involution / both odd / mixed = [ 49, 98, 196 ]
+order 128 unique central involution / both odd / mixed = [ 207, 414, 828 ]
+commuting pairs / central output / shared vector = [ 148, 148, 60 ]
+mixed bottom ranks [ [ 0, 16 ], [ 1, 16 ], [ 2, 32 ] ] restricted [ [ 0, 16 ], [ 2, 16 ] ] adjusted supplements 16
+pair pattern [ 0, 0 ] second rank 0 radical [ [ 0, 0, 0 ], [ 0, 0, 1 ], [ 0, 1, 0 ], [ 0, 1, 1 ], [ 1, 0, 0 ], [ 1, 0, 1 ], [ 1, 1, 0 ], [ 1, 1, 1 ] ]
+pair pattern [ 1, 0 ] second rank 1 radical [ [ 0, 0, 0 ], [ 0, 1, 0 ] ]
+pair pattern [ 0, 1 ] second rank 1 radical [ [ 0, 0, 0 ], [ 1, 0, 0 ] ]
+pair pattern [ 1, 1 ] second rank 2 radical [ [ 0, 0, 0 ] ]
+pair pattern [ 2, 2 ] second rank 1 radical [ [ 0, 0, 0 ], [ 0, 0, 1 ] ]

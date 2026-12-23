@@ -1,0 +1,17 @@
+SizeScreen([200, 8]);;
+g := GeneratorsOfGroup(FreeGroup(13));
+c := SingleCollector(g, 2);
+SetPower(c, 1, g[5]);
+SetPower(c, 2, g[6]);
+SetPower(c, 3, g[4]);
+SetPower(c, 4, g[11]);
+SetConjugate(c, 3, 1, g[3] * g[7]);
+SetConjugate(c, 3, 2, g[3] * g[8]);
+SetConjugate(c, 4, 1, g[4] * g[9]);
+SetConjugate(c, 4, 2, g[4] * g[10]);
+SetConjugate(c, 7, 3, g[7] * g[9]);
+SetConjugate(c, 8, 3, g[8] * g[10]);
+Print("base confluent? ", IsBound(IsConfluent), " ", IsConfluent(c), "\n");
+SetConjugate(c, 5, 1, g[5] * g[11]);
+Print("plus confluent? ", IsConfluent(c), "\n");
+QUIT;

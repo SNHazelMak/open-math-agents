@@ -1,0 +1,12 @@
+
+rank test [raw, doubles, allowed] [ 61440, 4924, 28 ]
+moving plane [inversion, fourth terms] [ 0, [ 2, 1, 2 ] ]
+moving plane [inversion, fourth terms] [ 1, [ 2, 1, 2 ] ]
+weak direction [squares, involution commutators] [ [ 2, 2, 2 ], [ 1, 2, 1 ] ]
+recovery [mode, order, good] [ 0, 32, 16 ]
+recovery [mode, order, good] [ 1, 32, 16 ]
+recovery [mode, order, good] [ 2, 64, 8 ]
+small through 16 [ 190, 6, 176, 22, 176, 0, 176, 0, 176, 0 ]
+small through 32 [ 3564, 120, 15501, 385, 15501, 0, 15501, 1428, 15501, 0 ]
+small cap reached at [ 64, 203 ] counts [ 6580, 342, 26548, 988, 26542, 64, 26540, 2714, 26540, 12 ]
+done, GAP CPU ms 244156

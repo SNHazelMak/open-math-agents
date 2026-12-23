@@ -1,0 +1,25 @@
+
+order 16: rec(
+  fail := 0,
+  groups := 9,
+  merges := 18,
+  pairs := 18,
+  points := 18,
+  top := 6,
+  transfers := 18 )
+order 32: rec(
+  fail := 0,
+  groups := 44,
+  merges := 270,
+  pairs := 270,
+  points := 90,
+  top := 22,
+  transfers := 90 )
+order 64: rec(
+  fail := 0,
+  groups := 256,
+  merges := 1032,
+  pairs := 1198,
+  points := 473,
+  top := 146,
+  transfers := 473 )

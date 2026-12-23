@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 85,
+  "best_candidate": "research\\mo-163306\\lean\\L4b\\yes_leaf_O6_plane_s1_eq\\cand_7.g",
+  "summary": "Nine candidates logged; candidates 5–7 tie at 85.\nCandidate 7 repairs derived-square types but not second centres.\nCandidate 8 matches both involution counts and 13/14 overgroup invariants.\nCandidate 9 repairs kernel class but splits overgroup classes 4,4,3.\nNew, unreviewed structural arguments exclude minimum witnesses in this leaf through order 16384.",
+  "no_side_lemmas": [
+   "D contained in H_N contradicts positive exterior involution counts.",
+   "If H_N/H_D is cyclic, its order equals its projection order; this excludes E2c.",
+   "At q=4 with cyclic H_N/H_D, CD label multiplicities force exactly one shared direction.",
+   "Index two for H_D in D is impossible at every order.",
+   "The proposed order-16384 exclusion combines CD-label containment, middle-projection commutator transport and the weight bound; independent review is needed."
+  ]
+ },
+ "witnessCheck": null
+}

@@ -1,0 +1,9 @@
+128 583..1164: rec(
+  claimA := 0,
+  conf := 35168,
+  full := 0,
+  hs := 0,
+  iso := 1904,
+  plane_hs := 0,
+  pmh := 0 )
+done2

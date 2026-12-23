@@ -1,0 +1,19 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "review",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted for the two claimed sub-branch closures only. The draft itself says the leaf is not closed, so leaf_O6_plane_s1_eq stays OPEN and its sorry remains. Reran o6eq_check/lemma1.g: output matches lemma1.out. Independent screen: the x^2=1 count separates QxC2^2 from QxC4 for all 74 groups of order <=32, and 0 of 451 abelian-normal C4-quotients through order 64 have both C_H(E)=E and H' central of exponent 2. Citations used for the closures are L3 O6 sections 1 and 8 (review-accepted), c4 H2.1, and Case 2 from CONTEXT; none is on a do-not-cite list. The index chain q=[E:B] was re-derived. Proposition 3 is complete, so E4a and E2a are impossible. Lemma 1(c) is a reduction, not a closure; Lemma 1(d) is worded loosely but its conclusions are right and unused by the closures. Do not cite the unaudited order-8192 exclusion or r11 Theorem 18 from this draft.",
+  "closed_subbranches": [
+   "E4a: imageN=4, q=4, A abelian",
+   "E2a: imageN=2, q=4, A abelian, H/A cyclic"
+  ],
+  "new_open_subbranches": [
+   "E4b: imageN=4, q=4, A nonabelian",
+   "E4c: imageN=4, q>=8",
+   "E2b: imageN=2, q=4, H/A isomorphic to C2^2 (A arbitrary)",
+   "E2c: imageN=2, q=4, A nonabelian, H/A cyclic",
+   "E2d: imageN=2, q>=8"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L4b/leaf_O4_strictMixed_check.g:34
+    mx := Filtered(MaximalSubgroupClassReps(G), x -> IsNormal(G, x));
+                                                              ^
+32 PF tests/fails=[ 5784, 0 ] FF tests/hits/fails=[ 280, 197, 0 ] QF tests/hits/fails=[ 3374, 3288, 0 ]
+64 PF tests/fails=[ 34378, 0 ] FF tests/hits/fails=[ 1019, 660, 0 ] QF tests/hits/fails=[ 21956, 21456, 0 ]

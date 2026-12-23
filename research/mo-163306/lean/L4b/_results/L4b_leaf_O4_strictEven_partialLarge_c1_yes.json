@@ -1,0 +1,14 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 74.28571428571429,
+  "best_candidate": "research/mo-163306/lean/L4b/yes_leaf_O4_strictEven_partialLarge/cand_2.g",
+  "summary": "No witness. Best official score 74.29 on an order-8192 class-3 pc group with P/M≅C4, P/N≅C2² and MN=P; cand_1 scored 64.64. Plane forces [x,y]=1, so the three exterior squares form a Klein four and cannot be a single cycled involution. If t acts on D by central commutators of exponent 2, then t² lies in Z(N) but not in M, and |Z(N)|=2|Z(M)| whenever Z(M)=Z(N)∩D. Putting x² and t² above the module allows order-4 actions and equal centres and derived orders, but every confluent mutation still had rank(N)=rank(M)+1 and |Ω₁(N)|=2|Ω₁(M)|, and the three overgroups split because x and y do not act equivalently.",
+  "no_side_lemmas": [
+   "If N=⟨t⟩D with N/D≅C4, v=t²∉D, and [D,t]≤Z(N) of exponent dividing 2, then v∈Z(N)∖M. If also Z(M)=Z(N)∩D, then |Z(N)|=2|Z(M)|, so M≇N. Sketch: [d,t²]=[d,t]²=1 and t centralizes t², so v centralizes N but not M. This is the index-2 action layer; it does not close the order-4 action row, where centres can agree but the rank and Ω₁ gaps above were stable under every confluent one-relation mutation tested."
+  ]
+ },
+ "witnessCheck": null
+}

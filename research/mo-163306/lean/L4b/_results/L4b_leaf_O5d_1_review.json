@@ -1,0 +1,14 @@
+{
+ "leaf": "leaf_O5d_1",
+ "kind": "review",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "I checked every step of §§1–4 of the draft by hand and found no gap. The proof uses only the iso f, the Case-2 quotients from c.full (M/D≅C2², N/D≅C4), hb (H_G≤H_N), plane, hs ([S:S∩U]≥4) and middle. It never uses O5.apart, overIso, minimality, c.safe or the rank values, so the same argument closes leaf_O5d_2 and the unsplit leaf_O5. The steps: (1) the one-sided replacement (A=H∩D, C=K_M·S, m(D)=m(M)); (2) H covers A via hb, and J covers A by length additivity plus transport by f; (3) escape is excluded by a generated-subgroup index comparison; (4) a square-set count of N/A against D/A gives the final contradiction. The only citation is F15 (Chermak–Delgado lattice basics, CLOSED-VERIFIED); no do-not-cite result or order bound is used. Screen counts: the review screen's order-64 line (conf 4032, iso 296) is cumulative because its counter is never reset; per order the counts are 112/32 at order 32 and 3920/264 at order 64, matching an independent recount and the earlier O1 test. Running all 2328 groups of order 128 gave conf 109568, iso 3172 and zero configurations satisfying hs. So the screen never reaches the leaf hypotheses: there is no counterexample, but also no positive test of the composite proof. Rerunning the draft's gain test reproduced its numbers exactly; it is a real test of the one-sided replacement and every case passed.",
+  "closed_subbranches": [
+   "leaf_O5d_1",
+   "leaf_O5d_2",
+   "leaf_O5"
+  ],
+  "new_open_subbranches": []
+ }
+}

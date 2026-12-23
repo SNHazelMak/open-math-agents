@@ -1,0 +1,8 @@
+128 1165..1746: rec(
+  claimA := 0,
+  conf := 30912,
+  full := 0,
+  hs := 0,
+  iso := 336,
+  plane_hs := 0,
+  pmh := 0 )

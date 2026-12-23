@@ -1,0 +1,11 @@
+SizeScreen([200, 8]);;
+LoadPackage("autpgrp");;
+t0 := NanosecondsSinceEpoch();
+Y := SylowSubgroup(GL(4, 3), 2);
+Y := Image(IsomorphismPcGroup(Y));
+Print("|Y|=", Size(Y), " pc ", NanosecondsSinceEpoch() - t0, "\n");
+t0 := NanosecondsSinceEpoch();
+A := AutomorphismGroupPGroup(Y);
+Print("|Aut|=", Size(A.ag), " aut ", NanosecondsSinceEpoch() - t0, "\n");
+Print("d=", RankPGroup(Y), " cl=", NilpotencyClassOfGroup(Y), " |Y'|=", Size(DerivedSubgroup(Y)), "\n");
+QUIT;

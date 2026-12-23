@@ -1,0 +1,15 @@
+{
+ "leaf": "leaf_O4_strictEven_partialOne",
+ "kind": "review",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "Verified the exhaustive split but no branch closes. GAP reproduced the reported totals with zero failures, and three independent local models passed. The review corrects the false quotient, misstated descent criterion, coset inclusion, and unsupported sibling transfer.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "partialOne_aOne_alpha_eps0",
+   "partialOne_aOne_alpha_eps1",
+   "partialOne_aOne_beta",
+   "partialOne_aLarge"
+  ]
+ }
+}

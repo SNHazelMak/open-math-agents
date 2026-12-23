@@ -1,0 +1,17 @@
+{
+ "leaf": "leaf_O6_line_evenEven_s1_big",
+ "kind": "review",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted for the claimed sub-branch closures only. The draft itself calls this a partial result, so the leaf stays OPEN and its sorry remains. Mechanical screen: the draft's GAP script passed all its assertions, and so did my setup screen on the L3 s1/s2 controls. Those controls have [D:A]=2, so they are sanity checks, not witnesses for this leaf. The draft cites only L3 O6 §§1,2,5,6, descent (r2 Lemma 10) and c4 H2.1/H2.7; none of these is on a do-not-cite list. Every step of §1 and Lemmas 1–7 checks out. Two sentences are missing but easy to fill: Lemma 4 should say z_j∉F_*, and Lemma 6 skips the case where Q_i projects only onto ⟨h_iA⟩, which L3 §6 covers. Closed: both transported parities odd (Lemma 1, for any f); |Ω1Z(D/H_D)|=2, including cyclic D/H_D (Lemma 2); the mixed case when some Lemma-5 k has [k,Y0]=1 (Lemma 6). Reductions that close nothing: in the mixed case V, V', Y are elementary, a=z∉F, T_M,T_N≤R with index 4 over F, and h_iA contains an involution; when [D:A]=4 both second commutator layers are trivial (Lemma 7).",
+  "closed_subbranches": [
+   "O6.line.evenEven.s1.big: transported parities chi_f(h1)=chi_f(h2)=1 (any f) — impossible (Lemma 1)",
+   "O6.line.evenEven.s1.big: |Omega1 Z(D/H_D)|=2 incl. cyclic D/H_D (Lemma 2)",
+   "O6.line.evenEven.s1.big: mixed transported parity with [k,Y0]=1 for some Lemma-5 rank-one k (Lemma 6)"
+  ],
+  "new_open_subbranches": [
+   "O6.line.evenEven.s1.big.imgEven: chi_f(h1)=chi_f(h2)=0, |Omega1 Z(Y)|>=4; if [D:A]=4 then [T_M,M]=[T_N,N]=1",
+   "O6.line.evenEven.s1.big.imgMixed: exactly one odd image; V,V',Y elementary, a=z not in F, T_M,T_N<=R index 4 over F, h_iA contains an involution, [k,Y0]!=1 for every Lemma-5 k"
+  ]
+ }
+}

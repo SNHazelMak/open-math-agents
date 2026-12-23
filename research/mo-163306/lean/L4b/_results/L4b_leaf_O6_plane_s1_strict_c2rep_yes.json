@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 91.43,
+  "best_candidate": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\lean\\L4b\\yes_leaf_O6_plane_s1_strict\\cand_1.g",
+  "summary": "No witness was found. I ran 2 evaluator runs and both scored 91.43 (|P| = 8192, d = 5, MNmatch 13/14, Gmatch 37/42). cand_1 is cand_10 with a central cocycle; it makes the kernel involution counts equal (192/192). cand_2 also sets g3^2 = g12, which cuts the extra involutions on line 3 from 192 to 64. Both are LINE-shaped scaffolds (the L4 finding), so neither lies in planeStrict. Screens over 768 square-relation variants of cand_10 found that only central tails give a consistent presentation, and the exterior involutions never leave the g3-line, giving the 2+1 split. All amalgam families Y = E x| Q with E a permutation module failed. With Q = C4 or |Q| = 8 there was never an isomorphic pair Da ~ Db. With Q = C2^2 no C4-kernel of the B shape exists (Lemma Y1); that search (run3) was stopped early. The log is lean/L4b/leaf_O6_plane_s1_strict_yes.md, with the shape section, the candidate table and the lemmas. Structural lesson: (1) planeStrict forces C = K_M abelian and mapping onto M/D, and B = K_N mapping onto 2C4, so the C4 direction of N must come from a non-split extension over B. (2) Amalgams need Da ~ Db although Da∩E has index 2 in Da and Db∩E has index 4 in Db, and permutation modules never achieve this. (3) The cand_10 scaffold is a line and its exterior involutions sit on one line, so it is a dead end. (4) Making inv(M) = inv(N) leaves MNmatch at 13/14 because another element-order or class-size statistic still differs. (5) Next YES step: K_Y abelian of index 8, Y/K_Y containing C4 non-split, and C elementary, so that exterior involutions are symmetric across the three lines by construction.",
+  "no_side_lemmas": [
+   "Lemma Y1 (planeStrict): B = K_N has no elementary abelian complement in N. Proof: let chi: N -> N/D = C4; then chi(B) = 2C4. If N = B x| Q with Q elementary, then t = qb gives t^2 = b^q b and chi(t^2) = 2chi(b) = 0, so every square lies in D, contradicting N/D = C4. Transporting along f (f(C) = B), C = K_M has no elementary abelian complement in M either.",
+   "Lemma C (every witness): each G_i minus N contains exactly (inv(P) - inv(N))/3 involutions, all of them in K minus N. So inv(P) = inv(N) mod 3, and either all three lines carry exterior involutions or none does. Proof: G_i ~ G_j, the three exterior pieces partition P minus N, and Lemma A.",
+   "Lemma C' (planeStrict): choose c_i in C meet (X_i minus D), which is possible because CD = M. Then c_i(C meet D) lies in G_i minus N. Hence C elementary abelian forces at least |C meet D| exterior involutions on every line. Exhaustive NO split: (a) all lines carry exterior involutions (forced when C is elementary); or (b) none do, so Omega_1(P) <= N, and inv(M) = inv(N) = inv(P) gives Omega_1(P) <= D."
+  ]
+ },
+ "witnessCheck": null
+}

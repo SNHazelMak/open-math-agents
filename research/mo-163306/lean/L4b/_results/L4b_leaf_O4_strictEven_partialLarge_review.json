@@ -1,0 +1,22 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "review",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "GAP screen passed all assertions and matched the draft’s reported outputs. The citation audit found only proved CONTEXT/CASETREE facts and no prohibited sources. The index-two action, Frattini comparison, clean/deep cut, large-map test, and shallow derived-subgroup test are valid, so the claimed sub-branches are fully proved. The draft correctly leaves the residual rows open; review written to leaf_O4_strictEven_partialLarge_review.md.",
+  "closed_subbranches": [
+   "s_B=1",
+   "s_B=2, deep, clean",
+   "s_B=2, deep, not largeMap",
+   "s_B=2, not deep, not inner",
+   "s_B=2, not deep, not movingSquare",
+   "s_B=2, not deep, and z in K or zy not in Phi(N')",
+   "s_B=2, I elementary, k<=4"
+  ],
+  "new_open_subbranches": [
+   "s_B=2, not deep, inner, movingSquare, z not in K, zy in Phi(N'), and I non-elementary",
+   "s_B=2, deep, not clean, largeMap, and I non-elementary or k>=8",
+   "s_B>=4"
+  ]
+ }
+}
