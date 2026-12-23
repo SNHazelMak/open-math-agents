@@ -46,3 +46,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-23,5b8ffc3b/Ltw3,mo-27861,leaf-cycle3 L_twist(proof),Aletheia-S2,gpt-6.3-astra|claude-opus-5.5|grok-4.7,779,1,THEOREM: binary elementary rank strictly increases along F_A on nonabelian 2-groups => L_twist reduces to L_odd (twist_to_odd),sorries 4,sorries 4 (reduction verified; Lean formalisation launched r23)
 2026-12-23,5b8ffc3b/Lpg3,mo-27861,leaf-cycle3 L_two/L_odd(proof),Aletheia-S2,claude-opus-5.5|gpt-6.3-astra|mai-code-2,777,1,THEOREM: p-rank non-decreasing on p-group Aut orbits except at drop locus Delta; nonconstant orbit meets Delta or is all non-strict constant rank,sorries 4,sorries 4
 2026-12-23,3bc053df,mo-27861,nexus r23 twist_to_odd,Nexus(DSP),gpt-6.3-astra|claude-opus-5.5|mai-code-2,,,running,sorries 4,
+2026-12-23,79e20619,mo-27861,leaf-cycle4 (Lnd4a/Lnd4b/Lodd4/L2p4/Lpc4),Aletheia-S2,claude-opus-5.5|gpt-6.3-astra|mai-code-2|grok-4.7,,,running,sorries 4,
