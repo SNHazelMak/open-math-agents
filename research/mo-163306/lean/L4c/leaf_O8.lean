@@ -17903,7 +17903,7 @@ private theorem Cyc.down {a : P} (d : Data w) (h : mult w.M a = mult w.D a)
     have ff := prod_card b q m
     have eq : Nat.card ↥(F ⊓ w.D) * 4 = Nat.card ↥(E ⊓ w.D) := by
       apply Nat.eq_of_mul_eq_mul_left (Nat.card_pos (α := ↥(F ⊔ w.D)))
-      rw [← mul_assoc,ff,ee,s,mul_right_comm]
+      rw [← mul_assoc,ff,ee,mul_right_comm,s]
     have e1 := prod_card b (p.flip.join m.flip b).flip m.flip
     have f1 := prod_card b (q.flip.join m.flip b).flip m.flip
     rw [inf_assoc E w.D,inf_eq_right.mpr d.dopt.right] at e1
@@ -17921,8 +17921,9 @@ private theorem Cyc.down {a : P} (d : Data w) (h : mult w.M a = mult w.D a)
     have first : ⁅z*s,x*r⁆ = ⁅z,x⁆ := by
       rw [act ht]
       have e := drop_factor (x := x) (y := x*r) (t := z)
-        (by rw [inv_mul_cancel_left]; exact mem_centralizer_singleton_iff.mpr
-          (mem_centralizer_iff.mp (q.flip.cent hr) _ hz.1).symm)
+        (by
+          rw [inv_mul_cancel_left]
+          exact mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp (q.flip.cent hr) _ hz.1).symm)
       simpa only [commutatorElement_inv] using congrArg Inv.inv e
     rw [first] at l k
     rw [act l] at k
@@ -17968,8 +17969,10 @@ private theorem cyctransfer (d : Data w) {a e : P} (ma : mult w.M a = 4)
     obtain ⟨eq,h⟩ := cut _ (k z).1 u
     exact ⟨h,((k z).2.down d eq).up inf_le_right ((mass_iso w.iso.some).symm.trans d.md)⟩
   let h : S → S := fun z => ⟨g z,n z⟩
-  have inj : Function.Injective h := fun x y q => Subtype.ext
-    (congrArg Subtype.val (F.injective (Subtype.ext (congrArg Subtype.val q))))
+  have inj : Function.Injective h := by
+    intro x y q
+    have r : g x = g y := Subtype.ext (congrArg (fun z : S => z.val) q)
+    exact Subtype.ext (congrArg (fun z : w.N => z.val) (F.injective r))
   obtain ⟨z,hz⟩ := Finite.surjective_of_injective inj ⟨e,ce⟩
   exact me ((congrArg Subtype.val hz : (g z : P) = e) ▸ (k z).1)
 
@@ -18030,6 +18033,7 @@ private theorem absent {t : P} (ht : t ∈ X) (p : Opt X (mass X) A T)
     t ∈ C H := by
   have s := counted (bd X) p q i (hit (1 : P))
   clear q i
+  generalize count X (mass X) (hit (1 : P)) A H = n at s
   induction s with
   | nil => exact a
   | @step J F H V _ r s q e ih =>
@@ -18055,6 +18059,675 @@ private theorem absent {t : P} (ht : t ∈ X) (p : Opt X (mass X) A T)
     rw [hit', h y hy n] at w
     have b := val_mono p s r.le ⁅y,t⁆
     omega
+
+private abbrev Good (X A : Subgroup P) := ∃ T, Opt X (mass X) A T
+
+private theorem Good.join (p : Good X A) (q : Good X H) : Good X (A ⊔ H) :=
+  ⟨_,p.choose_spec.join q.choose_spec (bd X)⟩
+
+private theorem Good.meet (p : Good X A) (q : Good X H) : Good X (A ⊓ H) :=
+  ⟨_,(p.choose_spec.flip.join q.choose_spec.flip (bd X)).flip⟩
+
+private theorem Good.sub (p : Good X A) : A ≤ X := p.choose_spec.left
+
+private theorem Good.mono (p : Good X A) (q : Good X H) (i : A ≤ H) (a : P) :
+    val X a A ≤ val X a H := val_mono p.choose_spec q.choose_spec i a
+
+private theorem Good.v (p : Good X A) (q : Good X H) (a : P) :
+    val X a (A ⊔ H) + val X a (A ⊓ H) = val X a A + val X a H :=
+  val_sup p.choose_spec q.choose_spec a
+
+private theorem Good.lim (p : Good X A) (a : P) : val X a A ≤ mult X a :=
+  (Nat.le_add_left _ _).trans_eq (val_dual p.choose_spec a)
+
+private theorem Good.sup_eq {a : P} (p : Good X A) (q : Good X H) (r : Good X J)
+    (i : A ≤ H) (e : val X a A = val X a H) :
+    val X a (A ⊔ J) = val X a (H ⊔ J) := by
+  have := p.v r a
+  have := q.v r a
+  have := (p.join r).mono (q.join r) (sup_le_sup_right i _) a
+  have := (p.meet r).mono (q.meet r) (inf_le_inf_right _ i) a
+  omega
+
+private theorem fullcen (p : Opt X (mass X) A T) {z : P} (hz : z ∈ X) (h : z ∈ C A) :
+    z ∈ T := by
+  have k := bd X (show Pair X A (X ⊓ C A) from ⟨p.left,inf_le_left,inf_le_right⟩)
+  rw [← p.eq] at k
+  have e := eq_of_le_of_card_ge (le_inf p.right p.cent)
+    (Nat.le_of_mul_le_mul_left k Nat.card_pos)
+  exact e.ge ⟨hz,h⟩
+
+private theorem Good.up (p : Good Y A) (inc : Y ≤ X) (eq : mass X = mass Y) :
+    Good X A := by
+  obtain ⟨T,p⟩ := p
+  exact ⟨T, by rw [eq]; exact p.enlarge inc⟩
+
+private theorem Good.tr (p : Good X A) (f : X ≃* Y) : Good Y (send f A) := by
+  obtain ⟨T,p⟩ := p
+  exact ⟨send f T, by rw [← mass_iso f]; exact p.send f⟩
+
+private theorem Elem.tr (p : Elem A) (f : X ≃* Y) : Elem (send f A) := by
+  rintro _ ⟨x,hx,rfl⟩
+  have sq : x^2 = 1 := Subtype.ext (p _ hx)
+  rw [← map_pow,sq,map_one]
+
+private theorem Elem.abel (el : Elem A) (p : Opt X (mass X) A T) : A ≤ T :=
+  fun _ h => fullcen p (p.left h) (mem_centralizer_iff.mpr fun _ k => (el.comm k h).eq)
+
+private theorem Elem.half (el : Elem A) (p : Good X A) (a : P) :
+    2 * val X a A ≤ mult X a := by
+  have t := val_mono p.choose_spec p.choose_spec.flip (el.abel p.choose_spec) a
+  have := val_dual p.choose_spec a
+  omega
+
+private theorem largest (f : Subgroup P → Prop) (start : f A) (p : Good X A)
+    (h : ∀ H J, Good X H → Good X J → f H → f J → f (H ⊔ J)) :
+    ∃ K, Good X K ∧ f K ∧ ∀ J, Good X J → f J → J ≤ K := by
+  let S := {L : Subgroup P // Good X L ∧ f L}
+  have : Nonempty S := ⟨⟨A,p,start⟩⟩
+  obtain ⟨⟨K,q,k⟩,hi⟩ := Finite.exists_max (fun Y : S => Nat.card Y.val)
+  refine ⟨K,q,k,fun J j u => ?_⟩
+  have i := hi ⟨_,q.join j,h _ _ q j k u⟩
+  exact le_sup_right.trans (eq_of_le_of_card_ge (show K ≤ K ⊔ J from le_sup_left) i).ge
+
+private def Hall (X A : Subgroup P) :=
+  ∀ H, (∀ J, Good X J → Elem J → J ≤ H) → A ≤ H
+
+private theorem hall_ex (k : Elem (cdK X)) :
+    ∃ K, Good X K ∧ Hall X K ∧ ∀ A, Good X A → Elem A → A ≤ K := by
+  obtain ⟨K,p,u,v⟩ := largest (Hall X) (fun _ h => h _ ⟨_,(opt X).flip⟩ k)
+    (show Good X (cdK X) from ⟨_,(opt X).flip⟩)
+    (fun _ _ _ _ r s _ i => sup_le (r _ i) (s _ i))
+  exact ⟨K,p,u,fun A h e => v _ h (fun _ i => i _ h e)⟩
+
+private def Jval (X : Subgroup P) (a : P) (n : ℕ) :=
+  ∃ K, Good X K ∧ Hall X K ∧ n ≤ val X a K
+
+private theorem Jval.tr {a : X} {n : ℕ} (u : Jval X a n) (e : X ≃* Y) :
+    Jval Y (e a) n := by
+  obtain ⟨K,p,h,v⟩ := u
+  refine ⟨_,p.tr e,?_, by rwa [val_send e a p.choose_spec]⟩
+  intro T k
+  have l : K ≤ send e.symm T := h _ fun A q r => by
+    have t := send_le e.symm (k _ (q.tr e) (r.tr e))
+    rwa [send_inv e q.sub] at t
+  exact (send_le e l).trans (by
+    rintro _ ⟨x,⟨y,hy,hx⟩,rfl⟩
+    have he : e.symm y = x := Subtype.ext hx
+    simpa [← he] using (show (y : P) ∈ T from hy))
+
+private theorem Jval.up {a : P} {n : ℕ} (u : Jval Y a n)
+    (inc : Y ≤ X) (eq : mass X = mass Y) : Jval X a n := by
+  obtain ⟨K,p,h,v⟩ := u
+  refine ⟨_,p.up inc eq,fun T k => h T fun A r => k A (r.up inc eq),?_⟩
+  rw [val_up inc eq p.choose_spec]
+  omega
+
+private theorem clamp (p : Good X A) (el : Elem A) (inc : Y ≤ X)
+    (eq : mass X = mass Y) (hy : cdH Y = Y) (k : Elem (cdK Y)) :
+    Good Y ((A ⊓ Y) ⊔ cdK Y) ∧ Elem ((A ⊓ Y) ⊔ cdK Y) := by
+  obtain ⟨T,p⟩ := p
+  have r := opt Y
+  rw [hy] at r
+  have t := r.enlarge inc
+  rw [← eq] at t
+  have i := (p.flip.join t.flip (bd X)).flip
+  have j := i.join t.flip (bd X)
+  have q := O4.Small.rest j (sup_le inf_le_right r.right) inf_le_right
+  rw [eq] at q
+  refine ⟨⟨_,q⟩,fun z hz => ?_⟩
+  obtain ⟨x,hx,y,hy,rfl⟩ := product_mem (bd X) i t.flip hz
+  have co : Commute x y := mem_centralizer_iff.mp (r.cent hy) _ hx.2
+  rw [co.mul_pow,el _ hx.1,k _ hy,one_mul]
+
+private theorem Jval.down {a : P} {n : ℕ} (u : Jval X a n)
+    (inc : Y ≤ X) (eq : mass X = mass Y) (hy : cdH Y = Y) (k : Elem (cdK Y))
+    (same : mult X a = mult Y a) : Jval Y a n := by
+  obtain ⟨K,p,h,v⟩ := u
+  obtain ⟨L,q,g,l⟩ := hall_ex k
+  have t := q.up inc eq
+  have y : Good X Y := by
+    have i := (show Good Y (cdH Y) from ⟨_,opt _⟩).up inc eq
+    rwa [hy] at i
+  have m := (val_ext inc eq same).2
+  rw [hy] at m
+  have all (A) (r : Good X A) (e : Elem A) : val X a (L ⊔ A) = val X a L := by
+    obtain ⟨b,c⟩ := clamp r e inc eq hy k
+    have j : A ⊓ Y ≤ L := le_sup_left.trans (l _ b c)
+    have := (r.meet y).mono (t.meet r) (le_inf j inf_le_left) a
+    have := r.v y a
+    have := (r.join y).lim a
+    have := t.v r a
+    have := t.mono (t.join r) le_sup_left a
+    omega
+  obtain ⟨B,s,b,d⟩ := largest (X := X) (fun B => val X a (L ⊔ B) = val X a L)
+    (A := L) (by rw [sup_idem]) t (by
+      intro B C i j r u
+      have z := t.sup_eq (t.join i) j le_sup_left r.symm
+      rw [sup_assoc, u] at z
+      exact z.symm)
+  have i := p.mono (t.join s) ((h B fun A r e => d A r (all A r e)).trans le_sup_right) a
+  rw [b,val_up inc eq q.choose_spec,(val_ext inc eq same).1] at i
+  exact ⟨L,q,g,by omega⟩
+
+private theorem compare (f : X ≃* Y) {R : Subgroup P → P → Prop} {x y : P}
+    (r : ∀ a : X, R X a → R Y (f a))
+    (ix : ∀ t, R X t → t ∈ X) (rx : R X x) (ny : ¬ R Y x)
+    (cut : ∀ z, R Y z → z ≠ y → R X z) : R Y y := by
+  by_contra n
+  let S := {z : P // R X z}
+  let g := fun z : S => f ⟨z,ix _ z.property⟩
+  have k (z : S) : R Y (g z) := r ⟨z,ix _ z.property⟩ z.property
+  let h : S → S := fun z => ⟨g z,cut _ (k z) (fun e => n (e ▸ k z))⟩
+  have inj : Function.Injective h := by
+    intro a b q
+    have r : g a = g b := Subtype.ext (congrArg (fun z : S => z.val) q)
+    exact Subtype.ext (congrArg (fun z : X => z.val) (f.injective r))
+  obtain ⟨z,hz⟩ := Finite.surjective_of_injective inj ⟨x,rx⟩
+  exact ny ((congrArg Subtype.val hz : (g z : P) = x) ▸ k z)
+
+private theorem Data.nd (d : Data w) : mass w.N = mass w.D :=
+  (mass_iso w.iso.some).symm.trans d.md
+
+private theorem Data.sd (d : Data w) : Elem (cdK w.D) := by
+  rw [d.kd]
+  exact fun _ h => (mem_B.mp h).2.1
+
+private theorem Data.wn (d : Data w) : Elem (cdK w.N) := by
+  rw [d.kn]
+  exact fun _ h => (mem_B.mp h).2.1
+
+private theorem Data.dmopt (d : Data w) : Opt w.M (mass w.M) w.D w.SD :=
+  d.md.symm ▸ d.dopt.enlarge inf_le_left
+
+private theorem Data.dnopt (d : Data w) : Opt w.N (mass w.N) w.D w.SD :=
+  d.nd.symm ▸ d.dopt.enlarge inf_le_right
+
+variable {x y a e : P}
+
+private theorem Reduced.z0 (r : Reduced w x y a e) : mult w.N ⁅y,x⁆ = 0 := by
+  rw [r.hn,if_neg r.ze.symm,r.dz]
+
+private theorem Reduced.zg (r : Reduced w x y a e) (d : Data w) {t : P} (n : t ∉ w.N) :
+    mult w.N ⁅t,x⁆ = 0 := (g_uniform d r.hx r.xn n r.yn).trans r.z0
+
+private theorem Reduced.jmove (r : Reduced w x y a e) (d : Data w)
+    (ne : a ≠ ⁅y,x⁆) (h : Jval w.D a 2) : Jval w.M ⁅y,x⁆ 2 := by
+  have aa := (r.ca.resolve_left ne).2
+  have na : mult w.N a = 2 := by rw [r.hn,if_neg r.ae.symm,aa]
+  have u := compare (R := fun X z => mult X z = 2 ∧ Jval X z 2)
+    (x := a) (y := ⁅y,x⁆) w.iso.some.symm
+    (fun t i => ⟨(mult_iso _ _).symm.trans i.1,i.2.tr _⟩)
+    (fun z hz => by by_contra k; have := (outside k).symm.trans hz.1; contradiction)
+    ⟨na,h.up inf_le_right d.nd⟩ (by simp [r.ma]) (by
+      intro t ht n
+      have m := ht.1
+      have ta : t ≠ a := by rintro rfl; have := r.ma; omega
+      have te : t ≠ e := by
+        rintro rfl
+        rw [r.hm,if_neg n,if_neg ta,r.de] at m
+        omega
+      have k : mult w.M t = mult w.D t := by rw [r.hm,if_neg n,if_neg ta]; simp
+      exact ⟨by rw [r.hn,if_neg te,← k,m],(ht.2.down inf_le_left d.md d.hd d.sd k).up
+        inf_le_right d.nd⟩)
+  exact u.2
+
+private theorem Reduced.jbound (r : Reduced w x y a e) (d : Data w)
+    (c : w.Branch 1 1) : ¬ Jval w.M a 4 := by
+  intro h
+  have u := compare (R := fun X z => mult X z = 4 ∧ Jval X z 4)
+    (x := a) (y := e) w.iso.some
+    (fun t i => ⟨(mult_iso _ _).symm.trans i.1,i.2.tr _⟩)
+    (fun z hz => by by_contra k; have := (outside k).symm.trans hz.1; contradiction)
+    ⟨r.ma,h⟩ (by
+      rw [r.hn,if_neg r.ae.symm]
+      rcases r.ca with i|⟨_,i⟩
+      · rw [i,r.dz]; simp
+      rw [i]; simp) (by
+      intro t ht n
+      have m := ht.1
+      have ta : t ≠ a := by
+        intro l
+        rw [l,r.hn,if_neg r.ae.symm] at m
+        rcases r.ca with i|⟨_,i⟩
+        · rw [i,r.dz] at m; omega
+        omega
+      have tz : t ≠ ⁅y,x⁆ := by intro l; rw [l,r.z0] at m; contradiction
+      have k : mult w.N t = mult w.D t := by rw [r.hn,if_neg n,add_zero]
+      exact ⟨by rw [r.hm,if_neg tz,if_neg ta,← k,m],(ht.2.down inf_le_right d.nd d.hd d.sd k).up
+        inf_le_left d.md⟩)
+  obtain ⟨H,i,j,p⟩ := cyclic_pair d c
+  rw [← d.nd] at p
+  obtain ⟨K,g,l,v⟩ := u.2
+  have sub : K ≤ H := by
+    apply l
+    intro J q el t ht
+    by_contra n
+    obtain ⟨b,bn,bo⟩ := w.square_outside c.full
+    obtain ⟨k,s⟩ := half i j d.dn
+    have idx := (inv_pair d.dnopt p k (bd w.N) i.le).1
+    have idx' := (inv_pair p (show Opt w.N (mass w.N) w.N w.W by
+      rw [d.nd]; exact d.nopt) s (bd w.N) j.le).1
+    have out : b ∉ H := by
+      intro hb
+      have nb : b ∉ w.D := fun h => bo (w.M.pow_mem h.1 _)
+      have a := O4.twoCoset idx hb (H.inv_mem hb) nb (mt inv_mem_iff.mp nb)
+      rw [inv_inv,← pow_two] at a
+      exact bo a.1
+    have m := O4.twoCoset idx' bn (q.sub ht) out n
+    have sq : (b*t⁻¹)^2 ∈ w.D := by
+      by_cases k : b*t⁻¹ ∈ w.D
+      · exact w.D.pow_mem k _
+      simpa [pow_two] using O4.twoCoset idx m (H.inv_mem m) k (mt inv_mem_iff.mp k)
+    obtain ⟨f,_,ker⟩ := quotient_map w.M w.cyclic.some
+    have t1 := (ker _).mpr sq.1
+    rw [map_pow,map_mul,map_inv,mul_pow,inv_pow,← map_pow (f := f) t,el _ ht,
+      map_one,inv_one,mul_one,← map_pow] at t1
+    exact bo ((ker _).mp t1)
+  have t := g.mono (show Good w.N H from ⟨_,p⟩) sub e
+  have q := val_dual p e
+  have i' := val_up (a := e) inf_le_right d.nd (opt w.D)
+  change val w.N e (cdH w.D) = val w.N e (cdK w.D) + mult w.D e at i'
+  rw [show cdH w.D = w.D from d.hd,d.kd,r.de] at i'
+  have l' := val_dual d.dnopt e
+  have m' := u.1
+  have al := val_mono d.dnopt p i.le e
+  have size := (half i j d.dn).1
+  have s := counted (bd w.N) d.dnopt p i.le (hit e)
+  have gap := path_gap s
+  have f := val_add d.dnopt s
+  have step : 2 ≤ count w.N (mass w.N) (hit e) w.D H := by omega
+  have t' := Nat.mul_le_mul_left (Nat.card w.D) (Nat.pow_le_pow_right
+    (by decide : 0 < 2) step)
+  have : 0 < Nat.card w.D := Nat.card_pos
+  omega
+
+private theorem Data.mm (d : Data w) : Opt w.M (mass w.M) w.M w.U := by
+  rw [d.md]; exact d.mopt
+
+private theorem Data.nn (d : Data w) : Opt w.N (mass w.N) w.N w.W := by
+  rw [d.nd]; exact d.nopt
+
+private theorem Data.sv (d : Data w) (z : P) :
+    val w.M z w.SD + mult w.D z = val w.M z w.D := by
+  have h := val_up (a := z) inf_le_left d.md (opt w.D)
+  change val w.M z (cdH w.D) = val w.M z (cdK w.D) + mult w.D z at h
+  rwa [d.kd,show cdH w.D = w.D from d.hd,eq_comm] at h
+
+private structure Plane (w : Witness P) (x z a : P) (H T : Subgroup P) : Prop where
+  opt : Opt w.M (mass w.M) H T
+  lo : w.D < H
+  hi : H < w.M
+  lab : ∀ u ∈ H, u ∉ w.D → ⁅u,x⁆ = z
+  bot : ∀ t, t ∈ ⁅H,w.SD⁆ ↔ t = 1 ∨ t = z
+  top : ∀ t, t ∈ ⁅w.M,T⁆ ↔ t = 1 ∨ t = a
+  va : val w.M a H + 1 = mult w.M a
+  vl : val w.M a T = 1
+  vz : val w.M z w.D + 1 = val w.M z H
+
+private theorem plane_ex (r : Reduced w x y a e) (d : Data w) (c : w.Branch 1 1) :
+    ∃ H T, Plane w x ⁅y,x⁆ a H T := by
+  obtain ⟨H,T,i,j,p⟩ := rank_one d c
+  obtain ⟨l,k⟩ := half i j d.dm
+  obtain ⟨u,hu,un⟩ := SetLike.exists_of_lt i
+  obtain ⟨G,g,ug⟩ := w.covered u
+  have n : u ∉ w.N := fun h => un ⟨p.left hu,h⟩
+  have xt : x ∉ T := fun h => (g_inc d g ug n r.hx r.xn).1
+    (commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (p.cent h) _ hu))
+  obtain ⟨nz,b⟩ := outer d.mb (d.dopt.enlarge inf_le_left) p i.le l le_rfl hu un (d.ww r.hx) xt
+  obtain ⟨v,hv,vn⟩ := SetLike.exists_of_lt j
+  obtain ⟨t,ht,tn⟩ := SetLike.exists_of_lt (rev_lt d.mb p d.mopt j)
+  obtain ⟨na,h⟩ := outer d.mb p d.mopt j.le k
+    (O4.Small.reverse (d.dopt.enlarge inf_le_left) p d.mb i.le) hv vn ht tn
+  have f (z) := up2 d.mb d.mopt d.dopt p i j d.dm d.hm.symm d.km.symm d.hd.symm d.kd.symm z
+  have z1 : ⁅u,x⁆ = ⁅y,x⁆ := by
+    have u1 := f ⁅u,x⁆
+    rw [r.hm,singleton_hit nz b,singleton_hit na h,if_pos rfl] at u1
+    by_contra bad
+    rw [if_neg bad] at u1
+    have ua : ⁅u,x⁆ = a := by split_ifs at u1 <;> first | assumption | omega
+    have s := (r.ca.resolve_left (ua ▸ bad)).2
+    have t := r.zg d n
+    rw [ua,r.hn,s] at t
+    omega
+  rw [z1] at b nz
+  have a1 : ⁅v,t⁆ = a := by
+    have u1 := f a
+    rw [r.hm,singleton_hit nz b,singleton_hit na h,if_pos rfl] at u1
+    by_contra bad
+    rw [if_neg (Ne.symm bad)] at u1
+    split_ifs at u1 <;> omega
+  rw [a1] at h na
+  rw [← d.md] at p
+  have vl := val_add p (Path.nil.step p d.mm (Cover.two j.le k) (f := hit a))
+  rw [singleton_hit na h,if_pos rfl,zero_add] at vl
+  have vm : val w.M a w.M = mult w.M a := by
+    unfold mult val
+    rw [show cdH w.M = w.M from d.hm]
+  rw [vm] at vl
+  have vz := val_add d.dmopt (Path.nil.step d.dmopt p (Cover.two i.le l) (f := hit ⁅y,x⁆))
+  rw [singleton_hit nz b,if_pos rfl,zero_add] at vz
+  refine ⟨H,T,p,i,j,?_,b,h,vl.symm,by have := val_dual p a; omega,vz.symm⟩
+  intro s hs ns
+  obtain ⟨L,o,sl⟩ := w.covered s
+  exact ((b _).mp (commutator_mem_commutator hs (d.ww r.hx))).resolve_left
+    (g_inc d o sl (fun q => ns ⟨p.left hs,q⟩) r.hx r.xn).1
+
+variable {z : P}
+
+private theorem Plane.low (s : Plane w x z a H T) (d : Data w) : w.U < T :=
+  rev_lt (bd _) s.opt d.mm s.hi
+
+private theorem Plane.high (s : Plane w x z a H T) (d : Data w) : T < w.SD :=
+  rev_lt (bd _) d.dmopt s.opt s.lo
+
+private theorem Plane.only (r : Reduced w x y a e) (s : Plane w x ⁅y,x⁆ a H T)
+    (d : Data w) (c : w.Branch 1 1) (p : Good w.M A) (h : w.D ≤ A) :
+    A = w.D ∨ A = H ∨ A = w.M := by
+  rcases h.eq_or_lt with j|j
+  · exact .inl j.symm
+  rcases p.sub.eq_or_lt with k|k
+  · exact .inr (.inr k)
+  obtain ⟨l,t⟩ := half j k d.dm
+  obtain ⟨u,hu,un⟩ := SetLike.exists_of_lt j
+  have n : u ∉ w.N := fun g => un ⟨p.sub hu,g⟩
+  obtain ⟨G,g,ug⟩ := w.covered u
+  have hit' := (g_inc d g ug n r.hx r.xn).1
+  have v := val_add d.dmopt (Path.nil.step d.dmopt p.choose_spec (Cover.two j.le l)
+    (f := hit ⁅u,x⁆))
+  rw [show hit ⁅u,x⁆ ⁅A,w.SD⁆ = 1 from if_pos
+    ⟨commutator_mem_commutator hu (d.ww r.hx),hit'⟩] at v
+  have b := p.lim ⁅u,x⁆
+  have m := r.zg d n
+  rw [r.hn] at m
+  have eq : ⁅u,x⁆ = ⁅y,x⁆ := by
+    by_contra ne
+    have nt : ⁅u,x⁆ ≠ a := by
+      intro h
+      have i := (r.ca.resolve_left (fun i => ne (h.trans i))).2
+      rw [h,i] at m
+      omega
+    rw [r.hm,if_neg ne,if_neg nt] at b
+    omega
+  obtain ⟨v,hv,vn⟩ := SetLike.exists_of_lt s.lo
+  have uH : u ∈ H := by
+    have act : v⁻¹*u ∈ centralizer ({x} : Set P) := by
+      have a := eq.trans (s.lab v hv vn).symm
+      rw [commutatorElement_def,commutatorElement_def] at a
+      apply mem_centralizer_singleton_iff.mpr
+      calc
+        _ = v⁻¹ * (u*x*u⁻¹*x⁻¹) * x * u := by group
+        _ = _ := by rw [a]; group
+    have i : v⁻¹*u ∈ w.N := by
+      by_contra o
+      obtain ⟨K,b,h⟩ := w.covered (v⁻¹*u)
+      exact (g_inc d b h o r.hx r.xn).1
+        (commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_singleton_iff.mp act))
+    exact (H.mul_mem_cancel_left (H.inv_mem hv)).mp (s.lo.le
+      ⟨w.M.mul_mem (w.M.inv_mem (s.opt.left hv)) (p.sub hu),i⟩)
+  have e' : w.D < A ⊓ H := ⟨le_inf j.le s.lo.le, fun l => un (l ⟨hu,uH⟩)⟩
+  have a1 := eq_of_le_of_card_ge (show A ⊓ H ≤ A from inf_le_left)
+    (l ▸ (show Nat.card w.D * 2 ≤ Nat.card ↥(A ⊓ H) by rw [mul_comm]; exact twice e'))
+  exact .inr (.inl (eq_of_le_of_card_ge (a1.ge.trans inf_le_right)
+    ((l.symm.trans (half s.lo s.hi d.dm).1).le)))
+
+private theorem Good.ofOpt (p : Opt X (mass X) A T) : Good X A := ⟨_,p⟩
+
+private theorem Hall.sup (p : Hall X A) (q : Hall X H) : Hall X (A ⊔ H) :=
+  fun _ t => sup_le (p _ t) (q _ t)
+
+private theorem Hall.el (p : Good X A) (q : Elem A) : Hall X A := fun _ t => t _ p q
+
+private theorem Hall.up (p : Hall Y A) (i : Y ≤ X) (eq : mass X = mass Y) : Hall X A :=
+  fun T k => p T fun J r => k J (r.up i eq)
+
+private theorem Reduced.no_full (r : Reduced w x y a e) (d : Data w)
+    (c : w.Branch 1 1) (p : Good w.M A) (h : Hall w.M A) (g : A ⊔ w.D = w.M) :
+    False := by
+  have m := Good.ofOpt d.dmopt
+  have s := Good.ofOpt d.dmopt.flip
+  have t := p.join s
+  have l := h.sup (Hall.el s (fun _ k => (mem_B.mp k).2.1))
+  have j : (A ⊔ w.SD) ⊔ w.D = w.M := by rw [sup_assoc,sup_eq_right.mpr d.dopt.right,g]
+  have full (z : P) (k : mult w.D z = 0) : val w.M z (A ⊔ w.SD) = mult w.M z := by
+    have v := t.v m z
+    rw [j,show val w.M z w.M = mult w.M z by unfold mult val; rw [show cdH w.M = w.M from d.hm]] at v
+    have a := s.mono (t.meet m) (le_inf le_sup_right d.dopt.right) z
+    have b := d.sv z
+    have u := t.lim z
+    omega
+  rcases r.ca with eq|⟨ne,da⟩
+  · exact r.jbound d c ⟨_,t,l,by rw [full a (eq ▸ r.dz),r.ma]⟩
+  have z := full _ r.dz
+  rw [r.hm,r.dz,if_pos rfl,if_neg ne.symm] at z
+  have q : Jval w.D a 2 := by
+    have ma : mult w.M ⁅y,x⁆ = 2 := by rw [r.hm,r.dz,if_pos rfl,if_neg ne.symm]
+    have q := compare (R := fun X z => mult X z = 2 ∧ Jval X z 2)
+      (x := ⁅y,x⁆) (y := a) w.iso.some
+      (fun t i => ⟨(mult_iso _ _).symm.trans i.1,i.2.tr _⟩)
+      (fun z hz => by by_contra k; have := (outside k).symm.trans hz.1; contradiction)
+      ⟨ma,_,t,l,by omega⟩ (by simp [r.z0]) (by
+        intro t ht u
+        have h := ht.1
+        have tz : t ≠ ⁅y,x⁆ := by intro f; rw [f,r.z0] at h; contradiction
+        have te : t ≠ e := by intro f; rw [f,r.hn,if_pos rfl] at h; omega
+        have same : mult w.N t = mult w.D t := by rw [r.hn,if_neg te,add_zero]
+        exact ⟨by rw [r.hm,if_neg u,if_neg tz,← same,h],
+          (ht.2.down inf_le_right d.nd d.hd d.sd same).up inf_le_left d.md⟩)
+    exact q.2.down inf_le_right d.nd d.hd d.sd (by rw [r.hn,if_neg r.ae.symm,add_zero])
+  obtain ⟨K,b,u,v⟩ := q
+  have j' := b.up inf_le_left d.md
+  have t' := (t.join j').v m a
+  have e1 : A ⊔ w.SD ⊔ K ⊔ w.D = w.M := by
+    rw [sup_assoc (A ⊔ w.SD),sup_eq_right.mpr b.sub,j]
+  rw [e1,show val w.M a w.M = mult w.M a by unfold mult val; rw [show cdH w.M = w.M from d.hm]] at t'
+  have vv := j'.mono ((t.join j').meet m) (le_inf le_sup_right b.sub) a
+  rw [val_up inf_le_left d.md b.choose_spec,d.kd] at vv
+  have dd := d.sv a
+  have a4 := r.ma
+  exact r.jbound d c ⟨_,t.join j',l.sup (u.up inf_le_left d.md),by omega⟩
+
+private theorem Plane.el_le (r : Reduced w x y a e) (s : Plane w x ⁅y,x⁆ a H T)
+    (d : Data w) (c : w.Branch 1 1) (p : Good w.M A) (u : Elem A) : A ≤ H := by
+  have m := p.join (Good.ofOpt d.dmopt)
+  rcases s.only r d c m le_sup_right with h|h|h
+  · exact le_sup_left.trans (h.le.trans s.lo.le)
+  · exact le_sup_left.trans h.le
+  exact (r.no_full d c p (Hall.el p u) h).elim
+
+private theorem Plane.mid (r : Reduced w x y a e) (s : Plane w x ⁅y,x⁆ a H T)
+    (d : Data w) (c : w.Branch 1 1) (p : Opt w.M (mass w.M) A J)
+    (u : Elem A) (v : val w.M a A = 2) : T ≤ A := by
+  by_contra n
+  have g := Good.ofOpt p
+  have m := Good.ofOpt d.dmopt
+  have t := Good.ofOpt d.dmopt.flip
+  have i : A ⊓ w.SD = w.U := by
+    have h := p.flip.join d.dmopt (bd _)
+    rcases s.only r d c (Good.ofOpt h) le_sup_right with f|f|f
+    · rw [f] at h
+      exact (n ((s.high d).le.trans (O4.Small.reverse h d.dmopt (bd _) le_rfl
+        |>.trans inf_le_left))).elim
+    · rw [f] at h
+      exact (n ((O4.Small.reverse h s.opt (bd _) le_rfl).trans inf_le_left)).elim
+    rw [f] at h
+    exact uniq (bd _) h d.mm
+  obtain ⟨q,j⟩ := clamp g u inf_le_left d.md d.hd d.sd
+  rw [d.kd] at q j
+  have h := j.half q a
+  have b := val_up (a := a) inf_le_left d.md q.choose_spec
+  rw [d.kd] at b
+  have w1 := (g.meet m).v t a
+  rw [inf_assoc A w.D,inf_eq_right.mpr d.dopt.right,i] at w1
+  have w2 := g.v m a
+  have u0 := val_at_bottom w.M a
+  rw [d.km] at u0
+  have hi := (g.join m).mono (Good.ofOpt s.opt) (sup_le (s.el_le r d c g u) s.lo.le) a
+  have va := s.va
+  have sv := d.sv a
+  have dv := val_dual d.dmopt a
+  have ma := r.ma
+  rcases r.ca with f|⟨_,f⟩
+  · have k : mult w.D a = 0 := f.symm ▸ r.dz
+    omega
+  omega
+
+private theorem join_val_d (r : Reduced w x y a e) (s : Plane w x ⁅y,x⁆ a H T)
+    (d : Data w) (c : w.Branch 1 1) (p : Opt w.M (mass w.M) F J)
+    (v : val w.M a F = 0) :
+    F ⊓ w.SD = w.U ∧ val w.D a ((F ⊓ w.D) ⊔ w.SD) = 0 := by
+  have h := p.flip.join d.dmopt (bd _)
+  have vu := val_dual p a
+  have j := val_mono p.flip h le_sup_left a
+  have va := s.va
+  have k := val_mono d.dmopt s.opt s.lo.le a
+  have i : J ⊔ w.D = w.M := by
+    rcases s.only r d c (Good.ofOpt h) le_sup_right with f|f|f
+    · rw [f] at j; omega
+    · rw [f] at j; omega
+    exact f
+  rw [i] at h
+  have f := uniq (bd _) h d.mm
+  have q := (p.flip.join d.dmopt.flip (bd _)).flip
+  have m := val_mono q p inf_le_left a
+  have u := q.join d.dmopt.flip (bd _)
+  have t := O4.Small.rest u (sup_le inf_le_right d.dopt.right) inf_le_right
+  rw [d.md] at t
+  have b := val_up (a := a) inf_le_left d.md t
+  rw [d.kd] at b
+  have l := val_sup q d.dmopt.flip a
+  exact ⟨f,by omega⟩
+
+private theorem cut_sub_val (p : Good X A) (q : Good X H) {a : P}
+    (u : val X a A = 0) : val X a (A ⊔ H) = val X a H := by
+  have := p.v q a
+  have := q.mono (p.join q) le_sup_right a
+  omega
+
+private theorem prod4 (p : Opt X (mass X) F J) (q : Opt X (mass X) A V)
+    (i : F ≤ A) (k : Nat.card F * 4 = Nat.card A)
+    (u : F < H) (v : H < A) :
+    F.relIndex H = 2 ∧ H.relIndex A = 2 := by
+  obtain ⟨j,l⟩ := half u v k
+  exact ⟨Nat.eq_of_mul_eq_mul_left Nat.card_pos ((card_rel u.le).trans j.symm),
+    Nat.eq_of_mul_eq_mul_left Nat.card_pos ((card_rel v.le).trans l.symm)⟩
+
+private theorem cosets {u : P} (l : F ≤ A) (i : F.relIndex A = 2)
+    (h : u ∈ A) (n : u ∉ F) {t : P} (ht : t ∈ A) (tn : t ∉ F) : u⁻¹ * t ∈ F := by
+  simpa using O4.twoCoset i (A.inv_mem h) (A.inv_mem ht)
+    (mt inv_mem_iff.mp n) (mt inv_mem_iff.mp tn)
+
+private theorem cent_eq {b p q : P} (h : p⁻¹ * q ∈ centralizer ({b} : Set P)) :
+    ⁅b,q⁆ = ⁅b,p⁆ := by
+  simpa only [commutatorElement_inv] using congrArg Inv.inv (drop_factor h)
+
+private theorem comm_kl (w : Witness P) (b p : P) : ⁅b,p⁆ ∈ w.D := by
+  obtain ⟨f,_,i⟩ := quotient_map w.M w.cyclic.some
+  obtain ⟨g,_,j⟩ := quotient_map w.N w.klein.some
+  exact ⟨(i _).mp (by rw [map_commutatorElement]; exact commutatorElement_eq_one_iff_mul_comm.mpr
+      (mul_comm _ _)), (j _).mp (by rw [map_commutatorElement]; exact
+      commutatorElement_eq_one_iff_mul_comm.mpr (mul_comm _ _))⟩
+
+private structure Lift (w : Witness P) (a : P) (H T : Subgroup P)
+    (E F A J : Subgroup P) (p b : P) : Prop where
+  u : Opt w.M (mass w.M) E A
+  v : Opt w.M (mass w.M) F J
+  h : F ≤ E
+  el : Elem E
+  sub : E ≤ H
+  ts : T ≤ E
+  fs : F ⊓ w.SD = w.U
+  f0 : val w.D a ((F ⊓ w.D) ⊔ w.SD) = 0
+  f : val w.M a F = 0
+  k : Nat.card F * 4 = Nat.card E
+  pp : p ∈ E
+  bb : b ∈ J
+  out : b ∉ H
+  q : ⁅b,p⁆ ∈ F ⊔ T
+  qq : ⁅b,⁅b,p⁆⁆ = a
+
+variable {E B0 K : Subgroup P} {p b : P}
+
+private theorem Plane.au (s : Plane w x z a H T) (d : Data w) : a ∈ w.U := by
+  obtain ⟨t,ht,tn⟩ := SetLike.exists_of_lt (s.low d)
+  obtain ⟨b,bm,bn⟩ := SetLike.exists_of_lt s.hi
+  have co : b*t*b⁻¹ ∈ T := by
+    apply fullcen s.opt (w.M.mul_mem (w.M.mul_mem bm (s.opt.right ht)) (w.M.inv_mem bm))
+    refine mem_centralizer_iff.mpr fun y hy => ?_
+    have j : b⁻¹*y*b ∈ H := by
+      have l := comm_kl w b⁻¹ y
+      simpa [commutatorElement_def,mul_assoc] using H.mul_mem (s.lo.le l) hy
+    have ix := mem_centralizer_iff.mp (s.opt.cent ht) _ j
+    calc
+      _ = b*(b⁻¹*y*b*t)*b⁻¹ := by group
+      _ = _ := by rw [ix]; group
+  have no : b*t*b⁻¹ ∉ w.U := by
+    intro h
+    exact tn (by simpa [mul_assoc] using (centerRule.inside_normal w.M).conj_mem _ h b⁻¹)
+  have k := (half s.lo s.hi d.dm).2
+  obtain ⟨v,_⟩ := outer (bd _) s.opt d.mm s.hi.le k (s.high d).le bm bn ht tn
+  have h := ((s.top _).mp (commutator_mem_commutator bm ht)).resolve_left v
+  rw [← h]
+  exact O4.twoCoset (inv_pair s.opt d.mm k (bd _) s.hi.le).2 co ht no tn
+
+private theorem lift_ex (r : Reduced w x y a e) (s : Plane w x ⁅y,x⁆ a H T)
+    (d : Data w) (c : w.Branch 1 1) : ∃ E F A J p b, Lift w a H T E F A J p b := by
+  obtain ⟨E,A,F,J,u,v,h,el,k,m,p,hp,b,hb,hq,q⟩ := r.cyc.test
+  have lo := el.half (Good.ofOpt u) a
+  have ma := r.ma
+  have f : val w.M a F = 0 := by omega
+  have hi := s.mid r d c u el (by omega)
+  obtain ⟨i,z⟩ := join_val_d r s d c v f
+  have sub : E ≤ H := s.el_le r d c (Good.ofOpt u) el
+  have ft : F < F ⊔ T := by
+    refine ⟨le_sup_left,fun l => (s.low d).not_ge ?_⟩
+    rw [← i]
+    exact le_inf (le_sup_right.trans l) (s.high d).le
+  have fc (t) (ht : t ∈ F) : ⁅b,t⁆ = 1 :=
+    commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (v.cent hb) t ht).symm
+  have b2 (t) (ht : t ∈ F ⊔ T) : ⁅b,t⁆ = 1 ∨ ⁅b,t⁆ = a := by
+    obtain ⟨l,hl,g,hg,rfl⟩ := product_mem (bd _) s.opt.flip v
+      (show t ∈ T ⊔ F by rwa [sup_comm])
+    rw [cent_eq (p := l) (by
+      rw [inv_mul_cancel_left]
+      exact mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp (v.cent hb) _ hg))]
+    exact (s.top _).mp (commutator_mem_commutator (v.right hb) hl)
+  have af : a ∈ F := by
+    have t := bottom_opt v
+    rw [d.km] at t
+    exact t (s.au d)
+  have np : p ∉ F ⊔ T := by
+    intro hn
+    rcases b2 p hn with g|g
+    · rw [g] at q
+      exact r.cyc.ne (by rw [← q]; simp [commutatorElement_def])
+    rw [g,fc _ af] at q
+    exact r.cyc.ne q.symm
+  have te : F ⊔ T < E := ⟨sup_le h hi,fun l => np (l hp)⟩
+  obtain ⟨_,idx⟩ := prod4 v u h k ft te
+  have tq : ⁅b,p⁆ ∈ F ⊔ T := by
+    by_contra no
+    have j := cosets te.le idx hp np hq no
+    rw [inv_eq_of_mul_eq_one_right (show p*p = 1 by rw [← pow_two,el _ hp])] at j
+    have t := b2 _ j
+    have e : ⁅b,p * ⁅b,p⁆⁆ = ⁅b,p⁆ * a := by
+      calc
+        _ = ⁅b,p⁆ * (p * ⁅b,⁅b,p⁆⁆ * p⁻¹) := by simp only [commutatorElement_def]; group
+        _ = _ := by rw [q,(el.comm hp (h af)).eq,mul_inv_cancel_right]
+    rw [e] at t
+    rcases t with l|l
+    · exact no (((F ⊔ T : Subgroup P).mul_mem_cancel_right (mem_sup_left af)).mp
+        (by rw [l]; exact one_mem _))
+    have h := mul_right_cancel (l.trans (one_mul a).symm)
+    exact no (by rw [h]; exact one_mem _)
+  have out : b ∉ H := by
+    intro bn
+    obtain ⟨t,ht,j,hj,f⟩ := product_mem (bd _) v s.opt.flip tq
+    have co := mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp (v.cent hb) _ ht)
+    have co' := mem_centralizer_singleton_iff.mpr (mem_centralizer_iff.mp (s.opt.cent hj) _ bn).symm
+    exact r.cyc.ne (q.symm.trans (commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_singleton_iff.mp (f ▸ (centralizer ({b} : Set P)).mul_mem co co')).symm))
+  exact ⟨_,_,_,_,_,_,u,v,h,el,sub,hi,i,z,f,k,hp,hb,out,tq,q⟩
 
 end O8
 

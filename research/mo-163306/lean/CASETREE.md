@@ -457,3 +457,28 @@ L4 finding (yes, O6.plane.s1.eq): the L3 near-witness `L3/yes_leaf_O6/cand_10.g`
 in the O6 plane leaf. GAP gives H_M = E<g3>, H_N = E<e>, A = E, so it is a *line* with q = 2
 (see `L4/leaf_O6_plane_s1_eq_yes.md`). Central-cocycle mutations of cand_10 can equalise
 inv(M) = inv(N) = 192, but G3 then stays at 384 vs 192 (`L4/yes_leaf_O6_plane_s1_strict/mutate3.out`).
+
+## L4b results (2026-12-23, chunks A/B; journals of c170eb5e/8de9d5b2 + _results/)
+
+**CLOSED (maths): O5 in full.** Two independent uniform proofs of the unsplit leaf_O5 were each accepted by a cross-family reviewer:
+- L4b/leaf_O5d_1_draft.md (gpt), reviewed by opus (L4b/_results/L4b_leaf_O5d_1_review.json). It uses only f, the Case-2 quotients, hb, plane, hs and middle; it cites F15 only.
+- L4b/leaf_O5d_2_draft.md, reviewed by grok (L4b/leaf_O5d_2_review.md). The escaping hypothesis h is idle, and it cites F3/F8/F10/F11(invariance)/F15.
+
+So O5d_1 and O5d_2 move OPEN → DEBT, and split_O5/O5a–c become unnecessary (we keep them, since they are not contradicted). Lean formalisation is in progress in L4d/.
+
+**Partial sub-cell progress.** Recorded here and NOT encoded as Lean splits, because encoding adds debt without lowering the open count; each leaf stays one OPEN leaf in Skeleton.lean.
+
+| leaf | closed sub-cells (accepted) | open residual sub-cells |
+|---|---|---|
+| O4_strictEven_partialLarge | s_B=1; s_B=2 deep clean; deep ¬largeMap; ¬deep ¬inner; ¬deep ¬movingSquare; ¬deep (z∈K or zy∉Φ(N')); I elementary k≤4 | (i) s_B=2 ¬deep inner movingSquare z∉K zy∈Φ(N') I non-elem; (ii) s_B=2 deep ¬clean largeMap (I non-elem or k≥8); (iii) s_B≥4 |
+| O4_strictMixed | fullFour | fullEight, fullLarge, partial |
+| O4_strictEven_fullLarge | k=4 (verdict major: correct but only k=4) | k≥8 |
+| O4_strictEven_partialOne | none (exhaustive split verified) | aOne_alpha_eps0, aOne_alpha_eps1, aOne_beta, aLarge |
+| O6_line_evenEven_s1_big | both transported parities odd; abs(Ω1 Z(D/H_D))=2; mixed with [k,Y0]=1 | imgEven; imgMixed (see review json) |
+| O6_plane_s1_eq | E4a; E2a (Prop 3 cyclic-top obstruction) | E4b, E4c, E2b, E2c, E2d |
+| O6_plane_s1_strict | C non-elementary and C²≤B² (F5) | S2 (imageN=2), S4a, S4b |
+| O4_equalMixed | (L4) κ=1 always, so sub-branches A1/B1 are vacuous | rest |
+
+Open-maths leaves (Skeleton granularity): **13 → 11**. If every accepted split were encoded, the refined count would be 11 − 7 + 21 = 25 sub-cells; it is tracked here for information only.
+
+YES: no witness. Best 91.43 (O5d_1_c1 cand_12; O6_plane_s1_strict c2rep cand_1, which is LINE-shaped), 85 (O6_plane_s1_eq cand_7), 74.29 (O4_strictEven_partialLarge). New NO-side lemmas from the YES agents (unreviewed): Lemma Y1 (planeStrict: B has no elementary complement), Lemma C (every witness has an equal number of exterior involutions on each line, inv(P) ≡ inv(N) mod 3), Lemma C'.

@@ -2,9 +2,10 @@
 
 **Partial result.** I do not prove `leaf_O4_equalEven` in full. I exclude a
 cyclic kernel-top quotient in **all three** EE rows, exclude EE1 with
-$[I:U]\le2$ even for nonabelian $X$, and give stronger cuts and an exhaustive
-residual split below. There is a new transport test that does not require
-the kernel isomorphism to preserve $D$, $X$ or $Z(X)$.
+$[I:U]\le2$ even for nonabelian $X$, and force elementary sections of
+order eight at $a=2$. See §9 for the exhaustive residual split. The
+transport test in §2 does not require the kernel isomorphism to preserve
+$D$, $X$ or $Z(X)$.
 
 ## 1. Inputs
 
@@ -40,7 +41,7 @@ in `L3/leaf_O4_equalEven_review.md`:
 * $U=\Omega_1 Z(M),W=\Omega_1 Z(N),R=U\cap W=\Omega_1 Z(P)$,
   with both relative indices two. Write $u\in U-R,w\in W-R$, and $t$
   for an odd lift in $N$ (a generator modulo $D$). Then
-  $[u,t]=z\in R-\{1\}$; $[w,h]$ for $h\in H$ gives an injection on
+  $[u,t]=z=\alpha\in R-\{1\}$; $[w,h]$ for $h\in H$ gives an injection on
   $H/F$ into $R$. In particular $W\cap B=R$. Since $J$ is even,
   $U$ centralizes $J$ and $U\le I$. This uses $J\le D\langle t^2\rangle$,
   **not** $t^2\in J$ in general. For $a>1$ the reviewed fixed-subgroup
@@ -122,10 +123,19 @@ $X$ centralizes $E$, each endpoint is abelian, and the $M$ side
 projects onto a plane. This proof does not assume a CD member
 containing the bottom centralizes the top. $\square$
 
+The word (inverted if necessary so that it goes from $M$ to $N$)
+also identifies the commutator maps for $Y_M$ on $E$ and
+$Y_N$ on $E$ **with their slots exchanged**, taking each input modulo
+its kernel. In particular no element of $E$ can have centralizer
+of index two in $Y_N$: it would correspond to an element of $A_-$
+with fixed index two on $E$; its action is on $C$ alone since it
+fixes $B$, contradicting the strict fixed-index rule outside $J$.
+
 **Transfer.** The same lemma applies to `O4.equalMixed`: the proof
 uses equal weight, common line CD families, and the plane projection,
-not the parity of $J$. It does not apply directly in strict weight.
-In particular when $b_0=q$ both actions satisfy $[B,J],[C,H]\le I$
+not the parity of $J$. There the preceding observation applied to
+$u\in E$ forces $Y_N$ entirely even. It does not apply directly in strict weight.
+In the present even leaf when $b_0=q$ both actions satisfy $[B,J],[C,H]\le I$
 by normality and the two centralizer identities.
 
 ## 3. A cyclic exclusion for $a>1$
@@ -138,8 +148,8 @@ Write $A=M/H=D/F$, $T=N/J\simeq A$. I prove:
 3. Even that case is impossible. Thus **$L/X$ and $A$ are both
    noncyclic** for $a>1$.
 
-For the first assertion use this norm bound. If $g$ acts on a finite
-abelian 2-group $B$ with order $2^m$, $m\ge2$, and
+For the first assertion use this norm bound. If $g$ induces an
+automorphism of order $2^m$, $m\ge2$, on a finite abelian 2-group $B$, and
 $V_{m-1}=(g^{2^{m-1}}-1)B$ has order at least four, then
 
 $$ |V_0|\ge 2^{2m-1},\qquad V_i=(g^{2^i}-1)B. $$
@@ -253,6 +263,58 @@ Since $\Phi(T)\simeq C_2\times\Phi(Q)$, it has twice as many
 square roots of one as $\Phi(T_0)$. One lies outside $\Phi(T_0)$,
 in the coset $(tJ)^2\Phi(T_0)$, and projects to an involution
 of $Q$ with $\chi=1$. This proves (3). $\square$
+
+### 3b. At $a=2$ both $H/X$ and $J/X$ must be elementary (all $e$)
+
+Here $L/X$ is a Klein four by §3. Put $K=LF/F$, $V=FJ/J$,
+$Q=D/FL$, $T_0=DJ/J$ as above. We first exclude nonabelian
+$J/X$. It would be dihedral of order eight since it contains
+the elementary plane $L/X$. The paired exit cannot be full
+since $Y_N/X$ is abelian. Therefore both paired sections have
+order four and are covers: a line above $X$ on the $M$ side is
+impossible, and on the $N$ side an intermediate would give length
+three instead of at most two. In particular $Y_N/X$ is a second
+elementary plane, intersecting $L/X$ in the central line $rX$.
+
+The action of $K$ on $B/I$ is faithful. Indeed a nontrivial
+kernel is a nontrivial normal subgroup of $J/X$ inside $L/X$,
+so contains $rX$. Put $S'=C_B(Y_N)$, of order $2|I|$;
+the cover injection $r-1:B/S'\to S'$ would take values in
+$I$. Every $g\in J$ commutes with $r$ modulo $X$ and fixes
+$I$ pointwise, so by equivariance $g$ acts trivially on $B/S'$.
+Choose $g\in L-X$ and $h\in Y_N-X$ with $[g,h]X=rX$.
+Then $(h-1)(g-1)B=0$ while $(g-1)(h-1)B\le(g-1)S'$ has
+order at most two. Their difference must have image of order
+four, since the products of the two automorphisms differ by
+the action of $r$. This contradiction proves faithfulness.
+
+Just as in §3a, conjugation on $L/X$ defines a nonzero
+$t$-invariant character $\chi$ on $Q$, detecting $t^2J\bmod V$:
+the entire $P$-image in $\operatorname{Aut}(C_2^2)$ has order
+at most two, and $t^2d\in J-L$ acts nontrivially for any
+such representative. Thus every involution of $T$ is in
+$T_0$. But the image of $A$ on $B/I$ is dihedral of order
+eight (a faithful Klein four and an element acting nontrivially
+on it). Lifting a complementary order-two subgroup splits
+$A=K\rtimes Q$. Above every square root of one in $Q$ there
+are at least two in $A$, since an involution on a binary plane
+fixes at least a line; above the identity there are four.
+Therefore $i(A)>2i(Q)\ge i(T_0)=i(T)$, impossible.
+
+If the now abelian $J/X$ contained an element of order four,
+its square would be in $L/X$ and have fixed index at least
+four on $B$. The norm proof in §3 then gives fixed index eight
+for the element itself, so its fixed group is $I$ and it acts
+with order four on $B/I$. The entire abelian argument of §3
+now applies with this element as $\ell X$: it needs only these
+two properties, not $\ell\in L$. So $J/X$ is elementary.
+
+If $b_0=4$, $H/X$ is the product of the elementary plane
+$Y_M/X$ and the complementary central line $F/X$. If $b_0=8$,
+$H/X$ is abelian with $[C,H]\le I$ by §2. An order-four
+element would have square outside $X$ of fixed index at least
+four on $C$, so the norm argument would force order four on
+$C/I$, again impossible. This proves the assertion.
 
 ## 4. EE1: the power cut
 
@@ -671,3 +733,139 @@ nontrivial action of $t$ on $P_0$. Therefore it is the line
 $(t-1)P_0=\langle\alpha\rangle$. But $\theta(p,s)$ is also
 in that line, by applying $(1+t)(t-1)$ to a representative
 of $p$. This contradicts rank at least two at $p$. $\square$
+
+## 8. EE2 at $a=2$: the two-dimensional $[C,N]$ cut
+
+Here is a stronger restriction if $P_1=[C,N]$ is a plane. Write
+$P_0=[B,M]=[B,L]$, also a plane by isomorphism. Then
+
+* $P_1$ is intrinsic on **each** line, so $P_1\ne P_0$ by descent;
+* $16\le |[C,H]|\le32$, and $b_0=4$;
+* $\alpha\in P_0\cap P_1$, so their intersection is precisely
+  $\langle\alpha\rangle$.
+
+**Proof.** By §7 there is a member $Y$ strictly between $X$ and $H$.
+Then $Y/X$ is a plane complementary to $F/X$ and is a cover of $X$.
+Write $f_0=v_0X$ for the nonzero direction of $F/X$. The map
+$\beta(-,f_0)$ has image precisely $P_1$: its kernel on $C$ is
+$UW$ of index four and $v_0\in N$. Choose $c$ representing the
+nonzero element of $C_C(Y)/U$; it is independent of $w$ modulo
+$U$ since $w$ is moved by every nonzero $Y/X$ direction. Extend
+$u,c,w$ by $x$ to a basis of $C/R$.
+
+For each nonzero $h\in Y/X$, use the commutator tensor on its line
+in the bases $tJ,v_0J,hJ$ (using lifts for $h$) and $u,c,w,x$ modulo
+$R$. These are indeed binary spaces: §6 gives abelian line quotients,
+$t^2\in J$, $H/X$ elementary, and $2C\le R$. The matrix is
+
+$$
+\begin{pmatrix}
+ \alpha & b & 0 & d\\
+ 0 & p & 0 & q\\
+ 0 & 0 & z_h & k_h
+\end{pmatrix},
+\qquad \langle p,q\rangle=P_1,\quad b,d\in P_1 .
+$$
+
+The line lists of §5e agree and every nonzero row combination has
+rank at least two. At least one last row has an entry outside $P_1$
+by §7. The following small check is in `leaf_O4_equalEven_tensor.g`,
+functions `EEPlaneProfile`, `EEPlaneRun`:
+
+1. Normalize $\alpha=1$ and $(p,q)=(1,2)$ or $(2,1)$; change $x$
+   by $c$ if needed when $p\ne\alpha$. Adding $u$ to $c,x$ independently
+   normalizes $b,d$ to $0$ or $2$ without changing the last two rows.
+2. Extend the span $0,1,2,3$ one entry at a time for the two independent
+   last rows as in §5e; the third is the sum. Apply exactly the two
+   tests (row ranks and equal sorted lists) above. Discard triples
+   entirely in $P_1$.
+3. There are 228 triples left. In every line the span has dimension
+   four, and the three nonzero vectors of $P_1$ have profiles strictly
+   greater lexicographically than all other vectors.
+
+This proves intrinsicity, and in particular $|[C,H]|\ge16$, since
+the line image is spanned by $P_1$ and the last row, all in $[C,H]$.
+Also $[C,G_v]$ is the direct sum of $P_1$ and that last row's image.
+
+For the upper bound write $\Lambda=L/X$, $s=t^2X$. Each nonzero
+$l\in\Lambda$ induces a map from $B/U$ onto $P_0$, by the strict
+fixed-index test on $B$. Its kernel is a line generated by $p_l$.
+These three lines are distinct since $C_B(L)=U$. The three $p_l$
+are independent: otherwise, writing $p_{l+m}=p_l+p_m$, the two
+nonzero values $\theta(p_l,m)$ and $\theta(p_m,l)$ agree, say with
+value $v$. At a vector outside this plane the $l$ and $m$ values must
+both lie outside $\langle v\rangle$, so their sum lies in it. That
+contradicts surjectivity for $l+m$. Moreover the three lines
+$\theta(p_l,\Lambda)$ are distinct: each pair is the pair of basis
+images for the remaining direction. In particular $t$ acts by the
+same permutation on the three $l$, the three $p_l$, and the three
+nonzero outputs of $P_0$.
+
+If the permutation is nontrivial, $(t-1)P_0=\langle\alpha\rangle$,
+and the fixed space of $t$ on $B/U$ is a plane. There the $s$-map
+has image in $\langle\alpha\rangle$, by $(t^2-1)=(1+t)(t-1)$ and
+$(1+t)U=\langle\alpha\rangle$. If the permutation is trivial, that
+bound holds on *all* of $B/U$. Either way $|[B,J]|\le8$, so full
+pairing is impossible by the just proved lower bound for $[C,H]$.
+Hence $b_0=4$. Now $Y_N/X$ contains a nonzero $l\in\Lambda$ and
+a direction $s+m$ with $m\in\Lambda$. Its common fixed line in
+$B/U$ must be $\langle p_l\rangle$. In the trivial-permutation case
+$m$ cannot lie in $\langle l\rangle$, since the $s$-map has rank
+at most one and every direction in the cover has rank two. Thus
+$\theta(p_l,s)=\theta(p_l,m)\ne0$, giving $\alpha\in P_0$ also in
+this case. Finally $|[C,Y_M]|=|[B,Y_N]|\le8$ by pairing. Adjoining
+the $F/X$ direction adds at most a plane, proving the upper bound.
+This proves the three restrictions. $\square$
+
+## 9. Exact disposition and controls
+
+Use the stated equal-even hypotheses throughout. The following
+subpredicates are disjoint, and every possible witness lies in one
+of them. All are **open**, not existence assertions. In every row
+require $A=M/H$ noncyclic and the existence of a pair as in the
+display of §2 with abelian quotient sections.
+
+* **EE1r:** $a=1$, $[I:U]\ge4$, and the containment of §4 fails for
+  every $k\ge1$ with $A^{2^k}\ne1$. In particular
+  $e/2<2[I:U]$ by applying strict weight to $JD>J$ with $UW$.
+* **EE2s:** $a=2$, $e=4$, with $H/X,J/X$ elementary, $[B,J]\le U$,
+  $[C,P]\le R$, $2B\le U$, $2C\le R$. Require $[C,N]$ of order four,
+  $|[C,H]|\in\{16,32\}$, $[C,N]\cap[B,M]=\langle\alpha\rangle$,
+  and the pair of §2 with $b_0=4$.
+* **EE2t:** same $a,e$ and elementary, commutator and double
+  inclusions as EE2s, but $|[C,N]|\ge8$ and $|[C,H]|\ge8$.
+  These exhaust $a=2,e=4$ since already $[C,F]$ has order four.
+* **EE2l:** $a\ge4$, $e=2a$, $L/X$ noncyclic.
+* **EE3s:** $a=2$, $e>4$, $H/X,J/X$ elementary.
+* **EE3l:** $a\ge4$, $e>2a$, $L/X$ noncyclic.
+
+For EE2l and EE3l the exponent bound in §3 is an additional filter.
+Only the paired exit and its even-image consequence in §2 are claimed
+for `equalMixed`. In particular §5 requires $U\le I$, which fails there.
+Neither the candidate in the YES log nor the controls below supply a
+witness. The proof gives no reason to assume the paired exit is full,
+that an individual transport preserves $D$, or that the planes $P_0,P_1$
+coincide in §8. These are obstacles to extending the present cuts.
+
+**Mechanical checks.** Run the three GAP files from `research/mo-163306`,
+and the optional Python cross-check without optimization. The two incidence
+calculations above are exhaustive within their stated binary predicates.
+The following are only *local* tests, not full witness searches:
+
+* `leaf_O4_equalEven_uniform.g`: small groups through 128 (sampled at
+  64,128) and one unitriangular example, testing dual indices for
+  abelian escaping members and double commutators in the normal case;
+  iterated first-exit examples from powers of a dihedral group; Sylow
+  actions on small abelian groups; the operator and norm checks on
+  candidate 6 from the YES log. A noncentral interior is possible, so
+  no argument here requires $E C_X(Q)=X$ for an escaping member $Q$.
+* `leaf_O4_equalEven_rows.g`: small quotient controls through 128
+  (sampled at 64,128), 107 cyclic and 98 elementary kernels in the
+  dihedral quotient test, 51 strict cyclic root excesses and 138
+  Frattini witnesses. The abelian long-generator test gives 64 actions
+  and 256 commuting partners, and the trace test gives 48 normalized
+  nonsingular binary pencils.
+* `leaf_O4_equalEven_tensor.g`: 2,835 EE1 equal-profile triples and
+  228 EE2 triples, of which 128 have joint span of dimension four.
+  `leaf_O4_equalEven_tensor.py` independently recodes each EE1 line
+  rather than working in the joint span and gives the same 2,835.

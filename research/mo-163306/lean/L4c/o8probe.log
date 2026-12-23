@@ -1,0 +1,347 @@
+949:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.twoCoset`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2005:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2006:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2043:41: warning: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+2070:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Path.le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2109:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Path.append`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2182:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.send_iff`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2196:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.send_le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2216:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.self_le`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2283:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.drop_factor`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2340:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.singleton_hit`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2479:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2480:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2493:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.sum_delta`:
+  [Group P]
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group P] [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2508:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2516:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.sum_change`:
+  [Group P]
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group P] [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2698:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2765:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2765:53: warning: Unused tactic linter: `contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2884:41: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+2974:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Elem.comm`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+3138:77: error: unexpected token '('; expected ')', ',' or ':'
+3120:28: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Nat.card ↥F * 4
+in the target expression
+  Nat.card ↥F * Nat.card ↥w.D * 4 = Nat.card ↥E * Nat.card ↥w.D
+
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+a : P
+d : Data w
+h : mult w.M a = mult w.D a
+u : Cyc w.M a
+E A F B : Subgroup P
+p : Opt w.M (mass w.M) E A
+q : Opt w.M (mass w.M) F B
+i : F ≤ E
+el : Elem E
+s : Nat.card ↥F * 4 = Nat.card ↥E
+v : val w.M a F + 2 = val w.M a E
+t : P
+ht : t ∈ E
+y : P
+hy : y ∈ B
+l : ⁅y, t⁆ ∈ E
+k : ⁅y, ⁅y, t⁆⁆ = a
+b : Bound w.M (mass w.M)
+m : Opt w.M (mass w.M) w.D w.SD
+j : A ≤ B
+ca : Nat.card ↥A * 4 = Nat.card ↥B
+va : val w.M a A + 2 = val w.M a B
+fe : F ⊔ w.D = E ⊔ w.D
+ab : A ⊔ w.D = B ⊔ w.D
+fs : F ⊓ w.SD = E ⊓ w.SD
+cut : Subgroup P → Subgroup P := fun E => E ⊓ w.D ⊔ w.SD
+cut_o :
+  ∀ {J T : Subgroup P},
+    Opt w.M (mass w.M) J T → Opt w.D (mass w.D) (cut J) ((T ⊔ w.SD) ⊓ w.D) ∧ val w.D a (cut J) = val w.M a J
+p' : Opt w.D (mass w.D) (cut E) ((A ⊔ w.SD) ⊓ w.D)
+e' : val w.D a (cut E) = val w.M a E
+q' : Opt w.D (mass w.D) (cut F) ((B ⊔ w.SD) ⊓ w.D)
+f' : val w.D a (cut F) = val w.M a F
+dec : ∀ {H J : Subgroup P}, H ⊔ w.D = J ⊔ w.D → ∀ {t : P}, t ∈ J → H ≤ J → ∃ x ∈ J ⊓ w.D, ∃ y ∈ H, x * y = t
+ee : Nat.card ↥(F ⊔ w.D) * Nat.card ↥(E ⊓ w.D) = Nat.card ↥E * Nat.card ↥w.D
+ff : Nat.card ↥(F ⊔ w.D) * Nat.card ↥(F ⊓ w.D) = Nat.card ↥F * Nat.card ↥w.D
+⊢ Nat.card ↥F * Nat.card ↥w.D * 4 = Nat.card ↥E * Nat.card ↥w.D
+3138:38: error: Type mismatch
+  mem_centralizer_singleton_iff.mpr
+has type
+  ?m.1450 * ?m.1449 = ?m.1449 * ?m.1450 → ?m.1450 ∈ centralizer {?m.1449}
+but is expected to have type
+  r ∈ centralizer {z}
+3135:38: error: unsolved goals
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+a : P
+d : Data w
+h : mult w.M a = mult w.D a
+u : Cyc w.M a
+E A F B : Subgroup P
+p : Opt w.M (mass w.M) E A
+q : Opt w.M (mass w.M) F B
+i : F ≤ E
+el : Elem E
+s✝ : Nat.card ↥F * 4 = Nat.card ↥E
+v : val w.M a F + 2 = val w.M a E
+b : Bound w.M (mass w.M)
+m : Opt w.M (mass w.M) w.D w.SD
+j : A ≤ B
+ca : Nat.card ↥A * 4 = Nat.card ↥B
+va : val w.M a A + 2 = val w.M a B
+fe : F ⊔ w.D = E ⊔ w.D
+ab : A ⊔ w.D = B ⊔ w.D
+fs : F ⊓ w.SD = E ⊓ w.SD
+cut : Subgroup P → Subgroup P := fun E => E ⊓ w.D ⊔ w.SD
+cut_o :
+  ∀ {J T : Subgroup P},
+    Opt w.M (mass w.M) J T → Opt w.D (mass w.D) (cut J) ((T ⊔ w.SD) ⊓ w.D) ∧ val w.D a (cut J) = val w.M a J
+p' : Opt w.D (mass w.D) (cut E) ((A ⊔ w.SD) ⊓ w.D)
+e' : val w.D a (cut E) = val w.M a E
+q' : Opt w.D (mass w.D) (cut F) ((B ⊔ w.SD) ⊓ w.D)
+f' : val w.D a (cut F) = val w.M a F
+dec : ∀ {H J : Subgroup P}, H ⊔ w.D = J ⊔ w.D → ∀ {t : P}, t ∈ J → H ≤ J → ∃ x ∈ J ⊓ w.D, ∃ y ∈ H, x * y = t
+x : P
+hx : x ∈ E ⊓ w.D
+r : P
+hr : r ∈ F
+ht : x * r ∈ E
+z : P
+hz : z ∈ B ⊓ w.D
+s : P
+hs : s ∈ A
+hy : z * s ∈ B
+l : ⁅z * s, x * r⁆ ∈ E
+k : ⁅z * s, ⁅z * s, x * r⁆⁆ = a
+act : ∀ {u : P}, u ∈ E → ⁅z * s, u⁆ = ⁅z, u⁆
+e : ⁅x * r, z⁆ = ⁅x, z⁆
+⊢ ⁅z, x * r⁆ = ⁅z, x⁆
+3129:2: error: unsolved goals
+case refine_4
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+a : P
+d : Data w
+h : mult w.M a = mult w.D a
+u : Cyc w.M a
+E A F B : Subgroup P
+p : Opt w.M (mass w.M) E A
+q : Opt w.M (mass w.M) F B
+i : F ≤ E
+el : Elem E
+s✝ : Nat.card ↥F * 4 = Nat.card ↥E
+v : val w.M a F + 2 = val w.M a E
+b : Bound w.M (mass w.M)
+m : Opt w.M (mass w.M) w.D w.SD
+j : A ≤ B
+ca : Nat.card ↥A * 4 = Nat.card ↥B
+va : val w.M a A + 2 = val w.M a B
+fe : F ⊔ w.D = E ⊔ w.D
+ab : A ⊔ w.D = B ⊔ w.D
+fs : F ⊓ w.SD = E ⊓ w.SD
+cut : Subgroup P → Subgroup P := fun E => E ⊓ w.D ⊔ w.SD
+cut_o :
+  ∀ {J T : Subgroup P},
+    Opt w.M (mass w.M) J T → Opt w.D (mass w.D) (cut J) ((T ⊔ w.SD) ⊓ w.D) ∧ val w.D a (cut J) = val w.M a J
+p' : Opt w.D (mass w.D) (cut E) ((A ⊔ w.SD) ⊓ w.D)
+e' : val w.D a (cut E) = val w.M a E
+q' : Opt w.D (mass w.D) (cut F) ((B ⊔ w.SD) ⊓ w.D)
+f' : val w.D a (cut F) = val w.M a F
+dec : ∀ {H J : Subgroup P}, H ⊔ w.D = J ⊔ w.D → ∀ {t : P}, t ∈ J → H ≤ J → ∃ x ∈ J ⊓ w.D, ∃ y ∈ H, x * y = t
+x : P
+hx : x ∈ E ⊓ w.D
+r : P
+hr : r ∈ F
+ht : x * r ∈ E
+z : P
+hz : z ∈ B ⊓ w.D
+s : P
+hs : s ∈ A
+hy : z * s ∈ B
+l : ⁅z * s, x * r⁆ ∈ E
+k : ⁅z * s, ⁅z * s, x * r⁆⁆ = a
+act : ∀ {u : P}, u ∈ E → ⁅z * s, u⁆ = ⁅z, u⁆
+first : ⁅z * s, x * r⁆ = ⁅z, x⁆
+⊢ ∃ p ∈ cut E, ∃ y ∈ (B ⊔ w.SD) ⊓ w.D, ⁅y, p⁆ ∈ cut E ∧ ⁅y, ⁅y, p⁆⁆ = a
+3186:26: error: Application type mismatch: The argument
+  MulEquiv.injective F (Subtype.ext (congrArg Subtype.val ?m.305))
+has type
+  ?m.293 = ?m.294
+but is expected to have type
+  x = y
+in the application
+  congrArg Subtype.val (MulEquiv.injective F (Subtype.ext (congrArg Subtype.val ?m.305)))
+3247:2: error: Invalid target: Index in target's type is not a variable (consider using the `cases` tactic instead)
+  count X (mass X) (hit 1) A H
+3291:2: error: Unknown constant `Nat.le.intro_left`
+3311:19: error: invalid `▸` notation, failed to compute motive for the substitution
+3314:5: error: invalid `▸` notation, failed to compute motive for the substitution
+3316:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O8.Elem.tr`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+3383:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => Opt Y _a (A ⊓ Y ⊔ cdK Y) ((Exists.choose p ⊔ cdK Y) ⊓ Y)
+Error: Application type mismatch: The argument
+  p
+has type
+  Good X A
+but is expected to have type
+  ∃ a, Opt X _a A a
+in the application
+  Exists.choose p
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+X Y A : Subgroup P
+p : Good X A
+el : Elem A
+inc : Y ≤ X
+eq : mass X = mass Y
+hy : cdH Y = Y
+k : Elem (cdK Y)
+r : Opt Y (mass Y) Y (cdK Y)
+t : Opt X (mass X) Y (cdK Y)
+i : Opt X (mass X) (A ⊓ Y) (Exists.choose p ⊔ cdK Y)
+j : Opt X (mass X) (A ⊓ Y ⊔ cdK Y) ((Exists.choose p ⊔ cdK Y) ⊓ Y)
+q : Opt Y (mass X) (A ⊓ Y ⊔ cdK Y) ((Exists.choose p ⊔ cdK Y) ⊓ Y)
+⊢ Good Y (A ⊓ Y ⊔ cdK Y) ∧ Elem (A ⊓ Y ⊔ cdK Y)
+3429:26: error: Application type mismatch: The argument
+  MulEquiv.injective f (Subtype.ext (congrArg Subtype.val ?m.91))
+has type
+  ?m.79 = ?m.80
+but is expected to have type
+  a = b
+in the application
+  congrArg Subtype.val (MulEquiv.injective f (Subtype.ext (congrArg Subtype.val ?m.91)))
+3473:8: error: mkNoConfusion: No manifest constructors in 0 + 0 + 0 = 2
+3497:28: error: mkNoConfusion: No manifest constructors in 0 + 0 = 4
+3552:8: warning: declaration uses `sorry`
+warning: declaration uses 'sorry'
+RESULT rc=1 errors=14 sorries=1

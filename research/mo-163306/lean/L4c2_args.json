@@ -1,0 +1,47 @@
+{
+ "work": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306",
+ "round": "L4c",
+ "prior": "Phase 2 round L4b chunk C: Lean-debt-only chunk. L4b main run halted (extension disconnect); its Lean outputs were salvaged: 5 debt proofs merged, Skeleton.lean = 20 sorries (13 open maths + 7 debt). This chunk proves the 7 remaining debt leaves. Relaunch #2 (the first chunk-C run 70237af9 was killed by a host disconnect after ~20 min).",
+ "leanModel": "gpt-6.3-astra",
+ "mathModel": "claude-opus-5.5",
+ "verModel": "gpt-6.3-astra",
+ "reviewModel": "claude-opus-5.5",
+ "integrate": false,
+ "targets": [
+  {
+   "leaf": "leaf_O1",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/leaf_O1.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/leaf_O1.lean (check.py status: rc=1 errors=4); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of leaf_O1 (and any helper lemmas it added) from lean/L4b/leaf_O1.lean, then fix the remaining errors/sorry. Also read section '## leaf_O1 [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  },
+  {
+   "leaf": "leaf_O3_I_na",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/leaf_O3_I_na.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/leaf_O3_I_na.lean (check.py status: rc=1 errors=12); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of leaf_O3_I_na (and any helper lemmas it added) from lean/L4b/leaf_O3_I_na.lean, then fix the remaining errors/sorry. Also read section '## leaf_O3_I_na [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  },
+  {
+   "leaf": "leaf_O4_strictEven_fullEight",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/leaf_O4_strictEven_fullEight.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/leaf_O4_strictEven_fullEight.lean (check.py status: leaf still contains sorry); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of leaf_O4_strictEven_fullEight (and any helper lemmas it added) from lean/L4b/leaf_O4_strictEven_fullEight.lean, then fix the remaining errors/sorry. Also read section '## leaf_O4_strictEven_fullEight [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  },
+  {
+   "leaf": "split_O5",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/split_O5.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/split_O5.lean (check.py status: rc=1 errors=1); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of split_O5 (and any helper lemmas it added) from lean/L4b/split_O5.lean, then fix the remaining errors/sorry. Also read section '## split_O5 [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  },
+  {
+   "leaf": "leaf_O5b",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/leaf_O5b.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/leaf_O5b.lean (check.py status: rc=1 errors=11); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of leaf_O5b (and any helper lemmas it added) from lean/L4b/leaf_O5b.lean, then fix the remaining errors/sorry. Also read section '## leaf_O5b [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  },
+  {
+   "leaf": "leaf_O6_line_evenEven_s2",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/leaf_O6_line_evenEven_s2.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/leaf_O6_line_evenEven_s2.lean (check.py status: rc=1 errors=1); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of leaf_O6_line_evenEven_s2 (and any helper lemmas it added) from lean/L4b/leaf_O6_line_evenEven_s2.lean, then fix the remaining errors/sorry. Also read section '## leaf_O6_line_evenEven_s2 [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  },
+  {
+   "leaf": "leaf_O8",
+   "kind": "lean",
+   "hint": "RELAUNCH after a host disconnect killed the previous attempt at ~12:03. Your previous attempt's work-in-progress is at lean/L4c/leaf_O8.lean (and scratch files in lean/L4c/): it already starts from the CURRENT 20-sorry Skeleton.lean with the L4b proof ported; check it with check.py first and CONTINUE from it rather than restarting. Chunk C (Lean debt finish). Skeleton.lean now has 20 sorries (5 more L4b debt proofs merged). An interrupted L4b attempt exists at lean/L4b/leaf_O8.lean (check.py status: leaf still contains sorry); it was built on the OLD 25-sorry skeleton, so do NOT copy that whole file: start from the CURRENT lean/Skeleton.lean and port only the proof of leaf_O8 (and any helper lemmas it added) from lean/L4b/leaf_O8.lean, then fix the remaining errors/sorry. Also read section '## leaf_O8 [lean]' of lean/L4_hints.md. Write the file with LF line endings. Never change MainStmt or the disproof theorem."
+  }
+ ]
+}
