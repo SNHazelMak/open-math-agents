@@ -1,9 +1,9 @@
 SELFTEST OK
 Part A p=2 done; cases=5691 time=18079
-Part A p=3 done; cases=13135 time=90562
-Part B p=2 done; cases=15053 time=99140
-Part B p=3 done; cases=21438 time=125062
-Part B 2^6 done; cases=38474 time=214140
+Part A p=3 done; cases=13135 time=92485
+Part B p=2 done; cases=15053 time=101266
+Part B p=3 done; cases=21438 time=130219
+Part B 2^6 done; cases=38474 time=228204
 CLAIM tested: MUTANT (off by one): dim F^V >= r*d - h + 1  OFFSET=1
 STATS: rec(
   cases := 38474,

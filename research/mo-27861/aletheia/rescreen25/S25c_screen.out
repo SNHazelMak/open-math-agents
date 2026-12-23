@@ -1,1 +1,23 @@
 SELFTEST OK
+Part A p=2 done; cases=5691 time=18000
+Part A p=3 done; cases=13135 time=91046
+Part B p=2 done; cases=15053 time=100109
+Part B p=3 done; cases=21438 time=127937
+Part B 2^6 done; cases=38474 time=226015
+CLAIM tested: dim F^V >= r*d - h  OFFSET=0
+STATS: rec(
+  cases := 38474,
+  maxSlackR2 := 6,
+  omegaCases := 25339,
+  permCases := 931,
+  posR2 := 2181,
+  posR2nontriv := 2181,
+  r2 := 19335,
+  randCases := 10514,
+  tight := 31790,
+  tightR2 := 17984,
+  tightR2nontriv := 1861,
+  viol := 0,
+  violR2 := 0,
+  violR2nontriv := 0 )
+SCREEN PASS

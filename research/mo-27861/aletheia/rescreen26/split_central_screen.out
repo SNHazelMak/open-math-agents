@@ -1,0 +1,5 @@
+SELFTEST OK
+p=2 groups=341 eligible elements=454
+p=3 groups=91 eligible elements=652
+p=5 groups=24 eligible elements=976
+SCREEN PASS

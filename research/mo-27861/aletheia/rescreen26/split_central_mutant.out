@@ -1,0 +1,3 @@
+SELFTEST OK
+p=2 groups=341 eligible elements=454
+SCREEN FAIL no normal complement in SmallGroup[ 27, 3 ] for z=f3

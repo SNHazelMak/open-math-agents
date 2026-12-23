@@ -33,6 +33,45 @@ def DirectShape (G K N : Type) [Group G] [Group K] [Group N] : Prop :=
 
 -- END DEFS
 
+/-!
+# The finite p-group case (Lp5b, revision 1)
+
+The centre-exponent invariant of P3 §1 does double duty: it eliminates
+abelian levels and propagates elementary centres. We need the class bound
+only at prime centre, *after* proving that centres are elementary. There
+the local class-two alternative from P1 §1 suffices. We use Müller again
+in place of Gaschütz for the weak order inequality. In §5 the fixed-space
+test is applied twice to three consecutive large-centralizer levels.
+
+## Local leaves (P finite, A = Aut P)
+
+* cyclic_back (medium): cyclic A implies cyclic P by the shear test.
+* centre_exponent (medium): exp Z decreases weakly, strictly for noncyclic abelian P.
+* rank_mono (hard-needs-cohomology): the elementary rank cannot drop for nonabelian P.
+* rank_strict (hard-needs-cohomology): an abelian factor makes the inequality strict.
+* rank_bounds (medium): Frattini shifts give dr ≤ a and the line bound (2).
+* realization (hard-needs-cohomology): (3) realizes all restrictions killing the projected line.
+* hyperplane_construction (hard-needs-cohomology): an invariant hyperplane gives a normal maximum.
+* extending_character (medium): on rank equality, extending characters give h₀ ≤ 1.
+* choose_envelope (medium): choose a minimal characteristic envelope with nonzero projections.
+* one_line (medium): for m = 1 the derived order loses a central factor.
+* many_lines (medium): for m ≥ 2 exchange forces a normal maximum I_N.
+* central_line (hard-needs-cohomology): for C > M, choose T and prove D_M maximal in rank.
+* split_restriction (hard-needs-cohomology): on every other line the action is free.
+* unique_normal (medium): realization and freeness exclude competing normal maxima.
+* hyperplane_intersection (medium): for r ≥ 2 and C = M the intersection is I_M.
+* evaluation (medium): a split line gives too many fixed dimensions on D_M.
+* quotient_cyclic (medium): two single-line quotients force P/M cyclic.
+* power_obstruction (medium): the cyclic case produces a second line in A/D_M.
+* class_two (medium): class two with prime centre gives growth or a fixed group.
+* muller (hard-needs-cohomology): class ≥ 3 supplies an outer Frattini-trivial automorphism.
+* large_product (hard-needs-cohomology): (6), d(V) ≥ 2 and h ≤ r for C > M.
+* drop_cohomology (hard-needs-cohomology): the two exact sequences bound b from both sides.
+* drop_factor (medium): simultaneous equality yields a central direct factor in A.
+* central_shifts (medium): at prime centre the outer kernel makes the d shifts central.
+* jordan (medium): on a cyclic quotient, the fixed Hom space has rank at least min(d(V),r).
+-/
+
 namespace PG
 
 /- Reused from Skeleton.NilReduction: level transport, nilpotence and prime separation. -/
@@ -506,16 +545,18 @@ theorem small_centre {M : Subgroup P} (h : IsPGroup p P) (hn : ¬ IsCyclic P)
       Monoid.pow_exponent_eq_one x)).elim
   · exact he
 
+omit [Finite P] hp in
+theorem socle_eq (he : zexp P = p) : S p P = center P := by
+  apply le_antisymm (fun _ hx => hx.1)
+  intro x hx
+  refine ⟨hx, ?_⟩
+  rw [← he]
+  exact congrArg Subtype.val (Monoid.pow_exponent_eq_one (⟨x,hx⟩ : center P))
+
 theorem r_pos (h : IsPGroup p P) (hn : ¬ IsCyclic P) (he : zexp P = p) : 0 < r p P := by
   have : Nontrivial P := Nontrivial.of_not_isCyclic hn
-  have hz : S p P = center P := by
-    apply le_antisymm (fun _ hx => hx.1)
-    intro x hx
-    refine ⟨hx, ?_⟩
-    rw [← he]
-    exact congrArg Subtype.val (Monoid.pow_exponent_eq_one (⟨x,hx⟩ : center P))
   obtain ⟨n, hn', hc⟩ := (h.to_subgroup (center P)).nontrivial_iff_card.mp h.center_nontrivial
-  rw [r, hz, hc, Nat.log_pow hp.out.one_lt]
+  rw [r, socle_eq he, hc, Nat.log_pow hp.out.one_lt]
   exact hn'
 end Local
 
@@ -658,8 +699,40 @@ theorem rank_strict (h : IsPGroup p P) (hn : ¬ IsMulCommutative P) (hb : Abelia
     a p P < a p (MulAut P) := by sorry
 
 /-- Lp5b §1: a central line outside the Frattini subgroup complements a maximal subgroup. -/
-theorem socle_frattini (h : IsPGroup p P) (hb : ¬ AbelianFactor P) :
-    S p P ≤ frattini P := by sorry
+theorem socle_frattini (hb : ¬ AbelianFactor P) :
+    S p P ≤ frattini P := by
+  unfold frattini Order.radical
+  refine le_iInf (fun H => le_iInf (fun hH => ?_))
+  change IsCoatom H at hH
+  intro x hx
+  by_contra hn
+  have hx1 : x ≠ 1 := fun he => hn (he.symm ▸ H.one_mem)
+  have hz : zpowers x ≤ center P := zpowers_le.mpr hx.1
+  have hsup : zpowers x ⊔ H = ⊤ :=
+    hH.lt_iff.mp (lt_of_le_of_ne le_sup_right (fun he =>
+      hn ((show zpowers x ≤ H from le_sup_left.trans_eq he.symm) (mem_zpowers x))))
+  have hnorm : (zpowers x).Normal := by
+    constructor
+    intro y hy z
+    rw [mem_center_iff.mp (hz hy) z, mul_assoc, mul_inv_cancel, mul_one]
+    exact hy
+  have hnormal : H.Normal := by
+    apply normalizer_eq_top_iff.mp
+    apply top_unique
+    rw [← hsup]
+    exact sup_le (hz.trans (center_le_normalizer _)) le_normalizer
+  have hcard := (Nat.card_zpowers x).trans (orderOf_eq_prime_iff.mpr ⟨hx.2,hx1⟩)
+  have hd : Disjoint (zpowers x) H := by
+    rw [disjoint_iff]
+    have hdiv : Nat.card (zpowers x ⊓ H : Subgroup P) ∣ p :=
+      (card_dvd_of_le inf_le_left).trans (dvd_of_eq hcard)
+    rcases (Nat.dvd_prime (Fact.out : p.Prime)).mp hdiv with he | he
+    · exact card_eq_one.mp he
+    · have hle : zpowers x ≤ H :=
+        (eq_of_le_of_card_ge inf_le_left (hcard.trans he.symm).le).symm.trans_le inf_le_right
+      exact (hn (hle (mem_zpowers x))).elim
+  exact hb ⟨zpowers x, H, fun he => hx1 (mem_bot.mp (he ▸ mem_zpowers x)),
+    IsCyclic.isMulCommutative, hnorm, hnormal, hd, codisjoint_iff.mpr hsup⟩
 
 /-- Lp5b §1, (2): count Frattini shifts and their intersection with I_M
 using the Burnside basis theorem. -/
@@ -683,7 +756,7 @@ theorem extending_character (e : Edge p P) : ExtensionBound p P := by sorry
 theorem no_factor (e : Edge p P) : ¬ AbelianFactor P :=
   fun hb => (rank_strict e.src e.nonab hb).ne e.eq.symm
 
-theorem socle (e : Edge p P) : S p P ≤ frattini P := socle_frattini e.src (no_factor e)
+theorem socle (e : Edge p P) : S p P ≤ frattini P := socle_frattini (no_factor e)
 
 theorem bounds (e : Edge p P) : r p P < a p P ∧ ProjectionBound p P :=
   (rank_bounds e (socle e)).2
@@ -735,3 +808,530 @@ theorem potential (e : Edge p P) : q p (MulAut P) ≤ q p P - 1 := by
     exact one_line e hen hn h1 hm hc hle hkn (hu M N hm inferInstance hle hkn).2.2
   · exact (q_of_normal (many_lines e hu hen hn (by omega) hk)).trans_le (Nat.zero_le _)
 end Potential
+
+/-! ## §4. The canonical shifts and the distinguished central line.
+All conditions on P/M are stated in terms of preimages in P. -/
+
+def D (M : Subgroup P) : Subgroup (MulAut P) where
+  carrier := {u | (∀ x ∈ M, u x = x) ∧ (∀ x : P, u x * x⁻¹ ∈ M)}
+  one_mem' := ⟨fun _ _ => rfl, fun x => by simp⟩
+  mul_mem' := by
+    intro u v hu hv
+    refine ⟨fun x hx => ?_, fun x => ?_⟩
+    · rw [MulAut.mul_apply, hv.1 x hx, hu.1 x hx]
+    · simpa [mul_assoc] using M.mul_mem (hu.2 (v x)) (hv.2 x)
+  inv_mem' := by
+    intro u hu
+    refine ⟨fun x hx => ?_, fun x => ?_⟩
+    · exact (congrArg (fun y => u⁻¹ y) (hu.1 x hx)).symm.trans (MulAut.inv_apply_self _ _ _)
+    · simpa using M.inv_mem (hu.2 (u⁻¹ x))
+
+structure Line (p : ℕ) (M N : Subgroup P) : Prop where
+  normal : N.Normal
+  le : M ≤ N
+  index : M.relIndex N = p
+  central : ⁅(⊤ : Subgroup P), N⁆ ≤ M
+  trivialAction : N ≤ C M
+
+def fixedRank (p : ℕ) (M : Subgroup P) (x : P) :=
+  Nat.log p (Nat.card (M ⊓ centralizer ({x} : Set P) : Subgroup P))
+
+/-- For a cyclic action of order p, all Jordan blocks have size p iff the
+fixed dimension times p is the dimension of the module. -/
+def FreeOff (p : ℕ) (M N : Subgroup P) : Prop :=
+  ∀ x : P, x ^ p ∈ M → x ∉ N → p * fixedRank p M x = Nat.log p (Nat.card M)
+
+structure LargeData (p : ℕ) (M N : Subgroup P) : Prop where
+  max : NormalMax p M
+  large : C M ≠ M
+  line : Line p M N
+  shifts : Maximum p (D M)
+  free : FreeOff p M N
+
+def SingleLine (p : ℕ) (M N : Subgroup P) : Prop := ∀ x : P, x ^ p ∈ M → x ∈ N
+
+def Large (p : ℕ) (P : Type) [Group P] : Prop :=
+  ∃ M : Subgroup P, NormalMax p M ∧ C M ≠ M
+
+def CyclicMod (M : Subgroup P) : Prop := ∃ x : P, M ⊔ zpowers x = ⊤
+
+section Centralizers
+variable [Finite P] [Fact p.Prime] {M N : Subgroup P}
+
+/-- Lp5b §4, (4): choose a central line T=N/M in C/M; (3) forces
+the full cocycle group D_M to be a maximum. -/
+theorem central_line (e : Edge p P) (hm : NormalMax p M) (hc : C M ≠ M) :
+    ∃ N, Line p M N ∧ Maximum p (D M) := by sorry
+
+/-- Lp5b §1 splitting lemma, specialized as in §4.  The extremal size of D_M
+means rank Uβ = h.  Every other line splits the extension over its image. -/
+theorem split_restriction (h : IsPGroup p P) (hm : NormalMax p M)
+    (ht : Line p M N) (he : Nat.log p (Nat.card (D M)) = Nat.log p (Nat.card M)) :
+    FreeOff p M N := by sorry
+
+theorem large_data (e : Edge p P) (hm : NormalMax p M) (hc : C M ≠ M) :
+    ∃ N, LargeData p M N := by
+  obtain ⟨N, ht, hd⟩ := central_line e hm hc
+  exact ⟨N, hm, hc, ht, hd, split_restriction e.src hm ht
+    (hd.2.trans (e.eq.trans hm.1.2.symm))⟩
+
+/-- Lp5b §4: the realizers for a competing normal maximum force r ≤ 1;
+in the large case freeness and the cyclic norm also exclude that competition. -/
+theorem unique_normal (e : Edge p P) (hu : Rule p P) (hm : NormalMax p M)
+    (ht : 2 ≤ r p P ∨ ∃ N, LargeData p M N) :
+    ∀ B : Subgroup P, NormalMax p B → B = M := by sorry
+
+theorem characteristic_max (e : Edge p P) (hm : NormalMax p M)
+    (ht : 2 ≤ r p P ∨ ∃ N, LargeData p M N) : M.Characteristic := by
+  apply characteristic_iff_map_eq.mpr
+  intro f
+  exact unique_normal e (realization e) hm ht _ ⟨maximum_map f hm.1, hm.2.map _ f.surjective⟩
+
+/-- Lp5b §4, (5): applying realization to M⟨x⟩ rules out extra inner shifts. -/
+theorem hyperplane_intersection (e : Edge p P) (hu : Rule p P) (hm : NormalMax p M)
+    (hr : 2 ≤ r p P) (hc : C M = M) {B : Subgroup (MulAut P)}
+    (hb : NormalMax p B) (hh : HyperplaneShifts p M B) :
+    Inn P ⊓ B = I M := by sorry
+
+omit [Finite P] in
+/-- §4: characteristicity of M makes both defining conditions invariant. -/
+theorem shifts_normal (hc : M.Characteristic) : (D M).Normal := by
+  constructor
+  intro u hu v
+  have hv (w : MulAut P) {x : P} (hx : x ∈ M) : w x ∈ M :=
+    characteristic_iff_le_comap.mp hc w hx
+  refine ⟨fun x hx => ?_, fun x => ?_⟩
+  · rw [MulAut.mul_apply, MulAut.mul_apply, hu.1 _ (hv v⁻¹ hx), MulAut.apply_inv_self]
+  · simpa only [map_mul, map_inv, MulAut.apply_inv_self, MulAut.mul_apply] using
+      hv v (hu.2 (v⁻¹ x))
+
+theorem normal_shifts (e : Edge p P) (t : LargeData p M N) : NormalMax p (D M) :=
+  ⟨t.shifts, shifts_normal (characteristic_max e t.max (.inr ⟨N,t⟩))⟩
+
+/-! ## §5. Two successive fixed-space tests and a quotient obstruction. -/
+
+/-- Lp5b §5: lift a split line and evaluate cocycles. The conjugating
+automorphism acts nontrivially on D_M but has a/p + r fixed dimensions. -/
+theorem evaluation (e : Edge p P) (t : LargeData p M N) {x : P}
+    (hx : x ^ p ∈ M) (hn : x ∉ N) :
+    ∃ v : MulAut P, v ^ p = 1 ∧ v ∉ C (D M) ∧
+      p * fixedRank p (D M) v = a p P + p * r p P ∧ 0 < r p P := by sorry
+
+theorem single_of_free (e : Edge p P) (t : LargeData p M N)
+    {B : Subgroup (MulAut P)} (t' : LargeData p (D M) B) : SingleLine p M N := by
+  intro x hx
+  by_contra hn
+  obtain ⟨v, hv, hn', hfix, hr⟩ := evaluation e t hx hn
+  have hv' : v ^ p ∈ D M := hv.symm ▸ (D M).one_mem
+  have he := t'.free v hv' (fun h => hn' (t'.line.trivialAction h))
+  have hf := he.trans (t.shifts.2.trans e.eq)
+  exact (Nat.ne_of_gt (Nat.lt_add_of_pos_right
+    (Nat.mul_pos (Fact.out : p.Prime).pos hr))) (hfix.symm.trans hf)
+
+/-- Lp5b §5: W/J embeds in A/D_M. A minimal noncyclic subgroup
+would have a noncyclic abelian image, impossible by the two uniqueness tests. -/
+theorem quotient_cyclic (e : Edge p P) (t : LargeData p M N) (hs : SingleLine p M N)
+    (hd : NormalMax p (D M)) {B : Subgroup (MulAut P)} (hb : Line p (D M) B)
+    (hs' : SingleLine p (D M) B) : CyclicMod M := by sorry
+
+/-- Lp5b §5: on cyclic W, a power automorphism and an inner one supply
+independent order-p directions in A/D_M. -/
+theorem power_obstruction (e : Edge p P) (t : LargeData p M N) (hc : M.Characteristic)
+    (hw : CyclicMod M) {B : Subgroup (MulAut P)} (hb : Line p (D M) B) :
+    ¬ SingleLine p (D M) B := by sorry
+end Centralizers
+
+/-- This is the only place requiring the large alternative at successive
+levels.  Identify the distinguished normal maximum at each next level. -/
+theorem no_large_run [Fact p.Prime] (hc : OnCycle P)
+    (edges : ∀ i, Edge p (Level P i)) (i : ℕ) (hl : Large p (Level P i))
+    (hl' : Large p (Level P (i+1))) (hl'' : Large p (Level P (i+2))) : False := by
+  have : Finite (Level P i) := (levelCycle hc i).1
+  have e := edges i
+  have e' : Edge p (MulAut (Level P i)) := edges (i+1)
+  have e'' : Edge p (MulAut (MulAut (Level P i))) := edges (i+2)
+  obtain ⟨M, hm, hmc⟩ := hl
+  obtain ⟨N, t⟩ := large_data e hm hmc
+  have hm' := normal_shifts e t
+  have next {Q : Type} [Group Q] [Finite Q] (f : Edge p Q) (h : Large p Q)
+      {B : Subgroup Q} (hb : NormalMax p B) : ∃ J, LargeData p B J := by
+    obtain ⟨B', hb', hlb⟩ := h
+    have ht := large_data f hb' hlb
+    rw [unique_normal f (realization f) hb' (.inr ht) B hb]
+    exact ht
+  obtain ⟨B, t'⟩ := next e' hl' hm'
+  obtain ⟨J, t''⟩ := next e'' hl'' (normal_shifts e' t')
+  have hs := single_of_free e t t'
+  have hs' := single_of_free e' t' t''
+  have hw := quotient_cyclic e t hs hm' t'.line hs'
+  exact power_obstruction e t (characteristic_max e hm (.inr ⟨N,t⟩)) hw t'.line hs'
+
+/-! ## §6. Orders on the elementary-centre locus. -/
+
+/-- d(P/N) by Burnside's basis theorem. -/
+def quotientRank (p : ℕ) (N : Subgroup P) := Nat.log p (N ⊔ frattini P).index
+
+/-- Dimension of (M/S)^(P/N) via the preimage in M. -/
+def b (p : ℕ) (M : Subgroup P) :=
+  Nat.log p (Nat.card {x : M // ∀ y : P, y * (x : P) * y⁻¹ * (x : P)⁻¹ ∈ S p P}) - r p P
+
+structure ProductInfo (p : ℕ) (M N : Subgroup P) : Prop where
+  inter : Inn P ⊓ D M = I N
+  size : p * Nat.card (Inn P ⊔ D M : Subgroup (MulAut P)) = Nat.card P
+  generators : 2 ≤ quotientRank p N
+  hbound : h1 p N M ≤ r p P
+
+section Orders
+variable [Finite P] [hp : Fact p.Prime] {M N : Subgroup P}
+
+/- Only the r=1 case needs a class bound. Delay it until the centre is
+elementary, so the modular exceptions disappear. -/
+
+/-- P1 §1 / O2 §2, used in Lp5b §§1,7: a class-two group of prime
+centre has strict order growth unless it is the fixed dihedral group D₈. -/
+theorem class_two (e : Edge p P) (hz : zexp P = p) (hr : r p P = 1)
+    (hc : Group.nilpotencyClass P ≤ 2) :
+    Nat.card P < Nat.card (MulAut P) ∨ Nonempty (MulAut P ≃* P) := by sorry
+
+/-- Lp5b §7: Müller's theorem (Singh–Garg, Arch. Math. 119 (2022)),
+specialized to class at least three, avoiding both exceptions. -/
+theorem muller (h : IsPGroup p P) (hc : 3 ≤ Group.nilpotencyClass P) :
+    ∃ u : MulAut P, u ∉ Inn P ∧ ∀ x : P, u x * x⁻¹ ∈ frattini P := by sorry
+
+omit [Finite P] in
+theorem conj_kernel (P : Type) [Group P] :
+    (MulAut.conj : P →* MulAut P).ker = center P := by
+  ext x
+  rw [MonoidHom.mem_ker, mem_center_iff]
+  constructor
+  · intro h y
+    exact (mul_inv_eq_iff_eq_mul.mp (show x * y * x⁻¹ = y from DFunLike.congr_fun h y)).symm
+  · intro h
+    exact MulEquiv.ext fun y => mul_inv_eq_iff_eq_mul.mpr (h y).symm
+
+theorem inner_card (e : Edge p P) (hz : zexp P = p) :
+    Nat.card (Inn P) * p ^ r p P = Nat.card P := by
+  rw [r, log_order e.src, socle_eq hz, Inn, ← index_ker, conj_kernel, index_mul_card]
+
+omit [Finite P] in
+theorem inner_normal (P : Type) [Group P] : (Inn P).Normal := by
+  constructor
+  rintro _ ⟨x,rfl⟩ v
+  refine ⟨v x, MulEquiv.ext fun y => ?_⟩
+  simp only [MulAut.mul_apply, MulAut.conj_apply, map_inv, map_mul, MulAut.apply_inv_self]
+
+omit [Finite P] in
+theorem relative_size {A B : Subgroup P} (h : A ≤ B) :
+    Nat.card A * A.relIndex B = Nat.card B := by
+  simpa only [relIndex_bot_left] using relIndex_mul_relIndex ⊥ A B bot_le h
+
+theorem socle_in_max (h : IsPGroup p P) (hm : NormalMax p M) : S p P ≤ M := by
+  have : M.Normal := hm.2
+  let H := M ⊔ S p P
+  have hc : H ≤ C H := by
+    apply sup_le _ (show S p P ≤ C H from fun _ hx => center_le_centralizer _ hx.1)
+    intro x hx
+    apply mem_centralizer_iff.mpr
+    intro y hy
+    obtain ⟨u,hu,v,hv,rfl⟩ := mem_sup_of_normal_left.mp hy
+    exact (show Commute u x from mem_centralizer_iff.mp (hm.1.1.2 hx) u hu).mul_left
+      (show Commute v x from (mem_center_iff.mp hv.1 x).symm)
+  have hel : Elementary p H := by
+    refine ⟨?_,hc⟩
+    intro y hy
+    obtain ⟨u,hu,v,hv,rfl⟩ := mem_sup_of_normal_left.mp hy
+    rw [(show Commute u v from mem_center_iff.mp hv.1 u).mul_pow, hm.1.1.1 u hu, hv.2, one_mul]
+  have hr : Nat.log p (Nat.card H) ≤ a p P := le_csSup (ranks_bdd p P) ⟨H, hel, rfl⟩
+  have he : M = H := eq_of_le_of_card_ge le_sup_left (by
+    calc
+      _ = p ^ Nat.log p (Nat.card H) := (log_order h H).symm
+      _ ≤ p ^ Nat.log p (Nat.card M) := Nat.pow_le_pow_right hp.out.pos (hr.trans_eq hm.1.2.symm)
+      _ = _ := log_order h M)
+  exact le_sup_right.trans_eq he.symm
+
+/-- If an elementary maximum generates modulo a proper normal J, its
+one-dimensional Frattini image supplies a *single* generator modulo J. -/
+theorem projection_index (h : IsPGroup p P) (ha : ProjectionBound p P)
+    (hm : Maximum p M) {J : Subgroup P} [J.Normal] (hj : J ≠ ⊤) (ht : J ⊔ M = ⊤) :
+    J.index = p := by
+  let F := frattini P
+  have hn : ¬ M ≤ F := fun he => hj (frattini_nongenerating (top_unique
+    (ht.symm.trans_le (sup_le_sup_left he J))))
+  obtain ⟨x,hx,hfx⟩ := Set.not_subset.mp (show ¬ (M : Set P) ⊆ F from hn)
+  have horder := (Nat.card_zpowers x).trans (orderOf_eq_prime_iff.mpr
+    ⟨hm.1.1 x hx, fun he => hfx (he.symm ▸ F.one_mem)⟩)
+  have hf : F.relIndex M = p := by
+    obtain ⟨k, hk⟩ := (h.to_subgroup M).exists_card_eq
+    have hd := F.relIndex_dvd_card M
+    rw [hk] at hd
+    obtain ⟨i, _, hi⟩ := (Nat.dvd_prime_pow hp.out).mp hd
+    have hpos : i ≠ 0 := fun he => hn (relIndex_eq_one.mp (by rw [hi,he,pow_zero]))
+    have hi1 : Nat.log p (F.relIndex M) ≤ 1 := ha M hm
+    rw [hi,Nat.log_pow hp.out.one_lt] at hi1
+    rw [hi,show i = 1 by omega,pow_one]
+  let Y := F ⊔ zpowers x
+  have hfy : F ≤ Y := le_sup_left
+  have hmul := relIndex_inf_mul_relIndex F Y M
+  rw [inf_of_le_left hfy,hf] at hmul
+  have hmy : M ≤ Y := by
+    rcases (Nat.dvd_prime hp.out).mp (dvd_of_mul_left_eq _ hmul) with he | he
+    · exact relIndex_eq_one.mp he
+    · rw [he] at hmul
+      have hy : Y ⊓ M ≤ F := relIndex_eq_one.mp
+        (Nat.eq_of_mul_eq_mul_right hp.out.pos (hmul.trans (one_mul p).symm))
+      exact (hfx (hy ⟨(show zpowers x ≤ Y from le_sup_right) (mem_zpowers _),hx⟩)).elim
+  have hgen : J ⊔ zpowers x = ⊤ := by
+    apply frattini_nongenerating
+    apply top_unique
+    rw [← ht]
+    exact sup_le (le_sup_left.trans le_sup_left)
+      (hmy.trans (sup_le le_sup_right (le_sup_right.trans le_sup_left)))
+  have hi := J.relIndex_dvd_card (zpowers x)
+  rw [← relIndex_sup_left, hgen, relIndex_top_right, horder] at hi
+  exact ((Nat.dvd_prime hp.out).mp hi).resolve_left (fun h1 => hj (index_eq_one.mp h1))
+
+omit [Finite P] in
+theorem prime_coatom {J : Subgroup P} (hi : J.index = p) : IsCoatom J := by
+  refine ⟨fun he => hp.out.ne_one (hi.symm.trans (index_eq_one.mpr he)), ?_⟩
+  intro H hH
+  have hm := (relIndex_mul_index hH.le).trans hi
+  rcases (Nat.dvd_prime hp.out).mp (dvd_of_mul_left_eq _ hm) with he | he
+  · exact index_eq_one.mp he
+  · rw [he] at hm
+    exact (hH.not_ge (relIndex_eq_one.mp
+      (Nat.eq_of_mul_eq_mul_right hp.out.pos (hm.trans (one_mul p).symm)))).elim
+
+theorem prime_centre_order (e : Edge p P) (hz : zexp P = p) (hr : r p P = 1) :
+    Nat.card P ≤ Nat.card (MulAut P) := by
+  by_cases hc : Group.nilpotencyClass P ≤ 2
+  · rcases class_two e hz hr hc with hgt | heq
+    · exact hgt.le
+    · obtain ⟨f⟩ := heq
+      exact (Nat.card_congr f.toEquiv).symm.le
+  obtain ⟨u,hu,_⟩ := muller e.src (by omega)
+  have hi : (Inn P).index ≠ 1 := fun h => hu (by rw [index_eq_one.mp h]; trivial)
+  have hdiv := (Inn P).index_dvd_card
+  obtain ⟨n,hn⟩ := e.dst.exists_card_eq
+  rw [hn] at hdiv
+  obtain ⟨k, _, hk⟩ := (Nat.dvd_prime_pow hp.out).mp hdiv
+  have hle : p ≤ (Inn P).index := by
+    have hk0 : k ≠ 0 := fun h => hi (by rw [hk,h,pow_zero])
+    rw [hk]
+    exact Nat.le_self_pow hk0 _
+  rw [← inner_card e hz, hr, pow_one]
+  exact (Nat.mul_le_mul_left _ hle).trans_eq (Inn P).card_mul_index
+
+/-- Lp5b §6, C = M: (5) gives |I_P B| = |P|; equality of orders
+would project the maximum B onto an elementary quotient of rank r ≥ 2. -/
+theorem small_growth (e : Edge p P) (hz : zexp P = p) (hr : 2 ≤ r p P)
+    (hm : NormalMax p M) (hc : C M = M) {B : Subgroup (MulAut P)}
+    (hb : NormalMax p B) (hi : Inn P ⊓ B = I M) (ha : ProjectionBound p (MulAut P)) :
+    Nat.card P < Nat.card (MulAut P) := by
+  have : (Inn P).Normal := inner_normal P
+  have hzm : center P ≤ M := (center_le_centralizer (M : Set P)).trans_eq hc
+  have hmcard : Nat.card M = Nat.card B := by
+    exact (log_order e.src M).symm.trans ((congrArg (fun i => p ^ i)
+      (hm.1.2.trans (hb.1.2.trans e.eq).symm)).trans (log_order e.dst B))
+  have him := relative_size hzm
+  rw [← conj_kernel P, relIndex_ker, conj_kernel, hmcard] at him
+  have hbig := relative_size (show Inn P ⊓ B ≤ B from inf_le_right)
+  rw [inf_relIndex_right, hi] at hbig
+  have hrank : (Inn P).relIndex B = p ^ r p P := by
+    rw [r,log_order e.src,socle_eq hz]
+    exact Nat.eq_of_mul_eq_mul_left (Nat.card_pos (α := I M))
+      (hbig.trans (him.symm.trans (Nat.mul_comm _ _)))
+  have ht : Inn P ⊔ B ≠ ⊤ := by
+    intro hfull
+    have hin : Inn P ≠ ⊤ := by
+      intro h
+      rw [h,relIndex_top_left] at hrank
+      exact (Nat.one_lt_pow (show r p P ≠ 0 by omega) hp.out.one_lt).ne hrank
+    have hi' := projection_index e.dst ha hb.1 hin hfull
+    rw [← relIndex_sup_left, hfull, relIndex_top_right, hi'] at hrank
+    exact (Nat.pow_lt_pow_iff_right hp.out.one_lt |>.mpr
+      (show 1 < r p P by omega)).ne (by rw [pow_one]; exact hrank)
+  have hs := relative_size (show Inn P ≤ Inn P ⊔ B from le_sup_left)
+  rw [relIndex_sup_left,hrank,inner_card e hz] at hs
+  rw [hs]
+  exact lt_of_le_of_ne (card_le_card_group _) fun he =>
+    ht (eq_of_le_of_card_ge le_top ((card_le_card_group _).trans_eq he.symm))
+
+/-- Lp5b §§4,6, (4),(6): J=T gives the intersection and product order;
+the nonzero inflated cocycle I_N/I_M prevents V=P/N from being cyclic. -/
+theorem large_product (e : Edge p P) (hz : zexp P = p) (hr : 2 ≤ r p P)
+    (t : LargeData p M N) : ProductInfo p M N := by sorry
+
+/-- Lp5b §6: in the full-product case (2) forces r=2 and the quotient
+character induces an extending hyperplane of D_M with kernel I_N. -/
+theorem drop_character (e : Edge p P) (hz : zexp P = p) (hr : 2 ≤ r p P)
+    (t : LargeData p M N) (hi : ProductInfo p M N) (ht : Inn P ⊔ D M = ⊤)
+    (ha : ProjectionBound p (MulAut P)) (hs : S p (MulAut P) ≤ frattini (MulAut P)) :
+    r p P = 2 ∧ ExtKernel p (D M) (I N) := by
+  have : (Inn P).Normal := inner_normal P
+  have hsiz := hi.size
+  rw [ht,card_top, ← inner_card e hz, ← (Inn P).card_mul_index, mul_left_comm] at hsiz
+  have he := Nat.eq_of_mul_eq_mul_left (Nat.card_pos (α := Inn P)) hsiz
+  have hn : Inn P ≠ ⊤ := by
+    intro h
+    rw [index_eq_one.mpr h,mul_one] at he
+    exact (Nat.pow_lt_pow_iff_right hp.out.one_lt |>.mpr
+      (show 1 < r p P by omega)).ne (by rw [pow_one]; exact he)
+  have ho := projection_index e.dst ha t.shifts hn ht
+  rw [ho,← sq] at he
+  refine ⟨(Nat.pow_right_injective hp.out.one_lt he).symm, ?_, ?_, ?_⟩
+  · rw [← hi.inter]
+    exact le_inf (hs.trans (frattini_le_coatom (prime_coatom ho))) (socle_in_max e.dst (normal_shifts e t))
+  · rw [← hi.inter,inf_relIndex_right,← relIndex_sup_left,ht,relIndex_top_right,ho]
+  · exact ⟨Inn P, inferInstance, ho, hi.inter.symm.trans (inf_comm _ _)⟩
+
+/-- Lp5b §6: exact sequences S→M→F and F→I_N→k, with j=h and
+dim H²(V,k) ≥ d(V), give the two bounds on b. -/
+theorem drop_cohomology (e : Edge p P) (hz : zexp P = p) (hr : r p P = 2)
+    (t : LargeData p M N) (hi : ProductInfo p M N) (ht : Inn P ⊔ D M = ⊤)
+    (hd : NormalMax p (D M)) (hk : ExtKernel p (D M) (I N)) :
+    r p P * quotientRank p N ≤ b p M + h1 p N M ∧ b p M ≤ h1 p (D M) (I N) + 1 := by sorry
+
+/-- Lp5b §6: equality makes the map from H¹(V,S) onto. Inflation then
+gives a central order-p shift outside Inn, hence an abelian direct factor. -/
+theorem drop_factor (e : Edge p P) (hz : zexp P = p) (hr : r p P = 2)
+    (t : LargeData p M N) (hi : ProductInfo p M N) (ht : Inn P ⊔ D M = ⊤)
+    (hh : h1 p N M = r p P) (hb : b p M + h1 p N M = r p P * quotientRank p N) :
+    AbelianFactor (MulAut P) := by sorry
+
+theorem full_of_drop (e : Edge p P) {J : Subgroup (MulAut P)}
+    (hs : p * Nat.card J = Nat.card P) (hdrop : Nat.card (MulAut P) < Nat.card P) :
+    J = ⊤ := by
+  obtain ⟨i, hi⟩ := e.dst.exists_card_eq
+  obtain ⟨j, hj⟩ := (e.dst.to_subgroup J).exists_card_eq
+  have hlt : p ^ i < p ^ (j + 1) := by rw [pow_succ', ← hi, ← hj, hs]; exact hdrop
+  have hij := (Nat.pow_lt_pow_iff_right hp.out.one_lt).mp hlt
+  apply eq_of_le_of_card_ge le_top
+  exact (card_le_card_group _).trans (by rw [hi,hj]; exact Nat.pow_le_pow_right hp.out.pos (by omega))
+
+/-- The next edge is used here, not inside any leaf: in particular the
+patched extension estimate is invoked only after rank equality at A. -/
+theorem no_large_drop (e : Edge p P) (e' : Edge p (MulAut P)) (hz : zexp P = p)
+    (hr : 2 ≤ r p P) (t : LargeData p M N) : Nat.card P ≤ Nat.card (MulAut P) := by
+  by_contra! hdrop
+  have hi := large_product e hz hr t
+  have ht := full_of_drop e hi.size hdrop
+  obtain ⟨hr2, hk⟩ := drop_character e hz hr t hi ht (bounds e').2 (socle e')
+  have hd := normal_shifts e t
+  have hue := extending_character e' _ _ hd hk
+  obtain ⟨hlo, hhi⟩ := drop_cohomology e hz hr2 t hi ht hd hk
+  have hdv := hi.generators
+  have hh := hi.hbound
+  rw [hr2] at hlo
+  apply no_factor e'
+  exact drop_factor e hz hr2 t hi ht (by omega) (by rw [hr2]; omega)
+
+theorem strict_small (e : Edge p P) (e' : Edge p (MulAut P)) (hz : zexp P = p)
+    (hr : 2 ≤ r p P) (hm : NormalMax p M) (hc : C M = M) :
+    Nat.card P < Nat.card (MulAut P) := by
+  obtain ⟨B, hb, hh⟩ := hyperplane_construction e (bounds e).1 hm (characteristic_max e hm (.inl hr))
+  have hi := hyperplane_intersection e (realization e) hm hr hc hb hh
+  exact small_growth e hz hr hm hc hb hi (bounds e').2
+
+theorem no_drop (e : Edge p P) (e' : Edge p (MulAut P)) (hz : zexp P = p)
+    (hn : ¬ IsCyclic P) (hm : NormalMax p M) : Nat.card P ≤ Nat.card (MulAut P) := by
+  have hr := r_pos e.src hn hz
+  by_cases h : r p P = 1
+  · exact prime_centre_order e hz h
+  have hr2 : 2 ≤ r p P := by omega
+  by_cases hc : C M = M
+  · exact (strict_small e e' hz hr2 hm hc).le
+  obtain ⟨N,t⟩ := large_data e hm hc
+  exact no_large_drop e e' hz hr2 t
+
+/-! ## §7. The two mechanisms increasing or preserving central rank. -/
+
+/-- Lp5b §7, P1 §1: if |Out P|=p and its generator fixes P/Φ,
+the d(P) independent shifts into the prime centre are central in Aut P. -/
+theorem central_shifts (e : Edge p P) (hz : zexp P = p) (hr : r p P = 1)
+    (hs : S p P ≤ frattini P) (ho : Nat.card (MulAut P) = Nat.card P)
+    {u : MulAut P} (hu : u ∉ Inn P) (hf : ∀ x : P, u x * x⁻¹ ∈ frattini P) :
+    2 ≤ r p (MulAut P) := by sorry
+
+/-- Lp5b §7: the cyclic order-p action on Hom(W/Φ(W),S) has at least
+min(d(W),r) fixed dimensions by the unipotent Jordan-block bound. -/
+theorem jordan (e : Edge p P) (hz : zexp P = p) (hr : 2 ≤ r p P)
+    (t : LargeData p M N) (hc : M.Characteristic) (hi : ProductInfo p M N)
+    (ho : Nat.card (MulAut P) = Nat.card P) :
+    min (quotientRank p N) (r p P) ≤ r p (MulAut P) := by sorry
+
+theorem force_large (e : Edge p P) (e' : Edge p (MulAut P)) (hz : zexp P = p)
+    (hr : 2 ≤ r p P) (hm : NormalMax p M) (ho : Nat.card (MulAut P) = Nat.card P) :
+    C M ≠ M := fun hc => (strict_small e e' hz hr hm hc).ne ho.symm
+
+theorem next_rank (hc : OnCycle P) (e : Edge p P) (e' : Edge p (MulAut P))
+    (hz : zexp P = p) (hm : NormalMax p M) (ho : Nat.card (MulAut P) = Nat.card P) :
+    2 ≤ r p (MulAut P) := by
+  have hpos := r_pos e.src (cycle_noncyclic hc) hz
+  by_cases hr : r p P = 1
+  · have hcl : 3 ≤ Group.nilpotencyClass P := by
+      by_contra! hcl
+      rcases class_two e hz hr (by omega) with hgt | heq
+      · exact hgt.ne ho.symm
+      · obtain ⟨f⟩ := heq
+        exact hc.2.1.false f
+    obtain ⟨u,hu,hf⟩ := muller e.src hcl
+    exact central_shifts e hz hr (socle e) ho hu hf
+  have hr2 : 2 ≤ r p P := by omega
+  obtain ⟨N,t⟩ := large_data e hm (force_large e e' hz hr2 hm ho)
+  have hi := large_product e hz hr2 t
+  exact (le_min hi.generators hr2).trans
+    (jordan e hz hr2 t (characteristic_max e hm (.inl hr2)) hi ho)
+end Orders
+
+/-! ## Assembly. No local hypothesis below assumes anything about a return. -/
+
+theorem finish [Fact p.Prime] (hc : OnCycle P) (h : IsPGroup p P) : False := by
+  have finite (i : ℕ) : Finite (Level P i) := (levelCycle hc i).1
+  have primary := level_primary hc h
+  have exps (i : ℕ) := centre_exponent (primary i) (primary (i+1)) (cycle_noncyclic (levelCycle hc i))
+  have ce := constant hc zexp (fun e => Monoid.exponent_eq_of_mulEquiv (centerCongr e))
+    (.inr (antitone_nat_of_succ_le (fun i => (exps i).1)))
+  have nonab (i : ℕ) : ¬ IsMulCommutative (Level P i) :=
+    fun ha => ((exps i).2 ha).ne ((ce (i+1)).trans (ce i).symm)
+  have ra := constant hc (a p) (a_congr p)
+    (.inl (monotone_nat_of_le_succ (fun i => rank_mono (primary i) (nonab i))))
+  have edge (i : ℕ) : Edge p (Level P i) :=
+    ⟨primary i, primary (i+1), nonab i, (ra (i+1)).trans (ra i).symm⟩
+  have cq := constant hc (q p) (q_congr p)
+    (.inr (antitone_nat_of_succ_le (fun i => (potential (edge i)).trans (Nat.sub_le _ _))))
+  have normal (i : ℕ) : ∃ M : Subgroup (Level P i), NormalMax p M := by
+    apply normal_of_zero (primary i)
+    have hle : q p (Level P i) ≤ q p (Level P i) - 1 :=
+      ((cq i).trans (cq (i+1)).symm).trans_le (potential (edge i))
+    omega
+  have ze : zexp P = p := by
+    by_contra hn
+    have all (i : ℕ) : Large p (Level P i) := by
+      obtain ⟨M,hm⟩ := normal i
+      exact ⟨M, hm, fun hcm => hn ((ce i).symm.trans
+        (small_centre (primary i) (cycle_noncyclic (levelCycle hc i)) hm.1 hcm))⟩
+    exact no_large_run hc edge 0 (all 0) (all 1) (all 2)
+  have elem (i : ℕ) := (ce i).trans ze
+  have co := constant hc (fun X => Nat.card X) (fun e => Nat.card_congr e.toEquiv)
+    (.inl (monotone_nat_of_le_succ (by
+      intro i
+      obtain ⟨M,hm⟩ := normal i
+      exact no_drop (edge i) (edge (i+1)) (elem i) (cycle_noncyclic (levelCycle hc i)) hm)))
+  have same (i : ℕ) : Nat.card (MulAut (Level P i)) = Nat.card (Level P i) :=
+    (co (i+1)).trans (co i).symm
+  have large (i : ℕ) : Large p (Level P (i+1)) := by
+    obtain ⟨M,hm⟩ := normal i
+    have hr := next_rank (levelCycle hc i) (edge i) (edge (i+1)) (elem i) hm (same i)
+    obtain ⟨B,hb⟩ := normal (i+1)
+    exact ⟨B,hb,force_large (edge (i+1)) (edge (i+2)) (elem (i+1)) hr hb (same (i+1))⟩
+  exact no_large_run hc edge 1 (large 0) (large 1) (large 2)
+
+end
+end PG
+
+theorem pgroup_cycle_false (p : ℕ) (G : Type) [Group G] (hp : p.Prime) (hG : OnCycle G)
+    (h : IsPGroup p G) : False := by
+  have : Fact p.Prime := ⟨hp⟩
+  exact PG.finish hG h
+
+end MO27861Skel

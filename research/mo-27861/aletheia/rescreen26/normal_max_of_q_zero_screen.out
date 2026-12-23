@@ -1,0 +1,16 @@
+SELFTEST OK
+order 1 cumulative [tested,q=0,mixed]=[ 1, 1, 0 ]
+order 2 cumulative [tested,q=0,mixed]=[ 2, 2, 0 ]
+order 4 cumulative [tested,q=0,mixed]=[ 4, 4, 0 ]
+order 8 cumulative [tested,q=0,mixed]=[ 9, 9, 0 ]
+order 16 cumulative [tested,q=0,mixed]=[ 23, 21, 0 ]
+order 32 cumulative [tested,q=0,mixed]=[ 74, 66, 3 ]
+order 64 cumulative [tested,q=0,mixed]=[ 341, 289, 35 ]
+order 128 cumulative [tested,q=0,mixed]=[ 2669, 2213, 421 ]
+order 1 cumulative [tested,q=0,mixed]=[ 2670, 2214, 421 ]
+order 3 cumulative [tested,q=0,mixed]=[ 2671, 2215, 421 ]
+order 9 cumulative [tested,q=0,mixed]=[ 2673, 2217, 421 ]
+order 27 cumulative [tested,q=0,mixed]=[ 2678, 2222, 421 ]
+order 81 cumulative [tested,q=0,mixed]=[ 2693, 2237, 423 ]
+order 243 cumulative [tested,q=0,mixed]=[ 2760, 2304, 438 ]
+SCREEN PASS

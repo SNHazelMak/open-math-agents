@@ -26,6 +26,23 @@ def defs_block():
     return s[s.index("-- BEGIN DEFS"):s.index("-- END DEFS") + len("-- END DEFS")]
 
 
+PGSK = os.path.join(ROOT, "lean", "pg", "PGroupSketch.lean")
+
+
+def pgdefs_block():
+    s = norm(open(PGSK, encoding="utf-8").read())
+    return s[s.index("-- BEGIN PGDEFS"):s.index("-- END PGDEFS") + len("-- END PGDEFS")]
+
+
+def defs_ok(src, stub):
+    """Skeleton DEFS always; the p-group invariants block (PGDEFS) whenever the stub mentions MO27861Skel.PG."""
+    if defs_block() not in src:
+        return "defs block not verbatim"
+    if "MO27861Skel.PG." in stub and pgdefs_block() not in src:
+        return "PGDEFS block not verbatim"
+    return None
+
+
 def run(src):
     body = "\n".join(l for l in norm(src).split("\n") if not l.startswith("import "))
     try:
@@ -41,8 +58,9 @@ def run(src):
 
 def sketch(src, target, stub):
     """DSP sketch gate: like --gate but `sorry` is allowed (only in leaf lemmas); reports the sorried leaves."""
-    if defs_block() not in src:
-        print("SKETCH FAIL defs block not verbatim"); return
+    e = defs_ok(src, stub)
+    if e:
+        print("SKETCH FAIL", e); return
     code = re.sub(r"/-.*?-/", "", src, flags=re.S)
     code = "\n".join(l.split("--")[0] for l in code.split("\n"))
     bad = [t for t in FORBIDDEN if t != "sorry" and t in code]
@@ -80,8 +98,9 @@ def main():
         return
     i = sys.argv.index("--gate")
     target, stub = sys.argv[i + 1], norm(open(sys.argv[i + 2], encoding="utf-8").read())
-    if defs_block() not in src:
-        print("GATE FAIL defs block not verbatim"); return
+    e = defs_ok(src, stub)
+    if e:
+        print("GATE FAIL", e); return
     code = re.sub(r"/-.*?-/", "", src, flags=re.S)
     code = "\n".join(l.split("--")[0] for l in code.split("\n"))
     bad = [t for t in FORBIDDEN if t in code]

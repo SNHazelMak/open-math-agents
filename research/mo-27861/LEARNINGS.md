@@ -622,3 +622,16 @@ Process note: I re-ran S25c/S25e by hand. These runs were redundant, since the h
 - Brief: `lean/pg/SKETCH_BRIEF.md`. Leaves must be local (one group P or one step P → Aut P), true, and fine-grained (10–25). All cycle-level logic must be proved in the assembly.
 - Two independent sketchers: skA gpt-6.3-astra and skB claude-opus-5.5. The better sketch gets per-leaf nexus cycles. The sub-sorry count is the new metric, and the Skeleton count stays 2 until the splice.
 - Upstream check before launch: raw 404 / control 200 / API solution null / desk 179 / only #335764, unchanged (head 25fd08f5edbe).
+
+### Sketch result (b5d2c442, 885 cr): both pass; skB chosen
+- **skA (gpt-6.3-astra):** SKETCH PASS, 25 leaves, about 27 min. Finer-grained, but it introduces about 20 bespoke definitions (Rule, ExtensionBound, h1, Envelope, LargeData, ...) that encode the cohomology. Each of them is a chance for a mis-formalised and therefore *false* leaf, and they are hard to screen in GAP.
+- **skB (claude-opus-5.5):** SKETCH PASS, 16 leaves, about 16 min. Its leaves are stated with a few simple invariants (eaRank, qInv, zExp, sCard, Edge, BigCent, UniqAbove), each directly computable in GAP. All the cycle logic is proved, including monotone-and-periodic ⇒ constant for exp Z, a, q and |P|, S ≤ Φ via split_central + rank_strict, and the §5–§7 case analysis.
+- **Chosen: skB** → `lean/pg/PGroupSketch.lean`, with its invariants wrapped in `-- BEGIN/END PGDEFS`.
+  - `lcheck` now also requires PGDEFS verbatim whenever the stub mentions `MO27861Skel.PG.`; this is the fidelity guard for leaf provers.
+  - skA is kept as a source for sub-sketching skB's hard leaves (its §2/§6 decomposition).
+- **New metric:** sub-sorries = **16** (Skeleton stays 2 until the splice).
+- **Hand truth-check:** split_central, normal_max_of_q_zero, aut_noncomm and gaschutz_order are evidently true.
+  - gaschutz_order: |Inn| = |P|/p, and Gaschütz's noninner p-automorphism gives |Out| ≥ p.
+  - Every leaf is still GAP-screened (rescreen gen 26, run 411f4bc8, 16 items; writers gpt-6.3-astra / mai-code-2, i.e. families different from the opus sketcher).
+- **Nexus round 27 (run 02d2cef5)** on the three easy, hand-verified leaves: aut_noncomm, split_central and normal_max_of_q_zero. The provers are [gpt-6.3-astra, claude-opus-5.5, gpt-6.3-astra].
+- **Lesson:** for DSP sketches, prefer the sketch whose leaf *statements* are screenable over the finer one. Granularity can be added later by sub-sketching, but a false leaf wastes every cycle spent on it.

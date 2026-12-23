@@ -1,0 +1,7 @@
+SELFTEST OK
+order 1 cumulative [tested,q=0,mixed]=[ 1, 1, 0 ]
+order 2 cumulative [tested,q=0,mixed]=[ 2, 2, 0 ]
+order 4 cumulative [tested,q=0,mixed]=[ 4, 4, 0 ]
+order 8 cumulative [tested,q=0,mixed]=[ 9, 9, 0 ]
+order 16 cumulative [tested,q=0,mixed]=[ 23, 21, 0 ]
+SCREEN FAIL SmallGroup[ 32, 11 ] [p,a,q,normal,total]=[ 2, 2, 0, 1, 3 ]
