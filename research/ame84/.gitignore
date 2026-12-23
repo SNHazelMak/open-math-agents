@@ -16,3 +16,9 @@ teams/**/*.drat
 teams/**/*.cnf
 teams/**/proof-*.drat.gz
 teams/**/checker.log
+notes/**/*.cnf
+notes/**/*.drat
+notes/**/*.drat.gz
+notes/**/*.exe
+notes/**/*.obj
+teams/**/*.exe

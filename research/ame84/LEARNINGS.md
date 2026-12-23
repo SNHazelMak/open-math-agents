@@ -1090,3 +1090,5 @@ and give the 5 open frames about 40 minutes each. Spend about 44,495 plus in-fli
 2-00002 open (deadline); 1-00002 and 2-00005 not reached. **Key claim:** the rank-0 frame (trivial period subgroup) is contained in every witness's period group, so if its CNF uses only general necessary conditions, its checked UNSAT
 **excludes all k=2 witnesses** and the other frames are redundant. **Referee** `a212cd40` (Astra + Sol, limit 2,500) audits every clause family of the 0-00001 CNF for general validity (including the 2,2,1 and special-site lemmas),
 replays the DRAT proofs, and states the theorem "R2.H1 has no witness with k ≤ 2" or the precise gap. Spend about 44,652 plus in-flight.
+
+**2026-12-22 21:19 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are #315516 and #329107. No hits. Referee `a212cd40` is regenerating the rank-0 CNF (825 MB) and replaying its DRAT (255 MB); notes/**/*.cnf, *.drat, *.exe and *.obj are now git-ignored. Search lane idle. Spend about 44,652 plus in-flight.
