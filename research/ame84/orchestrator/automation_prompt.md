@@ -192,3 +192,4 @@ Large intermediate files (for example kernels.npz) stay ignored by git.
 11. **Full-support dyadic-phase states (L3)** (since 2026-12-23 ~02:40; motivated by the accepted L2 exact histogram test from QED `11401b0f`): `ame84-teams` run
    `efa1985e` (dyadic-phase, GPT-6.3 Astra, 150 minutes): uniform-modulus states psi = omega^{f(x)} with f of degree >= 3 over Z/8, Z/16 on design-supported monomials,
    exact integer cut tests, then continuous release. Approach streak 0; overall 24. Proof lane in parallel: k=3 exclusion compute `63c704de`.
+   Round 1 flat (0.6397). Retired after 1 round on 2026-12-23 ~05:00 (uniform modulus stalls at about 0.64). Overall streak 25. Search lane idle.

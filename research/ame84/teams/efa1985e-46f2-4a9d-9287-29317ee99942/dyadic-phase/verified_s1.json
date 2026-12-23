@@ -1,0 +1,11 @@
+{
+  "team": "dyadic-phase",
+  "session": 1,
+  "incumbent": 0.4641016151377557,
+  "status": "scored",
+  "max_err": 0.6396948230418279,
+  "mean_err": 0.6088269011921439,
+  "sha256": "fab0e1256cbabaa10dd2245cef34eea4c5d2cd5552f103e7d49c416168f6a1d5",
+  "beats_incumbent": false,
+  "hit": false
+}
