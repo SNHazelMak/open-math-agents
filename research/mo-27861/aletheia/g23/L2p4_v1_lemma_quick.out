@@ -1,0 +1,13 @@
+C2 tests 3 tight(3) 0 tests(4) 2 tight(4) 0 scalar beta exceeding h-1 2
+C4 tests 7 tight(3) 2 tests(4) 3 tight(4) 0 scalar beta exceeding h-1 3
+C8 tests 10 tight(3) 4 tests(4) 4 tight(4) 0 scalar beta exceeding h-1 4
+C2xC2 tests 13 tight(3) 4 tests(4) 5 tight(4) 0 scalar beta exceeding h-1 4
+C4xC2 tests 17 tight(3) 5 tests(4) 6 tight(4) 0 scalar beta exceeding h-1 4
+C2^3 tests 20 tight(3) 6 tests(4) 8 tight(4) 0 scalar beta exceeding h-1 4
+D8 tests 24 tight(3) 7 tests(4) 11 tight(4) 0 scalar beta exceeding h-1 4
+Q8 tests 28 tight(3) 7 tests(4) 12 tight(4) 0 scalar beta exceeding h-1 4
+C3 tests 31 tight(3) 9 tests(4) 14 tight(4) 0 scalar beta exceeding h-1 6
+C9 tests 34 tight(3) 11 tests(4) 14 tight(4) 0 scalar beta exceeding h-1 6
+C3xC3 tests 37 tight(3) 11 tests(4) 15 tight(4) 0 scalar beta exceeding h-1 6
+C5 tests 41 tight(3) 11 tests(4) 17 tight(4) 0 scalar beta exceeding h-1 8
+LEMMA TEST PASS

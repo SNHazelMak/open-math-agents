@@ -525,3 +525,14 @@ L2p2 (class<=2 without cyclic centre + class induction; opus gen), L2c2 (non-inc
 * Lesson: the pipeline that converges here is a verified Aletheia reduction (Ltw3) with a fidelity stub, followed by nexus. Every route closed on the first try, and the Lean step cost about half the Aletheia step. Flat counter reset: 0/5.
 * L_odd is now load-bearing for both the p-group case and the twisted case.
 ### Per-leaf cycle 4 launched in parallel with nexus r23: gen 23 run 79e20619 (Lnd4a (H)-level over class>=3 Q; Lnd4b primes with d_p(Q)<=1; Lodd4 / L2p4 exclude drop locus Delta and constant-rank non-strict orbits; Lpc4 catalogue of non-increasing p-rank edges as a counterexample search). Briefs in aletheia/round23_args.json.
+
+## Per-leaf cycle 4 result (gen 23, run 79e20619, 3,411 cr; 2026-12-23)
+
+Models: claude-opus-5.5, gpt-6.3-astra, mai-code-2, grok-4.7 (reviser). The run ended in `error` only at the final `record-g23` step: the cancelled Lpc4 row had an undefined `screen` field. All agent outputs are in aletheia/g23/. Lesson for the workflow: default missing fields to null before recording.
+
+- **L2p4 (correct, 1 verifier).** For every nonabelian finite p-group P, a_p(Aut P) ≥ a_p(P), where a_p is the elementary p-rank. So the Lpg3 drop alternative never occurs, and elementary rank is constant along any nonconstant periodic p-group orbit. Corollaries (Section 5): no member of such an orbit has class ≤ 2 or a nontrivial abelian direct factor. The strictness criteria (1) give False if some maximal M has h > r or m > 1. This narrows L_two and L_odd; it does not close them.
+- **Lnd4b (correct).** Relative hypercentral splitting: P_i ≅ D × H_i with a rigid D. All variation lies in p-group towers at primes with d_p(D) = 0.
+- **Lnd4a and Lodd4:** trivial_or_known (they duplicate Lnd3b and Lop2). Lodd4 did certify 30 groups of order 729 with a 3-group Aut.
+- **Lpc4 (counterexample search):** the mai generator was cancelled at 90 min; no witness. Next time, use gpt or opus for search tasks.
+
+**Key realisation.** Lnd3b §4 (g22, verified; Lnd3b_ver1 finding 5 confirms the global step) proves **L_nondirect unconditionally**. So L_nondirect is a pure formalisation node: nexus r24 (run 043f29a3) targets `nondirect_false` by three routes (NdA literal, NdB bottom-up pieces, NdC intrinsic invariant m_p). After that, only L_two and L_odd remain, and they are genuine open research: no nonconstant periodic automorphism orbit of p-groups.

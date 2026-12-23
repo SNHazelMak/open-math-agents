@@ -1,0 +1,3 @@
+SELFTEST OK
+harness checks OK 4250
+SCREEN FAIL strictness predicted but equality for [ 8, 3 ]
