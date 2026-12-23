@@ -47,6 +47,24 @@ QMProfile := function(X,p,S,limit)
   return [LogInt(best,p),q];
 end;
 
+# Cross-check the clique method by subgroup classes on a positive-cost
+# near miss, its automorphism group, and a group with mixed maximum costs.
+QMControl := function(X)
+  local es,m,q;
+  es := Filtered(List(ConjugacyClassesSubgroups(X),Representative),
+                 IsElementaryAbelian);
+  m := Maximum(List(es,Size));
+  q := Minimum(List(Filtered(es,E -> Size(E) = m),
+    E -> LogInt(Size(DerivedSubgroup(NormalClosure(X,E))),2)));
+  if QMProfile(X,2,Omega(Center(X),2),Size(X)) <> [LogInt(m,2),q] then
+    ScreenFail("profile disagrees with subgroup classes");
+  fi;
+end;
+QMControl(SmallGroup(16,7));
+QMControl(AutSucc(SmallGroup(16,7)));
+QMControl(SmallGroup(64,31));
+
+QMRankTolerance := 1;;
 QMRun := function(p,k)
   local n,i,P,S,F,d,pp,A,aa,hits,bound;
   n := p^k;
@@ -60,16 +78,16 @@ QMRun := function(p,k)
     # Since S <= F, x -> x*f(xF) embeds Hom(P/F,S) additively
     # into Aut(P). Its directly computed order rules out many ties.
     d := LogInt(Index(P,F),p);
-    if Size(S)^d >= n then continue; fi;
+    if Size(S)^d >= n*p^QMRankTolerance then continue; fi;
     pp := QMProfile(P,p,S,n);
-    if Size(S)^d > p^pp[1] then continue; fi;
+    if Size(S)^d > p^(pp[1]+QMRankTolerance) then continue; fi;
     if not IsPGroup(AutomorphismGroup(P)) then continue; fi;
     A := AutSucc(P);
     if Size(A) <> p^LogInt(Size(A),p) then continue; fi;
-    aa := QMProfile(A,p,Omega(Center(A),p),p^pp[1]);
-    if aa = fail or aa[1] <> pp[1] then continue; fi;
+    aa := QMProfile(A,p,Omega(Center(A),p),p^(pp[1]+QMRankTolerance));
+    if aa = fail or AbsInt(aa[1]-pp[1]) > QMRankTolerance then continue; fi;
     Add(hits,[pp[1],pp[2],aa[2]]);
-    bound := pp[2]-1;
+    bound := Maximum(0,pp[2]-1);
     if aa[2] > bound then
       ScreenFail(Concatenation("P=",String([n,i])," |Aut|=",String(Size(A)),
         " [a,q](P)=",String(pp)," [a,q](Aut)=",String(aa),

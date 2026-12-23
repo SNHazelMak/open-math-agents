@@ -430,6 +430,199 @@ def Edge (p : ℕ) (P : Type) [Group P] : Prop :=
 /-! ## Leaves (sorried; each is a statement about one finite group `P` and its first
 automorphism groups) -/
 
+section Proved_aut_noncomm
+-- source: lean\r27\aut_noncomm_a1.lean (nexus r27 02d2cef5)
+namespace OppositeShears
+
+theorem cyclic_pi {ι : Type} [Fintype ι] (A : ι → Type)
+    [∀ i, Group (A i)] [∀ i, Finite (A i)] [∀ i, IsCyclic (A i)]
+    (cop : Pairwise fun i j => Nat.Coprime (Nat.card (A i)) (Nat.card (A j))) :
+    IsCyclic (∀ i, A i) := by
+  classical
+  choose x hx using fun i => IsCyclic.exists_ofOrder_eq_natCard (α := A i)
+  apply isCyclic_of_orderOf_eq_card x
+  apply Nat.dvd_antisymm (orderOf_dvd_natCard x)
+  rw [Nat.card_pi]
+  suffices ∀ s : Finset ι, (∏ i ∈ s, Nat.card (A i)) ∣ orderOf x from this _
+  intro s
+  induction s using Finset.induction_on with
+  | empty => simp
+  | @insert i s hi ih =>
+    rw [Finset.prod_insert hi]
+    have hcop : Nat.Coprime (Nat.card (A i)) (∏ j ∈ s, Nat.card (A j)) :=
+      Nat.coprime_prod_right_iff.mpr fun j hj => cop (fun e => hi (e.symm ▸ hj))
+    apply hcop.mul_dvd_of_dvd_of_dvd _ ih
+    rw [← hx i]
+    exact orderOf_map_dvd (Pi.evalMonoidHom A i) x
+
+theorem maps (A B : Type) [Group A] [Group B] [Finite B]
+    [IsCyclic A] [IsCyclic B] (hn : 1 < Nat.card A) (hd : Nat.card A ∣ Nat.card B) :
+    ∃ (f : B →* A) (g : A →* B) (b : B), g (f b) ≠ 1 := by
+  obtain ⟨a, ha⟩ := IsCyclic.exists_generator (α := A)
+  obtain ⟨b, hb⟩ := IsCyclic.exists_generator (α := B)
+  rw [← orderOf_eq_card_of_forall_mem_zpowers ha] at hn hd
+  rw [← orderOf_eq_card_of_forall_mem_zpowers hb] at hd
+  have ht := orderOf_pow_orderOf_div (orderOf_pos b).ne' hd
+  refine ⟨monoidHomOfForallMemZpowers hb hd, monoidHomOfForallMemZpowers ha ht.dvd, b, ?_⟩
+  rw [monoidHomOfForallMemZpowers_apply_gen, monoidHomOfForallMemZpowers_apply_gen,
+    Ne, ← orderOf_eq_one_iff, ht]
+  exact hn.ne'
+
+theorem noncomm {ι : Type} (A : ι → Type) [∀ i, CommGroup (A i)]
+    {i j : ι} (hij : i ≠ j) (f : A j →* A i) (g : A i →* A j)
+    (b : A j) (hb : g (f b) ≠ 1) : ¬ IsMulCommutative (MulAut (∀ i, A i)) := by
+  classical
+  let shear (k l : ι) (hne : k ≠ l) (u : A l →* A k) : MulAut (∀ i, A i) :=
+    { toFun := fun x => x * Pi.mulSingle k (u (x l))
+      invFun := fun x => x / Pi.mulSingle k (u (x l))
+      left_inv := by intro x; simp [Pi.mulSingle_eq_of_ne hne.symm]
+      right_inv := by intro x; simp [Pi.mulSingle_eq_of_ne hne.symm]
+      map_mul' := by intro x y; rw [Pi.mul_apply, map_mul, Pi.mulSingle_mul, mul_mul_mul_comm] }
+  intro hc
+  have he := hc.is_comm.comm (shear j i hij.symm g) (shear i j hij f)
+  have h := congrArg (fun u : MulAut (∀ i, A i) => u (Pi.mulSingle j b) j) he
+  apply hb
+  simpa [MulAut.mul_apply, shear, Pi.mulSingle_eq_of_ne hij, Pi.mulSingle_eq_of_ne hij.symm]
+    using h
+
+end OppositeShears
+
+theorem aut_noncomm {X : Type} [Group X] [Finite X] (hc : IsMulCommutative X) (hn : ¬ IsCyclic X) :
+    ¬ IsMulCommutative (MulAut X) := by
+  classical
+  intro ha
+  let : CommGroup X := { ‹Group X› with mul_comm := hc.is_comm.comm }
+  obtain ⟨ι, _, p, hp, n, ⟨d⟩⟩ := AddCommGroup.equiv_directSum_zmod_of_finite (Additive X)
+  let A (i : ι) := Multiplicative (ZMod (p i ^ n i))
+  let e : X ≃* (∀ i, A i) := MulEquiv.toAdditive.symm <|
+    d.trans ((DirectSum.addEquivProd _).trans (MulEquiv.piMultiplicative _).toAdditiveRight)
+  have hcomm : IsMulCommutative (MulAut (∀ i, A i)) := by
+    apply isMulCommutative_iff.mpr
+    intro a b
+    apply (MulAut.congr e.symm).injective
+    rw [map_mul, map_mul, ha.is_comm.comm]
+  have card (i : ι) : Nat.card (A i) = p i ^ n i := Nat.card_zmod _
+  have fin (i : ι) : Finite (A i) :=
+    (Nat.card_pos_iff.mp (show 0 < Nat.card (A i) by rw [card]; exact pow_pos (hp i).pos _)).2
+  -- With commuting automorphisms no two nontrivial factors can share a prime.
+  have excl (i j : ι) (hij : i ≠ j) (he : p i = p j) (hi : n i ≠ 0) (hle : n i ≤ n j) :
+      False := by
+    have hn' : 1 < Nat.card (A i) := by rw [card]; exact one_lt_pow₀ (hp i).one_lt hi
+    have hd : Nat.card (A i) ∣ Nat.card (A j) := by
+      rw [card, card, he]
+      exact pow_dvd_pow _ hle
+    obtain ⟨f,g,b,hb⟩ := OppositeShears.maps _ _ hn' hd
+    exact OppositeShears.noncomm A hij f g b hb hcomm
+  apply hn
+  apply e.isCyclic.mpr
+  apply OppositeShears.cyclic_pi A
+  intro i j hij
+  rw [card, card]
+  by_cases he : p i = p j
+  · by_cases hi : n i = 0
+    · simp [hi]
+    by_cases hj : n j = 0
+    · simp [hj]
+    exact ((le_total (n i) (n j)).elim (excl i j hij he hi) (excl j i hij.symm he.symm hj)).elim
+  exact Nat.coprime_pow_primes _ _ (hp i) (hp j) he
+end Proved_aut_noncomm
+
+section Proved_split_central
+-- source: lean\r27\split_central_a1.lean (nexus r27 02d2cef5)
+variable {p : ℕ} {P : Type} [Group P]
+
+private lemma split_central_disjoint [Finite P] (hp : p.Prime) {z : P} (hzp : z ^ p = 1)
+    {H : Subgroup P} (hzH : z ∉ H) : Disjoint H (zpowers z) := by
+  have : Fact p.Prime := ⟨hp⟩
+  have hz1 : z ≠ 1 := fun h => hzH (h ▸ one_mem _)
+  have hcard := (Nat.card_zpowers z).trans (orderOf_eq_prime hzp hz1)
+  have hle : H ⊓ zpowers z ≤ zpowers z := inf_le_right
+  have hdvd := card_dvd_of_le hle
+  rw [hcard, Nat.dvd_prime hp] at hdvd
+  rcases hdvd with h | h
+  · exact disjoint_iff.mpr (eq_bot_of_card_eq _ h)
+  · have heq := eq_of_le_of_card_ge hle (hcard.trans h.symm).le
+    have hz : z ∈ H ⊓ zpowers z := heq.symm ▸ mem_zpowers z
+    exact (hzH hz.1).elim
+
+theorem split_central [Finite P] (hp : p.Prime) (hP : IsPGroup p P) {z : P} (hz : z ∈ center P)
+    (hzp : z ^ p = 1) (hzf : z ∉ frattini P) : ∃ H : Subgroup P, Nonempty (P ≃* H × zpowers z) := by
+  have hex : ∃ H : Subgroup P, IsCoatom H ∧ z ∉ H := by
+    by_contra h
+    apply hzf
+    refine mem_iInf.mpr fun H => mem_iInf.mpr fun hH => ?_
+    by_contra hzH
+    exact h ⟨H, hH, hzH⟩
+  obtain ⟨H, hH, hzH⟩ := hex
+  have hcomm : ∀ x y, Commute (H.subtype x) ((zpowers z).subtype y) :=
+    fun x y => mem_center_iff.mp (zpowers_le.mpr hz y.property) x
+  let f := H.subtype.noncommCoprod (zpowers z).subtype hcomm
+  refine ⟨H, ⟨(MulEquiv.ofBijective f ⟨mul_injective_of_disjoint
+    (split_central_disjoint hp hzp hzH), ?_⟩).symm⟩⟩
+  apply MonoidHom.range_eq_top.mp
+  refine (MonoidHom.noncommCoprod_range _ _ hcomm).trans ?_
+  rw [range_subtype, range_subtype]
+  exact hH.2 _ ⟨le_sup_left, fun h => hzH (h (mem_sup_right (mem_zpowers z)))⟩
+end Proved_split_central
+
+section Proved_normal_max_of_q_zero
+-- source: lean\r27\normal_max_of_q_zero_a1.lean (nexus r27 02d2cef5)
+variable {p : ℕ} {P : Type} [Group P]
+
+private lemma rankSet_bddAbove [Finite P] (hp : p.Prime) :
+    BddAbove {k : ℕ | ∃ H : Subgroup P, IsElemAb p H ∧ Nat.card H = p ^ k} := by
+  refine ⟨Nat.log p (Nat.card P), ?_⟩
+  rintro k ⟨H, _, hk⟩
+  exact Nat.le_log_of_pow_le hp.one_lt (hk ▸ H.card_le_card_group)
+
+private lemma qInv_attained [Finite P] (hp : p.Prime) :
+    ∃ M : Subgroup P, IsMaximum p M ∧ maxCost p M = qInv p P := by
+  have hb : IsElemAb p (⊥ : Subgroup P) := by simp [IsElemAb]
+  have hs : {k : ℕ | ∃ H : Subgroup P, IsElemAb p H ∧ Nat.card H = p ^ k}.Nonempty :=
+    ⟨0, ⊥, hb, by simp⟩
+  obtain ⟨H, hH⟩ := Nat.sSup_mem hs (rankSet_bddAbove hp)
+  exact Nat.sInf_mem (s := {c : ℕ | ∃ M : Subgroup P, IsMaximum p M ∧ maxCost p M = c})
+    ⟨maxCost p H, H, hH, rfl⟩
+
+private lemma elemAb_normalClosure_of_cost_zero [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
+    {M : Subgroup P} (hM : IsElemAb p M) (hc : maxCost p M = 0) :
+    IsElemAb p (normalClosure (M : Set P)) := by
+  have : Fact p.Prime := ⟨hp⟩
+  let N := normalClosure (M : Set P)
+  have hbot : ⁅N, N⁆ = ⊥ := by
+    obtain ⟨k, hk⟩ := (hP.to_subgroup ⁅N, N⁆).exists_card_eq
+    change Nat.log p (Nat.card ↥⁅N, N⁆) = 0 at hc
+    rw [hk, Nat.log_pow hp.one_lt] at hc
+    exact eq_bot_of_card_eq _ (by rw [hk, hc, pow_zero])
+  have comm (x : P) (hx : x ∈ N) (y : P) (hy : y ∈ N) : Commute x y := by
+    apply commutatorElement_eq_one_iff_mul_comm.mp
+    exact mem_bot.mp (hbot ▸ commutator_mem_commutator hx hy)
+  refine ⟨comm, ?_⟩
+  intro x hx
+  induction hx using Subgroup.closure_induction with
+  | mem x hx =>
+    obtain ⟨a, ha, hax⟩ := Group.mem_conjugatesOfSet_iff.mp hx
+    exact isConj_one_right.mp (hM.2 a ha ▸ hax.pow p)
+  | one => exact one_pow _
+  | mul x y hx hy ix iy => rw [(comm x hx y hy).mul_pow, ix, iy, one_mul]
+  | inv x _ ix => rw [inv_pow, ix, inv_one]
+
+theorem normal_max_of_q_zero [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hq : qInv p P = 0) :
+    ∃ M : Subgroup P, IsNormalMax p M := by
+  have : Fact p.Prime := ⟨hp⟩
+  obtain ⟨M, hM, hc⟩ := qInv_attained (P := P) hp
+  let N := normalClosure (M : Set P)
+  have hN : IsElemAb p N := elemAb_normalClosure_of_cost_zero hp hP hM.1 (hc.trans hq)
+  obtain ⟨k, hk⟩ := (hP.to_subgroup N).exists_card_eq
+  have hle : k ≤ eaRank p P := le_csSup (rankSet_bddAbove (P := P) hp) ⟨N, hN, hk⟩
+  have heq : M = N := eq_of_le_of_card_ge le_normalClosure (by
+    rw [hk, hM.2]
+    exact pow_le_pow_right₀ hp.one_lt.le hle)
+  refine ⟨M, hM, ?_⟩
+  rw [heq]
+  infer_instance
+end Proved_normal_max_of_q_zero
+
 section Leaves
 variable {p : ℕ} {P : Type} [Group P]
 
@@ -440,12 +633,7 @@ theorem cyclic_aut_card {X : Type} [Group X] [Finite X] [IsCyclic X] :
   rw [IsCyclic.card_mulAut]
   exact ⟨Nat.totient_le _, Nat.totient_lt _⟩
 
-/-- **[L02] §0 (shears).** A finite noncyclic abelian group has a nonabelian automorphism group
-(two shears in opposite directions between two cyclic factors of a noncyclic Sylow subgroup do not
-commute). Difficulty: easy. -/
-theorem aut_noncomm {X : Type} [Group X] [Finite X] (hc : IsMulCommutative X) (hn : ¬ IsCyclic X) :
-    ¬ IsMulCommutative (MulAut X) := by
-  sorry
+-- aut_noncomm: proved (nexus r27 02d2cef5), spliced in section Proved_aut_noncomm
 
 /-- **[L03] P3 §1 (1), used in L2p4 §5 / Lp5b §1 ("all members nonabelian").** For a finite
 noncyclic `p`-group `P` with `Aut P` a `p`-group, `exp Z(Aut P) ≤ exp (Z(P) ∩ Φ(P)) ≤ exp Z(P)`;
@@ -462,12 +650,7 @@ theorem rank_mono [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hA : IsPGroup p
     (hn : ¬ IsMulCommutative P) : eaRank p P ≤ eaRank p (MulAut P) := by
   sorry
 
-/-- **[L05] Lp5b §1 (splitting off a central element).** In a finite `p`-group, a central element
-`z` of order dividing `p` outside `Φ(P)` splits off as a direct factor: `P ≅ H × ⟨z⟩` with `H` a
-maximal subgroup missing `z`. Difficulty: easy. -/
-theorem split_central [Finite P] (hp : p.Prime) (hP : IsPGroup p P) {z : P} (hz : z ∈ center P)
-    (hzp : z ^ p = 1) (hzf : z ∉ frattini P) : ∃ H : Subgroup P, Nonempty (P ≃* H × zpowers z) := by
-  sorry
+-- split_central: proved (nexus r27 02d2cef5), spliced in section Proved_split_central
 
 /-- **[L06] L2p4 §5 (strictness with an abelian direct factor), Lp5b §1.** If a finite nonabelian
 `p`-group `P` (with `Aut P` a `p`-group) has a nontrivial abelian direct factor then
@@ -485,12 +668,7 @@ theorem q_mono [Finite P] (hp : p.Prime) (hE : Edge p P) (hS : SLeFrat p P) :
     qInv p (MulAut P) ≤ qInv p P - 1 := by
   sorry
 
-/-- **[L08] Lp5b §3 (end).** If `q(P) = 0` then `P` has a normal maximum: the normal closure of a
-maximum of cost `0` is abelian and generated by elements of order `p`, hence elementary abelian,
-hence equal to the maximum. Difficulty: easy. -/
-theorem normal_max_of_q_zero [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hq : qInv p P = 0) :
-    ∃ M : Subgroup P, IsNormalMax p M := by
-  sorry
+-- normal_max_of_q_zero: proved (nexus r27 02d2cef5), spliced in section Proved_normal_max_of_q_zero
 
 /-- **[L09] Lp5b §4 (uniqueness of the normal maximum).** On a nonabelian equality edge with
 `S ≤ Φ(P)`, a normal maximum `M` is the unique normal maximum if `r ≥ 2` or `C_P(M) > M`

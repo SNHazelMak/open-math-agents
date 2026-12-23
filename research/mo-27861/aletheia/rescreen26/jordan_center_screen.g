@@ -14,7 +14,7 @@ end;
 JCS_StructuralP := function(P, p)
   local Z, S, Phi;
   Z := Center(P);
-  if not IsElementaryAbelian(JCS_OMEGA(P,p),p) then
+  if not JCS_IsElementaryAbelian(JCS_OMEGA(P,p),p) then
     ScreenFail("internal omega is not elementary abelian");
   fi;
   if not JCS_IsElementaryAbelian(Z,p) or Size(Z) <= p then
