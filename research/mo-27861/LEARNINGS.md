@@ -601,3 +601,24 @@ Six adversarial auditors from four model families, each from a fresh context and
 - **A6 (mai, P1 §1 + literature): correct.** 1,784 GAP-checked groups. No prior result or counterexample in the literature.
 
 Lesson: per-section adversarial auditors with GAP found the one real defect, a sentence that was false in general but repairable in context. The single-verifier Aletheia pass had missed it. The r ≥ 2 branches still rest on re-derivation only, since small data contains no instances. Lean formalisation is the remaining independent check.
+
+## Rescreen gen 25 (run 8cdbe659, 865 cr; 2026-12-23): 6/6 PASS, 6/6 mutants FAIL
+
+Each screen recomputes the claim's prediction from GAP data. Each has a mutant (a strengthened, false claim) that must FAIL; every mutant did.
+- S25a: L2p4 a(Aut) ≥ a, plus strictness with an abelian factor. 882 groups of orders 16–729 and 625, 681 of them with r ≥ 2. The mutant fails at 81#6.
+- S25b: dim Z¹(W, M) ≥ a when C > M. 3,261 pairs, 1,977 groups with r ≥ 2, min slack 0, so the bound is tight. The mutant fails at 16#1.
+- S25c: the §6 count dim F^V ≥ rd − h. The writer timed out, but the harness ran the script: PASS. The mutant (offset 1) FAILs.
+- S25d: the splitting lemma, rank U ≤ h. PASS; the mutant (rank ≤ h − 1) FAILs on a concrete module.
+- S25e: Z(Aut P) displacement. 2,463 groups, 2,207 with r ≥ 2. The mutant FAILs at 16#3.
+- S25f: Müller. 1,966 groups of class ≥ 3, min |A_Φ : Inn| = 2. The mutant (class 2) FAILs at 32#49.
+
+The hypothesis-free sub-lemmas of the r ≥ 2 branches agree with the data wherever they can be instantiated. The equality-locus statements remain vacuous on small data, which leaves Lean as the remaining independent check.
+Process note: I re-ran S25c/S25e by hand. These runs were redundant, since the harness had already run the scripts. While recording PIDs, I picked up the gap.exe processes of other sessions by a creation-time window and then corrected the record. Lesson: record GAP PIDs by ancestry, never by time window.
+
+## Lean DSP phase for the p-group leaf (sketch round, run b5d2c442; 2026-12-23)
+
+- Added `tools/lcheck.py --sketch TARGET STUB`. It allows `sorry` only in leaf lemmas, gates DEFS, forbidden tokens and axioms (standard + sorryAx), and lists the sorried leaves.
+  Self-tested: PASS sorries=1 on a one-leaf file. New stub: `lean/stubs/pgroup_cycle_false.lean`.
+- Brief: `lean/pg/SKETCH_BRIEF.md`. Leaves must be local (one group P or one step P → Aut P), true, and fine-grained (10–25). All cycle-level logic must be proved in the assembly.
+- Two independent sketchers: skA gpt-6.3-astra and skB claude-opus-5.5. The better sketch gets per-leaf nexus cycles. The sub-sorry count is the new metric, and the Skeleton count stays 2 until the splice.
+- Upstream check before launch: raw 404 / control 200 / API solution null / desk 179 / only #335764, unchanged (head 25fd08f5edbe).

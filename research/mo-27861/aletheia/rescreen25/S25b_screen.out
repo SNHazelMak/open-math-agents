@@ -1,0 +1,23 @@
+SELFTEST OK
+S25b boundExtra=0 latticeOK=80
+S25b order 16 n 14 ms 0
+S25b order 32 n 51 ms 250
+S25b order 64 n 267 ms 2078
+S25b order 128 n 2328 ms 23844
+S25b progress 128,400 ms 55844
+S25b progress 128,800 ms 94672
+S25b progress 128,1200 ms 138984
+S25b progress 128,1600 ms 180515
+S25b progress 128,2000 ms 238578
+S25b order 81 n 15 ms 345797
+S25b order 243 n 67 ms 346125
+S25b order 729 n 504 ms 350719
+S25b progress 729,400 ms 421890
+S25b order 625 n 15 ms 460031
+S25b r=1 groups=290 pairs=537 eq=79 strict=458 proper=525 central=12 minSlack=
+0
+S25b r>=2 groups=1977 pairs=2809 eq=68 strict=2741 proper=2321 central=
+488 minSlack=0
+S25b examined=3261 excludedSelfCentralizing=1333 bruteChecks=
+54 bruteNoncentral=33 homChecks=500 eaLatticeOK=80 ms=461406
+SCREEN PASS

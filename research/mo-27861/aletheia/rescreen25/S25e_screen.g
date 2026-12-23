@@ -12,7 +12,7 @@ AlphasOf := function(ZA)
   local gens, prod, gen;
   # Elementwise properties define a subgroup of Aut, so a generating set is
   # complete. Enumerate fully when the centre is small.
-  if Size(ZA) <= 64 then
+  if Size(ZA) <= 8 then
     return Elements(ZA);
   fi;
   gens := GeneratorsOfGroup(ZA);
@@ -26,9 +26,11 @@ end;
 # Returns fail, or a nonempty reason string.
 # depth 1 requires im delta <= Phi; depth 2 requires im delta <= Phi(Phi).
 CheckAlpha := function(G, alpha, Z, Phi, p, nat, target, depth)
-  local one, gens, g, h, d, dh, hom, pc;
+  local one, gens, g, h, d, dh, hom, pc, s, ds;
   one := One(G);
   gens := SmallGeneratingSet(G);
+  s := gens[1];
+  ds := s^-1 * Image(alpha, s);
   for g in G do
     d := g^-1 * Image(alpha, g);
     if not d in Z then return "displacement not central"; fi;
@@ -40,6 +42,9 @@ CheckAlpha := function(G, alpha, Z, Phi, p, nat, target, depth)
       return "displacement outside Phi(Phi)";
     fi;
     if d ^ p <> one then return "displacement image exponent"; fi;
+    if (g * s)^-1 * Image(alpha, g * s) <> d * ds then
+      return "displacement not a homomorphism";
+    fi;
   od;
   for g in Z do
     if Image(alpha, g) <> g then return "nontrivial on Z"; fi;
@@ -56,16 +61,20 @@ CheckAlpha := function(G, alpha, Z, Phi, p, nat, target, depth)
       fi;
     od;
   od;
-  hom := GroupHomomorphismByImages(G, Z, gens,
-            List(gens, x -> x^-1 * Image(alpha, x)));
-  if hom = fail then return "displacement not a homomorphism"; fi;
-  pc := Pcgs(G);
-  for g in pc do
-    if Image(hom, g) <> g^-1 * Image(alpha, g) then
-      return "displacement not a homomorphism";
-    fi;
-  od;
-  # Full generator sweep on small groups, where it is cheap and the mutant lives.
+  # On small groups, compare delta with the homomorphism it induces.
+  # On larger groups the same identity is checked on a generating set above,
+  # and central-valued displacements are homomorphisms.
+  if Size(G) <= 81 then
+    hom := GroupHomomorphismByImages(G, Z, gens,
+              List(gens, x -> x^-1 * Image(alpha, x)));
+    if hom = fail then return "displacement not a homomorphism"; fi;
+    pc := Pcgs(G);
+    for g in pc do
+      if Image(hom, g) <> g^-1 * Image(alpha, g) then
+        return "displacement not a homomorphism";
+      fi;
+    od;
+  fi;
   if Size(G) <= 64 then
     gens := GeneratorsOfGroup(G);
     for g in G do

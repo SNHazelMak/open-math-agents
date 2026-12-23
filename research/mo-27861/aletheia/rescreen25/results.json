@@ -1,0 +1,68 @@
+[
+  {
+    "id": "S25a",
+    "sourceGen": 23,
+    "writer": "claude-opus-5.5",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "MUTANT: require a(Q) >= a(P)+1 for every nonabelian P. This drops the 'nontrivial abelian direct factor' hypothesis from the strict inequality, so the bound is one too high for groups without such a factor. The harness rejects it with: SCREEN FAIL [n,i]=[81,6] a(P)=2 hasAbFactor=false a(Q)=2 < required 3. It is a subtle mutant: it held for all 309 nonabelian 2-groups of order 16, 32 and 64 before failing at the first p=3 order. Other confirmed equality cases are 81#7 (a(P)=a(Q)=3) and 625#6 (2=2).\n\nTHE REAL CLAIM: SCREEN PASS, run in about 590 s wall time. No group of any listed order was skipped, including order 729. Order 128 was not tested (the order-64 cap). Tested counts:\n- order 16: r=1: 5, r>=2: 4\n- order 32: r=1: 15, r>=2: 29\n- order 64: r=1: 48, r>=2: 208\n- order 81: r=1: 6, r>=2: 4\n- order 243: r=1: 20, r>=2: 40\n- order 625: r=1: 6, r>=2: 4\n- order 729: r=1: 101, r>=2: 392\nTotal: 882 groups (r=1: 201, r>=2: 681). 152 of these have an abelian direct factor and were checked for the strict inequality.\n\nHOW IT WORKS: a(P) is computed exactly by a pruned search starting from Omega_1(Z) through the centralizers. Q is the Sylow p-subgroup of AutSucc(G). a(Q) gets a verified greedy lower bound first and falls back to an exact search capped at the target when the greedy bound is too low. The abelian-direct-factor test uses DirectFactorsOfGroup, cross-checked against the requirement Z not contained in Phi. Known-answer controls: D8xC2, Q8, C3^4, 3^{1+2}xC3, Q8xC2^3 and Aut(D8). An anti-vacuity check requires that equality cases exist, so the hypothesis really matters. The mutant file is the same harness with MUTANT_SHIFT := 1.",
+    "screenTail": "  (time 110s)\norder 625: tested r=1: 6  r>=2: 4  (time 113s)\norder 729: tested r=1: 101  r>=2: 392  (time 368s)\norder 729 groups skipped for time: 0\nTOTAL tested 882  r=1: 201  r>=2: \n681  with abelian direct factor (strict tested): 152\nbite check [ 81, 6 ] a(P)=2 a(Q)=2 abfactor=false\nbite check [ 81, 7 ] a(P)=3 a(Q)=3 abfactor=false\nbite check [ 625, 6 ] a(P)=2 a(Q)=2 abfactor=false\nSCREEN PASS\n"
+  },
+  {
+    "id": "S25b",
+    "sourceGen": 24,
+    "writer": "grok-4.7",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "False variant: same hypotheses, but dim Z^1(W,M) >= a(P)+1 (bound off by one). Rejected at SmallGroup(16,1): a(P)=1, M=Omega_1 central, W cyclic order 8, dim Z^1=dim Hom=1 which is not >= 2. Equality also occurs for r>=2, so the shift is sharp in both buckets. Real screen passed all qualifying M in 2^4..2^7, 3^4..3^6, 5^4: r=1 groups=290 pairs=537 minSlack=0; r>=2 groups=1977 pairs=2809 minSlack=0; 1333 self-centralizing maximal M excluded by C_P(M)>M.",
+    "screenTail": "125\nS25b order 729 n 504 ms 350719\nS25b progress 729,400 ms 421890\nS25b order 625 n 15 ms 460031\nS25b r=1 groups=290 pairs=537 eq=79 strict=458 proper=525 central=12 minSlack=\n0\nS25b r>=2 groups=1977 pairs=2809 eq=68 strict=2741 proper=2321 central=\n488 minSlack=0\nS25b examined=3261 excludedSelfCentralizing=1333 bruteChecks=\n54 bruteNoncentral=33 homChecks=500 eaLatticeOK=80 ms=461406\nSCREEN PASS\n"
+  },
+  {
+    "id": "S25c",
+    "sourceGen": 24,
+    "writer": "claude-opus-5.5",
+    "writerOk": false,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "(writer did not return; scripts left on disk were run)",
+    "screenTail": "=21438 time=127938\nPart B 2^6 done; cases=38474 time=221313\nCLAIM tested: dim F^V >= r*d - h  OFFSET=0\nSTATS: rec(\n  cases := 38474,\n  maxSlackR2 := 6,\n  omegaCases := 25339,\n  permCases := 931,\n  posR2 := 2181,\n  posR2nontriv := 2181,\n  r2 := 19335,\n  randCases := 10514,\n  tight := 31790,\n  tightR2 := 17984,\n  tightR2nontriv := 1861,\n  viol := 0,\n  violR2 := 0,\n  violR2nontriv := 0 )\nSCREEN PASS\n"
+  },
+  {
+    "id": "S25d",
+    "sourceGen": 24,
+    "writer": "mai-code-2",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "False quantitative variant: rank U_beta <= dim H^1(V,L)-1. The harness rejects it on a concrete equality-rank case. The real screen prints SCREEN PASS; the mutant prints SCREEN FAIL.",
+    "screenTail": "\rSELFTEST OK\nSCREEN PASS\n"
+  },
+  {
+    "id": "S25e",
+    "sourceGen": 12,
+    "writer": "grok-4.7",
+    "writerOk": false,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "(writer did not return; scripts left on disk were run)",
+    "screenTail": "\rSELFTEST OK\norder 16 groups 7 r=1 3 r>=2 4\norder 32 groups 31 r=1 10 r>=2 21\norder 64 groups 184 r=1 27 r>=2 157\norder 128 groups 1784 r=1 121 r>=2 1663\norder 81 groups 8 r=1 4 r>=2 4\norder 243 groups 46 r=1 14 r>=2 32\norder 729 groups 395 r=1 73 r>=2 322\norder 625 groups 8 r=1 4 r>=2 4\nscreened 2463 r=1 256 r>=2 2207\nSCREEN PASS\n"
+  },
+  {
+    "id": "S25f",
+    "sourceGen": 12,
+    "writer": "claude-opus-5.5",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Mutant: every finite p-group P of nilpotency class at least 2, not at least 3, has a non-inner automorphism that acts trivially on P/Phi(P). This lowers the class bound by one in the wrong direction. Both files use the same check. For each group, the harness computes |Aut(P)| from AutomorphismGroup(P) and checks it against AutSucc(P) for several controls. It finds the image of Aut(P) in GL(P/Phi(P)) by building matrices directly. That gives |A_Phi| = |Aut(P)| / |image|, which is compared with |Inn(P)| = |P/Z(P)|. The claim requires |A_Phi| > |Inn(P)|. The harness also checks that Inn(P) is contained in A_Phi. Known-answer controls confirm that the extraspecial groups 32#49, 32#50, 243#65 and 243#66 have |A_Phi| = |Inn(P)|, which shows the class hypothesis matters. Real claim: SCREEN PASS in about 192 seconds. It tested 1966 groups of class at least 3 across orders 2^4 to 2^7, 3^4 to 3^6, 5^4 and 5^5. The smallest |A_Phi : Inn(P)| found was 2. Mutant: SCREEN FAIL in about 8 seconds at SmallGroup(32,49), the extraspecial group 2^{1+4}_+ of class 2. Its data were |Aut| = 1152, |GL image| = 72, |A_Phi| = 16 and |Inn| = 16. A stronger false variant, |A_Phi : Inn| >= p^2, would also be rejected because the smallest index found was 2.",
+    "screenTail": "class >= 3\norder 2^5: tested 18 groups of class >= 3\norder 2^6: tested 139 groups of class >= 3\norder 2^7: tested 1366 groups of class >= 3\norder 3^4: tested 4 groups of class >= 3\norder 3^5: tested 32 groups of class >= 3\norder 3^6: tested 360 groups of class >= 3\norder 5^4: tested 4 groups of class >= 3\norder 5^5: tested 40 groups of class >= 3\ntotal tested 1966, min |A_Phi:Inn| = 2\nSCREEN PASS\n"
+  }
+]

@@ -1,6 +1,6 @@
 """Check a Lean file against the warm Mathlib REPL daemon (tools/lean_daemon.py, port 8738).
 
-Usage: py tools\\lcheck.py <file.lean> [--gate TARGET STUBFILE]
+Usage: py tools\\lcheck.py <file.lean> [--gate TARGET STUBFILE | --sketch TARGET STUBFILE]
   plain mode : prints rc and Lean messages (the `import` lines are stripped; Mathlib is preloaded).
   gate mode  : additionally requires the skeleton DEFS block verbatim, no forbidden tokens, appends the fidelity
                stub + `#print axioms MO27861Skel.TARGET`, and prints GATE PASS / GATE FAIL <reason>.
@@ -39,8 +39,41 @@ def run(src):
         return {"rc": p.returncode, "out": f"(daemon unavailable: {e}; used lake)\n" + p.stdout + p.stderr}
 
 
+def sketch(src, target, stub):
+    """DSP sketch gate: like --gate but `sorry` is allowed (only in leaf lemmas); reports the sorried leaves."""
+    if defs_block() not in src:
+        print("SKETCH FAIL defs block not verbatim"); return
+    code = re.sub(r"/-.*?-/", "", src, flags=re.S)
+    code = "\n".join(l.split("--")[0] for l in code.split("\n"))
+    bad = [t for t in FORBIDDEN if t != "sorry" and t in code]
+    if bad:
+        print("SKETCH FAIL forbidden tokens", bad); return
+    r = run(src + "\n\n" + stub + f"\n\n#print axioms MO27861Skel.{target}\n")
+    out = r["out"]
+    print("rc", r["rc"]); print(out[-6000:])
+    if r["rc"] != 0:
+        print("SKETCH FAIL compile errors"); return
+    lines = [l for l in norm(src).split("\n") if not l.startswith("import ")]
+    leaves = []
+    for m in re.finditer(r"(?m)^(?:[^\n]*?\.lean:)?(\d+):\d+: warning: declaration uses [`']sorry", out):
+        ln = int(m.group(1)) - 1
+        while ln >= 0 and not re.match(r"\s*(private |protected )?(theorem|lemma|def|instance|abbrev|noncomputable def)\b", lines[ln] if ln < len(lines) else ""):
+            ln -= 1
+        leaves.append(lines[ln].strip()[:120] if ln >= 0 else f"line {m.group(1)}")
+    m = re.search(r"depends on axioms: \[([^\]]*)\]", out)
+    axs = set(a.strip() for a in m.group(1).split(",")) if m else set()
+    if not axs <= STD | {"sorryAx"}:
+        print("SKETCH FAIL nonstandard axioms", sorted(axs - STD - {"sorryAx"})); return
+    print(f"SKETCH PASS sorries={len(leaves)} axioms={sorted(axs)}")
+    for l in leaves:
+        print("  LEAF", l)
+
+
 def main():
     src = norm(open(sys.argv[1], encoding="utf-8").read())
+    if "--sketch" in sys.argv:
+        i = sys.argv.index("--sketch")
+        return sketch(src, sys.argv[i + 1], norm(open(sys.argv[i + 2], encoding="utf-8").read()))
     if "--gate" not in sys.argv:
         r = run(src)
         print("rc", r["rc"]); print(r["out"])

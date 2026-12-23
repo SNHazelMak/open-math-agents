@@ -2,11 +2,11 @@ Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agen
 # S25c: V finite p-group, M finite F_p V-module, S = M^V, r = dim S, F = M/S,
 # d = d(V), h = dim H^1(V,M).  CLAIM: dim F^V >= r*d - h.
 # (Also checks the companion consequence dim F^V <= r*d, from F^V -> H^1(V,S).)
-# OFFSET = 0 is the claim; the mutant file uses OFFSET = 1.
-OFFSET := 0;;
-CLAIMNAME := "dim F^V >= r*d - h";;
+# MUTANT FILE: OFFSET = 1, i.e. the false strengthening dim F^V >= r*d - h + 1.
+OFFSET := 1;;
+CLAIMNAME := "MUTANT (off by one): dim F^V >= r*d - h + 1";;
 Reset(GlobalMersenneTwister, 2512);; Reset(GlobalRandomSource, 2512);;
-TSTART := Runtime();; PROFILE := true;;
+TSTART := Runtime();; PROFILE := false;;
 
 STATS := rec(cases := 0, r2 := 0, tight := 0, tightR2 := 0, tightR2nontriv := 0,
              posR2 := 0, posR2nontriv := 0, viol := 0, violR2 := 0, violR2nontriv := 0,
@@ -304,7 +304,27 @@ PART_B := function(p, m)
   od;
 end;;
 
-PART_A(3,3); PART_A(3,4); Print("A3 ", Runtime()-TSTART, " ", STATS, "\n");
-for m in [2..5] do PART_B(3,m); Print("B3 ",m," ", Runtime()-TSTART, "\n"); od;
-for m in [2..6] do PART_B(2,m); Print("B2 ",m," ", Runtime()-TSTART, "\n"); od;
-Print(STATS,"\n");
+for p in [2, 3] do
+  for e in [1..4] do PART_A(p, e); od;
+  Print("Part A p=", p, " done; cases=", STATS.cases, " time=", Runtime() - TSTART, "\n");
+od;
+for p in [2, 3] do
+  for m in [2..5] do PART_B(p, m); od;
+  Print("Part B p=", p, " done; cases=", STATS.cases, " time=", Runtime() - TSTART, "\n");
+od;
+if Runtime() - TSTART < 400000 then
+  PART_B(2, 6);
+  Print("Part B 2^6 done; cases=", STATS.cases, " time=", Runtime() - TSTART, "\n");
+fi;
+
+Print("CLAIM tested: ", CLAIMNAME, "  OFFSET=", OFFSET, "\n");
+Print("STATS: ", STATS, "\n");
+if STATS.viol > 0 then
+  Print("First violations: ", FIRSTVIOL, "\n");
+  ScreenFail(Concatenation("claim violated in ", String(STATS.viol), " cases (r>=2: ",
+             String(STATS.violR2), ", r>=2 nontrivial: ", String(STATS.violR2nontriv), ")"));
+fi;
+if STATS.r2 < 50 or STATS.posR2nontriv < 10 or STATS.tightR2nontriv < 5 then
+  ScreenFail("HARNESS: too few biting cases with r>=2");
+fi;
+ScreenPass();

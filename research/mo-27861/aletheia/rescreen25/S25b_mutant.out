@@ -1,0 +1,5 @@
+SELFTEST OK
+S25b boundExtra=1 latticeOK=80
+S25b order 16 n 14 ms 0
+SCREEN FAIL rejected false bound dim=1 < a+extra=2 group=16,1 r=1 |W|=8 centra\
+l=true

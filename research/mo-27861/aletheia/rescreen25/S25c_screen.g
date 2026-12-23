@@ -312,7 +312,7 @@ for p in [2, 3] do
   for m in [2..5] do PART_B(p, m); od;
   Print("Part B p=", p, " done; cases=", STATS.cases, " time=", Runtime() - TSTART, "\n");
 od;
-if Runtime() - TSTART < 300000 then
+if Runtime() - TSTART < 400000 then
   PART_B(2, 6);
   Print("Part B 2^6 done; cases=", STATS.cases, " time=", Runtime() - TSTART, "\n");
 fi;
