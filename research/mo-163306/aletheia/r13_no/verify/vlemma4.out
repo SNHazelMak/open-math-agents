@@ -1,0 +1,6 @@
+order 32 cumulative found=0 fails=0 ms=47
+order 64 cumulative found=0 fails=0 ms=282
+order 128 cumulative found=14 fails=0 ms=2844
+order 256 cumulative found=150 fails=0 ms=72328
+ids seen [ [ 11, 90 ], [ 12, 60 ] ]
+DONE vlemma4

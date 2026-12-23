@@ -5,3 +5,6 @@ search/out/time9.txt
 search/test_small.g
 evolve/tmp/
 evolve/scratch/
+lean/daemon.out
+lean/daemon.err
+lean/__pycache__/

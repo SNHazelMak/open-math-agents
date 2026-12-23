@@ -1,0 +1,46 @@
+order 16 done rec(
+  conf := 0,
+  inv := 0,
+  t1 := 0,
+  t2 := 0,
+  t3 := 0,
+  t4 := 0,
+  t5 := 0,
+  t6 := 0 ) fails=0 ms=0
+order 32 done rec(
+  conf := 32,
+  inv := 32,
+  t1 := 32,
+  t2 := 32,
+  t3 := 32,
+  t4 := 32,
+  t5 := 96,
+  t6 := 32 ) fails=0 ms=781
+order 64 done rec(
+  conf := 296,
+  inv := 296,
+  t1 := 296,
+  t2 := 296,
+  t3 := 296,
+  t4 := 296,
+  t5 := 888,
+  t6 := 296 ) fails=0 ms=13843
+order 128 done rec(
+  conf := 3468,
+  inv := 3484,
+  t1 := 3468,
+  t2 := 3468,
+  t3 := 3468,
+  t4 := 3468,
+  t5 := 10404,
+  t6 := 3484 ) fails=0 ms=304093
+order 256 done through id 0 rec(
+  conf := 3468,
+  inv := 3484,
+  t1 := 3468,
+  t2 := 3468,
+  t3 := 3468,
+  t4 := 3468,
+  t5 := 10404,
+  t6 := 3484 ) fails=0 ms=304093
+DONE vlemmas
