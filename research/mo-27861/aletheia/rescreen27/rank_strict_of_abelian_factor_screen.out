@@ -1,0 +1,43 @@
+SELFTEST OK
+order 8 starting: 5 groups
+order 8: weakened (omit Aut p-group)=0, full=0, tested=0, skipped=0, gaps=[  ]
+order 8: vacuous (no verified instances)
+order 16 starting: 14 groups
+order 16: weakened (omit Aut p-group)=2, full=1, tested=1, skipped=0, gaps=
+[ [ 1, 1 ] ]
+order 32 starting: 51 groups
+order 32: weakened (omit Aut p-group)=11, full=7, tested=7, skipped=0, gaps=
+[ [ 2, 4 ], [ 3, 3 ] ]
+order 64 starting: 267 groups
+order 64: weakened (omit Aut p-group)=53, full=34, tested=34, skipped=0, gaps=
+[ [ 2, 5 ], [ 3, 7 ], [ 4, 11 ], [ 5, 8 ], [ 6, 3 ] ]
+order 27 starting: 5 groups
+order 27: weakened (omit Aut p-group)=0, full=0, tested=0, skipped=0, gaps=
+[  ]
+order 27: vacuous (no verified instances)
+order 81 starting: 15 groups
+order 81: weakened (omit Aut p-group)=2, full=0, tested=0, skipped=0, gaps=
+[  ]
+order 81: vacuous (no verified instances)
+order 243 starting: 67 groups
+order 243: weakened (omit Aut p-group)=12, full=0, tested=0, skipped=0, gaps=
+[  ]
+order 243: vacuous (no verified instances)
+order 729 starting: 504 groups
+order 729: weakened (omit Aut p-group)=70, full=0, tested=0, skipped=3, gaps=
+[  ]
+order 729: vacuous (no verified instances)
+order 125 starting: 5 groups
+order 125: weakened (omit Aut p-group)=0, full=0, tested=0, skipped=0, gaps=
+[  ]
+order 125: vacuous (no verified instances)
+order 625 starting: 15 groups
+order 625: weakened (omit Aut p-group)=2, full=0, tested=0, skipped=0, gaps=
+[  ]
+order 625: vacuous (no verified instances)
+order 128 starting: 2328 groups
+order 128: weakened (omit Aut p-group)=300, full=213, tested=172, skipped=
+41, gaps=[ [ 2, 6 ], [ 3, 20 ], [ 4, 32 ], [ 5, 24 ], [ 6, 59 ], [ 7, 19 ], 
+  [ 8, 10 ], [ 9, 2 ] ]
+Totals [weakened,full,tested,skipped]=[ 452, 255, 214, 44 ], elapsed ms=205699
+SCREEN PASS

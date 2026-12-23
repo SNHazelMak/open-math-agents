@@ -1,0 +1,4 @@
+SELFTEST OK
+Scanning order 8 (5)
+Order 8 full=1 weakened-only=0 skipped=0
+SCREEN FAIL SmallGroup[ 8, 3 ] ranks [ 2, 2 ] |Aut|=8

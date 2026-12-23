@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rank_mono",
+    "sourceGen": 26,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Strengthen the bound to a(P)+1 ≤ a(Aut P). SCREEN FAIL on SmallGroup(8,3), ranks [2,2]. Original SCREEN PASS in 576 seconds: 810 full instances (1 equality, 809 strict), 843 weakened instances including 33 additional cases, 1781 skipped. Full hypothesis vacuous among tested groups of orders 27, 81, 243, 125 and 625.",
+    "screenTail": "62459\nScanning order 125 (5)\n125: full=0 weakened-only=1 skipped=1 abelian=3 non-p not sampled=\n0 elapsed ms=562545\nOrder 125: vacuous full hypothesis\nScanning order 625 (15)\n625: full=0 weakened-only=3 skipped=7 abelian=5 non-p not sampled=\n0 elapsed ms=563306\nOrder 625: vacuous full hypothesis\nFull=856 equality=1 strict=855 weakened (drop Aut p-group)=889 additional=\n33 skipped=1734\nSCREEN PASS\n"
+  },
+  {
+    "id": "rank_strict_of_abelian_factor",
+    "sourceGen": 26,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Strengthen the required rank increase from at least 1 to at least 2. SCREEN FAIL on SmallGroup(16,11): ranks 3 and 4. Original SCREEN PASS in 158.3 seconds: 452 weakened instances (omit Aut p-group), 255 full instances, 227 tested, 28 skipped on budget. Odd-prime full hypotheses were vacuous.",
+    "screenTail": "t Aut p-group)=2, full=0, tested=0, skipped=0, gaps=\n[  ]\norder 625: vacuous (no verified instances)\norder 128 starting: 2328 groups\norder 128: weakened (omit Aut p-group)=300, full=213, tested=172, skipped=\n41, gaps=[ [ 2, 6 ], [ 3, 20 ], [ 4, 32 ], [ 5, 24 ], [ 6, 59 ], [ 7, 19 ], \n  [ 8, 10 ], [ 9, 2 ] ]\nTotals [weakened,full,tested,skipped]=[ 452, 255, 214, 44 ], elapsed ms=205699\nSCREEN PASS\n"
+  },
+  {
+    "id": "normal_max_unique",
+    "sourceGen": 26,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Replace |S| > p with |S| >= p, leaving all other hypotheses unchanged. SCREEN FAIL on SmallGroup(8,3): |S|=2, |M|=|C_P(M)|=4, two distinct normal maxima. Original SCREEN PASS in 413 seconds: 3,276 groups scanned, zero skipped, one Edge group satisfying SLeFrat, zero full-hypothesis instances (vacuous). Dropping rank equality yielded 1,717 groups, 5,869 eligible ordered pairs and 520 groups violating uniqueness.",
+    "screenTail": "paut := 30,\n  scanned := 504,\n  skipped := 0,\n  towers := 0,\n  weak := 28,\n  weakBad := 1,\n  weakPairs := 43 ) elapsed ms=380994\nTOTAL rec(\n  edge := 1,\n  frat := 2816,\n  full := 0,\n  multi := 1,\n  pTowers := 1,\n  pairs := 0,\n  paut := 2126,\n  scanned := 3276,\n  skipped := 0,\n  towers := 1,\n  weak := 1717,\n  weakBad := 520,\n  weakPairs := 5869 )\nvacuous: zero full-hypothesis instances\nSCREEN PASS\n"
+  },
+  {
+    "id": "big_contra",
+    "sourceGen": 26,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Replace strict centralizer containment in BigCent by non-strict containment at both levels, leaving UniqAbove unchanged. Both runs tested 3,276 groups, skipped zero, and finished in about 364 seconds. Original SCREEN PASS (vacuous: zero full instances); dropping the BigCent pair gives one instance. Mutant SCREEN FAIL on SmallGroup(8,3), D8.",
+    "screenTail": "0, 0 ] elapsed ms 25230\nstarting order 729 (504)\norder 729: [ 11, 60, 403, 30, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 73272\nstarting order 128 (2328)\norder 128: [ 15, 256, 175, 1882, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 310285\ntotals [ 75, 385, 690, 2125, 0, 0, 0, 0, 0, 0, 0, 1 ] full=\n0 weakened (omit BigCent pair)=1 skipped=0 mutant (BigCent >=)=1\nvacuous: zero full-hypothesis instances\nSCREEN PASS\n"
+  },
+  {
+    "id": "noDrop_bigCentralizer",
+    "sourceGen": 26,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Relax both Edge conditions while retaining nonabelian p-groups P and Aut(P) and all other hypotheses; strengthen the bound to p|P|+1 ≤ |Aut(P)|. SCREEN FAIL at SmallGroup(16,4): 33 > 32. Both runs examined 3,276 groups, skipped zero. Full hypotheses vacuous, including after dropping Edge(Aut P) alone. All 351 weakened cases satisfied the original bound. SCREEN PASS in 277s; mutant rejected in 276s.",
+    "screenTail": "lters=\n0 weakened=351 full=0 failures=0 seconds=256\norder 125 cumulative: seen=3261 skipped=0 Edge(P) after centre filters=\n0 weakened=351 full=0 failures=0 seconds=256\norder 625 cumulative: seen=3276 skipped=0 Edge(P) after centre filters=\n0 weakened=351 full=0 failures=0 seconds=256\nDrop Edge(Aut P) only: 0; relax both edges: 351 (original bound violated: 0)\nFull hypotheses: vacuous\nSCREEN PASS\n"
+  },
+  {
+    "id": "jordan_center",
+    "sourceGen": 26,
+    "writer": "gpt-6.3-astra",
+    "writerOk": true,
+    "screen": "pass",
+    "mutant": "fail",
+    "verdict": "PASS",
+    "mutantClaim": "Retain all local hypotheses and require Aut(P) to be a p-group, but omit rank equality, Edge(Aut P), and order equality. Both runs scanned 3276 groups with zero skips. Full screen PASS (vacuous; dropping order equality alone also yielded zero). Weakened hypotheses: 351 instances, 343 successes, 8 counterexamples. Mutant FAIL at SmallGroup(32,35), whose centre has order 4 and automorphism centre order 2. Screen and mutant took 261 and 273 seconds respectively.",
+    "screenTail": "\n0 full=0 seconds=229\nStarting order 729\nThrough 729 scanned=3276 skipped=0 weak=351 weakWithEdge=0 dropSizeOnly=\n0 full=0 seconds=260\nWeak = retain both centre/Frattini tests, nonabelian P, p-group Aut, large Z(P\\\n), unique normal maximum and strict centralizer; omit order and tower rank/sec\\\nond-edge constraints. Weak hits=343 misses=8\nFull hypotheses vacuous among completed groups.\nSCREEN PASS\n"
+  }
+]

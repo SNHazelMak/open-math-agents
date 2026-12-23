@@ -1,0 +1,32 @@
+SELFTEST OK
+rank, centralizer and uniqueness controls OK
+bins: abelian, not SFrat, not pAut, rank change, Aut abelian/not SFrat, not pA\
+ut2, rank2 change, not Uniq, no Big pair or mutant, full, skipped, mutant only
+starting order 8 (5)
+two edges [ 8, 3 ] sizes [ 8, 8, 8 ] rank 2 Big/Uniq/weakBig 
+[ false, true, true ] [ false, true, true ]
+order 8: [ 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ] elapsed ms 190
+starting order 16 (14)
+order 16: [ 5, 2, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 661
+starting order 32 (51)
+order 32: [ 7, 9, 8, 27, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 3711
+starting order 64 (267)
+order 64: [ 11, 44, 32, 180, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 22664
+starting order 27 (5)
+order 27: [ 3, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 22740
+starting order 81 (15)
+order 81: [ 5, 2, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 23214
+starting order 243 (67)
+order 243: [ 7, 10, 50, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 25989
+starting order 125 (5)
+order 125: [ 3, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 26063
+starting order 625 (15)
+order 625: [ 5, 2, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 26513
+starting order 729 (504)
+order 729: [ 11, 60, 403, 30, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 69706
+starting order 128 (2328)
+order 128: [ 15, 256, 175, 1882, 0, 0, 0, 0, 0, 0, 0, 0 ] elapsed ms 303231
+totals [ 75, 385, 690, 2125, 0, 0, 0, 0, 0, 0, 0, 1 ] full=
+0 weakened (omit BigCent pair)=1 skipped=0 mutant (BigCent >=)=1
+vacuous: zero full-hypothesis instances
+SCREEN FAIL BigCent >= witness [ 8, 3 ]

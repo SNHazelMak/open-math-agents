@@ -1,0 +1,6 @@
+SELFTEST OK
+order 8 starting: 5 groups
+order 8: weakened (omit Aut p-group)=0, full=0, tested=0, skipped=0, gaps=[  ]
+order 8: vacuous (no verified instances)
+order 16 starting: 14 groups
+SCREEN FAIL SmallGroup [ 16, 11 ] ranks [ 3, 4 ] required gap 2

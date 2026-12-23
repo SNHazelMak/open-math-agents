@@ -1,0 +1,42 @@
+SELFTEST OK
+Scanning order 8 (5)
+8: full=1 weakened-only=1 skipped=0 abelian=3 non-p not sampled=0 elapsed ms=
+85
+Scanning order 16 (14)
+16: full=7 weakened-only=2 skipped=0 abelian=5 non-p not sampled=0 elapsed ms=
+756
+Scanning order 32 (51)
+32: full=33 weakened-only=4 skipped=0 abelian=7 non-p not sampled=
+7 elapsed ms=4182
+Scanning order 64 (267)
+64: full=206 weakened-only=4 skipped=5 abelian=11 non-p not sampled=
+41 elapsed ms=31609
+Scanning order 128 (2328)
+128: full=606 weakened-only=4 skipped=1684 abelian=6 non-p not sampled=
+28 elapsed ms=472000
+Scanning order 27 (5)
+27: full=0 weakened-only=2 skipped=0 abelian=3 non-p not sampled=0 elapsed ms=
+472171
+Order 27: vacuous full hypothesis
+Scanning order 81 (15)
+81: full=0 weakened-only=4 skipped=0 abelian=5 non-p not sampled=6 elapsed ms=
+472682
+Order 81: vacuous full hypothesis
+Scanning order 243 (67)
+243: full=0 weakened-only=4 skipped=1 abelian=7 non-p not sampled=
+55 elapsed ms=476730
+Order 243: vacuous full hypothesis
+Scanning order 729 (504)
+729: full=3 weakened-only=4 skipped=36 abelian=11 non-p not sampled=
+450 elapsed ms=562459
+Scanning order 125 (5)
+125: full=0 weakened-only=1 skipped=1 abelian=3 non-p not sampled=
+0 elapsed ms=562545
+Order 125: vacuous full hypothesis
+Scanning order 625 (15)
+625: full=0 weakened-only=3 skipped=7 abelian=5 non-p not sampled=
+0 elapsed ms=563306
+Order 625: vacuous full hypothesis
+Full=856 equality=1 strict=855 weakened (drop Aut p-group)=889 additional=
+33 skipped=1734
+SCREEN PASS

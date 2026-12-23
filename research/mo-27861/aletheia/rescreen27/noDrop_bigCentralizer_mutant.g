@@ -1,10 +1,7 @@
 Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/screenlib.g");; ScreenSelfTest();
 
-# False strengthened bound on the weakened controls: p^2 |P| < |Aut(P)|.
-NDBCmutant := true;;
-
-# Recover every maximum of P. For a successor we only need the rank
-# capped at a(P)+1: one larger elementary subgroup disproves equality.
+# Recover every maximum of P. For a successor, stop at any witness
+# above a(P): one larger elementary subgroup disproves equality.
 NDBCmaxima := function(g,p,limit,deadline)
   local best,seen,visit;
   best := [];
@@ -78,12 +75,12 @@ NDBCtest := function(g,p,deadline)
 end;;
 
 NDBCscan := function()
-  local start,stop,n,p,i,deadline,r,weak,full,edge,skipped,total,
-        bad,first,wrong,id;
+  local start,stop,n,p,i,deadline,r,weak,full,edge,oneEdge,skipped,total,
+        bad,first,wrong,id,weakBad;
   start := NanosecondsSinceEpoch();
   stop := start + 760*10^9;
   total := 0; weak := 0; full := 0; skipped := 0; edge := 0;
-  bad := 0; first := "";
+  bad := 0; weakBad := 0; oneEdge := 0; first := "";
   for n in [8,16,32,64,128,27,81,243,729,125,625] do
     p := SmallestRootInt(n);
     for i in [1..NrSmallGroups(n)] do
@@ -100,13 +97,15 @@ NDBCscan := function()
       if r.edge then edge := edge+1; fi;
       if not r.weak then continue; fi;
       weak := weak+1;
+      if r.edge then oneEdge := oneEdge+1; fi;
+      if n > r.na then weakBad := weakBad+1; fi;
       if r.full then full := full+1; fi;
       id := Concatenation("SmallGroup(",String(n),",",String(i),
           ") |Aut|=",String(r.na)," a(P)=",String(r.rank),
           " Aut rank witness=",String(r.rankCap)," full=",String(r.full));
       if weak <= 3 or r.full then Print(id,"\n"); fi;
-      wrong := n > r.na;
-      if NDBCmutant then wrong := p^2*n >= r.na; fi;
+      # False variant on the weakened cohort: p |P| + 1 <= |Aut(P)|.
+      wrong := r.weak and p*n+1 > r.na;
       if wrong then
         bad := bad+1;
         if first = "" or r.full then first := id; fi;
@@ -117,6 +116,8 @@ NDBCscan := function()
           " full=",full," failures=",bad," seconds=",
           QuoInt(NanosecondsSinceEpoch()-start,10^9),"\n");
   od;
+  Print("Drop Edge(Aut P) only: ",oneEdge,
+        "; relax both edges: ",weak," (original bound violated: ",weakBad,")\n");
   if full = 0 then Print("Full hypotheses: vacuous\n"); fi;
   if weak = 0 then ScreenFail("No weakened controls"); fi;
   if bad > 0 then ScreenFail(first); fi;

@@ -1,0 +1,39 @@
+SELFTEST OK
+Starting order 8
+Through 8 scanned=5 skipped=0 weak=0 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=0
+Starting order 16
+Through 16 scanned=19 skipped=0 weak=1 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=0
+Starting order 32
+Through 32 scanned=70 skipped=0 weak=5 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=1
+Starting order 64
+Through 64 scanned=337 skipped=0 weak=34 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=12
+Starting order 27
+Through 27 scanned=342 skipped=0 weak=34 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=12
+Starting order 81
+Through 81 scanned=357 skipped=0 weak=34 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=12
+Starting order 243
+Through 243 scanned=424 skipped=0 weak=34 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=14
+Starting order 125
+Through 125 scanned=429 skipped=0 weak=34 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=14
+Starting order 625
+Through 625 scanned=444 skipped=0 weak=34 weakWithEdge=0 dropSizeOnly=0 full=
+0 seconds=14
+Starting order 128
+Through 128 scanned=2772 skipped=0 weak=348 weakWithEdge=0 dropSizeOnly=
+0 full=0 seconds=229
+Starting order 729
+Through 729 scanned=3276 skipped=0 weak=351 weakWithEdge=0 dropSizeOnly=
+0 full=0 seconds=260
+Weak = retain both centre/Frattini tests, nonabelian P, p-group Aut, large Z(P\
+), unique normal maximum and strict centralizer; omit order and tower rank/sec\
+ond-edge constraints. Weak hits=343 misses=8
+Full hypotheses vacuous among completed groups.
+SCREEN PASS
