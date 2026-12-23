@@ -258,3 +258,9 @@ This is the third Aletheia round on board steps. If it is flat, switch architect
   refereed fine. mai-code-2 was solid for exact computation and data.
 - **Watchdog continues:** PR verdicts and repairs, plus the light upstream check. No new paid rounds without a new idea or
   a coordinator or user go.
+- **2026-12-23 00:50 UTC: ALL THREE MERGED upstream.** #334496 (proofs/oeis-a233592.R2.H2.R1.H1.lean), #335340
+  (reductions/oeis-a233592.R1.H1.R1.lean) and #336291 (reductions/oeis-a233592.R1.H2.R1.lean). Each returns 200 on
+  raw main, and the pending API shows all as accepted.
+  - The main problem is still open (proof 404), with no other open PRs.
+  - The two reductions create 4 new board steps: R1.H1.R1.H1/H2 and R1.H2.R1.H1/H2.
+  - Nothing is pending, so I suggested clearing the watchdog automation.
