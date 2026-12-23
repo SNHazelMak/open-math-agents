@@ -1,0 +1,15 @@
+FAIL (a) D8 2 4 6 0 0
+FAIL (a) D8 1 2 3 1 1
+FAIL (a) D8 2 4 6 0 0
+FAIL (a) D8 2 1 1 1 2
+FAIL (a) D8 2 2 3 2 1
+FAIL (c) D8 2 2 3
+FAIL (a) Q8 1 2 2 1 1
+FAIL (a) Q8 1 2 2 1 1
+FAIL (a) Q8 2 2 2 2 1
+FAIL (a) Q8 2 2 2 2 2
+FAIL (a) Q8 1 2 2 1 1
+FAIL (a) Q8 1 2 2 1 1
+p=2 {'tests': 525, 'a_ok': 514, 'b_ok': 525, 'c_eq': 288, 'c_ok': 287, 'd_tests': 222, 'd_ok': 222, 'maxrank_eq_h': 173, 'nontriv': 209, 'eq_pos': 72}
+p=3 {'tests': 135, 'a_ok': 135, 'b_ok': 135, 'c_eq': 96, 'c_ok': 96, 'd_tests': 81, 'd_ok': 81, 'maxrank_eq_h': 69, 'nontriv': 63, 'eq_pos': 36}
+p=5 {'tests': 30, 'a_ok': 30, 'b_ok': 30, 'c_eq': 25, 'c_ok': 25, 'd_tests': 24, 'd_ok': 24, 'maxrank_eq_h': 24, 'nontriv': 7, 'eq_pos': 7}

@@ -1,0 +1,5 @@
+Cygwin_PID=46806
+keys [ "generators", "complement", "cocycleToList", "listToCocycle", "complementGens", "cocycleToComplement", "complementToCocycle", "oneCoboundaries", "oneCocycles", "isSplitExtension", "factorGens" ]
+Z1 2 B1 2
+Z1 centre 4 B1 1
+API OK

@@ -1,0 +1,88 @@
+Cygwin_PID=46914
+Syntax warning: Unbound global variable in A5_fixdim.g:43
+  A := AutomorphismGroup(P);
+  ^
+Syntax warning: Unbound global variable in A5_fixdim.g:44
+  Y := SylowSubgroup(A, p);
+                     ^
+Syntax warning: Unbound global variable in A5_fixdim.g:45
+  DM := Subgroup(Y, Filtered(GeneratorsOfGroup(Y), x -> true));
+  ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:47
+  elts := Filtered(AsList(Y), a ->
+  ^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:50
+  return Group(elts);
+               ^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:82
+    op := Filtered(AsList(R), x -> Order(x) = p);
+    ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:83
+    Print("  C>M |C/M|=", Size(R), " #order-p elts in C/M=", Length(op), "\n")\
+;
+                                                                    ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:90
+    outs := Filtered(AsList(W), w -> Order(w) = p and not w in R);
+    ^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:91
+    if outs = [] then
+       ^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:95
+    w := outs[1];
+         ^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:100
+    x0 := fail;
+    ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:101
+    for m in AsList(M) do
+        ^
+Syntax warning: Unbound global variable in A5_fixdim.g:102
+      if Order(m * x) = p then x0 := m * x; break; fi;
+                               ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:104
+    if x0 = fail then
+       ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:108
+    x := x0;
+         ^^
+Syntax warning: Unbound global variable in A5_fixdim.g:113
+    DispS := Filtered(DM, d -> Image(d, x) / x in S);
+    ^^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:117
+          " |dispS|=", Length(DispS), " |Fix|=", Length(Fix),
+                              ^^^^^
+Syntax warning: Unbound global variable in A5_fixdim.g:118
+          " equalS=", Length(Fix) = Length(DispS), "\n");
+                                           ^^^^^
+BEGIN FIXDIM
+EDGE [ 27, 3 ] a=2 r=1 d=2 nNormMax=4 |Aut|=432
+  C=M
+  C=M
+  C=M
+  C=M
+EDGE [ 27, 4 ] a=2 r=1 d=2 nNormMax=1 |Aut|=54
+  C=M
+EDGE [ 81, 6 ] a=2 r=1 d=2 nNormMax=1 |Aut|=162
+  C>M |C/M|=3 #order-p elts in C/M=2
+  |D_M|=9 expected p^a=9
+  no H outside T
+EDGE [ 81, 7 ] a=3 r=1 d=2 nNormMax=1 |Aut|=324
+  C=M
+EDGE [ 125, 3 ] a=2 r=1 d=2 nNormMax=6 |Aut|=12000
+  C=M
+  C=M
+  C=M
+  C=M
+  C=M
+  C=M
+EDGE [ 125, 4 ] a=2 r=1 d=2 nNormMax=1 |Aut|=500
+  C=M
+EDGE [ 243, 16 ] a=3 r=1 d=2 nNormMax=1 |Aut|=1458
+  C>M |C/M|=3 #order-p elts in C/M=2
+  |D_M|=27 expected p^a=27
+  no H outside T
+EDGE [ 243, 24 ] a=2 r=1 d=2 nNormMax=1 |Aut|=486
+  C>M |C/M|=9 #order-p elts in C/M=2
+  |D_M|=9 expected p^a=9
+  no H outside T
+END FIXDIM

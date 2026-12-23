@@ -1,0 +1,38 @@
+Cygwin_PID=46877
+BEGIN H0
+COUNTER h0=2 id=[ 16, 3 ] a=3 r=2 |L0|=4 d(P/M)=1 |P/M|=2 class=2
+COUNTER h0=2 id=[ 16, 11 ] a=3 r=2 |L0|=4 d(P/M)=1 |P/M|=2 class=2
+COUNTER h0=2 id=[ 16, 11 ] a=3 r=2 |L0|=4 d(P/M)=1 |P/M|=2 class=2
+COUNTER h0=2 id=[ 16, 13 ] a=2 r=1 |L0|=2 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=2 id=[ 16, 13 ] a=2 r=1 |L0|=2 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=2 id=[ 16, 13 ] a=2 r=1 |L0|=2 d(P/M)=2 |P/M|=4 class=2
+SCAN 16 trivial-action extending pairs=7 counters=6
+COUNTER h0=2 id=[ 32, 5 ] a=3 r=2 |L0|=4 d(P/M)=1 |P/M|=4 class=2
+COUNTER h0=3 id=[ 32, 22 ] a=4 r=3 |L0|=8 d(P/M)=1 |P/M|=2 class=2
+COUNTER h0=4 id=[ 32, 24 ] a=3 r=2 |L0|=4 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=4 id=[ 32, 25 ] a=3 r=2 |L0|=4 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=4 id=[ 32, 25 ] a=3 r=2 |L0|=4 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=4 id=[ 32, 28 ] a=3 r=2 |L0|=4 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=4 id=[ 32, 28 ] a=3 r=2 |L0|=4 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=4 id=[ 32, 28 ] a=3 r=2 |L0|=4 d(P/M)=2 |P/M|=4 class=2
+SCAN 32 trivial-action extending pairs=35 counters=34
+COUNTER h0=2 id=[ 64, 29 ] a=3 r=2 |L0|=4 d(P/M)=1 |P/M|=8 class=2
+COUNTER h0=6 id=[ 64, 58 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=6 id=[ 64, 61 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=6 id=[ 64, 62 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=6 id=[ 64, 66 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=6 id=[ 64, 67 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=6 id=[ 64, 67 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+COUNTER h0=6 id=[ 64, 69 ] a=4 r=3 |L0|=8 d(P/M)=2 |P/M|=4 class=2
+SCAN 64 trivial-action extending pairs=177 counters=176
+SCAN 27 trivial-action extending pairs=5 counters=0
+COUNTER h0=2 id=[ 81, 3 ] a=3 r=2 |L0|=9 d(P/M)=1 |P/M|=3 class=2
+COUNTER h0=2 id=[ 81, 12 ] a=3 r=2 |L0|=9 d(P/M)=1 |P/M|=3 class=2
+COUNTER h0=2 id=[ 81, 12 ] a=3 r=2 |L0|=9 d(P/M)=1 |P/M|=3 class=2
+COUNTER h0=2 id=[ 81, 12 ] a=3 r=2 |L0|=9 d(P/M)=1 |P/M|=3 class=2
+COUNTER h0=2 id=[ 81, 12 ] a=3 r=2 |L0|=9 d(P/M)=1 |P/M|=3 class=2
+COUNTER h0=2 id=[ 81, 13 ] a=3 r=2 |L0|=9 d(P/M)=1 |P/M|=3 class=2
+COUNTER h0=2 id=[ 81, 14 ] a=2 r=1 |L0|=3 d(P/M)=2 |P/M|=9 class=2
+COUNTER h0=2 id=[ 81, 14 ] a=2 r=1 |L0|=3 d(P/M)=2 |P/M|=9 class=2
+SCAN 81 trivial-action extending pairs=11 counters=10
+END H0

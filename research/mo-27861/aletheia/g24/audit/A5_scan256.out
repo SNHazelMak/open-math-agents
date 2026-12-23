@@ -1,0 +1,188 @@
+Cygwin_PID=47021
+BEGIN 256 1 56092
+CAND 42 d=2 r=2 a>=5 b=1 needB=2 |Z|=3 class=4
+CAND 43 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 44 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 46 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 47 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 48 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 52 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 55 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 64 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 64 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 65 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 65 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 66 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 66 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 67 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 67 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 68 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 68 a=4 sylRank=5 sylLog=11 autLog=11
+PROGRESS i=68 cand=13 aut=5 eq=0 ms=3344
+CAND 72 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 72 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 73 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 73 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 74 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 74 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 75 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 75 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 76 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 76 a=4 sylRank=5 sylLog=11 autLog=11
+PROGRESS i=76 cand=18 aut=10 eq=0 ms=5156
+CAND 93 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 95 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 95 a=4 sylRank=7 sylLog=12 autLog=12
+CAND 98 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 98 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 104 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 104 a=4 sylRank=6 sylLog=12 autLog=12
+CAND 172 d=2 r=2 a>=4 b=3 needB=2 |Z|=3 class=3
+AUT 172 a=4 sylRank=7 sylLog=12 autLog=12
+CAND 173 d=2 r=2 a>=4 b=3 needB=2 |Z|=3 class=3
+AUT 173 a=4 sylRank=7 sylLog=12 autLog=12
+PROGRESS i=173 cand=24 aut=15 eq=0 ms=9656
+CAND 176 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 178 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 179 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 180 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 181 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 182 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 187 d=2 r=2 a>=4 b=2 needB=2 |Z|=4 class=3
+AUT 187 a=4 sylRank=6 sylLog=11 autLog=11
+CAND 188 d=2 r=2 a>=4 b=3 needB=2 |Z|=3 class=3
+AUT 188 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 189 d=2 r=2 a>=4 b=3 needB=2 |Z|=3 class=3
+AUT 189 a=4 sylRank=6 sylLog=11 autLog=11
+CAND 190 d=2 r=2 a>=4 b=2 needB=2 |Z|=4 class=3
+AUT 190 a=4 sylRank=6 sylLog=11 autLog=11
+CAND 191 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 192 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 193 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 201 d=2 r=2 a>=5 b=2 needB=2 |Z|=2 class=4
+AUT 201 a=5 sylRank=6 sylLog=11 autLog=11
+PROGRESS i=201 cand=38 aut=20 eq=0 ms=11984
+CAND 202 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 202 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 203 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 203 a=4 sylRank=6 sylLog=11 autLog=11
+CAND 204 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 204 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 218 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 218 a=4 sylRank=6 sylLog=13 autLog=13
+CAND 219 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 219 a=4 sylRank=6 sylLog=13 autLog=13
+PROGRESS i=219 cand=43 aut=25 eq=0 ms=14890
+CAND 220 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 220 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 221 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 221 a=4 sylRank=5 sylLog=13 autLog=13
+CAND 222 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 222 a=4 sylRank=5 sylLog=13 autLog=13
+CAND 223 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 223 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 224 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 224 a=4 sylRank=5 sylLog=11 autLog=11
+PROGRESS i=224 cand=48 aut=30 eq=0 ms=17719
+CAND 225 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 225 a=4 sylRank=7 sylLog=12 autLog=12
+CAND 235 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 235 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 237 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 237 a=4 sylRank=7 sylLog=12 autLog=12
+CAND 240 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 241 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 242 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 242 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 243 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 243 a=4 sylRank=5 sylLog=11 autLog=11
+PROGRESS i=243 cand=55 aut=35 eq=0 ms=20578
+CAND 248 d=2 r=2 a>=4 b=2 needB=2 |Z|=3 class=4
+AUT 248 a=4 sylRank=6 sylLog=12 autLog=12
+CAND 249 d=2 r=2 a>=4 b=2 needB=2 |Z|=3 class=4
+AUT 249 a=4 sylRank=6 sylLog=12 autLog=12
+CAND 250 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 250 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 251 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 251 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 252 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 252 a=4 sylRank=5 sylLog=12 autLog=12
+PROGRESS i=252 cand=60 aut=40 eq=0 ms=23203
+CAND 253 d=2 r=2 a>=4 b=3 needB=2 |Z|=2 class=4
+AUT 253 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 270 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 271 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 273 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 275 d=2 r=2 a>=4 b=1 needB=2 |Z|=3 class=4
+CAND 292 d=2 r=2 a>=5 b=2 needB=2 |Z|=2 class=4
+AUT 292 a=5 sylRank=6 sylLog=12 autLog=12
+CAND 293 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 293 a=4 sylRank=7 sylLog=13 autLog=13
+CAND 294 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 294 a=4 sylRank=7 sylLog=13 autLog=13
+CAND 295 d=2 r=2 a>=5 b=2 needB=2 |Z|=2 class=4
+AUT 295 a=5 sylRank=9 sylLog=13 autLog=13
+PROGRESS i=295 cand=69 aut=45 eq=0 ms=27000
+CAND 296 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 296 a=4 sylRank=9 sylLog=13 autLog=13
+CAND 297 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 297 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 308 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 308 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 309 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 309 a=4 sylRank=5 sylLog=11 autLog=11
+CAND 310 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 310 a=4 sylRank=5 sylLog=11 autLog=11
+PROGRESS i=310 cand=74 aut=50 eq=0 ms=29781
+CAND 312 d=2 r=2 a>=5 b=2 needB=2 |Z|=2 class=4
+AUT 312 a=5 sylRank=6 sylLog=12 autLog=12
+CAND 313 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 313 a=4 sylRank=7 sylLog=12 autLog=12
+CAND 314 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 314 a=4 sylRank=9 sylLog=12 autLog=12
+CAND 315 d=2 r=2 a>=4 b=2 needB=2 |Z|=2 class=4
+AUT 315 a=4 sylRank=5 sylLog=12 autLog=12
+CAND 322 d=2 r=2 a>=4 b=2 needB=2 |Z|=4 class=3
+AUT 322 a=4 sylRank=6 sylLog=10 autLog=10
+PROGRESS i=322 cand=79 aut=55 eq=0 ms=32250
+CAND 332 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 340 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 342 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 363 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 390 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 391 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 392 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 396 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 400 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 416 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 418 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 422 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 423 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 473 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 475 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 477 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 486 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 490 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 492 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 496 d=2 r=2 a>=4 b=1 needB=2 |Z|=2 class=5
+CAND 1089 d=3 r=2 a>=6 b=4 needB=4 |Z|=2 class=3
+AUT 1089 a=6 sylRank=7 sylLog=15 autLog=16
+CAND 1529 d=3 r=2 a>=6 b=3 needB=4 |Z|=2 class=3
+CAND 1535 d=3 r=2 a>=6 b=3 needB=4 |Z|=2 class=3
+WALK i=4000 r2=3763 cand=102 ms=244672
+CAND 4487 d=3 r=2 a>=6 b=2 needB=4 |Z|=2 class=4
+CAND 5675 d=3 r=2 a>=6 b=2 needB=4 |Z|=2 class=4
+WALK i=8000 r2=7078 cand=104 ms=430484
+WALK i=12000 r2=10860 cand=104 ms=445765
+WALK i=16000 r2=14461 cand=104 ms=462672
+WALK i=20000 r2=18263 cand=104 ms=480500
+WALK i=24000 r2=22207 cand=104 ms=498281
+WALK i=28000 r2=25503 cand=104 ms=516594
+WALK i=32000 r2=29446 cand=104 ms=531406
+WALK i=36000 r2=33446 cand=104 ms=546844
+WALK i=40000 r2=37446 cand=104 ms=562422
+WALK i=44000 r2=41446 cand=104 ms=578656
+WALK i=48000 r2=45302 cand=104 ms=594031
+WALK i=52000 r2=49302 cand=104 ms=609297
+WALK i=56000 r2=52569 cand=104 ms=627500
+TOTAL cand=104 aut=56 eq=0 ms=627906

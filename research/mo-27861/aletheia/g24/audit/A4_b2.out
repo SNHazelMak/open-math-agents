@@ -1,0 +1,28 @@
+Cygwin_PID=46641
+SELFTEST OK
+PROGRESS [ 128, 700 ] rec(
+pAut_strict := 100 )
+PROGRESS [ 128, 800 ] rec(
+nonpAut_strict := 5,
+pAut_strict := 195 )
+PROGRESS [ 128, 900 ] rec(
+abelian := 1,
+nonpAut_strict := 9,
+pAut_strict := 290 )
+PROGRESS [ 128, 1000 ] rec(
+abelian := 3,
+nonpAut_strict := 15,
+pAut_strict := 382 )
+PROGRESS [ 128, 1100 ] rec(
+abelian := 3,
+nonpAut_strict := 30,
+pAut_strict := 467 )
+PROGRESS [ 128, 1200 ] rec(
+abelian := 3,
+nonpAut_strict := 42,
+pAut_strict := 555 )
+DONE [ 128, 601, 1200, "full" ] stats=rec(
+abelian := 3,
+nonpAut_strict := 42,
+pAut_strict := 555 ) ms=161078
+SCREEN PASS

@@ -1,0 +1,26 @@
+Cygwin_PID=47202
+BEGIN WREATH
+order8 ids:
+SG8-3 |P|=8 struct=D8 d=2 r=1 a=2 dr=2 S<=Phi=true class=2
+SG8-3 not an r>=2 equality candidate
+SG8-4 |P|=8 struct=Q8 d=2 r=1 a=1 dr=2 S<=Phi=true class=2
+SG8-4 not an r>=2 equality candidate
+SG8-5 |P|=8 struct=C2 x C2 x C2 d=3 r=3 a=3 dr=9 S<=Phi=false class=1
+SG8-5 not an r>=2 equality candidate
+C2wrC4 |P|=64 struct=((C2 x C2 x C2) : C4) : C2 d=2 r=1 a=4 dr=2 S<=Phi=true class=4
+C2wrC4 not an r>=2 equality candidate
+C2wrC2 |P|=8 struct=D8 d=2 r=1 a=2 dr=2 S<=Phi=true class=2
+C2wrC2 not an r>=2 equality candidate
+V4wrC2 |P|=32 struct=(C2 x C2 x C2 x C2) : C2 d=3 r=2 a=4 dr=6 S<=Phi=true class=2
+V4wrC2 not an r>=2 equality candidate
+C3wrC3 |P|=81 struct=(C3 x C3 x C3) : C3 d=2 r=1 a=3 dr=2 S<=Phi=true class=3
+C3wrC3 not an r>=2 equality candidate
+C3wrC9 |P|=177147 struct=((((((((C9 x C3) : C3) : C3) : C3) : C3) : C3) : C3) : C3) : C3 d=2 r=1 a=9 dr=2 S<=Phi=true class=9
+C3wrC9 not an r>=2 equality candidate
+C5wrC5 |P|=15625 struct=(C5 x C5 x C5 x C5 x C5) : C5 d=2 r=1 a=5 dr=2 S<=Phi=true class=5
+C5wrC5 not an r>=2 equality candidate
+D8oQ8 |P|=32 struct=(C2 x Q8) : C2 d=4 r=1 a=2 dr=4 S<=Phi=true class=2
+D8oQ8 not an r>=2 equality candidate
+D8oD8 |P|=32 struct=(C2 x C2 x C2) : (C2 x C2) d=4 r=1 a=3 dr=4 S<=Phi=true class=2
+D8oD8 not an r>=2 equality candidate
+END WREATH

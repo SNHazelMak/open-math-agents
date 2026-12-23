@@ -1,0 +1,57 @@
+Cygwin_PID=47030
+Syntax warning: Unbound global variable in A5_local.g:103
+    P := SmallGroup(n, i);
+    ^
+Syntax warning: Unbound global variable in A5_local.g:104
+    if IsAbelian(P) then continue; fi;
+                 ^
+Syntax warning: Unbound global variable in A5_local.g:105
+    c := c + TestGroup(P, p, [n, i], doAut);
+                       ^
+BEGIN LOCAL
+RANGE 16
+CASE [ 16, 3 ] d=2 r=2 a=3 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 16, 4 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 16, 11 ] d=3 r=2 a=3 dr=6 S<=Phi=false MPhiBad=true nNormMax=2 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 16, 12 ] d=3 r=2 a=2 dr=6 S<=Phi=false MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+RANGE-DONE 16 r2groups=4
+RANGE 32
+CASE [ 32, 2 ] d=2 r=3 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 4 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 5 ] d=2 r=2 a=3 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 9 ] d=2 r=2 a=3 dr=4 S<=Phi=true MPhiBad=false nNormMax=0 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 10 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 12 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 13 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 14 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 22 ] d=3 r=3 a=4 dr=9 S<=Phi=false MPhiBad=true nNormMax=1 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 23 ] d=3 r=3 a=3 dr=9 S<=Phi=false MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 24 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 25 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=2 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 26 ] d=3 r=2 a=2 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 27 ] d=3 r=2 a=4 dr=6 S<=Phi=true MPhiBad=true nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 28 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=3 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 29 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 30 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=2 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 31 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=2 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 32 ] d=3 r=2 a=2 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 33 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 34 ] d=3 r=2 a=3 dr=6 S<=Phi=true MPhiBad=false nNormMax=4 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 35 ] d=3 r=2 a=2 dr=6 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 37 ] d=3 r=2 a=3 dr=6 S<=Phi=false MPhiBad=true nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 39 ] d=3 r=2 a=3 dr=6 S<=Phi=false MPhiBad=false nNormMax=0 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 40 ] d=3 r=2 a=3 dr=6 S<=Phi=false MPhiBad=false nNormMax=0 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 41 ] d=3 r=2 a=2 dr=6 S<=Phi=false MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=3
+CASE [ 32, 46 ] d=4 r=3 a=4 dr=12 S<=Phi=false MPhiBad=true nNormMax=2 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 32, 47 ] d=4 r=3 a=3 dr=12 S<=Phi=false MPhiBad=true nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 32, 48 ] d=4 r=2 a=3 dr=8 S<=Phi=false MPhiBad=true nNormMax=3 fiveHit=false syl=-1 EQUAL=false class=2
+RANGE-DONE 32 r2groups=29
+RANGE 27
+RANGE-DONE 27 r2groups=0
+RANGE 81
+CASE [ 81, 3 ] d=2 r=2 a=3 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 81, 4 ] d=2 r=2 a=2 dr=4 S<=Phi=true MPhiBad=false nNormMax=1 fiveHit=false syl=-1 EQUAL=false class=2
+CASE [ 81, 12 ] d=3 r=2 a=3 dr=6 S<=Phi=false MPhiBad=true nNormMax=4 fiveHit=true syl=-1 EQUAL=false class=2
+CASE [ 81, 13 ] d=3 r=2 a=3 dr=6 S<=Phi=false MPhiBad=true nNormMax=1 fiveHit=true syl=-1 EQUAL=false class=2
+RANGE-DONE 81 r2groups=4
+END LOCAL

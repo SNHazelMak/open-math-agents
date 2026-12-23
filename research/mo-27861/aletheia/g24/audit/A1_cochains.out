@@ -1,0 +1,19 @@
+pid 26212 seed 27861
+E8 lines 7 scalar classes 64
+controls {'modules': 28, 'nontrivial': 28, 'pairs': 1792, 'equal': 832, 'positive_h': 768, 'split': 2480, 'split_h_pos': 2256, 'nonsplit_nonfree': 864, 'offeq_split_nonfree': 1056}
+n=1 full {'modules': 1, 'nontrivial': 0, 'pairs': 64, 'offeq_split_nonfree': 224}
+n=2 full {'modules': 8, 'nontrivial': 7, 'pairs': 512, 'offeq_split_nonfree': 896}
+n=3 full {'modules': 120, 'nontrivial': 119, 'pairs': 7680, 'offeq_split_nonfree': 26880}
+n=4 full {'modules': 6112, 'nontrivial': 6111, 'pairs': 391168, 'offeq_split_nonfree': 903168, 'equal': 10752, 'positive_h': 10752, 'split': 32256, 'split_h_pos': 32256, 'nonsplit_nonfree': 10752}
+n=5 sample {'modules': 250, 'nontrivial': 250, 'pairs': 16000, 'offeq_split_nonfree': 56000}
+n=6 sample {'modules': 250, 'nontrivial': 250, 'pairs': 16000, 'offeq_split_nonfree': 41760}
+E9 lines 4 scalar classes 27
+controls {'modules': 16, 'nontrivial': 16, 'pairs': 432, 'equal': 279, 'positive_h': 252, 'split': 288, 'split_h_pos': 252, 'nonsplit_nonfree': 288, 'offeq_split_nonfree': 162}
+n=1 full {'modules': 1, 'nontrivial': 0, 'pairs': 27, 'offeq_split_nonfree': 36}
+n=2 full {'modules': 9, 'nontrivial': 8, 'pairs': 243, 'offeq_split_nonfree': 324}
+n=3 full {'modules': 297, 'nontrivial': 296, 'pairs': 8019, 'offeq_split_nonfree': 6804, 'equal': 2592, 'positive_h': 2592, 'split': 2592, 'split_h_pos': 2592, 'nonsplit_nonfree': 2592}
+n=4 sample {'modules': 250, 'nontrivial': 250, 'pairs': 6750, 'offeq_split_nonfree': 9000}
+n=5 sample {'modules': 250, 'nontrivial': 250, 'pairs': 6750, 'offeq_split_nonfree': 9000}
+D8 lines 5 scalar classes 8
+controls {'modules': 20, 'nontrivial': 20, 'pairs': 160, 'equal': 76, 'positive_h': 68, 'split': 122, 'split_h_pos': 102, 'nonsplit_nonfree': 136, 'offeq_split_nonfree': 164}
+PASS

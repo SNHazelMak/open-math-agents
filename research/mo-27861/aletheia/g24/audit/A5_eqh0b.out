@@ -1,0 +1,12 @@
+Cygwin_PID=47484
+BEGIN EQH0B
+GROUP [ 8, 3 ] D8 a=2 sylRank=2 r=1 |Aut|=8 EQUAL=true
+  |L0|=2 extends=true trivial=true h0=1
+  |L0|=2 extends=true trivial=true h0=1
+GROUP [ 16, 3 ] (C4 x C2) : C2 a=3 sylRank=4 r=2 |Aut|=32 EQUAL=false
+  |L0|=4 extends=true trivial=true h0=2
+GROUP [ 256, 328 ] ((((C16 : C2) : C2) : C2) : C2) : 1 a=5 sylRank=5 r=1 |Aut|=4096 EQUAL=true
+  |L0|=16 extends=true trivial=false h0=1
+  |L0|=16 extends=true trivial=false h0=1
+GROUP [ 256, 330 ] ((((C16 : C2) : C2) : C2) : C2) : 1 a=5 sylRank=5 r=1 |Aut|=4096 EQUAL=true
+END EQH0B

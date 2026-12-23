@@ -1,0 +1,6 @@
+SELFTEST OK
+CONTROLS OK
+order 16: tested r=1: 5  r>=2: 4  (time 0s)
+order 32: tested r=1: 15  r>=2: 29  (time 8s)
+order 64: tested r=1: 48  r>=2: 208  (time 93s)
+SCREEN FAIL [n,i]=[ 81, 6 ] a(P)=2 hasAbFactor=false a(Q)=2 < required 3

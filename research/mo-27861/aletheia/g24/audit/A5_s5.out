@@ -1,0 +1,14 @@
+Cygwin_PID=47147
+BEGIN S5
+GROUP [ 81, 6 ] p=3 aElem=2 r=1
+  |M|=9 |W|=9 structW=C9 cyclic=true #ord-p=2 |C/M|=3
+  k=2 phi-hom=true phi(x)=true fixesM=true order-x-image=true
+GROUP [ 81, 7 ] p=3 aElem=3 r=1
+GROUP [ 243, 16 ] p=3 aElem=3 r=1
+  |M|=27 |W|=9 structW=C9 cyclic=true #ord-p=2 |C/M|=3
+  k=2 phi-hom=true phi(x)=true fixesM=true order-x-image=true
+GROUP [ 243, 24 ] p=3 aElem=2 r=1
+  |M|=9 |W|=27 structW=C27 cyclic=true #ord-p=2 |C/M|=9
+  k=3 phi-hom=true phi(x)=true fixesM=true order-x-image=true
+GROUP [ 27, 3 ] p=3 aElem=2 r=1
+END S5

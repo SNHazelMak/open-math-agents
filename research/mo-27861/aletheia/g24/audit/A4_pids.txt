@@ -1,0 +1,6 @@
+A4 launched 2026-12-23 ~11:50: powershell PIDs s1 34788 b1 37864 b2 40428 b3 14776 b4 14708 c1 27276 c2 40096; cygwin PIDs in first line of each A4_*.out
+l2p 26332
+l2p-rerun 32880
+d1 4724
+d2 40828
+l2p-rerun2 30340

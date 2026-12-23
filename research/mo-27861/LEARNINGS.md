@@ -589,3 +589,15 @@ Coordinator request (2026-12-23): mechanically screen Lp5b's r≥2 sub-lemmas, c
 The equality-locus lemmas themselves (realization rule, uniqueness, (5)) are vacuous on small data. Only 4 nonabelian instances exist up to 2187, all with r = 1, so they rely on audit A5's constructions.
 
 Literature check (2026-12-23, ahead of the daily slot): the MO 27861 thread is still open. Its 4 answers are computational: stable groups up to 511, and the 16#5 blow-up. The arXiv search (automorphism tower / periodic / p-group, 2024–2026) found only unrelated tower results: a LatAut tower (2605.21025) and a κ⁺-length centerless tower (2609.12010). No prior statement of "Aut^n P ≅ P ⇒ Aut P ≅ P for finite p-groups", for or against. Audit A6 is doing a deeper check.
+
+## Audit of Lp5b (run 9e904056, 1,493 cr; 2026-12-23): 5 correct + 1 fixable, so CLEAN after a one-line patch
+
+Six adversarial auditors from four model families, each from a fresh context and each covering one area:
+- **A1 (gpt, §§0–3): correct.** Independent cochain tests: 455k module/class pairs and 37.7k split restrictions at equality.
+- **A2 (opus, §§4–5): correct.** 4 cosmetic notes. Exhaustive module test over W/T → UT_n(p) on about 9k equality lines, and over 4M nonfree lines off equality, so the test discriminates.
+- **A3 (gpt, §§6–7, Müller, global logic): correct.** Checked Müller's exact Frattini-quotient conclusion against the abstract and the zbMATH review. No circularity.
+- **A4 (opus, L2p4 second verification): correct.** GAP checked a_p(Aut P) ≥ a_p(P) on all nonabelian groups of orders 32–128, 81–729 and 625, with 0 violations. A deliberately broken lemma was caught.
+- **A5 (grok, r ≥ 2 constructions): fixable.** The §2 sentence "λ extends ⇒ h₀ = 1" is false; 16#3 has h₀ = 2. The repair uses rank equality: β = 0 gives a rank a − 1 + h₀ elementary subgroup, so h₀ ≤ 1, which is all §6 needs. I re-derived this independently. Patch: aletheia/g24/Lp5b_rev1.md. No r ≥ 2 equality edge was found (full order-256 scan, wreath and central products), so no witness and no counterexample.
+- **A6 (mai, P1 §1 + literature): correct.** 1,784 GAP-checked groups. No prior result or counterexample in the literature.
+
+Lesson: per-section adversarial auditors with GAP found the one real defect, a sentence that was false in general but repairable in context. The single-verifier Aletheia pass had missed it. The r ≥ 2 branches still rest on re-derivation only, since small data contains no instances. Lean formalisation is the remaining independent check.

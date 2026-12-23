@@ -1,0 +1,5 @@
+Read("A2_modlib2.g");;
+for W in AllSmallGroups(81) do A2Test(W,3,3); Print("PROGRESS ",IdGroup(W)," ",A2Counts,"\n"); od;
+if A2Counts[3]=0 then ScreenFail("vacuous"); fi;
+ScreenPass();
+

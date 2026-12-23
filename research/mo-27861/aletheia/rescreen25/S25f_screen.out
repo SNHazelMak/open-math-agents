@@ -1,0 +1,13 @@
+SELFTEST OK
+controls OK
+order 2^4: tested 3 groups of class >= 3
+order 2^5: tested 18 groups of class >= 3
+order 2^6: tested 139 groups of class >= 3
+order 2^7: tested 1366 groups of class >= 3
+order 3^4: tested 4 groups of class >= 3
+order 3^5: tested 32 groups of class >= 3
+order 3^6: tested 360 groups of class >= 3
+order 5^4: tested 4 groups of class >= 3
+order 5^5: tested 40 groups of class >= 3
+total tested 1966, min |A_Phi:Inn| = 2
+SCREEN PASS

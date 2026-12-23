@@ -1,0 +1,7 @@
+Cygwin_PID=46842
+M 4 S 2
+Q 2 C2
+mats [ [ [ Z(2)^0 ] ], [ [ Z(2)^0 ] ], [ [ Z(2)^0 ] ] ]
+Syntax error: expression expected in A5_h1try.g:16
+mod := GModuleByMats(mats, GF(2));
+^^^

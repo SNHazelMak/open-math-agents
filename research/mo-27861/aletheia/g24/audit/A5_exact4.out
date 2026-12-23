@@ -1,0 +1,7 @@
+Cygwin_PID=47435
+BEGIN EXACT4
+ID 201 a=5 syl=9 equal=false |Aut|=2048
+ID 292 a=5 syl=9 equal=false |Aut|=4096
+ID 295 a=5 syl=9 equal=false |Aut|=8192
+ID 312 a=5 syl=9 equal=false |Aut|=4096
+END EXACT4

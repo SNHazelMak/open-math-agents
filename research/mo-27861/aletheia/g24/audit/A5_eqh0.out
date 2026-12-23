@@ -1,0 +1,28 @@
+Cygwin_PID=47255
+Syntax warning: Unbound global variable in A5_eqh0.g:40
+  h := GroupCohomology(Q, gm, 1);
+       ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in A5_eqh0.g:71
+      for K in MaximalSubgroups(P) do
+          ^
+BEGIN EQH0
+GROUP [ 8, 4 ] Q8 d=2 r=1 a=1 sylRank=2 |Aut|=24 class=2
+GROUP [ 8, 5 ] C2 x C2 x C2 d=3 r=3 a=3 sylRank=2 |Aut|=168 class=1
+GROUP [ 256, 328 ] ((((C16 : C2) : C2) : C2) : C2) : 1 d=2 r=1 a=5 sylRank=5 |Aut|=4096 class=5
+Error, no method found! For debugging hints type ?Recovery from NoMethodFound
+Error, no 1st choice method found for `*' on 2 arguments
+*[1] g * x
+   @ A5_eqh0.g:38
+ [2] func( C[elm] )
+   @ /opt/gap-4.16.1/lib/coll.gi:729
+ [3] CallFuncList( ListOp, arg )
+   @ /opt/gap-4.16.1/lib/coll.gi:663
+ [4] List( pc, function ( x )
+      return ExponentsOfPcElement( pc, g * x * g ^ -1 ) * One( GF( p ) );
+  end )
+   @ A5_eqh0.g:38
+ [5] func( C[i] )
+   @ /opt/gap-4.16.1/lib/coll.gi:651
+...  at A5_eqh0.g:94
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

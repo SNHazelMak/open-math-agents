@@ -1,0 +1,18 @@
+Cygwin_PID=47177
+BEGIN CONSTRUCT
+known256or8-328 |P|=256 d=2 r=1 a=5 S<=Phi=true class=5 dr=2
+known256or8-330 |P|=256 d=2 r=1 a=5 S<=Phi=true class=5 dr=2
+known256or8-2 |P|=256 d=2 r=3 a=3 S<=Phi=true class=2 dr=6
+known256or8-3 |P|=256 d=2 r=3 a=3 S<=Phi=true class=3 dr=6
+known8-2 |P|=8 d=2 r=2 a=2 S<=Phi=false class=1 dr=4
+known8-3 |P|=8 d=2 r=1 a=2 S<=Phi=true class=2 dr=2
+note: C2-semidirect exponent constraints recorded in comments
+pc constructions
+Error, WreathProduct requires permgroup or group and permrep
+*[1] Error( "WreathProduct requires permgroup or group and permrep" );
+   @ /opt/gap-4.16.1/lib/gprd.gi:802
+<function "WreathProduct generic groups, no perm">( <arguments> )
+ called from read-eval loop at A5_construct.g:200
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+[1m[34m[0m[31m

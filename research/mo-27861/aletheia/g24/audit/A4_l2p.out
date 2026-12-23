@@ -1,0 +1,12 @@
+Cygwin_PID=46836
+SELFTEST OK
+C2CC [ 16, 6 ] E=4 expZ(A)=2 exp(A/A')=2
+C2CC [ 32, 17 ] E=8 expZ(A)=4 exp(A/A')=2
+C2CC [ 64, 18 ] E=4 expZ(A)=2 exp(A/A')=2
+C2CC [ 64, 28 ] E=4 expZ(A)=4 exp(A/A')=2
+C2CC [ 64, 51 ] E=16 expZ(A)=8 exp(A/A')=4
+C2CC [ 128, 130 ] E=8 expZ(A)=8 exp(A/A')=2
+C2CC [ 128, 160 ] E=32 expZ(A)=16 exp(A/A')=8
+C2CC [ 128, 842 ] E=8 expZ(A)=4 exp(A/A')=2
+L2P-CHECK count=8 bad=0
+SCREEN PASS

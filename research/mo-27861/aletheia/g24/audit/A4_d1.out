@@ -1,0 +1,9 @@
+Cygwin_PID=46798
+SELFTEST OK
+POSRHS [ 32, 42 ] [ [ 2, 1, 1, 2, 1 ], [ 2, 1, 1, 2, 1 ] ]
+POSRHS [ 32, 44 ] [ [ 2, 1, 1, 2, 1 ] ]
+BOUND1 DONE [ 32, 2 ] nonnormal-max tests=12 tight=0
+BOUND1 DONE [ 81, 3 ] nonnormal-max tests=4 tight=0
+BOUND1 DONE [ 625, 5 ] nonnormal-max tests=2 tight=0
+BOUND1 DONE [ 243, 3 ] nonnormal-max tests=23 tight=0
+SCREEN PASS

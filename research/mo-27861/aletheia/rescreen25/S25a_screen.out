@@ -1,0 +1,16 @@
+SELFTEST OK
+CONTROLS OK
+order 16: tested r=1: 5  r>=2: 4  (time 0s)
+order 32: tested r=1: 15  r>=2: 29  (time 8s)
+order 64: tested r=1: 48  r>=2: 208  (time 93s)
+order 81: tested r=1: 6  r>=2: 4  (time 95s)
+order 243: tested r=1: 20  r>=2: 40  (time 110s)
+order 625: tested r=1: 6  r>=2: 4  (time 113s)
+order 729: tested r=1: 101  r>=2: 392  (time 368s)
+order 729 groups skipped for time: 0
+TOTAL tested 882  r=1: 201  r>=2: 
+681  with abelian direct factor (strict tested): 152
+bite check [ 81, 6 ] a(P)=2 a(Q)=2 abfactor=false
+bite check [ 81, 7 ] a(P)=3 a(Q)=3 abfactor=false
+bite check [ 625, 6 ] a(P)=2 a(Q)=2 abfactor=false
+SCREEN PASS

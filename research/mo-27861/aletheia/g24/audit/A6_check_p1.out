@@ -1,0 +1,10 @@
+GAP_PID [ 2, 1 ]
+ORDER 8 eligible=1 tested=1
+ORDER 16 eligible=7 tested=7
+ORDER 32 eligible=30 tested=30
+ORDER 64 eligible=176 tested=176
+ORDER 81 eligible=176 tested=176
+ORDER 128 eligible=1784 tested=1784
+ORDER 243 eligible=1784 tested=1784
+A6_PROPAGATION_PASS 1784 1784
+DONE

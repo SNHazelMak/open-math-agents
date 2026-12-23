@@ -1,0 +1,5 @@
+SELFTEST OK
+controls OK
+order 2^4: tested 9 groups of class >= 2
+SCREEN FAIL no non-inner Phi-trivial aut for SmallGroup[ 32, 49 ] class 2 data\
+ [ 1152, 72, 16, 16 ]

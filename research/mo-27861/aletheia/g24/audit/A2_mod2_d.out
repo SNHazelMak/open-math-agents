@@ -1,0 +1,4 @@
+Cygwin_PID=47076
+SELFTEST OK
+COUNTS [triples,equality,eq-lines,offeq-nonfree,Z1>n] [ 135890, 1858, 6662, 1032822, 134032 ]
+SCREEN PASS
