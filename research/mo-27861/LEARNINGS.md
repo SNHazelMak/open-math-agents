@@ -443,3 +443,7 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
   - Rnil: gpt-6.3-astra → gpt-6.3-astra → claude-opus-5.5.
   - Rdirect: gpt-6.3-astra → claude-opus-5.5 → gpt-6.3-astra.
   - Pre-launch upstream: 404 / control 200 / API solution null.
+- Wiki salvage **f7** posted (known_barrier: case tree, reductions, all verified bounds, skeleton pointer), id 8b5cca7a518850fd8dd54e6f, source `wiki_failures/f7.json`.
+- **Aletheia gen 19 (math feeder for the leaves)** launched in parallel, run **ecaf8cc0**. Args: `aletheia/round19_args.json`. Briefs demand uniform, Lean-formalisable arguments, with no finite-range GAP rungs.
+  - U1: uniform nonexistence of twisted 2-orbits (L_twist). gpt → mai → opus → grok.
+  - U2: uniform reduction of L_nondirect to the p-group or twisted leaves. opus → gpt → gpt → mai.

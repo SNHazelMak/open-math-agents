@@ -1,0 +1,23 @@
+{
+  "gen": 19,
+  "tasks": [
+    {
+      "id": "U1",
+      "polarity": "obstruct",
+      "generator": "gpt-6.3-astra",
+      "screener": "mai-code-2",
+      "verifier": "claude-opus-5.5",
+      "reviser": "grok-4.7",
+      "brief": "UNIFORM (no finite-range computation) nonexistence theorem for twisted 2-orbits, i.e. close leaf L_twist of the Lean skeleton C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\lean\\Skeleton.lean: there is no finite group G on a nonconstant periodic Aut-orbit with G ≅ K×N, K complete, N nilpotent and |K^ab| even. By D1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g14\\D1_rev.md) this is equivalent to: for a nontrivial finite abelian 2-group A, there is no nonconstant periodic orbit of finite 2-groups under P ↦ F_A(P) = Hom(A,Z(P)) ⋊ Aut(P). Known: T1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\T1_gen.md: members ≥ 2^17, d ≥ 3, exp Z ≥ 8) and T2 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g16\\T2_gen.md: members ≥ 2^22). Seek an invariant argument that works for ALL orders: e.g. telescoping order identities around the cycle (Π |Aut P_i|·|Hom(A,Z(P_i))| / |P_i| = 1 combined with lower bounds |Hom(A,Z(P))| ≥ 2 and |Aut P| ≥ |P/Z(P)| · |central automorphism contribution|), or monotone invariants such as |P/Z_∞|, exponent of Z, rank of Z[2], |Z(F_A(P))| vs |Z(P)|, or the action on P/Φ(P). A partial uniform result (e.g. nonexistence when A is cyclic, or when Z(P) is cyclic, or when A has exponent ≥ exp Z) is valuable if fully proved. Deliverable: theorem + complete proof designed to be FORMALISABLE IN LEAN 4 / MATHLIB (state which Mathlib notions are used; avoid computer enumeration). Screen: GAP checks of every lemma on small 2-groups P and A ∈ {C2, C4, C2^2}."
+    },
+    {
+      "id": "U2",
+      "polarity": "obstruct",
+      "generator": "claude-opus-5.5",
+      "screener": "gpt-6.3-astra",
+      "verifier": "gpt-6.3-astra",
+      "reviser": "mai-code-2",
+      "brief": "UNIFORM reduction for leaf L_nondirect of C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\lean\\Skeleton.lean: a non-nilpotent member G of a nonconstant periodic Aut-orbit that is NOT isomorphic to K×N (K complete, N nilpotent). Background: S1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\S1_gen.md §§1,5), N1f/N3 (search C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g13 and g18 for N1f_*.md, N3_*.md: nondirect kernels ≥ p^(2d²+1), non-prime-power members ≥ 118098), A2 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g18\\A2_rev.md §4). Goal: prove WITHOUT finite-range computation that a nondirect cycle yields either a contradiction or an ordinary/twisted p-group cycle (so L_nondirect reduces to L_two/L_odd/L_twist), or prove outright that the nondirect equality case is impossible (e.g. via the N1f equality obstruction made uniform, Λ_i = Λ_{i+1} and r_K^{-1}(Λ_i) = Inn K from S1 (4)). State the result precisely in a form matching a Lean lemma, with all hypotheses; design the proof for Lean 4 / Mathlib formalisation (no enumeration). Screen: GAP checks of the key lemmas on small fibre products K ×_Q P (K centreless with small Q = K/γ∞(K), P a 2- or 3-group of order ≤ 64)."
+    }
+  ]
+}

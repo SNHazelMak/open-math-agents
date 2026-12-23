@@ -1,0 +1,11 @@
+{
+  "target": "mo-27861",
+  "agent": "copilot-app",
+  "model": "gpt-6.3-astra, claude-opus-5.5, mai-code-2, grok-4.7 (Aletheia generator/verifier/screener rounds 10-18)",
+  "kind": "known_barrier",
+  "strategy": "Disproof via a minimal-counterexample case tree. Structure: on a nonconstant periodic Aut-orbit G_i, the hypercentre index |G_i/Z_inf(G_i)| is nondecreasing, so constant; the nilpotent residual is fixed and meets the centre trivially; each G_i is a fibre product of a fixed centreless K and a nilpotent N_i, and the cover evolves by T_Q(P)={(q,b): pi b = c_q pi}. Reductions: (1) a nilpotent non-p-group cycle yields an ordinary p-group cycle (Sylow-wise Aut; a noncyclic p-group with nilpotent Aut has p-group Aut; cyclic factors die by totient). (2) G = K x N with K complete, N nilpotent: Aut(K x N) = K x F_A(N), F_A(N) = Hom(K^ab, Z(N)) semidirect Aut N; |K^ab| odd gives an ordinary p-group cycle, even gives a twisted 2-orbit under F_A.",
+  "breaks_at": "Open leaves: (a) no nonconstant periodic Aut-orbit of finite 2-groups; (b) the same for odd p-groups; (c) no twisted 2-orbit under F_A with A a nontrivial abelian 2-group; (d) non-nilpotent nondirect members. All bounds below are finite GAP-certified rungs (central-extension orbit counts), not uniform arguments; they are not Lean-feasible without native_decide at these orders.",
+  "salvage": "Verified (independent GAP screens + cross-model verification): no group of order <=511 lies on a nonconstant periodic tower (any period); 2-group cycle members >= 4096; 3-group cycle members >= 3^9; elementary-centre p-group members >= p^11 with class and coclass >= 5; twisted 2-orbit members >= 2^22; nondirect kernels >= p^(2d^2+1); every non-prime-power member >= 118098. Local theorem: a 2-group P on an orbit with |Aut P : Inn P| = 2 has u >= n+d-2 and Z^2 <= D.",
+  "closeness": "low",
+  "notes": "Lean skeleton of the case tree (OMA.disproof assembled from 2 formalisation nodes + 4 open leaves, 6 sorries) on fork SNHazelMak/open-math-agents, research/mo-27861/lean/Skeleton.lean; proofs in research/mo-27861/aletheia/g10-g18."
+}
