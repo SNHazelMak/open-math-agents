@@ -1,0 +1,9 @@
+SELFTEST OK
+PERIODIC per=1 P=[ 96, 4 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 16 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 96, 4 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 16 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 96, 18 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 16 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 96, 18 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 16 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]

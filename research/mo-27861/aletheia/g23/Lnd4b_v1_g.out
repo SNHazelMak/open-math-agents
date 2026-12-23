@@ -1,0 +1,203 @@
+SELFTEST OK
+done order 33 pairs=4 periodic=0
+done order 34 pairs=11 periodic=0
+done order 35 pairs=15 periodic=0
+PERIODIC per=1 P=[ 36, 4 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 5 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 9 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 5 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 9 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 5 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 9 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 10 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 10 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 12 ] |N|=12 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 12 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 3 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 12 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 3 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 12 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 13 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 14 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3, 3 ] |M|=
+1 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 14 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3, 3 ] |M|=
+1 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 36, 14 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3, 3 ] |M|=
+1 idx=[ 1, 1 ] fails=[  ]
+done order 36 pairs=182 periodic=14
+done order 37 pairs=184 periodic=14
+done order 38 pairs=191 periodic=14
+done order 39 pairs=198 periodic=14
+PERIODIC per=1 P=[ 40, 7 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 7 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 9 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4, 5 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 9 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4, 5 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 10 ] |N|=8 |H|=8 Hid=[ 8, 3 ] Dab=[ 5 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 12 ] |N|=40 |H|=2 Hid=[ 2, 1 ] Dab=[ 4 ] |M|=20 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 12 ] |N|=20 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 4 ] |M|=20 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 12 ] |N|=20 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 4 ] |M|=20 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 40, 12 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+done order 40 pairs=373 periodic=23
+done order 41 pairs=375 periodic=23
+PERIODIC per=1 P=[ 42, 1 ] |N|=42 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 3 ] |M|=42 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 42, 3 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 7 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+done order 42 pairs=411 periodic=25
+done order 43 pairs=413 periodic=25
+PERIODIC per=1 P=[ 44, 3 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 44, 4 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 11 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 44, 4 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 11 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 44, 4 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 11 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+done order 44 pairs=441 periodic=29
+done order 45 pairs=459 periodic=29
+done order 46 pairs=466 periodic=29
+done order 47 pairs=468 periodic=29
+PERIODIC per=1 P=[ 48, 4 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 8 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 4 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 8 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 9 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 8 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 9 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 8 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 23 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 3, 8 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 23 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 3, 8 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 30 ] |N|=4 |H|=1 Hid=[ 1, 1 ] Dab=[ 4 ] |M|=4 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 35 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 4 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 35 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 4 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 35 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 4 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 35 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 4 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 38 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 38 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 40 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 40 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 48 ] |N|=48 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=24 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 48 ] |N|=24 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2 ] |M|=24 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 48 ] |N|=24 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2 ] |M|=24 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 48 ] |N|=8 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=4 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 48 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 48 ] |N|=4 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2 ] |M|=4 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 49 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 49 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 49 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 48, 51 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 2, 2 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+done order 48 pairs=1614 periodic=61
+done order 49 pairs=1627 periodic=61
+done order 50 pairs=1668 periodic=61
+done order 51 pairs=1672 periodic=61
+PERIODIC per=1 P=[ 52, 4 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 52, 5 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 13 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 52, 5 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 13 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 52, 5 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 13 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+done order 52 pairs=1704 periodic=65
+done order 53 pairs=1706 periodic=65
+PERIODIC per=1 P=[ 54, 4 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 9 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 54, 6 ] |N|=54 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 3 ] |M|=54 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 54, 6 ] |N|=9 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 3 ] |M|=9 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 54, 12 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 3, 3 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+done order 54 pairs=1934 periodic=69
+done order 55 pairs=1941 periodic=69
+PERIODIC per=1 P=[ 56, 6 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 56, 6 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 56, 8 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4, 7 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 56, 8 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 4, 7 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 56, 9 ] |N|=8 |H|=8 Hid=[ 8, 3 ] Dab=[ 7 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+done order 56 pairs=2103 periodic=74
+done order 57 pairs=2110 periodic=74
+done order 58 pairs=2117 periodic=74
+done order 59 pairs=2119 periodic=74
+PERIODIC per=1 P=[ 60, 6 ] |N|=20 |H|=1 Hid=[ 1, 1 ] Dab=[ 3, 4 ] |M|=20 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 8 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 10 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 11 ] |N|=12 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 5 ] |M|=6 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 11 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 5 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 11 ] |N|=6 |H|=1 Hid=[ 1, 1 ] Dab=[ 2, 2, 5 ] |M|=
+6 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 11 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 5 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 12 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2 ] |M|=1 idx=
+[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 13 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3, 5 ] |M|=
+1 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 13 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3, 5 ] |M|=
+1 idx=[ 1, 1 ] fails=[  ]
+PERIODIC per=1 P=[ 60, 13 ] |N|=2 |H|=2 Hid=[ 2, 1 ] Dab=[ 2, 3, 5 ] |M|=
+1 idx=[ 1, 1 ] fails=[  ]
+done order 60 pairs=2252 periodic=85
+done order 61 pairs=2254 periodic=85
+done order 62 pairs=2261 periodic=85
+done order 63 pairs=2292 periodic=85
+END

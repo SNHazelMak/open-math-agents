@@ -1,0 +1,29 @@
+
+SELFTEST OK
+SCAN [ 256, 488, 488 ]
+DROP [ 256, 488 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=5 |Aut|=4096 aAut=6
+SCAN DONE [ 256, 488, 488 ]
+SCAN [ 256, 495, 495 ]
+DROP [ 256, 495 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=5 |Aut|=4096 aAut=6
+SCAN DONE [ 256, 495, 495 ]
+SCAN [ 256, 504, 504 ]
+DROP [ 256, 504 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=6 |Aut|=1024 aAut=6
+SCAN DONE [ 256, 504, 504 ]
+SCAN [ 256, 508, 508 ]
+DROP [ 256, 508 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=6 |Aut|=1024 aAut=6
+SCAN DONE [ 256, 508, 508 ]
+SCAN [ 256, 512, 512 ]
+DROP [ 256, 512 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=6 |Aut|=512 aAut=5
+SCAN DONE [ 256, 512, 512 ]
+SCAN [ 256, 516, 516 ]
+DROP [ 256, 516 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=6 |Aut|=2048 aAut=6
+SCAN DONE [ 256, 516, 516 ]
+SCAN [ 256, 520, 520 ]
+SCAN DONE [ 256, 520, 520 ]
+SCAN [ 256, 524, 524 ]
+DROP [ 256, 524 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=6 |Aut|=2048 aAut=6
+SCAN DONE [ 256, 524, 524 ]
+SCAN [ 256, 530, 530 ]
+SCAN DONE [ 256, 530, 530 ]
+SCAN [ 256, 539, 539 ]
+SCAN DONE [ 256, 539, 539 ]

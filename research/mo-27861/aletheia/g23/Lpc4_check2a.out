@@ -1,0 +1,11 @@
+
+SELFTEST OK
+SCAN [ 256, 1, 14023 ]
+DROP [ 256, 113 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=1024 aAut=5
+DROP [ 256, 117 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=2048 aAut=6
+DROP [ 256, 122 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=2048 aAut=6
+DROP [ 256, 150 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=2048 aAut=5
+DROP [ 256, 168 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=2048 aAut=6
+DROP [ 256, 169 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=2048 aAut=6
+DROP [ 256, 195 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=1024 aAut=6
+DROP [ 256, 196 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 cl=4 |Aut|=1024 aAut=6

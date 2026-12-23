@@ -1,0 +1,4 @@
+SELFTEST OK
+[ 729, 31 ] |Aut|=19683 [d,k,r,h,a,aAut,t]=[ 2, 3, 1, 3, 3, 5, 0 ] rho=
+[ [ 0, 8 ] ]
+SCREEN FAIL [ 729, 31 ] zero projection bound

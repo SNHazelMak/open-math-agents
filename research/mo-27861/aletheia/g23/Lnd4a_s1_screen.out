@@ -1,0 +1,15 @@
+SELFTEST OK
+D16->D8 step 1: d=2 |V|=2 |N|=2 -> 4 tests=2
+D16->D8 step 2: d=2 |V|=4 |N|=4 -> 96 tests=5
+D16->D8 step 3: d=2 |V|=1 |N|=96 -> 576 tests=1
+D8->V4 step 1: d=2 |V|=2 |N|=2 -> 4 tests=2
+D8->V4 step 2: d=2 |V|=4 |N|=4 -> 96 tests=5
+D8->V4 step 3: d=2 |V|=1 |N|=96 -> 576 tests=1
+D24->D12 step 1: d=2 |V|=2 |N|=2 -> 4 tests=2
+D24->D12 step 2: d=2 |V|=4 |N|=4 -> 96 tests=5
+odd extraspecial step 1: d=2 |V|=3 |N|=3 -> 9 tests=2
+rank three step 1: d=3 |V|=2 |N|=2 -> 8 tests=2
+D8 x V4 step 1: d=2 |V|=2 |N|=8 -> 32 tests=8
+S3 x D8 step 1: d=2 |V|=1 |N|=6 -> 6 tests=4
+C8->C4 step 1: d=1 |V|=2 |N|=2 -> 2 tests=2
+SCREEN PASS

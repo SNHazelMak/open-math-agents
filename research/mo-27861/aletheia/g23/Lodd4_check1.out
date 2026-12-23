@@ -1,0 +1,11 @@
+SELFTEST OK
+SCAN [ 3, 3, 1, 5 ] SinPhi=2 bad=0 h<r=0 faithfulOnK=0 certificate=2 rhominDistr=[ 2 ] noCertIds=[  ] time=4156
+SCAN [ 3, 4, 1, 15 ] SinPhi=8 bad=0 h<r=0 faithfulOnK=0 certificate=8 rhominDistr=[ 8 ] noCertIds=[  ] time=4234
+SCAN [ 3, 5, 1, 67 ] SinPhi=50 bad=0 h<r=0 faithfulOnK=7 certificate=50 rhominDistr=[ 50 ] noCertIds=[  ] time=5203
+SCAN [ 3, 6, 1, 504 ] SinPhi=433 bad=0 h<r=0 faithfulOnK=44 certificate=431 rhominDistr=[ 431, 2 ] noCertIds=[ 56, 57 ] time=23921
+SCAN [ 5, 3, 1, 5 ] SinPhi=2 bad=0 h<r=0 faithfulOnK=0 certificate=2 rhominDistr=[ 2 ] noCertIds=[  ] time=23968
+SCAN [ 5, 4, 1, 15 ] SinPhi=8 bad=0 h<r=0 faithfulOnK=0 certificate=8 rhominDistr=[ 8 ] noCertIds=[  ] time=24312
+SCAN [ 5, 5, 1, 77 ] SinPhi=60 bad=0 h<r=0 faithfulOnK=18 certificate=60 rhominDistr=[ 60 ] noCertIds=[  ] time=40078
+SCAN [ 7, 3, 1, 5 ] SinPhi=2 bad=0 h<r=0 faithfulOnK=0 certificate=2 rhominDistr=[ 2 ] noCertIds=[  ] time=40109
+SCAN [ 7, 4, 1, 15 ] SinPhi=8 bad=0 h<r=0 faithfulOnK=0 certificate=8 rhominDistr=[ 8 ] noCertIds=[  ] time=41343
+COMPLETE

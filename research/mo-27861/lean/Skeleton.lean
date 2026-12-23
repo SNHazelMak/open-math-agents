@@ -9,7 +9,9 @@ Every `sorry` below is one node of the minimal-cycle case tree. The convergence 
 (see `research/mo-27861/LEARNINGS.md`, "Lean-skeleton phase"). Two kinds:
 
 * formalisation nodes (`R_nil`, `R_direct`): mathematics verified informally (S1, D1, A2), Lean work only;
-* research leaves (`L_two`, `L_odd`, `L_twist`, `L_nondirect`): OPEN. Our finite-range results (2-group members
+* `L_twist`: CLOSED in round 23 (nexus run 3bc053df). `twist_to_odd` (binary elementary rank strictly increases
+  along the twisted tower, Aletheia Ltw3) reduces it to `L_odd`;
+* research leaves (`L_two`, `L_odd`, `L_nondirect`): OPEN. Our finite-range results (2-group members
   ≥ 2048, 3-group members ≥ 3⁹, nondirect ≥ 18432, twisted ≥ 2²²) are GAP computations over all groups of
   orders up to 2¹⁰ and are NOT Lean-feasible without `native_decide`; a leaf can only close by a uniform argument.
 
@@ -1730,6 +1732,30 @@ theorem nil_case (hn : Group.IsNilpotent G) (hc : OnCycle G) :
   have : Finite (Level (Syl G i) n) := level_finite _
   exact pCop (fun eq => hij (Subtype.ext eq)) (h i).1 (default : Sylow j G).isPGroup'
 
+theorem odd_case (ho : Odd (Nat.card G)) (hn : Group.IsNilpotent G) (hc : OnCycle G) :
+    ∃ (p : ℕ) (H : Type) (_ : Group H), p.Prime ∧ p ≠ 2 ∧ OnCycle H ∧ IsPGroup p H := by
+  classical
+  have : Finite G := hc.1
+  obtain ⟨n,hn',⟨r⟩⟩ := hc.2.2
+  obtain ⟨⟨s⟩,h⟩ := piTower hc hn n
+  obtain ⟨e⟩ := sylPi G
+  have vary : ∃ p : Pr G, IsEmpty (MulAut (Syl G p) ≃* (Syl G p)) := by
+    by_contra! hv
+    obtain ⟨a⟩ := sylAutPi G
+    exact hc.2.1.false ((a.symm.trans (MulEquiv.piCongrRight fun p => (hv p).some)).trans e)
+  obtain ⟨p,hp⟩ := vary
+  refine ⟨p,Syl G p,inferInstance,Nat.prime_of_mem_primeFactors p.property,
+    fun he => Nat.not_even_iff_odd.mpr ho (even_iff_two_dvd.mpr
+      (he ▸ (Nat.mem_primeFactors.mp p.property).2.1 : 2 ∣ Nat.card G)),
+    ⟨inferInstance,hp,n,hn',?_⟩,(default : Sylow p G).isPGroup'⟩
+  apply extract (X := fun i : Pr G => Level (Syl G i) n)
+    (Y := fun i : Pr G => ↥(Syl G i)) _ ((s.trans r).trans e.symm) p
+  intro i j hij
+  have : Fact i.val.Prime := ⟨Nat.prime_of_mem_primeFactors i.property⟩
+  have : Fact j.val.Prime := ⟨Nat.prime_of_mem_primeFactors j.property⟩
+  have : Finite (Level (Syl G i) n) := level_finite _
+  exact pCop (fun eq => hij (Subtype.ext eq)) (h i).1 (default : Sylow j G).isPGroup'
+
 end Direct.PrimeReduction
 
 theorem R_direct (G K N : Type) [Group G] [Group K] [Group N] (hG : OnCycle G) (hd : DirectShape G K N)
@@ -1743,6 +1769,769 @@ theorem R_direct (G K N : Type) [Group G] [Group K] [Group N] (hG : OnCycle G) (
   have hc := Direct.reduce hk hn hodd e hG
   exact Direct.PrimeReduction.nil_case hn hc
 
+/- The twisted case. We count the elements of a largest elementary 2-subgroup,
+not the number of generators. -/
+namespace Direct
+open Subgroup SemidirectProduct PrimeReduction
+attribute [local instance] centerComm finiteNext levelGroup
+variable {K G N X Y P T : Type} [Group K] [Group G] [Group N] [Group X] [Group Y] [Group P] [Group T]
+
+def Binary (X : Type) [Group X] := ∀ x : X, x ^ 2 = 1
+
+theorem largest (X : Type) [Group X] [Finite X] :
+    ∃ E : Subgroup X, Binary E ∧ ∀ B : Subgroup X, Binary B → Nat.card B ≤ Nat.card E := by
+  classical
+  let _ := Fintype.ofFinite (Subgroup X)
+  let s := Finset.univ.filter (fun H : Subgroup X => Binary H)
+  have hs : s.Nonempty := ⟨⊥, Finset.mem_filter.mpr ⟨Finset.mem_univ _, fun _ => Subsingleton.elim _ _⟩⟩
+  obtain ⟨E,hE,hm⟩ := s.exists_max_image (fun H => Nat.card H) hs
+  exact ⟨E,(Finset.mem_filter.mp hE).2,fun B hB => hm B (Finset.mem_filter.mpr ⟨Finset.mem_univ _,hB⟩)⟩
+
+noncomputable def eaSize (X : Type) [Group X] [Finite X] :=
+  Nat.card (largest X).choose
+
+theorem ea_le [Finite X] [Finite Y] (f : X →* Y) (hi : Function.Injective f) (hb : Binary X) :
+    Nat.card X ≤ eaSize Y := by
+  have h : Binary f.range := by
+    rintro ⟨_,x,rfl⟩
+    apply Subtype.ext
+    change f x ^ 2 = 1
+    rw [← map_pow,hb,map_one]
+  exact (Nat.card_le_card_of_injective _ (show Function.Injective f.rangeRestrict from
+    fun _ _ e => hi (congrArg Subtype.val e))).trans ((largest Y).choose_spec.2 _ h)
+
+theorem ea_mono [Finite X] [Finite Y] (f : X →* Y) (hi : Function.Injective f) :
+    eaSize X ≤ eaSize Y :=
+  ea_le (f.comp (largest X).choose.subtype) (hi.comp Subtype.coe_injective) (largest X).choose_spec.1
+
+theorem ea_congr [Finite X] [Finite Y] (e : X ≃* Y) : eaSize X = eaSize Y :=
+  le_antisymm (ea_mono e.toMonoidHom e.injective) (ea_mono e.symm.toMonoidHom e.symm.injective)
+
+theorem binary_prod (hx : Binary X) (hy : Binary Y) : Binary (X × Y) :=
+  fun x => Prod.ext (hx x.1) (hy x.2)
+
+theorem ea_rigid [Finite X] [Finite Y] (f : X →* Y) (hi : Function.Injective f)
+    (hb : Binary X) (he : eaSize Y ≤ Nat.card X) (z : Y) (hz : z ^ 2 = 1)
+    (hc : ∀ x, Commute (f x) z) : z ∈ f.range := by
+  let g := f.noncommCoprod (zpowers z).subtype (by
+    intro x w
+    obtain ⟨w,n,rfl⟩ := w
+    exact (hc x).zpow_right n)
+  have hz' : Binary (zpowers z) := by
+    intro w
+    apply Subtype.ext
+    exact orderOf_dvd_iff_pow_eq_one.mp
+      ((orderOf_dvd_of_mem_zpowers w.property).trans (orderOf_dvd_of_pow_eq_one hz))
+  have hle : f.range ≤ g.range := by
+    rintro _ ⟨x,rfl⟩
+    exact ⟨(x,1),mul_one _⟩
+  have hge : Nat.card g.range ≤ Nat.card f.range := by
+    have h : Binary g.range := by
+      rintro ⟨_,x,rfl⟩
+      apply Subtype.ext
+      change g x ^ 2 = 1
+      rw [← map_pow, binary_prod hb hz' x, map_one]
+    exact ((largest Y).choose_spec.2 _ h).trans (he.trans
+      (Nat.card_le_card_of_injective _ (show Function.Injective f.rangeRestrict from
+        fun _ _ e => hi (congrArg Subtype.val e))))
+  rw [eq_of_le_of_card_ge hle hge]
+  exact ⟨(1,⟨z,mem_zpowers z⟩),by simp [g]⟩
+
+abbrev CTwo := Multiplicative (ZMod 2)
+
+theorem cardCTwo : Nat.card CTwo = 2 := by
+  change Nat.card (ZMod 2) = _
+  exact Nat.card_zmod _
+
+theorem character [Finite K] (he : Even (Nat.card (Abelianization K))) :
+    ∃ χ : K →* CTwo, Function.Surjective χ := by
+  let s : Abelianization K →* Abelianization K := powMonoidHom 2
+  have hs : s.range ≠ ⊤ := by
+    intro h
+    have hi := Finite.injective_iff_surjective.mpr (MonoidHom.range_eq_top.mp h)
+    obtain ⟨x,hx⟩ := exists_prime_orderOf_dvd_card' 2 he.two_dvd
+    obtain ⟨h₁,h₂⟩ := orderOf_eq_prime_iff.mp hx
+    exact h₂ (hi (h₁.trans (map_one s).symm))
+  have : Nontrivial (Abelianization K ⧸ s.range) := not_subsingleton_iff_nontrivial.mp
+    (fun h => hs (QuotientGroup.subgroup_eq_top_of_subsingleton s.range h))
+  have hp : IsPGroup 2 (Abelianization K ⧸ s.range) := by
+    intro y
+    obtain ⟨x,rfl⟩ := QuotientGroup.mk'_surjective s.range y
+    refine ⟨1, ?_⟩
+    rw [pow_one, ← map_pow]
+    exact (QuotientGroup.eq_one_iff _).mpr ⟨x,rfl⟩
+  obtain ⟨f,hf⟩ := PrimeReduction.primeQuotient hp cardCTwo
+  exact ⟨(f.comp (QuotientGroup.mk' s.range)).comp Abelianization.of,
+    (hf.comp (QuotientGroup.mk'_surjective s.range)).comp QuotientGroup.mk_surjective⟩
+
+theorem bitHom (χ : K →* CTwo) (z : X) (hz : z ^ 2 = 1) :
+    ∃ f : K →* X, ∀ k, f k = if χ k = 1 then 1 else z := by
+  refine ⟨{ toFun := fun k => if χ k = 1 then 1 else z
+            map_one' := by simp
+            map_mul' := ?_ }, fun k => rfl⟩
+  intro x y
+  rw [map_mul]
+  by_cases hx : χ x = 1
+  · simp [hx]
+  by_cases hy : χ y = 1
+  · simp [hy]
+  have hxy := ((Nat.card_eq_two_iff' (1 : CTwo)).mp cardCTwo).unique hx hy
+  have h2 : χ x * χ y = 1 := by
+    rw [← hxy, ← pow_two]
+    simpa only [cardCTwo] using (show χ x ^ Nat.card CTwo = 1 from pow_card_eq_one')
+  simp [h2,hx,hy,← pow_two,hz]
+
+def Extra (X : Type) [Group X] (a : MulAut X) : Prop :=
+  a ^ 2 = 1 ∧ (∀ z ∈ center X, z ^ 2 = 1 → a z = z) ∧
+    (∀ x, Commute (MulAut.conj x) a)
+
+theorem inner_trivial (x : X) (m : Shear K X) : action K X (MulAut.conj x) m = m := by
+  ext k
+  change x * (m k : X) * x⁻¹ = (m k : X)
+  exact mul_inv_eq_iff_eq_mul.mpr (mem_center_iff.mp (m k).property x)
+
+theorem kerCopy (E : Subgroup X) (hb : Binary E) (χ : K →* CTwo)
+    (hχ : Function.Surjective χ) :
+    let f := (MulAut.conj : X →* MulAut X).comp E.subtype
+    ∃ b : f.ker →* Shear K X, Function.Injective b := by
+  intro f
+  have hc (x : f.ker) : (x.val : X) ∈ center X := by
+    have h : MulAut.conj (x.val : X) = 1 := x.property
+    exact mem_center_iff.mpr fun y =>
+      (mul_inv_eq_iff_eq_mul.mp (show (x.val : X) * y * (x.val : X)⁻¹ = y from
+        DFunLike.congr_fun h y)).symm
+  let z (x : f.ker) : center X := ⟨x.val,hc x⟩
+  have hz (x : f.ker) : z x ^ 2 = 1 := Subtype.ext (congrArg E.subtype (hb x.val))
+  choose b h using fun x => bitHom χ (z x) (hz x)
+  refine ⟨{ toFun := b
+            map_one' := ?_
+            map_mul' := ?_ }, ?_⟩
+  · apply MonoidHom.ext
+    intro k
+    rw [h]
+    split <;> rfl
+  · intro x y
+    apply MonoidHom.ext
+    intro k
+    rw [MonoidHom.mul_apply,h,h,h]
+    split
+    · rw [one_mul]
+    · rfl
+  · intro x y e
+    obtain ⟨t,ht⟩ := exists_ne (1 : CTwo)
+    obtain ⟨k,rfl⟩ := hχ t
+    have he : b x k = b y k := DFunLike.congr_fun e k
+    rw [h,h,if_neg ht,if_neg ht] at he
+    exact Subtype.ext (Subtype.ext (congrArg (center X).subtype he))
+
+/- Conjugation sends E into Aut X. A single binary character of K copies its
+kernel into the shears, recovering all of |E|. At equality any extra commuting
+involution must already be in this product. -/
+theorem growth [Finite K] [Finite X] (he : Even (Nat.card (Abelianization K))) :
+    eaSize X ≤ eaSize (Next K X) ∧
+    (eaSize (Next K X) ≤ eaSize X → ∀ a : MulAut X, Extra X a → ∃ x, MulAut.conj x = a) := by
+  let E := (largest X).choose
+  have hb : Binary E := (largest X).choose_spec.1
+  let f := (MulAut.conj : X →* MulAut X).comp E.subtype
+  obtain ⟨χ,hχ⟩ := character he
+  obtain ⟨b,hi⟩ := kerCopy E hb χ hχ
+  have hr : Binary f.range := by
+    rintro ⟨_,x,rfl⟩
+    apply Subtype.ext
+    change f x ^ 2 = 1
+    rw [← map_pow,hb,map_one]
+  have hk : Binary f.ker := fun x => Subtype.ext (hb x.val)
+  have ht (u : f.range) (m : Shear K X) : action K X u.val m = m := by
+    obtain ⟨_,x,rfl⟩ := u
+    exact inner_trivial _ _
+  let j : f.range × f.ker →* Next K X :=
+    { toFun := fun x => ⟨b x.2,x.1.val⟩
+      map_one' := SemidirectProduct.ext (map_one b) rfl
+      map_mul' := by
+        intro x y
+        apply SemidirectProduct.ext
+        · change b (x.2 * y.2) = b x.2 * action K X x.1.val (b y.2)
+          rw [map_mul,ht]
+        · rfl }
+  have hj : Function.Injective j := fun _ _ e =>
+    Prod.ext (Subtype.ext (congrArg SemidirectProduct.right e)) (hi (congrArg SemidirectProduct.left e))
+  have hc : Nat.card (f.range × f.ker) = eaSize X := by
+    rw [Nat.card_prod, ← index_ker, index_mul_card]
+    rfl
+  refine ⟨hc ▸ ea_le j hj (binary_prod hr hk), ?_⟩
+  intro h a ha
+  have ha' : (inr a : Next K X) ^ 2 = 1 := by rw [← map_pow,ha.1,map_one]
+  have comm (w : f.range × f.ker) : Commute (j w) (inr a) := by
+    show j w * inr a = inr a * j w
+    apply SemidirectProduct.ext
+    · change b w.2 * action K X w.1.val 1 = 1 * action K X a (b w.2)
+      rw [map_one,mul_one,one_mul]
+      ext k
+      have hh : b w.2 ^ 2 = 1 := by rw [← map_pow,hk,map_one]
+      have hz : (b w.2 k : X) ^ 2 = 1 := by
+        have e := DFunLike.congr_fun hh k
+        rw [MonoidHom.pow_apply] at e
+        exact congrArg Subtype.val e
+      exact (ha.2.1 _ (b w.2 k).property hz).symm
+    · obtain ⟨x,hx⟩ := w.1.property
+      change w.1.val * a = a * w.1.val
+      rw [← hx]
+      exact ha.2.2 _
+  obtain ⟨w,hw⟩ := ea_rigid j hj (binary_prod hr hk) (h.trans_eq hc.symm) _ ha' comm
+  obtain ⟨x,hx⟩ := w.1.property
+  exact ⟨x,hx.trans (congrArg SemidirectProduct.right hw)⟩
+
+def Abel (X : Type) [Group X] := ∀ x y : X, x * y = y * x
+
+theorem centralBit [Finite X] (hp : IsPGroup 2 X) (M : Subgroup X)
+    [M.Normal] [Nontrivial M] : ∃ z ∈ M, z ∈ center X ∧ z ^ 2 = 1 ∧ z ≠ 1 := by
+  obtain ⟨n,hn,hn'⟩ := (hp.to_subgroup M).nontrivial_iff_card.mp inferInstance
+  have hd : 2 ∣ Nat.card M := hn'.symm ▸ dvd_pow_self _ hn.ne'
+  obtain ⟨x,hx,hnx⟩ := (hp.of_equiv ConjAct.toConjAct).exists_fixed_point_of_prime_dvd_card_of_fixed_point
+    M hd (a := 1) (fun g => smul_one g)
+  have hc : (x : X) ∈ center X := by
+    change x.val ∈ (center X : Set X)
+    rw [← ConjAct.fixedPoints_eq_center]
+    exact fun g => congrArg M.subtype (hx g)
+  have hne : (x : X) ≠ 1 := fun h => hnx (Subtype.ext h.symm)
+  let m := orderOf (x : X) / 2
+  have he : orderOf ((x : X) ^ m) = 2 := orderOf_pow_orderOf_div
+    (hp.isOfFinOrder Nat.prime_two.ne_zero x.val).orderOf_pos.ne' (hp.dvd_orderOf hne)
+  exact ⟨_,M.pow_mem x.property m,(center X).pow_mem hc m,orderOf_eq_prime_iff.mp he⟩
+
+theorem extra_of_shift (f : X →* X) (hc : ∀ x, f x ∈ center X)
+    (hk : ∀ x ∈ center X, f x = 1) (ht : ∀ x, f x ^ 2 = 1) :
+    ∃ a : MulAut X, Extra X a ∧ ∀ x, a x = x * f x := by
+  obtain ⟨a,ha,hax⟩ := PrimeReduction.shear f hc (fun x => hk _ (hc x)) ht
+  refine ⟨a,⟨ha,fun z hz _ => by rw [hax,hk z hz,mul_one],?_⟩,hax⟩
+  intro x
+  show MulAut.conj x * a = a * MulAut.conj x
+  apply MulEquiv.ext
+  intro y
+  have hh : f (MulAut.conj x y) = f y := by
+    rw [MulAut.conj_apply,map_mul,map_mul,map_inv,mem_center_iff.mp (hc y) (f x),
+      mul_inv_cancel_right]
+  rw [MulAut.mul_apply,MulAut.mul_apply,hax,hax,hh,map_mul]
+  rw [MulAut.conj_apply x (f y),mem_center_iff.mp (hc y) x,mul_inv_cancel_right]
+
+/- If every such shift is inner, it must preserve the normal subgroup M.
+A character killing D is nonzero on M, so its central displacement lies in M. -/
+theorem extra_inner [Finite X] (hp : IsPGroup 2 X)
+    (hr : ∀ a : MulAut X, Extra X a → ∃ x, MulAut.conj x = a)
+    (D M : Subgroup X) [M.Normal] (hd : D ≠ ⊤) (hZ : center X ≤ D)
+    (hs : M ⊔ D = ⊤) (z : X) (hz : z ∈ center X) (hz2 : z ^ 2 = 1) : z ∈ M := by
+  by_contra hn
+  have hz1 : z ≠ 1 := by rintro rfl; exact hn M.one_mem
+  have ho : orderOf z = 2 := orderOf_eq_prime_iff.mpr ⟨hz2,hz1⟩
+  have hcard := (Nat.card_zpowers z).trans ho
+  obtain ⟨L,hL,hle⟩ := (eq_top_or_exists_le_coatom D).resolve_left hd
+  have : Group.IsNilpotent X := hp.isNilpotent
+  have : L.Normal := NormalizerCondition.normal_of_coatom L Group.normalizerCondition_of_isNilpotent hL
+  have : Nontrivial (X ⧸ L) := not_subsingleton_iff_nontrivial.mp
+    (fun h => hL.1 (QuotientGroup.subgroup_eq_top_of_subsingleton L h))
+  obtain ⟨u,hu⟩ := PrimeReduction.primeQuotient (hp.to_quotient L) hcard
+  let v := u.comp (QuotientGroup.mk' L)
+  let f := (zpowers z).subtype.comp v
+  have fm (x : X) : f x ∈ zpowers z := (v x).property
+  have fk (x : X) (hx : x ∈ D) : f x = 1 := by
+    have hx' : QuotientGroup.mk' L x = 1 := (QuotientGroup.eq_one_iff x).mpr (hle hx)
+    change (zpowers z).subtype (u (QuotientGroup.mk' L x)) = 1
+    rw [hx',map_one,map_one]
+  obtain ⟨a,ha,hax⟩ := extra_of_shift f (fun x => zpowers_le.mpr hz (fm x))
+    (fun x hx => fk x (hZ hx)) (fun x => orderOf_dvd_iff_pow_eq_one.mp
+      ((orderOf_dvd_of_mem_zpowers (fm x)).trans ho.dvd))
+  obtain ⟨b,rfl⟩ := hr a ha
+  have hl : M ≤ f.ker := by
+    intro x hx
+    have hmem : f x ∈ M := by
+      have h : MulAut.conj b x ∈ M := Subgroup.Normal.conj_mem inferInstance x hx b
+      rw [hax] at h
+      simpa only [inv_mul_cancel_left] using M.mul_mem (M.inv_mem hx) h
+    change f x = 1
+    by_contra hne
+    have eq : v x = ⟨z,mem_zpowers _⟩ := ((Nat.card_eq_two_iff' (1 : zpowers z)).mp hcard).unique
+      (fun h => hne (congrArg (zpowers z).subtype h)) (fun h => hz1 (congrArg (zpowers z).subtype h))
+    apply hn
+    have : f x = z := congrArg (zpowers z).subtype eq
+    rwa [← this]
+  have htop : ⊤ ≤ f.ker := hs ▸ sup_le hl (show D ≤ f.ker from fun x hx => fk x hx)
+  obtain ⟨x,hx⟩ := (hu.comp (QuotientGroup.mk'_surjective L)) ⟨z,mem_zpowers _⟩
+  exact hz1 ((congrArg (zpowers z).subtype hx).symm.trans (show f x = 1 from htop (mem_top _)))
+
+theorem innerBit [Finite X] (hp : IsPGroup 2 (MulAut X)) (hx : ¬ Abel X) :
+    ∃ a : MulAut X, a ∈ center (MulAut X) ∧ a ^ 2 = 1 ∧ a ≠ 1 ∧ ∃ x, MulAut.conj x = a := by
+  let I := (MulAut.conj : X →* MulAut X).range
+  have : I.Normal := by
+    constructor
+    rintro _ ⟨x,rfl⟩ a
+    refine ⟨a x, ?_⟩
+    apply MulEquiv.ext
+    intro y
+    obtain ⟨w,rfl⟩ := a.surjective y
+    change a x * a w * (a x)⁻¹ = a (x * a.symm (a w) * x⁻¹)
+    rw [a.symm_apply_apply,map_mul,map_mul,map_inv]
+  have : Nontrivial I := not_subsingleton_iff_nontrivial.mp fun h => by
+    apply hx
+    intro x y
+    have he : MulAut.conj x = 1 := congrArg I.subtype
+      (h.elim (⟨_,x,rfl⟩ : I) 1)
+    exact mul_inv_eq_iff_eq_mul.mp (show x * y * x⁻¹ = y from DFunLike.congr_fun he y)
+  obtain ⟨a,ha,hc,ht,hn⟩ := centralBit hp I
+  exact ⟨a,hc,ht,hn,ha⟩
+
+theorem shearNontrivial [Finite K] [Finite X] [Nontrivial X]
+    (he : Even (Nat.card (Abelianization K))) (hp : IsPGroup 2 X) :
+    Nontrivial (Shear K X) := by
+  obtain ⟨χ,hχ⟩ := character he
+  have : Nontrivial (center X) := hp.center_nontrivial
+  obtain ⟨n,hn,he'⟩ := (hp.to_subgroup (center X)).nontrivial_iff_card.mp inferInstance
+  obtain ⟨z,hz⟩ := exists_prime_orderOf_dvd_card' 2
+    (show 2 ∣ Nat.card (center X) by rw [he']; exact dvd_pow_self _ hn.ne')
+  obtain ⟨hz2,hz1⟩ := orderOf_eq_prime_iff.mp hz
+  obtain ⟨b,hb⟩ := bitHom χ z hz2
+  obtain ⟨t,ht⟩ := exists_ne (1 : CTwo)
+  obtain ⟨k,rfl⟩ := hχ t
+  refine ⟨b,1,fun e => hz1 ?_⟩
+  have hh := hb k
+  rw [if_neg ht,e] at hh
+  exact hh.symm
+
+theorem strict [Finite K] [Finite X] (he : Even (Nat.card (Abelianization K)))
+    (hp : IsPGroup 2 X) (hy : IsPGroup 2 (Next K X)) (hx : ¬ Abel X)
+    (hny : ¬ Abel (Next K X)) :
+    eaSize (Next K X) < eaSize (Next K (Next K X)) := by
+  by_contra! h
+  have hr := (growth (X := Next K X) he).2 h
+  let B := (inr : MulAut X →* Next K X).range
+  let M := (inl : Shear K X →* Next K X).range
+  let Z := center (Next K X)
+  have : M.Normal := by
+    dsimp only [M]
+    rw [range_inl_eq_ker_rightHom]
+    infer_instance
+  -- If B generates modulo the centre it is normal. Otherwise kill B and Z together.
+  by_cases ht : B ⊔ Z = ⊤
+  · have : B.Normal := normalizer_eq_top_iff.mp (eq_top_iff.mpr
+      (ht ▸ (show B ⊔ Z ≤ normalizer B from sup_le le_normalizer (center_le_normalizer _))))
+    have : Nontrivial X := not_subsingleton_iff_nontrivial.mp fun h => hx (fun _ _ => h.elim _ _)
+    have : Nontrivial (Shear K X) := shearNontrivial he hp
+    have : Nontrivial M := by
+      obtain ⟨m,hm⟩ := exists_ne (1 : Shear K X)
+      exact ⟨⟨inl m,m,rfl⟩,1,fun e => hm (congrArg (fun x : M => x.val.left) e)⟩
+    obtain ⟨z,⟨m,hm⟩,hc,hz,hne⟩ := centralBit hy M
+    have hzt : Z ≠ ⊤ := fun e => hny fun x y =>
+      mem_center_iff.mp (show y ∈ Z by rw [e]; exact mem_top _) x
+    obtain ⟨b,hb⟩ := extra_inner hy hr Z B hzt le_rfl ht z hc hz
+    exact hne (SemidirectProduct.ext (by rw [← hb]; rfl) (by rw [← hm]; rfl))
+  · have hs : M ⊔ (B ⊔ Z) = ⊤ := by
+      apply eq_top_iff.mpr
+      intro x _
+      exact inl_left_mul_inr_right x ▸ mul_mem_sup
+        (show inl x.left ∈ M from ⟨_,rfl⟩) (show inr x.right ∈ B ⊔ Z from
+          (show B ≤ B ⊔ Z from le_sup_left) (show inr x.right ∈ B from ⟨_,rfl⟩))
+    obtain ⟨a,ha,ha2,ha1,x,rfl⟩ := innerBit (hy.of_injective inr inr_injective) hx
+    have hc : (inr (MulAut.conj x) : Next K X) ∈ Z := by
+      apply mem_center_iff.mpr
+      intro w
+      apply SemidirectProduct.ext
+      · change w.left * action K X w.right 1 = 1 * action K X (MulAut.conj x) w.left
+        rw [map_one,mul_one,one_mul,inner_trivial]
+      · exact mem_center_iff.mp ha w.right
+    obtain ⟨b,hb⟩ := extra_inner hy hr (B ⊔ Z) M ht le_sup_right hs _ hc
+      (by rw [← map_pow,ha2,map_one])
+    exact ha1 (congrArg SemidirectProduct.right hb).symm
+
+theorem binary_card [Finite X] (hx : Binary X) : eaSize X = Nat.card X :=
+  le_antisymm (Nat.card_le_card_of_injective _ (largest X).choose.subtype_injective)
+    (ea_le (MonoidHom.id X) Function.injective_id hx)
+
+theorem dualBit {A : Type} [CommGroup A] (hb : Binary A) (x : A) (hx : x ≠ 1) :
+    ∃ f : A →* CTwo, f x ≠ 1 := by
+  let _ : Module (ZMod 2) (Additive A) := AddCommGroup.zmodModule
+    (fun a => congrArg Additive.ofMul (hb a.toMul))
+  obtain ⟨f,hf⟩ := Module.Projective.exists_dual_ne_zero (ZMod 2)
+    (show Additive.ofMul x ≠ 0 from hx)
+  exact ⟨f.toAddMonoidHom.toMultiplicativeRight,hf⟩
+
+/- The automorphism 2-group fixes a nonidentity vector x. A functional
+nonzero on x must be injective: a nonzero kernel vector gives a shift moving x. -/
+theorem tiny [Finite X] (hp : IsPGroup 2 X) (ha : IsPGroup 2 (MulAut X))
+    (hc : Abel X) (hb : Binary X) : Nat.card X ≤ 2 := by
+  by_cases h : Nontrivial X
+  · let _ : CommGroup X := { ‹Group X› with mul_comm := fun x y => hc x y }
+    obtain ⟨n,hn,hn'⟩ := hp.nontrivial_iff_card.mp h
+    have hd : 2 ∣ Nat.card X := hn'.symm ▸ dvd_pow_self _ hn.ne'
+    obtain ⟨x,hx,hx1⟩ := ha.exists_fixed_point_of_prime_dvd_card_of_fixed_point
+      X hd (a := 1) (fun g => smul_one g)
+    obtain ⟨χ,hχ⟩ := dualBit hb x (Ne.symm hx1)
+    suffices hi : Function.Injective χ by
+      exact (Nat.card_le_card_of_injective _ hi).trans_eq cardCTwo
+    apply (injective_iff_map_eq_one χ).mpr
+    intro z hz
+    obtain ⟨f,hf⟩ := bitHom χ z (hb z)
+    have hk (y : X) : f (f y) = 1 := by
+      rw [hf y]
+      split
+      · exact map_one _
+      · rw [hf,if_pos hz]
+    obtain ⟨a,_,hax⟩ := PrimeReduction.shear f (fun y => mem_center_iff.mpr fun _ => hc _ _) hk (fun _ => hb _)
+    have h' : a x = x := hx a
+    rw [hax,hf,if_neg hχ,mul_eq_left] at h'
+    exact h'
+  have := not_nontrivial_iff_subsingleton.mp h
+  simp
+
+theorem abel_tiny [Finite K] [Finite X] (he : Even (Nat.card (Abelianization K)))
+    (hp : IsPGroup 2 X) (hy : IsPGroup 2 (Next K X))
+    (hr : eaSize (Next K X) ≤ eaSize X) (hx : Abel X) :
+    Binary X ∧ Nat.card X ≤ 2 := by
+  let a : MulAut X :=
+    { toFun := Inv.inv
+      invFun := Inv.inv
+      left_inv := inv_inv
+      right_inv := inv_inv
+      map_mul' := fun x y => (mul_inv_rev x y).trans (hx _ _) }
+  have hi (x : X) : MulAut.conj x = 1 := by
+    apply MulEquiv.ext
+    intro y
+    exact mul_inv_eq_iff_eq_mul.mpr (hx x y)
+  have ha : Extra X a := by
+    refine ⟨by rw [sq]; exact MulEquiv.ext inv_inv,?_,?_⟩
+    · intro z _ hz
+      exact inv_eq_iff_mul_eq_one.mpr (by rwa [← sq])
+    · intro x
+      rw [hi]
+      exact Commute.one_left _
+  obtain ⟨x,heq⟩ := (growth he).2 hr a ha
+  have hb : Binary X := by
+    intro y
+    rw [sq,mul_eq_one_iff_inv_eq]
+    exact DFunLike.congr_fun (heq.symm.trans (hi x)) y
+  exact ⟨hb,tiny hp (hy.of_injective inr inr_injective) hx hb⟩
+
+theorem small_aut [Finite X] (hx : Nat.card X ≤ 2) (a : MulAut X) : a = 1 := by
+  apply MulEquiv.ext
+  intro x
+  by_cases he : x = 1
+  · rw [he,map_one,MulAut.one_apply]
+  have : Nontrivial X := ⟨x,1,he⟩
+  have heq : Nat.card X = 2 := le_antisymm hx (Finite.one_lt_card (α := X))
+  exact ((Nat.card_eq_two_iff' (1 : X)).mp heq).unique (a.map_ne_one_iff.mpr he) he
+
+theorem binary_fixed [Finite K] [Finite X] (he : Even (Nat.card (Abelianization K)))
+    (hp : IsPGroup 2 X) (hy : IsPGroup 2 (Next K X))
+    (hz : IsPGroup 2 (Next K (Next K X)))
+    (hxy : eaSize (Next K X) = eaSize X)
+    (hyz : eaSize (Next K (Next K X)) ≤ eaSize (Next K X)) :
+    Nonempty (Next K X ≃* X) := by
+  have hY : Abel (Next K X) := by
+    by_contra hh
+    have hx : ¬ Abel X := by
+      intro hc
+      have ht := (abel_tiny he hp hy hxy.le hc).2
+      apply hh
+      intro a b
+      apply SemidirectProduct.ext
+      · simp only [mul_left,small_aut ht a.right,small_aut ht b.right,map_one,MulAut.one_apply]
+        exact mul_comm _ _
+      · rw [mul_right,mul_right,small_aut ht a.right,one_mul,mul_one]
+    exact (not_lt_of_ge hyz) (strict he hp hy hx hh)
+  obtain ⟨hby,hty⟩ := abel_tiny he hy hz hyz hY
+  have hx : Abel X := by
+    by_contra hn
+    have : Nontrivial X := not_subsingleton_iff_nontrivial.mp fun h => hn fun _ _ => h.elim _ _
+    have : Nontrivial (Shear K X) := shearNontrivial he hp
+    obtain ⟨a,_,_,ha,_⟩ := innerBit (hy.of_injective inr inr_injective) hn
+    have : Nontrivial (MulAut X) := ⟨a,1,ha⟩
+    have : Finite (Shear K X) := Finite.of_injective
+      (inl : Shear K X → Next K X) inl_injective
+    rw [Nat.card_congr SemidirectProduct.equivProd, Nat.card_prod] at hty
+    have h4 : 2 * 2 ≤ Nat.card (Shear K X) * Nat.card (MulAut X) :=
+      Nat.mul_le_mul Finite.one_lt_card Finite.one_lt_card
+    exact (by decide : ¬ 2 * 2 ≤ 2) (h4.trans hty)
+  obtain ⟨hbx,htx⟩ := abel_tiny he hp hy hxy.le hx
+  rw [binary_card hby,binary_card hbx] at hxy
+  by_cases h : Nat.card X = 2
+  · exact ⟨mulEquivOfPrimeCardEq (hxy.trans h) h⟩
+  have h1 : Nat.card X = 1 := by have := Nat.card_pos (α := X); omega
+  have := (Nat.card_eq_one_iff_unique.mp h1).1
+  have := (Nat.card_eq_one_iff_unique.mp (hxy.trans h1)).1
+  let _ : Unique X := ⟨⟨1⟩,fun _ => Subsingleton.elim _ _⟩
+  let _ : Unique (Next K X) := ⟨⟨1⟩,fun _ => Subsingleton.elim _ _⟩
+  exact ⟨MulEquiv.ofUnique⟩
+
+theorem splitNil [Finite N] (hn : Group.IsNilpotent N) :
+    ∃ (P T : Type) (_ : Group P) (_ : Group T), Finite P ∧ Finite T ∧
+      IsPGroup 2 P ∧ Odd (Nat.card T) ∧ Nonempty (N ≃* P × T) := by
+  classical
+  by_cases hd : 2 ∣ Nat.card N
+  · let i : PrimeReduction.Pr N := ⟨2,Nat.prime_two.mem_primeFactors' hd⟩
+    let T := (j : {j : PrimeReduction.Pr N // j ≠ i}) → ↥(PrimeReduction.Syl N j.val)
+    obtain ⟨e⟩ := PrimeReduction.sylPi N
+    let a : ((j : PrimeReduction.Pr N) → ↥(PrimeReduction.Syl N j)) ≃* ↥(PrimeReduction.Syl N i) × T :=
+      { toEquiv := Equiv.piSplitAt i (fun j => ↥(PrimeReduction.Syl N j))
+        map_mul' := fun _ _ => rfl }
+    let b := e.symm.trans a
+    refine ⟨PrimeReduction.Syl N i,T,inferInstance,inferInstance,inferInstance,inferInstance,
+      (default : Sylow 2 N).isPGroup',?_,⟨b⟩⟩
+    have hc := Nat.card_congr b.toEquiv
+    rw [Nat.card_prod] at hc
+    have hi : Nat.card T = (PrimeReduction.Syl N i).index :=
+      Nat.eq_of_mul_eq_mul_left Nat.card_pos (hc.symm.trans (PrimeReduction.Syl N i).card_mul_index.symm)
+    rw [hi,← Nat.not_even_iff_odd,even_iff_two_dvd]
+    exact (default : Sylow 2 N).not_dvd_index
+  exact ⟨PUnit,N,inferInstance,inferInstance,inferInstance,inferInstance,
+    IsPGroup.of_subsingleton _ _,Nat.not_even_iff_odd.mp (mt Even.two_dvd hd),
+    ⟨(MulEquiv.uniqueProd : PUnit × N ≃* N).symm⟩⟩
+
+theorem off (e : X × Y ≃* P × T) (hc : (Nat.card X).Coprime (Nat.card T)) (x : X) :
+    (e (x,1)).2 = 1 := by
+  let f := (MonoidHom.snd P T).comp (e.toMonoidHom.comp (MonoidHom.inl X Y))
+  exact orderOf_eq_one_iff.mp (Nat.eq_one_of_dvd_coprimes hc
+    ((orderOf_map_dvd f x).trans (orderOf_dvd_natCard x)) (orderOf_dvd_natCard _))
+
+theorem separate (e : X × Y ≃* P × T) (h : (Nat.card X).Coprime (Nat.card T))
+    (k : (Nat.card P).Coprime (Nat.card Y)) :
+    ∃ a : X ≃* P, ∀ x, e (x,1) = (a x,1) := by
+  refine ⟨{ toFun := fun x => (e (x,1)).1
+            invFun := fun y => (e.symm (y,1)).1
+            left_inv := ?_
+            right_inv := ?_
+            map_mul' := ?_ },fun x => Prod.ext rfl (off e h x)⟩
+  · intro x
+    have he : e (x,1) = ((e (x,1)).1,1) := Prod.ext rfl (off e h x)
+    exact congrArg Prod.fst ((congrArg e.symm he.symm).trans (e.symm_apply_apply _))
+  · intro y
+    have he : e.symm (y,1) = ((e.symm (y,1)).1,1) := Prod.ext rfl (off e.symm k y)
+    exact congrArg Prod.fst ((congrArg e he.symm).trans (e.apply_symm_apply _))
+  · intro x y
+    simpa using congrArg Prod.fst (map_mul e (x,1) (y,1))
+
+theorem splitEquiv (e : X × Y ≃* P × T) (h : (Nat.card X).Coprime (Nat.card T))
+    (k : (Nat.card P).Coprime (Nat.card Y)) :
+    ∃ (a : X ≃* P) (b : Y ≃* T), e = MulEquiv.prodCongr a b := by
+  obtain ⟨a,ha⟩ := separate e h k
+  obtain ⟨b,hb⟩ := separate ((MulEquiv.prodComm.trans e).trans MulEquiv.prodComm) k.symm h.symm
+  refine ⟨a,b,MulEquiv.ext ?_⟩
+  rintro ⟨x,y⟩
+  have hby : e (1,y) = (1,b y) := congrArg Prod.swap (hb y)
+  have he : (x,y) = ((x,1) : X × Y) * (1,y) := by simp
+  change e (x,y) = (a x,b y)
+  rw [he,map_mul,ha,hby]
+  simp
+
+def joint (u : Shear K X) (v : Shear K Y) : Shear K (X × Y) where
+  toFun k := ⟨(u k,v k),by
+    rw [Subgroup.center_prod]
+    exact ⟨(u k).property,(v k).property⟩⟩
+  map_one' := by apply Subtype.ext; simp
+  map_mul' := by intro a b; apply Subtype.ext; simp
+
+theorem splitNext (K : Type) [Group K] (h : (Nat.card X).Coprime (Nat.card Y)) :
+    Nonempty (Next K (X × Y) ≃* Next K X × Next K Y) := by
+  let f : Next K X × Next K Y →* Next K (X × Y) :=
+    { toFun := fun w => ⟨joint w.1.left w.2.left,MulEquiv.prodCongr w.1.right w.2.right⟩
+      map_one' := rfl
+      map_mul' := fun _ _ => rfl }
+  refine ⟨(MulEquiv.ofBijective f ⟨?_,?_⟩).symm⟩
+  · apply (injective_iff_map_eq_one f).mpr
+    rintro ⟨⟨u,a⟩,⟨v,b⟩⟩ he
+    have ht : joint u v = 1 := congrArg SemidirectProduct.left he
+    have hs : (MulEquiv.prodCongr a b : MulAut (X × Y)) = 1 :=
+      congrArg SemidirectProduct.right he
+    apply Prod.ext
+    · apply SemidirectProduct.ext
+      · exact MonoidHom.ext fun k => Subtype.ext
+          (congrArg (fun z : center (X × Y) => z.val.1) (DFunLike.congr_fun ht k))
+      · exact MulEquiv.ext fun x => congrArg Prod.fst (DFunLike.congr_fun hs (x,1))
+    · apply SemidirectProduct.ext
+      · exact MonoidHom.ext fun k => Subtype.ext
+          (congrArg (fun z : center (X × Y) => z.val.2) (DFunLike.congr_fun ht k))
+      · exact MulEquiv.ext fun y => congrArg Prod.snd (DFunLike.congr_fun hs (1,y))
+  · rintro ⟨m,g⟩
+    obtain ⟨a,b,rfl⟩ := splitEquiv g h h
+    let p := (center (X × Y)).subtype.comp m
+    have hm (k : K) : p k ∈ (center X).prod (center Y) := by
+      rw [← Subgroup.center_prod]
+      exact (m k).property
+    let u := ((MonoidHom.fst X Y).comp p).codRestrict (center X) (fun k => (hm k).1)
+    let v := ((MonoidHom.snd X Y).comp p).codRestrict (center Y) (fun k => (hm k).2)
+    exact ⟨(⟨u,a⟩,⟨v,b⟩),rfl⟩
+
+theorem odd_square (ho : Odd (Nat.card X)) (x : X) (h : x ^ 2 = 1) : x = 1 :=
+  orderOf_eq_one_iff.mp (Nat.eq_one_of_dvd_coprimes ho.coprime_two_right
+    (orderOf_dvd_natCard _) (orderOf_dvd_of_pow_eq_one h))
+
+theorem pair_ea [Finite X] [Finite Y] (ho : Odd (Nat.card Y)) :
+    eaSize (X × Y) = eaSize X := by
+  refine le_antisymm ?_ (ea_mono (MonoidHom.inl X Y) (fun _ _ e => congrArg Prod.fst e))
+  let E := (largest (X × Y)).choose
+  have hb : Binary E := (largest (X × Y)).choose_spec.1
+  apply ea_le ((MonoidHom.fst X Y).comp E.subtype) _ hb
+  intro x y h
+  have he (w : E) : w.val.2 = 1 := odd_square ho _ (congrArg (fun z : E => z.val.2) (hb w))
+  exact Subtype.ext (Prod.ext h ((he x).trans (he y).symm))
+
+theorem odd_of_ea [Finite X] [Finite Y] (h : eaSize (X × Y) ≤ eaSize X) :
+    Odd (Nat.card Y) := by
+  by_contra hn
+  obtain ⟨y,hy⟩ := exists_prime_orderOf_dvd_card' 2 (Nat.not_odd_iff_even.mp hn).two_dvd
+  let E := (largest X).choose
+  let f := (MonoidHom.inl X Y).comp E.subtype
+  have hi : Function.Injective f := fun _ _ he => Subtype.ext (congrArg Prod.fst he)
+  have hb : Binary E := (largest X).choose_spec.1
+  have ht : ((1,y) : X × Y) ^ 2 = 1 := Prod.ext (one_pow _) (orderOf_eq_prime_iff.mp hy).1
+  obtain ⟨x,hx⟩ := ea_rigid f hi hb h (1,y) ht (fun x => by
+    show (x.val,(1 : Y)) * (1,y) = (1,y) * (x.val,1)
+    simp)
+  exact (orderOf_eq_prime_iff.mp hy).2 (congrArg Prod.snd hx).symm
+
+theorem eaBound [Finite K] [Finite N] [Finite X] {d : ℕ} (hk : IsCompleteGroup K)
+    (he : Even (Nat.card (Abelianization K))) (hn : Group.IsNilpotent N)
+    (hx : Group.IsNilpotent X) (hc : Loop (K × N) d) (i : ℕ)
+    (e : Level (K × N) i ≃* K × X) : eaSize N ≤ eaSize X := by
+  induction i generalizing N with
+  | zero =>
+    obtain ⟨a⟩ := cancel hk hx (show K × N ≃* K × X from e)
+    exact (ea_congr a).le
+  | succ i ih =>
+    obtain ⟨a⟩ := formula hk hn
+    obtain ⟨hl,hy⟩ := step_nil hk hn hc a
+    obtain ⟨s⟩ := shift a i
+    exact (growth he).1.trans (ih hy hl (s.symm.trans e))
+
+omit [Group T] in
+theorem evenOddCop [Finite P] (hp : IsPGroup 2 P) (ho : Odd (Nat.card T)) :
+    (Nat.card P).Coprime (Nat.card T) := by
+  obtain ⟨n,hn⟩ := hp.exists_card_eq
+  rw [hn]
+  exact ho.coprime_two_left.pow_left _
+
+theorem nextTwo [Finite K] [Finite P] (hp : IsPGroup 2 P)
+    (hy : Group.IsNilpotent (Next K P)) : IsPGroup 2 (Next K P) := by
+  have : Group.IsNilpotent (MulAut P) :=
+    Group.nilpotent_of_surjective (rightHom : Next K P →* MulAut P) rightHom_surjective
+  have : Finite (Shear K P) := Finite.of_injective
+    (inl : Shear K P → Next K P) inl_injective
+  have hm : IsPGroup 2 (Shear K P) := by
+    obtain ⟨n,hn⟩ := hp.exists_card_eq
+    intro m
+    refine ⟨n,MonoidHom.ext fun k => ?_⟩
+    rw [MonoidHom.pow_apply,← hn]
+    apply Subtype.ext
+    exact pow_card_eq_one'
+  obtain ⟨m,hm'⟩ := hm.exists_card_eq
+  obtain ⟨n,hn'⟩ := (primaryTwo hp).exists_card_eq
+  apply IsPGroup.of_card (n := m+n)
+  rw [Nat.card_congr SemidirectProduct.equivProd,Nat.card_prod,hm',hn',pow_add]
+
+/- Apply the weak bound along the return path. Any involution from the odd
+factor's successor would add a direction beyond the starting maximum. -/
+theorem pairStep [Finite K] [Finite P] [Finite T] {d : ℕ} (hk : IsCompleteGroup K)
+    (he : Even (Nat.card (Abelianization K))) (hp : IsPGroup 2 P) (ho : Odd (Nat.card T))
+    (hn : Group.IsNilpotent (P × T)) (hc : Loop (K × (P × T)) d) :
+    Nonempty (MulAut (K × (P × T)) ≃* K × (Next K P × Next K T)) ∧
+    Group.IsNilpotent (Next K P × Next K T) ∧ Loop (K × (Next K P × Next K T)) d ∧
+    IsPGroup 2 (Next K P) ∧ Odd (Nat.card (Next K T)) ∧ eaSize (Next K P) = eaSize P := by
+  obtain ⟨e⟩ := formula hk hn
+  obtain ⟨a⟩ := splitNext K (evenOddCop hp ho)
+  let b := e.trans (MulEquiv.prodCongr (MulEquiv.refl K) a)
+  obtain ⟨hl,hy⟩ := step_nil hk hn hc b
+  have hp' : Group.IsNilpotent (Next K P) := Group.nilpotent_of_surjective
+    (MonoidHom.fst (Next K P) (Next K T)) (fun x => ⟨(x,1),rfl⟩)
+  obtain ⟨r⟩ := (loop_step hc b).2
+  have h := eaBound hk he hy hn hl d r
+  rw [pair_ea ho] at h
+  have ho' := odd_of_ea (h.trans (growth (X := P) he).1)
+  rw [pair_ea ho'] at h
+  exact ⟨⟨b⟩,hy,hl,nextTwo hp hp',ho',le_antisymm h (growth he).1⟩
+
+theorem oddOrdinary (ho : Odd (Nat.card (Next K T)))
+    (ho' : Odd (Nat.card (Next K (Next K T)))) :
+    Nonempty (Next K T ≃* MulAut T) := by
+  have h2 : flipShear K T ^ 2 = 1 := by
+    rw [sq]
+    apply MulEquiv.ext
+    intro x
+    exact SemidirectProduct.ext (inv_inv x.left) rfl
+  have ha : flipShear K T = 1 := inr_injective (φ := action K (Next K T))
+    ((odd_square ho' (inr (flipShear K T)) (by rw [← map_pow,h2,map_one])).trans (map_one inr).symm)
+  have hu (u : Shear K T) : u = 1 := by
+    have he : (inl u : Next K T)⁻¹ = inl u := by
+      rw [← map_inv]
+      exact DFunLike.congr_fun ha (inl u)
+    have h : (inl u : Next K T) ^ 2 = 1 := by rw [sq,mul_eq_one_iff_inv_eq]; exact he
+    exact congrArg SemidirectProduct.left (odd_square ho _ h)
+  refine ⟨MulEquiv.ofBijective rightHom ⟨?_,rightHom_surjective⟩⟩
+  intro a b h
+  exact SemidirectProduct.ext ((hu a.left).trans (hu b.left).symm) h
+
+theorem oddStep [Finite K] [Finite P] [Finite T] {d : ℕ} (hk : IsCompleteGroup K)
+    (he : Even (Nat.card (Abelianization K))) (hp : IsPGroup 2 P) (ho : Odd (Nat.card T))
+    (hn : Group.IsNilpotent (P × T)) (hc : Loop (K × (P × T)) d) :
+    Nonempty (MulAut (K × (P × T)) ≃* K × (P × MulAut T)) ∧ Odd (Nat.card (MulAut T)) := by
+  obtain ⟨⟨a⟩,h₁,l₁,p₁,o₁,r₁⟩ := pairStep hk he hp ho hn hc
+  obtain ⟨_,_,_,p₂,o₂,r₂⟩ := pairStep hk he p₁ o₁ h₁ l₁
+  obtain ⟨b⟩ := binary_fixed he hp p₁ p₂ r₁ r₂.le
+  obtain ⟨t⟩ := oddOrdinary o₁ o₂
+  exact ⟨⟨a.trans (MulEquiv.prodCongr (MulEquiv.refl K) (MulEquiv.prodCongr b t))⟩,
+    (Nat.card_congr t.toEquiv) ▸ o₁⟩
+
+theorem oddLevels [Finite K] [Finite P] [Finite T] {d : ℕ} (hk : IsCompleteGroup K)
+    (he : Even (Nat.card (Abelianization K))) (hp : IsPGroup 2 P) (ho : Odd (Nat.card T))
+    (hn : Group.IsNilpotent (P × T)) (hc : Loop (K × (P × T)) d) (i : ℕ) :
+    Nonempty (Level (K × (P × T)) i ≃* K × (P × Level T i)) ∧ Odd (Nat.card (Level T i)) := by
+  induction i generalizing T with
+  | zero => exact ⟨⟨MulEquiv.refl _⟩,ho⟩
+  | succ i ih =>
+    obtain ⟨⟨e⟩,ho'⟩ := oddStep hk he hp ho hn hc
+    obtain ⟨hl,h₁⟩ := step_nil hk hn hc e
+    obtain ⟨⟨r⟩,hr⟩ := ih ho' h₁ hl
+    obtain ⟨s⟩ := shift e i
+    obtain ⟨t⟩ := shift (MulEquiv.refl (MulAut T)) i
+    refine ⟨⟨(s.trans r).trans
+      (MulEquiv.prodCongr (MulEquiv.refl K) (MulEquiv.prodCongr (MulEquiv.refl P) t.symm))⟩,?_⟩
+    rw [Nat.card_congr t.toEquiv]
+    exact hr
+
+theorem oddCycle [Finite K] [Finite P] [Finite T] (hk : IsCompleteGroup K)
+    (he : Even (Nat.card (Abelianization K))) (hp : IsPGroup 2 P) (ho : Odd (Nat.card T))
+    (hn : Group.IsNilpotent (P × T)) (e : G ≃* K × (P × T)) (hc : OnCycle G) :
+    OnCycle T := by
+  obtain ⟨_,hem,d,hd,⟨r⟩⟩ := hc
+  cases d with
+  | zero => omega
+  | succ d =>
+    obtain ⟨s⟩ := level_congr e (d+1)
+    have hl : Loop (K × (P × T)) d := ⟨s.symm.trans (r.trans e)⟩
+    obtain ⟨⟨a⟩,_⟩ := oddStep hk he hp ho hn hl
+    obtain ⟨⟨b⟩,ho'⟩ := oddLevels hk he hp ho hn hl (d+1)
+    have : Finite (Level T (d+1)) := level_finite _
+    obtain ⟨f⟩ := cancel hk hn (b.symm.trans hl.some)
+    obtain ⟨_,t,_⟩ := splitEquiv f (evenOddCop hp ho) (evenOddCop hp ho')
+    refine ⟨inferInstance,⟨fun g => hem.false ?_⟩,d+1,hd,⟨t⟩⟩
+    exact ((MulAut.congr e).trans a).trans ((MulEquiv.prodCongr (MulEquiv.refl K)
+      (MulEquiv.prodCongr (MulEquiv.refl P) g)).trans e.symm)
+
+
+end Direct
+
+theorem twist_to_odd (G K N : Type) [Group G] [Group K] [Group N] (hG : OnCycle G)
+    (hd : DirectShape G K N) (heven : Even (Nat.card (Abelianization K))) :
+    ∃ (p : ℕ) (H : Type) (_ : Group H), p.Prime ∧ p ≠ 2 ∧ OnCycle H ∧ IsPGroup p H := by
+  obtain ⟨⟨e⟩, hk, hn⟩ := hd
+  have : Finite G := hG.1
+  have : Finite (K × N) := Finite.of_equiv G e.toEquiv
+  have : Finite K := Finite.of_injective (fun k : K => (k, (1 : N))) (by simp [Function.Injective])
+  have : Finite N := Finite.of_injective (fun n : N => ((1 : K), n)) (by simp [Function.Injective])
+  obtain ⟨P,T,_,_,_,_,hp,ho,⟨a⟩⟩ := Direct.splitNil hn
+  have hpt := Group.nilpotent_of_mulEquiv a
+  have ht : Group.IsNilpotent T := Group.nilpotent_of_surjective (MonoidHom.snd P T)
+    (fun x => ⟨(1,x),rfl⟩)
+  have hc := Direct.oddCycle hk heven hp ho hpt
+    (e.trans (MulEquiv.prodCongr (MulEquiv.refl K) a)) hG
+  exact Direct.PrimeReduction.odd_case ho ht hc
+
 /-! ## Research leaves (OPEN) -/
 
 /-- No nonconstant periodic tower of finite 2-groups. Known: every member has order ≥ 2048 (P7), ≥ 4096 pending P8. -/
@@ -1754,10 +2543,11 @@ theorem L_odd (p : ℕ) (G : Type) [Group G] (hp : p.Prime) (hp2 : p ≠ 2) (hG 
     ¬ IsPGroup p G := by
   sorry
 
-/-- No all-direct member `K × N` with `|K^ab|` even on a cycle (contains every twisted 2-orbit; known ≥ 6·2²²). -/
+/-- No all-direct member `K × N` with `|K^ab|` even on a cycle. CLOSED (nexus r23): reduces to `L_odd` via `twist_to_odd`. -/
 theorem L_twist (G K N : Type) [Group G] [Group K] [Group N] (hG : OnCycle G) (hd : DirectShape G K N)
     (heven : Even (Nat.card (Abelianization K))) : False := by
-  sorry
+  obtain ⟨p, H, _, hp, hp2, hH, hP⟩ := twist_to_odd G K N hG hd heven
+  exact L_odd p H hp hp2 hH hP
 
 /-- No non-nilpotent cycle member outside the all-direct shape (S1 "nondirect component"; known ≥ 18432). -/
 theorem L_nondirect (G : Type) [Group G] (hG : OnCycle G) (hnil : ¬ Group.IsNilpotent G)

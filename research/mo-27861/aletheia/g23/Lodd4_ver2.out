@@ -1,0 +1,46 @@
+
+SELFTEST OK
+[ 729, 56 ] |Aut|=13122 [h,r,hb]=[ 2, 1, 1 ] direct rho=[ [ 1, 8 ] ]
+[ 729, 57 ] |Aut|=104976 [h,r,hb]=[ 2, 1, 1 ] direct rho=[ [ 1, 8 ] ]
+[ 2187, 131 ] |Aut|=39366 [h,r,hb]=[ 2, 1, 1 ] direct rho=[ [ 1, 8 ] ]
+[ 2187, 144 ] |Aut|=118098 [h,r,hb]=[ 4, 2, 2 ] direct rho=[ [ 1, 8 ] ]
+[ 2187, 145 ] |Aut|=236196 [h,r,hb]=[ 4, 2, 2 ] direct rho=[ [ 1, 8 ] ]
+[ 2187, 146 ] |Aut|=39366 [h,r,hb]=[ 2, 1, 1 ] direct rho=[ [ 1, 8 ] ]
+[ 2187, 158 ] |Aut|=39366 [h,r,hb]=[ 2, 1, 1 ] direct rho=[ [ 1, 8 ] ]
+[ 729, 90 ] |Aut|=2187 [h,r,hb]=[ 1, 1, 1 ] direct rho=[ [ 0, 2 ], [ 1, 6 ] ]
+[ 729, 31 ] |Aut|=19683 [h,r,hb]=[ 3, 1, 1 ] direct rho=[ [ 0, 8 ] ]
+Complete 729 list [ 31, 41, 46, 50, 53, 69, 90, 92, 135, 173, 178, 181, 183, 184, 186, 209, 211, 213, 215, 224, 232, 234, 351, 361, 362, 363, 377, 387, 414, 467 ] missing=[ 414, 467 ]
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g23/Lodd4_ver2.g:48
+    if not ForAny(Lodd4Vecs(R),v->Lodd4Rho(R,v)=0) or Lodd4H(R)<R.r then ScreenFail("successor"); fi;
+                                           ^
+Exception [ 729, 414 ] |Aut|=2187 S in Phi=false h=5 r=3
+Exception [ 729, 467 ] |Aut|=19683 S in Phi=false h=14 r=6
+Successors 729 certified=30 log orders=[ [ 7, 3 ], [ 8, 20 ], [ 9, 6 ], [ 10, 1 ] ] S in Phi=[ 31, 46, 69, 90, 92, 135, 209, 377 ]
+Exception [ 2187, 167 ] |Aut|=19683 S in Phi=true h=11 r=2
+Exception [ 2187, 169 ] |Aut|=19683 S in Phi=false h=12 r=4
+Exception [ 2187, 170 ] |Aut|=19683 S in Phi=false h=12 r=4
+Exception [ 2187, 171 ] |Aut|=19683 S in Phi=false h=12 r=4
+Exception [ 2187, 172 ] |Aut|=19683 S in Phi=false h=12 r=4
+Exception [ 2187, 227 ] |Aut|=19683 S in Phi=true h=8 r=2
+Successors 2187 certified=40 log orders=[ [ 8, 1 ], [ 9, 6 ], [ 10, 28 ], [ 11, 5 ] ] S in Phi=[ 18, 24, 28, 30, 32, 46, 48, 49, 50, 51, 55, 56, 57, 61, 62, 63, 89, 119, 163, 164, 167, 176, 186, 198, 215, 219, 223, 227 ]
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g23/Lodd4_ver2.g:74
+      Print("729.41 independent maximum size=",mx," projection sizes=",Set(Filtered(ea,m->Size(m)=mx),m->Size(Image(q,m))),"\n");
+                                                                                                  ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g23/Lodd4_ver2.g:74
+      Print("729.41 independent maximum size=",mx," projection sizes=",Set(Filtered(ea,m->Size(m)=mx),m->Size(Image(q,m))),"\n");
+                                                                                                                    ^
+729.41 independent maximum size=27 projection sizes=[ 1, 3 ]
+Source 729 counts [[t,constructed],count]=[ [ [ 0, true ], 15 ], [ [ 1, true ], 12 ], [ [ 1, false ], 1 ] ] mixed=[ 41, 173, 181, 183, 184, 211, 213, 224, 232, 363, 377, 387 ]
+Source 2187 counts [[t,constructed],count]=[ [ [ 0, true ], 39 ], [ [ 1, true ], 1 ] ] mixed=[ 170 ]
+Source 3125 counts [[t,constructed],count]=[ [ [ 0, true ], 17 ], [ [ 1, true ], 12 ], [ [ 1, false ], 24 ], [ [ 2, false ], 7 ] ] mixed=[ 3, 4, 5, 6, 22, 24, 25, 33, 34, 35, 36, 37 ]
+SCAN [ 3, 3, 1, 5 ] SinPhi=2 bad=0 h<r=0 faithfulOnK=0 certificate=2 rhominDistr=[ 2 ] noCertIds=[  ] time=131203
+SCAN [ 3, 4, 1, 15 ] SinPhi=8 bad=0 h<r=0 faithfulOnK=0 certificate=8 rhominDistr=[ 8 ] noCertIds=[  ] time=131281
+SCAN [ 3, 5, 1, 67 ] SinPhi=50 bad=0 h<r=0 faithfulOnK=7 certificate=50 rhominDistr=[ 50 ] noCertIds=[  ] time=131859
+SCAN [ 3, 6, 1, 504 ] SinPhi=433 bad=0 h<r=0 faithfulOnK=44 certificate=431 rhominDistr=[ 431, 2 ] noCertIds=[ 56, 57 ] time=138812
+SCAN [ 3, 7, 1, 160 ] SinPhi=158 bad=0 h<r=0 faithfulOnK=95 certificate=153 rhominDistr=[ 153, 5 ] noCertIds=[ 131, 144, 145, 146, 158 ] time=140171
+SCAN [ 5, 3, 1, 5 ] SinPhi=2 bad=0 h<r=0 faithfulOnK=0 certificate=2 rhominDistr=[ 2 ] noCertIds=[  ] time=140187
+SCAN [ 5, 4, 1, 15 ] SinPhi=8 bad=0 h<r=0 faithfulOnK=0 certificate=8 rhominDistr=[ 8 ] noCertIds=[  ] time=140296
+SCAN [ 5, 5, 1, 77 ] SinPhi=60 bad=0 h<r=0 faithfulOnK=18 certificate=60 rhominDistr=[ 60 ] noCertIds=[  ] time=141218
+SCAN [ 7, 3, 1, 5 ] SinPhi=2 bad=0 h<r=0 faithfulOnK=0 certificate=2 rhominDistr=[ 2 ] noCertIds=[  ] time=141234
+SCAN [ 7, 4, 1, 15 ] SinPhi=8 bad=0 h<r=0 faithfulOnK=0 certificate=8 rhominDistr=[ 8 ] noCertIds=[  ] time=141281
+SCREEN PASS

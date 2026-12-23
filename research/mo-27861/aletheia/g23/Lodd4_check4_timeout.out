@@ -1,0 +1,3 @@
+SELFTEST OK
+NOCERT [ 729, 56 ] AutIsPGroup=false |Aut|=[ [ 2, 1 ], [ 3, 8 ] ] d=2 k=4 r=1 h=2 rhomin=1 faithfulOnK=true CP(K)=Phi:true class=4 a=4 a(Syl3 Aut)=6
+NOCERT [ 729, 57 ] AutIsPGroup=false |Aut|=[ [ 2, 4 ], [ 3, 8 ] ] d=2 k=4 r=1 h=2 rhomin=1 faithfulOnK=true CP(K)=Phi:true class=4 a=4 a(Syl3 Aut)=6

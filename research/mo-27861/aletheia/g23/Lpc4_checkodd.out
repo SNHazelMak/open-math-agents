@@ -1,0 +1,9 @@
+
+SELFTEST OK
+AUTP TOTAL [ 3, 0 ]
+AUTP TOTAL [ 9, 0 ]
+AUTP TOTAL [ 27, 0 ]
+AUTP TOTAL [ 81, 0 ]
+AUTP TOTAL [ 243, 0 ]
+AUTP [ 729, 31 ] d=2 r=1 s=0 a=3 tmin=0 tmax=0 drop=true cl=3 |Aut|=
+19683 aAut=5

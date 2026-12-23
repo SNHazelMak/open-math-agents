@@ -517,3 +517,11 @@ L2p2 (class<=2 without cyclic centre + class induction; opus gen), L2c2 (non-inc
 - Upstream check 07:01: raw 404 / control 200 / API solution null / desk board empty / only #335764 (unchanged).
 
 ### Per-leaf cycle 4 launched in parallel with nexus r23: gen 23 run 79e20619 (Lnd4a (H)-level over class>=3 Q; Lnd4b primes with d_p(Q)<=1; Lodd4 / L2p4 exclude drop locus Delta and constant-rank non-strict orbits; Lpc4 catalogue of non-increasing p-rank edges as a counterexample search). Briefs in aletheia/round23_args.json.
+
+### Nexus round 23 result (run 3bc053df, 2203 cr, 3 agents; 2026-12-23 ~09:00 PST): sorries 4 -> 3
+* All three routes passed the gate on the first attempt with standard axioms only: TtoA (gpt-6.3-astra, literal transcription of Ltw3), TtoB (claude-opus-5.5, Sylow-wise, assembled from piece files), TtoC (gpt-6.3-astra, 2-orbit lemma first). I re-ran the gate on TtoA independently: PASS.
+* Spliced TtoA into Skeleton.lean. odd_case goes into Direct.PrimeReduction, and the twisted block plus 	wist_to_odd go before the leaves. L_twist is now 	wist_to_odd + L_odd. Cold check: rc 0 with exactly 3 sorries (L_two, L_odd, L_nondirect).
+* Splice pitfall: the skeleton's top-level open NilReduction made Pr, Syl, sylPi, primeQuotient and shear ambiguous with PrimeReduction's copies. The fix was to qualify them as PrimeReduction.* inside the inserted block. Future splices should check for this before cold-compiling.
+* Lesson: the pipeline that converges here is a verified Aletheia reduction (Ltw3) with a fidelity stub, followed by nexus. Every route closed on the first try, and the Lean step cost about half the Aletheia step. Flat counter reset: 0/5.
+* L_odd is now load-bearing for both the p-group case and the twisted case.
+### Per-leaf cycle 4 launched in parallel with nexus r23: gen 23 run 79e20619 (Lnd4a (H)-level over class>=3 Q; Lnd4b primes with d_p(Q)<=1; Lodd4 / L2p4 exclude drop locus Delta and constant-rank non-strict orbits; Lpc4 catalogue of non-increasing p-rank edges as a counterexample search). Briefs in aletheia/round23_args.json.

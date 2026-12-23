@@ -1,0 +1,36 @@
+SELFTEST OK
+S4/S3 rigid OK, Dab=[ 2 ]
+S4/S3 X=[ 1, 1 ] FIXED
+S4/S3 X=[ 2, 1 ] FIXED
+FAIL hyper S4/S3[ 4, 2 ]
+FAIL hyper S4/S3[ 8, 4 ]
+FAIL hyper S4/S3[ 8, 5 ]
+FAIL hyper S4/S3[ 9, 2 ]
+FAIL hyper S4/S3[ 12, 5 ]
+FAIL hyper S4/S3[ 16, 2 ]
+FAIL hyper S4/S3[ 16, 10 ]
+FAIL hyper S4/S3[ 16, 12 ]
+FAIL hyper S4/S3[ 16, 13 ]
+FAIL hyper S4/S3[ 16, 14 ]
+S4/S3 family done
+2^4:A5 rigid OK, Dab=[  ]
+2^4:A5 X=[ 1, 1 ] FIXED
+FAIL hyper 2^4:A5[ 4, 2 ]
+2^4:A5 X=[ 8, 3 ] FIXED
+FAIL hyper 2^4:A5[ 8, 4 ]
+FAIL hyper 2^4:A5[ 8, 5 ]
+2^4:A5 family done
+S3xS3/S3xS3 rigid OK, Dab=[ 2, 2 ]
+S3xS3/S3xS3 X=[ 1, 1 ] FIXED
+FAIL hyper S3xS3/S3xS3[ 4, 2 ]
+FAIL hyper S3xS3/S3xS3[ 8, 4 ]
+FAIL hyper S3xS3/S3xS3[ 8, 5 ]
+FAIL hyper S3xS3/S3xS3[ 9, 2 ]
+FAIL hyper S3xS3/S3xS3[ 12, 5 ]
+FAIL hyper S3xS3/S3xS3[ 16, 2 ]
+FAIL hyper S3xS3/S3xS3[ 16, 10 ]
+FAIL hyper S3xS3/S3xS3[ 16, 12 ]
+FAIL hyper S3xS3/S3xS3[ 16, 13 ]
+FAIL hyper S3xS3/S3xS3[ 16, 14 ]
+S3xS3/S3xS3 family done
+END

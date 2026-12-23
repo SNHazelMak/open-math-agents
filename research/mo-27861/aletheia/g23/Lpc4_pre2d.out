@@ -1,0 +1,40 @@
+
+SELFTEST OK
+PRE [ 42070, 56092 ]
+CHEAP [ 256, 53058 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53064 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53081 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53101 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53170 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53171 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53172 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53375 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53376 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53377 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53378 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53379 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53386 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53387 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53388 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53389 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53390 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53457 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53458 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53459 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 53460 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54088 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54093 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54094 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54095 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54096 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54097 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54098 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 54099 ] d=5 r=1 s=0 cl=3
+CHEAP [ 256, 55623 ] d=5 r=1 s=0 cl=4
+CHEAP [ 256, 55624 ] d=5 r=1 s=0 cl=4
+CHEAP [ 256, 55625 ] d=5 r=1 s=0 cl=4
+CHEAP [ 256, 56078 ] d=6 r=1 s=0 cl=3
+CHEAP [ 256, 56079 ] d=6 r=1 s=0 cl=3
+CHEAP [ 256, 56080 ] d=6 r=1 s=0 cl=3
+CHEAP [ 256, 56081 ] d=6 r=1 s=0 cl=3
+PRE DONE [ 42070, 56092 ]

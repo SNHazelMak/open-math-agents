@@ -1,0 +1,3 @@
+SELFTEST OK
+SCAN [ 3, 7, 7901, 8600 ] SinPhi=547 bad=0 h<r=0 faithfulOnK=0 certificate=547 rhominDistr=[ 547 ] noCertIds=[  ] time=118625
+COMPLETE

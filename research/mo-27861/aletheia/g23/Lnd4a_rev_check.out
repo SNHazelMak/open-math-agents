@@ -1,0 +1,6 @@
+k0 C2^3->C2^2 |N|=2 |V|=2 d=2 old=4 corrected=2
+prop C3^3->C3^2 |V0|=3 |R|=18 |Z(R)|=1
+nonint |N|=6 floor(log2 |N|)=2 p^(m+1)=8 p^(|N|+1)=128
+id D8 order 8 Id [ 8, 3 ]
+D16/cen Id [ 8, 3 ] |cen|=2 complements 0 index2 3 all contain cen true
+REV BOUNDARY PASS

@@ -1,0 +1,15 @@
+SELFTEST OK
+Testing quotient types at order 8
+Testing quotient types at order 16
+Testing quotient types at order 24
+Testing quotient types at order 27
+Testing quotient types at order 32
+Lnd4a rec(
+  lost := 11,
+  nonabelian := 141,
+  noncentral := 33,
+  partial := 12,
+  steps := 204,
+  tests := 499,
+  twists := 3 )
+SCREEN PASS

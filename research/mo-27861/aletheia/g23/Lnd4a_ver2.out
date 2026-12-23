@@ -1,0 +1,7 @@
+
+D32 -> D8: automorphism orders above a rotation: [ [ 8, 16 ] ]
+nononto: |P|=12 |Q|=36 |image|=6 |T|=12 return modulo Aut(diag S3) (all inner)
+C2^3 -> C2^2: successor C2^4 admits onto non-isomorphic return
+mixed: covers=541 admissible=1418 strict=1310 sharp=526 noncentral=
+117 flat nontrivial=81 primes=[ 2, 3 ] base types=21
+Lnd4a VER2 PASS

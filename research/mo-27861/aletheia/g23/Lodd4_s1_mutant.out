@@ -1,0 +1,3 @@
+SELFTEST OK
+SCREEN FAIL 729.90: (1 mutant h >= r-rho+1) h=1, r=1, rho=0, quotient element \
+f1^2*f2

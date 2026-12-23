@@ -1,0 +1,44 @@
+SELFTEST OK
+FIRST40 2187 pAut ids [ 18, 24, 28, 30, 32, 46, 47, 48, 49, 50, 51, 55, 56, 57, 61, 62, 63, 68, 70, 72, 74, 75, 77, 89, 119, 163, 164, 165, 167, 169, 170, 171, 172, 176, 186, 198, 215, 219, 223, 227 ]
+AUT [ 2187, 18 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 24 ] |P|=3^11 SinPhi=true d=4 k=5 r=2 h=8 rhomin=0 faithful=false ok=true
+AUT [ 2187, 28 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 30 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 32 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 46 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 47 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=21 rhomin=0 faithful=false ok=true
+AUT [ 2187, 48 ] |P|=3^11 SinPhi=true d=4 k=4 r=2 h=7 rhomin=0 faithful=false ok=true
+AUT [ 2187, 49 ] |P|=3^11 SinPhi=true d=4 k=4 r=2 h=7 rhomin=0 faithful=false ok=true
+AUT [ 2187, 50 ] |P|=3^11 SinPhi=true d=4 k=4 r=2 h=7 rhomin=0 faithful=false ok=true
+AUT [ 2187, 51 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 55 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 56 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 57 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 61 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 62 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 63 ] |P|=3^10 SinPhi=true d=6 k=4 r=4 h=24 rhomin=0 faithful=false ok=true
+AUT [ 2187, 68 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 70 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 72 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 74 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 75 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 77 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 89 ] |P|=3^10 SinPhi=true d=5 k=5 r=2 h=10 rhomin=0 faithful=false ok=true
+AUT [ 2187, 119 ] |P|=3^8 SinPhi=true d=4 k=3 r=2 h=8 rhomin=0 faithful=false ok=true
+AUT [ 2187, 163 ] |P|=3^11 SinPhi=true d=4 k=5 r=2 h=9 rhomin=0 faithful=false ok=true
+AUT [ 2187, 164 ] |P|=3^10 SinPhi=true d=4 k=6 r=2 h=8 rhomin=0 faithful=false ok=true
+AUT [ 2187, 165 ] |P|=3^10 SinPhi=false d=7 k=3 r=4 h=13 rhomin=0 faithful=false ok=true
+AUT [ 2187, 167 ] |P|=3^9 SinPhi=true d=6 k=3 r=2 h=11 rhomin=0 faithful=false ok=true
+AUT [ 2187, 169 ] |P|=3^9 SinPhi=false d=6 k=3 r=4 h=12 rhomin=0 faithful=false ok=true
+AUT [ 2187, 170 ] |P|=3^9 SinPhi=false d=6 k=3 r=4 h=12 rhomin=0 faithful=false ok=true
+AUT [ 2187, 171 ] |P|=3^9 SinPhi=false d=6 k=3 r=4 h=12 rhomin=0 faithful=false ok=true
+AUT [ 2187, 172 ] |P|=3^9 SinPhi=false d=6 k=3 r=4 h=12 rhomin=0 faithful=false ok=true
+AUT [ 2187, 176 ] |P|=3^10 SinPhi=true d=4 k=6 r=2 h=8 rhomin=0 faithful=false ok=true
+AUT [ 2187, 186 ] |P|=3^10 SinPhi=true d=4 k=6 r=2 h=8 rhomin=0 faithful=false ok=true
+AUT [ 2187, 198 ] |P|=3^10 SinPhi=true d=5 k=4 r=1 h=8 rhomin=0 faithful=false ok=true
+AUT [ 2187, 215 ] |P|=3^10 SinPhi=true d=7 k=3 r=2 h=14 rhomin=0 faithful=false ok=true
+AUT [ 2187, 219 ] |P|=3^10 SinPhi=true d=7 k=3 r=2 h=14 rhomin=0 faithful=false ok=true
+AUT [ 2187, 223 ] |P|=3^10 SinPhi=true d=7 k=3 r=2 h=14 rhomin=0 faithful=false ok=true
+AUT [ 2187, 227 ] |P|=3^9 SinPhi=true d=4 k=5 r=2 h=8 rhomin=0 faithful=false ok=true
+AUTCERT 2187 tested=40 withCertificate=40 time=383562
+COMPLETE

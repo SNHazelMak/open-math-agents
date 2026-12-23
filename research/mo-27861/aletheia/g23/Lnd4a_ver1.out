@@ -1,0 +1,54 @@
+SELFTEST OK
+k=0: d=2 |V0|=2 |N0|=2 unsplit-off product bound=4
+C3^3 -> C3^2: |V0|=3 |R|=18 |Z(R)|=1
+V4 x C6 -> V4: |N|=6 d=2 p=2 nonintegral log
+Through order 8 cumulative rec(
+  adm := 26,
+  covers := 13,
+  noV := 0,
+  noncentral := 0,
+  sharp := 10,
+  strict := 20 )
+Through order 12 cumulative rec(
+  adm := 26,
+  covers := 13,
+  noV := 0,
+  noncentral := 0,
+  sharp := 10,
+  strict := 20 )
+Through order 16 cumulative rec(
+  adm := 442,
+  covers := 149,
+  noV := 0,
+  noncentral := 0,
+  sharp := 124,
+  strict := 377 )
+Through order 18 cumulative rec(
+  adm := 442,
+  covers := 149,
+  noV := 0,
+  noncentral := 0,
+  sharp := 124,
+  strict := 377 )
+Through order 24 cumulative rec(
+  adm := 566,
+  covers := 205,
+  noV := 16,
+  noncentral := 18,
+  sharp := 160,
+  strict := 449 )
+Through order 27 cumulative rec(
+  adm := 606,
+  covers := 225,
+  noV := 16,
+  noncentral := 18,
+  sharp := 176,
+  strict := 481 )
+Through order 32 cumulative rec(
+  adm := 7607,
+  covers := 1558,
+  noV := 16,
+  noncentral := 396,
+  sharp := 1504,
+  strict := 6945 )
+VERIFIER PASS

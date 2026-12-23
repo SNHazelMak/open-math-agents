@@ -1,0 +1,133 @@
+SELFTEST OK
+T0 [ 729, 31 ] a=3 r=1 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 729, 41 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 729, 46 ] a=3 r=1 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 729, 50 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 729, 53 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 729, 69 ] a=4 r=1 h=2 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 729, 90 ] a=3 r=1 h=1 rhomin=0 dim<IM,D>=3 aAut=-1 ok=true
+T0 [ 729, 92 ] a=2 r=1 h=2 rhomin=0 dim<IM,D>=3 aAut=-1 ok=true
+T0 [ 729, 135 ] a=3 r=3 h=9 rhomin=0 dim<IM,D>=9 aAut=-1 ok=true
+T0 [ 729, 173 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 178 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 181 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 183 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 184 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 186 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 209 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 211 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 213 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 215 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 224 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 232 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 234 ] a=3 r=2 h=5 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 729, 351 ] a=3 r=2 h=6 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T1 [ 729, 361 ] a=4 aAut=-1
+T0 [ 729, 362 ] a=3 r=2 h=6 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T0 [ 729, 363 ] a=3 r=2 h=6 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T0 [ 729, 377 ] a=3 r=2 h=6 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T0 [ 729, 387 ] a=3 r=2 h=6 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T0COUNT 729 27
+T0 [ 2187, 18 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 24 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 28 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 30 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 32 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 46 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 47 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 48 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 49 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 50 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 51 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 55 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 56 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 57 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 61 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 62 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 63 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 2187, 68 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 70 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 72 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 74 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 75 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 77 ] a=4 r=2 h=4 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 2187, 89 ] a=4 r=2 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 119 ] a=3 r=1 h=1 rhomin=0 dim<IM,D>=3 aAut=-1 ok=true
+T0 [ 2187, 163 ] a=5 r=2 h=4 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T0 [ 2187, 164 ] a=4 r=2 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 165 ] a=4 r=2 h=5 rhomin=0 dim<IM,D>=7 aAut=-1 ok=true
+T0 [ 2187, 167 ] a=4 r=1 h=2 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 169 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 170 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 171 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 172 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 176 ] a=4 r=2 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 186 ] a=4 r=2 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 198 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 215 ] a=4 r=2 h=3 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 219 ] a=4 r=1 h=2 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 223 ] a=4 r=1 h=2 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 2187, 227 ] a=4 r=1 h=1 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0COUNT 2187(first40 pAut ids from check2b) 40
+T0 [ 3125, 2 ] a=3 r=3 h=6 rhomin=0 dim<IM,D>=6 aAut=-1 ok=true
+T0 [ 3125, 3 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 4 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 5 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 6 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 7 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 8 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 9 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 10 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 11 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 12 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 13 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 14 ] a=3 r=2 h=3 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 16 ] a=2 r=2 h=4 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T1 [ 3125, 17 ] a=3 aAut=-1
+T1 [ 3125, 18 ] a=4 aAut=-1
+T0 [ 3125, 19 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 3125, 20 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T1 [ 3125, 21 ] a=3 aAut=-1
+T0 [ 3125, 22 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 3125, 23 ] a=3 r=2 h=4 rhomin=0 dim<IM,D>=5 aAut=-1 ok=true
+T0 [ 3125, 24 ] a=2 r=1 h=2 rhomin=0 dim<IM,D>=3 aAut=-1 ok=true
+T0 [ 3125, 25 ] a=2 r=1 h=2 rhomin=0 dim<IM,D>=3 aAut=-1 ok=true
+T0 [ 3125, 26 ] a=2 r=2 h=4 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 27 ] a=2 r=1 h=2 rhomin=0 dim<IM,D>=3 aAut=-1 ok=true
+T1 [ 3125, 29 ] a=2 aAut=-1
+T1 [ 3125, 30 ] a=4 aAut=-1
+T1 [ 3125, 31 ] a=4 aAut=-1
+T0 [ 3125, 32 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 33 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 34 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 35 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 36 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 37 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T0 [ 3125, 38 ] a=3 r=1 h=2 rhomin=0 dim<IM,D>=4 aAut=-1 ok=true
+T1 [ 3125, 42 ] a=3 aAut=-1
+T1 [ 3125, 43 ] a=3 aAut=-1
+T1 [ 3125, 44 ] a=3 aAut=-1
+T2 [ 3125, 45 ] a=4 aAut=-1
+T2 [ 3125, 46 ] a=4 aAut=-1
+T1 [ 3125, 47 ] a=3 aAut=-1
+T1 [ 3125, 48 ] a=3 aAut=-1
+T1 [ 3125, 49 ] a=3 aAut=-1
+T1 [ 3125, 50 ] a=3 aAut=-1
+T1 [ 3125, 51 ] a=3 aAut=-1
+T1 [ 3125, 52 ] a=3 aAut=-1
+T1 [ 3125, 53 ] a=3 aAut=-1
+T1 [ 3125, 54 ] a=3 aAut=-1
+T1 [ 3125, 55 ] a=3 aAut=-1
+T1 [ 3125, 56 ] a=3 aAut=-1
+T1 [ 3125, 57 ] a=3 aAut=-1
+T1 [ 3125, 60 ] a=2 aAut=-1
+T1 [ 3125, 65 ] a=3 aAut=-1
+T2 [ 3125, 66 ] a=3 aAut=-1
+T1 [ 3125, 67 ] a=3 aAut=-1
+T2 [ 3125, 68 ] a=3 aAut=-1
+T2 [ 3125, 69 ] a=3 aAut=-1
+T1 [ 3125, 70 ] a=3 aAut=-1
+T2 [ 3125, 75 ] a=3 aAut=-1
+T2 [ 3125, 76 ] a=3 aAut=-1
+T0COUNT 3125 29
+COMPLETE time=127687

@@ -1,0 +1,15 @@
+SELFTEST OK
+[P,Q,N,H,M,N+,H+,M+,def1,def2,L,L+,C,Z(N)] (orders)
+S4 -> S3  Qab=[ 2 ]  [ 24, 6, 4, 1, 4, 4, 1, 4, 1, 1, 12, 12, 1, 4 ]  fixedCheck=true
+S4*C2 -> S3  Qab=[ 2 ]  [ 48, 6, 8, 2, 4, 8, 2, 4, 1, 1, 12, 12, 2, 8 ]  fixedCheck=true
+S3*Q8 -> S3  Qab=[ 2 ]  [ 48, 6, 8, 8, 1, 48, 2, 24, 4, 6, 3, 36, 2, 2 ]  fixedCheck=false
+A4*C3 -> A4  Qab=[ 3 ]  [ 36, 12, 3, 3, 1, 6, 1, 6, 1, 6, 4, 12, 3, 3 ]  fixedCheck=false
+A5*C3 -> A5  Qab=[  ]  [ 180, 60, 3, 3, 1, 2, 2, 1, 1, 1, 60, 60, 3, 3 ]  fixedCheck=false
+A5*D8 -> A5  Qab=[  ]  [ 480, 60, 8, 8, 1, 8, 8, 1, 1, 1, 60, 60, 2, 2 ]  fixedCheck=true
+A5*Q8 -> A5  Qab=[  ]  [ 480, 60, 8, 8, 1, 24, 1, 24, 4, 6, 60, 720, 2, 2 ]  fixedCheck=false
+SL(2,5) -> A5  Qab=[  ]  [ 120, 60, 2, 2, 1, 1, 1, 1, 1, 1, 120, 60, 2, 2 ]  fixedCheck=false
+SL(2,5)*C2 -> SL(2,5)  Qab=[  ]  [ 240, 120, 2, 2, 1, 1, 1, 1, 1, 1, 120, 120, 2, 2 ]  fixedCheck=false
+GL(2,3) -> S3  Qab=[ 2 ]  [ 48, 6, 8, 2, 4, 8, 2, 4, 1, 1, 24, 12, 2, 2 ]  fixedCheck=false
+2^4:A5 -> A5  Qab=[  ]  [ 960, 60, 16, 1, 16, 16, 1, 16, 1, 1, 960, 960, 1, 16 ]  fixedCheck=true
+(2^4:A5)*D8 -> A5  Qab=[  ]  [ 7680, 60, 128, 8, 16, 128, 8, 16, 1, 1, 960, 960, 2, 32 ]  fixedCheck=true
+Lnd4b CHECK1 PASS

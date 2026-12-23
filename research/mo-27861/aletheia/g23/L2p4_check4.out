@@ -1,0 +1,10 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in L2p4_check4.g:10
+      P:=SmallGroup(n4,i);
+                    ^^
+8 noncyclic p-Aut count 2, difference [  ] [  ]
+16 noncyclic p-Aut count 8, difference [  ] [  ]
+32 noncyclic p-Aut count 35, difference [  ] [  ]
+64 noncyclic p-Aut count 210, difference [  ] [  ]
+128 noncyclic p-Aut count 2066, difference [  ] [  ]
+SCREEN PASS
