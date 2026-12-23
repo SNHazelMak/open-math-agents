@@ -1,0 +1,12 @@
+SELFTEST OK
+MODTEST [ 3, 1, 1, 1, 40 ] tested=34 short=20 h<r=14 h=r=20 viol=0
+MODTEST [ 3, 1, 2, 2, 40 ] tested=39 short=12 h<r=27 h=r=12 viol=0
+MODTEST [ 3, 2, 1, 1, 200 ] tested=192 short=26 h<r=81 h=r=71 viol=0
+MODTEST [ 3, 2, 1, 2, 200 ] tested=200 short=16 h<r=120 h=r=44 viol=0
+MODTEST [ 3, 2, 2, 2, 150 ] tested=150 short=7 h<r=99 h=r=15 viol=0
+MODTEST [ 3, 2, 2, 3, 150 ] tested=150 short=5 h<r=100 h=r=13 viol=0
+MODTEST [ 3, 3, 1, 1, 60 ] tested=60 short=0 h<r=29 h=r=17 viol=0
+MODTEST [ 3, 3, 1, 2, 60 ] tested=60 short=0 h<r=38 h=r=7 viol=0
+MODTEST [ 5, 2, 1, 1, 100 ] tested=100 short=6 h<r=51 h=r=27 viol=0
+MODTEST [ 5, 2, 1, 2, 100 ] tested=100 short=2 h<r=63 h=r=16 viol=0
+COMPLETE

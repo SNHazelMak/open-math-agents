@@ -1,0 +1,9 @@
+SELFTEST OK
+[p, base id, central twist, P, R, J, F, active ranks with multiplicity]
+edge [ 2, 3, false, 32, 16, 2, 16, [  ] ]
+edge [ 2, 3, true, 128, 512, 4, 256, [ [ 1, 256 ] ] ]
+edge [ 3, 3, false, 243, 54, 3, 54, [  ] ]
+edge [ 2, 4, false, 32, 16, 2, 16, [  ] ]
+edge [ 2, 4, true, 128, 512, 4, 256, [ [ 1, 256 ] ] ]
+edge [ 3, 4, false, 243, 54, 3, 54, [  ] ]
+Lnp2 CHECK6 PASS

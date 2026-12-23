@@ -1,0 +1,28 @@
+
+SELFTEST OK
+printed presentation: size=128 id=[ 128, 1401 ]
+pc rels 16,3: f1^2=f4 f2^2=<identity> of ... f3^2=<identity> of ... [f2,f1]=f3 [f3,f1]=<identity> of ... [f3,f2]=<identity> of ...
+centre=Group( [ f3, f4 ] ) derived=Group( [ f3 ] )
+x,y homs: true true
+bijective true true orders 2 2 commute true
+|V|=4 fixZ=true admissibleFull=true
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v2.g:27
+ nz:=Filtered(AsList(VQ),v->v<>One(VQ));
+                                   ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v2.g:31
+   pre:=List([b1,b2],b->PreImagesRepresentative(hq,b));
+                                                ^^
+Q=[ 8, 3 ] basis reps orders=[ 2, 2 ] id=[ 128, 1401 ] |R|=256
+Q=[ 8, 3 ] basis reps orders=[ 2, 4 ] id=[ 128, 1407 ] |R|=256
+Q=[ 8, 3 ] basis reps orders=[ 2, 2 ] id=[ 128, 1401 ] |R|=256
+Q=[ 8, 3 ] basis reps orders=[ 2, 4 ] id=[ 128, 1407 ] |R|=256
+Q=[ 8, 3 ] basis reps orders=[ 4, 2 ] id=[ 128, 1401 ] |R|=256
+Q=[ 8, 3 ] basis reps orders=[ 4, 2 ] id=[ 128, 1401 ] |R|=256
+Q=[ 8, 4 ] basis reps orders=[ 4, 4 ] id=[ 128, 1409 ] |R|=256
+Q=[ 8, 4 ] basis reps orders=[ 4, 4 ] id=[ 128, 1409 ] |R|=256
+Q=[ 8, 4 ] basis reps orders=[ 4, 4 ] id=[ 128, 1409 ] |R|=256
+Q=[ 8, 4 ] basis reps orders=[ 4, 4 ] id=[ 128, 1409 ] |R|=256
+Q=[ 8, 4 ] basis reps orders=[ 4, 4 ] id=[ 128, 1409 ] |R|=256
+Q=[ 8, 4 ] basis reps orders=[ 4, 4 ] id=[ 128, 1409 ] |R|=256

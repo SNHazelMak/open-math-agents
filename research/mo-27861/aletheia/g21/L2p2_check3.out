@@ -1,0 +1,167 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:39
+      if not ForAll(GeneratorsOfGroup(g),y->Comm(y,x) in CZ) then Error("(a) values"); fi;
+                                                         ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:40
+      if not ForAll(GeneratorsOfGroup(ZD),y->Comm(y,x)=One(g)) then Error("(a) kills ZP'"); fi;
+                                                           ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:50
+    PE:=ClosureGroup(D,List(AsList(g),y->y^EZ));
+                                           ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:54
+      if not ForAll(AsList(g),y->fx(y) in CZ) then Error("(b) central values"); fi;
+                                 ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:54
+      if not ForAll(AsList(g),y->fx(y) in CZ) then Error("(b) central values"); fi;
+                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:55
+      if not ForAll(GeneratorsOfGroup(g),y->ForAll(GeneratorsOfGroup(g),
+                                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:56
+           yy->fx(y*yy)=fx(y)*fx(yy))) then Error("(b) hom"); fi;
+               ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:56
+           yy->fx(y*yy)=fx(y)*fx(yy))) then Error("(b) hom"); fi;
+                        ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:56
+           yy->fx(y*yy)=fx(y)*fx(yy))) then Error("(b) hom"); fi;
+                              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:57
+      if not ForAll(GeneratorsOfGroup(D),y->fx(y)=One(g)) then Error("(b) P'"); fi;
+                                            ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:57
+      if not ForAll(GeneratorsOfGroup(D),y->fx(y)=One(g)) then Error("(b) P'"); fi;
+                                                      ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:58
+      if not ForAll(AsList(O1),y->fx(y)=One(g)) then Error("(b) Omega1"); fi;
+                                  ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:58
+      if not ForAll(AsList(O1),y->fx(y)=One(g)) then Error("(b) Omega1"); fi;
+                                            ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:59
+      if not ForAll(AsList(Ow),y->fx(y)=One(g)) then Error("(b) Omega_w"); fi;
+                                  ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:59
+      if not ForAll(AsList(Ow),y->fx(y)=One(g)) then Error("(b) Omega_w"); fi;
+                                            ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:60
+      if not ForAll(GeneratorsOfGroup(A),b->ForAll(GeneratorsOfGroup(g),
+                                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:61
+           y->fx(Image(b,y))=Image(b,fx(y)))) then Error("(b) equivariance"); fi;
+              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:61
+           y->fx(Image(b,y))=Image(b,fx(y)))) then Error("(b) equivariance"); fi;
+                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:64
+        if not ForAll(AsList(CZ),y->fx(y)=One(g)) then Error("(b) f(CZ)=1"); fi;
+                                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:64
+        if not ForAll(AsList(CZ),y->fx(y)=One(g)) then Error("(b) f(CZ)=1"); fi;
+                                              ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:65
+        if not ForAll(GeneratorsOfGroup(g),y->fx(y)^2 in PE) then Error("(b) squares"); fi;
+                                              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/L2p2_check3.g:65
+        if not ForAll(GeneratorsOfGroup(g),y->fx(y)^2 in PE) then Error("(b) squares"); fi;
+                                                         ^^
+order 8 done: E>=4 groups 0, central automorphisms tested 0, nontrivial ones with exp W>=E 0
+order 16 done: E>=4 groups 1, central automorphisms tested 4, nontrivial ones with exp W>=E 0
+order 32 done: E>=4 groups 8, central automorphisms tested 56, nontrivial ones with exp W>=E 0
+order 64 done: E>=4 groups 41, central automorphisms tested 570, nontrivial ones with exp W>=E 4
+order 128 done: E>=4 groups 210, central automorphisms tested 10394, nontrivial ones with exp W>=E 24
+class 2, |CZ|<=4 (id, CZ invariants, CZ<=Frattini):
+[ [ 8, 3 ], [ 2 ], true ]
+[ [ 16, 3 ], [ 2, 2 ], true ]
+[ [ 16, 4 ], [ 2, 2 ], true ]
+[ [ 16, 6 ], [ 4 ], true ]
+[ [ 16, 11 ], [ 2, 2 ], false ]
+[ [ 32, 28 ], [ 2, 2 ], true ]
+[ [ 32, 29 ], [ 2, 2 ], true ]
+[ [ 32, 30 ], [ 2, 2 ], true ]
+[ [ 32, 31 ], [ 2, 2 ], true ]
+[ [ 32, 32 ], [ 2, 2 ], true ]
+[ [ 32, 35 ], [ 2, 2 ], true ]
+[ [ 64, 18 ], [ 4 ], true ]
+[ [ 64, 28 ], [ 4 ], true ]
+[ [ 64, 199 ], [ 2, 2 ], true ]
+[ [ 64, 215 ], [ 2, 2 ], true ]
+[ [ 64, 216 ], [ 2, 2 ], true ]
+[ [ 64, 217 ], [ 2, 2 ], true ]
+[ [ 64, 218 ], [ 2, 2 ], true ]
+[ [ 64, 219 ], [ 2, 2 ], true ]
+[ [ 64, 220 ], [ 2, 2 ], true ]
+[ [ 64, 221 ], [ 2, 2 ], true ]
+[ [ 64, 222 ], [ 2, 2 ], true ]
+[ [ 64, 223 ], [ 2, 2 ], true ]
+[ [ 64, 225 ], [ 2, 2 ], true ]
+[ [ 64, 226 ], [ 2, 2 ], true ]
+[ [ 64, 227 ], [ 2, 2 ], true ]
+[ [ 64, 228 ], [ 2, 2 ], true ]
+[ [ 64, 232 ], [ 2, 2 ], true ]
+[ [ 64, 233 ], [ 2, 2 ], true ]
+[ [ 64, 234 ], [ 2, 2 ], true ]
+[ [ 64, 235 ], [ 2, 2 ], true ]
+[ [ 64, 236 ], [ 2, 2 ], true ]
+[ [ 64, 237 ], [ 2, 2 ], true ]
+[ [ 64, 240 ], [ 2, 2 ], true ]
+[ [ 64, 243 ], [ 2, 2 ], true ]
+[ [ 64, 244 ], [ 2, 2 ], true ]
+[ [ 128, 2216 ], [ 2, 2 ], true ]
+[ [ 128, 2217 ], [ 2, 2 ], true ]
+[ [ 128, 2222 ], [ 2, 2 ], true ]
+[ [ 128, 2223 ], [ 2, 2 ], true ]
+[ [ 128, 2224 ], [ 2, 2 ], true ]
+[ [ 128, 2225 ], [ 2, 2 ], true ]
+[ [ 128, 2226 ], [ 2, 2 ], true ]
+[ [ 128, 2227 ], [ 2, 2 ], true ]
+[ [ 128, 2228 ], [ 2, 2 ], true ]
+[ [ 128, 2233 ], [ 2, 2 ], true ]
+[ [ 128, 2237 ], [ 2, 2 ], true ]
+[ [ 128, 2238 ], [ 2, 2 ], true ]
+[ [ 128, 2239 ], [ 2, 2 ], true ]
+[ [ 128, 2240 ], [ 2, 2 ], true ]
+[ [ 128, 2241 ], [ 2, 2 ], true ]
+[ [ 128, 2242 ], [ 2, 2 ], true ]
+[ [ 128, 2243 ], [ 2, 2 ], true ]
+[ [ 128, 2244 ], [ 2, 2 ], true ]
+[ [ 128, 2245 ], [ 2, 2 ], true ]
+[ [ 128, 2246 ], [ 2, 2 ], true ]
+[ [ 128, 2247 ], [ 2, 2 ], true ]
+[ [ 128, 2251 ], [ 2, 2 ], true ]
+[ [ 128, 2252 ], [ 2, 2 ], true ]
+[ [ 128, 2253 ], [ 2, 2 ], true ]
+[ [ 128, 2265 ], [ 2, 2 ], true ]
+[ [ 128, 2266 ], [ 2, 2 ], true ]
+[ [ 128, 2267 ], [ 2, 2 ], true ]
+[ [ 128, 2268 ], [ 2, 2 ], true ]
+[ [ 128, 2269 ], [ 2, 2 ], true ]
+[ [ 128, 2270 ], [ 2, 2 ], true ]
+[ [ 128, 2271 ], [ 2, 2 ], true ]
+[ [ 128, 2272 ], [ 2, 2 ], true ]
+[ [ 128, 2273 ], [ 2, 2 ], true ]
+[ [ 128, 2274 ], [ 2, 2 ], true ]
+[ [ 128, 2275 ], [ 2, 2 ], true ]
+[ [ 128, 2276 ], [ 2, 2 ], true ]
+[ [ 128, 2277 ], [ 2, 2 ], true ]
+[ [ 128, 2278 ], [ 2, 2 ], true ]
+[ [ 128, 2279 ], [ 2, 2 ], true ]
+[ [ 128, 2280 ], [ 2, 2 ], true ]
+[ [ 128, 2282 ], [ 2, 2 ], true ]
+[ [ 128, 2283 ], [ 2, 2 ], true ]
+[ [ 128, 2284 ], [ 2, 2 ], true ]
+[ [ 128, 2285 ], [ 2, 2 ], true ]
+[ [ 128, 2286 ], [ 2, 2 ], true ]
+[ [ 128, 2287 ], [ 2, 2 ], true ]
+[ [ 128, 2289 ], [ 2, 2 ], true ]
+[ [ 128, 2290 ], [ 2, 2 ], true ]
+[ [ 128, 2291 ], [ 2, 2 ], true ]
+[ [ 128, 2292 ], [ 2, 2 ], true ]
+[ [ 128, 2293 ], [ 2, 2 ], true ]
+[ [ 128, 2294 ], [ 2, 2 ], true ]
+[ [ 128, 2295 ], [ 2, 2 ], true ]
+[ [ 128, 2296 ], [ 2, 2 ], true ]
+[ [ 128, 2297 ], [ 2, 2 ], true ]
+[ [ 128, 2298 ], [ 2, 2 ], true ]
+L2p2 CHECK3 PASS
+DONE

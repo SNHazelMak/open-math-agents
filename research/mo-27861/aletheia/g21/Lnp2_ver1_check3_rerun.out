@@ -1,0 +1,4 @@
+SELFTEST OK
+[hypothesis, order P, order N, size fixed subgroup, automorphism order, moved derived lift, r(g), r_J(g), lower rank for J=1] [ true, 32768, 4096, 256, 4, true, 64, 1, 1 ]
+[hypothesis, order P, order N, size fixed subgroup, automorphism order, moved derived lift, r(g), r_J(g), lower rank for J=1] [ false, 128, 16, 4, 2, true, 1, 1, 1 ]
+Lnp2 CHECK3 PASS

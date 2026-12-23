@@ -1,0 +1,22 @@
+SELFTEST OK
+ROW [ 8, 1 ] classes=0 covers=0 min=--
+ROW [ 8, 2 ] classes=0 covers=0 min=--
+ROW [ 8, 3 ] validV4=0 gains=[  ]
+ROW [ 8, 4 ] validV4=0 gains=[  ]
+ROW [ 8, 5 ] classes=0 covers=0 min=--
+ROW [ 16, 1 ] classes=0 covers=0 min=--
+ROW [ 16, 2 ] classes=0 covers=0 min=--
+ROW [ 16, 3 ] validV4=16 gains=[ [ 4, 192 ] ]
+ROW [ 16, 4 ] validV4=10 gains=[ [ 4, 120 ] ]
+ROW [ 16, 5 ] classes=0 covers=0 min=--
+ROW [ 16, 6 ] validV4=0 gains=[  ]
+ROW [ 16, 7 ] validV4=0 gains=[  ]
+ROW [ 16, 8 ] validV4=0 gains=[  ]
+ROW [ 16, 9 ] validV4=0 gains=[  ]
+ROW [ 16, 10 ] classes=0 covers=0 min=--
+ROW [ 16, 11 ] validV4=10 gains=[ [ 4, 88 ], [ 5, 32 ] ]
+ROW [ 16, 12 ] validV4=6 gains=[ [ 4, 44 ], [ 5, 28 ] ]
+ROW [ 16, 13 ] validV4=0 gains=[  ]
+ROW [ 16, 14 ] classes=0 covers=0 min=--
+SUMMARY validV4classes=42 orderedActions=252 covers=504 minimumGain=4 nonincreasing=0
+Lnd2 CHECK1 PASS

@@ -1,0 +1,65 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g21/Ltw2_check3.g:32
+  Yp := Number(RightTransversal(Z2, ZP), g -> ForAll(GeneratorsOfGroup(B), a -\
+> Image(a,g)/g in ZP));
+                                                                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g21/Ltw2_check3.g:32
+  Yp := Number(RightTransversal(Z2, ZP), g -> ForAll(GeneratorsOfGroup(B), a -\
+> Image(a,g)/g in ZP));
+                                                                              \
+                  ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g21/Ltw2_check3.g:33
+  Inn := Group(List(GeneratorsOfGroup(P), g -> ConjugatorAutomorphism(P, g)));
+                                                                      ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g21/Ltw2_check3.g:40
+    mMB := Product(inv, mk -> Size(Omega(ZP,2,L2(mk)))/FixSize(B, Omega(ZP,2,L\
+2(mk))));
+                                         ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g21/Ltw2_check3.g:40
+    mMB := Product(inv, mk -> Size(Omega(ZP,2,L2(mk)))/FixSize(B, Omega(ZP,2,L\
+2(mk))));
+                                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g21/Ltw2_check3.g:40
+    mMB := Product(inv, mk -> Size(Omega(ZP,2,L2(mk)))/FixSize(B, Omega(ZP,2,L\
+2(mk))));
+                                                                        ^^
+PAIR [ 16, 8 ] A=[ 2 ] |ZP|=[ 2 ] Y=2/2 |M:M^B|=1 |B:InnW|=1 formula=1/
+2 direct=1/2 ZFcheck=true expZ(F)=2 |F|=32
+PAIR [ 16, 8 ] A=[ 2, 2 ] |ZP|=[ 2 ] Y=2/2 |M:M^B|=1 |B:InnW|=1 formula=1/
+2 direct=1/2 ZFcheck=true expZ(F)=2 |F|=64
+PAIR [ 64, 28 ] A=[ 2 ] |ZP|=[ 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=8 formula=
+2 direct=2 ZFcheck=true expZ(F)=4 |F|=256
+PAIR [ 64, 28 ] A=[ 2, 2 ] |ZP|=[ 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=8 formula=
+2 direct=2 ZFcheck=true expZ(F)=4 |F|=512
+PAIR [ 64, 30 ] A=[ 2 ] |ZP|=[ 4 ] Y=2/2 |M:M^B|=1 |B:InnW|=4 formula=
+2 direct=2 ZFcheck=true expZ(F)=4 |F|=256
+PAIR [ 64, 30 ] A=[ 2, 2 ] |ZP|=[ 4 ] Y=2/2 |M:M^B|=1 |B:InnW|=4 formula=
+2 direct=2 ZFcheck=true expZ(F)=4 |F|=512
+PAIR [ 128, 45 ] A=[ 2 ] |ZP|=[ 2, 4 ] Y=4/4 |M:M^B|=2 |B:InnW|=16 formula=
+8 direct=8 ZFcheck=true expZ(F)=4 |F|=2048
+PAIR [ 128, 45 ] A=[ 2, 2 ] |ZP|=[ 2, 4 ] Y=4/4 |M:M^B|=4 |B:InnW|=16 formula=
+16 direct=16 ZFcheck=true expZ(F)=4 |F|=8192
+PAIR [ 128, 62 ] A=[ 2 ] |ZP|=[ 2, 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=2 formula=1/
+2 direct=1/2 ZFcheck=true expZ(F)=4 |F|=1024
+PAIR [ 128, 62 ] A=[ 2, 2 ] |ZP|=[ 2, 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=2 formula=
+1/2 direct=1/2 ZFcheck=true expZ(F)=4 |F|=4096
+PAIR [ 128, 68 ] A=[ 2 ] |ZP|=[ 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=4 formula=
+1 direct=1 ZFcheck=true expZ(F)=4 |F|=512
+PAIR [ 128, 68 ] A=[ 2, 2 ] |ZP|=[ 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=4 formula=
+1 direct=1 ZFcheck=true expZ(F)=4 |F|=1024
+PAIR [ 128, 70 ] A=[ 2 ] |ZP|=[ 2, 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=2 formula=1/
+2 direct=1/2 ZFcheck=true expZ(F)=4 |F|=1024
+PAIR [ 128, 70 ] A=[ 2, 2 ] |ZP|=[ 2, 4 ] Y=4/4 |M:M^B|=1 |B:InnW|=2 formula=
+1/2 direct=1/2 ZFcheck=true expZ(F)=4 |F|=4096
+Ltw2 CHECK3 PASS

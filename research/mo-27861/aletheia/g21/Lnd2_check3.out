@@ -1,0 +1,32 @@
+SELFTEST OK
+BINARY Q=[ 8, 3 ] m=1 |N|=16 |R|=512 gain=5
+BINARY Q=[ 8, 4 ] m=1 |N|=16 |R|=256 gain=4
+BINARY Q=[ 16, 3 ] m=1 |N|=16 |R|=512 gain=5
+BINARY Q=[ 8, 3 ] m=2 |N|=32 |R|=1024 gain=5
+BINARY Q=[ 8, 4 ] m=2 |N|=32 |R|=1024 gain=5
+BINARY Q=[ 16, 3 ] m=2 |N|=32 |R|=2048 gain=6
+BINARY Q=[ 8, 3 ] m=3 |N|=64 |R|=2048 gain=5
+BINARY Q=[ 8, 4 ] m=3 |N|=64 |R|=2048 gain=5
+BINARY Q=[ 16, 3 ] m=3 |N|=64 |R|=4096 gain=6
+BINARY Q=[ 8, 3 ] m=4 |N|=128 |R|=4096 gain=5
+BINARY Q=[ 8, 4 ] m=4 |N|=128 |R|=4096 gain=5
+BINARY Q=[ 16, 3 ] m=4 |N|=128 |R|=8192 gain=6
+BINARY Q=[ 8, 3 ] m=5 |N|=256 |R|=8192 gain=5
+BINARY Q=[ 8, 4 ] m=5 |N|=256 |R|=8192 gain=5
+BINARY Q=[ 16, 3 ] m=5 |N|=256 |R|=16384 gain=6
+BINARY Q=[ 8, 3 ] m=6 |N|=512 |R|=16384 gain=5
+BINARY Q=[ 8, 4 ] m=6 |N|=512 |R|=16384 gain=5
+BINARY Q=[ 16, 3 ] m=6 |N|=512 |R|=32768 gain=6
+BINARY Q=[ 8, 3 ] m=7 |N|=1024 |R|=32768 gain=5
+BINARY Q=[ 8, 4 ] m=7 |N|=1024 |R|=32768 gain=5
+BINARY Q=[ 16, 3 ] m=7 |N|=1024 |R|=65536 gain=6
+TERNARY Q=[ 27, 3 ] m=1 |N|=81 |R|=6561 gain=4
+TERNARY Q=[ 27, 4 ] m=1 |N|=81 |R|=6561 gain=4
+TERNARY Q=[ 27, 3 ] m=2 |N|=243 |R|=59049 gain=5
+TERNARY Q=[ 27, 4 ] m=2 |N|=243 |R|=59049 gain=5
+TERNARY Q=[ 27, 3 ] m=3 |N|=729 |R|=177147 gain=5
+TERNARY Q=[ 27, 4 ] m=3 |N|=729 |R|=177147 gain=5
+TERNARY Q=[ 27, 3 ] m=4 |N|=2187 |R|=531441 gain=5
+TERNARY Q=[ 27, 4 ] m=4 |N|=2187 |R|=531441 gain=5
+SUMMARY cases=29 profiles=[ [ 2, 21 ], [ 3, 8 ] ] minGain=4 nonincreasing=0
+Lnd2 CHECK3 PASS

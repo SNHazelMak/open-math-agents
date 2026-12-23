@@ -1,0 +1,10 @@
+
+p=3 i=2 |G|=3^6 sig bij true t bij true ord sig 2 ord t 
+3 sts=t^-1 true z central true
+p=3 i=3 |G|=3^9 sig bij true t bij true ord sig 2 ord t 
+3 sts=t^-1 true z central true
+p=5 i=2 |G|=5^6 sig bij true t bij true ord sig 2 ord t 
+5 sts=t^-1 true z central true
+p=5 i=3 |G|=5^9 sig bij true t bij true ord sig 2 ord t 
+5 sts=t^-1 true z central true
+done

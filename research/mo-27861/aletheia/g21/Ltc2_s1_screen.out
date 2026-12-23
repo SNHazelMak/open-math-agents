@@ -1,0 +1,11 @@
+SELFTEST OK
+aut table ok
+part1 ok
+part2 ok
+part3 ok
+part4 ok
+tail [ 8, 16 ]
+tail [ 8, 16, 256 ]
+tail [ 8, 16, 256, 65536 ]
+tail [ 8, 16, 256, 65536, 4398046511104 ]
+SCREEN PASS

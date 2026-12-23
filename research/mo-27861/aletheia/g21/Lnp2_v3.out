@@ -1,0 +1,29 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in Lnp2_v3.g:29
+  st:=VLocal(T,Np,Kp,[Jp,TrivialSubgroup(Np)]{Filtered([1,2],i->i=1 or VCond1(Np,Fp,TrivialSubgroup(Np)))},[],400);
+                                                                              ^^
+Syntax warning: Unbound global variable in Lnp2_v3.g:29
+  st:=VLocal(T,Np,Kp,[Jp,TrivialSubgroup(Np)]{Filtered([1,2],i->i=1 or VCond1(Np,Fp,TrivialSubgroup(Np)))},[],400);
+                                                                                 ^^
+Syntax warning: Unbound global variable in Lnp2_v3.g:29
+  st:=VLocal(T,Np,Kp,[Jp,TrivialSubgroup(Np)]{Filtered([1,2],i->i=1 or VCond1(Np,Fp,TrivialSubgroup(Np)))},[],400);
+                                                                                                    ^^
+input [ 128, 16, 4, true, true ]
+output [ 4096, 512, 4, 256, true, true, true ]
+local at output rec(
+  Rsize := 5411658792960,
+  badstrictfail := 0,
+  badtests := 0,
+  movers := 0,
+  sampled := true,
+  tests := 0 )
+input [ 128, 16, 4, true, true ]
+output [ 4096, 512, 4, 256, true, true, true ]
+local at output rec(
+  Rsize := 5411658792960,
+  badstrictfail := 0,
+  badtests := 0,
+  movers := 0,
+  sampled := true,
+  tests := 0 )
+V3 PASS

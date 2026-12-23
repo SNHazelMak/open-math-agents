@@ -1,0 +1,89 @@
+SELFTEST OK
+progress [ [ 8, 3 ], [ 64, 226 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 1,
+  inputs := 25,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 3 ], [ 64, 230 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 2,
+  inputs := 50,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 3 ], [ 64, 239 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 3,
+  inputs := 75,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 3 ], [ 32, 49 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 20,
+  inputs := 100,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 3 ], [ 32, 50 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 34,
+  inputs := 125,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 4 ], [ 64, 226 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 34,
+  inputs := 150,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 4 ], [ 64, 230 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 36,
+  inputs := 175,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 4 ], [ 64, 239 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 37,
+  inputs := 200,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 4 ], [ 32, 49 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 49,
+  inputs := 225,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+progress [ [ 8, 4 ], [ 32, 50 ] ] rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 62,
+  inputs := 250,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )
+V5 PASS rec(
+  badstrict := 0,
+  badtests := 0,
+  goodJ := 62,
+  inputs := 250,
+  nonvac := 0,
+  tests := 0,
+  withMover := 0 )

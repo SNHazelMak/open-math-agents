@@ -1,0 +1,117 @@
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:5
+  Mul := function(a,b) local c,i,j; c:=List([1..k],i->0*o);
+                                                        ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:7
+  Pow := function(a,n) local r; r:=List([1..k],i->0*o); r[1]:=o; while n>0 do \
+r:=Mul(r,a); n:=n-1; od; return r; end;
+                                                    ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:7
+  Pow := function(a,n) local r; r:=List([1..k],i->0*o); r[1]:=o; while n>0 do \
+r:=Mul(r,a); n:=n-1; od; return r; end;
+                                                              ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:7
+  Pow := function(a,n) local r; r:=List([1..k],i->0*o); r[1]:=o; while n>0 do \
+r:=Mul(r,a); n:=n-1; od; return r; end;
+                                                                              \
+   ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:8
+  u := List([1..k],i->0*o); u[1]:=o; if k>1 then u[2]:=o; fi;
+                        ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:9
+  one := List([1..k],i->0*o); one[1]:=o;
+                          ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:12
+  FM := function(r,a) local t; t := Pow(u, r mod (2*q)) - one;
+                                    ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:12
+  FM := function(r,a) local t; t := Pow(u, r mod (2*q)) - one;
+                                        ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:12
+  FM := function(r,a) local t; t := Pow(u, r mod (2*q)) - one;
+                                                    ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:12
+  FM := function(r,a) local t; t := Pow(u, r mod (2*q)) - one;
+                                                          ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:13
+    return List([1..k],i->Mul(a,Pow(t,i-1))); end;
+                          ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:13
+    return List([1..k],i->Mul(a,Pow(t,i-1))); end;
+                                ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:15
+  Ev := function(i) local v; v:=List([1..k],j->0*o); v[i]:=o; return v; end;
+                                                 ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:15
+  Ev := function(i) local v; v:=List([1..k],j->0*o); v[i]:=o; return v; end;
+                                                           ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:16
+  Uu := List([1..k],i->Mul(u, Ev(i)));  # multiplication by u
+                       ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:16
+  Uu := List([1..k],i->Mul(u, Ev(i)));  # multiplication by u
+                           ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:16
+  Uu := List([1..k],i->Mul(u, Ev(i)));  # multiplication by u
+                              ^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:19
+  basis := List(pairs,function(p) local B; B:=NullMat(k,k,Fq); B[p[1]][p[2]]:=\
+o; B[p[2]][p[1]]:=o; return B; end);
+                                                          ^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:19
+  basis := List(pairs,function(p) local B; B:=NullMat(k,k,Fq); B[p[1]][p[2]]:=\
+o; B[p[2]][p[1]]:=o; return B; end);
+                                                                              \
+^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:19
+  basis := List(pairs,function(p) local B; B:=NullMat(k,k,Fq); B[p[1]][p[2]]:=\
+o; B[p[2]][p[1]]:=o; return B; end);
+                                                                              \
+                  ^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:20
+  sys := List(basis,B->Concatenation(Uu*B*TransposedMat(Uu)-B));
+                                     ^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:20
+  sys := List(basis,B->Concatenation(Uu*B*TransposedMat(Uu)-B));
+                                                        ^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:23
+    inv := List(Enumerator(VectorSpace(Fq,ns,Zero(Fq)*[1..Length(pairs)])),c->\
+Sum([1..Length(pairs)],t->c[t]*basis[t])+NullMat(k,k,Fq));
+                                                                              \
+               ^^^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:23
+    inv := List(Enumerator(VectorSpace(Fq,ns,Zero(Fq)*[1..Length(pairs)])),c->\
+Sum([1..Length(pairs)],t->c[t]*basis[t])+NullMat(k,k,Fq));
+                                                                              \
+                               ^^^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:23
+    inv := List(Enumerator(VectorSpace(Fq,ns,Zero(Fq)*[1..Length(pairs)])),c->\
+Sum([1..Length(pairs)],t->c[t]*basis[t])+NullMat(k,k,Fq));
+                                                                              \
+                                                     ^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:26
+          List([1..k-1],j->FM(1,one+Ev(j+1))));
+                           ^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:26
+          List([1..k-1],j->FM(1,one+Ev(j+1))));
+                                ^^^
+Syntax warning: Unbound global variable in L2c2_v4_orbits.g:26
+          List([1..k-1],j->FM(1,one+Ev(j+1))));
+                                    ^^
+K 2 #forms 2 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ] ]
+K 3 #forms 2 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ] ]
+K 4 #forms 4 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ] ]
+K 5 #forms 4 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ] ]
+K 6 #forms 8 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ], [ [ 6, 2 ], 2 ] ]
+K 7 #forms 8 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ], [ [ 6, 2 ], 2 ] ]
+K 8 #forms 16 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ], [ [ 6, 2 ], 2 ], [ [ 8, 4 ], 2 ] ]
+K 9 #forms 16 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ], [ [ 6, 2 ], 2 ], [ [ 8, 4 ], 2 ] ]
+K 10 #forms 32 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ], [ [ 6, 2 ], 2 ], [ [ 8, 4 ], 2 ], [ [ 10, 8 ], 2 ] ]
+K 11 #forms 32 orbits[rank,size] [ [ [ 0, 1 ], 1 ], [ [ 2, 1 ], 1 ], 
+  [ [ 4, 1 ], 2 ], [ [ 6, 2 ], 2 ], [ [ 8, 4 ], 2 ], [ [ 10, 8 ], 2 ] ]

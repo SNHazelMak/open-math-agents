@@ -1,0 +1,9 @@
+SELFTEST OK
+CASE 2187 9262 2->3 [ 3, 3 ] [ 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] false false true
+CASE 2187 9268 2->2 [ 3, 3 ] [ 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3, 3, 3 ] [ 3, 3 ] false true false
+CASE 2187 9270 2->2 [ 3, 3 ] [ 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3, 3, 3 ] [ 3, 3 ] false true false
+CLASS TWO CYCLIC [ 2187, 9275 ]
+CLASS TWO CYCLIC [ 2187, 9308 ]
+CLASS TWO CYCLIC [ 2187, 9309 ]
+TOTAL [ 3, 7, 9251, 9310 ] pAut=3 lowAut=2 candidate=1 runtime=12390
+COMPLETE

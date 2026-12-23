@@ -1,0 +1,17 @@
+SELFTEST OK
+C16 successors: [ 8, 2 ] [ 8, 3 ]
+8: class two 1, elementary 1, class drops 0
+16: class two 5, elementary 4, class drops 1
+32: class two 20, elementary 12, class drops 7
+64: class two 96, elementary 55, class drops 55
+128: class two 865, elementary 655, class drops 252
+Equal above E=2: [ [ 64, 28, 4, 2 ], [ 128, 45, 4, 2 ], [ 128, 107, 4, 2 ], 
+  [ 128, 130, 8, 2 ], [ 128, 841, 4, 2 ] ]
+[ 64, 28 ]: [E,exp D,actions,witness] = [ 4, 4, 4, true ]
+[ 128, 45 ]: [E,exp D,actions,witness] = [ 4, 4, 8, true ]
+[ 128, 107 ]: [E,exp D,actions,witness] = [ 4, 4, 4, true ]
+[ 128, 130 ]: [E,exp D,actions,witness] = [ 8, 4, 8, false ]
+[ 128, 841 ]: [E,exp D,actions,witness] = [ 4, 4, 4, true ]
+[ 256, 5528 ]: [E,exp D,actions,witness] = [ 4, 4, 4, true ]
+fail: [E,exp D,actions,witness] = [ 8, 4, 32, false ]
+SCREEN PASS

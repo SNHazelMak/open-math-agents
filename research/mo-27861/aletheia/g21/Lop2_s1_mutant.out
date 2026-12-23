@@ -1,0 +1,5 @@
+SELFTEST OK
+order-729 irregular class-four edge: p=3 d=2 c=4 regular=false a=3 aNext=
+4 lower=8/3
+order-729 class-p edge: p=3 d=3 c=3 regular=false a=3 aNext=7 lower=26/9
+SCREEN FAIL order-729 regular class-two edge mutant strict rank decrease

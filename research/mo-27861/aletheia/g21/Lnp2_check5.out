@@ -1,0 +1,30 @@
+SELFTEST OK
+[kernels, long centre, index, maximal F, centralizer test, eligible stabilizers, actions]
+kernel orders <= 32 [ 74, 28, 3, 9, 9, 0, 0 ]
+base [ 8, 3 ] class two excluded
+base [ 8, 4 ] class two excluded
+kernel orders <= 16 [ 23, 9, 0, 0, 0, 0, 0 ]
+base [ 16, 3 ] class two excluded
+base [ 16, 4 ] class two excluded
+base [ 16, 6 ] class two excluded
+base [ 16, 7 ] class three excluded by N3
+base [ 16, 8 ] class three excluded by N3
+base [ 16, 9 ] class three excluded by N3
+base [ 16, 11 ] class two excluded
+base [ 16, 12 ] class two excluded
+base [ 16, 13 ] class two excluded
+kernel orders <= 27 [ 9, 3, 0, 0, 0, 0, 0 ]
+base [ 27, 3 ] class two excluded
+base [ 27, 4 ] class two excluded
+kernel orders <= 9 [ 4, 1, 0, 0, 0, 0, 0 ]
+base [ 81, 3 ] class two excluded
+base [ 81, 4 ] class two excluded
+base [ 81, 6 ] class two excluded
+base [ 81, 7 ] class three excluded by N3
+base [ 81, 8 ] class three excluded by N3
+base [ 81, 9 ] class three excluded by N3
+base [ 81, 10 ] class three excluded by N3
+base [ 81, 12 ] class two excluded
+base [ 81, 13 ] class two excluded
+base [ 81, 14 ] class two excluded
+Lnp2 CHECK5 PASS

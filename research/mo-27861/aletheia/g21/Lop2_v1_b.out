@@ -1,0 +1,51 @@
+SELFTEST OK
+TOTAL [ 5, 2, 1, 2 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=3781
+TOTAL [ 5, 3, 1, 5 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=3859
+TOTAL [ 5, 4, 1, 15 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=4484
+TOTAL [ 5, 5, 1, 77 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 1,
+  odd := 1,
+  small := 1 ) runtime=19156
+TOTAL [ 7, 2, 1, 2 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=19171
+TOTAL [ 7, 3, 1, 5 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=19375
+TOTAL [ 7, 4, 1, 15 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=21015
+COMPLETE

@@ -1,0 +1,31 @@
+SELFTEST OK
+TOTAL [ 5, 1, 1, 1 ] pAut=0 lowAut=0 candidate=0 runtime=4343
+TOTAL [ 5, 2, 1, 2 ] pAut=0 lowAut=0 candidate=0 runtime=4343
+TOTAL [ 5, 3, 1, 5 ] pAut=0 lowAut=0 candidate=0 runtime=4390
+TOTAL [ 5, 4, 1, 15 ] pAut=0 lowAut=0 candidate=0 runtime=4687
+TOTAL [ 5, 5, 1, 77 ] pAut=1 lowAut=0 candidate=0 runtime=10265
+TOTAL [ 3, 1, 1, 1 ] pAut=0 lowAut=0 candidate=0 runtime=10281
+TOTAL [ 3, 2, 1, 2 ] pAut=0 lowAut=0 candidate=0 runtime=10281
+TOTAL [ 3, 3, 1, 5 ] pAut=0 lowAut=0 candidate=0 runtime=10359
+TOTAL [ 3, 4, 1, 15 ] pAut=0 lowAut=0 candidate=0 runtime=10609
+TOTAL [ 3, 5, 1, 67 ] pAut=0 lowAut=0 candidate=0 runtime=13296
+CASE 729 135 2->3 [ 3, 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] false false true
+CASE 729 173 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 178 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 181 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 183 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 184 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 186 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 211 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 213 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 215 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 224 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 232 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 234 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 361 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 362 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 363 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 387 3->2 [ 3, 3 ] [ 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3 ] true true false
+CASE 729 467 2->2 [ 3, 3 ] [ 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3 ] [ 3, 3, 3, 3, 3, 3, 3 ] [ 3, 3 ] false true false
+TOTAL [ 3, 6, 1, 504 ] pAut=30 lowAut=17 candidate=1 runtime=49218
+COMPLETE

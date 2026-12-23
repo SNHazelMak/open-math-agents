@@ -1,0 +1,293 @@
+SELFTEST OK
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 2, 0, 0, 0 ] [ 1024, 2048, 1, 2, [ 2, 128 ], [ 2, 2, 64 ], [ 2, 2, 2, 2, 32 ], 32 ] 42556227629361107825113922086348292223
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 2, 0, 0, 1 ] [ 1024, 2048, 1, 3, [ 64 ], [ 64 ], [ 2, 2, 2, 32 ], 32 ] 22322565826241192564305199361446081028259967
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 2, 1, 0, 0 ] [ 1024, 1024, 0, 3, [ 128 ], [ 2, 2, 64 ], [ 2, 2, 2, 64 ], 32 ] 22858307405925434296999888400069582731645845887
+HIT [ 7, 2, 1, 0, 0 ] [ 1024, 1024, 65536 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 2, 0, 0, 0 ] [ 2048, 4096, 1, 2, [ 2, 256 ], [ 2, 2, 128 ], [ 2, 2, 2, 2, 64 ], 64 ] 22841560068954911115008420356526268746481926399
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 2, 0, 0, 1 ] [ 2048, 4096, 1, 3, [ 128 ], [ 128 ], [ 2, 2, 2, 64 ], 64 ] 47913892519816390225300718564190979042668839038222591
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 2, 1, 0, 0 ] [ 2048, 2048, 0, 3, [ 256 ], [ 2, 2, 128 ], [ 2, 2, 2, 128 ], 64 ] 98127651880544919077958522666675014440186012081074602751
+HIT [ 8, 2, 1, 0, 0 ] [ 2048, 2048, 131072 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 2, 0, 0, 0 ] [ 4096, 8192, 1, 2, [ 2, 512 ], [ 2, 2, 256 ], [ 2, 2, 2, 2, 128 ], 128 ] 98091710632279658437622950004445727683111018630507659775
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 2, 0, 0, 1 ] [ 4096, 8192, 1, 3, [ 256 ], [ 256 ], [ 2, 2, 2, 128 ], 128 ] 822953244007846027141585774163167902262410891302031411824296447
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 2, 1, 0, 0 ] [ 4096, 4096, 0, 3, [ 512 ], [ 2, 2, 256 ], [ 2, 2, 2, 256 ], 128 ] 3370816487456053495426594470929411439883420903997914093967584527871
+HIT [ 9, 2, 1, 0, 0 ] [ 4096, 4096, 262144 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 10, 2, 0, 0, 0 ] [ 8192, 16384, 1, 2, [ 2, 1024 ], [ 2, 2, 512 ], [ 2, 2, 2, 2, 256 ], 256 ] 3370199222379802490315269230769984437980578395452174135639660299263
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 10, 2, 0, 0, 1 ] [ 8192, 16384, 1, 3, [ 512 ], [ 512 ], [ 2, 2, 2, 256 ], 256 ] 113092019008709400600708399874540569833848309598562349545067257575134725119
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 10, 2, 1, 0, 0 ] [ 8192, 8192, 0, 3, [ 1024 ], [ 2, 2, 512 ], [ 2, 2, 2, 512 ], 256 ] 926449819719345969703599248351722839507105903619838852222074974538394002000895
+HIT [ 10, 2, 1, 0, 0 ] [ 8192, 8192, 524288 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 3, 0, 0, 0 ] [ 1024, 4096, 2, 3, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 16 ], 16 ] 43598761359094919623506913071677875208255
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 3, 0, 0, 1 ] [ 1024, 4096, 2, 4, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 16 ], 16 ] 22880586394382295498073608798675414949854036031
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 3, 1, 0, 0 ] [ 1024, 4096, 2, 3, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 16 ], 16 ] 22902908960125297364091696174302680392514191551
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 3, 1, 0, 1 ] [ 1024, 4096, 2, 4, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 16 ], 16 ] 23968695382460444177492742930322801663585327463383231
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 3, 0, 0, 0 ] [ 2048, 8192, 2, 3, [ 2, 64 ], [ 2, 64 ], [ 2, 2, 2, 2, 32 ], 32 ] 46790910661160934644027725265117309367828466565247
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 3, 0, 0, 1 ] [ 2048, 8192, 2, 4, [ 64 ], [ 64 ], [ 2, 2, 2, 2, 32 ], 32 ] 98175518993605468855069559195584623732356528348500263039
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 3, 1, 0, 0 ] [ 2048, 8192, 2, 3, [ 2, 64 ], [ 2, 64 ], [ 2, 2, 2, 2, 32 ], 32 ] 98223432886102962700736408928716818077936825104219701631
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 3, 1, 0, 1 ] [ 2048, 8192, 2, 4, [ 64 ], [ 64 ], [ 2, 2, 2, 2, 32 ], 32 ] 411577300872915029955803557858311986330498498941879363593240959
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 3, 0, 0, 0 ] [ 4096, 16384, 2, 3, [ 2, 128 ], [ 2, 128 ], [ 2, 2, 2, 2, 64 ], 64 ] 401832638672783064665565622954201957535577388253344105758975
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 3, 0, 0, 1 ] [ 4096, 16384, 2, 4, [ 128 ], [ 128 ], [ 2, 2, 2, 2, 64 ], 64 ] 3371639038916534320784812077880372596266258008985219170496839155967
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 3, 1, 0, 0 ] [ 4096, 16384, 2, 3, [ 2, 128 ], [ 2, 128 ], [ 2, 2, 2, 2, 64 ], 64 ] 3372461992160494252930851847881729250143245646934701664333476922111
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 3, 1, 0, 1 ] [ 4096, 16384, 2, 4, [ 128 ], [ 128 ], [ 2, 2, 2, 2, 64 ], 64 ] 56552919676405034065073385090948597011463954965513164137212928236380226303
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 3, 0, 0, 0 ] [ 8192, 32768, 2, 3, [ 2, 256 ], [ 2, 256 ], [ 2, 2, 2, 2, 128 ], 128 ] 27610356203273085099090777465064913149399041175952082054933194493395455
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 3, 0, 0, 1 ] [ 8192, 32768, 2, 4, [ 256 ], [ 256 ], [ 2, 2, 2, 2, 128 ], 128 ] 926562884129684706274712066370864096907048039760747823153609182265220837409279
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 3, 1, 0, 0 ] [ 8192, 32768, 2, 3, [ 2, 256 ], [ 2, 256 ], [ 2, 2, 2, 2, 128 ], 128 ] 926675976148692592722117806802490937018545898460131100977383148188903704364543
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 9, 3, 1, 0, 1 ] [ 8192, 32768, 2, 4, [ 256 ], [ 256 ], [ 2, 2, 2, 2, 128 ], 128 ] 62172995880706834545066146471493039244688459852223247271642933385935406443183377221119
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 5, 4, 0, 0, 0 ] [ 1024, 8192, 3, 4, [ 2, 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 2, 8 ], 8 ] 44688645301527901087634388609821322189529119
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 5, 4, 0, 0, 1 ] [ 1024, 8192, 3, 5, [ 8 ], [ 8 ], [ 2, 2, 2, 2, 8 ], 8 ] 23968672613377775933396952307418921136692803934478367
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 5, 4, 1, 0, 0 ] [ 1024, 8192, 3, 4, [ 2, 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 2, 8 ], 8 ] 23429809670828409791981198032327675537831210573919
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 5, 4, 1, 0, 1 ] [ 1024, 8192, 3, 5, [ 8 ], [ 8 ], [ 2, 2, 2, 2, 8 ], 8 ] 25132950862325657860982251529475756774377004672036615872607
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 5, 4, 2, 0, 0 ] [ 1024, 4096, 2, 5, [ 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 16 ], 8 ] 25132950838896026639756809713892358907048910827697863712927
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 5, 4, 2, 1, 0 ] [ 1024, 4096, 2, 5, [ 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 16 ], 8 ] 26353809058798326228594580977359991337538726658038373647124586719
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 4, 0, 0, 0 ] [ 2048, 16384, 3, 4, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 2, 16 ], 16 ] 95874530267192839349550870617022217763078288275898431
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 4, 0, 0, 1 ] [ 2048, 16384, 3, 5, [ 16 ], [ 16 ], [ 2, 2, 2, 2, 16 ], 16 ] 411577202936848464649677920426173529752520905135531457455292479
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 4, 1, 0, 0 ] [ 2048, 16384, 3, 4, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 2, 16 ], 16 ] 201063654460846647436718738566654582764841766119741373776063
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 4, 1, 0, 1 ] [ 2048, 16384, 3, 5, [ 16 ], [ 16 ], [ 2, 2, 2, 2, 16 ], 16 ] 1726279496809353692228906922837182873854089023144491425987295200116927
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 4, 2, 0, 0 ] [ 2048, 8192, 2, 5, [ 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 32 ], 16 ] 1726279496608290420938759260797648214987002253595199574018336630210879
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 4, 2, 1, 0 ] [ 2048, 8192, 2, 5, [ 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 32 ], 16 ] 7240540997741315992853348856624524711267374774596515507748386480894832247231
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 4, 0, 0, 0 ] [ 4096, 32768, 3, 4, [ 2, 64 ], [ 2, 64 ], [ 2, 2, 2, 2, 2, 32 ], 32 ] 1646308124470964023107085176049545741241415250861340565982543999
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 4, 0, 0, 1 ] [ 4096, 32768, 3, 5, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 32 ], 32 ] 56552916308879756541925911146160444435114323637498458358517095716989304959
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 4, 1, 0, 0 ] [ 4096, 32768, 3, 4, [ 2, 64 ], [ 2, 64 ], [ 2, 2, 2, 2, 2, 32 ], 32 ] 13810236794411239304111157295002594292110065925911940015776811086381439
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 4, 1, 0, 1 ] [ 4096, 32768, 3, 5, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 32 ], 32 ] 948800435777298814386022631553200325563362673273557369593061537825861241581470079
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 4, 2, 0, 0 ] [ 4096, 16384, 2, 5, [ 64 ], [ 2, 64 ], [ 2, 2, 2, 2, 64 ], 32 ] 948800435763488584174031552300191210317490641297012499836722027075790094920974975
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 4, 2, 1, 0 ] [ 4096, 16384, 2, 5, [ 64 ], [ 2, 64 ], [ 2, 2, 2, 2, 64 ], 32 ] 15918229851698059798216378767269882296386368516150610144304853757097592560808214446080895
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 4, 0, 0, 0 ] [ 8192, 65536, 3, 4, [ 2, 128 ], [ 2, 128 ], [ 2, 2, 2, 2, 2, 64 ], 64 ] 226211641633223805239784634497092464692230581277294235625231448385376485631
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 4, 0, 0, 1 ] [ 8192, 65536, 3, 5, [ 64 ], [ 64 ], [ 2, 2, 2, 2, 64 ], 64 ] 62172994954709341476111963199605616628349628776268700563735452075137289916150128836863
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 4, 1, 0, 0 ] [ 8192, 65536, 3, 4, [ 2, 128 ], [ 2, 128 ], [ 2, 2, 2, 2, 2, 64 ], 64 ] 7590403599103225698508269387559511879274248730728414937914896395501430116655301375
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 4, 1, 0, 1 ] [ 8192, 65536, 3, 5, [ 64 ], [ 64 ], [ 2, 2, 2, 2, 64 ], 64 ] 4172359000707697409939862977594501031517680080811220263907511288164291891209120563475565249279
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 4, 2, 0, 0 ] [ 8192, 32768, 2, 5, [ 128 ], [ 2, 128 ], [ 2, 2, 2, 2, 128 ], 64 ] 4172359000700107007245413062789544897588383691218263064911586126110521595063794139857960830207
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 8, 4, 2, 1, 0 ] [ 8192, 32768, 2, 5, [ 128 ], [ 2, 128 ], [ 2, 2, 2, 2, 128 ], 64 ] 280002272737159261596284565831579805246570119666383022297974022743696608135695494842821919104629737215
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 0, 0, 0 ] [ 4096, 65536, 4, 5, [ 2, 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 2, 16 ], 16 ] 27613728666445193623987261301661929937469645345253488457638730791845951
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 0, 0, 1 ] [ 4096, 65536, 4, 6, [ 16 ], [ 16 ], [ 2, 2, 2, 2, 2, 16 ], 16 ] 949032019955770082542601364934347512413066133928115310206824945668613310810882111
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 1, 0, 0 ] [ 4096, 65536, 4, 5, [ 2, 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 2, 16 ], 16 ] 231697284307250973112504482442688489477283507459359542412978246360687222653119
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 1, 0, 1 ] [ 4096, 65536, 4, 6, [ 16 ], [ 16 ], [ 2, 2, 2, 2, 2, 16 ], 16 ] 15918230800266911383233696429222431800599774110306702356025150823288787889112284191981759
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 2, 0, 0 ] [ 4096, 65536, 4, 5, [ 2, 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 16 ], 16 ] 3886286585000313652804885699322546318650509936894822073015949960699526306785104167231
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 2, 0, 1 ] [ 4096, 65536, 4, 6, [ 16 ], [ 16 ], [ 2, 2, 2, 2, 16 ], 16 ] 267063580559588212689844732661315153790166448949472498165990745492821541737614748611702641590591
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 2, 1, 0 ] [ 4096, 65536, 4, 5, [ 2, 16 ], [ 2, 16 ], [ 2, 2, 2, 2, 16 ], 16 ] 65201069472555716045312154210917859697198155419377388217405187406786239453062912642544239039
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 6, 5, 2, 1, 1 ] [ 4096, 65536, 4, 6, [ 16 ], [ 16 ], [ 2, 2, 2, 2, 16 ], 16 ] 4480583376781580494434062165161883106605909097371770978664179675200411027104987461328490548122634617279
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 0, 0, 0 ] [ 8192, 131072, 4, 5, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 2, 32 ], 32 ] 15178953846364585321316397265528340852736514376809165579632080216185843418002096255
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 0, 0, 1 ] [ 8192, 131072, 4, 6, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 2, 32 ], 32 ] 4172868259701780105916249868644246676148126570449066687488663768463651983615021252507026063487
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 1, 0, 0 ] [ 8192, 131072, 4, 5, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 2, 32 ], 32 ] 509383340073531053328275791845340841738598741365098318761286037472050408729353671302447487
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 1, 0, 1 ] [ 8192, 131072, 4, 6, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 2, 32 ], 32 ] 280002276909009003302308877326693366963540081175052806097941425336401416438174918856949688546180727167
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 2, 0, 0 ] [ 8192, 131072, 4, 5, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 32 ], 32 ] 34179964933859599824833525369714294613267774657617426256583102685117613328654379148617732255908479
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 2, 0, 1 ] [ 8192, 131072, 4, 6, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 32 ], 32 ] 18790634440808936975486138438134004333959249435918041760891442912685001318180107628844457163243983533749568127
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 2, 1, 0 ] [ 8192, 131072, 4, 5, [ 2, 32 ], [ 2, 32 ], [ 2, 2, 2, 2, 32 ], 32 ] 2293778618262809689452585932468252354196566442166844182188963907044701695755164990775660477758170581435263
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+PC [ 7, 5, 2, 1, 1 ] [ 8192, 131072, 4, 6, [ 32 ], [ 32 ], [ 2, 2, 2, 2, 32 ], 32 ] 1261018131161962441604632465650680843114605811083027517251598685142000519166665408513225186173006816528596221514482559
+TOTAL 68 GAINS [ [ 0, 4 ], [ 1, 8 ], [ 2, 24 ], [ 3, 16 ], [ 4, 16 ] ]
+TARGET 38 [ [ [ 4096, 1 ], 1 ], [ [ 4096, 2 ], 6 ], [ [ 4096, 3 ], 4 ], [ [ 4096, 4 ], 8 ], [ [ 8192, 1 ], 1 ], [ [ 8192, 2 ], 6 ], [ [ 8192, 3 ], 4 ], [ [ 8192, 4 ], 8 ] ]
+MIXED 16
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+HIGH [ 6, 16384, 131072, 3 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+HIGH [ 7, 65536, 2097152, 5 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+HIGH [ 8, 262144, 4194304, 4 ]
+PC CHECK PASS

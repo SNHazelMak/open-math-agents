@@ -1,0 +1,9 @@
+
+SELFTEST OK
+seed id=[ 128, 1401 ]
+|R(P)| = 256
+|T|=2048
+T generators satisfy definition: true
+|ker piT|=256 = |R(P)|? true
+T class=2 T/KT id=[ 8, 3 ] rank=10
+R(T) order=350490707179057918771200 factors=[ [ 2, 44 ], [ 3, 5 ], [ 5, 2 ], [ 7, 2 ], [ 17, 1 ], [ 31, 1 ], [ 127, 1 ] ] equals claim: true

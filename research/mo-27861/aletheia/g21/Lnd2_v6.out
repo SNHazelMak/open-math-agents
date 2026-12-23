@@ -1,0 +1,6 @@
+
+SELFTEST OK
+d(P)=4
+seed-type cover id=[ 128, 1401 ] VRel=256 brute=256
+d(P)=4
+Q8 cover id=[ 128, 1409 ] VRel=256 brute=256

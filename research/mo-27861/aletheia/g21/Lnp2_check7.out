@@ -1,0 +1,13 @@
+SELFTEST OK
+[kernel types, index, possible F, centralizer, image size, fixed exactly, square-zero, internal plane, long centre]
+through 1 [ 1, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 2 [ 2, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 4 [ 4, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 8 [ 9, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 16 [ 23, 3, 9, 9, 0, 0, 0, 0, 0 ]
+through 32 [ 74, 32, 312, 241, 113, 68, 68, 0, 0 ]
+through 1 [ 1, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 3 [ 2, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 9 [ 4, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 27 [ 9, 0, 0, 0, 0, 0, 0, 0, 0 ]
+Lnp2 CHECK7 PASS

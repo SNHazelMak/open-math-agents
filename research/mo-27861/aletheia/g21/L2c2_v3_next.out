@@ -1,0 +1,5 @@
+SELFTEST OK
+CASE [ 7, 4, 1 ] |P|=4096 |A|=32768 |AutA|=1048576 expZ: 
+[ 32, 32, 16 ] 2grp: true
+CASE [ 6, 5, 1 ] |P|=4096 |A|=65536 |AutA|=4194304 expZ: 
+[ 16, 16, 8 ] 2grp: true

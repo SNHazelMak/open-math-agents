@@ -1,0 +1,3 @@
+SELFTEST OK
+aut table ok
+SCREEN FAIL no equality at [ 8, 3, [ 2, 2 ], 32 ]

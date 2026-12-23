@@ -1,0 +1,15 @@
+
+SELFTEST OK
+order 64, id [ 64, 28 ], [m,E,total,failed E-test] = [ 4, 4, 4, 0 ]
+order 128, id [ 128, 45 ], [m,E,total,failed E-test] = [ 4, 4, 8, 0 ]
+order 128, id [ 128, 107 ], [m,E,total,failed E-test] = [ 4, 4, 4, 0 ]
+order 128, id [ 128, 130 ], [m,E,total,failed E-test] = [ 4, 8, 8, 4 ]
+Witness: [ord alpha,ord f(x),size and exponent of E-power-derived] = 
+[ 8, 8, 4, 4 ]
+order 128, id [ 128, 841 ], [m,E,total,failed E-test] = [ 4, 4, 4, 0 ]
+order 256, id [ 256, 5528 ], [m,E,total,failed E-test] = [ 4, 4, 4, 0 ]
+order 512, id fail, [m,E,total,failed E-test] = [ 4, 8, 32, 24 ]
+Witness: [ord alpha,ord f(x),size and exponent of E-power-derived] = 
+[ 2, 2, 4, 4 ]
+All 64 actions pass the m-test; E-test required only if m=E.
+SCREEN PASS

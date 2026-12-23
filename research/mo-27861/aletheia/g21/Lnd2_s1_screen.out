@@ -1,0 +1,16 @@
+SELFTEST OK
+seed |K|=16 |R|=256
+successor |R|=350490707179057918771200
+odd shear |K|=81 |R|=39366
+[ 8, 3 ] classes=0 cumulative covers=[ 0, 0 ]
+[ 8, 4 ] classes=0 cumulative covers=[ 0, 0 ]
+[ 16, 3 ] classes=16 cumulative covers=[ 192, 576 ]
+[ 16, 4 ] classes=10 cumulative covers=[ 312, 576 ]
+[ 16, 6 ] classes=0 cumulative covers=[ 312, 576 ]
+[ 16, 7 ] classes=0 cumulative covers=[ 312, 576 ]
+[ 16, 8 ] classes=0 cumulative covers=[ 312, 576 ]
+[ 16, 9 ] classes=0 cumulative covers=[ 312, 576 ]
+[ 16, 11 ] classes=10 cumulative covers=[ 432, 576 ]
+[ 16, 12 ] classes=6 cumulative covers=[ 504, 576 ]
+[ 16, 13 ] classes=0 cumulative covers=[ 504, 576 ]
+SCREEN PASS

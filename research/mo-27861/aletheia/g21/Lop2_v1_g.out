@@ -1,0 +1,17 @@
+SELFTEST OK
+CASE [ 2187, 6072 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=5
+CASE [ 2187, 6073 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6074 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6075 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6076 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6077 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6078 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6079 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6080 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6081 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6085 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6089 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6093 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6122 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6124 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9
+CASE [ 2187, 6126 ] d=4 c=2 r=3 k=3 reg=true cond=true a=4 aA>=9

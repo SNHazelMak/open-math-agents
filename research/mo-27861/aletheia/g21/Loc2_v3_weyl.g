@@ -1,0 +1,11 @@
+LOC2_LIBRARY_MODE:=true;;
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Loc2_check1.g");;
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Loc2_v3_weyl.inc");;
+W:=WeylAction(-1,-1,-1);; W2:=W*W;;
+Print("author theta^4=1: ",W2*W2=IdentityMat(41),"\n");
+Print("author theta^2 on s = 1: ",W2{[1..3]}=IdentityMat(41){[1..3]},"\n");
+Print("author theta^2 on N = -1: ",W2{[4..41]}=-IdentityMat(41){[4..41]},"\n");
+Print("theta^2 fixed basis x_k: ",Filtered([1..38],k->W2[k+3]=IdentityMat(41)[k+3]),"\n");
+Print("theta^2 negated basis x_k: ",Filtered([1..38],k->W2[k+3]=-IdentityMat(41)[k+3]),"\n");
+Print("theta(x5) row: ",W[8],"\n");
+quit;

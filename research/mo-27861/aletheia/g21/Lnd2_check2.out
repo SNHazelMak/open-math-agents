@@ -1,0 +1,11 @@
+SELFTEST OK
+SUMMARY classes=16 covers=768 minimumGain=4 nonincreasing=0
+Q [ 8, 3 ] gains=[ [ 4, 96 ] ]
+Q [ 8, 4 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 3 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 4 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 6 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 11 ] gains=[ [ 6, 96 ] ]
+Q [ 16, 12 ] gains=[ [ 6, 96 ] ]
+Q [ 16, 13 ] gains=[ [ 6, 96 ] ]
+Lnd2 CHECK2 PASS

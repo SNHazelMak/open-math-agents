@@ -1,0 +1,9 @@
+Jacobi failures (all 41-dim triples): 0
+rank ad = 40  dim Z = 1
+x5 central: True
+dim [M,M] = 41
+theta hom failures: 0
+theta^2 = 1 on s: True  theta^2 = -1 on N: False  theta^4 = 1: True
+denominators in theta (Sato basis): [1, 2, 5]
+abs numerators in theta: [1, 2, 5]
+theta(x5) = {7: '1'}

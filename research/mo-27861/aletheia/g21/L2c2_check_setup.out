@@ -1,0 +1,142 @@
+SELFTEST OK
+PARENT [ 7, 2, 512, 1024, 7 ] 319398239469269556056326946879
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_7_2.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 8, 2, 1024, 2048, 8 ] 21350887259104871790195375077813452927
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_8_2.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 9, 2, 2048, 4096, 9 ] 11440304086206130033898284389634793926549569791
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_9_2.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 10, 2, 4096, 8192, 10 ] 49087771188810259240273618894084669178802430918809092607
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_10_2.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 6, 3, 512, 2048, 6 ] 162577437128643347567359439167519
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_6_3.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 7, 3, 1024, 4096, 7 ] 21799380831824298254825142006740353646655
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_7_3.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 8, 3, 2048, 8192, 8 ] 23395455351008053555981284839991026784240784507007
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_8_3.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 9, 3, 4096, 16384, 9 ] 200916319358319768672472123312367110760873182610969666781439
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_9_3.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 5, 4, 512, 4096, 5 ] 83401586445679395488988362018680847
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_5_4.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 6, 4, 1024, 8192, 6 ] 22344322650764257863037592707834946024226847
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_6_4.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 7, 4, 2048, 16384, 7 ] 47937265133596440288204114809779785555746516724285503
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_7_4.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 8, 4, 4096, 32768, 8 ] 823154062235482022617501161440184635448782351109466503253852287
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_8_4.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 6, 5, 2048, 32768, 6 ] 200965431121508039379725567213393988649912343531295057870879
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_6_5.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+PARENT [ 7, 5, 4096, 65536, 7 ] 13806864333222596811993630656320400776842076945030547558606842858700863
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Guess made of `class' and `ngens' fields
+#I  ... please check commands ok by running without `SetupFile' option
+#I  and comparing with `ToPQ> ' commands observed at InfoANUPQ level 4
+#I  Input file: 'L2c2_7_5.in' written.
+#I  Run `pq' with '[ "-i", "-k", "-g" ]' flags.
+#I  The result will be saved in: 'PQ_OUTPUT'.
+DESC DONE

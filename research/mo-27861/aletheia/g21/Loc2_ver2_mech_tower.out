@@ -1,0 +1,6 @@
+
+p=3 i=2 |G|=3^6 sig bij true t bij true ord sig 2 ord t 
+3 sts=t^-1 true z central true
+  level 1 |Aut^n|=8503056 centrelessD6 true iso G false
+  level 2 |Aut^n|=8503056 centrelessD6 true iso G false
+/usr/bin/bash: line 1: 40181 Killed                  timeout -s KILL 900 /opt/gap-4.16.1/gap -q -b -o 8g /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Loc2_ver2_mech.g < /dev/null

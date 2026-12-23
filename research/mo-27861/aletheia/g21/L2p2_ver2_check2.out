@@ -1,0 +1,63 @@
+
+SELFTEST OK
+order 8 done; class-3 with 2-Aut so far 0 hist [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+LOW [ 16, 8 ] classAut=2
+order 16 done; class-3 with 2-Aut so far 3 hist [ 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+LOW [ 32, 9 ] classAut=2
+LOW [ 32, 10 ] classAut=2
+LOW [ 32, 11 ] classAut=2
+LOW [ 32, 40 ] classAut=2
+LOW [ 32, 43 ] classAut=2
+LOW [ 32, 44 ] classAut=2
+order 32 done; class-3 with 2-Aut so far 18 hist [ 0, 7, 9, 2, 0, 0, 0, 0, 0, 0, 0, 0 ]
+LOW [ 64, 6 ] classAut=2
+LOW [ 64, 7 ] classAut=2
+LOW [ 64, 8 ] classAut=2
+LOW [ 64, 9 ] classAut=2
+LOW [ 64, 13 ] classAut=2
+LOW [ 64, 20 ] classAut=2
+LOW [ 64, 25 ] classAut=2
+LOW [ 64, 31 ] classAut=2
+LOW [ 64, 95 ] classAut=2
+LOW [ 64, 96 ] classAut=2
+LOW [ 64, 97 ] classAut=2
+LOW [ 64, 98 ] classAut=2
+LOW [ 64, 101 ] classAut=2
+LOW [ 64, 102 ] classAut=2
+LOW [ 64, 109 ] classAut=2
+LOW [ 64, 119 ] classAut=2
+LOW [ 64, 121 ] classAut=2
+LOW [ 64, 128 ] classAut=2
+LOW [ 64, 129 ] classAut=2
+LOW [ 64, 130 ] classAut=2
+LOW [ 64, 131 ] classAut=2
+LOW [ 64, 132 ] classAut=2
+LOW [ 64, 133 ] classAut=2
+LOW [ 64, 140 ] classAut=2
+LOW [ 64, 141 ] classAut=2
+LOW [ 64, 142 ] classAut=2
+LOW [ 64, 143 ] classAut=2
+LOW [ 64, 144 ] classAut=2
+LOW [ 64, 145 ] classAut=2
+LOW [ 64, 146 ] classAut=2
+LOW [ 64, 149 ] classAut=2
+LOW [ 64, 152 ] classAut=2
+LOW [ 64, 155 ] classAut=2
+LOW [ 64, 156 ] classAut=2
+LOW [ 64, 157 ] classAut=2
+LOW [ 64, 158 ] classAut=2
+LOW [ 64, 159 ] classAut=2
+LOW [ 64, 160 ] classAut=2
+LOW [ 64, 161 ] classAut=2
+LOW [ 64, 162 ] classAut=2
+LOW [ 64, 163 ] classAut=2
+LOW [ 64, 164 ] classAut=2
+LOW [ 64, 165 ] classAut=2
+LOW [ 64, 166 ] classAut=2
+LOW [ 64, 167 ] classAut=2
+LOW [ 64, 168 ] classAut=2
+LOW [ 64, 170 ] classAut=2
+LOW [ 64, 182 ] classAut=2
+order 64 done; class-3 with 2-Aut so far 124 hist [ 0, 55, 45, 22, 2, 0, 0, 0, 0, 0, 0, 0 ]
+class(Aut)<=2 count 55
+DONE

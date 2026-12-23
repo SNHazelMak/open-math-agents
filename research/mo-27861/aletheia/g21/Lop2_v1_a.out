@@ -1,0 +1,37 @@
+SELFTEST OK
+TOTAL [ 3, 2, 1, 2 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=3953
+TOTAL [ 3, 3, 1, 5 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=4031
+TOTAL [ 3, 4, 1, 15 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=4421
+TOTAL [ 3, 5, 1, 67 ] rec(
+  condhigh := 0,
+  drops := 0,
+  flat := 0,
+  grow := 0,
+  odd := 0,
+  small := 0 ) runtime=7562
+TOTAL [ 3, 6, 1, 504 ] rec(
+  condhigh := 26,
+  drops := 0,
+  flat := 0,
+  grow := 30,
+  odd := 30,
+  small := 2 ) runtime=84890
+COMPLETE

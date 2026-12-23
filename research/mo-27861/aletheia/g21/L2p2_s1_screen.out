@@ -1,0 +1,8 @@
+SELFTEST OK
+square witness verified for [ 64, 28 ]
+square witness verified for [ 128, 45 ]
+square witness verified for [ 128, 107 ]
+square witness verified for [ 128, 841 ]
+E>=4 cases: 210; central actions and square cases: 
+[ 166, 4 ]; extraspecial, split, stem: [ 1, 1, 87 ]
+SCREEN PASS

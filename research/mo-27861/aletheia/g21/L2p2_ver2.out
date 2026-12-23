@@ -1,0 +1,19 @@
+
+SELFTEST OK
+through 8: [total,E=2]=[ 1, 1 ], high=0, maps=0, class 3 to 2 (prefix)=0
+[ 16, 8 ]: class 3 to 2, |Aut|=16
+through 16: [total,E=2]=[ 5, 4 ], high=1, maps=4, class 3 to 2 (prefix)=1
+[ 32, 9 ]: class 3 to 2, |Aut|=64
+through 32: [total,E=2]=[ 20, 12 ], high=8, maps=56, class 3 to 2 (prefix)=7
+[ 64, 6 ]: class 3 to 2, |Aut|=128
+through 64: [total,E=2]=[ 96, 55 ], high=41, maps=570, class 3 to 2 (prefix)=
+55
+through 128: [total,E=2]=[ 865, 655 ], high=210, maps=
+10394, class 3 to 2 (prefix)=252
+All 252 LOW rows matched, stopping at [ 128, 497 ]
+Higher centre equalities [n,i,E,abelian exponent]: 
+[ [ 64, 28, 4, 2 ], [ 128, 45, 4, 2 ], [ 128, 107, 4, 2 ], [ 128, 130, 8, 2 ],
+  [ 128, 841, 4, 2 ] ]
+Small centre classes: [ 1, 3, 87, 1 ]; nonidentity m=E maps: 24
+First moving centre: [ 16, 6 ]; first failure replacing m by E: [ 16, 6 ]
+SCREEN PASS

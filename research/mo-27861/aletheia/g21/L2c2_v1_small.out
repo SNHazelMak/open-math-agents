@@ -1,0 +1,72 @@
+SELFTEST OK
+ROOT [ 3, 2 ] |H|=32 gain=1 2grp=true
+ROOT [ 4, 2 ] |H|=64 gain=1 2grp=true
+ROOT [ 5, 2 ] |H|=128 gain=1 2grp=true
+ROOT [ 6, 2 ] |H|=256 gain=1 2grp=true
+ROOT [ 4, 3 ] |H|=128 gain=2 2grp=true
+ROOT [ 5, 3 ] |H|=256 gain=2 2grp=true
+Syntax warning: Unbound global variable in L2c2_v1_small.g:60
+        Rb := First(NormalSubgroups(Image(nat)), X->Size(X)=2^kk and IsElement\
+aryAbelian(X)
+                                                              ^^
+Syntax warning: Unbound global variable in L2c2_v1_small.g:61
+               and IsCyclic(Image(nat)/X));
+                                  ^^^
+DESC [ 64, 29 ]  root[ 3, 2 ] [ "child", 3 ] m=0 gain=1 2grp=true expZ(P)=
+8 expZ(A)=4
+DESC [ 64, 29 ]  root[ 4, 2 ] [ "root", true ] m=-1 gain=1 2grp=true expZ(P)=
+8 expZ(A)=4
+DESC [ 64, 30 ]  root[ 3, 2 ] [ "child", 3 ] m=0 gain=1 2grp=true expZ(P)=
+4 expZ(A)=4
+DESC [ 64, 31 ]  root[ 3, 2 ] [ "child", 3 ] m=1 gain=0 2grp=true expZ(P)=
+8 expZ(A)=4
+ORDER 64 descendants(with multiplicity over roots) 4
+DESC [ 128, 46 ]  root[ 4, 3 ] [ "root", true ] m=-1 gain=2 2grp=true expZ(P)=
+4 expZ(A)=4
+DESC [ 128, 131 ]  root[ 3, 2 ] [ "child", 4 ] m=0 gain=1 2grp=true expZ(P)=
+16 expZ(A)=8
+DESC [ 128, 131 ]  root[ 4, 2 ] [ "child", 4 ] m=0 gain=1 2grp=true expZ(P)=
+16 expZ(A)=8
+DESC [ 128, 131 ]  root[ 5, 2 ] [ "root", true ] m=-1 gain=
+1 2grp=true expZ(P)=16 expZ(A)=8
+DESC [ 128, 132 ]  root[ 3, 2 ] [ "child", 4 ] m=0 gain=1 2grp=true expZ(P)=
+8 expZ(A)=8
+DESC [ 128, 132 ]  root[ 4, 2 ] [ "child", 4 ] m=0 gain=1 2grp=true expZ(P)=
+8 expZ(A)=8
+DESC [ 128, 133 ]  root[ 3, 2 ] [ "child", 4 ] m=1 gain=0 2grp=true expZ(P)=
+16 expZ(A)=8
+DESC [ 128, 133 ]  root[ 4, 2 ] [ "child", 4 ] m=1 gain=0 2grp=true expZ(P)=
+16 expZ(A)=8
+ORDER 128 descendants(with multiplicity over roots) 8
+DESC [ 256, 322 ]  root[ 4, 3 ] [ "child", 4 ] m=0 gain=2 2grp=true expZ(P)=
+8 expZ(A)=8
+DESC [ 256, 322 ]  root[ 5, 3 ] [ "root", true ] m=-1 gain=
+2 2grp=true expZ(P)=8 expZ(A)=8
+DESC [ 256, 323 ]  root[ 4, 3 ] [ "child", 4 ] m=1 gain=2 2grp=true expZ(P)=
+8 expZ(A)=8
+DESC [ 256, 324 ]  root[ 4, 3 ] [ "child", 4 ] m=0 gain=2 2grp=true expZ(P)=
+8 expZ(A)=8
+DESC [ 256, 325 ]  root[ 4, 3 ] [ "child", 4 ] m=1 gain=2 2grp=true expZ(P)=
+8 expZ(A)=8
+DESC [ 256, 500 ]  root[ 3, 2 ] [ "child", 5 ] m=0 gain=1 2grp=true expZ(P)=
+32 expZ(A)=16
+DESC [ 256, 500 ]  root[ 4, 2 ] [ "child", 5 ] m=0 gain=1 2grp=true expZ(P)=
+32 expZ(A)=16
+DESC [ 256, 500 ]  root[ 5, 2 ] [ "child", 5 ] m=0 gain=1 2grp=true expZ(P)=
+32 expZ(A)=16
+DESC [ 256, 500 ]  root[ 6, 2 ] [ "root", true ] m=-1 gain=
+1 2grp=true expZ(P)=32 expZ(A)=16
+DESC [ 256, 501 ]  root[ 3, 2 ] [ "child", 5 ] m=0 gain=1 2grp=true expZ(P)=
+16 expZ(A)=16
+DESC [ 256, 501 ]  root[ 4, 2 ] [ "child", 5 ] m=0 gain=1 2grp=true expZ(P)=
+16 expZ(A)=16
+DESC [ 256, 501 ]  root[ 5, 2 ] [ "child", 5 ] m=0 gain=1 2grp=true expZ(P)=
+16 expZ(A)=16
+DESC [ 256, 502 ]  root[ 3, 2 ] [ "child", 5 ] m=1 gain=0 2grp=true expZ(P)=
+32 expZ(A)=16
+DESC [ 256, 502 ]  root[ 4, 2 ] [ "child", 5 ] m=1 gain=0 2grp=true expZ(P)=
+32 expZ(A)=16
+DESC [ 256, 502 ]  root[ 5, 2 ] [ "child", 5 ] m=1 gain=0 2grp=true expZ(P)=
+32 expZ(A)=16
+ORDER 256 descendants(with multiplicity over roots) 15
+BAD 0

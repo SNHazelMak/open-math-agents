@@ -1,0 +1,4 @@
+SELFTEST OK
+dim Der = 40 / 41
+p=3 first layer floor(log_p ratio)=1639
+SCREEN FAIL irreducible first layer: no normal rotation C_p

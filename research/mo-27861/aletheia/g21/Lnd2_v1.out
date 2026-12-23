@@ -1,0 +1,41 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:7
+  C:=Filtered(AsList(A),a->ForAll(AsList(Centre(N)),z->Image(a,z)=z));
+                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:9
+  innset:=Set(List(AsList(N),n->ConjugatorAutomorphism(N,n)));
+                                                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:16
+  adm:=Filtered(Vs,v->VAdmissible(N,v,innset));
+                                  ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:16
+  adm:=Filtered(Vs,v->VAdmissible(N,v,innset));
+                                      ^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:17
+  admg:=Filtered(Vs,v->VGenOnly(N,v,innset));
+                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:17
+  admg:=Filtered(Vs,v->VGenOnly(N,v,innset));
+                                    ^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
+61/aletheia/g21/Lnd2_v1.g:25
+    els:=Filtered(o[1],a->a<>One(V));
+                                 ^
+ROW [ 8, 3 ] |C|=8 V4s=2 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+ROW [ 8, 4 ] |C|=24 V4s=4 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+ROW [ 16, 3 ] |C|=16 V4s=35 admFull=16 orbitsFull=16 orbitsGenOnly=16 gains=[ [ 4, 192 ] ]
+ROW [ 16, 4 ] |C|=32 V4s=41 admFull=16 orbitsFull=10 orbitsGenOnly=10 gains=[ [ 4, 120 ] ]
+ROW [ 16, 6 ] |C|=8 V4s=2 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+ROW [ 16, 7 ] |C|=32 V4s=15 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+ROW [ 16, 8 ] |C|=16 V4s=13 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+ROW [ 16, 9 ] |C|=32 V4s=15 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+ROW [ 16, 11 ] |C|=32 V4s=41 admFull=16 orbitsFull=10 orbitsGenOnly=10 gains=[ [ 4, 88 ], [ 5, 32 ] ]
+ROW [ 16, 12 ] |C|=96 V4s=53 admFull=16 orbitsFull=6 orbitsGenOnly=6 gains=[ [ 4, 44 ], [ 5, 28 ] ]
+ROW [ 16, 13 ] |C|=24 V4s=4 admFull=0 orbitsFull=0 orbitsGenOnly=0 gains=[  ]
+TOTAL orbitsFull=42 orbitsGenOnly=42 covers=504 gains=[ [ 4, 444 ], [ 5, 60 ] ]

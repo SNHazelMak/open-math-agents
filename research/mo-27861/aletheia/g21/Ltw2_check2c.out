@@ -1,0 +1,105 @@
+CYC [ 128, 45 ] A=[ 2 ] val=3 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=1 iP=4 iB=
+6 logB=9 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 45 ] A=[ 2, 2 ] val=4 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=2 iP=
+4 iB=6 logB=9 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 46 ] A=[ 2 ] val=2 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=0 iP=4 iB=
+6 logB=9 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 46 ] A=[ 2, 2 ] val=2 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=0 iP=
+4 iB=6 logB=9 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 47 ] A=[ 2 ] val=3 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=1 iP=4 iB=
+6 logB=9 Z2Z=2 PdZ=[ 2, 2 ] d=2
+CYC [ 128, 47 ] A=[ 2, 2 ] val=4 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=2 iP=
+4 iB=6 logB=9 Z2Z=2 PdZ=[ 2, 2 ] d=2
+CYC [ 128, 52 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 52 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 53 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 53 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 54 ] A=[ 2 ] val=2 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=0 iP=4 iB=
+6 logB=9 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 54 ] A=[ 2, 2 ] val=2 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=0 iP=
+4 iB=6 logB=9 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 55 ] A=[ 2 ] val=3 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=1 iP=4 iB=
+6 logB=9 Z2Z=2 PdZ=[ 2, 2 ] d=2
+CYC [ 128, 55 ] A=[ 2, 2 ] val=4 Z=[ 2, 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=2 iP=
+4 iB=6 logB=9 Z2Z=2 PdZ=[ 2, 2 ] d=2
+CYC [ 128, 59 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 59 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 60 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 60 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=1 PdZ=[ 2 ] d=2
+CYC [ 128, 62 ] A=[ 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] ZB=
+[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=3 logB=8 Z2Z=2 PdZ=[ 2, 2 ] d=2
+FVIOL [ 128, 62 ] A=[ 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=3
+CYC [ 128, 62 ] A=[ 2, 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] ZB=
+[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=3 logB=8 Z2Z=2 PdZ=[ 2, 2 ] d=2
+FVIOL [ 128, 62 ] A=[ 2, 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=
+3
+CYC [ 128, 68 ] A=[ 2 ] val=0 Z=[ 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=0 iP=5 iB=
+5 logB=8 Z2Z=2 PdZ=[ 2 ] d=2
+FEQ [ 128, 68 ] A=[ 2 ] expZ=4 Z=[ 4 ]
+CYC [ 128, 68 ] A=[ 2, 2 ] val=0 Z=[ 4 ] W=[ 2, 4 ] ZB=[ 2, 4 ] mMB=0 iP=5 iB=
+5 logB=8 Z2Z=2 PdZ=[ 2 ] d=2
+FEQ [ 128, 68 ] A=[ 2, 2 ] expZ=4 Z=[ 4 ]
+CYC [ 128, 70 ] A=[ 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] ZB=
+[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=3 logB=8 Z2Z=2 PdZ=[ 2, 2 ] d=2
+FVIOL [ 128, 70 ] A=[ 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=3
+CYC [ 128, 70 ] A=[ 2, 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] ZB=
+[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=3 logB=8 Z2Z=2 PdZ=[ 2, 2 ] d=2
+FVIOL [ 128, 70 ] A=[ 2, 2 ] val=-1 Z=[ 2, 4 ] W=[ 2, 2, 2, 4 ] mMB=0 iP=4 iB=
+3
+CYC [ 128, 101 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 101 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 107 ] A=[ 2 ] val=5 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=1 iP=4 iB=
+8 logB=10 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 107 ] A=[ 2, 2 ] val=6 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=2 iP=4 iB=
+8 logB=10 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 109 ] A=[ 2 ] val=5 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=1 iP=4 iB=
+8 logB=10 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 109 ] A=[ 2, 2 ] val=6 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=2 iP=4 iB=
+8 logB=10 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 130 ] A=[ 2 ] val=1 Z=[ 8 ] W=[ 8 ] ZB=[ 8 ] mMB=0 iP=4 iB=5 logB=
+8 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 130 ] A=[ 4 ] val=2 Z=[ 8 ] W=[ 8 ] ZB=[ 8 ] mMB=1 iP=4 iB=5 logB=
+8 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 130 ] A=[ 2, 2 ] val=1 Z=[ 8 ] W=[ 8 ] ZB=[ 8 ] mMB=0 iP=4 iB=
+5 logB=8 Z2Z=4 PdZ=[ 4 ] d=2
+CYC [ 128, 132 ] A=[ 2 ] val=1 Z=[ 8 ] W=[ 8 ] ZB=[ 8 ] mMB=0 iP=4 iB=5 logB=
+8 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 132 ] A=[ 4 ] val=2 Z=[ 8 ] W=[ 8 ] ZB=[ 8 ] mMB=1 iP=4 iB=5 logB=
+8 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 132 ] A=[ 2, 2 ] val=1 Z=[ 8 ] W=[ 8 ] ZB=[ 8 ] mMB=0 iP=4 iB=
+5 logB=8 Z2Z=2 PdZ=[ 2 ] d=2
+CYC [ 128, 841 ] A=[ 2 ] val=5 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=1 iP=4 iB=
+8 logB=10 Z2Z=4 PdZ=[ 4 ] d=3
+CYC [ 128, 841 ] A=[ 2, 2 ] val=6 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=2 iP=4 iB=
+8 logB=10 Z2Z=4 PdZ=[ 4 ] d=3
+CYC [ 128, 846 ] A=[ 2 ] val=5 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=1 iP=4 iB=
+8 logB=10 Z2Z=2 PdZ=[ 2 ] d=3
+CYC [ 128, 846 ] A=[ 2, 2 ] val=6 Z=[ 2, 4 ] W=[ 4 ] ZB=[ 4 ] mMB=2 iP=4 iB=
+8 logB=10 Z2Z=2 PdZ=[ 2 ] d=3
+CYC [ 128, 897 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=3 PdZ=[ 4 ] d=3
+CYC [ 128, 897 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=3 PdZ=[ 4 ] d=3
+CYC [ 128, 898 ] A=[ 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=7 logB=
+9 Z2Z=3 PdZ=[ 4 ] d=3
+CYC [ 128, 898 ] A=[ 2, 2 ] val=2 Z=[ 4 ] W=[ 4 ] ZB=[ 4 ] mMB=0 iP=5 iB=
+7 logB=9 Z2Z=3 PdZ=[ 4 ] d=3
+DONE order 128 rec(
+  cyc := 44,
+  eqF := 2,
+  fviol := [ [ [ 128, 62 ], [ 2 ] ], [ [ 128, 62 ], [ 2, 2 ] ], 
+      [ [ 128, 70 ], [ 2 ] ], [ [ 128, 70 ], [ 2, 2 ] ] ],
+  groups := 2062,
+  innviol := 0,
+  minF := -1,
+  mininn := -5 )

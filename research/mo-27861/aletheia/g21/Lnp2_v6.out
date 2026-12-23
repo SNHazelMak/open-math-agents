@@ -1,0 +1,4 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in Lnp2_v6.g:63
+  VExtra(P,U,Image(S),F,g,good);
+  ^^^^^^

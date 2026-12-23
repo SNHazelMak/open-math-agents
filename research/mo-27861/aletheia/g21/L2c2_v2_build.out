@@ -1,0 +1,85 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in L2c2_v2_build.g:75
+      ok5 := ForAll([0..31],rr->ForAll(Elements(Nn),n->(x^rr*n)^8=x^(8*rr)));
+                                                ^^
+Syntax warning: Unbound global variable in L2c2_v2_build.g:75
+      ok5 := ForAll([0..31],rr->ForAll(Elements(Nn),n->(x^rr*n)^8=x^(8*rr)));
+                                                        ^
+Syntax warning: Unbound global variable in L2c2_v2_build.g:75
+      ok5 := ForAll([0..31],rr->ForAll(Elements(Nn),n->(x^rr*n)^8=x^(8*rr)));
+                                                                  ^
+Syntax warning: Unbound global variable in L2c2_v2_build.g:85
+        pw := Group(List(GeneratorsOfGroup(ZA),w->w^(ExpZ0/2)));
+                                                     ^^^^^
+FORMS k=5 count=4 ranks=[ [ 0, 1 ], [ 2, 1 ], [ 4, 2 ] ]
+TYPES D=6 k=5 : 8 expected 8
+  m=0 delta=0 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=0 delta=1 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=2 delta=0 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=2 delta=1 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=1 delta=0 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=1 delta=1 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=2 delta=0 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=2 delta=1 gain=4 formula=4 2grp=true expZP=16 expZA=16
+   (5) holds: true  x^8 central: true E=16 2^(D-2)=16
+   gamma^2 central: true |gamma^2|=16 expZA=16 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+FORMS k=4 count=4 ranks=[ [ 0, 1 ], [ 2, 1 ], [ 4, 2 ] ]
+TYPES D=7 k=4 : 6 expected 6
+  m=0 delta=0 gain=3 formula=3 2grp=true expZP=64 expZA=64
+   (5) holds: true  x^8 central: true E=64 2^(D-2)=32
+   exp(Z(A)^Phi(A))=32
+  m=0 delta=1 gain=3 formula=3 2grp=true expZP=32 expZA=32
+   (5) holds: true  x^8 central: true E=32 2^(D-2)=32
+   gamma^2 central: true |gamma^2|=32 expZA=32 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=2 delta=0 gain=2 formula=2 2grp=true expZP=64 expZA=64
+   (5) holds: true  x^8 central: true E=64 2^(D-2)=32
+   exp(Z(A)^Phi(A))=32
+  m=1 delta=0 gain=3 formula=3 2grp=true expZP=64 expZA=64
+   (5) holds: true  x^8 central: true E=64 2^(D-2)=32
+   exp(Z(A)^Phi(A))=32
+  m=1 delta=1 gain=3 formula=3 2grp=true expZP=32 expZA=32
+   (5) holds: true  x^8 central: true E=32 2^(D-2)=32
+   gamma^2 central: true |gamma^2|=32 expZA=32 |Z(A)^(E/2)|=2 <gamma,Omega_{E/2}>=A: true
+  m=2 delta=0 gain=2 formula=2 2grp=true expZP=64 expZA=64
+   (5) holds: true  x^8 central: true E=64 2^(D-2)=32
+   exp(Z(A)^Phi(A))=32
+FORMS k=3 count=2 ranks=[ [ 0, 1 ], [ 2, 1 ] ]
+TYPES D=8 k=3 : 4 expected 4
+  m=0 delta=0 gain=2 formula=2 2grp=true expZP=128 expZA=128
+   (5) holds: true  x^8 central: true E=128 2^(D-2)=64
+   exp(Z(A)^Phi(A))=64
+  m=0 delta=1 gain=2 formula=2 2grp=true expZP=128 expZA=128
+   (5) holds: true  x^8 central: true E=128 2^(D-2)=64
+   exp(Z(A)^Phi(A))=64
+  m=1 delta=0 gain=2 formula=2 2grp=true expZP=128 expZA=128
+   (5) holds: true  x^8 central: true E=128 2^(D-2)=64
+   exp(Z(A)^Phi(A))=64
+  m=1 delta=1 gain=2 formula=2 2grp=true expZP=128 expZA=128
+   (5) holds: true  x^8 central: true E=128 2^(D-2)=64
+   exp(Z(A)^Phi(A))=64
+FORMS k=2 count=2 ranks=[ [ 0, 1 ], [ 2, 1 ] ]
+TYPES D=9 k=2 : 3 expected 3
+  m=0 delta=0 gain=1 formula=1 2grp=true expZP=512 expZA=256
+   (5) holds: true  x^8 central: true E=512 2^(D-2)=128
+   exp(Z(A)^Phi(A))=128
+  m=0 delta=1 gain=1 formula=1 2grp=true expZP=256 expZA=256
+   (5) holds: true  x^8 central: true E=256 2^(D-2)=128
+   exp(Z(A)^Phi(A))=128
+  m=1 delta=0 gain=0 formula=0 2grp=true expZP=512 expZA=256
+   (5) holds: true  x^8 central: true E=512 2^(D-2)=128
+   exp(Z(A)^Phi(A))=128
+V2 DONE

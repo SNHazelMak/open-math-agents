@@ -1,0 +1,17 @@
+SELFTEST OK
+RANKCHECK bad=0
+Error, Concatenation: arguments must be lists
+*[1] Error( "Concatenation: arguments must be lists" );
+   @ /opt/gap-4.16.1/lib/list.gi:2068
+ [2] Concatenation( String( [ p ^ n, i ] ) )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Lop2_v1_lib.g:99
+ [3] VRun( 3, n, 1, NrSmallGroups( 3 ^ n ) );
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Lop2_v1_a.g:10
+<function "unknown">( <arguments> )
+ called from read-eval loop at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Lop2_v1_a.g:10
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+[1m[34m[0m[31m

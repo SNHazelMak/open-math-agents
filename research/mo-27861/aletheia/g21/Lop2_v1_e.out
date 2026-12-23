@@ -1,0 +1,9 @@
+SELFTEST OK
+TOTAL [ 3, 7, 1, 400 ] rec(
+  condhigh := 59,
+  drops := 0,
+  flat := 0,
+  grow := 88,
+  odd := 88,
+  small := 0 ) runtime=312984
+COMPLETE

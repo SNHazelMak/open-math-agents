@@ -1,0 +1,16 @@
+SELFTEST OK
+through 1: class two 0, central maps 0, drops with unchanged center exponent 0
+through 2: class two 0, central maps 0, drops with unchanged center exponent 0
+through 4: class two 0, central maps 0, drops with unchanged center exponent 0
+through 8: class two 1, central maps 2, drops with unchanged center exponent 0
+through 16: class two 5, central maps 
+16, drops with unchanged center exponent 1
+through 32: class two 20, central maps 
+126, drops with unchanged center exponent 7
+through 64: class two 96, central maps 
+2426, drops with unchanged center exponent 58
+through 128: class two 865, central maps 
+9391, drops with unchanged center exponent 638
+higher equality cases [ [ 64, 28 ], [ 128, 45 ], [ 128, 107 ], [ 128, 130 ], 
+  [ 128, 841 ] ], witness checks 659, center movers 894, nonconstant returns 0
+SCREEN PASS

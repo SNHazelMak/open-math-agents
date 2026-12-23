@@ -1,0 +1,21 @@
+SELFTEST OK
+classes=16
+Q [ 8, 3 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 4, 96 ] ]
+Q [ 8, 4 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 3 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 4 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 6 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 4, 96 ] ]
+Q [ 16, 11 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 6, 96 ] ]
+Q [ 16, 12 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 6, 96 ] ]
+Q [ 16, 13 ] Qclass=2 Q/Z=[ 2, 2 ] gains=[ [ 6, 96 ] ]
+TOTAL covers=768 gains=[ [ 4, 480 ], [ 6, 288 ] ]
+Error, no method found! For debugging hints type ?Recovery from NoMethodFound
+Error, no 1st choice method found for `/' on 2 arguments
+*[1] SmallGroup( 16, i ) / Centre( SmallGroup( 16, i ) )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Lnd2_v4.g:26
+ [2] func( elm )
+   @ /opt/gap-4.16.1/lib/coll.gi:1370
+<function "Filtered">( <arguments> )
+ called from read-eval loop at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Lnd2_v4.g:26
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

@@ -1,0 +1,32 @@
+DONE order 8 rec(
+  cyc := 0,
+  eqF := 0,
+  fviol := [  ],
+  groups := 1,
+  innviol := 0,
+  minF := infinity,
+  mininn := 0 )
+DONE order 16 rec(
+  cyc := 0,
+  eqF := 0,
+  fviol := [  ],
+  groups := 8,
+  innviol := 0,
+  minF := infinity,
+  mininn := -1 )
+DONE order 32 rec(
+  cyc := 0,
+  eqF := 0,
+  fviol := [  ],
+  groups := 41,
+  innviol := 0,
+  minF := infinity,
+  mininn := -1 )
+DONE order 64 rec(
+  cyc := 4,
+  eqF := 0,
+  fviol := [  ],
+  groups := 248,
+  innviol := 0,
+  minF := 1,
+  mininn := -3 )

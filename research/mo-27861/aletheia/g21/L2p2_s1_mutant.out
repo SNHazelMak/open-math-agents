@@ -1,0 +1,3 @@
+SELFTEST OK
+square witness verified for [ 64, 28 ]
+SCREEN FAIL [ 64, 28 ] exponents [E, center, abelianization] = [ 4, 4, 2 ]

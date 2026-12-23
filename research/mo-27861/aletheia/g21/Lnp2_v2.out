@@ -1,0 +1,1355 @@
+SELFTEST OK
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 8, 3, 5, rec(
+      Rsize := 3072,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 1280,
+      badtests := 2560,
+      movers := 512,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 1280,
+      badtests := 1280,
+      movers := 256,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 16, 5, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 16, 5, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 16, 5, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 16, 5, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+#I  The group tested requires many generators. `AllHomomorphismClasses' often
+#I  does not perform well for such groups -- see the documentation.
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 16384,
+      badstrictfail := 47664,
+      badtests := 47664,
+      movers := 2979,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 16384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 16384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 0, 6, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 0, 6, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 5120,
+      movers := 1024,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 8, 1, 5, rec(
+      Rsize := 6144,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 8, 1, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 24, 21, 0, rec(
+      Rsize := 2304,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 3 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 8, 3, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 8, 3, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 1280,
+      badtests := 1280,
+      movers := 256,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 11 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 8, 3, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 8, 3, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 8, 3, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 8, 3, 5, rec(
+      Rsize := 512,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 16, 12 ], 4, 0, 5, rec(
+      Rsize := 256,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 16, 5, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 25 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+#I  The group tested requires many generators. `AllHomomorphismClasses' often
+#I  does not perform well for such groups -- see the documentation.
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 16, 11, 16, rec(
+      Rsize := 16384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 16384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 16384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 46 ], 8, 0, 16, rec(
+      Rsize := 4096,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 0, 6, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 0, 6, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 0, 6, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 16, 1, 16, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 32, 68, 0, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 1, 5, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 49 ], 8, 0, 6, rec(
+      Rsize := 4608,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 8, 1, 5, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 8, 0, 8, rec(
+      Rsize := 2048,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 8, 0, 8, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 32, 27 ], 4, 0, 5, rec(
+      Rsize := 1024,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 384,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 8, 4 ], [ 24, 14 ], 12, 5, 5, rec(
+      Rsize := 768,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := false,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 39366,
+      badstrictfail := 8280,
+      badtests := 16074,
+      movers := 2679,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 39366,
+      badstrictfail := 7920,
+      badtests := 15948,
+      movers := 2658,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 236196,
+      badstrictfail := 1248,
+      badtests := 20112,
+      movers := 3352,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 236196,
+      badstrictfail := 1326,
+      badtests := 19890,
+      movers := 3315,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 39366,
+      badstrictfail := 7890,
+      badtests := 16056,
+      movers := 2676,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 39366,
+      badstrictfail := 8172,
+      badtests := 16308,
+      movers := 2718,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 59049,
+      badstrictfail := 5370,
+      badtests := 15828,
+      movers := 2638,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 3 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 13122,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 39366,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 39366,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 13122,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 13122,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 12 ], 9, 0, 6, rec(
+      Rsize := 118098,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 13122,
+      badstrictfail := 0,
+      badtests := 12156,
+      movers := 2026,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 6561,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+[ [ 27, 4 ], [ 81, 13 ], 9, 0, 6, rec(
+      Rsize := 13122,
+      badstrictfail := 0,
+      badtests := 0,
+      movers := 0,
+      sampled := true,
+      tests := 0 ) ]
+V2 PASS rec(
+  badstrict := 91710,
+  badtests := 190276,
+  inputs := 192,
+  tests := 0,
+  withMover := 13 )

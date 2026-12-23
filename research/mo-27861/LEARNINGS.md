@@ -484,3 +484,21 @@ Lesson: ask for counterexample-direction work as *non-increase* searches (gain =
 
 ### Per-leaf cycle 2 launched: gen 21 run b031f428 (8 tasks, both directions per leaf)
 L2p2 (class<=2 without cyclic centre + class induction; opus gen), L2c2 (non-increase search 2^10..2^13; gpt gen), Lop2 (odd class<=2 complete; gpt), Loc2 (Gonzalez-Sanchez & Jaikin-Zapirain |Aut G|<|G| seeds; mai), Ltw2 (monotone invariant for F_A; opus), Ltc2 (|F_A(P)|<=2|P| table over <=512; gpt), Lnp2 (no NDL for class-two Q; gpt), Lnd2 (local non-increase |R(P)|<=|ker pi|; mai). Briefs in aletheia/round21_args.json. Pre-round upstream check 02:40: raw 404 / control 200 / API solution null / only #335764 open.
+
+### Per-leaf cycle 2 result (gen 21 b031f428, 7732 cr, 33 agents; completed 2026-12-23 ~05:00 PST)
+| task | leaf/dir | verdict | content |
+|---|---|---|---|
+| L2p2 | L_two proof | fixable | class-2 member with |Z(P)|<=4 forces Z=Phi=C2^2, |P|=2^{d+2}, d>=10; central-automorphism displacement structure. Full class-2 exclusion still open |
+| L2c2 | L_two cex | correct (negative) | H(d,k) descendant trees: 2-group Aut, gain >= 0; none in a tower for 2<=k<=5, |P|>=4096 |
+| Lop2 | L_odd proof | correct | elementary-rank potential a_{i+1} >= (1-p^{-d_i}) a_i, strict if class<p or regular; varying ranks force a_i>=p^2-1, |P_i|>=p^{p^2+1}, some class>=p+1 |
+| Loc2 | L_odd cex | correct (negative) | Sato Lie-lattice quotients have |Aut|/|G| -> 0, but theta^2-stable ones never return (dihedral 2p subgroup in every iterate) |
+| Ltw2 | L_twist proof | fixable | exact Inn budget for F_A(P)=Hom(A,Z(P)) x| Aut P; inner order is NOT monotone (examples of each sign) |
+| Ltc2 | L_twist cex | correct (negative) | |F_A(P)|<=2|P| for nonabelian P, |F_A|<=1024: exactly 13 cases; only D8 has a binary second successor |
+| **Lnp2** | L_nondirect proof | **correct** | **No NDL over ANY class-two base Q**, at every prime, with no bound (strict increase of b_i = min displacement count along nondirect edges, contradiction with periodicity) |
+| Lnd2 | L_nondirect cex | correct (negative) | 1272 covers over class-2 Q of order 8/16: min gain 4, no |R(P)|<=|ker pi| edge |
+
+**Metric: sorries 4 -> 4 (flat round 2/5).** Each leaf has now had 2 dedicated cycles, both directions, so all four are formally "stuck" under the user rule.
+- **Real progress on L_nondirect:** U2 (exact reduction) + Lnp2 means L_nondirect is equivalent, modulo the other leaves, to "no NDL over a base Q of class >= 3".
+  - Class two enters Lnp2 only through the twisted section psi_q(n s(x)) = n s(q x q^-1). It is an automorphism only if the conjugation action alpha of s(Q) on N kills Q'. Cycle 3 targets exactly that step.
+- L_two and L_odd are the core of the original MO question (p-group towers). Two cycles each gave only subclass theorems. I'm deprioritising them for proof attempts; only cheap counterexample probes from now on.
+- Lesson: per-leaf parallel cycles produced the first *unbounded* structural theorem (Lnp2) since the R_direct reduction. Asking for "strictly monotone integer along the orbit" (descent) is the productive brief shape for periodicity problems. Gain/size bounds alone were not.

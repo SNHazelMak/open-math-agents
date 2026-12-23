@@ -1,0 +1,6 @@
+SELFTEST OK
+through 1: class two 0, central maps 0, drops with unchanged center exponent 0
+through 2: class two 0, central maps 0, drops with unchanged center exponent 0
+through 4: class two 0, central maps 0, drops with unchanged center exponent 0
+through 8: class two 1, central maps 2, drops with unchanged center exponent 0
+SCREEN FAIL [ 16, 6 ]: central automorphism moves the center

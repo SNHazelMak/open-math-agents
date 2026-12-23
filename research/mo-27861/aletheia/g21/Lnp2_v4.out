@@ -1,0 +1,13 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in Lnp2_v4.g:29
+    tr:=Filtered(AsList(RightTransversal(R,Stz)),r->not r in Stz);
+                                                             ^^^
+Syntax warning: Unbound global variable in Lnp2_v4.g:30
+    els:=List([1..300],i->PseudoRandom(Stz)*Random(tr));
+                                       ^^^
+Syntax warning: Unbound global variable in Lnp2_v4.g:30
+    els:=List([1..300],i->PseudoRandom(Stz)*Random(tr));
+                                                   ^^
+R(T) 5411658792960 stabilizer index 1
+R(T) 5411658792960 stabilizer index 1
+V4 PASS

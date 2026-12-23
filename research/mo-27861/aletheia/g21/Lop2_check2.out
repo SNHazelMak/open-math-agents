@@ -1,0 +1,32 @@
+SELFTEST OK
+MODULE [ 5, 1, 1, 1 ] tested=0 class2=0 exceptional=0 h=r=0 h<r=0 runtime=3781
+MODULE [ 5, 2, 1, 2 ] tested=0 class2=0 exceptional=0 h=r=0 h<r=0 runtime=3781
+MODULE [ 5, 3, 1, 5 ] tested=2 class2=2 exceptional=0 h=r=0 h<r=0 runtime=3812
+MODULE [ 5, 4, 1, 15 ] tested=8 class2=4 exceptional=2 h=r=0 h<r=0 runtime=3859
+MODULE [ 5, 5, 1, 77 ] tested=60 class2=24 exceptional=3 h=r=0 h<r=0 runtime=4234
+MODULE [ 3, 1, 1, 1 ] tested=0 class2=0 exceptional=0 h=r=0 h<r=0 runtime=4234
+MODULE [ 3, 2, 1, 2 ] tested=0 class2=0 exceptional=0 h=r=0 h<r=0 runtime=4250
+MODULE [ 3, 3, 1, 5 ] tested=2 class2=2 exceptional=0 h=r=0 h<r=0 runtime=4265
+MODULE [ 3, 4, 1, 15 ] tested=8 class2=4 exceptional=2 h=r=0 h<r=0 runtime=4343
+MODULE [ 3, 5, 1, 67 ] tested=50 class2=22 exceptional=3 h=r=0 h<r=0 runtime=4640
+MODULE [ 3, 6, 1, 504 ] tested=433 class2=105 exceptional=4 h=r=11 h<r=0 runtime=7171
+MODULE [ 3, 7, 1, 500 ] tested=485 class2=39 exceptional=9 h=r=64 h<r=0 runtime=10859
+MODULE [ 3, 7, 501, 1000 ] tested=490 class2=0 exceptional=0 h=r=0 h<r=0 runtime=14359
+MODULE [ 3, 7, 1001, 1500 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=17765
+MODULE [ 3, 7, 1501, 2000 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=20828
+MODULE [ 3, 7, 2001, 2500 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=24093
+MODULE [ 3, 7, 2501, 3000 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=27562
+MODULE [ 3, 7, 3001, 3500 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=30984
+MODULE [ 3, 7, 3501, 4000 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=34234
+MODULE [ 3, 7, 4001, 4500 ] tested=488 class2=56 exceptional=0 h=r=0 h<r=0 runtime=37703
+MODULE [ 3, 7, 4501, 5000 ] tested=476 class2=0 exceptional=0 h=r=0 h<r=0 runtime=41500
+MODULE [ 3, 7, 5001, 5500 ] tested=465 class2=17 exceptional=0 h=r=0 h<r=0 runtime=45093
+MODULE [ 3, 7, 5501, 6000 ] tested=471 class2=116 exceptional=0 h=r=0 h<r=0 runtime=48531
+MODULE [ 3, 7, 6001, 6500 ] tested=484 class2=484 exceptional=0 h=r=0 h<r=0 runtime=51156
+MODULE [ 3, 7, 6501, 7000 ] tested=500 class2=500 exceptional=0 h=r=0 h<r=0 runtime=53984
+MODULE [ 3, 7, 7001, 7500 ] tested=400 class2=226 exceptional=0 h=r=0 h<r=0 runtime=56750
+MODULE [ 3, 7, 7501, 8000 ] tested=473 class2=5 exceptional=0 h=r=0 h<r=0 runtime=60062
+MODULE [ 3, 7, 8001, 8500 ] tested=374 class2=59 exceptional=0 h=r=0 h<r=0 runtime=63140
+MODULE [ 3, 7, 8501, 9000 ] tested=500 class2=0 exceptional=0 h=r=0 h<r=0 runtime=66453
+MODULE [ 3, 7, 9001, 9310 ] tested=196 class2=122 exceptional=0 h=r=0 h<r=0 runtime=68046
+COMPLETE

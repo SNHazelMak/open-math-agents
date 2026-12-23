@@ -1,0 +1,32 @@
+SELFTEST OK
+DIRECT [ 729, 90 ] d,r,k,h,c=[ 2, 1, 3, 1, 4 ] source=3 target>=3
+DIRECT TOTAL 729 tiesOnly=true inspected=11 pAut=1
+DIRECT [ 2187, 119 ] d,r,k,h,c=[ 2, 1, 3, 1, 4 ] source=3 target>=3
+DIRECT [ 2187, 227 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 230 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 232 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 234 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 269 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=3 target>=3
+DIRECT [ 2187, 332 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 333 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 334 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 338 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 343 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 344 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 345 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 346 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 347 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=4 target>=4
+DIRECT [ 2187, 353 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=3 target>=5
+DIRECT [ 2187, 355 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=3 target>=5
+DIRECT [ 2187, 356 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=3 target>=5
+DIRECT [ 2187, 376 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=3 target>=3
+DIRECT [ 2187, 377 ] d,r,k,h,c=[ 2, 1, 3, 1, 5 ] source=3 target>=3
+DIRECT TOTAL 2187 tiesOnly=true inspected=64 pAut=20
+DIRECT [ 729, 135 ] d,r,k,h,c=[ 3, 3, 3, 9, 2 ] source=3 target>=9
+DIRECT [ 729, 467 ] d,r,k,h,c=[ 4, 2, 2, 8, 2 ] source=3 target>=8
+DIRECT TOTAL 729 tiesOnly=false inspected=2 pAut=2
+DIRECT [ 2187, 6516 ] d,r,k,h,c=[ 4, 3, 3, 12, 2 ] source=4 target>=12
+DIRECT [ 2187, 6524 ] d,r,k,h,c=[ 4, 3, 3, 12, 2 ] source=4 target>=12
+DIRECT [ 2187, 6567 ] d,r,k,h,c=[ 4, 3, 3, 12, 2 ] source=4 target>=12
+DIRECT TOTAL 2187 tiesOnly=false inspected=3 pAut=3
+COMPLETE

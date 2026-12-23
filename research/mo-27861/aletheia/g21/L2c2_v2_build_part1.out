@@ -1,0 +1,48 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in L2c2_v2_build.g:75
+      ok5 := ForAll([0..31],rr->ForAll(Elements(Nn),n->(x^rr*n)^8=x^(8*rr)));
+                                                ^^
+Syntax warning: Unbound global variable in L2c2_v2_build.g:75
+      ok5 := ForAll([0..31],rr->ForAll(Elements(Nn),n->(x^rr*n)^8=x^(8*rr)));
+                                                        ^
+Syntax warning: Unbound global variable in L2c2_v2_build.g:75
+      ok5 := ForAll([0..31],rr->ForAll(Elements(Nn),n->(x^rr*n)^8=x^(8*rr)));
+                                                                  ^
+FORMS k=3 count=2 ranks=[ [ 0, 1 ], [ 2, 1 ] ]
+TYPES D=4 k=3 : 4 expected 4
+  m=0 delta=0 gain=2 formula=2 2grp=true expZP=8 expZA=8
+  m=0 delta=1 gain=2 formula=2 2grp=true expZP=8 expZA=8
+  m=1 delta=0 gain=2 formula=2 2grp=true expZP=8 expZA=8
+  m=1 delta=1 gain=2 formula=2 2grp=true expZP=8 expZA=8
+FORMS k=3 count=2 ranks=[ [ 0, 1 ], [ 2, 1 ] ]
+TYPES D=5 k=3 : 4 expected 4
+  m=0 delta=0 gain=2 formula=2 2grp=true expZP=16 expZA=16
+  m=0 delta=1 gain=2 formula=2 2grp=true expZP=16 expZA=16
+  m=1 delta=0 gain=2 formula=2 2grp=true expZP=16 expZA=16
+  m=1 delta=1 gain=2 formula=2 2grp=true expZP=16 expZA=16
+FORMS k=4 count=4 ranks=[ [ 0, 1 ], [ 2, 1 ], [ 4, 2 ] ]
+TYPES D=5 k=4 : 6 expected 6
+  m=0 delta=0 gain=3 formula=3 2grp=true expZP=16 expZA=16
+  m=0 delta=1 gain=3 formula=3 2grp=true expZP=8 expZA=8
+  m=2 delta=0 gain=2 formula=2 2grp=true expZP=16 expZA=16
+  m=1 delta=0 gain=3 formula=3 2grp=true expZP=16 expZA=16
+  m=1 delta=1 gain=3 formula=3 2grp=true expZP=8 expZA=8
+  m=2 delta=0 gain=2 formula=2 2grp=true expZP=16 expZA=16
+FORMS k=4 count=4 ranks=[ [ 0, 1 ], [ 2, 1 ], [ 4, 2 ] ]
+TYPES D=6 k=4 : 6 expected 6
+  m=0 delta=0 gain=3 formula=3 2grp=true expZP=32 expZA=32
+  m=0 delta=1 gain=3 formula=3 2grp=true expZP=16 expZA=16
+  m=2 delta=0 gain=2 formula=2 2grp=true expZP=32 expZA=32
+  m=1 delta=0 gain=3 formula=3 2grp=true expZP=32 expZA=32
+  m=1 delta=1 gain=3 formula=3 2grp=true expZP=16 expZA=16
+  m=2 delta=0 gain=2 formula=2 2grp=true expZP=32 expZA=32
+FORMS k=5 count=4 ranks=[ [ 0, 1 ], [ 2, 1 ], [ 4, 2 ] ]
+TYPES D=6 k=5 : 8 expected 8
+  m=0 delta=0 gain=4 formula=4 2grp=true expZP=16 expZA=16
+Error, Variable: 'E' is read only
+*[1] Exponent( Centre( P ) )
+   @ L2c2_v2_build.g:76
+<function "unknown">( <arguments> )
+ called from read-eval loop at L2c2_v2_build.g:92
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

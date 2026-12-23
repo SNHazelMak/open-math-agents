@@ -1,0 +1,16 @@
+
+P size=48519278097689642681155855396759336072749841943521979872827=3^
+123 center=107752636643058178097424660240453423951129 class=2
+START AUT P
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+Error, Collector not large enough to define generators for the next class.
+*[1] Error( "Collector not large enough ", 
+ "to define generators for the next class.\n" );
+   @ /opt/gap-4.16.1/lib/pquot.gi:1652
+ [2] PCover( Q )
+   @ /opt/gap-4.16.1/pkg/autpgrp/gap/autos.gi:337
+<function "AutomorphismGroupPGroup">( <arguments> )
+ called from read-eval loop at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/g21/Loc2_check2.g:11
+[1m[34m[0m[31m

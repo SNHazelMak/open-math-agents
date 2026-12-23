@@ -1,0 +1,4 @@
+SELFTEST OK
+steps=118 C2 signs=[ -1, 0, 1 ] proper W=13 cycles=7 nonunit budgets=
+1 nonconstant varying cycles=0
+SCREEN PASS
