@@ -5,7 +5,7 @@ there is a finite G with `IsEmpty (MulAut G ≃* G)` and `Aut^n(G) ≃* G` for s
 Deliverable: `proofs/mo-27861.lean` proving `OMA.solution` (witness) or `OMA.disproof`.
 
 Last upstream check: 2026-12-21 10:30 PT (REST + API; see Phase 0).
-Last literature check: 2026-12-22 (arXiv/web search + MO 27861 thread: no new finite-group result; only Halevi–Kaplan arXiv:2609.12010, infinite centreless tower of length κ⁺ answering a Thomas question, irrelevant to the finite periodic case). Previous: 2026-12-21 (arXiv, zbMATH API, MO 27861 in full + linked MO answers, MSE, Kourovka v52; `notes/lit/dossier_2026-12-21.md`).
+Last literature check: 2026-12-23 (arXiv/web search + MO 27861 thread via SE API: 4 answers, newest 519888 MangoIceCream 2026-12-20 = Balodis divergent tower (Kourovka 11.123), already in dossier_2026-12-21, not periodic; Halevi–Kaplan arXiv:2609.12010 infinite case only. No new finite periodic-tower result.) Previous: 2026-12-22.
 
 ## Phase 0 (2026-12-21, before any paid run)
 
@@ -142,6 +142,7 @@ Inn = G/Z is much smaller than G and Out is small.
 | 15 | **Aletheia-S** g15 — P4 / T1 / C5 / S1 | 9d498c6d (completed, 12 agents) | 3639 | **4 verified**, independent re-screen 6c04de75 (341 cr) 4/4 PASS (P4 partial residue: 21 pairs + m=7 i>1090 + m=8 333..28046; T1 twisted orbits ≥ 2¹⁷; C5 split census; S1 global: every cycle member ≥ 512, members < 18432 are 2- or 3-groups) | 511 | 0 | **improved** (verified 15→19) | 0/0 |
 | 16 | **Aletheia-S2** g16 (independent screen) — P5 gpt→mai(screen)→opus→grok / P6 opus→gpt→gpt→mai / T2 gpt→grok(screen)→opus→mai / C6 mai→gpt→opus→gpt | e5f4e763 (completed, 12 agents) | 3199 | **4 verified, 3 screens PASS, T2 screen writer failed (grok timeout) → re-screen 6b015929** (P5: P4's 21 explicit (I,Z) pairs give 469 types, all \|Aut P\| ≥ 1024, none periodic. P6: m=7 i≥1091 and m=8 333..28046 have no surviving pair (Webb centre-fixing + Hom(W,Z) + Schur bounds). **P5+P6 ⇒ 2-group cycle minimum ≥ 2¹⁰; every cycle member ≥ 1024.** T2: twisted F_A-orbits ≥ 2²². C6: 3,134 cyclic/metacyclic extensions, 0 with \|Aut P\|=\|P\| — wiki f5) | **cycle-member lower bound 512 → 1024** | 0 | **improved** (verified 19→23) | 0/0 |
 | 17 | **Aletheia-S2** g17 — A1 mai→opus(screen)→gpt→grok / P7 gpt→mai→opus→grok / O8 opus→gpt→gpt→mai / C7 mai→gpt→opus→gpt | e72b366e (completed after 2 provider-disconnect halts + resumes, 25 agents) | 3851 | **4 verified, all screens PASS** (P7: 2-group cycle minimum 2¹⁰ impossible → every 2-group cycle member ≥ 2048; 27 residual (I,Z) pairs → 1,007 types all \|Aut\| ≥ 2048. O8: 3-group cycle members ≥ 3⁹. A1: audited 2¹⁰ chain, fixed e·d_j→2^e·d_j. C7: SmallGroup(512,2014)=P_7 of C4w, 0 equal-order hits in 128/256 descendant census → 3rd flat constructive round, track retired, wiki f6) | 1024 | **2048** (and 3-group members ≥ 19683, so below 18432 only 2-groups) | **improved** (verified 23→27) | 0/0 |
+| 18 | **Aletheia-S2** g18 — P8 gpt→mai→opus→grok / G1 opus→gpt→gpt→mai / A2 mai→opus→gpt→grok / N3 gpt→opus→opus→mai | 65b746f3 (completed after 2 provider-disconnect halts + resumes, 20 agents) | 4082 | **4 verified, all screens PASS** (P8: 2-group cycle members ≥ **4096** (8 ties at m=7, I=128#170–178, Z=(8,2) killed by \|Z(A)\| ≥ 32). G1: local index-2 edge theory (u ≥ n+d−2, Z² ≤ D). N3: nondirect Sylow-cover kernels ≥ p^(2d²+1); non-prime-power members ≥ 118098. A2: global table — 2-group 2048(→4096 with P8), 3-group 3⁹, p≥5 p⁸, elementary centre p¹¹, nilpotent non-p 157464, all-direct non-nilpotent 118098, nondirect 18432(→147456 with N3), twisted 6·2²²) | 2048 | **2-group 4096; every non-prime-power member ≥ 118098** | **improved** (verified 27→31) — but finite GAP rungs; switched to Lean skeleton | 0/0 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -424,3 +425,21 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
     - A2 ver1 fixable, now revised. D1 quantifier repair; bounds unchanged.
     - G1 and N3 ver1 correct.
   - Upstream unchanged (404 / 200 / null / #335764 only). GAP PIDs alive.
+
+## Lean-skeleton phase (Draft–Sketch–Prove / Nexus), from 2026-12-23 ~00:00 PST
+- **Why:** coordinator and user ("both") switched architecture after round 18. Aletheia rounds 10–18 kept raising finite GAP-certified bounds (2-group members ≥ 4096, 3-group ≥ 3⁹, non-prime-power ≥ 118098). These are not convergence to a proof: each rung is a finite computation that is not Lean-feasible without native_decide at these orders.
+- **Skeleton:** `lean/Skeleton.lean` (compiles in 641 s cold, exactly 6 `sorry` warnings, no errors). `OMA.disproof` is assembled sorry-free from:
+  - formalisation nodes **R_nil** (nilpotent non-p-group cycle ⇒ p-group cycle; S1 §1, A2 §2) and **R_direct** (G ≅ K×N, K complete, N nilpotent, |K^ab| odd ⇒ p-group cycle; D1);
+  - open leaves **L_two** (no 2-group cycle), **L_odd** (no odd p-group cycle), **L_twist** (no direct twisted orbit, |K^ab| even), **L_nondirect** (no non-nilpotent nondirect cycle).
+- **Metric:** number of sorries in Skeleton.lean (start **6**). Logged per round in ledger.csv.
+- **Stop rule:** 5 consecutive rounds with no decrease (user changed 3 → 5), or immediately on a sorry-free proof, which is then submitted per join.txt.
+- **Honest expectation:** the 4 leaves essentially are the open problem (L_two/L_odd = "no periodic tower of p-groups"). The realistic floor is 4, unless a uniform argument appears.
+- **Steps/subproblems question (user, via coordinator):** under join.txt, board steps only come from merged reductions `main : H1 → … → Hk → target` in the existence direction. A new catalogue problem must be an exact statement with no special case. Our open leaves are disproof-direction case splits, so they can't become steps or subproblems. They stay internal sorries; the case tree and bounds go to the wiki as salvage. Only a full disproof is submittable.
+- **Gate:** `tools/lcheck.py` checks that the DEFS block (Skeleton lines 19–50, between `-- BEGIN DEFS` and `-- END DEFS`) appears verbatim. It forbids sorry, admit, native_decide, implemented_by, extern, axiom, ofReduceBool and unsafe in code. It requires rc 0 and axioms ⊆ {propext, Classical.choice, Quot.sound}, and appends the fidelity stub `lean/stubs/<T>.lean` with `#print axioms`. Meta-tests: skeleton → FAIL, stubs typecheck, toy → PASS, wrong statement → FAIL.
+  - Quirk: the DEFS block leaves `namespace MO27861Skel` open, so provers must end the file with `end MO27861Skel`.
+- **Daemon:** `tools/lean_daemon.py` is a warm Mathlib REPL (port 8738, 2 workers; PID recorded in search/out/running_pids_windows.txt). A cold `import Mathlib` takes about 10 min, so the daemon saves roughly that per check.
+- **Workflow `mo27861-nexus`:** per target, a ladder of prover models. Each attempt writes `lean/r<round>/<id>_a<k>.lean` and runs the journaled gate. Gate output is fed to the next model; results go to `lean/nexus.jsonl`.
+- **Round 19 (Lean round 1)** launched 00:15 PST 2026-12-23, run **6c673b76**. Args: `lean/round19_args.json`.
+  - Rnil: gpt-6.3-astra → gpt-6.3-astra → claude-opus-5.5.
+  - Rdirect: gpt-6.3-astra → claude-opus-5.5 → gpt-6.3-astra.
+  - Pre-launch upstream: 404 / control 200 / API solution null.

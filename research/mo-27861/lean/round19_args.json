@@ -1,0 +1,25 @@
+{
+  "round": 19,
+  "tasks": [
+    {
+      "id": "Rnil",
+      "target": "R_nil",
+      "models": [
+        "gpt-6.3-astra",
+        "gpt-6.3-astra",
+        "claude-opus-5.5"
+      ],
+      "brief": "Prove R_nil. Informal proof: C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\S1_gen.md section 1 (prime separation and the hypercentre-index argument) and C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g18\\A2_rev.md section 2 (nilpotent mixed members). Suggested Lean decomposition (each a separate helper lemma, prove them one at a time):\n(T) tower transport: for G ≃* H, (tower G n).1 ≃* (tower H n).1 (with the letI instances) and tower G (n+1) ≃* tower (MulAut G) n; so OnCycle G gives a periodic sequence G_i := (tower G i).1 with G_{i+n} ≃* G_i for all i, and OnCycle (G_i) for every i (Aut G_i not ≅ G_i for all i, because one isomorphic adjacent pair makes the sequence constant and then Aut G ≅ G).\n(H) nilpotence propagation: if G is finite nilpotent and on a cycle, every G_i is nilpotent. Route: let h(X) = |X / Z∞(X)| (Z∞ = top of upperCentralSeries). Inn(X) ≅ X/Z(X), Z∞(X/Z(X)) = Z∞(X)/Z(X), and for Inn(X) ≤ Aut(X): Inn(X) ∩ Z∞(Aut X) ≤ Z∞(Inn X), giving h(X) ≤ h(Aut X); periodic ⇒ all equal ⇒ all 1. (Alternative cheaper route if available: for finite X, Aut(X) nilpotent iff ... — check Mathlib for anything usable first.)\n(S) Aut of a finite nilpotent group is the product of the Aut of its Sylow subgroups (Sylow subgroups are characteristic; MulAut of an internal direct product of characteristic coprime factors). Mathlib has Sylow / isNilpotent.iff direct product of Sylows (search 'nilpotent' 'sylow' 'MulEquiv.piSylow' / 'isPGroup' / 'IsNilpotent.directProduct').\n(P) prime separation: if P is a noncyclic finite p-group and MulAut P is nilpotent then MulAut P is a p-group; cyclic Sylow factors are excluded by the totient argument in S1 section 1. You may alternatively find a shorter route: you only need ONE prime q such that the q-Sylow sequence is a nonconstant periodic Aut-tower of q-groups.\n(C) assembly: some prime's Sylow sequence is nonconstant (else Aut G ≅ G), giving H = that Sylow member with OnCycle H and IsPGroup q H.\nIf the full proof is out of reach, deliver as many of (T),(H),(S),(P) fully proved as possible with R_nil proved FROM the remaining named sorried helpers; the gate will fail but the partial file is valuable."
+    },
+    {
+      "id": "Rdirect",
+      "target": "R_direct",
+      "models": [
+        "gpt-6.3-astra",
+        "claude-opus-5.5",
+        "gpt-6.3-astra"
+      ],
+      "brief": "Prove R_direct. Informal proof: C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g14\\D1_rev.md (Theorem D1: for complete K and finite nilpotent N, Aut(K×N) ≅ K × F_A(N) with A = K^ab and F_A(N) = Hom(A, Z(N)) ⋊ Aut N; part (b) reduction: at each prime p the Sylow component evolves by F_{A_p}, and if |K^ab| is odd then for p = 2... and generally A_p = 1 for every varying p-component, so that component is an ordinary nonconstant periodic Aut-tower of p-groups) and C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g18\\A2_rev.md (premise list for D1(b)1-3). Note DirectShape gives G ≃* K × N with K complete (centre trivial, all automorphisms inner) and N nilpotent; Odd |K^ab| is the hypothesis. Suggested decomposition: (T) tower transport lemmas as in R_nil; (D) Aut(K×N) structure for complete K and finite N: every automorphism maps K×1 to itself (K complete, centreless and perfect-free direct factor argument of D1(a)) — determine exactly what is needed; (F) with A = K^ab of odd order and N_p a p-group, Hom(A_p..., Z(N_p)) for the relevant p is trivial so F_A(N_p) = Aut(N_p) on varying components; (C) assembly to an OnCycle p-group. Since the hypothesis is only Odd |K^ab|, Hom(K^ab, Z(N)_2) = 1 for the 2-part; odd-p components need the D1 argument that A_p = 1 for varying p (check D1(b) carefully). If the full proof is out of reach, deliver R_direct proved from clearly named sorried helpers with as many helpers proved as possible."
+    }
+  ]
+}
