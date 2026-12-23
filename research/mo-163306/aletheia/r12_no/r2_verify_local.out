@@ -1,0 +1,10 @@
+
+L19 [ 4, 2, 2, 2, 2 ]: [cyclic kernels, equal] [ 16, 16 ] [E0,even,meet,Z type] [ [ 32, 32, 32, [ 2, 2, 2, 2 ] ] ]
+L19 [ 4, 4, 2, 2 ]: [cyclic kernels, equal] [ 24, 0 ] [E0,even,meet,Z type] [ [ 16, 32, 16, [ 2, 2, 4 ] ] ]
+split plane [|P|, |V|, Gi ids, E0(N), even, E0(Gi), even Gi] [ 256, 4, [ [ 128, 1000 ], [ 128, 1000 ], [ 128, 1000 ] ], 16, 32, [ 32, 32, 32 ], [ 64, 64, 64 ] ]
+T34 16 [sections, elementary, types, nonabelian H of order 16 with H'=J] [ 5, 0, [ [ 2, 4 ] ], [ [ 3, true ], [ 4, true ] ] ]
+T34 32 [sections, elementary, types, nonabelian H of order 16 with H'=J] [ 35, 0, [ [ 2, 4 ], [ 2, 8 ], [ 4, 4 ], [ 8 ] ], [  ] ]
+T34 64 [sections, elementary, types, nonabelian H of order 16 with H'=J] [ 184, 0, [ [ 2, 4 ], [ 2, 8 ], [ 2, 16 ], [ 4, 4 ], [ 4, 8 ], [ 8 ], [ 16 ] ], [  ] ]
+L23 row 6 [ranks,L,S,pq] [ [ 1, 1, 1 ], 2, 2, 0 ] good d by v [ 8, 0, 8 ] good v by d [ [ 0, 8 ], [ 2, 8 ] ]
+L9 nonzero zero-sum tensors [without,with additivity of p] [ 1, 0 ]
+LOCAL DONE

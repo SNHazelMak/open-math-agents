@@ -1,0 +1,49 @@
+VIOL H5 128 2137 [ 35, 1, true ]
+VIOL H6 128 2137 [ 4, 2, 3, true ]
+VIOL H5 128 2137 [ 7, 1, true ]
+VIOL H6 128 2137 [ 3, 2, 3, true ]
+VIOL H5 128 2137 [ 7, 1, true ]
+VIOL H6 128 2137 [ 3, 2, 3, true ]
+VIOL H5 128 2137 [ 7, 1, true ]
+VIOL H6 128 2137 [ 3, 2, 3, true ]
+VIOL H5 128 2137 [ 7, 1, true ]
+VIOL H6 128 2137 [ 3, 2, 3, true ]
+VIOL H5 128 2137 [ 7, 1, true ]
+VIOL H6 128 2137 [ 3, 2, 3, true ]
+VIOL H6v 128 2138 [ 4, 2, 3, false, [ 32, 48 ], [ 32, 17 ] ]
+VIOL H6v 128 2138 [ 3, 2, 3, false, [ 32, 37 ], [ 32, 17 ] ]
+VIOL H6v 128 2138 [ 3, 2, 3, false, [ 32, 38 ], [ 32, 17 ] ]
+VIOL H6v 128 2138 [ 3, 2, 3, false, [ 32, 38 ], [ 32, 17 ] ]
+VIOL H6v 128 2138 [ 3, 2, 3, false, [ 32, 37 ], [ 32, 17 ] ]
+VIOL H6v 128 2138 [ 3, 2, 3, false, [ 32, 37 ], [ 32, 17 ] ]
+VIOL H5v 128 2303 [ 7, 3, 7, true, [ 32, 47 ], [ 32, 38 ] ]
+VIOL H5v 128 2303 [ 7, 3, 7, true, [ 32, 47 ], [ 32, 38 ] ]
+VIOL H5v 128 2303 [ 7, 3, 7, true, [ 32, 47 ], [ 32, 38 ] ]
+VIOL H5v 128 2303 [ 7, 3, 7, true, [ 32, 47 ], [ 32, 38 ] ]
+VIOL H5v 128 2303 [ 7, 3, 7, true, [ 32, 47 ], [ 32, 38 ] ]
+VIOL H5v 128 2303 [ 7, 3, 7, true, [ 32, 47 ], [ 32, 38 ] ]
+VIOL H5eq 128 2304 [ 7, 7, [ 0, 0, 0 ], [ 8, 8, 8 ] ]
+VIOL H5eq 128 2304 [ 7, 7, [ 0, 0, 0 ], [ 8, 8, 8 ] ]
+VIOL H5eq 128 2304 [ 7, 7, [ 0, 0, 0 ], [ 8, 8, 8 ] ]
+VIOL H5eq 128 2304 [ 7, 7, [ 0, 0, 0 ], [ 8, 8, 8 ] ]
+DONE order 128 cpu 119890 stats rec(
+  Giso_N := 657,
+  H1_BGeqR := 287,
+  H1_BGeqR_eqsizes := 287,
+  H1_BGeqR_eqsizes_someesc := 287,
+  H1_RinN := 869,
+  H1_allesc := 832,
+  H5_cond := 16400,
+  H5_eq := 4,
+  H5_strict := 16396,
+  H5v_cond := 772,
+  H6_cond := 30160,
+  H6_strict := 30160,
+  H6v_cond := 22864,
+  VIOL_H5 := 15134,
+  VIOL_H5eq := 4,
+  VIOL_H5v := 128,
+  VIOL_H6 := 30160,
+  VIOL_H6v := 22864,
+  mark := 30160,
+  mark_Giso := 10352 )

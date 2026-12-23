@@ -1,0 +1,8 @@
+DONE CD order 16 cpu 906 stats rec(
+   )
+DONE CD order 32 cpu 26828 stats rec(
+   )
+CAP reached at 64 250
+DONE CD order 64 cpu 703906 stats rec(
+  H2_cond := 31,
+  MN := 16 )

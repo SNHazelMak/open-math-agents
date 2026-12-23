@@ -1,0 +1,13 @@
+
+C1 product-square [central tests, fails, noncentral pairs, noncentral failures] = [ 48032, 0, 7776, 0 ]
+C2 [a^2,b]=[a,b]^a[a,b], [a,b^2]=[a,b][a,b]^b [tests,fails] = [ 55808, 0 ]
+C3/C5 [Phi tests, fails, R tests, fails, no-involution controls, control mismatches] = [ 1856, 0, 1856, 0, 727, 188 ]
+C4 Phi(P)=prod Phi(G_v) [tests,fails] = [ 5751, 0 ]
+C6 [pairs (M,H), prod-over-generators fails, hom fails, kernel-contains-centralizer ok] = [ 13338, 0, 0, 13338 ]
+C7 doubling [pairs in C4^2xC2^2, fails, pairs in C8xC2, fails(expected >0)] = [ 4096, 0, 256, 64 ]
+C8 dim 2: configurations=0 profiles [rank,dimL,dimS,rank(pr)]=[  ] violations=[  ]
+C8 dim 3: configurations=8 profiles [rank,dimL,dimS,rank(pr)]=[ [ 1, 1, 1, 0 ], [ 1, 2, 0, 0 ] ] violations=[  ]
+C8 dim 4: configurations=78 profiles [rank,dimL,dimS,rank(pr)]=[ [ 1, 1, 1, 0 ], [ 1, 2, 0, 0 ], [ 1, 2, 2, 0 ], [ 2, 2, 2, 0 ], [ 2, 3, 1, 1 ] ] violations=[  ]
+C8 dim 5: configurations=706 profiles [rank,dimL,dimS,rank(pr)]=[ [ 1, 1, 1, 0 ], [ 1, 2, 0, 0 ], [ 1, 2, 2, 0 ], [ 2, 2, 2, 0 ], [ 2, 3, 1, 1 ], [ 2, 3, 2, 0 ], [ 2, 3, 3, 1 ] ] violations=[  ]
+total CPU ms = 145250
+SANITY DONE

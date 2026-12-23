@@ -1,0 +1,12 @@
+V1 L3(c) orders 8-32 all g: [tests,fails] = [ 4908, 0 ]
+V1 L3(c) order 64, <=4 g per (G,N): [tests,fails] = [ 8940, 0 ]
+V1b Phi(N)<[n,g]> normal in G, orders 8-32: [tests,fails] = [ 386, 0 ]
+V2 L3(f) orders 16,32: [tests,fails] = [ 48149, 0 ]
+V3 tensor step target dim 1: [tests,fails] = [ 32, 0 ]  control (p non-additive) exceptions = 1
+V3 tensor step target dim 2: [tests,fails] = [ 128, 0 ]  control (p non-additive) exceptions = 3
+V3 tensor step target dim 3: [tests,fails] = [ 512, 0 ]  control (p non-additive) exceptions = 7
+V4 L23 good pair dim 4: [(config,l) pairs, fails, pairs where some v has no good d] = [ 54, 0, 54 ]
+V4 L23 good pair dim 5: [(config,l) pairs, fails, pairs where some v has no good d] = [ 1014, 0, 702 ]
+V5 = [ [ "elementary quotients of order>=8 of 2-generator groups (16,32,64)", 0 ], [ "order16 d=2 noncyclic Phi: [Id(H),Id(H/J),(H abelian or J=H')]", [ [ [ 16, 2 ], [ 8, 2 ], true ], [ [ 16, 3 ], [ 8, 2 ], true ], [ [ 16, 4 ], [ 8, 2 ], true ] ] ] ]
+total CPU ms = 23906
+VERIFY2 DONE

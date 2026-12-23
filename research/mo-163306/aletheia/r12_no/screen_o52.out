@@ -1,0 +1,13 @@
+
+[ 4, 4, 4, 2 ] [Z type, |S|, S<=O, |Y[2]:Y[2] meet Z|] [ [ [ [ 2, 4, 4 ], 2, false, 2 ], 336 ] ]
+Filters [ [ "Delta U type", 336 ] ]
+[ 8, 4, 2, 2 ] [Z type, |S|, S<=O, |Y[2]:Y[2] meet Z|] [ [ [ [ 2, 2, 2, 4 ], 2, false, 1 ], 8 ], [ [ [ 2, 2, 2, 4 ], 4, false, 1 ], 48 ], [ [ [ 2, 2, 8 ], 2, true, 2 ], 48 ], [ [ [ 2, 4, 4 ], 2, true, 2 ], 12 ], [ [ [ 2, 4, 4 ], 2, false, 2 ], 24 ] ]
+Filters [ [ "mixed", 92 ], [ "norm", 48 ] ]
+Mixed: |U|, |2Y + Y[2]|, |4Y| [ 32, 32, 2 ]
+[ 16, 2, 2, 2 ] [Z type, |S|, S<=O, |Y[2]:Y[2] meet Z|] [ [ [ [ 2, 2, 2, 4 ], 2, true, 1 ], 7 ], [ [ [ 2, 2, 2, 4 ], 4, true, 1 ], 21 ], [ [ [ 2, 2, 8 ], 2, true, 2 ], 21 ] ]
+Filters [ [ "Delta U type", 28 ], [ "norm", 21 ] ]
+[ 8, 2, 2, 2, 2 ] [Z type, |S|, S<=O, |Y[2]:Y[2] meet Z|] [ [ [ [ 2, 2, 2, 4 ], 4, true, 2 ], 420 ] ]
+Filters [ [ "invariant Z[2]", 420 ] ]
+[ 4, 4, 2, 2, 2 ] [Z type, |S|, S<=O, |Y[2]:Y[2] meet Z|] [ [ [ [ 2, 2, 2, 4 ], 4, false, 2 ], 1344 ] ]
+Filters [ [ "invariant Z[2]", 1344 ] ]
+O52 DONE

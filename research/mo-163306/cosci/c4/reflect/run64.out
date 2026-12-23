@@ -1,0 +1,44 @@
+VIOL H5 64 193 [ 35, 7, true ]
+VIOL H6 64 193 [ 4, 2, 3, true ]
+VIOL H5 64 193 [ 35, 7, true ]
+VIOL H6 64 193 [ 4, 2, 3, true ]
+VIOL H5 64 193 [ 35, 7, true ]
+VIOL H6 64 193 [ 4, 2, 3, true ]
+VIOL H5 64 193 [ 35, 7, true ]
+VIOL H6 64 193 [ 4, 2, 3, true ]
+VIOL H5 64 193 [ 35, 7, true ]
+VIOL H6 64 193 [ 4, 2, 3, true ]
+VIOL H5 64 193 [ 35, 7, true ]
+VIOL H6 64 193 [ 4, 2, 3, true ]
+VIOL H6v 64 196 [ 3, 2, 3, false, [ 16, 11 ], [ 16, 3 ] ]
+VIOL H6v 64 196 [ 3, 2, 3, false, [ 16, 11 ], [ 16, 3 ] ]
+VIOL H6v 64 196 [ 3, 2, 3, false, [ 16, 11 ], [ 16, 3 ] ]
+VIOL H6v 64 196 [ 3, 2, 3, false, [ 16, 11 ], [ 16, 3 ] ]
+VIOL H6v 64 196 [ 3, 2, 3, false, [ 16, 11 ], [ 16, 3 ] ]
+VIOL H6v 64 196 [ 3, 2, 3, false, [ 16, 11 ], [ 16, 3 ] ]
+VIOL H5eq 64 249 [ 1, 1, [ 0, 0, 0 ], [ 4, 4, 4 ] ]
+VIOL H5eq 64 249 [ 1, 1, [ 0, 0, 0 ], [ 4, 4, 4 ] ]
+VIOL H5eq 64 249 [ 1, 1, [ 0, 0, 0 ], [ 4, 4, 4 ] ]
+VIOL H5eq 64 249 [ 1, 1, [ 0, 0, 0 ], [ 4, 4, 4 ] ]
+DONE order 64 cpu 15171 stats rec(
+  Giso_N := 57,
+  H1_BGeqR := 342,
+  H1_BGeqR_eqsizes := 230,
+  H1_BGeqR_eqsizes_someesc := 223,
+  H1_RinN := 610,
+  H1_allesc := 368,
+  H3_escW := 16,
+  H5_cond := 560,
+  H5_eq := 4,
+  H5_strict := 556,
+  H5v_cond := 4,
+  H6_cond := 1408,
+  H6_strict := 1408,
+  H6v_cond := 896,
+  MN := 16,
+  VIOL_H5 := 508,
+  VIOL_H5eq := 4,
+  VIOL_H6 := 1408,
+  VIOL_H6v := 896,
+  mark := 1712,
+  mark_Giso := 456 )

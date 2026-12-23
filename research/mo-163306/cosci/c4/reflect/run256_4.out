@@ -1,0 +1,25 @@
+n ids 3200
+VIOL H11 256 859 [ [ 0, 0, 0 ], false, [ [ 128, 9 ], [ 128, 1634 ], [ 128, 9 ] ] ]
+VIOL H11 256 859 [ [ 0, 0, 0 ], false, [ [ 128, 9 ], [ 128, 1634 ], [ 128, 9 ] ] ]
+VIOL H11 256 859 [ [ 0, 0, 0 ], false, [ [ 128, 9 ], [ 128, 1634 ], [ 128, 9 ] ] ]
+VIOL H11 256 859 [ [ 0, 0, 0 ], false, [ [ 128, 9 ], [ 128, 1634 ], [ 128, 9 ] ] ]
+VIOL H11 256 859 [ [ 0, 0, 0 ], false, [ [ 128, 9 ], [ 128, 1634 ], [ 128, 9 ] ] ]
+VIOL H11 256 859 [ [ 0, 0, 0 ], false, [ [ 128, 9 ], [ 128, 1634 ], [ 128, 9 ] ] ]
+CAP reached at 256 53275
+DONE order 256 cpu 760391 stats rec(
+  Giso_N := 1357,
+  H11_esc := 7608,
+  H11_split := 22408,
+  H1_BGeqR := 12317,
+  H1_BGeqR_eqsizes := 9118,
+  H1_BGeqR_eqsizes_someesc := 8910,
+  H1_RinN := 17946,
+  H1_allesc := 10632,
+  H3_escW := 8276,
+  H3_guard := 712,
+  H3_guard_noncentralI := 64,
+  H3_noncentralI := 64,
+  MN := 8484,
+  VIOL_H11 := 17456,
+  mark := 323104,
+  mark_Giso := 25712 )

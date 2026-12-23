@@ -1,0 +1,10 @@
+
+P, V, kernel types, H=Q: [ 256, 4, [ 64, 192 ], [ 64, 139 ], 8 ]
+[id, |C|, C<=D[2], d^2 in C, |E0|] [ [ 128, 1033 ], 4, true, true, 64 ]
+[id, |C|, C<=D[2], d^2 in C, |E0|] [ [ 128, 1033 ], 4, true, true, 64 ]
+[id, |C|, C<=D[2], d^2 in C, |E0|] [ [ 128, 1033 ], 4, true, true, 64 ]
+REMARK DONE
+L31 [P, kernel IDs, quotients, exterior orders, G IDs, |X|, |join C|] [ 256, [ [ 64, 73 ], [ 64, 192 ] ], [ [ 4 ], [ 2, 2 ] ], [ 2, 2, 2 ], [ [ 128, 1000 ], [ 128, 1000 ], [ 128, 1000 ] ], 8, 4 ]
+L6 [w outside E, pw nonfixed, dim S] [ true, true, 1 ]
+L6 [w outside E, pw nonfixed, dim S] [ true, true, 3 ]
+CONTROLS DONE

@@ -1,0 +1,7 @@
+
+16 [groups, N involution, shifted, unguarded, unguarded failures] [ 14, 16, 0, 0, 0 ]
+32 [groups, N involution, shifted, unguarded, unguarded failures] [ 51, 240, 4, 44, 32 ]
+64 [groups, N involution, shifted, unguarded, unguarded failures] [ 267, 3488, 12, 516, 208 ]
+128 [groups, N involution, shifted, unguarded, unguarded failures] [ 250, 48, 20, 156, 96 ]
+256 [groups, N involution, shifted, unguarded, unguarded failures] [ 579, 9648, 92, 3044, 208 ]
+NORM DONE
