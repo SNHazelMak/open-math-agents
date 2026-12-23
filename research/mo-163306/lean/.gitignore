@@ -1,0 +1,3 @@
+_base*.lean
+_merged*.lean
+_tmp*.lean
