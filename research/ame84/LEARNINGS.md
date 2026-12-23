@@ -1092,3 +1092,5 @@ and give the 5 open frames about 40 minutes each. Spend about 44,495 plus in-fli
 replays the DRAT proofs, and states the theorem "R2.H1 has no witness with k ≤ 2" or the precise gap. Spend about 44,652 plus in-flight.
 
 **2026-12-22 21:19 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are #315516 and #329107. No hits. Referee `a212cd40` is regenerating the rank-0 CNF (825 MB) and replaying its DRAT (255 MB); notes/**/*.cnf, *.drat, *.exe and *.obj are now git-ignored. Search lane idle. Spend about 44,652 plus in-flight.
+
+**2026-12-22 ~23:30 Pacific: referee `a212cd40` complete (455 credits, Astra + Sol). Verdict: ACCEPT. THEOREM: R2.H1 has no witness with k ≤ 2.** The rank-0 CNF is valid for every k=2 witness after relabelling, and is UNSAT (DRAT plus portable RUP verified); all 5 frame proofs verified. Recorded in REPORT.md. It is not a board step (k is unbounded). Spend about 45,107.

@@ -1,0 +1,47 @@
+{
+  "variables": 195500,
+  "clauses": 8363540,
+  "families": {
+    "root": 1,
+    "short": 1788,
+    "four": 16485,
+    "diagonal": 221190,
+    "letter": 23100,
+    "split": 5544,
+    "distinct": 14875,
+    "missing": 4200,
+    "cap": 3360,
+    "force": 136080,
+    "special": 1120,
+    "unique": 5936,
+    "full": 107968,
+    "graph": 61096,
+    "seven": 6272,
+    "lex": 3480,
+    "first": 5877,
+    "projection": 833536,
+    "six_lower": 172032,
+    "six_upper": 430080,
+    "balance": 143360,
+    "delta": 35840,
+    "square": 6130320
+  },
+  "frame": "2-00011",
+  "basis": [
+    17749,
+    21162
+  ],
+  "strengthened": true,
+  "proof": "proof-2-00011-1797995480860863700.drat.gz",
+  "proof_hash": "f2bd131e4317bdba7b8edabaa924dabd9b53dbc69d0f19975335e83aefb0c14f",
+  "cnf_hash": "c758b5e3bf0de2bb0d19721ad768b0ed27948fe0ba63f5588fc04b2c582600f8",
+  "raw_hash": "3bc55348947908e5bed071ee3fe1de2541b99f136cfbad609b495c84630318b3",
+  "checker_hash": "d37325ff067dd49edded70a09fb302ced051cf057c9ce5294c3b93ca1b065570",
+  "returncode": 0,
+  "result": [
+    "c 309375 of 8363540 clauses in core",
+    "c 371911 of 9909541 lemmas in core using 150368352 resolution steps",
+    "c 0 RAT lemmas in core; 1270076 redundant literals in core lemmas",
+    "s VERIFIED"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "portable": {
+    "gzip": "55769724d2fa66863d6a0b7cff93cf1f5d5c70b46d6d6f36ed55d529d1719c8b",
+    "raw": "51b21208874d22816d98ab81d243ac89d8e171a2c530239fc08ac934919f7109",
+    "result": [
+      "c 109865 of 33833515 clauses in core",
+      "c 249257 of 268813 lemmas in core using 94042443 resolution steps",
+      "c 0 RAT lemmas in core; 207468 redundant literals in core lemmas",
+      "s VERIFIED"
+    ],
+    "checker": "14a70b64fb5ea1291a120416061ad3a0404a06f3c123955ab410b1369beef43e",
+    "stats_match": true
+  },
+  "0-00001": {
+    "cnf": "cdd718f9d4451a579ec5a88a39ca44d286201a109c50b43d8e5a728844256077",
+    "archive": "90b8829e08f515cb67d75dee2669374e0f74a4177378060642e43ee19b24baf2",
+    "raw": "b0c21e555676a3f87a8372574bd16a96d908c4a7003b373a6b362cf7c66a00d1",
+    "result": [
+      "c 114231 of 33833515 clauses in core",
+      "c 268812 of 9407283 lemmas in core using 39300147 resolution steps",
+      "c 0 RAT lemmas in core; 452183 redundant literals in core lemmas",
+      "s VERIFIED"
+    ],
+    "checker": "14a70b64fb5ea1291a120416061ad3a0404a06f3c123955ab410b1369beef43e",
+    "stats_match": true
+  },
+  "1-00001": {
+    "cnf": "31f1fa1cc40ae8384c1ba80c03922f830f5961e0e77ae66284616c588513d2a7",
+    "archive": "fe72c748e9944bb41f17693b8d0e8d6139a527c0dc7fb3284f1687156f5ce2f6",
+    "raw": "a216eaa8987002d25a980459bae47a36c2015a6b0218349b6863a37bfe721357",
+    "result": [
+      "c 162089 of 16823667 clauses in core",
+      "c 316753 of 9119028 lemmas in core using 46485551 resolution steps",
+      "c 0 RAT lemmas in core; 422125 redundant literals in core lemmas",
+      "s VERIFIED"
+    ],
+    "checker": "14a70b64fb5ea1291a120416061ad3a0404a06f3c123955ab410b1369beef43e",
+    "stats_match": true
+  },
+  "2-00001": {
+    "cnf": "fc5089ff4f8e52bd175d171735ef0b4bd2eb69d5f23da6d9ad8cb821492fdf8a",
+    "archive": "fc5252c9b117ef2dd04db492e81035d34d31c223dcd77cffb7dc6d7d3450f954",
+    "raw": "b74ab675eac0326d84208f7364bea6c28ac11bf491d7ea87cc9bb4fdc2ab16c9",
+    "result": [
+      "c 336386 of 8374883 clauses in core",
+      "c 409109 of 14253878 lemmas in core using 64940295 resolution steps",
+      "c 0 RAT lemmas in core; 556943 redundant literals in core lemmas",
+      "s VERIFIED"
+    ],
+    "checker": "14a70b64fb5ea1291a120416061ad3a0404a06f3c123955ab410b1369beef43e",
+    "stats_match": true
+  },
+  "2-00003": {
+    "cnf": "5d3ef0038cfc645d293d9be78ba105cc45f647835b373fab1b159c1265f1ce43",
+    "archive": "4b3393281d163401d6422fcbfc48346febd25e1d1fb5ff16b4eee475427a9d76",
+    "raw": "c10894865be057a7547116e209d54afc8e63559b0195262f0e8262b4b0ef78d1",
+    "result": [
+      "c 105653 of 8306329 clauses in core",
+      "c 168528 of 3621936 lemmas in core using 22889193 resolution steps",
+      "c 0 RAT lemmas in core; 306641 redundant literals in core lemmas",
+      "s VERIFIED"
+    ],
+    "checker": "14a70b64fb5ea1291a120416061ad3a0404a06f3c123955ab410b1369beef43e",
+    "stats_match": true
+  },
+  "2-00011": {
+    "cnf": "c758b5e3bf0de2bb0d19721ad768b0ed27948fe0ba63f5588fc04b2c582600f8",
+    "archive": "f2bd131e4317bdba7b8edabaa924dabd9b53dbc69d0f19975335e83aefb0c14f",
+    "raw": "3bc55348947908e5bed071ee3fe1de2541b99f136cfbad609b495c84630318b3",
+    "result": [
+      "c 309375 of 8363540 clauses in core",
+      "c 371911 of 9909541 lemmas in core using 150368352 resolution steps",
+      "c 0 RAT lemmas in core; 1270076 redundant literals in core lemmas",
+      "s VERIFIED"
+    ],
+    "checker": "14a70b64fb5ea1291a120416061ad3a0404a06f3c123955ab410b1369beef43e",
+    "stats_match": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "cnf": "cdd718f9d4451a579ec5a88a39ca44d286201a109c50b43d8e5a728844256077",
+  "additions": 268812,
+  "rup": "51b21208874d22816d98ab81d243ac89d8e171a2c530239fc08ac934919f7109",
+  "gzip": "55769724d2fa66863d6a0b7cff93cf1f5d5c70b46d6d6f36ed55d529d1719c8b",
+  "bytes": 8962995,
+  "result": [
+    "c 109865 of 33833515 clauses in core",
+    "c 249257 of 268813 lemmas in core using 94042443 resolution steps",
+    "c 0 RAT lemmas in core; 207468 redundant literals in core lemmas",
+    "s VERIFIED"
+  ]
+}
