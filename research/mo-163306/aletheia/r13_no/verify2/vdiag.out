@@ -1,0 +1,14 @@
+
+471
+  [ [ 32, 22 ], true, true, true, true, 1, 1, 1, 2, [ 64, 193 ] ]
+  [ [ 32, 22 ], false, true, true, true, 2, 2, 1, 2, [ 64, 23 ] ]
+  [ [ 32, 22 ], false, true, true, false, 2, 1, 1, 2, [ 64, 23 ] ]
+475
+  [ [ 32, 37 ], true, true, true, true, 1, 1, 1, 2, [ 64, 247 ] ]
+  [ [ 32, 37 ], false, true, true, true, 2, 2, 1, 2, [ 64, 25 ] ]
+  [ [ 32, 37 ], false, true, true, false, 2, 1, 1, 2, [ 64, 25 ] ]
+560
+  [ [ 32, 22 ], true, true, true, true, 2, 2, 1, 2, [ 64, 90 ] ]
+  [ [ 32, 22 ], false, true, true, true, 2, 2, 1, 2, [ 64, 23 ] ]
+  [ [ 32, 22 ], false, true, true, false, 2, 1, 1, 2, [ 64, 23 ] ]
+DONE vdiag

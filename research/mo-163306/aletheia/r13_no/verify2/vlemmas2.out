@@ -1,0 +1,97 @@
+order 32 done rec(
+  conf := 32,
+  t1 := 32,
+  t2 := 32,
+  t3 := 32,
+  t4 := 32,
+  t5 := 96,
+  t6 := 32,
+  t7 := 32,
+  t8 := 96 ) fails=0 ms=1063
+order 64 done rec(
+  conf := 296,
+  t1 := 296,
+  t2 := 296,
+  t3 := 296,
+  t4 := 296,
+  t5 := 888,
+  t6 := 296,
+  t7 := 272,
+  t8 := 816 ) fails=0 ms=18063
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 471 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 475 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+FAIL t8 [ 128, 560 ]
+order 128 done rec(
+  conf := 3468,
+  t1 := 3468,
+  t2 := 3468,
+  t3 := 3468,
+  t4 := 3468,
+  t5 := 10404,
+  t6 := 3484,
+  t7 := 2756,
+  t8 := 8164 ) fails=56 ms=386985
+order 256 partial through id 833 rec(
+  conf := 3580,
+  t1 := 3580,
+  t2 := 3580,
+  t3 := 3580,
+  t4 := 3580,
+  t5 := 10740,
+  t6 := 3484,
+  t7 := 2756,
+  t8 := 8164 ) fails=56 ms=422094
+DONE vlemmas2

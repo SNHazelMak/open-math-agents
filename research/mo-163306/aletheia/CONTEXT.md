@@ -223,6 +223,12 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - **H2 (accept):** H2.1 ambient Chermak-Delgado equality m(P) = m(N), with A <= N or AN = P (general). For a minimum witness: H_M N = P (H2.2); H2.3 excludes cyclic H_N/H_D when s >= 2; **H2.6: |P| >= 2^16 (r=d=1, b=1, s>=2) and |P| >= 2^17 (r=d=2)**; the H2.7 trichotomy; H_M not <= D (H2.8).
 - **Open branches of a minimum witness:** non-escaping (r,d) = (2,1); (1,1) with s = 1; plane transport; rank-one b = 2 with independent characters.
 
+## Round 13 results (NO-only; generator gpt-6.3-astra, verifier claude-opus-5.5; see r13_no/draft_2.md, review_2.md; review verdict MAJOR)
+Everything here is about a least witness of order 8192 and is conditional on r11 Thm 18 (no witness of order 4096).
+- VERIFIED (read + mechanical screen): Lemma 4 (every witness): N' is never SG(16,13); GAP 0 failures in 150 groups up to order 256. Lemma 1 identities (needs the exterior-involution hypothesis, true for witnesses by c3 H6). Thm 3: classes O2c and O3b excluded. Thm 6: nonabelian O5-3 excluded (given Lemmas 4-5). Lemmas 7, 18, 23, 24, 32t; Thm 32u counting core (the descent citations still need c3 H1 Thm 3/5 with their hypotheses checked).
+- UNVERIFIED (do NOT cite as proved): O1 exclusion (Thm 22; reuses r9 Lemmas 7, 8, 13 at |F| = 64 without re-derivation); Lemma 21 (uses r9 L15 without its descent assumption); O2b (Lemma 30; the r11 L11/12 module tables are from order 4096); the reduction of O2a to m = 3 (Lemmas 31, 32m-32s); O3a/O4 (Lemmas 8-15, Thm 15).
+- OPEN at order 8192: O2a with |J| = 8 (long case, m = 3), and O5-3 with |J| = 4 and abelian F (C4 x C2^2 or C2^4). |P| >= 16384 is NOT established.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

@@ -1,0 +1,5 @@
+[ 16, 2, 2, 2 ] projected planes 56 generators 1792 mixed fourth and cyclic short tests [ 64, 0 ] classes [ [ [ "cyclic", [ 2, 16 ], [ 2, 2 ], 4, 2 ], 112 ] ]
+[ 8, 4, 2, 2 ] projected planes 96 generators 3072 mixed fourth and cyclic short tests [ 128, 8192 ] classes [ [ [ "cyclic", [ 2, 2, 8 ], [ 2, 2 ], 4, 2 ], 48 ], [ [ "cyclic", [ 2, 2, 8 ], [ 2, 2 ], 8, 2 ], 144 ], [ [ "cyclic", [ 4, 8 ], [ 4 ], 4, 2 ], 128 ], [ [ "cyclic", [ 4, 8 ], [ 4 ], 8, 2 ], 384 ] ]
+[ 4, 4, 4, 2 ] projected planes 0 generators 0 mixed fourth and cyclic short tests [ 0, 0 ] classes [  ]
+centre comparisons 27
+DONE rankfour
