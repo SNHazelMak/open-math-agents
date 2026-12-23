@@ -551,3 +551,5 @@ I re-gated NdA independently: PASS, with no suspicious tokens. I then spliced it
 Lessons:
 1. Once a leaf is verified informally (Lnd3b §4), nexus closes it in one round, even though the informal proof leant on fibre-product / N1f transfer machinery that is absent from the skeleton. Route C, "an intrinsic monotone invariant instead of covers over Q", was the cheapest and was effectively what all routes converged on. gpt-6.3-astra won all three slots.
 2. The skeleton now reduces mo-27861's disproof exactly to: **no nonconstant periodic automorphism orbit of finite p-groups** (p = 2: L_two; p odd: L_odd). Both are genuine open research; cycle 5 (ae6782cc) is attacking them.
+
+Watchdog 2026-12-23 11:03: upstream clean (raw 404 / control 200 / API solution null, stepsTotal 0 / desk empty / only #335764, unchanged). Cycle 5 ae6782cc running (15 agents, 4,052 cr so far). Daemon healthy. Skeleton: 2 sorries.
