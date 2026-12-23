@@ -1,0 +1,5 @@
+(a) companions=15, agreements needed=18, contradiction=True
+(b) lower=105, upper=84, contradiction=True
+(c) admissible m from the two quadratic bounds: [10]
+(d) min sum of squares (4 parts, total 10) = 26; 6*26 = 156 vs upper 10^2+5*10 = 150
+(e) C(t,2)<=t for t=0..3: True; fails at t=4: True

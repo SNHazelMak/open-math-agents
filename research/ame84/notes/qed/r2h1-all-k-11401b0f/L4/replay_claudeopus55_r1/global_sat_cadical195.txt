@@ -1,0 +1,4 @@
+script=global_sat_claudeopus55_r1.py; args=(2, 'cadical195'); overrides={}; wall cap=300s
+vars=27268096 clauses=63449089 distance_clauses=9043968
+
+UNKNOWN: external wall cap; child terminated

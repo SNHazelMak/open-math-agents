@@ -1,0 +1,4 @@
+R=5 words=21067 balance_constraints=910 distance_clauses=1896852 total_clauses=4659613 vars=1402447
+result: SAT time=255.4s
+weight distribution of chosen words (relative to root): {0: 1, 3: 12, 4: 80, 5: 176}
+saved rooted_model_R5_claudeopus55_r1.npy; verify with verify_rooted_claudeopus55_r1.py

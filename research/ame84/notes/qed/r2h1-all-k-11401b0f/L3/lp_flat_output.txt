@@ -1,0 +1,12 @@
+max |purity/identity residual| = 7.105427357601002e-15
+min shadow value (scaled) = -5.950101522600448e-16  min variable = 0.0
+site-weight enumerator A_w = {0: np.float64(1.0), 1: np.float64(0.0), 2: np.float64(0.0), 3: np.float64(0.0), 4: np.float64(225.0), 5: np.float64(1080.0), 6: np.float64(2790.0)}
+n=6 k=3 flat=1 vars=462 status=0 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+max |purity/identity residual| = 5.953137288683408e-14
+min shadow value (scaled) = -3.709706153376402e-15  min variable = 0.0
+site-weight enumerator A_w = {0: np.float64(1.0), 1: np.float64(0.0), 2: np.float64(0.0), 3: np.float64(0.0), 4: np.float64(0.0), 5: np.float64(840.0), 6: np.float64(4620.0), 7: np.float64(21000.0), 8: np.float64(39075.0)}
+n=8 k=4 flat=0 vars=1287 status=0 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+max |purity/identity residual| = 2.1182491524718294e-14
+min shadow value (scaled) = -4.289971156090644e-15  min variable = 0.0
+site-weight enumerator A_w = {0: np.float64(1.0), 1: np.float64(0.0), 2: np.float64(0.0), 3: np.float64(0.0), 4: np.float64(0.0), 5: np.float64(840.0), 6: np.float64(4620.0), 7: np.float64(21000.0), 8: np.float64(39075.0)}
+n=8 k=4 flat=1 vars=1287 status=0 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)

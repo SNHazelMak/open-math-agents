@@ -1,0 +1,26 @@
+S1 min equal pairs, 10 letters in 3 bins: 12
+S1 pairs at (3,3,2): 7
+S1 triples containing i: 21 five-sets containing i: 35
+S1 intersection total >= 252  union total = 245
+S1 fibre size: 3 fixed sites -> k*4 = 12 ; x + 10 partners + last = 12
+S3 masks containing i: 35 triples in mask containing i: 3 five-sets containing mask: 4
+S3 252-3c <= 245-4c solvable for c>=0: False
+S2 min |I| with 9 <= 4+2|I|: 3
+S2 min h with 4h+(4-h) >= 12: 3
+S3 n=1: triangle-free min-deg>=2 graphs: 0 
+S3 n=2: triangle-free min-deg>=2 graphs: 0 
+S3 n=3: triangle-free min-deg>=2 graphs: 0 
+S3 n=4: triangle-free min-deg>=2 graphs: 3 [[(0, 2), (0, 3), (1, 2), (1, 3)], [(0, 1), (0, 3), (1, 2), (2, 3)], [(0, 1), (0, 2), (1, 3), (2, 3)]]
+S3 n=5: triangle-free min-deg>=2 graphs: 22 
+S3 5 entries in 3 contexts (<=2 each): min doubles = 2
+S3 5 entries in 4 contexts (<=2 each): min doubles = 1
+S4 E f(T) = 3*beta/4 + 7/8
+S4 f(6+b) - (2+4b+b(b-1)) = 0
+S4 E[1_Rc f(T)] = 1/2 - 3*Ebb/16
+S4 sum E n(n-1) check: 4*(3/16)*(6+beta) - 6*(3/4) = 3*beta/4
+S4 P0 - P3 - (1/4+P2+P3) = 0
+S4 E b(b-1) upper bound = 5/3 - beta/12
+S4 beta bound = 44/25 ; 384*beta = 16896/25 = 675.84
+S4 total pairs bound floor(28*674/3) = 6290
+S4 pointwise inequality violations over {0..3}^6: 0
+S3 pairs lower bound 768*4/2 = 1536

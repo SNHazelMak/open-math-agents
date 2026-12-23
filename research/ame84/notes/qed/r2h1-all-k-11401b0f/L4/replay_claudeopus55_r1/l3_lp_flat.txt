@@ -1,0 +1,3 @@
+script=lp_flat.py; args=(8, 4, 1); overrides={}; wall cap=120s
+
+UNKNOWN: external wall cap; child terminated

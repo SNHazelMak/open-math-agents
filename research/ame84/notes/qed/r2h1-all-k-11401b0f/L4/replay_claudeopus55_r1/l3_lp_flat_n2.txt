@@ -1,0 +1,4 @@
+max |purity/identity residual| = 0.0
+min shadow value (scaled) = -0.0  min variable = 0.0
+site-weight enumerator A_w = {0: np.float64(1.0), 1: np.float64(0.0), 2: np.float64(15.0)}
+n=2 k=1 flat=1 vars=21 status=0 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)

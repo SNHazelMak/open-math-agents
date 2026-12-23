@@ -1,0 +1,6 @@
+script=flat_lp_claudeopus55_r1.py; args=(1, 3, 0); overrides={'LP_N': '2', 'LP_METHOD': 'highs-ipm', 'LP_TIME': '90'}; wall cap=600s
+n=2 k=1 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.000,3.000
+n=2 k=2 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,2.000,5.000
+n=2 k=3 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,4.000,7.000
+
+exit=0

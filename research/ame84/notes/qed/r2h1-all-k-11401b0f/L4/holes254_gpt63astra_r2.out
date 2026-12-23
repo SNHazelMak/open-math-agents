@@ -1,0 +1,26 @@
+drat-trim.c
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(810): warning C4477: 'printf' : format string '%li' requires an argument of type 'long', but variadic argument 1 has type '__int64'
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(810): note: consider using '%lli' in the format string
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(810): note: consider using '%Ii' in the format string
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(810): note: consider using '%I64i' in the format string
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(812): warning C4477: 'printf' : format string '%li' requires an argument of type 'long', but variadic argument 1 has type '__int64'
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(812): note: consider using '%lli' in the format string
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(812): note: consider using '%Ii' in the format string
+..\..\..\..\teams\eac9d50a-ca2e-46cc-8cc7-a0aea05ea898\k2-eight\drat-trim.c(812): note: consider using '%I64i' in the format string
+{"clauses": 33818640, "families": {"balance": 573440, "cap": 3360, "delta": 143360, "diagonal": 229635, "first": 31344, "force": 136080, "four": 16800, "full": 107968, "letter": 23520, "lex": 11520, "missing": 4200, "projection": 3334144, "root": 1, "seven": 6272, "short": 1788, "six_lower": 688128, "six_upper": 1720320, "special": 1120, "split": 5544, "square": 26774160, "unique": 5936}, "variables": 548080}
+encode.py 109d1201a67b8c1a3d15cc6628ace079a37b9800adf3bdaa73074273ca14d725
+holes254_gpt63astra_r2.cnf 595e381b56efd8787beda2d0d36fa65f3bcb55e84efe53322adc473f0ac4d76b
+holes254_gpt63astra_r2.rup 51b21208874d22816d98ab81d243ac89d8e171a2c530239fc08ac934919f7109
+holes254_gpt63astra_r2.exe 265bb0f364dfe101825e3d1af06d85c9828d79af7605d0bfddac9d9e00de685a
+
+c detected empty clause; start verification via backward checking
+
+c 109767 of 33818640 clauses in core                            
+
+c 248795 of 268813 lemmas in core using 93505584 resolution steps
+
+c 0 RAT lemmas in core; 205845 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 824.805 seconds

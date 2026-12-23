@@ -1,0 +1,14 @@
+n=2 k=1 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.000,3.000
+n=2 k=2 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,2.000,5.000
+n=2 k=3 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,4.000,7.000
+n=4 k=1 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.000,-0.000,12.000,3.000
+n=4 k=2 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.360,4.920,17.080,8.640
+n=4 k=3 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,1.162,8.513,23.487,13.838
+n=6 k=1 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.000,0.000,0.000,45.000,-0.000,18.000
+n=6 k=2 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.218,0.819,14.545,54.271,29.456,27.690
+n=6 k=3 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.738,2.916,20.952,77.263,49.261,39.869
+n=8 k=1 mind3=0 status=2 (The problem is infeasible)
+n=8 k=2 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.065,0.241,2.061,53.800,149.089,72.338,196.648,36.757
+n=8 k=3 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.194,0.829,9.098,75.300,200.467,155.322,262.938,62.853
+n=8 k=4 mind3=0 status=0 (Optimization terminated successfully) Acl=1.000,0.401,1.836,13.187,102.469,247.478,238.909,330.111,88.609
+n=8 k=3 mind3=1 status=0 (Optimization terminated successfully) Acl=1.000,0.000,0.000,12.508,77.461,181.078,182.922,246.539,66.492

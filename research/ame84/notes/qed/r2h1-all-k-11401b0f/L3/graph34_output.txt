@@ -1,0 +1,5 @@
+seed 0 graph-criterion good cuts 34
+Gamma = [[0, 3, 2, 2, 2, 1, 0, 0], [3, 0, 3, 0, 3, 2, 3, 2], [2, 3, 0, 2, 3, 2, 2, 2], [2, 0, 2, 0, 2, 3, 1, 3], [2, 3, 3, 2, 0, 2, 3, 1], [1, 2, 2, 3, 2, 0, 3, 2], [0, 3, 2, 1, 3, 3, 0, 0], [0, 2, 2, 3, 1, 2, 0, 0]]
+exact Lemma-2 (M=2) test passes on 34 of 35 cuts; failing cuts: [(0, 1, 3, 5)]
+reverse orientations of passing cuts also pass: True
+after site permutation [0, 1, 3, 5, 2, 4, 6, 7] : passes 34 cuts; failing: [(0, 1, 2, 3)]

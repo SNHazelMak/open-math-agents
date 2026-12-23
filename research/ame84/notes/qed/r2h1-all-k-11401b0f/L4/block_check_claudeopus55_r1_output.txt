@@ -1,0 +1,3 @@
+M=2: solutions=128, expected M^7=128, all solutions = kappa + potential: True
+M=4: solutions=16384, expected M^7=16384, all solutions = kappa + potential: True
+conference matrix K K^T = [[3, 0, 0, 0], [0, 3, 0, 0], [0, 0, 3, 0], [0, 0, 0, 3]]

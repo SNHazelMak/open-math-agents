@@ -56,6 +56,9 @@ the dependent-high-row seeds give error ≥ 1. The search lane restarts only for
 - **THEOREM (refereed, [a212cd40](notes/aletheia/a212cd40-b55d-46fd-b0db-b5fc386a23cc/review_1.md), verdict accept, 2026-12-22): R2.H1 has no witness with k ≤ 2.** Every k = 2 witness, whatever
   its periods, satisfies the rank-0 CNF after a valid relabelling, and that CNF is UNSAT: the DRAT proof was replayed with drat-trim, and a portable RUP proof was also verified. All five frame DRAT proofs verified.
   With d8f768c9 (k = 1) this covers |C| ∈ {256, 512}. **Open:** k ≥ 4 (|C| ≥ 1024; coset supports are already excluded).
+- **QED `11401b0f` (r2h1-all-k; 4,029 credits, limit reached), cross-family accepted:** **L1** if R2.H1 has a witness then **k ∈ {3, …, 254, 256}** (k = 255 is impossible by balance); at k = 3 every cut
+  graph is a union of K_{4,4} minus a perfect matching and the minimum distance is ≥ 3. **L2:** the matched-rectangle condition is equivalent to an exact dyadic histogram test (mod 2^{N−24}). **Open:** L3
+  (full support, k = 256: a uniform-modulus dyadic-phase labelling of all 65,536 words passing all 35 tests) and L4 (proper supports 3 ≤ k ≤ 254). [plan](notes/qed/r2h1-all-k-11401b0f/plan.md)
 This is not a refutation of R2.H1 (k is unbounded) and does not close a board step.
 **Twisted (4,4) no-go: status of the partial result (2026-12-22, after 9 C3 cycles, ~11,700 credits).**
 *Claim (open):* no AME(8,4) state lies in V = ker(T + iI), T = D₀D₁P_π, π = (0 4 2 6)(1 3 7 5), D = diag(1,1,−1,−1) (the eigenspace of the 2√3 − 3 record).

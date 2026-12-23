@@ -1,0 +1,5 @@
+script=global_sat_claudeopus55_r1.py; args=(2, 'glucose3'); overrides={}; wall cap=300s
+vars=27268096 clauses=63449089 distance_clauses=9043968
+result: UNKNOWN (budget exhausted) time=99.4s
+
+UNKNOWN: external wall cap; child terminated

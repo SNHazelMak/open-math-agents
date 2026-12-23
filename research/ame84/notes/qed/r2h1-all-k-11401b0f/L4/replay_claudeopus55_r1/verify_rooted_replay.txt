@@ -1,0 +1,7 @@
+script=verify_rooted_claudeopus55_r1.py; args=(5,); overrides={}; wall cap=600s
+root present and weights <= R: True
+four-site fibres checked: 910, violations: 0
+number of words: 269  minimum pairwise distance: 3
+VERIFIED
+
+exit=0

@@ -1,0 +1,4 @@
+Fixed graph, independent F4 determinants: 68/70 pass; failures: [(0, 1, 3, 5), (2, 4, 6, 7)]
+Printed rational point: exact purity, bounds, uniformity, flatness, and Parseval pass.
+Exact lift to six classes: purity holds and all shadow coefficients are nonnegative.
+Shadow nonzero coefficients: 671 ; minimum: 8192/2187

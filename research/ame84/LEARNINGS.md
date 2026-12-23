@@ -1099,3 +1099,7 @@ replays the DRAT proofs, and states the theorem "R2.H1 has no witness with k ≤
 
 **2026-12-23 01:21 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are the known ones. No hits. QED `11401b0f`: Lemma 1 (support filters) and Lemma 2 (bounded dyadic histogram equivalence) are proved per the plan; L3 (full support, k=256) and L4 (proper supports) are open. Round 2 is running (a k=254 holes CNF and k=3 checks; a prover note excludes pairwise sign phases at full support). Daily literature: the Palomar 2026-12-22 entry certifies in Lean that any AME(8,4) state has qubit-register purity ≤ 3/16 and inter-register rank ≥ 6 (logged in literature_tricks.md); no new arXiv AME(8,4) papers. .rup files are now git-ignored.
 Last literature check: 2026-12-23
+
+**2026-12-23 ~02:30 Pacific: QED `11401b0f` (r2h1-all-k) stopped at its limit (4,029 credits, 24 agents).** L1 and L2 were accepted by both verifier families. L3 is a gap: a graph passes 34 of 35 cuts, the shadow LP is feasible, and pairwise sign
+phases are excluded at full support. L4 is a gap: block rigidity and distance-three results hold, but k=3 is not excluded. **Not resumed** (the remainder would be gap reviews). Next: proof-lane compute for k=3 (using L1 structure) and
+**search approach #11: full-support dyadic-phase states via L2's exact histogram test (L3)**. Spend about 49,136.

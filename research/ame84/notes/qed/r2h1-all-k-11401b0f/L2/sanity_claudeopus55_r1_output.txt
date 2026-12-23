@@ -1,0 +1,5 @@
+(1) four-sets realised by atCut over S_8: 70
+(2) Q^8: N=65536, four-balanced k=256, indicator span dim=25, rectangle orthogonality trials passed=200
+(2) sum-zero code: N=16384, four-balanced k=64, indicator span dim=25, rectangle orthogonality trials passed=200
+(3) remainder identity checked on 6651 histograms
+ALL CHECKS PASSED

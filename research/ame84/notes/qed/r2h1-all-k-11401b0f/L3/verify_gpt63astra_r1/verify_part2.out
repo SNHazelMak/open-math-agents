@@ -1,0 +1,11 @@
+[6] affine reflections (h=3,4) trial 0: 1+D_A == E|ker| on all cuts: True; sum D_A=33.0312
+[6] affine reflections (h=3,4) trial 1: 1+D_A == E|ker| on all cuts: True; sum D_A=32.2500
+[7] cubic sign: S_u in {0,|R_u^B|} and 1+D_A=(1/256)sum S_u on 4 cuts: True
+[8] DFT16xDFT16 trial 0: orthogonal=True, row-diff span self-orthogonal=True, col=True
+[8] DFT16xDFT16 trial 1: orthogonal=True, row-diff span self-orthogonal=True, col=True
+[8] DFT16xDFT16 trial 2: orthogonal=True, row-diff span self-orthogonal=True, col=True
+[8] DFT16xDFT16 scaled by 2, mod 32 trial 0: orthogonal=True, row-diff span self-orthogonal=True, col=True
+[8] DFT16xDFT16 scaled by 2, mod 32 trial 1: orthogonal=True, row-diff span self-orthogonal=True, col=True
+[8] DFT16xDFT16 scaled by 2, mod 32 trial 2: orthogonal=True, row-diff span self-orthogonal=True, col=True
+[8] control random labels: self-orthogonal=False (expected False)
+[9] local search: minimum number of singular crossing blocks found = 9 (BMS predicts >=1)

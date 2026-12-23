@@ -1,0 +1,9 @@
+[1] M=16: min known part = 27  (claim >=27, need >13)
+[1] M=32: min known part = 27  (claim >=27, need >13)
+[1] closed form 3+2p(3-r) verified for all (p,r,q)
+[2] disjoint pairs per d0: [27, 18, 12, 8] min 8 ; P(<=2 exc)= 44469/65536 ; ceil(56/P)= 83
+[3] rounding lemma mod 8: tables without a faithful G = 0 (claim 0)
+[3] rounding lemma mod 16: tables without a faithful G = 0 (claim 0)
+[4] analog identity 1+D_A=(1/R)sum_uv E_x(...) : max |error| = 1.11e-15 (numerical)
+[4] Walsh expansion of rectangle mean: max |error| = 2.22e-16 (numerical)
+[5] pairwise-sign mean identity 1+D_A = E|ker Gamma_BA| on all 35 cuts: True; sum D_A = 32159/1024

@@ -1,0 +1,2 @@
+vars=27268096 clauses=63449089 distance_clauses=9043968
+result: UNKNOWN -- process stopped manually after about 60 minutes of wall-clock time (encoding + solver bootstrap + search) without an answer; the 900 s in-solver budget had not reported. No conclusion of any kind is drawn from this run.

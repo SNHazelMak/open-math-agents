@@ -1,0 +1,8 @@
+Part A: orbits with zero degree-6 coefficient: 7 distinct orbits among the 7 lists: 7 covered: True
+Part A: total orbits incl. degree 6: 11
+degree-6 sanity ok
+high [] valid generators 1954 reps 6 global-H failures [1064, 12640]
+high [15] valid generators 8224 reps 10 global-H failures [1216, 12640]
+high [15, 51] valid generators 9856 reps 12 global-H failures [2244]
+high [15, 51, 60] valid generators 4096 reps 6 global-H failures []
+high [31] valid generators 962 reps 11 global-H failures [12640]

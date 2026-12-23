@@ -1,0 +1,29 @@
+high masks []
+representatives 6 min solutions 0 failure count 2 failures (mask,min misses) [(1064, 9), (12640, 18)]
+high masks [15]
+representatives 15 min solutions 0 failure count 3 failures (mask,min misses) [(2184, 9), (6532, 9), (12640, 3)]
+high masks [15, 51]
+representatives 100 min solutions 0 failure count 6 failures (mask,min misses) [(2256, 4), (4400, 4), (6576, 4), (8496, 4), (12656, 4), (15648, 4)]
+high masks [15, 51, 60]
+representatives 6 min solutions 8 failure count 0 failures (mask,min misses) []
+high masks [31]
+representatives 11 min solutions 0 failure count 1 failures (mask,min misses) [(12640, 3)]
+high masks [31, 39]
+representatives 37 min solutions 13 failure count 0 failures (mask,min misses) []
+high masks [31, 39, 57]
+representatives 73 min solutions 6 failure count 0 failures (mask,min misses) []
+unordered decompositions per representative 15554560
+case 0 uncovered after first 64: 0 after 64 : 0
+case 1 uncovered after first 64: 44466 after 512 : 40320
+all residual triples have complete projections at all three sites
+case 2 uncovered after first 64: 0 after 64 : 0
+case 3 uncovered after first 64: 0 after 64 : 0
+case 4 uncovered after first 64: 2580480 after 128 : 0
+case 5 uncovered after first 64: 83968 after 128 : 0
+case 6 uncovered after first 64: 83968 after 128 : 0
+case 7 uncovered after first 64: 83968 after 128 : 0
+case 8 uncovered after first 64: 83968 after 128 : 0
+case 9 uncovered after first 64: 83968 after 128 : 0
+case 10 uncovered after first 64: 83968 after 128 : 0
+case 11 uncovered after first 64: 2580480 after 128 : 0
+all three-site tests passed

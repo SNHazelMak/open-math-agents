@@ -1,0 +1,9 @@
+R2.lean sha256 5f47f68b69d9bc8615c16a20ac90deffd805fe8b97f92d4a217b88715f021940
+matches a212cd40 recorded hash True
+k=1/255 count 15 18
+d=2 feasible m [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] needs m>=13
+d 1 sites outside S 5 max per partner 1 min partners 5
+d 2 sites outside S 5 max per partner 2 min partners 3
+n= 3 connected even-overlap cubic bipartite graphs exist: False
+n= 4 connected even-overlap cubic bipartite graphs exist: True
+n= 5 connected even-overlap cubic bipartite graphs exist: False

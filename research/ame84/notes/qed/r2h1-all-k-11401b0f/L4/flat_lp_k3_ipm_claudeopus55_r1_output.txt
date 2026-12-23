@@ -1,0 +1,1 @@
+n=8 k=3 mind3=1 status=0 (Optimization terminated successfully) Acl=1.000,0.000,0.000,12.508,77.461,181.078,182.922,246.539,66.492

@@ -1,0 +1,4 @@
+L4: {0: 1, 3: 12, 4: 80, 5: 176}; 910 fibres; alphabet, shape, root, distances and balance OK; sha256=bc01209ad174e0902fe3f4a2294fb0ab393e19dbdbbf3f53320b2cb1cb046875
+replay_claudeopus55_r1: {0: 1, 3: 12, 4: 80, 5: 176}; 910 fibres; alphabet, shape, root, distances and balance OK; sha256=bc01209ad174e0902fe3f4a2294fb0ab393e19dbdbbf3f53320b2cb1cb046875
+Pauli class sizes and both transforms: exact agreement over all 256 x 256 pairs for n=2.
+CaDiCaL195 interrupt unavailable in this PySAT: Limited solve is currently unsupported by CaDiCaL.
