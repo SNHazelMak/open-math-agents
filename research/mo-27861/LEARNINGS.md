@@ -579,3 +579,13 @@ Lesson: with the reduction pinned to the exact p-group statement, the same S2 pi
 
 If the audit is clean, the plan is DSP formalisation of Lp5b as a sub-skeleton (`pgroup_cycle_false`, with one sorried lemma per section).
 Upstream check before launch (2026-12-23): raw 404 / control 200 / API solution null / desk empty / only #335764, unchanged.
+Coordinator request (2026-12-23): mechanically screen Lp5b's r≥2 sub-lemmas, check the literature, and report the audit verdict before Lean. Launched rescreen gen 25 (8cdbe659) on six hypothesis-free sub-lemmas instantiable on small p-groups, each stratified by r = 1 vs r ≥ 2:
+- S25a: L2p4 a(Syl_p Aut P) ≥ a(P).
+- S25b: dim Z¹(P/M, M) ≥ a when C_P(M) > M.
+- S25c: the §6 count dim F^V ≥ rd − h.
+- S25d: the splitting lemma, with rank U ≤ h.
+- S25e: P1 §1 Z(Aut P) displacement.
+- S25f: Müller (class ≥ 3 ⇒ a noninner automorphism trivial on P/Φ).
+The equality-locus lemmas themselves (realization rule, uniqueness, (5)) are vacuous on small data. Only 4 nonabelian instances exist up to 2187, all with r = 1, so they rely on audit A5's constructions.
+
+Literature check (2026-12-23, ahead of the daily slot): the MO 27861 thread is still open. Its 4 answers are computational: stable groups up to 511, and the 16#5 blow-up. The arXiv search (automorphism tower / periodic / p-group, 2024–2026) found only unrelated tower results: a LatAut tower (2605.21025) and a κ⁺-length centerless tower (2609.12010). No prior statement of "Aut^n P ≅ P ⇒ Aut P ≅ P for finite p-groups", for or against. Audit A6 is doing a deeper check.
