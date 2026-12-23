@@ -1,0 +1,10 @@
+SELFTEST OK
+V m=4 struct=true |P|=64 |Aut|=64 AutIsoD8xCqxC2=true AutIsoP=false clAut=
+2 |Aut2|=4096 =1024q:true
+V m=5 struct=true |P|=128 |Aut|=128 AutIsoD8xCqxC2=true AutIsoP=false clAut=
+2 |Aut2|=8192 =1024q:true
+V m=6 struct=true |P|=256 |Aut|=256 AutIsoD8xCqxC2=true AutIsoP=false clAut=
+2 |Aut2|=16384 =1024q:true
+V m=7 struct=true |P|=512 |Aut|=512 AutIsoD8xCqxC2=true AutIsoP=false clAut=
+2 |Aut2|=32768 =1024q:true
+ISO512_2014 true others: falsefalse

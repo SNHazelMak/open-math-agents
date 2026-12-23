@@ -1,0 +1,7 @@
+SELFTEST OK
+FAMILY m=4 N=8 size=64 isoC4=true class=3 centre=[ 8 ] aut=
+64 nonfixed=true autForm=true aut2=4096
+FAMILY m=5 N=16 size=128 isoC4=true class=3 centre=[ 16 ] aut=
+128 nonfixed=true autForm=true aut2=8192
+FAMILY m=6 N=32 size=256 isoC4=true class=3 centre=[ 32 ] aut=
+256 nonfixed=true autForm=true aut2=16384

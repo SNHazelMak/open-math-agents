@@ -1,0 +1,10 @@
+SELFTEST OK
+TOWER m=7 Porder=512 H1order=512 H2order=32768 H1class=2 H1centre=[ 2, 2, 32 ]
+CAP m=7 H3order=2199023255552 factors=[ [ 2, 41 ] ]
+TOWER m=8 Porder=1024 H1order=1024 H2order=65536 H1class=2 H1centre=
+[ 2, 2, 64 ]
+CAP m=8 H3order=4398046511104 factors=[ [ 2, 42 ] ]
+TOWER m=9 Porder=2048 H1order=2048 H2order=131072 H1class=2 H1centre=
+[ 2, 2, 128 ]
+CAP m=9 stopAt=H2 reason=true
+SCREEN PASS

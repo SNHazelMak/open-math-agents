@@ -1,0 +1,61 @@
+Syntax warning: Unbound global variable in P7_ver1r_scan.g:72
+      if not Sub(c,Concatenation(List(w,x->List(z,y->Gcd(x,y))))) then continue; fi;
+                                                ^
+VDONE [ 3, 1, 5, [ 2, 0, 0, 0, 0, 0, 0, 0, 0 ] ]
+Syntax warning: Unbound global variable in P7_ver1r_scan.g:72
+      if not Sub(c,Concatenation(List(w,x->List(z,y->Gcd(x,y))))) then continue; fi;
+                                                ^
+RAWSURV [ 4, 3, [ 64 ], 1024, 4, 1 ]
+VKEEP [ 4, 3, [ 64 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 32, 1024, 1 ]
+RAWSURV [ 4, 3, [ 32, 2 ], 2048, 16, 9 ]
+VKEEP [ 4, 3, [ 32, 2 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 32, 2048, 9 ]
+RAWSURV [ 4, 3, [ 16, 4 ], 8192, 16, 9 ]
+VKEEP [ 4, 3, [ 16, 4 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 32, 8192, 9 ]
+RAWSURV [ 4, 4, [ 64 ], 1024, 2, 0 ]
+RAWSURV [ 4, 4, [ 32, 2 ], 2048, 4, 0 ]
+VDONE [ 4, 1, 14, [ 9, 12, 0, 0, 0, 4, 3, 2, 3 ] ]
+Syntax warning: Unbound global variable in P7_ver1r_scan.g:72
+      if not Sub(c,Concatenation(List(w,x->List(z,y->Gcd(x,y))))) then continue; fi;
+                                                ^
+RAWSURV [ 5, 2, [ 16, 2 ], 12288, 64, 24 ]
+VKEEP [ 5, 2, [ 16, 2 ], [ 4, 4 ], [ 2, 2, 2 ], [ 2, 2, 2 ], 384, 12288, 24 ]
+RAWSURV [ 5, 9, [ 32 ], 1024, 4, 1 ]
+VKEEP [ 5, 9, [ 32 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 64, 1024, 1 ]
+RAWSURV [ 5, 9, [ 16, 2 ], 2048, 16, 9 ]
+VKEEP [ 5, 9, [ 16, 2 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 64, 2048, 9 ]
+RAWSURV [ 5, 9, [ 8, 4 ], 8192, 16, 9 ]
+VKEEP [ 5, 9, [ 8, 4 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 64, 8192, 9 ]
+RAWSURV [ 5, 10, [ 32 ], 1024, 2, 0 ]
+RAWSURV [ 5, 10, [ 16, 2 ], 2048, 4, 0 ]
+RAWSURV [ 5, 22, [ 32 ], 8192, 16, 0 ]
+RAWSURV [ 5, 24, [ 32 ], 4096, 8, 4 ]
+VKEEP [ 5, 24, [ 32 ], [ 4, 2, 2 ], [ 2, 4 ], [ 2, 4 ], 256, 4096, 4 ]
+VDONE [ 5, 1, 51, [ 44, 67, 0, 3, 18, 30, 8, 3, 5 ] ]
+Syntax warning: Unbound global variable in P7_ver1r_scan.g:72
+      if not Sub(c,Concatenation(List(w,x->List(z,y->Gcd(x,y))))) then continue; fi;
+                                                ^
+RAWSURV [ 6, 4, [ 16 ], 2048, 4, 0 ]
+RAWSURV [ 6, 5, [ 16 ], 2048, 4, 0 ]
+RAWSURV [ 6, 8, [ 16 ], 1024, 4, 1 ]
+VKEEP [ 6, 8, [ 16 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 128, 1024, 1 ]
+RAWSURV [ 6, 8, [ 8, 2 ], 2048, 16, 9 ]
+VKEEP [ 6, 8, [ 8, 2 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 128, 2048, 9 ]
+RAWSURV [ 6, 9, [ 16 ], 1024, 2, 0 ]
+RAWSURV [ 6, 9, [ 8, 2 ], 2048, 4, 0 ]
+RAWSURV [ 6, 12, [ 8, 2 ], 8192, 16, 9 ]
+VKEEP [ 6, 12, [ 8, 2 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 512, 8192, 9 ]
+RAWSURV [ 6, 21, [ 8, 2 ], 8192, 64, 24 ]
+VKEEP [ 6, 21, [ 8, 2 ], [ 4, 4 ], [ 2, 2, 2 ], [ 2, 2, 2 ], 512, 8192, 24 ]
+RAWSURV [ 6, 38, [ 16 ], 2048, 4, 1 ]
+RAWSURV [ 6, 38, [ 8, 2 ], 4096, 16, 9 ]
+VKEEP [ 6, 38, [ 8, 2 ], [ 4, 2 ], [ 2, 2 ], [ 2, 2 ], 256, 4096, 9 ]
+RAWSURV [ 6, 58, [ 16 ], 16384, 32, 8 ]
+RAWSURV [ 6, 66, [ 16 ], 8192, 16, 0 ]
+RAWSURV [ 6, 67, [ 16 ], 8192, 32, 8 ]
+VKEEP [ 6, 67, [ 16 ], [ 4, 2, 2 ], [ 2, 2, 2 ], [ 2, 2, 2, 2, 2 ], 1024, 8192, 8 ]
+RAWSURV [ 6, 68, [ 16 ], 4096, 8, 2 ]
+RAWSURV [ 6, 69, [ 16 ], 4096, 16, 2 ]
+RAWSURV [ 6, 71, [ 16 ], 16384, 32, 4 ]
+RAWSURV [ 6, 95, [ 16 ], 8192, 16, 0 ]
+RAWSURV [ 6, 114, [ 16 ], 2048, 4, 0 ]
+VDONE [ 6, 1, 267, [ 256, 267, 0, 31, 84, 99, 35, 12, 6 ] ]

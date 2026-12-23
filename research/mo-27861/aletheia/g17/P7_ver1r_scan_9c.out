@@ -1,0 +1,6 @@
+Syntax warning: Unbound global variable in P7_ver1r_scan.g:73
+      if not Sub(c,Concatenation(List(w,x->List(z,y->Gcd(x,y))))) then continue; fi;
+                                                ^
+VAT 42000 [ 599, 458, 14, 0, 197, 198, 49, 0, 0 ]
+VAT 43000 [ 1599, 934, 34, 0, 412, 367, 121, 0, 0 ]
+RAWSURV [ 9, 43150, [ 4 ], 8192, 16, 0 ]

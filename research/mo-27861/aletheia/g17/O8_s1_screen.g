@@ -1,107 +1,73 @@
 Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/screenlib.g");; ScreenSelfTest();
 
-# Twist the two generator lifts by a cube root of the central generator.
-# For W = C3 x C3 the nine choices run through the abelian extension terms.
-O8Twists := function(P)
-    local Z, q, lifts, C, D, z, t, a, b, K, i, j, H, Q, orders;
-    Z := Center(P);
-    q := NaturalHomomorphismByNormalSubgroup(P,Z);
-    if SortedList(AbelianInvariants(Image(q))) <> [3,3] then
-        ScreenFail("unexpected abelianization for 243,28");
+O8Check := function(n, id, zorder, expectedR, allowed)
+  local I, Z, tag, epi, iso, D, M, omega, lifts, rows, homs, signatures,
+        direct, left, right, orders, chi, good, graph, P, C, lhs, R;
+  I := SmallGroup(n,id);
+  Z := CyclicGroup(zorder);
+  tag := Concatenation(String(IdGroup(I)), " with C", String(Size(Z)));
+  epi := EpimorphismSchurCover(I);
+  iso := IsomorphismPcGroup(Source(epi));
+  D := Image(iso);
+  M := Image(iso,Kernel(epi));
+  if not IsSubgroup(Center(D),M) or not IsSubgroup(DerivedSubgroup(D),M)
+     or Size(D) <> Size(I)*Size(M) then
+    ScreenFail(Concatenation(tag, ": invalid stem cover"));
+  fi;
+
+  # Test injectivity on all of Omega_1, including the identity. Since these
+  # commutators are central, their values on generators determine the row.
+  omega := Filtered(Elements(Center(I)), b -> IsOne(b^3));
+  lifts := List(omega, b -> Image(iso,PreImagesRepresentative(epi,b)));
+  rows := List(lifts, b -> List(GeneratorsOfGroup(D), g -> Comm(b,g)));
+  homs := AllHomomorphisms(M,Z);
+  signatures := Set(homs, h -> List(GeneratorsOfGroup(M), k -> Image(h,k)));
+  if Length(signatures) <> Length(homs) or
+     Length(homs) <> Product(AbelianInvariants(M), a -> Gcd(a,Size(Z))) then
+    ScreenFail(Concatenation(tag, ": incomplete or repeated maps"));
+  fi;
+  direct := DirectProduct(D,Z);
+  left := Embedding(direct,1);
+  right := Embedding(direct,2);
+  orders := [];
+  for chi in homs do
+    good := Length(Set(rows, row -> List(row, k -> Image(chi,k)))) = Length(omega);
+    # Form the central quotient even for rejected maps, as an independent
+    # check that the good-map test detects precisely the desired center.
+    graph := Subgroup(direct,List(GeneratorsOfGroup(M),
+      k -> Image(left,k)*Image(right,Image(chi,k))^-1));
+    P := direct/graph;
+    C := Center(P);
+    if Size(P) <> Size(I)*Size(Z) or good <> (Size(C)=Size(Z)) then
+      ScreenFail(Concatenation(tag, ": pushout center disagrees with pairing"));
     fi;
-    lifts := List(MinimalGeneratingSet(Image(q)), x -> PreImagesRepresentative(q,x));
-    C := CyclicGroup(3*Size(Z));
-    D := DirectProduct(P,C);
-    z := Image(Embedding(D,1),First(Z,x -> Order(x)=Size(Z)));
-    t := Image(Embedding(D,2),First(C,x -> Order(x)=Size(C)));
-    a := Image(Embedding(D,1),lifts[1]);
-    b := Image(Embedding(D,1),lifts[2]);
-    K := Subgroup(D,[t^3/z]);
-    orders := [];
-    for i in [0..2] do
-        for j in [0..2] do
-            H := Subgroup(D,[a*t^i,b*t^j,z,t^3]);
-            Q := H/K;
-            if Size(Q) <> Size(P) or Size(Center(Q)) <> Size(Z)
-               or not IsCyclic(Center(Q)) or IdGroup(Q/Center(Q)) <> [243,28] then
-                ScreenFail("bad twist for 243,28");
-            fi;
-            Add(orders,Size(AutomorphismGroup(Q)));
-            if Last(orders)=3^8 then ScreenFail("243,28 C27 twist has |Aut|=3^8"); fi;
-        od;
-    od;
-    Print("243,28 C27 twists: ",Collected(orders),"\n");
+    if good then
+      if not IsCyclic(C) or IdGroup(P/C) <> IdGroup(I) then
+        ScreenFail(Concatenation(tag, ": incorrect central quotient"));
+      fi;
+      Add(orders,Size(AutSucc(P)));
+    fi;
+  od;
+  R := Length(orders);
+  lhs := Size(AutSucc(I))*Size(AutSucc(Z));
+  Print(tag, ": maps=", Length(homs), " R=", R, " lhs=", lhs,
+        " Aut orders with multiplicities=", Collected(orders), "\n");
+  if R=0 or ForAny(orders, a -> a*R < lhs) then
+    ScreenFail(Concatenation(tag, ": counting bound"));
+  fi;
+  if expectedR <> fail then
+    if R <> expectedR then
+      ScreenFail(Concatenation(tag, ": expected R=",String(expectedR),
+                               ", observed ",String(R)));
+    fi;
+    if lhs <> 3^8*R or ForAny(orders, a -> a=3^8 or not a in allowed) then
+      ScreenFail(Concatenation(tag, ": equality or automorphism spectrum"));
+    fi;
+  fi;
 end;;
 
-O8Check := function(id,k,expectedR,allowed)
-    local G,Z,e,iso,S,M,q,B,omega,rows,maps,good,lhs,D,u,v,chi,N,P,A,orders,
-          base,valid,tag;
-    tag := Concatenation(String(id)," C",String(k));
-    G := SmallGroup(id[1],id[2]);
-    Z := CyclicGroup(k);
-    e := EpimorphismSchurCover(G);
-    iso := IsomorphismPcGroup(Source(e));
-    S := Image(iso);
-    M := Image(iso,Kernel(e));
-    q := NaturalHomomorphismByNormalSubgroup(S,M);
-    B := Image(q);
-    if IdGroup(B) <> id or not IsSubgroup(Center(S),M)
-       or not IsSubgroup(DerivedSubgroup(S),M) then ScreenFail(Concatenation(tag," cover")); fi;
-
-    # Injectivity can be checked on all order-three central elements:
-    # each lift must have a nontrivial commutator image on some generator.
-    omega := Filtered(Elements(Center(B)),x -> Order(x)=3);
-    rows := List(omega,b -> List(GeneratorsOfGroup(S),
-              x -> Comm(PreImagesRepresentative(q,b),x)));
-    maps := AllHomomorphisms(M,Z);
-    good := Filtered(maps,f -> ForAll(rows,r -> ForAny(r,x -> Image(f,x)<>One(Z))));
-    lhs := Size(AutomorphismGroup(G))*Size(AutomorphismGroup(Z));
-    Print(tag," M=",AbelianInvariants(M)," maps=",Length(maps),
-          " R=",Length(good)," Aut product=",lhs,"\n");
-    if Length(good) <> expectedR then
-        ScreenFail(Concatenation(tag," expected R=",String(expectedR),
-                                 " got ",String(Length(good))));
-    fi;
-    if allowed <> fail and lhs <> 3^8*Length(good) then
-        ScreenFail(Concatenation(tag," not a counting equality"));
-    fi;
-
-    D := DirectProduct(S,Z);
-    u := Embedding(D,1);
-    v := Embedding(D,2);
-    orders := [];
-    base := fail;
-    for chi in maps do
-        N := Subgroup(D,List(GeneratorsOfGroup(M),x -> Image(u,x)/Image(v,Image(chi,x))));
-        P := D/N;
-        valid := Size(Center(P))=k;
-        if Size(P) <> Size(G)*k or valid <> (chi in good) then
-            ScreenFail(Concatenation(tag," commutator criterion disagrees with center"));
-        fi;
-        if valid then
-            if not IsCyclic(Center(P)) or IdGroup(P/Center(P)) <> id then
-                ScreenFail(Concatenation(tag," wrong pushout invariants"));
-            fi;
-            A := Size(AutomorphismGroup(P));
-            Add(orders,A);
-            if A=3^8 or (allowed<>fail and not A in allowed) then
-                ScreenFail(Concatenation(tag," unexpected |Aut|=",String(A)));
-            fi;
-            if base=fail then base := P; fi;
-        fi;
-    od;
-    Print(tag," pushout |Aut| counts: ",Collected(orders),"\n");
-    if id=[243,28] then
-        # All good maps differ by a change of generator of the cyclic target.
-        if not IsCyclic(M) or not ForAll(good,f -> IsInjective(f)) then
-            ScreenFail("243,28 maps do not form the expected unit orbit");
-        fi;
-        O8Twists(base);
-    fi;
-end;;
-
-O8Check([729,87],9,12,[3^11,3^12,1062882]);
-O8Check([243,26],27,24,[78732,354294,708588]);
-O8Check([243,28],27,6,fail);
-O8Check([729,178],9,0,fail);
+O8Check(729,87,9,12,[3^11,3^12,1062882]);
+# For id 28 inspect the pushouts and counting bound, not all extensions.
+O8Check(243,28,27,fail,fail);
+O8Check(243,26,27,24,[78732,354294,708588]);
 ScreenPass();

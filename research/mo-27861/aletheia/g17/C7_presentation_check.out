@@ -1,0 +1,9 @@
+SELFTEST OK
+PRES e=3 N=8 size=64 mapC4=true cl=3 Z=[ 8 ] aut=64
+PRES e=4 N=16 size=128 mapC4=true cl=3 Z=[ 16 ] aut=128
+PRES e=5 N=32 size=256 mapC4=true cl=3 Z=[ 32 ] aut=256
+PRES e=6 N=64 size=512 mapC4=true cl=3 Z=[ 64 ] aut=512
+PRES e=7 N=128 size=1024 mapC4=true cl=3 Z=[ 128 ] aut=1024
+PRES e=8 N=256 size=2048 mapC4=true cl=3 Z=[ 256 ] aut=2048
+PRES e=9 N=512 size=4096 mapC4=true cl=3 Z=[ 512 ] aut=4096
+PRES e=10 N=1024 size=8192 mapC4=true cl=3 Z=[ 1024 ] aut=8192

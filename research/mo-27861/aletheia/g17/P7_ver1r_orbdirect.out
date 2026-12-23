@@ -1,0 +1,17 @@
+SELFTEST OK
+ROW [ 4, 3, [ 64 ] ] orbits 4 marked 8 minAut 2048
+ROW [ 5, 9, [ 32 ] ] orbits 5 marked 8 minAut 2048
+ROW [ 5, 24, [ 32 ] ] orbits 7 marked 64 minAut 4096
+ROW [ 6, 8, [ 16 ] ] orbits 6 marked 8 minAut 4096
+ROW [ 7, 65, [ 8 ] ] orbits 7 marked 32 minAut 2048
+ROW [ 7, 75, [ 8 ] ] orbits 12 marked 16 minAut 8192
+ROW [ 8, 94, [ 4 ] ] orbits 10 marked 32 minAut 8192
+ROW [ 8, 103, [ 4 ] ] orbits 14 marked 32 minAut 8192
+ROW [ 8, 192, [ 4 ] ] orbits 12 marked 64 minAut 4096
+ROW [ 8, 194, [ 4 ] ] orbits 7 marked 64 minAut 2048
+ROW [ 8, 332, [ 4 ] ] orbits 10 marked 16 minAut 4096
+ROW [ 8, 333, [ 4 ] ] orbits 5 marked 16 minAut 2048
+ROW [ 8, 396, [ 4 ] ] orbits 12 marked 16 minAut 8192
+ROW [ 6, 67, [ 16 ] ] orbits 23 marked 128 minAut 4096
+ROW [ 4, 3, [ 32, 2 ] ] orbits 42 marked 288 minAut 2048
+ORBDIRECT total 176 bad 0

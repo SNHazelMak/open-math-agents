@@ -384,3 +384,11 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
   - Round 17 run e72b366e **halted** (extension disconnected, about 13:52; 8 agents, 1,427 cr so far). Resumed from its journal at 14:55.
   - Upstream: still 404, control 200, API solution null, and only the trivial batch PR #335764 is open.
   - GAP ag workers alive.
+- **Watchdog 16:55 PST:**
+  - Round 17 (e72b366e) **halted again** at about 15:53 (workflow_provider_disconnected, attempt 2). Resumed as attempt 3.
+  - Interim journal:
+    - **P7 verifier: correct.** Minimum order 2¹⁰ is impossible, so every 2-group cycle member has order ≥ 2048.
+    - **O8** (3-group cycle members ≥ 3⁹): revised, screen PASS, awaiting re-verification.
+    - **A1** audit: "fixable". §3 had a typo, e·d_j for 2^e·d_j.
+    - **C7:** SmallGroup(512,2014) = P_7 of the C4w family. Tower orders 512, 512, 32768, 2⁴¹ (blow-up). One screen FAIL on the m=8 expectation, routed to the reviser.
+  - Upstream unchanged (404 / 200 / API null / only #335764). GAP workers alive.

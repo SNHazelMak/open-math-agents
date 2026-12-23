@@ -1,0 +1,8 @@
+SELFTEST OK
+[ 729, 87 ] with C9: maps=27 R=12 lhs=78732 Aut orders with multiplicities=
+[ [ 177147, 6 ], [ 531441, 4 ], [ 1062882, 2 ] ]
+[ 243, 28 ] with C27: maps=9 R=6 lhs=26244 Aut orders with multiplicities=
+[ [ 39366, 6 ] ]
+[ 243, 26 ] with C27: maps=27 R=24 lhs=157464 Aut orders with multiplicities=
+[ [ 78732, 18 ], [ 354294, 4 ], [ 708588, 2 ] ]
+SCREEN PASS

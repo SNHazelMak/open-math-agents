@@ -1,64 +1,90 @@
 Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/screenlib.g");; ScreenSelfTest();
-# Independent screen for claim A1 (MUTANT: hypothesis 'nonconstant' dropped).
-# Harness: iterate G -> Aut(G) (via trusted AutSucc) from many small starting groups,
-# detect periodic segments G_m ~ G_{j+1}, and test the claimed constraints on every
-# periodic tower found whose members all have order <= CAP (so every detected tower lies below 1024).
-CAP := 1023;; MAXSTEPS := 8;;
-SameGrp := function(A, B)
-  if Size(A) <> Size(B) then return false; fi;
-  if IdGroupsAvailable(Size(A)) then return IdGroup(A) = IdGroup(B); fi;
-  return IsomorphismGroups(A, B) <> fail;
-end;;
-# returns fail, or the list of members of a periodic segment found along the chain
-FindCycle := function(G)
-  local chain, H, j, m;
-  chain := [G];
-  for j in [1..MAXSTEPS] do
-    H := AutSucc(chain[Length(chain)]);
-    if Size(H) > CAP then return fail; fi;
-    for m in [1..Length(chain)] do
-      if SameGrp(H, chain[m]) then return chain{[m..Length(chain)]}; fi;
-    od;
-    Add(chain, H);
+# MUTANT of claim A1 (hypothesis "nonconstant" dropped):
+#   "Every periodic tower G_{i+1} ~ Aut(G_i) of finite groups (constant ones
+#    included) has all members of order >= 1024, and members of order < 18432
+#    are 2- or 3-groups."
+# Same harness as A1_s1_screen.g; only INCLUDE_CONSTANT differs.  Must be
+# rejected (e.g. D8 with Aut(D8) ~ D8 is a constant periodic tower of order 8).
+
+INCLUDE_CONSTANT := true;
+CAP := 1023;
+DEPTH := 10;
+
+SameIso := function(U, V)
+  local a, b;
+  if Size(U) <> Size(V) then return false; fi;
+  a := SafeId(U); b := SafeId(V);
+  if a <> fail and b <> fail then return a = b; fi;
+  return IsomorphismGroups(U, V) <> fail;
+end;
+
+ClaimOK := function(cyc)
+  local Q, n, f;
+  for Q in cyc do
+    n := Size(Q);
+    if n < 1024 then return false; fi;
+    if n < 18432 then
+      f := Set(Factors(n));
+      if not (f = [2] or f = [3]) then return false; fi;
+    fi;
   od;
-  return fail;
-end;;
-IsPrimePow := function(n, p) return n = 1 or Set(Factors(n)) = [p]; end;;
-starts := [];;
-for n in [1..6] do Append(starts, AllSmallGroups(2^n)); od;
-for n in [1..4] do Append(starts, AllSmallGroups(3^n)); od;
-for n in [2..72] do
-  if not IsPrimePowerInt(n) then Append(starts, AllSmallGroups(n)); fi;
-od;
-# targeted 2-groups of order 128/256 including the C4-type family members
-Append(starts, [SmallGroup(64,31), SmallGroup(64,196), SmallGroup(128,1), SmallGroup(128,2328)]);
-Append(starts, List([1..60], i -> SmallGroup(128, 1 + ((37*i) mod 2328))));
-Print("starting groups: ", Length(starts), "\n");
-nCyc := 0;; nConst := 0;;
-for G in starts do
-  cyc := FindCycle(G);
-  if cyc <> fail then
-    nCyc := nCyc + 1;
-    if Length(cyc) = 1 then nConst := nConst + 1; fi;
-    # a periodic tower is in scope if it is nonconstant, or (mutant) any periodic tower
-    inScope := Length(cyc) > 1 or true;
-    if inScope then
-      ords := List(cyc, Size);
-      if ForAll(ords, o -> IsPrimePow(o, 2)) and Minimum(ords) < 1024 then
-        ScreenFail(Concatenation("2-group periodic tower with member order < 1024 from ", String(IdGroup(G)), " orders ", String(ords)));
-      fi;
-      if Minimum(ords) < 1024 then
-        ScreenFail(Concatenation("periodic tower member of order < 1024 from ", String(IdGroup(G)), " orders ", String(ords)));
-      fi;
-      for o in ords do
-        if o < 18432 and not (IsPrimePow(o, 2) or IsPrimePow(o, 3)) then
-          ScreenFail(Concatenation("member of order ", String(o), " < 18432 not a 2- or 3-group"));
+  if ForAll(cyc, W -> IsPGroup(W) and PrimePGroup(W) = 2) and
+     ForAny(cyc, W -> Size(W) < 1024) then return false; fi;
+  return true;
+end;
+
+RunScreen := function()
+  local nConst, nNonconst, nGroups, constIds, visited, n, k, G, chain, done,
+        d, H, hid, A, j, cyc;
+  nConst := 0; nNonconst := 0; nGroups := 0; constIds := []; visited := [];
+  for n in [1..127] do
+    for k in [1..NrSmallGroups(n)] do
+      G := SmallGroup(n, k);
+      nGroups := nGroups + 1;
+      chain := [G];
+      done := false;
+      d := 0;
+      while not done and d < DEPTH do
+        d := d + 1;
+        H := chain[Length(chain)];
+        if Size(H) > CAP then break; fi;
+        hid := SafeId(H);
+        if hid <> fail and hid in visited then break; fi;
+        if hid <> fail then AddSet(visited, hid); fi;
+        A := AutSucc(H);
+        j := PositionProperty(chain, W -> SameIso(W, A));
+        if j <> fail then
+          cyc := chain{[j..Length(chain)]};
+          if Length(cyc) = 1 then
+            nConst := nConst + 1;
+            AddSet(constIds, SafeId(cyc[1]));
+            if INCLUDE_CONSTANT and not ClaimOK(cyc) then
+              ScreenFail(Concatenation("periodic (constant) tower of order ",
+                String(Size(cyc[1])), " id ", String(SafeId(cyc[1])),
+                " from start ", String([n,k])));
+            fi;
+          else
+            nNonconst := nNonconst + 1;
+            Print("nonconstant cycle from ", [n,k], ": ",
+                  List(cyc, W -> [Size(W), SafeId(W)]), "\n");
+            if not ClaimOK(cyc) then
+              ScreenFail(Concatenation("nonconstant periodic tower with member of order < 1024, start ",
+                String([n,k]), " orders ", String(List(cyc, Size))));
+            fi;
+          fi;
+          done := true;
+        else
+          Add(chain, A);
         fi;
       od;
-    fi;
+    od;
+  od;
+  Print("groups ", nGroups, " constant-cycles ", nConst, " nonconstant ",
+        nNonconst, "\nconstant ids ", constIds, "\n");
+  if not ([8,3] in constIds and [6,1] in constIds and [24,12] in constIds) then
+    ScreenFail("harness sanity: constant towers D8/S3/S4 not detected");
   fi;
-od;
-Print("periodic segments found: ", nCyc, " (constant: ", nConst, ")\n");
-# hypotheses must bite: the scan must actually encounter periodic (constant) towers
-if nConst = 0 then ScreenFail("harness found no periodic towers at all; scan too weak"); fi;
+end;
+
+RunScreen();
 ScreenPass();
