@@ -1,0 +1,590 @@
+{"timestamp": 1797977326.573048, "launch": 0, "seconds": 60.0}
+{"sec": 0.2, "best": 0.4641016151377568}
+{"sec": 0.2, "source": "best_state.npy", "max_err": 0.4641016151377568}
+{"sec": 0.3, "frame": "0-00001", "basis": [], "time": 1797977328.4893377, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.39, "frame": "1-00001", "basis": [21845], "time": 1797977328.5868936, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.5, "frame": "1-00002", "basis": [5461], "time": 1797977328.6864734, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.58, "frame": "2-00001", "basis": [21845, 43690], "time": 1797977328.7750633, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.69, "frame": "2-00002", "basis": [21845, 10922], "time": 1797977328.8798378, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.8, "frame": "2-00003", "basis": [5461, 10922], "time": 1797977328.9856174, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.88, "frame": "2-00005", "basis": [5461, 19114], "time": 1797977329.073677, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.97, "frame": "2-00011", "basis": [17749, 21162], "time": 1797977329.1630049, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.97, "order": [[14596, "2-00001"], [14596, "2-00002"], [14596, "2-00003"], [14596, "2-00005"], [14596, "2-00011"], [30980, "1-00001"], [30980, "1-00002"], [63748, "0-00001"]]}
+{"sec": 0.98, "frame": "2-00001", "budget": 10000000}
+{"sec": 12.91, "encoded": "2-00001", "variables": 186984, "clauses": 8188663}
+{"sec": 15.88, "frame": "2-00001", "result": null, "stats": {"restarts": 9, "conflicts": 502, "decisions": 1890, "propagations": 2368820}}
+{"sec": 18.41, "frame": "2-00001", "result": null, "stats": {"restarts": 9, "conflicts": 1002, "decisions": 2862, "propagations": 4955070}}
+{"sec": 20.14, "frame": "2-00001", "result": null, "stats": {"restarts": 13, "conflicts": 1502, "decisions": 3899, "propagations": 7197229}}
+{"sec": 21.11, "frame": "2-00001", "result": null, "stats": {"restarts": 13, "conflicts": 2004, "decisions": 4418, "propagations": 8348546}}
+{"sec": 24.3, "frame": "2-00001", "result": null, "stats": {"restarts": 18, "conflicts": 2504, "decisions": 5023, "propagations": 9707972}}
+{"sec": 24.95, "frame": "2-00001", "result": null, "stats": {"restarts": 49, "conflicts": 3005, "decisions": 6300, "propagations": 11170586}}
+{"sec": 25.55, "frame": "2-00001", "result": null, "stats": {"restarts": 51, "conflicts": 3506, "decisions": 6846, "propagations": 12540623}}
+{"sec": 26.14, "frame": "2-00001", "result": null, "stats": {"restarts": 73, "conflicts": 4008, "decisions": 7912, "propagations": 13997733}}
+{"sec": 26.64, "frame": "2-00001", "result": null, "stats": {"restarts": 73, "conflicts": 4509, "decisions": 8432, "propagations": 15142628}}
+{"sec": 33.69, "frame": "2-00001", "result": null, "stats": {"restarts": 95, "conflicts": 5009, "decisions": 9502, "propagations": 17807343}}
+{"sec": 34.28, "frame": "2-00001", "result": null, "stats": {"restarts": 110, "conflicts": 5512, "decisions": 10382, "propagations": 19133859}}
+{"sec": 35.0, "frame": "2-00001", "result": null, "stats": {"restarts": 139, "conflicts": 6012, "decisions": 11571, "propagations": 20647851}}
+{"sec": 35.67, "frame": "2-00001", "result": null, "stats": {"restarts": 144, "conflicts": 6517, "decisions": 12165, "propagations": 22000893}}
+{"sec": 36.27, "frame": "2-00001", "result": null, "stats": {"restarts": 165, "conflicts": 7018, "decisions": 13142, "propagations": 23369727}}
+{"sec": 36.89, "frame": "2-00001", "result": null, "stats": {"restarts": 166, "conflicts": 7520, "decisions": 13675, "propagations": 24674039}}
+{"sec": 37.72, "frame": "2-00001", "result": null, "stats": {"restarts": 232, "conflicts": 8021, "decisions": 15781, "propagations": 26427944}}
+{"sec": 39.86, "frame": "2-00001", "result": null, "stats": {"restarts": 278, "conflicts": 8522, "decisions": 17338, "propagations": 27994948}}
+{"sec": 40.41, "frame": "2-00001", "result": null, "stats": {"restarts": 315, "conflicts": 9023, "decisions": 18774, "propagations": 29450306}}
+{"sec": 40.91, "frame": "2-00001", "result": null, "stats": {"restarts": 315, "conflicts": 9527, "decisions": 19309, "propagations": 30704906}}
+{"sec": 41.45, "frame": "2-00001", "result": null, "stats": {"restarts": 361, "conflicts": 10028, "decisions": 20899, "propagations": 32219376}}
+{"sec": 41.97, "frame": "2-00001", "result": null, "stats": {"restarts": 390, "conflicts": 10530, "decisions": 22102, "propagations": 33624804}}
+{"sec": 64.42, "frame": "2-00001", "result": null, "stats": {"restarts": 390, "conflicts": 11031, "decisions": 22647, "propagations": 38980181}}
+{"sec": 64.58, "frame": "2-00001", "basis": [21845, 43690], "time": 1797977392.7651012, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 11031}
+{"timestamp": 1797977392.7731006, "exit_code": 0, "worker": 0}
+{"timestamp": 1797977448.9997265, "launch": 0, "seconds": 60.0}
+{"sec": 0.17, "source": "best_state.npy", "max_err": 0.4641016151377568}
+{"sec": 0.28, "frame": "0-00001", "basis": [], "time": 1797977449.599119, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.36, "frame": "1-00001", "basis": [21845], "time": 1797977449.6766517, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.47, "frame": "1-00002", "basis": [5461], "time": 1797977449.7792156, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.58, "frame": "2-00001", "basis": [21845, 43690], "time": 1797977449.8867683, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.67, "frame": "2-00002", "basis": [21845, 10922], "time": 1797977449.99335, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.78, "frame": "2-00003", "basis": [5461, 10922], "time": 1797977450.0969212, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.86, "frame": "2-00005", "basis": [5461, 19114], "time": 1797977450.1814926, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.94, "frame": "2-00011", "basis": [17749, 21162], "time": 1797977450.2565117, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.94, "order": [[14596, "2-00001"], [14596, "2-00002"], [14596, "2-00003"], [14596, "2-00005"], [14596, "2-00011"], [30980, "1-00001"], [30980, "1-00002"], [63748, "0-00001"]]}
+{"sec": 0.94, "frame": "2-00001", "budget": 10000000}
+{"sec": 11.7, "encoded": "2-00001", "variables": 190400, "clauses": 8196055}
+{"sec": 14.52, "frame": "2-00001", "result": null, "stats": {"restarts": 9, "conflicts": 502, "decisions": 1890, "propagations": 2371834}}
+{"sec": 16.53, "frame": "2-00001", "result": null, "stats": {"restarts": 9, "conflicts": 1002, "decisions": 2862, "propagations": 4960458}}
+{"sec": 17.98, "frame": "2-00001", "result": null, "stats": {"restarts": 13, "conflicts": 1502, "decisions": 3899, "propagations": 7203570}}
+{"sec": 18.84, "frame": "2-00001", "result": null, "stats": {"restarts": 13, "conflicts": 2004, "decisions": 4418, "propagations": 8354887}}
+{"sec": 22.0, "frame": "2-00001", "result": null, "stats": {"restarts": 18, "conflicts": 2504, "decisions": 5023, "propagations": 9714313}}
+{"sec": 22.66, "frame": "2-00001", "result": null, "stats": {"restarts": 49, "conflicts": 3005, "decisions": 6300, "propagations": 11176927}}
+{"sec": 23.45, "frame": "2-00001", "result": null, "stats": {"restarts": 51, "conflicts": 3506, "decisions": 6846, "propagations": 12546964}}
+{"sec": 24.34, "frame": "2-00001", "result": null, "stats": {"restarts": 73, "conflicts": 4008, "decisions": 7912, "propagations": 14004345}}
+{"sec": 24.89, "frame": "2-00001", "result": null, "stats": {"restarts": 73, "conflicts": 4509, "decisions": 8432, "propagations": 15149240}}
+{"sec": 31.61, "frame": "2-00001", "result": null, "stats": {"restarts": 95, "conflicts": 5009, "decisions": 9502, "propagations": 17817958}}
+{"sec": 32.27, "frame": "2-00001", "result": null, "stats": {"restarts": 141, "conflicts": 5510, "decisions": 11196, "propagations": 19418899}}
+{"sec": 33.11, "frame": "2-00001", "result": null, "stats": {"restarts": 172, "conflicts": 6010, "decisions": 12642, "propagations": 21401439}}
+{"sec": 33.84, "frame": "2-00001", "result": null, "stats": {"restarts": 209, "conflicts": 6510, "decisions": 14228, "propagations": 23004783}}
+{"sec": 34.53, "frame": "2-00001", "result": null, "stats": {"restarts": 252, "conflicts": 7010, "decisions": 15950, "propagations": 24624936}}
+{"sec": 35.11, "frame": "2-00001", "result": null, "stats": {"restarts": 264, "conflicts": 7510, "decisions": 16706, "propagations": 26013989}}
+{"sec": 35.69, "frame": "2-00001", "result": null, "stats": {"restarts": 281, "conflicts": 8010, "decisions": 17678, "propagations": 27484677}}
+{"sec": 37.88, "frame": "2-00001", "result": null, "stats": {"restarts": 316, "conflicts": 8510, "decisions": 19338, "propagations": 29106839}}
+{"sec": 38.39, "frame": "2-00001", "result": null, "stats": {"restarts": 316, "conflicts": 9016, "decisions": 19878, "propagations": 30253119}}
+{"sec": 38.98, "frame": "2-00001", "result": null, "stats": {"restarts": 340, "conflicts": 9516, "decisions": 21027, "propagations": 31633599}}
+{"sec": 39.62, "frame": "2-00001", "result": null, "stats": {"restarts": 389, "conflicts": 10019, "decisions": 22674, "propagations": 33179272}}
+{"sec": 40.36, "frame": "2-00001", "result": null, "stats": {"restarts": 428, "conflicts": 10519, "decisions": 24094, "propagations": 34770928}}
+{"sec": 62.66, "frame": "2-00001", "result": null, "stats": {"restarts": 444, "conflicts": 11020, "decisions": 24984, "propagations": 40268519}}
+{"sec": 62.84, "frame": "2-00001", "basis": [21845, 43690], "time": 1797977512.1597788, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 11020}
+{"timestamp": 1797977512.1677837, "exit_code": 0, "worker": 0}
+{"timestamp": 1797977584.9421568, "launch": 0, "seconds": 10730.0}
+{"sec": 0.22, "source": "best_state.npy", "max_err": 0.4641016151377568}
+{"sec": 0.31, "frame": "0-00001", "basis": [], "time": 1797977585.68396, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.41, "frame": "1-00001", "basis": [21845], "time": 1797977585.7860422, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.5, "frame": "1-00002", "basis": [5461], "time": 1797977585.887067, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.61, "frame": "2-00001", "basis": [21845, 43690], "time": 1797977585.9917092, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.72, "frame": "2-00002", "basis": [21845, 10922], "time": 1797977586.100022, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.8, "frame": "2-00003", "basis": [5461, 10922], "time": 1797977586.183477, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 0.91, "frame": "2-00005", "basis": [5461, 19114], "time": 1797977586.2834935, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 1.0, "frame": "2-00011", "basis": [17749, 21162], "time": 1797977586.3772078, "result": "open", "method": "screen", "iteration": 1, "stage": "quota", "conflicts": 0, "joint": "limit", "nodes": 10000, "limit": 10000}
+{"sec": 1.0, "order": [[14596, "2-00001"], [14596, "2-00002"], [14596, "2-00003"], [14596, "2-00005"], [14596, "2-00011"], [30980, "1-00001"], [30980, "1-00002"], [63748, "0-00001"]]}
+{"sec": 1.0, "frame": "2-00001", "budget": 10000000}
+{"sec": 12.45, "encoded": "2-00001", "variables": 190400, "clauses": 8196055}
+{"sec": 56.09, "frame": "2-00001", "result": null, "stats": {"restarts": 83, "conflicts": 10002, "decisions": 19116, "propagations": 56012002}}
+{"sec": 118.86, "frame": "2-00001", "result": null, "stats": {"restarts": 336, "conflicts": 20002, "decisions": 41266, "propagations": 114973995}}
+{"sec": 138.67, "frame": "2-00001", "result": null, "stats": {"restarts": 1339, "conflicts": 30002, "decisions": 80192, "propagations": 151884707}}
+{"sec": 189.5, "frame": "2-00001", "result": null, "stats": {"restarts": 1630, "conflicts": 40005, "decisions": 102584, "propagations": 203996202}}
+{"sec": 219.67, "frame": "2-00001", "result": null, "stats": {"restarts": 1771, "conflicts": 50008, "decisions": 122164, "propagations": 251833807}}
+{"sec": 253.09, "frame": "2-00001", "result": null, "stats": {"restarts": 2010, "conflicts": 60008, "decisions": 143566, "propagations": 298866983}}
+{"sec": 279.17, "frame": "2-00001", "result": null, "stats": {"restarts": 2291, "conflicts": 70010, "decisions": 165292, "propagations": 341879496}}
+{"sec": 320.88, "frame": "2-00001", "result": null, "stats": {"restarts": 3240, "conflicts": 80010, "decisions": 199835, "propagations": 397727930}}
+{"sec": 332.28, "frame": "2-00001", "result": null, "stats": {"restarts": 4050, "conflicts": 90010, "decisions": 230142, "propagations": 429971107}}
+{"sec": 351.99, "frame": "2-00001", "result": null, "stats": {"restarts": 4699, "conflicts": 100013, "decisions": 261166, "propagations": 467225765}}
+{"sec": 368.92, "frame": "2-00001", "result": null, "stats": {"restarts": 5419, "conflicts": 110013, "decisions": 288830, "propagations": 501308883}}
+{"sec": 408.74, "frame": "2-00001", "result": null, "stats": {"restarts": 5968, "conflicts": 120017, "decisions": 314446, "propagations": 555936640}}
+{"sec": 427.8, "frame": "2-00001", "result": null, "stats": {"restarts": 6607, "conflicts": 130019, "decisions": 343389, "propagations": 594284512}}
+{"sec": 445.44, "frame": "2-00001", "result": null, "stats": {"restarts": 6965, "conflicts": 140019, "decisions": 362791, "propagations": 626942178}}
+{"sec": 456.84, "frame": "2-00001", "result": null, "stats": {"restarts": 7222, "conflicts": 150021, "decisions": 379193, "propagations": 652615812}}
+{"sec": 471.09, "frame": "2-00001", "result": null, "stats": {"restarts": 7886, "conflicts": 160021, "decisions": 405322, "propagations": 682031295}}
+{"sec": 484.94, "frame": "2-00001", "result": null, "stats": {"restarts": 8052, "conflicts": 170021, "decisions": 420931, "propagations": 708826370}}
+{"sec": 525.97, "frame": "2-00001", "result": null, "stats": {"restarts": 8146, "conflicts": 180022, "decisions": 438239, "propagations": 755791907}}
+{"sec": 548.34, "frame": "2-00001", "result": null, "stats": {"restarts": 8269, "conflicts": 190023, "decisions": 456438, "propagations": 792175654}}
+{"sec": 565.45, "frame": "2-00001", "result": null, "stats": {"restarts": 8383, "conflicts": 200025, "decisions": 474071, "propagations": 824189943}}
+{"sec": 585.27, "frame": "2-00001", "result": null, "stats": {"restarts": 8531, "conflicts": 210027, "decisions": 493381, "propagations": 856463858}}
+{"sec": 604.67, "frame": "2-00001", "result": null, "stats": {"restarts": 8722, "conflicts": 220028, "decisions": 512643, "propagations": 889181733}}
+{"sec": 621.91, "frame": "2-00001", "result": null, "stats": {"restarts": 8774, "conflicts": 230028, "decisions": 526728, "propagations": 914263507}}
+{"sec": 642.36, "frame": "2-00001", "result": null, "stats": {"restarts": 9032, "conflicts": 240029, "decisions": 545436, "propagations": 949398847}}
+{"sec": 692.83, "frame": "2-00001", "result": null, "stats": {"restarts": 9174, "conflicts": 250031, "decisions": 562794, "propagations": 1021553020}}
+{"sec": 711.92, "frame": "2-00001", "result": null, "stats": {"restarts": 9411, "conflicts": 260031, "decisions": 581762, "propagations": 1058692905}}
+{"sec": 722.86, "frame": "2-00001", "result": null, "stats": {"restarts": 9506, "conflicts": 270031, "decisions": 596444, "propagations": 1083867970}}
+{"sec": 740.78, "frame": "2-00001", "result": null, "stats": {"restarts": 9640, "conflicts": 280033, "decisions": 612318, "propagations": 1111225097}}
+{"sec": 752.2, "frame": "2-00001", "result": null, "stats": {"restarts": 9693, "conflicts": 290034, "decisions": 626341, "propagations": 1135237777}}
+{"sec": 762.38, "frame": "2-00001", "result": null, "stats": {"restarts": 9803, "conflicts": 300035, "decisions": 639899, "propagations": 1159674980}}
+{"sec": 774.44, "frame": "2-00001", "result": null, "stats": {"restarts": 9940, "conflicts": 310035, "decisions": 655026, "propagations": 1184902312}}
+{"sec": 784.52, "frame": "2-00001", "result": null, "stats": {"restarts": 10001, "conflicts": 320036, "decisions": 667692, "propagations": 1210000692}}
+{"sec": 804.56, "frame": "2-00001", "result": null, "stats": {"restarts": 10119, "conflicts": 330036, "decisions": 681150, "propagations": 1237789236}}
+{"sec": 845.69, "frame": "2-00001", "result": null, "stats": {"restarts": 10438, "conflicts": 340036, "decisions": 700426, "propagations": 1293244976}}
+{"sec": 859.41, "frame": "2-00001", "result": null, "stats": {"restarts": 10738, "conflicts": 350038, "decisions": 717890, "propagations": 1319307943}}
+{"sec": 875.22, "frame": "2-00001", "result": null, "stats": {"restarts": 10918, "conflicts": 360038, "decisions": 732891, "propagations": 1344805358}}
+{"sec": 887.8, "frame": "2-00001", "result": null, "stats": {"restarts": 11078, "conflicts": 370039, "decisions": 747357, "propagations": 1370368533}}
+{"sec": 904.38, "frame": "2-00001", "result": null, "stats": {"restarts": 11213, "conflicts": 380041, "decisions": 761616, "propagations": 1402095770}}
+{"sec": 939.25, "frame": "2-00001", "result": null, "stats": {"restarts": 11396, "conflicts": 390044, "decisions": 779647, "propagations": 1450473979}}
+{"sec": 955.78, "frame": "2-00001", "result": null, "stats": {"restarts": 11634, "conflicts": 400044, "decisions": 796722, "propagations": 1480987661}}
+{"sec": 968.95, "frame": "2-00001", "result": null, "stats": {"restarts": 12040, "conflicts": 410044, "decisions": 814398, "propagations": 1507968587}}
+{"sec": 980.33, "frame": "2-00001", "result": null, "stats": {"restarts": 12223, "conflicts": 420044, "decisions": 830566, "propagations": 1535423974}}
+{"sec": 1013.8, "frame": "2-00001", "result": null, "stats": {"restarts": 12359, "conflicts": 430044, "decisions": 844418, "propagations": 1594980863}}
+{"sec": 1025.16, "frame": "2-00001", "result": null, "stats": {"restarts": 12670, "conflicts": 440044, "decisions": 860471, "propagations": 1622132798}}
+{"sec": 1035.5, "frame": "2-00001", "result": null, "stats": {"restarts": 12723, "conflicts": 450044, "decisions": 872239, "propagations": 1647455280}}
+{"sec": 1057.94, "frame": "2-00001", "result": null, "stats": {"restarts": 13035, "conflicts": 460045, "decisions": 888563, "propagations": 1677985909}}
+{"sec": 1071.33, "frame": "2-00001", "result": null, "stats": {"restarts": 13186, "conflicts": 470045, "decisions": 902376, "propagations": 1703749490}}
+{"sec": 1086.89, "frame": "2-00001", "result": null, "stats": {"restarts": 13628, "conflicts": 480046, "decisions": 920956, "propagations": 1730980937}}
+{"sec": 1101.31, "frame": "2-00001", "result": null, "stats": {"restarts": 13890, "conflicts": 490046, "decisions": 935803, "propagations": 1757160567}}
+{"sec": 1111.39, "frame": "2-00001", "result": null, "stats": {"restarts": 14011, "conflicts": 500046, "decisions": 948340, "propagations": 1782079557}}
+{"sec": 1123.99, "frame": "2-00001", "result": null, "stats": {"restarts": 14275, "conflicts": 510046, "decisions": 962892, "propagations": 1808487626}}
+{"sec": 1139.83, "frame": "2-00001", "result": null, "stats": {"restarts": 14680, "conflicts": 520048, "decisions": 979938, "propagations": 1835028790}}
+{"sec": 1159.45, "frame": "2-00001", "result": null, "stats": {"restarts": 14942, "conflicts": 530048, "decisions": 995139, "propagations": 1866300857}}
+{"sec": 1202.33, "frame": "2-00001", "result": null, "stats": {"restarts": 15173, "conflicts": 540050, "decisions": 1010271, "propagations": 1928043814}}
+{"sec": 1217.84, "frame": "2-00001", "result": null, "stats": {"restarts": 15376, "conflicts": 550051, "decisions": 1024142, "propagations": 1954220429}}
+{"sec": 1230.33, "frame": "2-00001", "result": null, "stats": {"restarts": 15470, "conflicts": 560051, "decisions": 1038386, "propagations": 1980550067}}
+{"sec": 1243.49, "frame": "2-00001", "result": null, "stats": {"restarts": 15814, "conflicts": 570051, "decisions": 1054012, "propagations": 2007267164}}
+{"sec": 1258.16, "frame": "2-00001", "result": null, "stats": {"restarts": 15837, "conflicts": 580051, "decisions": 1066486, "propagations": 2033194544}}
+{"sec": 1270.91, "frame": "2-00001", "result": null, "stats": {"restarts": 16079, "conflicts": 590051, "decisions": 1080489, "propagations": 2058952241}}
+{"sec": 1292.33, "frame": "2-00001", "result": null, "stats": {"restarts": 16223, "conflicts": 600051, "decisions": 1095571, "propagations": 2088826544}}
+{"sec": 1293.2, "frame": "2-00001", "result": null, "stats": {"restarts": 16340, "conflicts": 600552, "decisions": 1097327, "propagations": 2090553032}}
+{"sec": 1293.86, "frame": "2-00001", "result": null, "stats": {"restarts": 16340, "conflicts": 601052, "decisions": 1097839, "propagations": 2091795258}}
+{"sec": 1294.7, "frame": "2-00001", "result": null, "stats": {"restarts": 16340, "conflicts": 601552, "decisions": 1098364, "propagations": 2093143977}}
+{"sec": 1295.47, "frame": "2-00001", "result": null, "stats": {"restarts": 16402, "conflicts": 602052, "decisions": 1099629, "propagations": 2094620227}}
+{"sec": 1296.08, "frame": "2-00001", "result": null, "stats": {"restarts": 16427, "conflicts": 602554, "decisions": 1100411, "propagations": 2095964679}}
+{"sec": 1296.74, "frame": "2-00001", "result": null, "stats": {"restarts": 16427, "conflicts": 603054, "decisions": 1100952, "propagations": 2097218699}}
+{"sec": 1297.38, "frame": "2-00001", "result": null, "stats": {"restarts": 16427, "conflicts": 603554, "decisions": 1101532, "propagations": 2098526284}}
+{"sec": 1297.95, "frame": "2-00001", "result": null, "stats": {"restarts": 16427, "conflicts": 604055, "decisions": 1102061, "propagations": 2099804819}}
+{"sec": 1298.55, "frame": "2-00001", "result": null, "stats": {"restarts": 16427, "conflicts": 604555, "decisions": 1102579, "propagations": 2101120741}}
+{"sec": 1299.33, "frame": "2-00001", "result": null, "stats": {"restarts": 16513, "conflicts": 605059, "decisions": 1104160, "propagations": 2102708127}}
+{"sec": 1300.27, "frame": "2-00001", "result": null, "stats": {"restarts": 16514, "conflicts": 605560, "decisions": 1104727, "propagations": 2104086797}}
+{"sec": 1300.97, "frame": "2-00001", "result": null, "stats": {"restarts": 16514, "conflicts": 606060, "decisions": 1105324, "propagations": 2105314004}}
+{"sec": 1301.67, "frame": "2-00001", "result": null, "stats": {"restarts": 16514, "conflicts": 606560, "decisions": 1105848, "propagations": 2106596050}}
+{"sec": 1302.42, "frame": "2-00001", "result": null, "stats": {"restarts": 16535, "conflicts": 607061, "decisions": 1106712, "propagations": 2107886995}}
+{"sec": 1303.45, "frame": "2-00001", "result": null, "stats": {"restarts": 16539, "conflicts": 607561, "decisions": 1107350, "propagations": 2109274451}}
+{"sec": 1304.45, "frame": "2-00001", "result": null, "stats": {"restarts": 16539, "conflicts": 608061, "decisions": 1107913, "propagations": 2110499662}}
+{"sec": 1305.61, "frame": "2-00001", "result": null, "stats": {"restarts": 16595, "conflicts": 608562, "decisions": 1109175, "propagations": 2111886140}}
+{"sec": 1306.67, "frame": "2-00001", "result": null, "stats": {"restarts": 16595, "conflicts": 609064, "decisions": 1109746, "propagations": 2113173109}}
+{"sec": 1307.58, "frame": "2-00001", "result": null, "stats": {"restarts": 16599, "conflicts": 609564, "decisions": 1110363, "propagations": 2114456216}}
+{"sec": 1308.59, "frame": "2-00001", "result": null, "stats": {"restarts": 16651, "conflicts": 610067, "decisions": 1111519, "propagations": 2116001969}}
+{"sec": 1309.49, "frame": "2-00001", "result": null, "stats": {"restarts": 16673, "conflicts": 610567, "decisions": 1112387, "propagations": 2117374520}}
+{"sec": 1310.42, "frame": "2-00001", "result": null, "stats": {"restarts": 16701, "conflicts": 611067, "decisions": 1113166, "propagations": 2118688989}}
+{"sec": 1313.5, "frame": "2-00001", "result": null, "stats": {"restarts": 16701, "conflicts": 611569, "decisions": 1113716, "propagations": 2119973537}}
+{"sec": 1314.17, "frame": "2-00001", "result": null, "stats": {"restarts": 16701, "conflicts": 612069, "decisions": 1114280, "propagations": 2121323196}}
+{"sec": 1314.92, "frame": "2-00001", "result": null, "stats": {"restarts": 16701, "conflicts": 612569, "decisions": 1114846, "propagations": 2122564677}}
+{"sec": 1315.7, "frame": "2-00001", "result": null, "stats": {"restarts": 16727, "conflicts": 613071, "decisions": 1115688, "propagations": 2123750849}}
+{"sec": 1316.74, "frame": "2-00001", "result": null, "stats": {"restarts": 16746, "conflicts": 613571, "decisions": 1116485, "propagations": 2125195982}}
+{"sec": 1317.42, "frame": "2-00001", "result": null, "stats": {"restarts": 16796, "conflicts": 614075, "decisions": 1117497, "propagations": 2126585897}}
+{"sec": 1318.12, "frame": "2-00001", "result": null, "stats": {"restarts": 16821, "conflicts": 614576, "decisions": 1118345, "propagations": 2127950864}}
+{"sec": 1318.78, "frame": "2-00001", "result": null, "stats": {"restarts": 16857, "conflicts": 615076, "decisions": 1119340, "propagations": 2129185116}}
+{"sec": 1319.47, "frame": "2-00001", "result": null, "stats": {"restarts": 16857, "conflicts": 615576, "decisions": 1119852, "propagations": 2130405781}}
+{"sec": 1320.19, "frame": "2-00001", "result": null, "stats": {"restarts": 16899, "conflicts": 616076, "decisions": 1120848, "propagations": 2131697764}}
+{"sec": 1320.91, "frame": "2-00001", "result": null, "stats": {"restarts": 16928, "conflicts": 616576, "decisions": 1121652, "propagations": 2133094971}}
+{"sec": 1321.7, "frame": "2-00001", "result": null, "stats": {"restarts": 16928, "conflicts": 617077, "decisions": 1122206, "propagations": 2134319942}}
+{"sec": 1322.69, "frame": "2-00001", "result": null, "stats": {"restarts": 16943, "conflicts": 617579, "decisions": 1122992, "propagations": 2135637965}}
+{"sec": 1323.31, "frame": "2-00001", "result": null, "stats": {"restarts": 16950, "conflicts": 618079, "decisions": 1123582, "propagations": 2136904963}}
+{"sec": 1323.83, "frame": "2-00001", "result": null, "stats": {"restarts": 16954, "conflicts": 618579, "decisions": 1124167, "propagations": 2138030857}}
+{"sec": 1324.5, "frame": "2-00001", "result": null, "stats": {"restarts": 16983, "conflicts": 619080, "decisions": 1125202, "propagations": 2139370446}}
+{"sec": 1325.2, "frame": "2-00001", "result": null, "stats": {"restarts": 16983, "conflicts": 619582, "decisions": 1125875, "propagations": 2140660245}}
+{"sec": 1325.81, "frame": "2-00001", "result": null, "stats": {"restarts": 16983, "conflicts": 620082, "decisions": 1126445, "propagations": 2141854858}}
+{"sec": 1326.49, "frame": "2-00001", "result": null, "stats": {"restarts": 16983, "conflicts": 620583, "decisions": 1126980, "propagations": 2143092237}}
+{"sec": 1327.33, "frame": "2-00001", "result": null, "stats": {"restarts": 16984, "conflicts": 621084, "decisions": 1127535, "propagations": 2144345028}}
+{"sec": 1328.16, "frame": "2-00001", "result": null, "stats": {"restarts": 16990, "conflicts": 621584, "decisions": 1128148, "propagations": 2145590242}}
+{"sec": 1328.94, "frame": "2-00001", "result": null, "stats": {"restarts": 16997, "conflicts": 622087, "decisions": 1128842, "propagations": 2146855656}}
+{"sec": 1329.78, "frame": "2-00001", "result": null, "stats": {"restarts": 17001, "conflicts": 622591, "decisions": 1129439, "propagations": 2148198974}}
+{"sec": 1330.66, "frame": "2-00001", "result": null, "stats": {"restarts": 17003, "conflicts": 623091, "decisions": 1129991, "propagations": 2149336387}}
+{"sec": 1331.72, "frame": "2-00001", "result": null, "stats": {"restarts": 17019, "conflicts": 623592, "decisions": 1130691, "propagations": 2150664944}}
+{"sec": 1332.52, "frame": "2-00001", "result": null, "stats": {"restarts": 17037, "conflicts": 624093, "decisions": 1131545, "propagations": 2151958001}}
+{"sec": 1333.42, "frame": "2-00001", "result": null, "stats": {"restarts": 17074, "conflicts": 624593, "decisions": 1132575, "propagations": 2153373446}}
+{"sec": 1334.36, "frame": "2-00001", "result": null, "stats": {"restarts": 17079, "conflicts": 625094, "decisions": 1133172, "propagations": 2154690487}}
+{"sec": 1335.33, "frame": "2-00001", "result": null, "stats": {"restarts": 17085, "conflicts": 625596, "decisions": 1133796, "propagations": 2155979034}}
+{"sec": 1336.33, "frame": "2-00001", "result": null, "stats": {"restarts": 17105, "conflicts": 626096, "decisions": 1134625, "propagations": 2157372056}}
+{"sec": 1337.19, "frame": "2-00001", "result": null, "stats": {"restarts": 17105, "conflicts": 626598, "decisions": 1135153, "propagations": 2158526751}}
+{"sec": 1338.19, "frame": "2-00001", "result": null, "stats": {"restarts": 17105, "conflicts": 627099, "decisions": 1135746, "propagations": 2159892334}}
+{"sec": 1339.16, "frame": "2-00001", "result": null, "stats": {"restarts": 17181, "conflicts": 627599, "decisions": 1137243, "propagations": 2161284842}}
+{"sec": 1339.92, "frame": "2-00001", "result": null, "stats": {"restarts": 17181, "conflicts": 628099, "decisions": 1137771, "propagations": 2162492733}}
+{"sec": 1340.75, "frame": "2-00001", "result": null, "stats": {"restarts": 17181, "conflicts": 628601, "decisions": 1138330, "propagations": 2163685423}}
+{"sec": 1341.53, "frame": "2-00001", "result": null, "stats": {"restarts": 17181, "conflicts": 629101, "decisions": 1138864, "propagations": 2164865236}}
+{"sec": 1342.49, "frame": "2-00001", "result": null, "stats": {"restarts": 17228, "conflicts": 629602, "decisions": 1139953, "propagations": 2166250812}}
+{"sec": 1342.74, "frame": "2-00001", "basis": [21845, 43690], "time": 1797978928.1236305, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 629602}
+{"sec": 1342.74, "frame": "2-00002", "budget": 10000000}
+{"sec": 1355.8, "encoded": "2-00002", "variables": 189644, "clauses": 8200636}
+{"sec": 1387.78, "frame": "2-00002", "result": null, "stats": {"restarts": 193, "conflicts": 10000, "decisions": 22066, "propagations": 41526845}}
+{"sec": 1440.38, "frame": "2-00002", "result": null, "stats": {"restarts": 420, "conflicts": 20000, "decisions": 43354, "propagations": 89288646}}
+{"sec": 1468.47, "frame": "2-00002", "result": null, "stats": {"restarts": 495, "conflicts": 30000, "decisions": 59596, "propagations": 134039553}}
+{"sec": 1517.94, "frame": "2-00002", "result": null, "stats": {"restarts": 1004, "conflicts": 40000, "decisions": 86275, "propagations": 186743016}}
+{"sec": 1533.11, "frame": "2-00002", "result": null, "stats": {"restarts": 1575, "conflicts": 50000, "decisions": 110679, "propagations": 216790047}}
+{"sec": 1551.5, "frame": "2-00002", "result": null, "stats": {"restarts": 2305, "conflicts": 60001, "decisions": 139030, "propagations": 248197085}}
+{"sec": 1561.84, "frame": "2-00002", "result": null, "stats": {"restarts": 2867, "conflicts": 70001, "decisions": 162983, "propagations": 276479498}}
+{"sec": 1595.97, "frame": "2-00002", "result": null, "stats": {"restarts": 3557, "conflicts": 80001, "decisions": 189777, "propagations": 318291152}}
+{"sec": 1607.2, "frame": "2-00002", "result": null, "stats": {"restarts": 3948, "conflicts": 90004, "decisions": 210120, "propagations": 347963258}}
+{"sec": 1619.66, "frame": "2-00002", "result": null, "stats": {"restarts": 4455, "conflicts": 100005, "decisions": 232601, "propagations": 377087089}}
+{"sec": 1636.92, "frame": "2-00002", "result": null, "stats": {"restarts": 4506, "conflicts": 110006, "decisions": 244874, "propagations": 409823858}}
+{"sec": 1670.38, "frame": "2-00002", "result": null, "stats": {"restarts": 4552, "conflicts": 120006, "decisions": 256759, "propagations": 454943851}}
+{"sec": 1681.99, "frame": "2-00002", "result": null, "stats": {"restarts": 5201, "conflicts": 130007, "decisions": 283811, "propagations": 484520581}}
+{"sec": 1701.45, "frame": "2-00002", "result": null, "stats": {"restarts": 5423, "conflicts": 140008, "decisions": 299637, "propagations": 511090702}}
+{"sec": 1715.12, "frame": "2-00002", "result": null, "stats": {"restarts": 6184, "conflicts": 150008, "decisions": 327034, "propagations": 537264051}}
+{"sec": 1726.92, "frame": "2-00002", "result": null, "stats": {"restarts": 6679, "conflicts": 160009, "decisions": 349304, "propagations": 565452774}}
+{"sec": 1737.95, "frame": "2-00002", "result": null, "stats": {"restarts": 7126, "conflicts": 170010, "decisions": 371298, "propagations": 592705038}}
+{"sec": 1774.97, "frame": "2-00002", "result": null, "stats": {"restarts": 7798, "conflicts": 180010, "decisions": 397379, "propagations": 647045432}}
+{"sec": 1785.77, "frame": "2-00002", "result": null, "stats": {"restarts": 8406, "conflicts": 190012, "decisions": 420953, "propagations": 672851317}}
+{"sec": 1797.34, "frame": "2-00002", "result": null, "stats": {"restarts": 8758, "conflicts": 200012, "decisions": 439229, "propagations": 697946191}}
+{"sec": 1812.74, "frame": "2-00002", "result": null, "stats": {"restarts": 9054, "conflicts": 210014, "decisions": 457003, "propagations": 727419462}}
+{"sec": 1828.06, "frame": "2-00002", "result": null, "stats": {"restarts": 9423, "conflicts": 220014, "decisions": 476184, "propagations": 755803482}}
+{"sec": 1847.31, "frame": "2-00002", "result": null, "stats": {"restarts": 9978, "conflicts": 230015, "decisions": 499642, "propagations": 785945106}}
+{"sec": 1863.02, "frame": "2-00002", "result": null, "stats": {"restarts": 10339, "conflicts": 240015, "decisions": 518840, "propagations": 813826948}}
+{"sec": 1900.83, "frame": "2-00002", "result": null, "stats": {"restarts": 10870, "conflicts": 250015, "decisions": 541562, "propagations": 865542539}}
+{"sec": 1913.49, "frame": "2-00002", "result": null, "stats": {"restarts": 11270, "conflicts": 260016, "decisions": 561087, "propagations": 890759119}}
+{"sec": 1925.99, "frame": "2-00002", "result": null, "stats": {"restarts": 11510, "conflicts": 270016, "decisions": 576928, "propagations": 915621643}}
+{"sec": 1942.52, "frame": "2-00002", "result": null, "stats": {"restarts": 11692, "conflicts": 280017, "decisions": 591094, "propagations": 941866683}}
+{"sec": 1956.64, "frame": "2-00002", "result": null, "stats": {"restarts": 12535, "conflicts": 290017, "decisions": 619808, "propagations": 969152093}}
+{"sec": 1969.19, "frame": "2-00002", "result": null, "stats": {"restarts": 13310, "conflicts": 300017, "decisions": 647037, "propagations": 995550690}}
+{"sec": 1983.91, "frame": "2-00002", "result": null, "stats": {"restarts": 13520, "conflicts": 310019, "decisions": 662017, "propagations": 1020711261}}
+{"sec": 1996.91, "frame": "2-00002", "result": null, "stats": {"restarts": 14107, "conflicts": 320019, "decisions": 684765, "propagations": 1045081453}}
+{"sec": 2016.91, "frame": "2-00002", "result": null, "stats": {"restarts": 14207, "conflicts": 330020, "decisions": 697606, "propagations": 1071830197}}
+{"sec": 2052.19, "frame": "2-00002", "result": null, "stats": {"restarts": 14689, "conflicts": 340020, "decisions": 719450, "propagations": 1123762350}}
+{"sec": 2062.14, "frame": "2-00002", "result": null, "stats": {"restarts": 15056, "conflicts": 350020, "decisions": 738360, "propagations": 1149325503}}
+{"sec": 2073.84, "frame": "2-00002", "result": null, "stats": {"restarts": 15179, "conflicts": 360020, "decisions": 751748, "propagations": 1174449304}}
+{"sec": 2091.8, "frame": "2-00002", "result": null, "stats": {"restarts": 15418, "conflicts": 370020, "decisions": 769706, "propagations": 1207773232}}
+{"sec": 2115.05, "frame": "2-00002", "result": null, "stats": {"restarts": 15544, "conflicts": 380022, "decisions": 786681, "propagations": 1245198127}}
+{"sec": 2146.45, "frame": "2-00002", "result": null, "stats": {"restarts": 15623, "conflicts": 390024, "decisions": 802817, "propagations": 1291563102}}
+{"sec": 2174.24, "frame": "2-00002", "result": null, "stats": {"restarts": 15751, "conflicts": 400024, "decisions": 819033, "propagations": 1337459076}}
+{"sec": 2189.88, "frame": "2-00002", "result": null, "stats": {"restarts": 15783, "conflicts": 410026, "decisions": 830590, "propagations": 1368182894}}
+{"sec": 2203.53, "frame": "2-00002", "result": null, "stats": {"restarts": 15800, "conflicts": 420026, "decisions": 841675, "propagations": 1397107028}}
+{"sec": 2250.03, "frame": "2-00002", "result": null, "stats": {"restarts": 15856, "conflicts": 430026, "decisions": 853874, "propagations": 1466761800}}
+{"sec": 2268.55, "frame": "2-00002", "result": null, "stats": {"restarts": 15930, "conflicts": 440029, "decisions": 867123, "propagations": 1499543911}}
+{"sec": 2286.45, "frame": "2-00002", "result": null, "stats": {"restarts": 16014, "conflicts": 450030, "decisions": 881189, "propagations": 1529990649}}
+{"sec": 2311.77, "frame": "2-00002", "result": null, "stats": {"restarts": 16076, "conflicts": 460034, "decisions": 894055, "propagations": 1562274281}}
+{"sec": 2342.52, "frame": "2-00002", "result": null, "stats": {"restarts": 16177, "conflicts": 470034, "decisions": 909973, "propagations": 1607354348}}
+{"sec": 2371.7, "frame": "2-00002", "result": null, "stats": {"restarts": 16361, "conflicts": 480034, "decisions": 928300, "propagations": 1651331852}}
+{"sec": 2390.86, "frame": "2-00002", "result": null, "stats": {"restarts": 16742, "conflicts": 490034, "decisions": 949264, "propagations": 1684244688}}
+{"sec": 2402.67, "frame": "2-00002", "result": null, "stats": {"restarts": 17736, "conflicts": 500034, "decisions": 983159, "propagations": 1711195474}}
+{"sec": 2415.24, "frame": "2-00002", "result": null, "stats": {"restarts": 18632, "conflicts": 510034, "decisions": 1016302, "propagations": 1738908163}}
+{"sec": 2429.59, "frame": "2-00002", "result": null, "stats": {"restarts": 19221, "conflicts": 520035, "decisions": 1042096, "propagations": 1766236244}}
+{"sec": 2450.3, "frame": "2-00002", "result": null, "stats": {"restarts": 20000, "conflicts": 530036, "decisions": 1071321, "propagations": 1798831325}}
+{"sec": 2501.91, "frame": "2-00002", "result": null, "stats": {"restarts": 20799, "conflicts": 540037, "decisions": 1101746, "propagations": 1869422187}}
+{"sec": 2521.14, "frame": "2-00002", "result": null, "stats": {"restarts": 21428, "conflicts": 550038, "decisions": 1127361, "propagations": 1896115633}}
+{"sec": 2535.66, "frame": "2-00002", "result": null, "stats": {"restarts": 22067, "conflicts": 560038, "decisions": 1152077, "propagations": 1921998982}}
+{"sec": 2552.38, "frame": "2-00002", "result": null, "stats": {"restarts": 23044, "conflicts": 570038, "decisions": 1184513, "propagations": 1950748538}}
+{"sec": 2569.06, "frame": "2-00002", "result": null, "stats": {"restarts": 23743, "conflicts": 580040, "decisions": 1209798, "propagations": 1976079595}}
+{"sec": 2587.22, "frame": "2-00002", "result": null, "stats": {"restarts": 24027, "conflicts": 590040, "decisions": 1227570, "propagations": 2004640681}}
+{"sec": 2618.2, "frame": "2-00002", "result": null, "stats": {"restarts": 24030, "conflicts": 600040, "decisions": 1238211, "propagations": 2035542101}}
+{"sec": 2645.39, "frame": "2-00002", "result": null, "stats": {"restarts": 24060, "conflicts": 610040, "decisions": 1249885, "propagations": 2062922778}}
+{"sec": 2649.25, "frame": "2-00002", "result": null, "stats": {"restarts": 24063, "conflicts": 610541, "decisions": 1250576, "propagations": 2064407129}}
+{"sec": 2652.39, "frame": "2-00002", "result": null, "stats": {"restarts": 24063, "conflicts": 611042, "decisions": 1251177, "propagations": 2065669922}}
+{"sec": 2657.42, "frame": "2-00002", "result": null, "stats": {"restarts": 24077, "conflicts": 611543, "decisions": 1251980, "propagations": 2067392304}}
+{"sec": 2668.64, "frame": "2-00002", "result": null, "stats": {"restarts": 24087, "conflicts": 612044, "decisions": 1252752, "propagations": 2068878304}}
+{"sec": 2672.77, "frame": "2-00002", "result": null, "stats": {"restarts": 24102, "conflicts": 612544, "decisions": 1253535, "propagations": 2070649208}}
+{"sec": 2676.58, "frame": "2-00002", "result": null, "stats": {"restarts": 24102, "conflicts": 613049, "decisions": 1254099, "propagations": 2072370281}}
+{"sec": 2679.47, "frame": "2-00002", "result": null, "stats": {"restarts": 24121, "conflicts": 613552, "decisions": 1255037, "propagations": 2074028702}}
+{"sec": 2682.03, "frame": "2-00002", "result": null, "stats": {"restarts": 24121, "conflicts": 614053, "decisions": 1255571, "propagations": 2075435665}}
+{"sec": 2685.44, "frame": "2-00002", "result": null, "stats": {"restarts": 24125, "conflicts": 614553, "decisions": 1256194, "propagations": 2076704846}}
+{"sec": 2686.42, "frame": "2-00002", "basis": [21845, 10922], "time": 1797980271.8255243, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 614553}
+{"sec": 2686.42, "frame": "2-00003", "budget": 10000000}
+{"sec": 2718.64, "encoded": "2-00003", "variables": 190009, "clauses": 8145685}
+{"sec": 2819.28, "frame": "2-00003", "result": null, "stats": {"restarts": 22, "conflicts": 10000, "decisions": 16188, "propagations": 43216206}}
+{"sec": 2914.91, "frame": "2-00003", "result": null, "stats": {"restarts": 61, "conflicts": 20000, "decisions": 28711, "propagations": 77788153}}
+{"sec": 2953.99, "frame": "2-00003", "result": null, "stats": {"restarts": 128, "conflicts": 30000, "decisions": 40876, "propagations": 104233358}}
+{"sec": 3029.8, "frame": "2-00003", "result": null, "stats": {"restarts": 320, "conflicts": 40000, "decisions": 55302, "propagations": 138780308}}
+{"sec": 3050.25, "frame": "2-00003", "result": null, "stats": {"restarts": 438, "conflicts": 50001, "decisions": 68695, "propagations": 164291039}}
+{"sec": 3109.3, "frame": "2-00003", "result": null, "stats": {"restarts": 619, "conflicts": 60003, "decisions": 82281, "propagations": 192235203}}
+{"sec": 3143.03, "frame": "2-00003", "result": null, "stats": {"restarts": 666, "conflicts": 70003, "decisions": 93855, "propagations": 215990546}}
+{"sec": 3229.66, "frame": "2-00003", "result": null, "stats": {"restarts": 1017, "conflicts": 80003, "decisions": 111207, "propagations": 256243829}}
+{"sec": 3268.53, "frame": "2-00003", "result": null, "stats": {"restarts": 1079, "conflicts": 90003, "decisions": 123249, "propagations": 279549235}}
+{"sec": 3297.06, "frame": "2-00003", "result": null, "stats": {"restarts": 1353, "conflicts": 100005, "decisions": 138416, "propagations": 305238196}}
+{"sec": 3337.08, "frame": "2-00003", "result": null, "stats": {"restarts": 1558, "conflicts": 110010, "decisions": 151576, "propagations": 329850965}}
+{"sec": 3417.62, "frame": "2-00003", "result": null, "stats": {"restarts": 1963, "conflicts": 120010, "decisions": 167666, "propagations": 370958814}}
+{"sec": 3448.41, "frame": "2-00003", "result": null, "stats": {"restarts": 2197, "conflicts": 130010, "decisions": 181074, "propagations": 396550956}}
+{"sec": 3474.61, "frame": "2-00003", "result": null, "stats": {"restarts": 2337, "conflicts": 140013, "decisions": 193198, "propagations": 422408176}}
+{"sec": 3498.39, "frame": "2-00003", "result": null, "stats": {"restarts": 2632, "conflicts": 150013, "decisions": 207466, "propagations": 449537423}}
+{"sec": 3519.86, "frame": "2-00003", "result": null, "stats": {"restarts": 2749, "conflicts": 160013, "decisions": 219512, "propagations": 476266230}}
+{"sec": 3539.44, "frame": "2-00003", "result": null, "stats": {"restarts": 2899, "conflicts": 170014, "decisions": 231854, "propagations": 497778693}}
+{"sec": 3603.89, "frame": "2-00003", "result": null, "stats": {"restarts": 2947, "conflicts": 180015, "decisions": 243263, "propagations": 542499053}}
+{"sec": 3623.92, "frame": "2-00003", "result": null, "stats": {"restarts": 3173, "conflicts": 190015, "decisions": 256450, "propagations": 566081952}}
+{"sec": 3642.94, "frame": "2-00003", "result": null, "stats": {"restarts": 3271, "conflicts": 200015, "decisions": 268120, "propagations": 588134742}}
+{"sec": 3652.7, "frame": "2-00003", "result": false, "stats": {"restarts": 3304, "conflicts": 203358, "decisions": 272129, "propagations": 596864630}}
+{"sec": 3656.91, "frame": "2-00003", "proof": "proof-2-00003-1797981238113066200.drat.gz", "conflicts": 203358}
+{"sec": 4032.92, "frame": "2-00003", "basis": [5461, 10922], "time": 1797981618.2226999, "method": "CaDiCaL195", "budget": 10000000, "result": "checked_UNSAT", "reason": "drat_verified", "proof": "proof-2-00003-1797981238113066200.drat.gz", "proof_hash": "4b3393281d163401d6422fcbfc48346febd25e1d1fb5ff16b4eee475427a9d76", "cnf_hash": "5d3ef0038cfc645d293d9be78ba105cc45f647835b373fab1b159c1265f1ce43", "conflicts": 203358}
+{"sec": 4032.97, "frame": "2-00005", "budget": 10000000}
+{"sec": 4052.03, "encoded": "2-00005", "variables": 189330, "clauses": 8183174}
+{"sec": 4100.36, "frame": "2-00005", "result": null, "stats": {"restarts": 119, "conflicts": 10002, "decisions": 21138, "propagations": 44850435}}
+{"sec": 4188.08, "frame": "2-00005", "result": null, "stats": {"restarts": 315, "conflicts": 20004, "decisions": 39488, "propagations": 87571059}}
+{"sec": 4214.91, "frame": "2-00005", "result": null, "stats": {"restarts": 798, "conflicts": 30005, "decisions": 62738, "propagations": 119952467}}
+{"sec": 4297.19, "frame": "2-00005", "result": null, "stats": {"restarts": 1130, "conflicts": 40006, "decisions": 83403, "propagations": 160850548}}
+{"sec": 4333.14, "frame": "2-00005", "result": null, "stats": {"restarts": 1354, "conflicts": 50006, "decisions": 100796, "propagations": 193481916}}
+{"sec": 4377.08, "frame": "2-00005", "result": null, "stats": {"restarts": 1570, "conflicts": 60007, "decisions": 119897, "propagations": 238255634}}
+{"sec": 4422.56, "frame": "2-00005", "result": null, "stats": {"restarts": 1679, "conflicts": 70008, "decisions": 136099, "propagations": 287423765}}
+{"sec": 4505.16, "frame": "2-00005", "result": null, "stats": {"restarts": 1774, "conflicts": 80009, "decisions": 151273, "propagations": 353034607}}
+{"sec": 4544.62, "frame": "2-00005", "result": null, "stats": {"restarts": 1917, "conflicts": 90009, "decisions": 167443, "propagations": 395075325}}
+{"sec": 4576.58, "frame": "2-00005", "result": null, "stats": {"restarts": 2303, "conflicts": 100009, "decisions": 190735, "propagations": 431766482}}
+{"sec": 4632.36, "frame": "2-00005", "result": null, "stats": {"restarts": 2486, "conflicts": 110012, "decisions": 210902, "propagations": 483581884}}
+{"sec": 4714.92, "frame": "2-00005", "result": null, "stats": {"restarts": 2966, "conflicts": 120015, "decisions": 236999, "propagations": 563563879}}
+{"sec": 4752.17, "frame": "2-00005", "result": null, "stats": {"restarts": 3218, "conflicts": 130017, "decisions": 256809, "propagations": 611350702}}
+{"sec": 4798.36, "frame": "2-00005", "result": null, "stats": {"restarts": 3532, "conflicts": 140017, "decisions": 279042, "propagations": 665263651}}
+{"sec": 4839.59, "frame": "2-00005", "result": null, "stats": {"restarts": 3888, "conflicts": 150018, "decisions": 301563, "propagations": 718309143}}
+{"sec": 4874.47, "frame": "2-00005", "result": null, "stats": {"restarts": 4235, "conflicts": 160021, "decisions": 322973, "propagations": 768899132}}
+{"sec": 4916.83, "frame": "2-00005", "result": null, "stats": {"restarts": 4652, "conflicts": 170022, "decisions": 348302, "propagations": 821228764}}
+{"sec": 5009.69, "frame": "2-00005", "result": null, "stats": {"restarts": 4864, "conflicts": 180025, "decisions": 368601, "propagations": 912465150}}
+{"sec": 5046.64, "frame": "2-00005", "result": null, "stats": {"restarts": 5214, "conflicts": 190026, "decisions": 390600, "propagations": 956592397}}
+{"sec": 5077.09, "frame": "2-00005", "result": null, "stats": {"restarts": 5584, "conflicts": 200028, "decisions": 411621, "propagations": 998097569}}
+{"sec": 5100.03, "frame": "2-00005", "result": null, "stats": {"restarts": 6634, "conflicts": 210028, "decisions": 445442, "propagations": 1031056273}}
+{"sec": 5130.41, "frame": "2-00005", "result": null, "stats": {"restarts": 7324, "conflicts": 220028, "decisions": 473457, "propagations": 1069686811}}
+{"sec": 5182.42, "frame": "2-00005", "result": null, "stats": {"restarts": 7626, "conflicts": 230028, "decisions": 496802, "propagations": 1121037295}}
+{"sec": 5222.49, "frame": "2-00005", "result": null, "stats": {"restarts": 7981, "conflicts": 240029, "decisions": 518638, "propagations": 1165821921}}
+{"sec": 5252.94, "frame": "2-00005", "result": null, "stats": {"restarts": 8574, "conflicts": 250029, "decisions": 542849, "propagations": 1200661188}}
+{"sec": 5317.3, "frame": "2-00005", "result": null, "stats": {"restarts": 9275, "conflicts": 260029, "decisions": 568611, "propagations": 1269934379}}
+{"sec": 5319.17, "frame": "2-00005", "result": null, "stats": {"restarts": 9365, "conflicts": 260529, "decisions": 570895, "propagations": 1271532295}}
+{"sec": 5324.67, "frame": "2-00005", "result": null, "stats": {"restarts": 9385, "conflicts": 261029, "decisions": 571726, "propagations": 1272590761}}
+{"sec": 5326.14, "frame": "2-00005", "result": null, "stats": {"restarts": 9440, "conflicts": 261529, "decisions": 573432, "propagations": 1274266784}}
+{"sec": 5328.17, "frame": "2-00005", "result": null, "stats": {"restarts": 9523, "conflicts": 262030, "decisions": 575820, "propagations": 1275897058}}
+{"sec": 5329.72, "frame": "2-00005", "result": null, "stats": {"restarts": 9557, "conflicts": 262530, "decisions": 576988, "propagations": 1277379315}}
+{"sec": 5331.11, "frame": "2-00005", "result": null, "stats": {"restarts": 9600, "conflicts": 263031, "decisions": 578278, "propagations": 1278709112}}
+{"sec": 5333.02, "frame": "2-00005", "result": null, "stats": {"restarts": 9681, "conflicts": 263536, "decisions": 580272, "propagations": 1280302056}}
+{"sec": 5334.81, "frame": "2-00005", "result": null, "stats": {"restarts": 9690, "conflicts": 264036, "decisions": 581027, "propagations": 1281975633}}
+{"sec": 5336.39, "frame": "2-00005", "result": null, "stats": {"restarts": 9721, "conflicts": 264536, "decisions": 582242, "propagations": 1283442155}}
+{"sec": 5337.94, "frame": "2-00005", "result": null, "stats": {"restarts": 9827, "conflicts": 265039, "decisions": 584841, "propagations": 1284949975}}
+{"sec": 5339.14, "frame": "2-00005", "result": null, "stats": {"restarts": 9938, "conflicts": 265544, "decisions": 587635, "propagations": 1286681194}}
+{"sec": 5340.81, "frame": "2-00005", "result": null, "stats": {"restarts": 9962, "conflicts": 266044, "decisions": 588684, "propagations": 1288276280}}
+{"sec": 5342.56, "frame": "2-00005", "result": null, "stats": {"restarts": 10068, "conflicts": 266545, "decisions": 591408, "propagations": 1290099522}}
+{"sec": 5343.81, "frame": "2-00005", "result": null, "stats": {"restarts": 10187, "conflicts": 267046, "decisions": 595017, "propagations": 1292176922}}
+{"sec": 5344.62, "frame": "2-00005", "result": null, "stats": {"restarts": 10277, "conflicts": 267548, "decisions": 597724, "propagations": 1293911258}}
+{"sec": 5346.05, "frame": "2-00005", "result": null, "stats": {"restarts": 10400, "conflicts": 268048, "decisions": 601607, "propagations": 1296056808}}
+{"sec": 5347.77, "frame": "2-00005", "result": null, "stats": {"restarts": 10495, "conflicts": 268549, "decisions": 604388, "propagations": 1297742820}}
+{"sec": 5349.64, "frame": "2-00005", "result": null, "stats": {"restarts": 10606, "conflicts": 269050, "decisions": 607604, "propagations": 1299616553}}
+{"sec": 5351.06, "frame": "2-00005", "result": null, "stats": {"restarts": 10724, "conflicts": 269551, "decisions": 611134, "propagations": 1301496039}}
+{"sec": 5352.7, "frame": "2-00005", "result": null, "stats": {"restarts": 10849, "conflicts": 270051, "decisions": 614834, "propagations": 1303375704}}
+{"sec": 5354.17, "frame": "2-00005", "result": null, "stats": {"restarts": 10957, "conflicts": 270552, "decisions": 618063, "propagations": 1305174041}}
+{"sec": 5355.67, "frame": "2-00005", "result": null, "stats": {"restarts": 11064, "conflicts": 271054, "decisions": 621434, "propagations": 1307037757}}
+{"sec": 5357.61, "frame": "2-00005", "result": null, "stats": {"restarts": 11179, "conflicts": 271555, "decisions": 624978, "propagations": 1309121779}}
+{"sec": 5359.47, "frame": "2-00005", "result": null, "stats": {"restarts": 11287, "conflicts": 272056, "decisions": 628282, "propagations": 1311023935}}
+{"sec": 5360.91, "frame": "2-00005", "result": null, "stats": {"restarts": 11404, "conflicts": 272556, "decisions": 631924, "propagations": 1312987276}}
+{"sec": 5362.53, "frame": "2-00005", "result": null, "stats": {"restarts": 11524, "conflicts": 273057, "decisions": 635534, "propagations": 1315015613}}
+{"sec": 5364.84, "frame": "2-00005", "result": null, "stats": {"restarts": 11643, "conflicts": 273560, "decisions": 639013, "propagations": 1316933564}}
+{"sec": 5365.97, "frame": "2-00005", "result": null, "stats": {"restarts": 11709, "conflicts": 274062, "decisions": 641280, "propagations": 1318444273}}
+{"sec": 5367.97, "frame": "2-00005", "result": null, "stats": {"restarts": 11801, "conflicts": 274562, "decisions": 643960, "propagations": 1320192552}}
+{"sec": 5379.05, "frame": "2-00005", "result": null, "stats": {"restarts": 11928, "conflicts": 275063, "decisions": 647461, "propagations": 1326081032}}
+{"sec": 5379.5, "frame": "2-00005", "basis": [5461, 19114], "time": 1797982964.9059126, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 275063}
+{"sec": 5379.52, "frame": "2-00011", "budget": 10000000}
+{"sec": 5396.34, "encoded": "2-00011", "variables": 189060, "clauses": 8166157}
+{"sec": 5450.39, "frame": "2-00011", "result": null, "stats": {"restarts": 108, "conflicts": 10001, "decisions": 20485, "propagations": 56985982}}
+{"sec": 5524.84, "frame": "2-00011", "result": null, "stats": {"restarts": 193, "conflicts": 20002, "decisions": 37926, "propagations": 108595973}}
+{"sec": 5563.12, "frame": "2-00011", "result": null, "stats": {"restarts": 308, "conflicts": 30002, "decisions": 55484, "propagations": 153268460}}
+{"sec": 5626.19, "frame": "2-00011", "result": null, "stats": {"restarts": 488, "conflicts": 40002, "decisions": 72036, "propagations": 214749614}}
+{"sec": 5659.86, "frame": "2-00011", "result": null, "stats": {"restarts": 649, "conflicts": 50002, "decisions": 88552, "propagations": 265881478}}
+{"sec": 5701.72, "frame": "2-00011", "result": null, "stats": {"restarts": 802, "conflicts": 60003, "decisions": 102907, "propagations": 320653929}}
+{"sec": 5734.77, "frame": "2-00011", "result": null, "stats": {"restarts": 1008, "conflicts": 70005, "decisions": 117443, "propagations": 373833620}}
+{"sec": 5799.91, "frame": "2-00011", "result": null, "stats": {"restarts": 1220, "conflicts": 80010, "decisions": 133295, "propagations": 448582336}}
+{"sec": 5832.19, "frame": "2-00011", "result": null, "stats": {"restarts": 1482, "conflicts": 90010, "decisions": 150131, "propagations": 497006363}}
+{"sec": 5863.19, "frame": "2-00011", "result": null, "stats": {"restarts": 1774, "conflicts": 100010, "decisions": 168358, "propagations": 542991576}}
+{"sec": 5903.61, "frame": "2-00011", "result": null, "stats": {"restarts": 2004, "conflicts": 110010, "decisions": 185138, "propagations": 594470445}}
+{"sec": 5970.94, "frame": "2-00011", "result": null, "stats": {"restarts": 2303, "conflicts": 120010, "decisions": 201924, "propagations": 677133847}}
+{"sec": 6007.02, "frame": "2-00011", "result": null, "stats": {"restarts": 2632, "conflicts": 130013, "decisions": 219488, "propagations": 730498151}}
+{"sec": 6047.44, "frame": "2-00011", "result": null, "stats": {"restarts": 2798, "conflicts": 140013, "decisions": 234183, "propagations": 782050072}}
+{"sec": 6075.58, "frame": "2-00011", "result": null, "stats": {"restarts": 3063, "conflicts": 150015, "decisions": 250842, "propagations": 824107156}}
+{"sec": 6099.31, "frame": "2-00011", "result": null, "stats": {"restarts": 3795, "conflicts": 160019, "decisions": 277963, "propagations": 864602399}}
+{"sec": 6125.91, "frame": "2-00011", "result": null, "stats": {"restarts": 3996, "conflicts": 170021, "decisions": 292199, "propagations": 914335341}}
+{"sec": 6182.53, "frame": "2-00011", "result": null, "stats": {"restarts": 4262, "conflicts": 180022, "decisions": 308271, "propagations": 1006178662}}
+{"sec": 6210.91, "frame": "2-00011", "result": null, "stats": {"restarts": 4512, "conflicts": 190025, "decisions": 324515, "propagations": 1054630580}}
+{"sec": 6236.58, "frame": "2-00011", "result": null, "stats": {"restarts": 4725, "conflicts": 200027, "decisions": 338926, "propagations": 1103445900}}
+{"sec": 6267.24, "frame": "2-00011", "result": null, "stats": {"restarts": 5018, "conflicts": 210030, "decisions": 353657, "propagations": 1157079627}}
+{"sec": 6299.34, "frame": "2-00011", "result": null, "stats": {"restarts": 5345, "conflicts": 220031, "decisions": 370395, "propagations": 1209564974}}
+{"sec": 6332.97, "frame": "2-00011", "result": null, "stats": {"restarts": 5556, "conflicts": 230031, "decisions": 384500, "propagations": 1265571028}}
+{"sec": 6362.59, "frame": "2-00011", "result": null, "stats": {"restarts": 5775, "conflicts": 240033, "decisions": 398501, "propagations": 1315614222}}
+{"sec": 6388.94, "frame": "2-00011", "result": null, "stats": {"restarts": 5926, "conflicts": 250034, "decisions": 411733, "propagations": 1364727190}}
+{"sec": 6440.49, "frame": "2-00011", "result": null, "stats": {"restarts": 6298, "conflicts": 260036, "decisions": 429471, "propagations": 1461961174}}
+{"sec": 6470.19, "frame": "2-00011", "result": null, "stats": {"restarts": 6448, "conflicts": 270037, "decisions": 442231, "propagations": 1516252088}}
+{"sec": 6506.59, "frame": "2-00011", "result": null, "stats": {"restarts": 6831, "conflicts": 280037, "decisions": 458968, "propagations": 1577303124}}
+{"sec": 6538.22, "frame": "2-00011", "result": null, "stats": {"restarts": 7135, "conflicts": 290038, "decisions": 473604, "propagations": 1630207939}}
+{"sec": 6568.03, "frame": "2-00011", "result": null, "stats": {"restarts": 7407, "conflicts": 300038, "decisions": 488259, "propagations": 1684575833}}
+{"sec": 6599.02, "frame": "2-00011", "result": null, "stats": {"restarts": 7752, "conflicts": 310040, "decisions": 503228, "propagations": 1737125532}}
+{"sec": 6630.75, "frame": "2-00011", "result": null, "stats": {"restarts": 7988, "conflicts": 320042, "decisions": 517576, "propagations": 1791203976}}
+{"sec": 6667.16, "frame": "2-00011", "result": null, "stats": {"restarts": 8311, "conflicts": 330043, "decisions": 532460, "propagations": 1850456427}}
+{"sec": 6668.59, "frame": "2-00011", "result": null, "stats": {"restarts": 8335, "conflicts": 330544, "decisions": 533174, "propagations": 1853086900}}
+{"sec": 6670.09, "frame": "2-00011", "result": null, "stats": {"restarts": 8347, "conflicts": 331044, "decisions": 533823, "propagations": 1855562980}}
+{"sec": 6671.5, "frame": "2-00011", "result": null, "stats": {"restarts": 8351, "conflicts": 331545, "decisions": 534415, "propagations": 1858381574}}
+{"sec": 6672.72, "frame": "2-00011", "result": null, "stats": {"restarts": 8366, "conflicts": 332052, "decisions": 535191, "propagations": 1860700981}}
+{"sec": 6674.06, "frame": "2-00011", "result": null, "stats": {"restarts": 8396, "conflicts": 332556, "decisions": 536149, "propagations": 1863234785}}
+{"sec": 6675.3, "frame": "2-00011", "result": null, "stats": {"restarts": 8402, "conflicts": 333056, "decisions": 536761, "propagations": 1865593798}}
+{"sec": 6676.61, "frame": "2-00011", "result": null, "stats": {"restarts": 8419, "conflicts": 333558, "decisions": 537486, "propagations": 1867770256}}
+{"sec": 6678.03, "frame": "2-00011", "result": null, "stats": {"restarts": 8440, "conflicts": 334058, "decisions": 538442, "propagations": 1870091675}}
+{"sec": 6704.03, "frame": "2-00011", "result": null, "stats": {"restarts": 8452, "conflicts": 334560, "decisions": 539123, "propagations": 1926819001}}
+{"sec": 6705.45, "frame": "2-00011", "result": null, "stats": {"restarts": 8470, "conflicts": 335062, "decisions": 539876, "propagations": 1929562171}}
+{"sec": 6706.94, "frame": "2-00011", "result": null, "stats": {"restarts": 8512, "conflicts": 335565, "decisions": 540945, "propagations": 1932294114}}
+{"sec": 6708.2, "frame": "2-00011", "result": null, "stats": {"restarts": 8530, "conflicts": 336068, "decisions": 541838, "propagations": 1934478658}}
+{"sec": 6709.62, "frame": "2-00011", "result": null, "stats": {"restarts": 8609, "conflicts": 336571, "decisions": 543535, "propagations": 1937065863}}
+{"sec": 6711.14, "frame": "2-00011", "result": null, "stats": {"restarts": 8647, "conflicts": 337071, "decisions": 544631, "propagations": 1939637332}}
+{"sec": 6712.64, "frame": "2-00011", "result": null, "stats": {"restarts": 8686, "conflicts": 337571, "decisions": 545742, "propagations": 1942286874}}
+{"sec": 6714.0, "frame": "2-00011", "result": null, "stats": {"restarts": 8712, "conflicts": 338075, "decisions": 546655, "propagations": 1944702746}}
+{"sec": 6715.33, "frame": "2-00011", "result": null, "stats": {"restarts": 8754, "conflicts": 338578, "decisions": 547540, "propagations": 1947149685}}
+{"sec": 6716.92, "frame": "2-00011", "result": null, "stats": {"restarts": 8849, "conflicts": 339078, "decisions": 550373, "propagations": 1949628915}}
+{"sec": 6718.44, "frame": "2-00011", "result": null, "stats": {"restarts": 8874, "conflicts": 339579, "decisions": 551238, "propagations": 1951970582}}
+{"sec": 6718.72, "frame": "2-00011", "basis": [17749, 21162], "time": 1797984304.1468434, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 339579}
+{"sec": 6718.72, "frame": "1-00001", "budget": 10000000}
+{"sec": 6736.45, "encoded": "1-00001", "variables": 309400, "clauses": 16652995}
+{"sec": 6770.3, "frame": "1-00001", "result": null, "stats": {"restarts": 147, "conflicts": 10004, "decisions": 19662, "propagations": 46526009}}
+{"sec": 6827.16, "frame": "1-00001", "result": null, "stats": {"restarts": 159, "conflicts": 20004, "decisions": 31541, "propagations": 90334383}}
+{"sec": 6842.31, "frame": "1-00001", "result": null, "stats": {"restarts": 212, "conflicts": 30006, "decisions": 44835, "propagations": 127200183}}
+{"sec": 6895.06, "frame": "1-00001", "result": null, "stats": {"restarts": 464, "conflicts": 40006, "decisions": 64109, "propagations": 178381153}}
+{"sec": 6907.78, "frame": "1-00001", "result": null, "stats": {"restarts": 725, "conflicts": 50007, "decisions": 82527, "propagations": 208211298}}
+{"sec": 6925.81, "frame": "1-00001", "result": null, "stats": {"restarts": 822, "conflicts": 60008, "decisions": 96105, "propagations": 235701838}}
+{"sec": 6937.42, "frame": "1-00001", "result": null, "stats": {"restarts": 953, "conflicts": 70009, "decisions": 110768, "propagations": 263868144}}
+{"sec": 6986.92, "frame": "1-00001", "result": null, "stats": {"restarts": 1095, "conflicts": 80009, "decisions": 125300, "propagations": 308859243}}
+{"sec": 6999.12, "frame": "1-00001", "result": null, "stats": {"restarts": 1317, "conflicts": 90010, "decisions": 140953, "propagations": 339273656}}
+{"sec": 7008.2, "frame": "1-00001", "result": null, "stats": {"restarts": 1547, "conflicts": 100010, "decisions": 156992, "propagations": 368995348}}
+{"sec": 7029.56, "frame": "1-00001", "result": null, "stats": {"restarts": 1850, "conflicts": 110010, "decisions": 174735, "propagations": 403448574}}
+{"sec": 7040.91, "frame": "1-00001", "result": null, "stats": {"restarts": 2076, "conflicts": 120010, "decisions": 189778, "propagations": 432755654}}
+{"sec": 7079.12, "frame": "1-00001", "result": null, "stats": {"restarts": 2179, "conflicts": 130010, "decisions": 203221, "propagations": 474439813}}
+{"sec": 7087.92, "frame": "1-00001", "result": null, "stats": {"restarts": 2245, "conflicts": 140010, "decisions": 217010, "propagations": 496719556}}
+{"sec": 7104.75, "frame": "1-00001", "result": null, "stats": {"restarts": 2356, "conflicts": 150011, "decisions": 230894, "propagations": 522850883}}
+{"sec": 7111.45, "frame": "1-00001", "result": null, "stats": {"restarts": 2496, "conflicts": 160011, "decisions": 245203, "propagations": 546051357}}
+{"sec": 7120.59, "frame": "1-00001", "result": null, "stats": {"restarts": 2630, "conflicts": 170012, "decisions": 258586, "propagations": 569213241}}
+{"sec": 7135.42, "frame": "1-00001", "result": null, "stats": {"restarts": 3062, "conflicts": 180015, "decisions": 278290, "propagations": 597506578}}
+{"sec": 7177.34, "frame": "1-00001", "result": null, "stats": {"restarts": 3463, "conflicts": 190016, "decisions": 298274, "propagations": 642452648}}
+{"sec": 7185.19, "frame": "1-00001", "result": null, "stats": {"restarts": 3613, "conflicts": 200020, "decisions": 312624, "propagations": 666311577}}
+{"sec": 7195.03, "frame": "1-00001", "result": null, "stats": {"restarts": 3729, "conflicts": 210020, "decisions": 325637, "propagations": 690009643}}
+{"sec": 7202.38, "frame": "1-00001", "result": null, "stats": {"restarts": 3801, "conflicts": 220021, "decisions": 338780, "propagations": 714033321}}
+{"sec": 7220.36, "frame": "1-00001", "result": null, "stats": {"restarts": 4102, "conflicts": 230022, "decisions": 355045, "propagations": 741948828}}
+{"sec": 7229.56, "frame": "1-00001", "result": null, "stats": {"restarts": 4338, "conflicts": 240023, "decisions": 370677, "propagations": 768410759}}
+{"sec": 7241.39, "frame": "1-00001", "result": null, "stats": {"restarts": 4660, "conflicts": 250023, "decisions": 387509, "propagations": 795368620}}
+{"sec": 7280.92, "frame": "1-00001", "result": null, "stats": {"restarts": 4918, "conflicts": 260024, "decisions": 402368, "propagations": 843155234}}
+{"sec": 7291.86, "frame": "1-00001", "result": null, "stats": {"restarts": 5103, "conflicts": 270026, "decisions": 416195, "propagations": 868593726}}
+{"sec": 7307.49, "frame": "1-00001", "result": null, "stats": {"restarts": 5319, "conflicts": 280028, "decisions": 430382, "propagations": 896157831}}
+{"sec": 7318.59, "frame": "1-00001", "result": null, "stats": {"restarts": 5590, "conflicts": 290030, "decisions": 446105, "propagations": 922100572}}
+{"sec": 7327.02, "frame": "1-00001", "result": null, "stats": {"restarts": 5942, "conflicts": 300030, "decisions": 462764, "propagations": 947280447}}
+{"sec": 7335.49, "frame": "1-00001", "result": null, "stats": {"restarts": 5998, "conflicts": 310030, "decisions": 474284, "propagations": 970776710}}
+{"sec": 7346.64, "frame": "1-00001", "result": null, "stats": {"restarts": 6296, "conflicts": 320030, "decisions": 489447, "propagations": 996208191}}
+{"sec": 7363.58, "frame": "1-00001", "result": null, "stats": {"restarts": 6694, "conflicts": 330037, "decisions": 506105, "propagations": 1024932156}}
+{"sec": 7375.05, "frame": "1-00001", "result": null, "stats": {"restarts": 6828, "conflicts": 340037, "decisions": 518547, "propagations": 1049458127}}
+{"sec": 7416.39, "frame": "1-00001", "result": null, "stats": {"restarts": 6947, "conflicts": 350039, "decisions": 530781, "propagations": 1101077586}}
+{"sec": 7425.47, "frame": "1-00001", "result": null, "stats": {"restarts": 7217, "conflicts": 360039, "decisions": 545520, "propagations": 1126571195}}
+{"sec": 7436.41, "frame": "1-00001", "result": null, "stats": {"restarts": 7384, "conflicts": 370041, "decisions": 558828, "propagations": 1151311746}}
+{"sec": 7445.42, "frame": "1-00001", "result": null, "stats": {"restarts": 7508, "conflicts": 380041, "decisions": 572040, "propagations": 1176208787}}
+{"sec": 7463.24, "frame": "1-00001", "result": null, "stats": {"restarts": 7745, "conflicts": 390042, "decisions": 586199, "propagations": 1204518849}}
+{"sec": 7474.2, "frame": "1-00001", "result": null, "stats": {"restarts": 7873, "conflicts": 400042, "decisions": 598793, "propagations": 1229218314}}
+{"sec": 7483.88, "frame": "1-00001", "result": null, "stats": {"restarts": 8122, "conflicts": 410047, "decisions": 613653, "propagations": 1254713039}}
+{"sec": 7495.7, "frame": "1-00001", "result": null, "stats": {"restarts": 8412, "conflicts": 420047, "decisions": 628531, "propagations": 1280867121}}
+{"sec": 7504.77, "frame": "1-00001", "result": null, "stats": {"restarts": 8506, "conflicts": 430048, "decisions": 641067, "propagations": 1306395740}}
+{"sec": 7513.25, "frame": "1-00001", "result": null, "stats": {"restarts": 8576, "conflicts": 440049, "decisions": 653216, "propagations": 1329773199}}
+{"sec": 7556.92, "frame": "1-00001", "result": null, "stats": {"restarts": 8688, "conflicts": 450052, "decisions": 665297, "propagations": 1383231803}}
+{"sec": 7573.55, "frame": "1-00001", "result": false, "stats": {"restarts": 8735, "conflicts": 459081, "decisions": 676081, "propagations": 1408142972}}
+{"sec": 7579.09, "frame": "1-00001", "proof": "proof-1-00001-1797985158986585500.drat.gz", "conflicts": 459081}
+{"sec": 7916.66, "frame": "1-00001", "basis": [21845], "time": 1797985502.0987964, "method": "CaDiCaL195", "budget": 10000000, "result": "checked_UNSAT", "reason": "drat_verified", "proof": "proof-1-00001-1797985158986585500.drat.gz", "proof_hash": "fe72c748e9944bb41f17693b8d0e8d6139a527c0dc7fb3284f1687156f5ce2f6", "cnf_hash": "31f1fa1cc40ae8384c1ba80c03922f830f5961e0e77ae66284616c588513d2a7", "conflicts": 459081}
+{"sec": 7916.66, "frame": "1-00002", "budget": 10000000}
+{"sec": 7935.02, "encoded": "1-00002", "variables": 309044, "clauses": 16622364}
+{"sec": 7976.28, "frame": "1-00002", "result": null, "stats": {"restarts": 88, "conflicts": 10000, "decisions": 21019, "propagations": 55130440}}
+{"sec": 8045.69, "frame": "1-00002", "result": null, "stats": {"restarts": 135, "conflicts": 20000, "decisions": 35982, "propagations": 116981145}}
+{"sec": 8064.78, "frame": "1-00002", "result": null, "stats": {"restarts": 217, "conflicts": 30001, "decisions": 50527, "propagations": 158144440}}
+{"sec": 8116.55, "frame": "1-00002", "result": null, "stats": {"restarts": 297, "conflicts": 40001, "decisions": 63186, "propagations": 202967978}}
+{"sec": 8137.78, "frame": "1-00002", "result": null, "stats": {"restarts": 509, "conflicts": 50006, "decisions": 81281, "propagations": 246595624}}
+{"sec": 8165.95, "frame": "1-00002", "result": null, "stats": {"restarts": 635, "conflicts": 60008, "decisions": 96973, "propagations": 289743793}}
+{"sec": 8181.11, "frame": "1-00002", "result": null, "stats": {"restarts": 723, "conflicts": 70008, "decisions": 109556, "propagations": 323374783}}
+{"sec": 8241.74, "frame": "1-00002", "result": null, "stats": {"restarts": 906, "conflicts": 80008, "decisions": 126622, "propagations": 387389158}}
+{"sec": 8267.91, "frame": "1-00002", "result": null, "stats": {"restarts": 1081, "conflicts": 90010, "decisions": 142947, "propagations": 439255157}}
+{"sec": 8292.17, "frame": "1-00002", "result": null, "stats": {"restarts": 1216, "conflicts": 100012, "decisions": 160240, "propagations": 492074338}}
+{"sec": 8321.66, "frame": "1-00002", "result": null, "stats": {"restarts": 1727, "conflicts": 110014, "decisions": 183498, "propagations": 539892174}}
+{"sec": 8343.28, "frame": "1-00002", "result": null, "stats": {"restarts": 2100, "conflicts": 120015, "decisions": 204554, "propagations": 585036791}}
+{"sec": 8396.08, "frame": "1-00002", "result": null, "stats": {"restarts": 2497, "conflicts": 130015, "decisions": 226759, "propagations": 661117422}}
+{"sec": 8421.36, "frame": "1-00002", "result": null, "stats": {"restarts": 2753, "conflicts": 140015, "decisions": 244136, "propagations": 702640525}}
+{"sec": 8446.3, "frame": "1-00002", "result": null, "stats": {"restarts": 2923, "conflicts": 150020, "decisions": 260185, "propagations": 751865871}}
+{"sec": 8467.75, "frame": "1-00002", "result": null, "stats": {"restarts": 3429, "conflicts": 160022, "decisions": 285147, "propagations": 799746609}}
+{"sec": 8483.77, "frame": "1-00002", "result": null, "stats": {"restarts": 3724, "conflicts": 170024, "decisions": 302492, "propagations": 833243672}}
+{"sec": 8508.49, "frame": "1-00002", "result": null, "stats": {"restarts": 4041, "conflicts": 180026, "decisions": 320015, "propagations": 877911435}}
+{"sec": 8567.91, "frame": "1-00002", "result": null, "stats": {"restarts": 4140, "conflicts": 190027, "decisions": 335278, "propagations": 961013116}}
+{"sec": 8593.59, "frame": "1-00002", "result": null, "stats": {"restarts": 4446, "conflicts": 200027, "decisions": 355656, "propagations": 1015829132}}
+{"sec": 8612.25, "frame": "1-00002", "result": null, "stats": {"restarts": 4777, "conflicts": 210028, "decisions": 374406, "propagations": 1055798979}}
+{"sec": 8632.62, "frame": "1-00002", "result": null, "stats": {"restarts": 4977, "conflicts": 220029, "decisions": 391761, "propagations": 1101328570}}
+{"sec": 8666.14, "frame": "1-00002", "result": null, "stats": {"restarts": 5155, "conflicts": 230030, "decisions": 408603, "propagations": 1157342905}}
+{"sec": 8686.06, "frame": "1-00002", "result": null, "stats": {"restarts": 5349, "conflicts": 240030, "decisions": 424632, "propagations": 1201795350}}
+{"sec": 8701.8, "frame": "1-00002", "result": null, "stats": {"restarts": 5757, "conflicts": 250031, "decisions": 442980, "propagations": 1232822568}}
+{"sec": 8756.27, "frame": "1-00002", "result": null, "stats": {"restarts": 6211, "conflicts": 260031, "decisions": 467127, "propagations": 1318954368}}
+{"sec": 8784.08, "frame": "1-00002", "result": null, "stats": {"restarts": 6813, "conflicts": 270033, "decisions": 492804, "propagations": 1373434589}}
+{"sec": 8814.53, "frame": "1-00002", "result": null, "stats": {"restarts": 7270, "conflicts": 280035, "decisions": 514652, "propagations": 1424321518}}
+{"sec": 8835.06, "frame": "1-00002", "result": null, "stats": {"restarts": 7858, "conflicts": 290035, "decisions": 540283, "propagations": 1464277306}}
+{"sec": 8855.77, "frame": "1-00002", "result": null, "stats": {"restarts": 8287, "conflicts": 300036, "decisions": 562731, "propagations": 1511310466}}
+{"sec": 8880.77, "frame": "1-00002", "result": null, "stats": {"restarts": 8459, "conflicts": 310039, "decisions": 579612, "propagations": 1565222232}}
+{"sec": 8906.38, "frame": "1-00002", "result": null, "stats": {"restarts": 9039, "conflicts": 320043, "decisions": 603933, "propagations": 1616426069}}
+{"sec": 8941.84, "frame": "1-00002", "result": null, "stats": {"restarts": 9532, "conflicts": 330046, "decisions": 628503, "propagations": 1675727645}}
+{"sec": 8969.74, "frame": "1-00002", "result": null, "stats": {"restarts": 9810, "conflicts": 340046, "decisions": 647377, "propagations": 1728572534}}
+{"sec": 9032.66, "frame": "1-00002", "result": null, "stats": {"restarts": 10127, "conflicts": 350050, "decisions": 666853, "propagations": 1838879033}}
+{"sec": 9049.27, "frame": "1-00002", "result": null, "stats": {"restarts": 10224, "conflicts": 360050, "decisions": 680061, "propagations": 1876407423}}
+{"sec": 9072.56, "frame": "1-00002", "result": null, "stats": {"restarts": 10630, "conflicts": 370051, "decisions": 701801, "propagations": 1918779771}}
+{"sec": 9097.74, "frame": "1-00002", "result": null, "stats": {"restarts": 10826, "conflicts": 380052, "decisions": 718448, "propagations": 1972764577}}
+{"sec": 9130.97, "frame": "1-00002", "result": null, "stats": {"restarts": 11146, "conflicts": 390052, "decisions": 738371, "propagations": 2027448479}}
+{"sec": 9149.11, "frame": "1-00002", "result": null, "stats": {"restarts": 11386, "conflicts": 400053, "decisions": 754781, "propagations": 2063228117}}
+{"sec": 9166.64, "frame": "1-00002", "result": null, "stats": {"restarts": 11532, "conflicts": 410055, "decisions": 769063, "propagations": 2101425144}}
+{"sec": 9195.06, "frame": "1-00002", "result": null, "stats": {"restarts": 11822, "conflicts": 420055, "decisions": 787170, "propagations": 2153352461}}
+{"sec": 9213.89, "frame": "1-00002", "result": null, "stats": {"restarts": 12408, "conflicts": 430055, "decisions": 811467, "propagations": 2196060242}}
+{"sec": 9265.45, "frame": "1-00002", "result": null, "stats": {"restarts": 12745, "conflicts": 440056, "decisions": 828401, "propagations": 2284015103}}
+{"sec": 9267.3, "frame": "1-00002", "result": null, "stats": {"restarts": 12769, "conflicts": 440557, "decisions": 829597, "propagations": 2286554193}}
+{"sec": 9268.89, "frame": "1-00002", "result": null, "stats": {"restarts": 12773, "conflicts": 441057, "decisions": 830324, "propagations": 2288985095}}
+{"sec": 9269.94, "frame": "1-00002", "result": null, "stats": {"restarts": 12773, "conflicts": 441558, "decisions": 830906, "propagations": 2290560648}}
+{"sec": 9271.11, "frame": "1-00002", "result": null, "stats": {"restarts": 12786, "conflicts": 442064, "decisions": 831858, "propagations": 2292466722}}
+{"sec": 9272.52, "frame": "1-00002", "result": null, "stats": {"restarts": 12879, "conflicts": 442564, "decisions": 834777, "propagations": 2294965815}}
+{"sec": 9273.36, "frame": "1-00002", "result": null, "stats": {"restarts": 12935, "conflicts": 443065, "decisions": 836346, "propagations": 2296446175}}
+{"sec": 9274.33, "frame": "1-00002", "result": null, "stats": {"restarts": 12935, "conflicts": 443569, "decisions": 836891, "propagations": 2297972948}}
+{"sec": 9275.2, "frame": "1-00002", "result": null, "stats": {"restarts": 12964, "conflicts": 444070, "decisions": 837922, "propagations": 2299517797}}
+{"sec": 9276.27, "frame": "1-00002", "result": null, "stats": {"restarts": 12991, "conflicts": 444573, "decisions": 839057, "propagations": 2301233334}}
+{"sec": 9277.11, "frame": "1-00002", "result": null, "stats": {"restarts": 13062, "conflicts": 445074, "decisions": 840733, "propagations": 2302785721}}
+{"sec": 9278.03, "frame": "1-00002", "result": null, "stats": {"restarts": 13121, "conflicts": 445576, "decisions": 842523, "propagations": 2304574907}}
+{"sec": 9278.92, "frame": "1-00002", "result": null, "stats": {"restarts": 13225, "conflicts": 446077, "decisions": 844796, "propagations": 2306365185}}
+{"sec": 9280.14, "frame": "1-00002", "result": null, "stats": {"restarts": 13302, "conflicts": 446577, "decisions": 847391, "propagations": 2308603587}}
+{"sec": 9281.12, "frame": "1-00002", "result": null, "stats": {"restarts": 13403, "conflicts": 447078, "decisions": 849745, "propagations": 2310466941}}
+{"sec": 9284.16, "frame": "1-00002", "result": null, "stats": {"restarts": 13427, "conflicts": 447579, "decisions": 850658, "propagations": 2311809385}}
+{"sec": 9285.11, "frame": "1-00002", "result": null, "stats": {"restarts": 13459, "conflicts": 448079, "decisions": 852071, "propagations": 2313528967}}
+{"sec": 9286.5, "frame": "1-00002", "result": null, "stats": {"restarts": 13485, "conflicts": 448579, "decisions": 853306, "propagations": 2315666710}}
+{"sec": 9288.12, "frame": "1-00002", "result": null, "stats": {"restarts": 13533, "conflicts": 449080, "decisions": 855142, "propagations": 2318158787}}
+{"sec": 9289.39, "frame": "1-00002", "result": null, "stats": {"restarts": 13561, "conflicts": 449580, "decisions": 856523, "propagations": 2320341147}}
+{"sec": 9290.33, "frame": "1-00002", "result": null, "stats": {"restarts": 13641, "conflicts": 450080, "decisions": 858950, "propagations": 2322220461}}
+{"sec": 9291.55, "frame": "1-00002", "result": null, "stats": {"restarts": 13758, "conflicts": 450580, "decisions": 861756, "propagations": 2324641750}}
+{"sec": 9293.11, "frame": "1-00002", "result": null, "stats": {"restarts": 13863, "conflicts": 451081, "decisions": 864709, "propagations": 2327549634}}
+{"sec": 9294.92, "frame": "1-00002", "result": null, "stats": {"restarts": 13977, "conflicts": 451582, "decisions": 869292, "propagations": 2330827329}}
+{"sec": 9296.69, "frame": "1-00002", "result": null, "stats": {"restarts": 14030, "conflicts": 452082, "decisions": 871186, "propagations": 2334148733}}
+{"sec": 9298.5, "frame": "1-00002", "result": null, "stats": {"restarts": 14060, "conflicts": 452582, "decisions": 872427, "propagations": 2337273487}}
+{"sec": 9300.06, "frame": "1-00002", "result": null, "stats": {"restarts": 14071, "conflicts": 453082, "decisions": 873260, "propagations": 2340012856}}
+{"sec": 9301.34, "frame": "1-00002", "result": null, "stats": {"restarts": 14071, "conflicts": 453582, "decisions": 873828, "propagations": 2342271275}}
+{"sec": 9303.0, "frame": "1-00002", "result": null, "stats": {"restarts": 14081, "conflicts": 454084, "decisions": 874803, "propagations": 2345368430}}
+{"sec": 9304.14, "frame": "1-00002", "result": null, "stats": {"restarts": 14139, "conflicts": 454587, "decisions": 876889, "propagations": 2347385817}}
+{"sec": 9314.81, "frame": "1-00002", "result": null, "stats": {"restarts": 14143, "conflicts": 455087, "decisions": 877444, "propagations": 2354565391}}
+{"sec": 9315.89, "frame": "1-00002", "result": null, "stats": {"restarts": 14181, "conflicts": 455588, "decisions": 878573, "propagations": 2356444230}}
+{"sec": 9316.89, "frame": "1-00002", "result": null, "stats": {"restarts": 14181, "conflicts": 456089, "decisions": 879103, "propagations": 2358090628}}
+{"sec": 9318.12, "frame": "1-00002", "result": null, "stats": {"restarts": 14181, "conflicts": 456589, "decisions": 879679, "propagations": 2360094028}}
+{"sec": 9319.08, "frame": "1-00002", "result": null, "stats": {"restarts": 14181, "conflicts": 457093, "decisions": 880218, "propagations": 2361686895}}
+{"sec": 9319.88, "frame": "1-00002", "result": null, "stats": {"restarts": 14181, "conflicts": 457593, "decisions": 880752, "propagations": 2363127406}}
+{"sec": 9320.83, "frame": "1-00002", "result": null, "stats": {"restarts": 14213, "conflicts": 458093, "decisions": 881839, "propagations": 2364864369}}
+{"sec": 9321.56, "frame": "1-00002", "result": null, "stats": {"restarts": 14213, "conflicts": 458594, "decisions": 882360, "propagations": 2366146561}}
+{"sec": 9322.45, "frame": "1-00002", "result": null, "stats": {"restarts": 14241, "conflicts": 459095, "decisions": 883468, "propagations": 2367764165}}
+{"sec": 9323.38, "frame": "1-00002", "result": null, "stats": {"restarts": 14278, "conflicts": 459595, "decisions": 884572, "propagations": 2369538891}}
+{"sec": 9323.88, "frame": "1-00002", "basis": [5461], "time": 1797986909.327315, "method": "CaDiCaL195", "budget": 10000000, "result": "open", "reason": "deadline", "conflicts": 459595}
+{"sec": 9323.88, "frame": "0-00001", "budget": 10000000}
+{"sec": 9361.56, "encoded": "0-00001", "variables": 548080, "clauses": 32907295}
+{"sec": 9423.52, "frame": "0-00001", "result": null, "stats": {"restarts": 68, "conflicts": 10000, "decisions": 18022, "propagations": 49110398}}
+{"sec": 9529.69, "frame": "0-00001", "result": null, "stats": {"restarts": 205, "conflicts": 20000, "decisions": 32499, "propagations": 95484195}}
+{"sec": 9554.09, "frame": "0-00001", "result": null, "stats": {"restarts": 511, "conflicts": 30001, "decisions": 49368, "propagations": 133151260}}
+{"sec": 9650.33, "frame": "0-00001", "result": null, "stats": {"restarts": 712, "conflicts": 40003, "decisions": 63769, "propagations": 185667594}}
+{"sec": 9682.42, "frame": "0-00001", "result": null, "stats": {"restarts": 1114, "conflicts": 50003, "decisions": 81451, "propagations": 225192637}}
+{"sec": 9703.12, "frame": "0-00001", "result": null, "stats": {"restarts": 1503, "conflicts": 60007, "decisions": 98964, "propagations": 264669734}}
+{"sec": 9723.66, "frame": "0-00001", "result": null, "stats": {"restarts": 1763, "conflicts": 70007, "decisions": 113874, "propagations": 305814376}}
+{"sec": 9829.03, "frame": "0-00001", "result": null, "stats": {"restarts": 1986, "conflicts": 80008, "decisions": 128102, "propagations": 365409415}}
+{"sec": 9853.02, "frame": "0-00001", "result": null, "stats": {"restarts": 2490, "conflicts": 90008, "decisions": 147518, "propagations": 405227288}}
+{"sec": 9882.47, "frame": "0-00001", "result": null, "stats": {"restarts": 2773, "conflicts": 100008, "decisions": 162461, "propagations": 447070583}}
+{"sec": 9933.3, "frame": "0-00001", "result": null, "stats": {"restarts": 2898, "conflicts": 110010, "decisions": 174676, "propagations": 493692534}}
+{"sec": 9954.25, "frame": "0-00001", "result": null, "stats": {"restarts": 3221, "conflicts": 120012, "decisions": 190697, "propagations": 535619144}}
+{"sec": 10050.83, "frame": "0-00001", "result": null, "stats": {"restarts": 3555, "conflicts": 130012, "decisions": 206684, "propagations": 601341231}}
+{"sec": 10081.97, "frame": "0-00001", "result": null, "stats": {"restarts": 3696, "conflicts": 140012, "decisions": 219018, "propagations": 644946604}}
+{"sec": 10105.24, "frame": "0-00001", "result": null, "stats": {"restarts": 3917, "conflicts": 150012, "decisions": 232804, "propagations": 688149232}}
+{"sec": 10123.67, "frame": "0-00001", "result": null, "stats": {"restarts": 4290, "conflicts": 160012, "decisions": 248733, "propagations": 729268868}}
+{"sec": 10146.2, "frame": "0-00001", "result": null, "stats": {"restarts": 4718, "conflicts": 170012, "decisions": 265534, "propagations": 768135534}}
+{"sec": 10189.62, "frame": "0-00001", "result": null, "stats": {"restarts": 5062, "conflicts": 180012, "decisions": 281288, "propagations": 814006101}}
+{"sec": 10291.19, "frame": "0-00001", "result": null, "stats": {"restarts": 5360, "conflicts": 190012, "decisions": 295538, "propagations": 888493895}}
+{"sec": 10319.69, "frame": "0-00001", "result": null, "stats": {"restarts": 5578, "conflicts": 200012, "decisions": 308943, "propagations": 927888130}}
+{"sec": 10340.58, "frame": "0-00001", "result": null, "stats": {"restarts": 5783, "conflicts": 210012, "decisions": 321874, "propagations": 969851236}}
+{"sec": 10362.72, "frame": "0-00001", "result": null, "stats": {"restarts": 5988, "conflicts": 220012, "decisions": 334340, "propagations": 1012440712}}
+{"sec": 10408.64, "frame": "0-00001", "result": null, "stats": {"restarts": 6327, "conflicts": 230015, "decisions": 349275, "propagations": 1061153517}}
+{"sec": 10429.74, "frame": "0-00001", "result": null, "stats": {"restarts": 6742, "conflicts": 240016, "decisions": 365033, "propagations": 1106016143}}
+{"sec": 10458.39, "frame": "0-00001", "result": null, "stats": {"restarts": 7104, "conflicts": 250016, "decisions": 380136, "propagations": 1149578676}}
+{"sec": 10550.53, "frame": "0-00001", "result": null, "stats": {"restarts": 7459, "conflicts": 260016, "decisions": 393816, "propagations": 1228598176}}
+{"sec": 10576.74, "frame": "0-00001", "result": null, "stats": {"restarts": 7546, "conflicts": 270016, "decisions": 405243, "propagations": 1270271665}}
+{"sec": 10617.81, "frame": "0-00001", "result": null, "stats": {"restarts": 7933, "conflicts": 280016, "decisions": 420343, "propagations": 1317822672}}
+{"sec": 10645.11, "frame": "0-00001", "result": null, "stats": {"restarts": 8111, "conflicts": 290016, "decisions": 432473, "propagations": 1359650520}}
+{"sec": 10666.24, "frame": "0-00001", "result": null, "stats": {"restarts": 8179, "conflicts": 300016, "decisions": 443279, "propagations": 1401872122}}
+{"sec": 10683.84, "frame": "0-00001", "result": false, "stats": {"restarts": 8234, "conflicts": 308772, "decisions": 452924, "propagations": 1437718393}}
+{"sec": 10690.44, "frame": "0-00001", "proof": "proof-0-00001-1797988269306675600.drat.gz", "conflicts": 308772}

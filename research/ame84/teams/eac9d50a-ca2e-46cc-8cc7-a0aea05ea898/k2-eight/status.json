@@ -1,0 +1,110 @@
+{
+  "0-00001": {
+    "frame": "0-00001",
+    "basis": [],
+    "time": 1797977585.68396,
+    "result": "open",
+    "method": "screen",
+    "iteration": 1,
+    "stage": "quota",
+    "conflicts": 0,
+    "joint": "limit",
+    "nodes": 10000,
+    "limit": 10000
+  },
+  "1-00001": {
+    "frame": "1-00001",
+    "basis": [
+      21845
+    ],
+    "time": 1797985502.0987964,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "proof": "proof-1-00001-1797985158986585500.drat.gz",
+    "proof_hash": "fe72c748e9944bb41f17693b8d0e8d6139a527c0dc7fb3284f1687156f5ce2f6",
+    "cnf_hash": "31f1fa1cc40ae8384c1ba80c03922f830f5961e0e77ae66284616c588513d2a7",
+    "conflicts": 459081
+  },
+  "1-00002": {
+    "frame": "1-00002",
+    "basis": [
+      5461
+    ],
+    "time": 1797986909.327315,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 459595
+  },
+  "2-00001": {
+    "frame": "2-00001",
+    "basis": [
+      21845,
+      43690
+    ],
+    "time": 1797978928.1236305,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 629602
+  },
+  "2-00002": {
+    "frame": "2-00002",
+    "basis": [
+      21845,
+      10922
+    ],
+    "time": 1797980271.8255243,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 614553
+  },
+  "2-00003": {
+    "frame": "2-00003",
+    "basis": [
+      5461,
+      10922
+    ],
+    "time": 1797981618.2226999,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "checked_UNSAT",
+    "reason": "drat_verified",
+    "proof": "proof-2-00003-1797981238113066200.drat.gz",
+    "proof_hash": "4b3393281d163401d6422fcbfc48346febd25e1d1fb5ff16b4eee475427a9d76",
+    "cnf_hash": "5d3ef0038cfc645d293d9be78ba105cc45f647835b373fab1b159c1265f1ce43",
+    "conflicts": 203358
+  },
+  "2-00005": {
+    "frame": "2-00005",
+    "basis": [
+      5461,
+      19114
+    ],
+    "time": 1797982964.9059126,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 275063
+  },
+  "2-00011": {
+    "frame": "2-00011",
+    "basis": [
+      17749,
+      21162
+    ],
+    "time": 1797984304.1468434,
+    "method": "CaDiCaL195",
+    "budget": 10000000,
+    "result": "open",
+    "reason": "deadline",
+    "conflicts": 339579
+  }
+}

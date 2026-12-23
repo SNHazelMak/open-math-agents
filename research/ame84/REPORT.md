@@ -52,7 +52,7 @@ the dependent-high-row seeds give error ≥ 1. The search lane restarts only for
   (filters, then SAT with drat-trim-checked proofs).
 - [589640b1](notes/aletheia/589640b1-f10e-466e-ab37-7a8572dea4aa/review_1.md) (**accept**): every frame-closing rule is sound (rectangle, iterated difference quotas, paired rules); all 9,073 filter
   closures and all 11 DRAT certificates were replayed (`drat-trim`, s VERIFIED). **Containment corollary:** the three rank-one certificates force every nonzero period to have weight ≥ 7, so period
-  dimension ≥ 3 is impossible. **Exactly eight frames remain for k = 2:** 0-00001, 1-00001, 1-00002, 2-00001, 2-00002, 2-00003, 2-00005, 2-00011.
+  dimension ≥ 3 is impossible. **Exactly eight frames remain for k = 2:** 0-00001, 1-00001, 1-00002, 2-00001, 2-00002, 2-00003, 2-00005, 2-00011. Since then 1-00001 and 2-00003 have closed (checked UNSAT; `eac9d50a`), 0-00001's UNSAT proof awaits its check, and 5 frames are open.
 This is not a refutation of R2.H1 (k is unbounded) and does not close a board step.
 **Twisted (4,4) no-go: status of the partial result (2026-12-22, after 9 C3 cycles, ~11,700 credits).**
 *Claim (open):* no AME(8,4) state lies in V = ker(T + iI), T = D₀D₁P_π, π = (0 4 2 6)(1 3 7 5), D = diag(1,1,−1,−1) (the eigenspace of the 2√3 − 3 record).
