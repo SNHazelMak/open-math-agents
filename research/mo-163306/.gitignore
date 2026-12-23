@@ -8,3 +8,5 @@ evolve/scratch/
 lean/daemon.out
 lean/daemon.err
 lean/__pycache__/
+lean/daemon2.out
+lean/daemon2.err
