@@ -445,3 +445,15 @@ re-proves them unnecessarily:
 O4 exclusions and O9. The new normality and strictEven splits and O5a also have proofs. The 31 remaining
 `sorry`s comprise 13 open mathematical leaves and 18 formalisation debts (16 reviewed leaf closures plus
 `split_O5` and `split_O6`). No open branch in this tree is unencoded.
+
+
+## L4 salvage (2026-12-23, run b359cc7f halted: extension disconnected)
+
+Formalised in Lean (merged into `Skeleton.lean`; rc=0, 25 sorries):
+`leaf_O3_II_na_normal_D0`, `leaf_O4_strictEven_fullOne`, `leaf_O5c`,
+`leaf_O6_line_evenEven_large`, `leaf_O6_line_odd`, `split_O6`.
+These rows were already CLOSED-VERIFIED in maths; they are now also LEAN-PROVED.
+L4 finding (yes, O6.plane.s1.eq): the L3 near-witness `L3/yes_leaf_O6/cand_10.g` is **not**
+in the O6 plane leaf. GAP gives H_M = E<g3>, H_N = E<e>, A = E, so it is a *line* with q = 2
+(see `L4/leaf_O6_plane_s1_eq_yes.md`). Central-cocycle mutations of cand_10 can equalise
+inv(M) = inv(N) = 192, but G3 then stays at 384 vs 192 (`L4/yes_leaf_O6_plane_s1_strict/mutate3.out`).

@@ -179,3 +179,10 @@ Evaluator and conventions as in L3 (see L3/leaf_O6_yes.md for how cand files are
 CYCLE 3 yes-direction. Read L3/leaf_O4_equalEven_yes.md (cand_1 had Gmatch 1; the blocker was a square of t that is a product of involutions of N without breaking confluence - the O4Plane collector refuses it). Try a different collector / build via a group extension in GAP (e.g. construct N first, then the C4 x C2 action and use Extension/Hom tools) rather than a hand pc presentation; target EE1-EE3 shapes from L3/leaf_O4_equalEven_draft.md.
 
 Evaluator and conventions as in L3 (see L3/leaf_O6_yes.md for how cand files are evaluated). Follow the workflow task text for output file locations.
+
+
+## L4b addendum
+
+- L4 was interrupted mid-round; partial outputs are in `lean/L4/` (e.g. `leaf_O2_review.md`, `leaf_O5d_2_draft.md`, `leaf_O7_draft.md`, `leaf_O4_strictMixed_draft.md`, GAP checks). Start from them. Write the L4b outputs to `lean/L4b/`.
+- Lean debt: these are already merged in Skeleton.lean, so don't redo them: O3_II_na_normal_D0, O4_strictEven_fullOne, O5c, O6_line_evenEven_large, O6_line_odd, split_O6. The other L4 Lean attempts in `lean/L4/` compile with errors (O1: 4, O3_II_na_non_normal_D0: 2, fullTwo: 2, O5b: 11, s1_small: 5, s2: 10, plane_large: 2, plane_s1_shared: 1, split_O5: 10) or leave sorry (O3_I_na, fullEight, O8). Resume from those files, start from the current Skeleton.lean, and keep edits local to your leaf plus new helper lemmas with unique names.
+- The YES finding from L4 is important. `L3/yes_leaf_O6/cand_10.g` (score 91.43) is **not** in O6.plane. GAP gives H_M = E<g3>, H_N = E<e>, A = E, which is a LINE with q = 2. Central-cocycle mutations equalise inv(M) = inv(N) = 192, but G3 then has 384 involutions vs 192 for G1 and G2 (`L4/yes_leaf_O6_plane_s1_strict/mutate3.out`). L4 candidates scored at most 91.43, the same as cand_10. Either (a) prove that this G3 involution excess is forced for the corresponding line leaf, which would close a leaf, or (b) move the action genuinely onto the plane (H_M D = M) before mutating.

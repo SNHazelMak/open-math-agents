@@ -1,0 +1,4 @@
+
+order 32 [groups, configs, z=z', z<>z']: [ 31, 480, 480, 0 ]
+order 64: [ 184, 1826, 1494, 332 ]
+order 128 (capped prefix): [ 977, 3938, 2742, 1196 ]

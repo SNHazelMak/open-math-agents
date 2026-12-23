@@ -1,0 +1,5 @@
+
+order 8 done: normal X tested 40, with m(X)=m(P) 11, bad 0
+order 16 done: normal X tested 272, with m(X)=m(P) 46, bad 0
+order 32 done: normal X tested 2054, with m(X)=m(P) 262, bad 0
+order 64 done: normal X tested 20719, with m(X)=m(P) 2320, bad 0
