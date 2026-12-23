@@ -1,0 +1,22 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+STATS 128 rec(
+  descentBit := 0,
+  fail := 0,
+  groups := 789,
+  guard := 3608,
+  markings := 5996 )
+SUMM 128 markings 5996
+ aN [ [ 1, 3608 ], [ 2, 2388 ] ]
+ aN,aM [ [ [ 1, 1 ], 3608 ], [ [ 2, 2 ], 2388 ] ]
+ extAllPos [ [ false, 5996 ] ] extEqual [ [ false, 5996 ] ]
+ TPinM [ [ false, 5996 ] ] invK-M [ [ true, 5996 ] ]
+ identityOK [ [ true, 5996 ] ] TPD=K [ [ true, 16 ], [ false, 5980 ] ] #ext>0,TPD=K [ [ [ 1, false ], 5980 ], [ [ 2, true ], 16 ] ]
+ guard [ [ false, 5996 ] ]
+ guard,TPinM,t4inH [ [ [ false, true ], 3608 ] ]
+ guard S,Sfixed [ [ [ 0, 0 ], 3608 ] ]
+ nCanon,extpos [ [ [ 1, 1 ], 3592 ], [ [ 2, 2 ], 16 ] ]
+ loc HisoL [ [ true, 3608 ] ] KH [ [ [ 2, 2 ], 3608 ] ]
+ Gpairs [ [ 0, 560 ], [ 1, 5436 ] ] Epairs [ [ 0, 40 ], [ 1, 5956 ] ]

@@ -1,0 +1,32 @@
+
+== H2: Heller x Jordan screens ==
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h2.g:56
+    fx := List([A, B, A*B], v -> FixV([C, v])); co := List([A, B, A*B], v -> Coinv([C, v]));
+                                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h2.g:56
+    fx := List([A, B, A*B], v -> FixV([C, v])); co := List([A, B, A*B], v -> Coinv([C, v]));
+                                                                                    ^
+n=0 k=1 dimU=1 Uc=1 UMbar=1 UMbar2=1 (i):false/false fix<c,v>=[ 1, 1, 1 ] coinv<c,v>=[ 1, 1, 1 ]
+n=0 k=2 dimU=2 Uc=1 UMbar=2 UMbar2=2 (i):false/false fix<c,v>=[ 1, 1, 1 ] coinv<c,v>=[ 1, 1, 1 ] L2coinv c=1 Mbar=1 Mbar2=1
+n=0 k=3 dimU=3 Uc=1 UMbar=2 UMbar2=2 (i):false/false fix<c,v>=[ 1, 1, 1 ] coinv<c,v>=[ 1, 1, 1 ] L2coinv c=1 Mbar=2 Mbar2=2
+n=0 k=4 dimU=4 Uc=1 UMbar=2 UMbar2=2 (i):false/false fix<c,v>=[ 1, 1, 1 ] coinv<c,v>=[ 1, 1, 1 ] L2coinv c=2 Mbar=4 Mbar2=4
+n=1 k=1 dimU=3 Uc=3 UMbar=2 UMbar2=2 (i):true/true fix<c,v>=[ 2, 2, 2 ] coinv<c,v>=[ 2, 2, 2 ] L2coinv c=3 Mbar=1 Mbar2=1
+n=1 k=2 dimU=6 Uc=3 UMbar=4 UMbar2=4 (i):false/false fix<c,v>=[ 2, 2, 2 ] coinv<c,v>=[ 2, 2, 2 ] L2coinv c=9 Mbar=6 Mbar2=6
+n=1 k=3 dimU=9 Uc=3 UMbar=4 UMbar2=4 (i):false/false fix<c,v>=[ 2, 2, 2 ] coinv<c,v>=[ 2, 2, 2 ] L2coinv c=12 Mbar=12 Mbar2=12
+n=1 k=4 dimU=12 Uc=3 UMbar=4 UMbar2=4 (i):false/false fix<c,v>=[ 2, 2, 2 ] coinv<c,v>=[ 2, 2, 2 ] L2coinv c=18 Mbar=22 Mbar2=22
+n=2 k=1 dimU=5 Uc=5 UMbar=3 UMbar2=3 (i):false/false fix<c,v>=[ 3, 3, 3 ] coinv<c,v>=[ 3, 3, 3 ] L2coinv c=10 Mbar=3 Mbar2=3
+n=2 k=2 dimU=10 Uc=5 UMbar=6 UMbar2=6 (i):false/false fix<c,v>=[ 3, 3, 3 ] coinv<c,v>=[ 3, 3, 3 ] L2coinv c=25 Mbar=15 Mbar2=15
+n=2 k=3 dimU=15 Uc=5 UMbar=6 UMbar2=6 (i):false/false fix<c,v>=[ 3, 3, 3 ] coinv<c,v>=[ 3, 3, 3 ] L2coinv c=35 Mbar=31 Mbar2=31
+n=2 k=4 dimU=20 Uc=5 UMbar=6 UMbar2=6 (i):false/false fix<c,v>=[ 3, 3, 3 ] coinv<c,v>=[ 3, 3, 3 ] L2coinv c=50 Mbar=56 Mbar2=56
+n=3 k=1 dimU=7 Uc=7 UMbar=4 UMbar2=4 (i):false/false fix<c,v>=[ 4, 4, 4 ] coinv<c,v>=[ 4, 4, 4 ] L2coinv c=21 Mbar=6 Mbar2=6
+n=3 k=2 dimU=14 Uc=7 UMbar=8 UMbar2=8 (i):false/false fix<c,v>=[ 4, 4, 4 ] coinv<c,v>=[ 4, 4, 4 ] L2coinv c=49 Mbar=28 Mbar2=28
+n=3 k=3 dimU=21 Uc=7 UMbar=8 UMbar2=8 (i):false/false fix<c,v>=[ 4, 4, 4 ] coinv<c,v>=[ 4, 4, 4 ] L2coinv c=70 Mbar=59 Mbar2=59
+n=3 k=4 dimU=28 Uc=7 UMbar=8 UMbar2=8 (i):false/false fix<c,v>=[ 4, 4, 4 ] coinv<c,v>=[ 4, 4, 4 ] L2coinv c=98 Mbar=106 Mbar2=106
+n=4 k=1 dimU=9 Uc=9 UMbar=5 UMbar2=5 (i):false/false fix<c,v>=[ 5, 5, 5 ] coinv<c,v>=[ 5, 5, 5 ] L2coinv c=36 Mbar=10 Mbar2=10
+n=4 k=2 dimU=18 Uc=9 UMbar=10 UMbar2=10 (i):false/false fix<c,v>=[ 5, 5, 5 ] coinv<c,v>=[ 5, 5, 5 ] L2coinv c=81 Mbar=45 Mbar2=45
+n=4 k=3 dimU=27 Uc=9 UMbar=10 UMbar2=10 (i):false/false fix<c,v>=[ 5, 5, 5 ] coinv<c,v>=[ 5, 5, 5 ] L2coinv c=117 Mbar=96 Mbar2=96
+n=4 k=4 dimU=36 Uc=9 UMbar=10 UMbar2=10 (i):false/false fix<c,v>=[ 5, 5, 5 ] coinv<c,v>=[ 5, 5, 5 ] L2coinv c=162 Mbar=172 Mbar2=172
+n=5 k=1 dimU=11 Uc=11 UMbar=6 UMbar2=6 (i):false/false fix<c,v>=[ 6, 6, 6 ] coinv<c,v>=[ 6, 6, 6 ] L2coinv c=55 Mbar=15 Mbar2=15
+n=5 k=2 dimU=22 Uc=11 UMbar=12 UMbar2=12 (i):false/false fix<c,v>=[ 6, 6, 6 ] coinv<c,v>=[ 6, 6, 6 ] L2coinv c=121 Mbar=66 Mbar2=66
+n=5 k=3 dimU=33 Uc=11 UMbar=12 UMbar2=12 (i):false/false fix<c,v>=[ 6, 6, 6 ] coinv<c,v>=[ 6, 6, 6 ] L2coinv c=176 Mbar=142 Mbar2=142
+n=5 k=4 dimU=44 Uc=11 UMbar=12 UMbar2=12 (i):false/false fix<c,v>=[ 6, 6, 6 ] coinv<c,v>=[ 6, 6, 6 ]

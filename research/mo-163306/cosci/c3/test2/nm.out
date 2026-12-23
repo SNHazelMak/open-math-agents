@@ -1,0 +1,32 @@
+CAND aletheia/r9_yes/cand_Q256.g
+NM |P|=4096 d=5 kernels=16 triples=155
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=32
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=32
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=32
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=32
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+CAND cosci/c1/test1/cand_stem.g
+NM |P|=4096 d=5 kernels=16 triples=155
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=96 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=43
+  mk aN=1 aM=3 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=128 iMvD=[ 0, 0, 0 ] invK-M=true TPD=K false invN=71 invM=39
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=64 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=71
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=96 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=43
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=96 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=43
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=64 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=71
+CAND aletheia/r8_yes/cand_256_53064.g
+NM |P|=4096 d=5 kernels=16 triples=155
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 64, 64, 64 ] iT2D=96 iMvD=[ 32, 32, 32 ] invK-M=true TPD=K true invN=28 invM=30
+CAND aletheia/r8_yes/cand_128_1621.g
+NM |P|=2048 d=4 kernels=8 triples=35
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 32, 32, 32 ] iT2D=56 iMvD=[ 24, 24, 24 ] invK-M=true TPD=K true invN=13 invM=16
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 32, 32, 32 ] iT2D=56 iMvD=[ 8, 24, 8 ] invK-M=true TPD=K true invN=13 invM=12
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 32, 32, 32 ] iT2D=56 iMvD=[ 8, 8, 24 ] invK-M=true TPD=K true invN=13 invM=12
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 32, 32, 32 ] iT2D=56 iMvD=[ 24, 8, 8 ] invK-M=true TPD=K true invN=13 invM=12
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 32, 32, 32 ] iT2D=56 iMvD=[ 24, 24, 24 ] invK-M=true TPD=K true invN=15 invM=16
+  mk aN=1 aM=1 aG=[ 1, 1, 1 ] ext=[ 32, 32, 32 ] iT2D=56 iMvD=[ 8, 24, 8 ] invK-M=true TPD=K true invN=15 invM=12

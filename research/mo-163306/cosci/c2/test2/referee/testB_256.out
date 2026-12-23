@@ -1,1 +1,21 @@
-
+progress n=256 v=100 id=55466 rec(
+  H25hyp := 192,
+  case2 := 19840,
+  eqPhi := 192,
+  eqPhi_k2 := 192 )
+progress n=256 v=200 id=17438 rec(
+  H25hyp := 192,
+  case2 := 19840,
+  eqPhi := 192,
+  eqPhi_k2 := 192 )
+progress n=256 v=300 id=35502 rec(
+  H25hyp := 192,
+  case2 := 19840,
+  eqPhi := 192,
+  eqPhi_k2 := 192 )
+progress n=256 v=400 id=53566 rec(
+  H25hyp := 310,
+  case2 := 22080,
+  eqPhi := 1430,
+  eqPhi_k2 := 1426,
+  k2_nonfaithful := 118 )

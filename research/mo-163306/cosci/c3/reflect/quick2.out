@@ -1,0 +1,18 @@
+
+== H10: SG(128,696) Case-2 configuration with M~N ==
+M=N=[ 32, 22 ] G=[ [ 64, 61 ], [ 64, 90 ], [ 64, 90 ] ]
+Case-2 M~N configurations in SG(128,696): 8
+== H2: Heller x Jordan screens ==
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/quick2.g:68
+    fx := List([A, B, A*B], v -> FixV([C, v])); co := List([A, B, A*B], v -> Coinv([C, v]));
+                                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/quick2.g:68
+    fx := List([A, B, A*B], v -> FixV([C, v])); co := List([A, B, A*B], v -> Coinv([C, v]));
+                                                                                    ^
+Error, Variable: 'EC' is read only
+*[1] Ext2( C )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/quick2.g:71
+<function "unknown">( <arguments> )
+ called from read-eval loop at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/quick2.g:77
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

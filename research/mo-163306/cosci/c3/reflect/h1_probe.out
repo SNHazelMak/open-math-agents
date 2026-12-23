@@ -1,0 +1,14 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+e=1 class 2 |P|=2^8 nilclass 1
+e=1 class 3 |P|=2^12 nilclass 2
+  z central: true order 8 class(P)=2
+  #N 35 #M 120
+  Case-2 pairs 3360 with z order 4 mod D 1792 passing cheap filter 0 [  ]
+e=0 class 2 |P|=2^8 nilclass 1
+e=0 class 3 |P|=2^12 nilclass 2
+  z central: true order 8 class(P)=2
+  #N 35 #M 120
+  Case-2 pairs 3360 with z order 4 mod D 1792 passing cheap filter 0 [  ]

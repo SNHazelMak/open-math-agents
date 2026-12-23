@@ -1,0 +1,8 @@
+
+Inverse control: order 256, [G:N]=2, w in N' of order 4, shifted square=w^-1, not w
+N actions: regular with unequal orders=1 plane counts (rank,size)=(1,4),(1,8),(2,4),(2,8): [ 1, 1, 1, 1 ]
+M actions (all marked U, class representatives) Q8, cyclic Q4, elementary Q4: [ 128, 128, 288 ] generators=3328
+order 16 pairing, inversion, shifted squares, shifts distinguishing inverse: [ 48, 400, 376, 0 ]
+order 32 pairing, inversion, shifted squares, shifts distinguishing inverse: [ 249, 4096, 3684, 0 ]
+order 64 pairing, inversion, shifted squares, shifts distinguishing inverse: [ 1710, 56352, 48404, 0 ]
+DONE revision

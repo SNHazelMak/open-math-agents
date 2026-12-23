@@ -1,0 +1,15 @@
+
+after 128 401..2328: rec(
+  faith := 576,
+  faithMN := 0,
+  l4ok := 0,
+  l4viol := [ [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 522, "cyc", 14, "ell", 5, "D", [ 8, 5 ], "M~N", false ], [ 128, 522, "cyc", 14, "ell", 5, "D", [ 8, 5 ], "M~N", false ] ],
+  l4zero := 0,
+  pairs := 106464 )
+after 256 1..3000: rec(
+  faith := 928,
+  faithMN := 0,
+  l4ok := 0,
+  l4viol := [ [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 486, "cyc", 14, "ell", 1, "D", [ 8, 5 ], "M~N", false ], [ 128, 522, "cyc", 14, "ell", 5, "D", [ 8, 5 ], "M~N", false ], [ 128, 522, "cyc", 14, "ell", 5, "D", [ 8, 5 ], "M~N", false ] ],
+  l4zero := 0,
+  pairs := 157936 )

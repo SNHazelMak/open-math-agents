@@ -1,0 +1,22 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:8
+    resN := List(Irr(tP), c -> RestrictedClassFunction(c, tN));;
+                                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:9
+    matN := List(resN, r -> List(Irr(tN), x -> ScalarProduct(tN, r, x)));;
+                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:9
+    matN := List(resN, r -> List(Irr(tN), x -> ScalarProduct(tN, r, x)));;
+                                                             ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:10
+    resM := List(Irr(tP), c -> RestrictedClassFunction(c, tM));;
+                                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:11
+    matM := List(resM, r -> List(Irr(tM), x -> ScalarProduct(tM, r, x)));;
+                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:11
+    matM := List(resM, r -> List(Irr(tM), x -> ScalarProduct(tM, r, x)));;
+                                                             ^^
+Syntax error: 'QUIT;' cannot be used in this context in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/h10.g:14
+    QUIT;
+    ^^^^

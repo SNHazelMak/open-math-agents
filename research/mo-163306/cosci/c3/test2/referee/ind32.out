@@ -1,0 +1,16 @@
+
+n=32 iso by aN [ 80, 0, 0 ] cumulative rec(
+  allA := 0,
+  allB := 4,
+  balanced := 84,
+  failS := 0,
+  fix := 32,
+  iso := 80,
+  isoOne := 80,
+  isoPos := 0,
+  localOne := 400,
+  n := 400,
+  noExt := 0,
+  nonemptyS := 0,
+  otherKernels := 0,
+  pos := 288 )

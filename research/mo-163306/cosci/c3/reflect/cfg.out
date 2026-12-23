@@ -1,0 +1,43 @@
+
+after order 32: rec(
+  cfg := 80,
+  h4ex := [  ],
+  h4faith := 0,
+  h5checked := 4112,
+  h5fail := [  ],
+  h6amaxfail := 0,
+  h6fixedJ := 0,
+  h6guard := 0,
+  h6localfail := [  ],
+  h6t4notinH := 0,
+  h7ex := [  ],
+  h7fail := [  ],
+  h7guard := 0 )
+after order 64: rec(
+  cfg := 648,
+  h4ex := [  ],
+  h4faith := 0,
+  h5checked := 119728,
+  h5fail := [  ],
+  h6amaxfail := 0,
+  h6fixedJ := 0,
+  h6guard := 0,
+  h6localfail := [  ],
+  h6t4notinH := 0,
+  h7ex := [  ],
+  h7fail := [  ],
+  h7guard := 0 )
+after order 128: rec(
+  cfg := 3756,
+  h4ex := [  ],
+  h4faith := 0,
+  h5checked := 119728,
+  h5fail := [  ],
+  h6amaxfail := 0,
+  h6fixedJ := 0,
+  h6guard := 0,
+  h6localfail := [  ],
+  h6t4notinH := 0,
+  h7ex := [  ],
+  h7fail := [  ],
+  h7guard := 0 )

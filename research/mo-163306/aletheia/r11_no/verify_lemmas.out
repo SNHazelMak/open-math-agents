@@ -1,0 +1,8 @@
+n=16 ids 1..14 [groups,markings,lines,L6 tests,mv tests,-,-,FAILS]=[ 1, 16, 48, 48, 48, 0, 0, 0 ] ms=219
+n=32 ids 1..51 [groups,markings,lines,L6 tests,mv tests,-,-,FAILS]=[ 10, 400, 976, 832, 832, 0, 0, 0 ] ms=4266
+n=64 ids 1..267 [groups,markings,lines,L6 tests,mv tests,-,-,FAILS]=[ 81, 7232, 16768, 12224, 12224, 0, 0, 0 ] ms=83453
+  cap reached before id 1001
+n=128 ids 1..2328 [groups,markings,lines,L6 tests,mv tests,-,-,FAILS]=[ 524, 14592, 16160, 4904, 4904, 0, 0, 0 ] ms=201859
+  cap reached before id 917
+n=256 ids 1..56092 [groups,markings,lines,L6 tests,mv tests,-,-,FAILS]=[ 271, 8016, 6432, 48, 48, 0, 0, 0 ] ms=120422
+DONE verify_lemmas

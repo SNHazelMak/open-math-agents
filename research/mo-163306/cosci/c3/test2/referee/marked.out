@@ -1,0 +1,21 @@
+
+Q256 size 4096 aN,aM,aGi [ 1, 1, 1, 1, 1 ] e [ 64, 64, 64 ] iT 96 iM [ 32, 32, 32 ] TPD=K true K_ab [ 2, 2, 2, 2, 2, 2 ]
+53064 size 4096 aN,aM,aGi [ 1, 1, 1, 1, 1 ] e [ 64, 64, 64 ] iT 96 iM [ 32, 32, 32 ] TPD=K true K_ab [ 2, 2, 2, 2, 2, 2 ]
+1621 size 2048 aN,aM,aGi [ 1, 1, 1, 1, 1 ] e [ 32, 32, 32 ] iT 56 iM [ 8, 8, 24 ] TPD=K true K_ab [ 2, 2, 2, 2, 2 ]
+stem size 4096 aN,aM,aGi [ 1, 1, 2, 1, 2 ] e [ 0, 128, 0 ] iT 64 iM [ 0, 64, 0 ] TPD=K false K_ab [ 2, 2, 2, 2, 2, 4 ]
+B control size 128 aN,aM,aGi [ 2, 3, 2, 2, 2 ] e [ 4, 4, 4 ] iT 0 iM [ 0, 0, 0 ] TPD=K true K_ab [ 2, 2, 2, 4 ]
+completed rec(
+  allA := 2,
+  allB := 1,
+  balanced := 4,
+  failS := 0,
+  fix := 0,
+  iso := 1,
+  isoOne := 1,
+  isoPos := 0,
+  localOne := 4,
+  n := 5,
+  noExt := 0,
+  nonemptyS := 0,
+  otherKernels := 8,
+  pos := 4 )

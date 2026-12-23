@@ -1,0 +1,12 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/evolve/evaluate.g:230
+  P := Candidate();
+       ^^^^^^^^^
+CAND cosci/c1/test1/cand_stem.g
+NM |P|=4096 d=5 kernels=16 triples=155
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=96 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=43
+  mk aN=1 aM=3 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=128 iMvD=[ 0, 0, 0 ] invK-M=true TPD=K false invN=71 invM=39
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=64 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=71
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=96 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=43
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=96 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=43
+  mk aN=1 aM=1 aG=[ 2, 1, 2 ] ext=[ 0, 128, 0 ] iT2D=64 iMvD=[ 0, 64, 0 ] invK-M=true TPD=K false invN=71 invM=71

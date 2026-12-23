@@ -1,0 +1,16 @@
+
+n=64 iso by aN [ 568, 0, 0 ] cumulative rec(
+  allA := 60,
+  allB := 12,
+  balanced := 1684,
+  failS := 0,
+  fix := 864,
+  iso := 568,
+  isoOne := 568,
+  isoPos := 0,
+  localOne := 5552,
+  n := 7232,
+  noExt := 32,
+  nonemptyS := 56,
+  otherKernels := 0,
+  pos := 4656 )

@@ -1,0 +1,9 @@
+n=16 ids 1..14 [groups,markings,lines,exterior involutions,good tests,t^4=1 shifts,good markings,M~N markings,M~N equal |Cv|]=[ 1, 16, 48, 96, 96, 48, 16, 0, 0 ] FAILS=0 ms=203
+n=32 ids 1..51 [groups,markings,lines,exterior involutions,good tests,t^4=1 shifts,good markings,M~N markings,M~N equal |Cv|]=[ 10, 400, 1200, 3616, 3328, 1664, 352, 80, 48 ] FAILS=0 ms=5891
+  cap reached before id 261
+n=64 ids 1..267 [groups,markings,lines,exterior involutions,good tests,t^4=1 shifts,good markings,M~N markings,M~N equal |Cv|]=[ 81, 7232, 21696, 103712, 84544, 44480, 5264, 568, 336 ] FAILS=0 ms=159469
+  cap reached before id 533
+n=128 ids 1..2328 [groups,markings,lines,exterior involutions,good tests,t^4=1 shifts,good markings,M~N markings,M~N equal |Cv|]=[ 240, 6336, 19008, 49280, 15296, 7136, 1928, 384, 96 ] FAILS=0 ms=150312
+  cap reached before id 863
+n=256 ids 1..56092 [groups,markings,lines,exterior involutions,good tests,t^4=1 shifts,good markings,M~N markings,M~N equal |Cv|]=[ 217, 5424, 16272, 47104, 1536, 1536, 256, 344, 152 ] FAILS=0 ms=150266
+DONE verify2_lemmas FAILS=0

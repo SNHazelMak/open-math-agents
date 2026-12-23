@@ -1,0 +1,4 @@
+
+Q256 count 4 all [MNmatch, H_ab,L_ab] or [MNmatch,#AmaxM,#AmaxN]: [ [ [ 5/7, [ 2, 2, 2, 2, 2, 2, 2 ], [ 2, 2, 2, 2, 2, 2 ] ], 4 ] ]
+53064 count 4 all [MNmatch, H_ab,L_ab] or [MNmatch,#AmaxM,#AmaxN]: [ [ [ 5/7, [ 2, 2, 2, 2, 2, 2, 2 ], [ 2, 2, 2, 2, 2, 2 ] ], 4 ] ]
+1621 count 4 all [MNmatch, H_ab,L_ab] or [MNmatch,#AmaxM,#AmaxN]: [ [ [ 5/7, [ 2, 2, 2, 2, 2, 2 ], [ 2, 2, 2, 2, 2 ] ], 4 ] ]

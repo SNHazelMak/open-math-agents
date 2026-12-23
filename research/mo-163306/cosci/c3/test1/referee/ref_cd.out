@@ -1,0 +1,37 @@
+order 32 stats rec(
+  elemK := 13,
+  fixidx := 22,
+  groups := 44,
+  idx2 := 43,
+  idx2strong := 1,
+  idx4 := 7,
+  idx4strong := 0,
+  maxs := 97 ) fails 0 ms 13203
+order 64 stats rec(
+  elemK := 101,
+  fixidx := 149,
+  groups := 264,
+  idx2 := 201,
+  idx2strong := 5,
+  idx4 := 33,
+  idx4strong := 1,
+  maxs := 666 ) fails 0 ms 180141
+order 128 stats rec(
+  elemK := 125,
+  fixidx := 196,
+  groups := 323,
+  idx2 := 235,
+  idx2strong := 6,
+  idx4 := 41,
+  idx4strong := 2,
+  maxs := 828 ) fails 0 ms 183891
+order 256 stats rec(
+  elemK := 133,
+  fixidx := 226,
+  groups := 345,
+  idx2 := 248,
+  idx2strong := 6,
+  idx4 := 45,
+  idx4strong := 2,
+  maxs := 922 ) fails 0 ms 214375
+TOTAL fails [  ]

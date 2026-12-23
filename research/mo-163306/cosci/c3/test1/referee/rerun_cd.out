@@ -1,0 +1,6 @@
+CD order 16 stats [ 9, 4, 0, 0, 7, 0, 0, 0 ] indices [ [ [ "line", 2 ], 7 ] ] CPU ms 890
+CD order 32 stats [ 44, 13, 1, 31, 42, 7, 3, 7 ] indices [ [ [ "cyclic", 4 ], 3 ], [ [ "line", 1 ], 6 ], [ [ "line", 2 ], 36 ], [ [ "plane", 4 ], 7 ] ] CPU ms 14766
+CD order 64 stats [ 81, 24, 2, 87, 45, 4, 4, 4 ] indices [ [ [ "cyclic", 1 ], 2 ], [ [ "cyclic", 4 ], 2 ], [ [ "line", 1 ], 16 ], [ [ "line", 2 ], 29 ], [ [ "plane", 4 ], 4 ] ] CPU ms 50906
+CD order 128 stats [ 39, 4, 1, 44, 30, 0, 7, 0 ] indices [ [ [ "cyclic", 1 ], 5 ], [ [ "cyclic", 4 ], 2 ], [ [ "line", 1 ], 16 ], [ [ "line", 2 ], 14 ] ] CPU ms 40750
+CD order 256 stats [ 12, 3, 0, 0, 12, 0, 2, 0 ] indices [ [ [ "cyclic", 1 ], 2 ], [ [ "line", 1 ], 5 ], [ [ "line", 2 ], 7 ] ] CPU ms 43563
+CD order 512 stats [ 2, 1, 0, 0, 3, 1, 0, 1 ] indices [ [ [ "line", 1 ], 1 ], [ [ "line", 2 ], 2 ], [ [ "plane", 2 ], 1 ] ] CPU ms 55875

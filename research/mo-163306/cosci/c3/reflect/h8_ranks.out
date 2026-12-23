@@ -1,0 +1,9 @@
+
+order 3 parent 2048
+H2 dim 21 triple ranks [ 11, 7, 6, 8, 2 ]
+inv/nat ranks [ 7, 3, 6, 6, 2 ] [ 4, 4, 0, 2, 0 ]
+inv killing N ranks [ 1, 1, 0, 0, 0 ]
+combinations 1 4
+independent invariant classes, moving M/N planes [ 3, 2, 2, 2, 1 ]
+triple restrictions killing M [ 4, 0, 4, 4, 0 ]
+u v w [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0 ] ]

@@ -1,0 +1,5 @@
+m=2 moving=false spanning tables=146 [lambda zero, lambda nonzero after rank filter, equal decorated planes, functional tests]=[ 62, 48, 0, 0 ]
+m=3 moving=false spanning tables=4728 [lambda zero, lambda nonzero after rank filter, equal decorated planes, functional tests]=[ 3720, 864, 2304, 6912 ]
+m=3 moving=true spanning tables=320 [lambda zero, lambda nonzero after rank filter, equal decorated planes, functional tests]=[ 0, 320, 512, 1536 ]
+4-space ordered scalar pairs=630 radical lifts=256
+DONE regular

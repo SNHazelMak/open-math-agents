@@ -1,0 +1,18 @@
+
+== H3: f(Omega^n) and the semidirect product ==
+n=0 dim=1 top=1 f(A)=0
+n=1 dim=3 top=2 f(A)=1
+n=2 dim=5 top=3 f(A)=2
+n=3 dim=7 top=4 f(A)=3
+n=4 dim=9 top=5 f(A)=4
+|P|=128 Id=[ 128, 2264 ] P/N=[ 4, 2 ] #G=3 q=3 eps=0 => f(A)=q-1+2eps=2
+== H11: natural GL(3,2) module ==
+#involutions 21 fixed dims [ [ 2, 21 ] ] comm dims [ [ 1, 21 ] ]
+V4 class: element fixed dims [ 2, 2, 2 ] whole fixed 1
+V4 class: element fixed dims [ 2, 2, 2 ] whole fixed 2
+#A4 classes in GL(3,2): 2
+== H10: SG(128,696) Case-2 configuration with M~N ==
+Error, Variable: 'Phi' is read only
+not in any function at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c3/reflect/quick.g:77
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

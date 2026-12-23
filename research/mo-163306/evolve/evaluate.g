@@ -88,8 +88,9 @@ EvEvaluate := function(P)
   if Size(P) <= 256 then return [20, false, "|P|<=256 is excluded by the exhaustive SmallGroups search; need |P|>=512"]; fi;
   if Length(ab) < 3 then return [20, false, "d(P)=2 forces N=Phi(P) inside K=M*Phi(P) (Case 1), impossible by Theorem 4; need d(P)>=3"]; fi;
   if Length(ab) = 3 and NilpotencyClassOfGroup(P) <= 2 then return [20, false, "class<=2 with d(P)=3 is impossible (obstruction C); need class>=3 or d>=4"]; fi;
-  # Aletheia r9 Theorem 12 (review + grok audit): every witness has |P| >= 4096.
-  if Size(P) < 4096 then return [20, false, "|P| < 4096 is impossible (Aletheia r9 Thm 12)"]; fi;
+  # Aletheia r9 Theorem 12: every witness has |P| >= 4096; r11 Theorem 18 (review + grok audit,
+  # conditional on r9 Thm 12, r9 Lemmas 3-4, r10 Thm 8): |P| >= 8192.
+  if Size(P) < 8192 then return [20, false, "|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)"]; fi;
   Ms := EvKernelsToC4(P);
   invMs := List(Ms, EvInv);
   tt := EvTriples(P);

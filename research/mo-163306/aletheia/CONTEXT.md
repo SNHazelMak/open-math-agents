@@ -188,6 +188,21 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
 - Abelian moved intersections are impossible at every order.
 - Do not cite: "complementary planes lift to cyclic kernels" (false; SG(32,26)).
 - Best r10 candidates: cand_s7.g (|P| = 4096) and cand_s8.g (|P| = 8192), both 77.5 with d = 3, MN-match 0.5 and G-match 1. Below the 87.14 leaders.
+## Round 11 results (NO-only; generator gpt-6.3-astra, verifier claude-opus-5.5, audit grok-4.7; see r11_no/draft_2.md, review_2.md, audit.md)
+
+- **Theorem 18 (review accept, grok audit accept): there is no witness of order 4096, so every witness has |P| >= 8192.** It is conditional on r9 Theorem 12, r9 Lemmas 3-4 (dim L >= 2) and r10 Theorem 8, which this round did not re-audit.
+- Structure: Lemma 1 (descent and commutator layer); Lemma 2 (5-dim actions; the invariant profile [1,1,1,0] dies only by dim L >= 2); rows 1-6, 8 through Lemmas 3-10 (long cyclic case impossible, short case has a central plane, elementary and non-elementary derived kernels); row 7 through Lemmas 11-12; Proposition 13 (rank five, C4xC2^4, impossible); rows 10-13 (C4^2xC2^2 and dim 4) through the |K|=2 exclusion and Lemmas 14-17 (|K| = |K_M| = 4 impossible).
+- Gaps the audit filled (all correct once supplied): Lemma 5 needs s=1 hence K_M=1; Lemma 17 needs ker(ad_m) to contain C_H(M); Lemma 15 needs exp(Y)=4; Lemma 14 needs the product-square identity (GAP: 0/3296 failures).
+- **Evaluator filter: |P| < 8192 -> 20.** All order-4096 candidates (cand_Q256, cand_R53066, cand_256_53064, cand_stem) are now excluded.
+
+## Co-Scientist round c3 results (cosci/c3/; referee reports test*/referee.md)
+
+- **H5 (accept; minimum witness, non-escaping branch U, W <= D):** 1 <= r <= 2 (H5.1), and d = 2 forces |P| >= 32768 (H5.3-4a). Any non-escaping witness of order 8192-16384 therefore has d = 1. H5.5-6 is a structural reduction for s >= 2 (subwitness P0 = H_M H_N, m(P) = m(N), b = 2). H5.7 gives a dichotomy; b = 1 stays open.
+- **H8.3 (accept; every witness): Z2(P) <= K cap N.** The H8 sibling-cover construction fails for every central cover of the marked parent. Do NOT cite H8.4 (class-3 cyclic exclusion): trilinearity gives only exp(gamma3) | 4.
+- **H6 (accept: L2-L3, L9):** exterior involutions exclude the only nonzero restriction-kernel character, and the intrinsic hyperplanes transfer isomorphisms; involution cosets span K/D. Do NOT cite C8 (unguarded t^4 in U(M)): countercontrols exist at orders 8192 and 2^29.
+- **Near-miss diagnostic:** hyperplane abelianisation separates every G-matched near-miss: H and L have elementary abelianisations of rank 7 vs 6 for both order-4096 leaders, and 6 vs 5 for cand_128_1621. Any future YES candidate should be checked for equal hyperplane abelianisation ranks first.
+- YES flat for the third cosci round, so the cosci YES track is retired.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

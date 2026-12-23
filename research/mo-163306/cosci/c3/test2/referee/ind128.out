@@ -1,0 +1,15 @@
+
+n=128 iso by aN [ 3608, 2388, 0 ] cumulative rec(
+  allA := 0,
+  allB := 0,
+  balanced := 5996,
+  fix := 0,
+  iso := 5996,
+  isoOne := 3608,
+  isoPos := 0,
+  localOne := 3608,
+  n := 5996,
+  noExt := 0,
+  nonemptyS := 0,
+  otherKernels := 0,
+  pos := 0 )

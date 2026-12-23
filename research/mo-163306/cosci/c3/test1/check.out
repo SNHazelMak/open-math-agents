@@ -1,0 +1,7 @@
+
+order 16 input 14 stats [ 14, 0, 0, 0, 0, 0, 0, 0 ] CPU ms 15
+order 32 input 51 stats [ 51, 0, 0, 0, 0, 0, 0, 0 ] CPU ms 125
+order 64 input 267 stats [ 267, 88, 64, 4856, 0, 64, 0, 0 ] CPU ms 11656
+order 128 input 364 stats [ 97, 312, 216, 45564, 0, 608, 0, 0 ] CPU ms 80750
+order 256 input 3200 stats [ 104, 104, 104, 38176, 0, 800, 0, 0 ] CPU ms 84438
+order 512 input 1000 stats [ 8, 180, 144, 158368, 0, 9848, 0, 0 ] CPU ms 132156
