@@ -1,0 +1,10 @@
+
+operators [order, independent, even, squares, mixed, J2] [ 256, false, [ 2, 1, 2 ], [ 2, 1, 2 ], [ 1, 1, 1 ], [ 2, 1, 2 ] ]
+operators [order, independent, even, squares, mixed, J2] [ 256, true, [ 2, 1, 2 ], [ 2, 2, 2 ], [ 1, 2, 2 ], [ 2, 2, 2 ] ]
+plane [order, inversion bit, fourth terms] [ 1024, 0, [ 2, 1, 2 ] ]
+plane [order, inversion bit, fourth terms] [ 1024, 1, [ 2, 1, 2 ] ]
+cyclic [rank-one square, trivial square] [ 4, 4 ]
+index-eight [order, dihedral checks, abelian checks, fixed indices] [ 512, 64, 96, [ [ 4, 8, 8 ], [ 8, 4, 4 ] ] ]
+last [transvection, third terms] [ 0, [ 4, 4, 4 ] ]
+last [transvection, third terms] [ 1, [ 8, 4, 8 ] ]
+local [fixed, index >=4, strict centres, non-elementary] [ 159, 12, 40, 14 ]

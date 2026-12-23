@@ -1,0 +1,4 @@
+
+order 16 [groups, proper members, inherited]: [ 14, 27, 27 ]
+order 32: [ 51, 284, 624 ]
+order 64 (capped prefix): [ 195, 928, 1536 ]

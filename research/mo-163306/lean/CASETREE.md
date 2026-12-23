@@ -17,9 +17,9 @@ Sources: all paths are relative to `research/mo-163306/`.
 - `aletheia/rK_no/…` means Aletheia round K.
 - `cosci/cK/testJ/report.md` is a co-scientist report; its `referee.md` is the referee report that accepted it.
 - Section labels such as "H2.8" refer to the `## PROVED H2.8` heading of the named report.
-- `L2/…` abbreviates `lean/L2/…`. YES logs are construction diagnostics, not refereed proofs. No L2 search
-  confirmed a witness. Only the accepted O3, O4 and O9 reviews change the tree; the minor O1/O2 reviews,
-  major O6 review and no-proof O7/O8 reviews do not.
+- `L2/…` and `L3/…` abbreviate `lean/L2/…` and `lean/L3/…`. YES logs are construction diagnostics,
+  not refereed proofs. Neither round confirmed a witness. L3 incorporates the accepted O1, O3, O4.strictEven,
+  O5, O6 and O8 reviews. The minor O2/O7 and no-proof O4.equalEven reviews do not change the tree.
 
 Status legend:
 
@@ -127,7 +127,7 @@ abelian.
 ## 2. The case tree
 
 Notation: `[Nk]` is an internal node, `[Lk]` is a closed leaf. `[Ok]` labels the original open branches;
-O3 and O4 now split further and O9 has a reviewed closure. At every node, all hypotheses
+O3, O4, O5 and O6 now split further. At every node, all hypotheses
 on the path from the root are in force. "Minimality" means: any witness Q with `Nat.card Q < Nat.card P` gives
 `False`. There are two minimality tools:
 
@@ -162,7 +162,7 @@ on the path from the root are in force. "Minimality" means: any witness Q with `
                          │       split on |H_N D / D| ∈ {1, 2, 4}
                          │       ├─ [L9]  H_N ≤ D                          CLOSED-VERIFIED (c4 H2.3 via H2.6)
                          │       ├─ [L10] H_N D = N (cyclic C₄ image)      CLOSED-VERIFIED (c4 H2.3 cover lemma)
-                         │       └─ [O1]  |H_N D/D| = 2 : PLANE TRANSPORT, r = 2           OPEN
+                         │       └─ [O1]  |H_N D/D| = 2 : plane transport, r = 2           CLOSED-VERIFIED
                          ├─ [N10] (r,d) = (2,1)      (s ≥ 2 automatically; q ∈ {2,4})
                          │   split: H_P ≤ N  ∨  ¬ H_P ≤ N
                          │   ├─ [L11] H_P ≤ N                              CLOSED-VERIFIED (c3 H5.6 → L7)
@@ -172,9 +172,11 @@ on the path from the root are in force. "Minimality" means: any witness Q with `
                          │       ├─ [L12] H_P M = P, H_P < P               CLOSED-VERIFIED (c3 H5.6, sub-witness)
                          │       └─ [O3]  H_P = P; split on D f(D) and whether D is abelian
                          │           ├─ [O3.I.ab]  D f(D) = N, D abelian                   CLOSED-VERIFIED
-                         │           ├─ [O3.I.na]  D f(D) = N, D nonabelian                OPEN
+                         │           ├─ [O3.I.na]  D f(D) = N, D nonabelian                CLOSED-VERIFIED
                          │           ├─ [O3.II.ab] D < D f(D) < N, D abelian               CLOSED-VERIFIED
-                         │           └─ [O3.II.na] D < D f(D) < N, D nonabelian            OPEN
+                         │           └─ [O3.II.na] D < D f(D) < N, D nonabelian
+                         │               ├─ [O3.II.na.1] D₀ normal in P                    CLOSED-VERIFIED
+                         │               └─ [O3.II.na.2] D₀ not normal in P                CLOSED-VERIFIED (I.na)
                          └─ [N12] (r,d) = (1,1).  split: b = 1  ∨  b = 2
                              ├─ [N13] b = 1.  split on the image of H_M in P/N: line ∨ all of P/N
                              │   ├─ [L13] H_M N = G_v (line)               CLOSED-VERIFIED (c4 H2.1 + H2.2)
@@ -187,22 +189,42 @@ on the path from the root are in force. "Minimality" means: any witness Q with `
                              │       │   ├─ [O4.strictFour]       strict, remaining e = 4     CLOSED-VERIFIED
                              │       │   ├─ [O4.equalEven]        equal, e ≥ 4, j = 2         OPEN
                              │       │   ├─ [O4.equalMixed]       equal, e ≥ 4, j = 4, a ≥ 4  OPEN
-                             │       │   ├─ [O4.strictEven]       strict, e ≥ 8, j = 2        OPEN
+                             │       │   ├─ [O4.strictEven]       strict, e ≥ 8, j = 2
+                             │       │   │   ├─ [fullOne]     n = 1, k = 1                   CLOSED-VERIFIED
+                             │       │   │   ├─ [fullTwo]     n = 1, k = 2                   CLOSED-VERIFIED
+                             │       │   │   ├─ [fullEight]   n = 1, e = 8                   CLOSED-VERIFIED
+                             │       │   │   ├─ [fullLarge]   n = 1, e ≥ 16, k ≥ 4           OPEN
+                             │       │   │   ├─ [partialOne]  n > 1, k = 1                   OPEN
+                             │       │   │   └─ [partialLarge] n > 1, k ≥ 2                  OPEN
                              │       │   └─ [O4.strictMixed]      strict, e ≥ 8, j = 4, a ≥ 4 OPEN
                              │       └─ [N15] s ≥ 2 (then q = 4, s = 2 by H2.3).
                              │           split on |H_N D / D| ∈ {1, 2, 4}
                              │           ├─ [L14] H_N ≤ D                  CLOSED-VERIFIED (c4 H2.3)
                              │           ├─ [L15] H_N D = N (cyclic)       CLOSED-VERIFIED (c4 H2.3 cover lemma)
-                             │           └─ [O5]  |H_N D/D| = 2 : PLANE TRANSPORT, r = 1    OPEN
+                             │           └─ [O5]  |H_N D/D| = 2 : plane transport, r = 1
+                             │               ├─ [O5a] isomorphic H_v                         CLOSED-VERIFIED
+                             │               ├─ [O5b] comparable nontrivial deep rule        CLOSED-VERIFIED
+                             │               ├─ [O5c] level-one absorption                   CLOSED-VERIFIED
+                             │               ├─ [O5d-1] incomparable towers                  OPEN
+                             │               └─ [O5d-2] level-one equality, escaping line    OPEN
                              └─ [N16] b = 2.  split: independent ∨ common characters (c3 H5.7)
-                                 ├─ [O6]  independent characters                             OPEN
+                                 ├─ [O6]  independent characters
+                                 │   ├─ [O6.plane.large] s ≥ 2                              CLOSED-VERIFIED
+                                 │   ├─ [O6.line.odd] at least one odd lift                  CLOSED-VERIFIED
+                                 │   ├─ [O6.line.evenEven.large] s ≥ 3                      CLOSED-VERIFIED
+                                 │   ├─ [O6.line.evenEven.s2] s = 2                         CLOSED-VERIFIED
+                                 │   ├─ [O6.line.evenEven.s1.small] [D:H_D] = 2             CLOSED-VERIFIED
+                                 │   ├─ [O6.plane.s1.shared] equal, shared direction (§2.1)  CLOSED-VERIFIED
+                                 │   ├─ [O6.plane.s1.eq] remaining equal                     OPEN
+                                 │   ├─ [O6.plane.s1.strict] fourfold weight                 OPEN
+                                 │   └─ [O6.line.evenEven.s1.big] [D:H_D] ≥ 4               OPEN
                                  └─ [N17] common characters.  split: s = 1  ∨  s ≥ 2
                                      ├─ [O7]  s = 1                                          OPEN (implicit gap)
                                      └─ [N18] s ≥ 2 (q defined; q ≠ 1 by N6).  split: q = 2 ∨ q = 4
                                          ├─ [L16] q = 2                    CLOSED-VERIFIED (c4 H2.8 ¶3–4)
                                          └─ [N19] q = 4.  split on |H_N D / D| ∈ {1, 2, 4}
                                              ├─ [L17] H_N ≤ D              CLOSED-VERIFIED (c3 H5.5 / c4 H2.3 interval)
-                                             ├─ [O8]  H_N D = N (all H_X = X)                OPEN (implicit gap)
+                                             ├─ [O8]  H_N D = N (all H_X = X)                CLOSED-VERIFIED
                                              └─ [O9]  |H_N D/D| = 2                          CLOSED-VERIFIED (L2)
 ```
 
@@ -234,6 +256,10 @@ on the path from the root are in force. "Minimality" means: any witness Q with `
   Equivalently D f⁻¹(D) in M is M or a line over D. Split each case by commutativity of D.
   See `L2/leaf_O3_draft.md` O3.7 and `L2/leaf_O3_review.md`. The review excludes the optional image-plane
   alternative: the three rank-one maps have a common image.
+- **O3.II.na (`split_O3_II_na`).** Split by normality in P of D₀ = D ∩ f⁻¹(D).
+  `L3/leaf_O3_II_na_review.md` closes only the normal case. Independently, `L3/leaf_O3_I_na_review.md`
+  explicitly accepts both I.na and II.na: the local induction derives D f⁻¹(D) = M rather than assuming
+  full transport. This second proof covers the non-normal remainder.
 - **O4 (`split_O4`, CLOSED-VERIFIED).** Throughout O4, H = H_M, J = H_N, B = K_M, C = K_N,
   F = H ∩ D, L = J ∩ D, X = H ∩ J, I = B ∩ C. Use raw indices e = [M:H], a = [F:X] and
   j = [J:J ∩ D] = `w.imageN`. These are powers of two, j ∈ {2,4}, and [D:FL] = ej/(4a).
@@ -244,6 +270,26 @@ on the path from the root are in force. "Minimality" means: any witness Q with `
   with a = 1 or 2, or j = 4 with a = 4. These reductions and the additional residual restrictions in
   §2.2 are `L2/leaf_O4_draft.md` (1)–(2), “Strict weight” and “Exhaustive residual split”,
   accepted with clarifications in `L2/leaf_O4_review.md` §§3–5.
+- **O4.strictEven (`split_O4_strictEven`).** Define k = [B ∩ J:I] and n = [D:FL]. With j = 2,
+  n = 1 iff 2a = e, and n > 1 iff 2a < e. At n = 1 the k = 1 and k = 2 closures may overlap the
+  e = 8 closure. The indices are powers of two, so all other full-product cases have e ≥ 16 and k ≥ 4.
+  At any n, k = 1 gives H = B, J = C, X = I by descent through the derived subgroup of the CD top.
+  See `L3/leaf_O4_strictEven_review.md` §§3–5; neither the unaudited §9 bounds nor the draft's j = 4
+  claims are imported.
+- **O5 (`split_O5`, CLOSED-VERIFIED).** Write S = S_D, Λ₀(X) = K_X and Λᵢ₊₁(X) = [Λᵢ(X),X].
+  Start Θ at Λ₁ and bracket it successively with verbal subgroups of X given by any nonempty list of
+  group words (depth ≥ 2). Write φ_v(S) = [S,H_v] and φ_τ(S) = [S,N]; D centralizes S, so these
+  agree with the lift actions. Here K_N = (K_M ∩ K_N)S, and S strictly contains UW.
+  After excluding O5a–c, let c ≥ 2 be the first vanishing Λ-level on N. The levels on D and N have
+  equal orders; equality before c is excluded by O5b except at level one. Level-one equality propagates
+  to level two, so in that case c = 2. See `L3/leaf_O5_draft.md` §§2–3 and `L3/leaf_O5_review.md`.
+- **O6 (`split_O6`, CLOSED-VERIFIED).** Use the O6 notation A = H_D, H = H_N, B = K_N, C = K_M,
+  I = B ∩ C, B_i = K_{G_i} (B and C are reversed from O4). First split [H_M D:D] = 2 (line)
+  or 4 (plane). On a line q = [HD:D] = 2. An exterior lift x ∈ H_{G_i} ∖ H is odd iff x² ∉ M;
+  parity is constant on that coset when [HD:D] = 2. The H_M direction is even. Split the other
+  two by existence of an odd lift, then by s and [D:A]. On the plane s = 1 use the weight dichotomy
+  of `L3/leaf_O6_draft.md` §8. The shared-direction exclusion in equal weight requires **all** of:
+  q = 4, C elementary, [HD:D] = 2, an odd lift, and I ≤ B_i for some i. See `L3/leaf_O6_review.md` §4.
 
 ### 2.2 Leaf table
 
@@ -266,25 +312,43 @@ on the path from the root are in force. "Minimality" means: any witness Q with `
 | L15 | (1,1), b = 1, H_M N = P, s ≥ 2, H_N D = N | CLOSED-VERIFIED | c4 H2.3 cover lemma (as L10) |
 | L16 | (1,1), b = 2, common, s ≥ 2, q = 2 | CLOSED-VERIFIED | c4 H2.8 ¶3–4 ("the line case requires independent characters … In particular the common-character branch with s ≥ 2 must have q = 4"), referee "H2.8: accept" |
 | L17 | (1,1), b = 2, common, s ≥ 2, q = 4, H_N ≤ D | CLOSED-VERIFIED | m(N) = m(D) (c3 H5.5), so an H_N ≤ D lies in 𝒞(D) (c4 H2.3 interval lemma) and H_N ≤ H_D, contradicting [H_N:H_D] = q = 4 |
-| O1 | (2,2), H_M N = P, \|H_N D/D\| = 2 | **OPEN** — plane transport | c4 H2.6: b = 1, s = 2, q = 4, S_D = UW, K_D = K_M K_N, both H_X/H_D planes, [L:A] = 2, D ≠ L. The atoms C, E_N commute ([A:C] ≥ 16) or not (class(H_X) ≤ 2, Φ(H_X) ≤ R, dim R ≥ 3); \|P\| ≥ 2¹⁷. **YES** (`L2/leaf_O1_yes.md`): matching overgroup profiles still left different derived-centralizer abelianizations. The proposed fixed-isomorphism argument keeps every iterate of S_D in D, rules out noncommuting atoms and needs at least three strict steps to the stable T. For B = C_D(T), [A:B] = [T:C] ≥ 64 would give [A:C] ≥ 4096 and \|P\| ≥ 2²⁵. Longer chains remain unresolved. |
-| O2 | (2,1), H_P ≰ N, H_P ≤ K | **OPEN** | c3 H5.6: b = 2, m(P) = m(N), H_{G_v} = H_P ∩ G_v, [H_P:H_N] = [H_P:H_M] = 4. c4/test2 Cor 4 does not apply. **YES** (`L2/leaf_O2_yes.md`): equality of ranks needs dim D/(D ∩ Φ(N)) = 1 + dim D/Φ(M). The tested symmetric central quotients retained the abelianization mismatch; balancing ranks alone did not repair it. |
+| O1 | (2,2), H_M N = P, \|H_N D/D\| = 2 | CLOSED-VERIFIED | `L3/leaf_O1_draft.md` §§1–4, `L3/leaf_O1_review.md`: synchronized CD chains on A and D exclude escape and force every square of N/A into D/A, impossible for N/D ≅ C₄. No §5 shortcut is needed. **YES** (`L2/leaf_O1_yes.md`, `L3/leaf_O1_yes.md`): matching overgroup profiles still left a cyclic square in the abelianization of C_N(N′) missing from its M analogue. Killing it in the model collapsed the CD data. |
+| O2 | (2,1), H_P ≰ N, H_P ≤ K | **OPEN** | c3 H5.6: b = 2, m(P) = m(N), H_{G_v} = H_P ∩ G_v, [H_P:H_N] = [H_P:H_M] = 4. c4/test2 Cor 4 does not apply. **YES** (`L2/leaf_O2_yes.md`): equality of ranks needs dim D/(D ∩ Φ(N)) = 1 + dim D/Φ(M). The tested symmetric central quotients retained the abelianization mismatch. `L3/leaf_O2_yes.md`: exact kernel transport still left unequal exterior involution counts, e.g. 384, 256, 256 for candidate 3 despite equal derived orders on the lines. |
 | O3.I.ab | (2,1), H_P = P, D f(D) = N, D abelian | CLOSED-VERIFIED | `L2/leaf_O3_draft.md` O3.I.ab and `L2/leaf_O3_review.md`: D is elementary, so cannot map onto N/D ≅ C₄ via f. |
-| O3.I.na | As I.ab, D nonabelian instead | **OPEN** | `L2/leaf_O3_review.md` O3.7: writing D_* = f⁻¹(D), the joint quotient M/(D ∩ D_*) is C₄ × C₂². See O3 search below. |
+| O3.I.na | As I.ab, D nonabelian instead | CLOSED-VERIFIED | `L3/leaf_O3_I_na_draft.md` §§1–5 and `L3/leaf_O3_I_na_review.md`: maximum elementary subgroups and their rank-one labels produce a smaller local configuration. **YES** (`L3/leaf_O3_I_na_yes.md`): centre-matching quotients of the tested cycling family still had exponents 8 vs 4 and classes 3 vs 4. |
 | O3.II.ab | (2,1), H_P = P, D < D f(D) < N, D abelian | CLOSED-VERIFIED | `L2/leaf_O3_review.md`, “Additional closure”: D/U is central elementary modulo U. Exterior involutions on every line imply that M/U has exponent at most two, yet U ≤ f⁻¹(D). This supersedes the draft's open II.ab. |
-| O3.II.na | As II.ab, D nonabelian instead | **OPEN** | `L2/leaf_O3_review.md` O3.7: D f⁻¹(D) is a line H_v. See O3 search below. |
+| O3.II.na.1 | As II.ab, D nonabelian instead, D₀ normal in P | CLOSED-VERIFIED | `L3/leaf_O3_II_na_draft.md`, Key Lemma; `L3/leaf_O3_II_na_review.md`: normality contradicts exterior involutions on all lines. |
+| O3.II.na.2 | As II.na.1, D₀ not normal in P | CLOSED-VERIFIED | Left open by the II.na argument, but covered by `L3/leaf_O3_I_na_draft.md` §§1–5 and `L3/leaf_O3_I_na_review.md` §4, independently of D₀. |
 | O4.equalSmall | Equal, e ≤ 2 | CLOSED-VERIFIED | `L2/leaf_O4_draft.md`, “No equal-weight case with q=4 and D=L”; `L2/leaf_O4_review.md` §4(b) for e = 1. |
 | O4.equalMixedTwo | Equal, j = 4, a = 2 | CLOSED-VERIFIED | `L2/leaf_O4_draft.md`, “No equal weight with a=2,j=4”: the join of abelian CD optima forces a large even cover, contradicting the fixed subgroup on B. |
 | O4.strictTwo | Strict, e = 2 | CLOSED-VERIFIED | `L2/leaf_O4_draft.md`, “Central-layer comparison”: common γ₃ gives descent or contradicts c1 H4.4. |
 | O4.strictMixedSmall | Strict, j = 4, a < 4 | CLOSED-VERIFIED | `L2/leaf_O4_draft.md`, “Mixed projection j=4”: a ≥ 2 and the action of t² excludes a = 2. |
 | O4.strictFour | Strict, e = 4, (j,a) = (2,1), (2,2) or (4,4) | CLOSED-VERIFIED | `L2/leaf_O4_draft.md`, “Excluding e=4, j=2” and “The remaining index-four case e=4”: central-layer comparison or scalar triple ranks distinguish the lines. |
-| O4.equalEven | Equal, e ≥ 4, j = 2, a ≥ 1 | **OPEN** | `L2/leaf_O4_draft.md`, residual split. For a > 1, C_C(F) = IW, C_B(L) = I. |
+| O4.equalEven | Equal, e ≥ 4, j = 2, a ≥ 1 | **OPEN** | `L2/leaf_O4_draft.md`, residual split. For a > 1, C_C(F) = IW, C_B(L) = I. **YES** (`L3/leaf_O4_equalEven_yes.md`): all 14 overgroup invariants matched in candidate 1 but the kernels' involution-generated subgroups had orders 2048 and 1024; changing the cyclic lift did not repair this. |
 | O4.equalMixed | Equal, e ≥ 4, j = 4, a ≥ 4 | **OPEN** | Same source, (2): C_C(F) = IW, C_B(L) = IU. |
-| O4.strictEven | Strict, e ≥ 8, j = 2, 1 ≤ a ≤ e/2 | **OPEN** | Same source: if a = e/2 then I = U and Z(D) = UW. |
+| O4.strictEven.fullOne | n = 1, k = 1 | CLOSED-VERIFIED | `L3/leaf_O4_strictEven_draft.md` §§3–4: singleton CD lattices force [B,M] ≤ U. |
+| O4.strictEven.fullTwo | n = 1, k = 2 | CLOSED-VERIFIED | Same source §§4–5: Frattini comparison and descent. |
+| O4.strictEven.fullEight | n = 1, e = 8 | CLOSED-VERIFIED | Same source §10 using §§3–5, 7–8; `L3/leaf_O4_strictEven_review.md` §3. |
+| O4.strictEven.fullLarge | n = 1, e ≥ 16, k ≥ 4 | **OPEN** | `L3/leaf_O4_strictEven_review.md` §5; I = U, Z(D) = UW by the parent split. |
+| O4.strictEven.partialOne | n > 1, k = 1 | **OPEN** | Same source: H = B, J = C, X = I. |
+| O4.strictEven.partialLarge | n > 1, k ≥ 2 | **OPEN** | Same source; the full-product exclusions do not apply. |
 | O4.strictMixed | Strict, e ≥ 8, j = 4, 4 ≤ a ≤ e | **OPEN** | Same source: if a = e then [B ∩ J:I] ≥ 4, I = R and Z(D) = UW. This extra index bound is not a closure. |
-| O5 | (1,1), b = 1, H_M N = P, s ≥ 2, \|H_N D/D\| = 2 | **OPEN** — plane transport | c4 H2.3 + H2.6: q = 4, s = 2, [D:A] ≥ 4, same atom alternatives; \|P\| ≥ 2¹⁶. **YES** (`L2/leaf_O1_yes.md`): the stable-iterate argument proposed for O1 also predicts [A:C] ≥ 4096 and \|P\| ≥ 2²⁴ here, conditional on the plane reductions. |
-| O6 | (1,1), b = 2, independent characters | **OPEN** | c4 H2.7 alt. 1: the three K_{G_i} are distinct, m(P) = m(N), [K_N, y] = Z. With s ≥ 2 and q = 2 there is an extra even lift. **YES** (`L2/leaf_O6_yes.md`): candidate 11 had unequal involution counts despite equal kernel abelianizations. Assuming m(D) = m(M), the log argues H_D is nonabelian for full cyclic projection with q = 4 and H_M N = P, or q = 2 with an odd top lift. The latter would require dim R ≥ 3 and, if D > H_D, \|P\| ≥ 32768. |
-| O7 | (1,1), b = 2, common characters, s = 1 | **OPEN — implicit gap** | c4 H2.7 alternatives 2/3: m(P) = 2m(N) with K_P = K₀ and H_P = H_{G₁}H_{G₂}, or m(P) = 4m(N) with K_P N = P. **YES** (`L2/leaf_O7_yes.md`): t² is outside D while the plane lifts square into D. The nonsplit family balanced abelianizations but tb had order eight in N while M had exponent four. Cycling cannot fix N pointwise because the action on Nᵃᵇ is faithful. |
-| O8 | (1,1), b = 2, common, s ≥ 2, q = 4, H_N D = N | **OPEN — implicit gap** | c4 H2.9: H_X = X for X = D, M, N and the three G_v, and [K_D,D] = 1. The H2.3 cover lemma needs b = 1. **YES** (`L2/leaf_O8_yes.md`): test m(X) = \|X\|·\|Z(X)\| for these six X separately, not for P. All six admissible stable quotients in the cycling family retained a C₄ versus C₂² abelianization mismatch. |
+| O5a | H_v all isomorphic | CLOSED-VERIFIED | `L3/leaf_O5_review.md` O5a: (M; f⁻¹(D), D) is a witness of order \|P\|/4, not \|P\|/2. |
+| O5b | Some depth ≥ 2 rule Θ has Θ(N) nontrivial and comparable with Θ(D) | CLOSED-VERIFIED | `L3/leaf_O5_draft.md` Lemma 5: absorption and equal orders give a common rule for F13. |
+| O5c | Λ₁(D), Λ₁(N) comparable, every φ_v(S) ≤ Λ₁(N) | CLOSED-VERIFIED | Same source Lemma 4: all extra line factors are absorbed; apply F13. |
+| O5d-1 | Not O5a–c; Λᵢ(D), Λᵢ(N) incomparable for 1 ≤ i < c | **OPEN** | `L3/leaf_O5_review.md`, residual: distinct equal-order terminal terms lie in U and R respectively. |
+| O5d-2 | Not O5a–c; Λ₁(D) = Λ₁(N) = J | **OPEN** | Same source: c = 2, φ_τ(S) ≤ J ≤ R, some φ_v(S) ≰ J, dim R ≥ 3. |
+| O6.plane.large | Plane, s ≥ 2 | CLOSED-VERIFIED | `L3/leaf_O6_draft.md` §§3–4: exterior involutions and descent. |
+| O6.line.odd | Line, some odd lift, any s | CLOSED-VERIFIED | Same source §5: top involution transfer, including mixed parity. |
+| O6.line.evenEven.large | Both even, s ≥ 3 | CLOSED-VERIFIED | Same source §6: intersection with S_D forces s ≤ 2. |
+| O6.line.evenEven.s2 | Both even, s = 2 | CLOSED-VERIFIED | Same source §7: transport of special planes. |
+| O6.line.evenEven.s1.small | Both even, s = 1, [D:A] = 2 | CLOSED-VERIFIED | Same source §6: involution-coset transfer. |
+| O6.plane.s1.shared | Plane, s = 1, equal weight and the shared-direction conditions of §2.1 | CLOSED-VERIFIED | Same source §8: the shared line and the odd line permit the §4 argument. |
+| O6.plane.s1.eq | Plane, s = 1, m(D) = m(P), q ≥ 4, [HD:D] ∈ {2,4}, excluding the shared case | **OPEN** | `L3/leaf_O6_review.md` §4. |
+| O6.plane.s1.strict | Plane, s = 1, m(M) = 4m(D), [HD:D] ∈ {2,4} | **OPEN** | Same source: CD = M, C ∩ D ≤ A, [BD:D] = 2. |
+| O6.line.evenEven.s1.big | Both even, s = 1, [D:A] ≥ 4 | **OPEN** | Same source; §6 of the draft does not exclude this range. |
+| O7 | (1,1), b = 2, common characters, s = 1 | **OPEN — implicit gap** | c4 H2.7 alternatives 2/3: m(P) = 2m(N) with K_P = K₀ and H_P = H_{G₁}H_{G₂}, or m(P) = 4m(N) with K_P N = P. **YES** (`L2/leaf_O7_yes.md`): the nonsplit family balanced abelianizations but tb had order eight in N while M had exponent four. `L3/leaf_O7_yes.md`: even an exact class-four kernel match left one line fixing the extra central direction (320 square roots of unity vs 192). |
+| O8 | (1,1), b = 2, common, s ≥ 2, q = 4, H_N D = N | CLOSED-VERIFIED | `L3/leaf_O8_draft.md` §§2, 5, 7–8 and `L3/leaf_O8_review.md`: the CD interval labels exclude O8b and both remaining O8a cases. **YES** (`L2/leaf_O8_yes.md`, `L3/leaf_O8_yes.md`): test full CD tops in all six groups separately. In candidate 4 they held and the abelianizations matched, but the kernels had different third central layers and the line class/order histograms differed. |
 | O9 | (1,1), b = 2, common, s ≥ 2, q = 4, \|H_N D/D\| = 2 | CLOSED-VERIFIED | `L2/leaf_O9_draft.md`, `L2/leaf_O9_review.md` §2. Replacement gives S_D ≤ K_N. For common K₀ = K_{G_i}, J = C_P(K₀) projects onto P/N; an even line forces U ≤ K₀ and J ≤ MH_N. Thus S_D ∩ K₀ ≤ U and [S_D:U] ≤ 2, impossible. Neither minimality nor movement is needed. **YES** (`L2/leaf_O9_yes.md`): independent parity argument for this obstruction; dropping commonness suggests exactly one odd top lift. |
 
 **O3 search** (`L2/leaf_O3_yes.md`, both nonabelian leaves): all six groups are their own CD tops.
@@ -297,14 +361,20 @@ at least four on K_N. The log proposes \|P\| ≥ 32768 in equal weight; in stric
 [K_N,N] ≤ W and K_N² ≤ W cannot both hold. Candidate 10 matched all 14 overgroup invariants but failed
 a maximal-subgroup test, and its 640 square roots of unity in each kernel generated groups of different sizes.
 
+**O6 search** (`L2/leaf_O6_yes.md`, `L3/leaf_O6_yes.md`, independent characters): the tested top actions
+did not fix the square-root pattern. Candidate 10 matched 13 of 14 kernel invariants but had 128 vs 192 roots
+of unity of order dividing two. Changing lift squares separately broke collector consistency; separating
+[K_M,M] from [K_N,N] in candidate 12 left overgroup derived orders 128, 64, 64.
+
 Remarks on the gaps.
 
 - **The original list missed O7–O9.** The c4/test1 referee's "still open" list (and hence CONTEXT) names only four
   branches: s = 1 (b = 1), plane transport (b = 1 or d = 2), independent characters, and escaping. The
   common-character b = 2 branch is reduced by H2.8 to q = 4 (when s ≥ 2) and then left. H2.9 settles its
-  full-projection subcase only up to "all H_X = X". L2 closes O9, not O7 or O8.
-- **O1 and O5** are the same plane transport problem at r = 2 and r = 1. **O2 and O3** are halves of the
-  (2,1) branch, split by H5.6. Both surviving O3 leaves have nonabelian D.
+  full-projection subcase only up to "all H_X = X". L2 closes O9 and L3 closes O8; O7 is still open.
+- **O1 and O5** concern plane transport at r = 2 and r = 1. The possible O1 proof transfer to O5 was
+  not reviewed; O5d-1 and O5d-2 remain open. **O2 and O3** are halves of the (2,1) branch, split by H5.6.
+  Only O2 remains open.
 - **O7** shares s = 1 with O4, but not b = 1. The O4 weight split cannot be applied to O7 without further proof.
 
 ---------------------------------------------------------------------------------------------------------------------
@@ -365,12 +435,13 @@ re-proves them unnecessarily:
 
 | Status | Leaves | Count |
 |---|---|---|
-| OPEN | O1, O2, O3.I.na, O3.II.na, the four residual O4 leaves, O5, O6, O7, O8 | **12** |
-| CLOSED-VERIFIED | L3, L6–L17 (formalised); O3.I.ab, O3.II.ab, five O4 exclusions, O9 (informal) | **21** |
+| OPEN | O2, six O4 leaves, O5d-1, O5d-2, three O6 leaves, O7 | **13** |
+| CLOSED-VERIFIED | L3, L6–L17, both abelian O3 leaves, five L2 O4 exclusions, O5a, O9 (formalised); O1, three nonabelian O3 leaves, three strictEven exclusions, O5b–c, six O6 exclusions, O8 (informal) | **38** |
 | CONDITIONAL | — (the conditional \|P\| ≥ 8192 bound is not needed) | **0** |
 | CLOSED-ELEMENTARY | L1, L2, L4, L5 | **4** |
-| Total leaves | | **37** |
+| Total leaves | | **55** |
 
-**Lean after L2:** All 17 L-leaves and all original splits, including N12, N16 and N18, have proofs.
-`split_O3` also has a proof. The 21 remaining `sorry`s comprise 12 open mathematical leaves and 9 formalisation
-debts (eight reviewed leaf closures and `split_O4`). No open branch in this tree is unencoded.
+**Lean after L3:** All nine L2 debts have proofs: both abelian O3 leaves, `split_O4`, the five original
+O4 exclusions and O9. The new normality and strictEven splits and O5a also have proofs. The 31 remaining
+`sorry`s comprise 13 open mathematical leaves and 18 formalisation debts (16 reviewed leaf closures plus
+`split_O5` and `split_O6`). No open branch in this tree is unencoded.

@@ -1,0 +1,28 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L3/leaf_O3_I_na_review_check.g:88
+    ns:=Filtered(NormalSubgroups(P),X->Index(P,X)=4);
+                                             ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L3/leaf_O3_I_na_review_check.g:89
+    Ms:=Filtered(ns,X->IsCyclic(P/X));
+                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L3/leaf_O3_I_na_review_check.g:90
+    Ns:=Filtered(ns,X->not IsCyclic(P/X));
+                                    ^
+32 rec(
+  cand := 32,
+  fail := 0,
+  hit := 0,
+  loc := 0,
+  qtriv := 0 )
+64 rec(
+  cand := 1632,
+  fail := 0,
+  hit := 0,
+  loc := 0,
+  qtriv := 0 )
+128 rec(
+  cand := 47264,
+  fail := 0,
+  hit := 0,
+  loc := 0,
+  qtriv := 0 )

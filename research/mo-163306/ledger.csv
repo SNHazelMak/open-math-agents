@@ -54,3 +54,14 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-23,1ea0edb1,mo-163306,L2-leaf_O2-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: partial no proof; yes: none best 68.9
 2026-12-23,1ea0edb1,mo-163306,L2-leaf_O1-math+yes,aletheia+gap-yes,mixed,~954(even split),0,math-closure/split,open,math: split O1a-c closed O1d open (not encoded); yes: none (forces 2^17)
 2026-12-23,1ea0edb1,mo-163306,L2-leaf_O4-math+yes,aletheia+gap-yes,mixed,~954(even split),1,math-closure/split,open,math: split ACCEPT 5 closed + 4 residual open encoded; yes: none
+2026-12-23,7e8b98cb,mo-163306,L3-total,lean-skeleton(nexus)+aletheia+gap-yes,gpt-6.3-astra/claude-opus-5.5/grok-4.7/mai-code-2,19676,9 lean proofs+4 closures+5 splits,lean-sorry-count,21 (12 open/9 debt),31 (13 open/18 debt)
+2026-12-23,7e8b98cb,mo-163306,L3-debt-x9-lean,nexus-lean,gpt-6.3-astra,~6813(9x757 even split),9,lean-proof,9 debt,0 of those left (all 9 proved and merged)
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O1-math+yes,aletheia+gap-yes,gpt->opus;yes mai,~1513(even split),1,math-closure,open,math: ACCEPT closed (now debt); yes: none
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O2-math+yes,aletheia+gap-yes,opus->gpt;yes gpt,~1513(even split),0,math-split,open,math: minor; C9 added but still open; yes: none
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O3_na-math+yes,aletheia+gap-yes,gpt->opus+opus->mai;yes grok,~2270(even split),3,math-closure,open,math: O3_I_na ACCEPT and also closes O3_II_na (both halves now debt); yes: none (exponent/class gap)
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O4_equalEven-math+yes,aletheia+gap-yes,opus->gpt;yes grok,~1513(even split),0,math,open,math: no_proof (EE1-EE3 open); yes: none
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O4_strictEven-math,aletheia,gpt->opus,~757(even split),3,math-split,open,split ACCEPT: fullOne/Two/Eight closed (debt); fullLarge/partialOne/partialLarge open
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O5-math,aletheia,opus->grok,~757(even split),3,math-split,open,split ACCEPT: O5a(proved in Lean by integrator)/O5b/O5c closed; O5d_1 O5d_2 open
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O6-math+yes,aletheia+gap-yes,gpt->opus;yes mai,~1513(even split),7,math-split,open,math: split ACCEPT 6 sub-branches closed + split itself; 3 open (plane_s1_eq/strict line_evenEven_s1_big); yes: best near-witness so far cand_10 order 8192 score 91.43 (MN 13/14 G 37/42)
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O7-math+yes,aletheia+gap-yes,opus->grok;yes gpt,~1513(even split),0,math-split,open,math: MINOR 6 cells closed 6 open; not encoded (one false N1 application to repair); yes: class-3 barrier only
+2026-12-23,7e8b98cb,mo-163306,L3-leaf_O8-math+yes,aletheia+gap-yes,gpt->opus;yes gpt,~1513(even split),1,math-closure,open,math: ACCEPT closed (now debt); yes: repair of L2 cand impossible (proved)

@@ -1,0 +1,54 @@
+# Adversarial review: L3 `leaf_O2`
+
+**Verdict: minor (split only).** C1–C8 survive rechecking, and the new C9 is valid for both values of $q$. The partition of the complement is exhaustive. **`leaf_O2` remains open.** Correct the general fibre calculation in Lemma S, delete the nilpotency-length inference in Lemma T, and require a nonzero intersection in the §4.3 candidate descent. None of these affects C9: on its particular line $f$ really is the identity, and only the first commutator is needed.
+
+## Mechanical screen, before proof review
+
+- Reran `L3/leaf_O2_linalg.g`: claim 1 tested 491, bad 0; claim 2 tested 356, bad 0. These tests allow the identity as well as involutions. They test the two displayed linear implications, not transport, descent, or a witness.
+- Reran `L2/leaf_O2_check.g`: the two split models gave $(|P|,|Q|,|T|,|C|)=(2048,2,128,16),(8192,2,256,16)$; both have derived orders $4,8$ for $M,N$. The nonsplit third-term/outer pairs were $(1,2),(1,2),(2,2)$. The index-eight census gave $59,49$; the 32 scalar forms passed; the Jordan totals were $[1,1,1],[3,1,1],[2,0,0]$ and then zero through order 64. No assertion failed. These are local checks only.
+- Independent binary shear test: for $u=3,4$ and $2\le e\le u$, enumerate all pairs of subspaces $A_0,B_0$ of $\mathbb F_2^u$ of dimensions $2,e$. On $C=\mathbb F_2^u\oplus\mathbb F_2^2\oplus\mathbb F_2^e$ let $X,Y$ map the second and third summands isomorphically onto $A_0,B_0$ respectively and vanish elsewhere. Test $Z=X+Y+XY$, then discard $A_0+B_0=B_0$. The 1,652 remaining pairs gave counts $(e,e')=(2,3):672,\ (2,4):560,\ (3,4):420$. In every case $ZC=A_0+B_0$; all 420 eligible median tests passed, including after adjoining one or two trivial axes. Both second commutators vanished in all 1,652 cases. This tests the inference at line 114, not existence of a group satisfying O2.
+- Independent fibre test: in $\mathbb F_2^3$ with basis $\xi,y,z$, let $f(\xi)=0,f(y)=z,f(z)=y$. Enumerating the eight inputs gives $f^{-1}(y)=\{z,z+\xi\}$ and $f^{-1}(z)=\{y,y+\xi\}$ although $S=\langle y,z\rangle=f(S)$. The setwise preimage formula is correct.
+
+## Sources and inherited closures
+
+The skeleton's `Branch 2 1` includes minimality, $MN=P$, $W\le D$, $H_M\not\le D$ and the two ranks. `moves` and `proper` refer to $H_P$, not $H_M$. The order-free inputs agree with `CONTEXT.md`: Case 2, r2 Lemma 10 (descent), c3 H5.5–6 and c3 H6 (exterior involutions). The local derivation in L2 §1 also supplies the fixed-space argument and involution count directly. The stronger-looking L2 descents using just **one** kernel isomorphism stabilizing a normal $J\le D$ follow by inducing that isomorphism on the quotient and inducing the overgroup isomorphisms separately. They are not literal calls to the skeleton's two-rule `descent`. The new C9 does satisfy that theorem exactly. No excluded result from the context is needed; in particular no r11–13 order screen, unguarded power claim, or hypothesis that overgroup isomorphisms preserve $N$ is used. O2 here is the CASETREE leaf, not the r12 order-8192 type.
+
+I checked L2 against its proof, not just its prior verdict:
+
+- In L2 §§1–2 the rank-one actions on $W$ have distinct kernels and a common image. Intersecting the two commuting entries with $N$ and adjoining $W$ compensates each projection by the opposite fixed-space index; the same comparison works for $M,D$. Equal extrema give nested tops and reverse-nested bottoms. The common square subgroup descends if nontrivial. Lifting one moving direction and using isomorphism of the overgroups gives all three, so $H\cap N=F$, $HN=P$, $H\cap G_i=B_i$, $[H:F]=[H:B]=4$. The even projection gives $HM=K$ and **$[H\cap M:B]=2$**, not equality of these groups. CD maximality forces $C_{K_M}(x)=C$ and $c(S)>\log_2|S|$ for nontrivial $S$. Thus $V_0=C\oplus W_0$, $\alpha(C)=V_0^\xi$, and taking fixed spaces under the intertwining gives the stated codimension recursion.
+- **C1–C2:** Characteristic $S$ suffices for intrinsic transport on the quotients; the setwise proof below works without pointwise fixation. A fully invariant subgroup missing $\xi$ would be mapped bijectively to itself. In the cyclic case the square action is trivial on the two-space $K_M/C$ (for $q=4$ use $F/A$ elementary and the injection $x-1$; for $q=2$ the quotient is already elementary). Rank two of $J^h$ and $J^{h+1}=0$ force two blocks of length $h+1$; comparing $h$ and $\lceil(h+1)/2\rceil$ leaves $h=2$. Then $J(V_0^\xi)=J^2V_0$ gives the intrinsic nonzero descent.
+- **C3–C4:** In the noncommuting line case the two transported centres give $\alpha(Z)=Z_1$ and $\alpha(A')=A'$. Third-term descent gives class at most two for the line tops. In C3 the exterior involutions in the tops are obtained by equal counts off their common $F$, not by transporting $F$. The two independent commutators modulo $C$ contradict the image rank at most one of $a\mapsto[a,t]\bmod C$ after $[A,x]\le A'$. In C4 the three line comparisons give $E\le R$; $u=2$ then gives $\alpha(R)=R=L\cap Z(G_i)$.
+- **C5:** For $n=1,q=2$ one has $D=A$, $H=K$. The involution in $xhA$ prevents $J_M=J_N$. At $a=8$ the two abelian maximals would have intersection in $T$ of index four in $A$, impossible. At $a=4$ the square constraints put $x^2T$ in the transported line $T_NT/T$ independent of $T_MT/T$. The argument for $m^2\in K_M$ uses class two of $B$, not an assumed involutory representative. This gives $M'\le T,\ N'\le T_N$ and $[x^2,h]\ne1$; the common third terms are $Z=A'=Z_1$, stable under $\alpha$. Commuting transport excludes $a=1$ since $T_N\ne T$ lies in $A$. G1 excludes $a=2$.
+- **C6–C8:** For $q=4,A=T$, a Frattini lift in $\alpha(T)\cap F$ cannot act with rank two on $T\le F$ since $[\alpha(T),F]$ has order two. For $n=1$, $F'=E$ by the bound on $B'$ and transport. In C7 the nonzero $[v,x]$ supplies $Z\le E$; the identities for $r,s$ give either the common third term or the common outer commutator $Z$. In C8 the intersection of the distinct planes $E,L$ contains $p$ and $u=2$ is impossible. If $z=p$, the two successive parity arguments use spaces of dimension at most one. If $z\ne p$ and $u=3$, $R=B'+E=E+L$ is preserved. The noncentral $r$ case recovers $R$ by multiplying $B_i'\cap Z(G_i)$ by $L$; otherwise the two four-dimensional restrictions of the alternating form have nonzero Pfaffian for functionals not killing $E$, while those killing $E$ have rank at most two. Thus $E$ and then $R$ are intrinsic as required.
+- **§0:** $T=Z(A)$ excludes a cyclic central quotient of order two. Formula (1) follows from $[H:A]=[T:C]=4q$. The two missing R2 exponent bounds are indeed $15$ and $16$; the other L2 lower bounds still give at least $15$. This is not a closure.
+
+## New arguments
+
+**§2, Lemma T.** Parts 1–3 are correct. The extra factor in $K_N=CW$ is central in $N$; for $G_i$ use $K_i=C(W\cap K_i)$ and $G_i=NB_i$. The image of a verbal subgroup under a surjection is the corresponding verbal subgroup. Each commutator after the first stays in $C$, so passing to $P/H$ works for every iterate. In $M$ monotonicity suffices. Equality of the two commutators on $C$ forces equality with the entire rule value in $M$ by cardinality, precisely the forbidden common nonzero rule. The equivalent version follows by comparing dimensions under $\alpha$, not by assuming $\alpha$ fixes the larger group.
+
+**Delete the last sentence of line 114.** Strict inclusion at each nonzero stage does not imply different vanishing times. In fact under Proposition E with $n\ge2$, $C=C^\xi+C^{Q_0}$ and commutativity imply $X[C,Q_0]=0$ and $[XC,Q_0]=0$. Since $X^2=0$, $[C,Q;2]=[C,Q_0;2]$. Lemma T therefore forces **both** second terms to vanish, and both first terms are nonzero by CD maximality. This gives equal lengths in that local analysis, not a further exclusion. The shear tests demonstrate the logical issue.
+
+**§3, Lemma S.** The statement is valid; line 133's pointwise fibre inclusion is false in general. Replace it by
+$$
+f^{-1}(s)=(f|_S)^{-1}(s)\langle\xi\rangle .
+$$
+The inverse permutation merely reindexes the sum. More directly, L2's intertwining gives
+$$
+\alpha(J)=\alpha([C,f(S)])=[V_0^\xi,S]\le[V_0,S]=[C,S]=J .
+$$
+Equality follows by size. Normality follows from normality of the preimage and $C$; nontriviality follows from the strict CD bound. The rule hypothesis in part 3 then identifies the same subgroup in $M,N,G_i$. In the characteristic case the rule is the **commutator with the preimage** of the transported subgroup, not just that subgroup in the quotient. When $Q_0=1$, §4(i)'s equality is tautological rather than an application of Lemma S to a nontrivial subgroup.
+
+**§4, Proposition E and C9.** The restriction of $f$ to $Q_0$ is bijective. The codimension recursion implies $C=C^\xi+C^{Q_0}$. A different complement is a graph of a nonzero linear functional; evaluating on these two summands gives exactly $[C,Q_0]+XC=L$. Lemma T gives $[C,Q_0]<L$. For $n=2$, $Q_0=\langle y\rangle$ and $f(y)=y$, so the fibre issue above does not occur. The three centralizer indices on any relevant bottom are
+$$
+2^2,\qquad 2^e,\qquad 2^{\dim L},
+\qquad 2<e<\dim L
+$$
+when $e\ge3$. Indeed $(\xi y-1)C=XC+YC$ and $J=YC$ is proper in $L$. To define a `Rule` on *all* finite groups compare **indices** instead of vector-space codimensions, returning the trivial subgroup off the stated test. The extra central factors do not change indices or commutators. Thus the median rule returns nonzero $J$ in $N$ and every $G_i$, and $\alpha(J)=J$ gives the identical value in $M$. This proves C9 independently of either erroneous general inference.
+
+**§4.3 and §5.** For $e=2$, the dimension and centrality assertions follow from the decomposition, $X^2=Y^2=XY=YX=0$, and $C^Q=R$. The candidate intersection is $E\cap YC$ in $M$ because $\alpha(E)=XC$ and $\alpha(YC)=YC$. **Equality alone is not sufficient for this descent**:
+$$
+\dim(XC\cap YC)=4-e'.
+$$
+When $e'=4$ both intersections are automatically zero; `descent` requires a nonzero subgroup. Require $e'=3$ as well as the claimed equality, or omit the proposed closure. In §5 the kernel recursion gives $c=4$, and intertwining gives $\alpha(XC)=YC^\xi=YU\le R$; the minimal-line rule would work under the stated extra conditions. Neither section proves an unconditional additional closure.
+
+**§§1, 6.** Read every row after removing C1–C9. For $n=2$ the cyclic option is excluded by C2, and $c(Q_0)\ge2$ by CD maximality. For $n=1$ the noncommuting $q=2$ case is C3. The ten remaining rows R1.1, R1.2a, R1.2b, R1.3, R2.2, R2.3, R3.1, R3.2a, R3.2b, R3.3 are exhaustive. Qualify the blanket reference to Proposition E in §6 by its hypotheses: elementary $Q$ and $\xi\notin Q_0$; it does not apply to R2.3. In R3.1 both extra restrictions are conditional on $A=T$. No change to the skeleton or claim of full closure is warranted.

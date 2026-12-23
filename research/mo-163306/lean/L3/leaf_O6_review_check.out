@@ -1,0 +1,6 @@
+
+order=1024 subgroups(P/E)=27 even=[ true, true, false ] exterior top involutions=[ 48, 48, 0 ] [S:U]=8 |F,TM,TN,intersection|=[ 1, 4, 4, 4 ]
+order=32768 subgroups(P/E)=118 even=[ true, true, true ] exterior top involutions=[ 768, 512, 768 ] [S:U]=2 |F,TM,TN,intersection|=[ 4, 16, 16, 8 ]
+order=16384 subgroups(P/E)=118 even=[ true, true, true ] exterior top involutions=[ 384, 256, 256 ] [S:U]=4 |F,TM,TN,intersection|=[ 4, 8, 8, 4 ]
+q=4 order=8192 [S:U]=4 even=[ false, true, true ] exterior top involutions=[ 0, 0, 192 ] |A,Hm,H|=[ 256, 1024, 1024 ]
+O6 controls passed

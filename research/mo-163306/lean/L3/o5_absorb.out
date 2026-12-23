@@ -1,0 +1,6 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L3/o5_absorb.g:25
+          if not ForAll(GeneratorsOfGroup(N), x -> Comm(x, m) in CK) then continue; fi;
+                                                                 ^^
+order 16 done: tests=702 fails=0 nontrivial=0
+order 32 done: tests=20712 fails=0 nontrivial=0

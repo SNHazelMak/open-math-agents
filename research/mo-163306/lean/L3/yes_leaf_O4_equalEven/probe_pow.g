@@ -1,0 +1,15 @@
+SizeScreen([4000, 24]);;
+g := GeneratorsOfGroup(FreeGroup(6));;
+c := SingleCollector(g, 2);;
+SetPower(c, 1, g[4]);;
+SetPower(c, 2, g[5]);;
+SetPower(c, 3, g[6]);;
+SetConjugate(c, 2, 1, g[2] * g[4]);;
+P := GroupByRws(c);;
+pc := Pcgs(P);;
+Print("orders ", List(pc, Order), "\n");
+Print("sq1 ", ExponentsOfPcElement(pc, pc[1] ^ 2), "\n");
+Print("comm ", ExponentsOfPcElement(pc, Comm(pc[2], pc[1])), "\n");
+Print("ab ", AbelianInvariants(P), " phi ", List(pc, x -> x in FrattiniSubgroup(P)), "\n");
+Print("|P'| ", Size(DerivedSubgroup(P)), "\n");
+QUIT;
