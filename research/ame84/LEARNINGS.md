@@ -1103,3 +1103,5 @@ Last literature check: 2026-12-23
 **2026-12-23 ~02:30 Pacific: QED `11401b0f` (r2h1-all-k) stopped at its limit (4,029 credits, 24 agents).** L1 and L2 were accepted by both verifier families. L3 is a gap: a graph passes 34 of 35 cuts, the shadow LP is feasible, and pairwise sign
 phases are excluded at full support. L4 is a gap: block rigidity and distance-three results hold, but k=3 is not excluded. **Not resumed** (the remainder would be gap reviews). Next: proof-lane compute for k=3 (using L1 structure) and
 **search approach #11: full-support dyadic-phase states via L2's exact histogram test (L3)**. Spend about 49,136.
+
+**2026-12-23 ~02:40 Pacific: launched** proof-lane compute `63c704de` (k3-exclude: rank-0-style CNF using L1's k=3 structure, drat-checked; 240 minutes, limit 1,000) and **search approach #11** `efa1985e` (dyadic-phase full-support states via the exact L2/L3 test; 150 minutes, limit 1,500). The search lane restarts because the proof lane produced a materially new, exact finite formulation (L2/L3). Spend about 49,136 plus in-flight ≤2,500.

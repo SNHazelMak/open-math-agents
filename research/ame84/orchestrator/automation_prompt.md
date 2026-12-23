@@ -189,3 +189,6 @@ joint sector-imposed PSD moment certificate; minimum target is to exclude the b6
 Large intermediate files (for example kernels.npz) stay ignored by git.
 
 ## PAUSED 2026-12-21 ~09:20 (user kept the cap at 41,000; stopped after the current runs). Approach #7 streak 1, overall 16. See PAUSED.md.
+11. **Full-support dyadic-phase states (L3)** (since 2026-12-23 ~02:40; motivated by the accepted L2 exact histogram test from QED `11401b0f`): `ame84-teams` run
+   `efa1985e` (dyadic-phase, GPT-6.3 Astra, 150 minutes): uniform-modulus states psi = omega^{f(x)} with f of degree >= 3 over Z/8, Z/16 on design-supported monomials,
+   exact integer cut tests, then continuous release. Approach streak 0; overall 24. Proof lane in parallel: k=3 exclusion compute `63c704de`.
