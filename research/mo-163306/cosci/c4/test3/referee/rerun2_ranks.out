@@ -1,0 +1,15 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+Stats: escape, noncommuting pair, L>I, all L-lines, off L-lines, centralizer guard, off+guard, full L
+order 16 of 4 [ 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 16
+[ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 32 of 15 [ 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 62
+[ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 64 of 61 [ 61, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] cpu-ms 1063
+[ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 128 of 364 [ 364, 1612, 1468, 0, 980, 0, 0, 0, 0, 0, 0, 0, 488, 0, 0 ] cpu-ms 29750
+[ 48, 40, 16, 24, 72, 1152, 0, 0, 0, 0, 0 ]
+progress 256 [ 500, 1326, 374, 0, 214, 0, 0, 0, 0, 0, 0, 0, 160, 0, 0 ] cpu-ms 27485
+order 256 of 3200 [ 697, 1582, 534, 0, 366, 0, 0, 0, 0, 0, 0, 0, 168, 0, 0 ] cpu-ms 40188
+[ 150, 78, 22, 28, 84, 1536, 0, 0, 0, 0, 0 ]
+order 512 of 9177 [ 167, 1780, 1696, 0, 112, 64, 64, 64, 0, 64, 64, 0, 1584, 0, 64 ] cpu-ms 30016
+[ 182, 78, 22, 28, 84, 1536, 0, 0, 0, 0, 0 ]

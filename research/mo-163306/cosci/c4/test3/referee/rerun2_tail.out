@@ -1,0 +1,3 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+progress 256 [ 500, 14896, 14464, 0, 6528, 0, 0, 0, 0, 0, 0, 0, 7936, 0, 0 ] cpu-ms 269797
+order 256 of 549 [ 549, 14896, 14464, 0, 6528, 0, 0, 0, 0, 0, 0, 0, 7936, 0, 0 ] cpu-ms 310765

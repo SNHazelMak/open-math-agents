@@ -1,0 +1,14 @@
+Error, file "cosci/c4/test3/.g" must exist and be readable
+*[1] Error( "file \"", name, "\" must exist and be readable" );
+   @ /opt/gap-4.16.1/lib/files.gi:200
+ [2] Read( f );
+   @ /opt/gap-4.16.1/lib/init.g:939
+ [3] ProcessInitFiles( GAPInfo.InitFiles );
+   @ /opt/gap-4.16.1/lib/init.g:945
+ [4] func(  );
+   @ /opt/gap-4.16.1/lib/system.g:256
+<function "InstallAndCallPostRestore">( <arguments> )
+ called from read-eval loop at /opt/gap-4.16.1/lib/init.g:946
+you can 'quit;' to quit to outer loop, or
+you can 'return;' to continue
+[1m[34m[0m[31m

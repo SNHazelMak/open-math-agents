@@ -1,0 +1,5 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+progress 512 [ 500, 2148, 2064, 0, 112, 64, 64, 64, 0, 64, 64, 0, 1952, 0, 64 ] cpu-ms 99000
+progress 512 [ 1000, 8208, 6056, 1400, 3260, 1136, 1136, 1136, 1000, 1136, 1136, 0, 2796, 0, 1136 ] cpu-ms 229969
+progress 512 [ 1500, 8312, 6128, 1400, 3284, 1136, 1136, 1136, 1000, 1136, 1136, 0, 2844, 0, 1136 ] cpu-ms 315860
+order 512 of 9177 [ 1643, 23424, 21096, 6008, 10572, 1256, 1256, 1256, 1000, 1256, 1256, 0, 10524, 0, 1256 ] cpu-ms 449797

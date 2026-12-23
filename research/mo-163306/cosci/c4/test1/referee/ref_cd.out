@@ -1,0 +1,51 @@
+
+order 16 groups 9 last id 14 rec(
+  cover := 0,
+  coverElemK := 0,
+  h21amb := 0,
+  h21both := 0,
+  h21hyp := 0,
+  h27 := 0,
+  h27cases := [  ],
+  len := 21,
+  planes := 27 ) ms 1656
+order 32 groups 44 last id 51 rec(
+  cover := 0,
+  coverElemK := 0,
+  h21amb := 0,
+  h21both := 0,
+  h21hyp := 0,
+  h27 := 11,
+  h27cases := [ [ 1, 4, false, true ] ],
+  len := 186,
+  planes := 373 ) ms 44766
+order 64 groups 110 last id 117 rec(
+  cover := 0,
+  coverElemK := 0,
+  h21amb := 0,
+  h21both := 0,
+  h21hyp := 0,
+  h27 := 28,
+  h27cases := [ [ 1, 2, true, false ], [ 1, 4, false, true ] ],
+  len := 497,
+  planes := 843 ) ms 151734
+order 128 groups 26 last id 1065 rec(
+  cover := 0,
+  coverElemK := 0,
+  h21amb := 0,
+  h21both := 68,
+  h21hyp := 5,
+  h27 := 28,
+  h27cases := [ [ 1, 2, true, false ], [ 1, 4, false, true ] ],
+  len := 669,
+  planes := 1029 ) ms 132563
+order 256 groups 7 last id 10409 rec(
+  cover := 8,
+  coverElemK := 8,
+  h21amb := 4,
+  h21both := 112,
+  h21hyp := 8,
+  h27 := 28,
+  h27cases := [ [ 1, 2, true, false ], [ 1, 4, false, true ] ],
+  len := 733,
+  planes := 1134 ) ms 131687

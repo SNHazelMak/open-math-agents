@@ -1,0 +1,5 @@
+
+id=11 Sylow=64 classes=99 acceptable subgroups=2 class data=[ [ 32, 8, false ], [ 32, 4, true ] ]
+id=12 Sylow=64 classes=99 acceptable subgroups=2 class data=[ [ 32, 8, false ], [ 32, 4, true ] ]
+id=13 Sylow=16 classes=27 acceptable subgroups=0 class data=[  ]
+DONE derived actions

@@ -216,6 +216,13 @@ Notation: Φ = Φ(P), D = M ∩ N, K = K_M = MΦ(P).
   - **O4:** |F| = 32, Y ~ C8 x C2^3, plane action, |J| = 8.
   - **O5-3:** |F| = 16, |Y| = 128, F in {C4xC2^2, C2xD8, C2xQ8, SG(16,13), C2^4}.
 
+## Co-Scientist round c4 results (disproof-only; cosci/c4/; referee reports test*/referee.md)
+
+- **H3 (accept; minimum witness): the escaping-W branch is impossible.** A minimum witness is therefore non-escaping (U, W <= D). See c4/test3/report.md, H3.2-H3.8.
+- **H1 Theorem 3 (accept; EVERY witness):** let rho be an isomorphism-invariant characteristic-subgroup rule with rho(G_1) = rho(G_2) = rho(G_3) =: R <= N and [R,P]R^2 <= gamma3(N). Then SR(G_v, R) <= N for all v. **Corollary 4 (every witness):** B(G_v) common => S(G_v) <= N. This covers escaping-W and (r,d) in {(1,1),(2,2)}, but NOT the (2,1) branch. Theorem 5 gives tower descent (every-witness form, plus a minimum form for k <= class(N)-2). Lemma 1 (all finite groups) and Lemma 2 (all-or-none escape) are in c4/test2/report.md. Do NOT cite CJ1 (SmallGroup(128,479) blocks it).
+- **H2 (accept):** H2.1 ambient Chermak-Delgado equality m(P) = m(N), with A <= N or AN = P (general). For a minimum witness: H_M N = P (H2.2); H2.3 excludes cyclic H_N/H_D when s >= 2; **H2.6: |P| >= 2^16 (r=d=1, b=1, s>=2) and |P| >= 2^17 (r=d=2)**; the H2.7 trichotomy; H_M not <= D (H2.8).
+- **Open branches of a minimum witness:** non-escaping (r,d) = (2,1); (1,1) with s = 1; plane transport; rank-one b = 2 with independent characters.
+
 ## Computational evidence (GAP SmallGroups, exhaustive)
 - No witness for |P| ≤ 256. Order 512 is COMPLETE (all 10,494,213 groups): no witness. So |P| >= 1024.
 - Over 17,787 cases (P, N, M) with M ≅ N at orders 8–128, exactly one Gi (the "odd" one) is non-isomorphic to the

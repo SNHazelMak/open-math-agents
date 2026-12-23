@@ -1,0 +1,3 @@
+parents,isoCase2,escape,noncentralD,noncentralN,class>=3,weights,hit,hitNoncentralD,hitNoncentralN,hitProper,hitNontrivialTail,extraWeight,fullGuard,hitAtTop
+cosci/c1/test3/cand_axis1.g original marking escape true [ 0, 0, 1, 0, 0, 1, 3, 3, 0, 0, 0, 2, 0, 0, 1 ]
+cosci/c1/test3/cand_axis2.g original marking escape true [ 0, 0, 1, 0, 0, 1, 3, 3, 0, 0, 0, 2, 0, 0, 1 ]
