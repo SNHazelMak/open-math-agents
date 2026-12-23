@@ -63,3 +63,5 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-23,02d2cef5,mo-27861,nexus r27 leaves aut_noncomm/split_central/normal_max_of_q_zero,Nexus-Lean,gpt-6.3-astra,574,3,3/3 GATE PASS first attempt (std axioms); spliced into PGroupSketch (tools/splice_pg.py); sketch re-gated,sub-sorries 16,sub-sorries 13
 2026-12-23,ac017567,mo-27861,nexus r28 leaves zexp_step/center_elem_step/gaschutz_order/muller_r1,Nexus-Lean,gpt-6.3-astra|claude-opus-5.5,,,running,sub-sorries 13,
 2026-12-23,05e27926,mo-27861,rescreen g27 (6 errored leaves: rank_mono rank_strict normal_max_unique big_contra noDrop_bigCentralizer jordan_center),independent screen+mutant,gpt-6.3-astra,running,,,sub-sorries 13,
+2026-12-23,6468f3c2,mo-27861,sub-sketch s29 cluster A (rank_mono rank_strict),DSP sub-sketch,claude-opus-5.5+gpt-6.3-astra,running,,,sub-sorries 13,
+2026-12-23,490a1288,mo-27861,sub-sketch s29 cluster B (q_mono normal_max_unique),DSP sub-sketch,claude-opus-5.5+gpt-6.3-astra,running,,,sub-sorries 13,

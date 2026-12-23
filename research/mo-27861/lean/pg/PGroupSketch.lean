@@ -623,6 +623,331 @@ theorem normal_max_of_q_zero [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hq :
   infer_instance
 end Proved_normal_max_of_q_zero
 
+section Proved_zexp_step
+-- source: lean\r28\zexp_step_a1.lean (nexus)
+namespace ZExpStep
+
+variable {G H : Type} [Group G] [Group H]
+variable {p : ℕ} [hp : Fact p.Prime] [Finite G]
+
+theorem primeQuotient [Nontrivial G] (hg : IsPGroup p G) (hh : Nat.card H = p) :
+    ∃ f : G →* H, Function.Surjective f := by
+  obtain ⟨n, hn, he⟩ := hg.nontrivial_iff_card.mp (inferInstance : Nontrivial G)
+  obtain ⟨m, rfl⟩ := Nat.exists_eq_succ_of_ne_zero hn.ne'
+  obtain ⟨L, hL⟩ := Sylow.exists_subgroup_card_pow_prime (G := G) p (n := m)
+    (by rw [he, pow_succ]; exact dvd_mul_right _ _)
+  have hi : L.index = p := by
+    apply Nat.eq_of_mul_eq_mul_right (Nat.card_pos (α := L))
+    rw [L.index_mul_card, hL, he, pow_succ, Nat.mul_comm]
+  have hmin := Nat.minFac_prime (Finite.one_lt_card (α := G)).ne'
+  have heq := (Nat.prime_dvd_prime_iff_eq hmin hp.out).mp
+    (hmin.dvd_of_dvd_pow (show (Nat.card G).minFac ∣ p ^ (m+1) by
+      exact (Nat.minFac_dvd (Nat.card G)).trans (dvd_of_eq he)))
+  have : L.Normal := normal_of_index_eq_minFac_card (hi.trans heq.symm)
+  let e := mulEquivOfPrimeCardEq (G := G ⧸ L) (L.index_eq_card.symm.trans hi) hh
+  exact ⟨e.toMonoidHom.comp (QuotientGroup.mk' L),
+    e.surjective.comp (QuotientGroup.mk'_surjective L)⟩
+
+omit [Finite G] in
+theorem autPow (a : MulAut G) {x z : G} (h : a x = x * z) (hz : a z = z) (n : ℕ) :
+    (a ^ n) x = x * z ^ n := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [pow_succ', MulAut.mul_apply, ih, map_mul, h, map_pow, hz, mul_assoc, ← pow_succ']
+
+omit hp [Finite G] in
+theorem shear (f : G →* G) (h : ∀ x, f x ∈ center G) (hk : ∀ x, f (f x) = 1)
+    (ht : ∀ x, f x ^ p = 1) :
+    ∃ a : MulAut G, a ^ p = 1 ∧ ∀ x, a x = x * f x := by
+  let a : MulAut G :=
+    { toFun := fun x => x * f x
+      invFun := fun x => x / f x
+      left_inv := by intro x; simp [hk]
+      right_inv := by intro x; simp [hk]
+      map_mul' := by
+        intro x y
+        rw [map_mul, mul_assoc, mul_assoc, ← mul_assoc y, mem_center_iff.mp (h x) y,
+          mul_assoc] }
+  refine ⟨a, MulEquiv.ext fun x => ?_, fun _ => rfl⟩
+  have hz : a (f x) = f x := by change f x * f (f x) = _; rw [hk, mul_one]
+  rw [autPow a (x := x) rfl hz, ht, mul_one, MulAut.one_apply]
+
+lemma fixesLine (hA : IsPGroup p (MulAut G)) (a : MulAut G) (D : Subgroup G)
+    (hd : Nat.card D = p) (hs : D.map a.toMonoidHom = D) (z : D) : a z = z := by
+  let b : MulAut D := (a.subgroupMap D).trans (MulEquiv.subgroupCongr hs)
+  have act (n : ℕ) (x : D) : ((b ^ n) x : G) = (a ^ n) x := by
+    induction n with
+    | zero => rfl
+    | succ n ih =>
+      rw [pow_succ', pow_succ', MulAut.mul_apply, MulAut.mul_apply, ← ih]
+      rfl
+  obtain ⟨k, hk⟩ := hA a
+  have hb : b ^ p ^ k = 1 := by
+    apply MulEquiv.ext
+    intro x
+    apply Subtype.ext
+    rw [act, hk]
+    rfl
+  have : IsCyclic D := isCyclic_of_prime_card hd
+  have cop : p.Coprime (Nat.card (MulAut D)) := by
+    rw [IsCyclic.card_mulAut, hd, Nat.totient_prime hp.out,
+      Nat.coprime_self_sub_right hp.out.one_lt.le]
+    exact Nat.coprime_one_right p
+  have he : b = 1 := orderOf_eq_one_iff.mp (Nat.eq_one_of_dvd_coprimes
+    (cop.pow_left k) (orderOf_dvd_of_pow_eq_one hb) (orderOf_dvd_natCard b))
+  exact congrArg Subtype.val (DFunLike.congr_fun he z)
+
+/-- Commuting with a shift from a surjection `G / ⟨z⟩ → ⟨z⟩` forces `a` to preserve `⟨z⟩`. -/
+lemma fixesTorsion (hG : IsPGroup p G) (hA : IsPGroup p (MulAut G))
+    (hn : ¬ IsCyclic G) (a : MulAut G) (ha : a ∈ center (MulAut G))
+    {z : G} (hc : z ∈ center G) (hz : z ^ p = 1) : a z = z := by
+  by_cases hz1 : z = 1
+  · rw [hz1, map_one]
+  let D := zpowers z
+  have hd : Nat.card D = p := (Nat.card_zpowers z).trans (orderOf_eq_prime hz hz1)
+  have hdc : D ≤ center G := zpowers_le.mpr hc
+  have : D.Normal := by
+    constructor
+    intro y hy w
+    rw [mem_center_iff.mp (hdc hy) w, mul_assoc, mul_inv_cancel, mul_one]
+    exact hy
+  have : Nontrivial (G ⧸ D) := not_subsingleton_iff_nontrivial.mp fun h =>
+    hn (isCyclic_iff_exists_zpowers_eq_top.mpr
+      ⟨z, QuotientGroup.subgroup_eq_top_of_subsingleton D h⟩)
+  obtain ⟨u, hu⟩ := primeQuotient (hG.to_quotient D) hd
+  let v := u.comp (QuotientGroup.mk' D)
+  let f := D.subtype.comp v
+  have fmem (x : G) : f x ∈ D := (v x).property
+  have fk (x : G) : f (f x) = 1 := by
+    have hx : QuotientGroup.mk' D (f x) = 1 := (QuotientGroup.eq_one_iff _).mpr (fmem x)
+    change D.subtype (u (QuotientGroup.mk' D (f x))) = 1
+    rw [hx, map_one, map_one]
+  obtain ⟨b, _, hbx⟩ := shear f (fun x => hdc (fmem x)) fk
+    (p := p) (fun x => orderOf_dvd_iff_pow_eq_one.mp
+      ((orderOf_dvd_of_mem_zpowers (fmem x)).trans (orderOf_dvd_of_pow_eq_one hz)))
+  have hs : D.map a.toMonoidHom ≤ D := by
+    rintro _ ⟨y, hy, rfl⟩
+    obtain ⟨x, hx⟩ := (hu.comp (QuotientGroup.mk'_surjective D)) ⟨y, hy⟩
+    have hx' : f x = y := congrArg Subtype.val hx
+    have eq := DFunLike.congr_fun (mem_center_iff.mp ha b).symm x
+    simp only [MulAut.mul_apply, hbx, map_mul, mul_right_inj, hx'] at eq
+    change a y ∈ D
+    rw [eq]
+    exact fmem _
+  exact fixesLine hA a D hd
+    (eq_of_le_of_card_ge hs (Nat.card_congr (a.subgroupMap D).toEquiv).le) ⟨z, mem_zpowers _⟩
+
+omit hp [Finite G] in
+lemma displacement (a : MulAut G) (ha : a ∈ center (MulAut G)) (x : G) :
+    x⁻¹ * a x ∈ center G := by
+  have ce : MulAut.conj (a x) = MulAut.conj x := by
+    apply MulEquiv.ext
+    intro y
+    obtain ⟨w, rfl⟩ := a.surjective y
+    simpa only [MulAut.mul_apply, MulAut.conj_apply, map_mul, map_inv] using
+      DFunLike.congr_fun (mem_center_iff.mp ha (MulAut.conj x)).symm w
+  have one : MulAut.conj (x⁻¹ * a x) = 1 := by rw [map_mul, map_inv, ce, inv_mul_cancel]
+  exact mem_center_iff.mpr fun y =>
+    (mul_inv_eq_iff_eq_mul.mp (show (x⁻¹ * a x) * y * (x⁻¹ * a x)⁻¹ = y from
+      DFunLike.congr_fun one y)).symm
+
+omit hp [Finite G] in
+lemma displacementPow (a : MulAut G) (ha : a ∈ center (MulAut G)) (x : G) (k : ℕ) :
+    a (x ^ k) = x ^ k * (x⁻¹ * a x) ^ k := by
+  have h : Commute x (x⁻¹ * a x) := mem_center_iff.mp (displacement a ha x) x
+  rw [map_pow, ← h.mul_pow, mul_inv_cancel_left]
+
+omit hp [Finite G] in
+/-- Raising `a` to the `p`th power lowers the displacement exponent by one
+step: on `x ^ (p ^ n)` the displacement already has order dividing `p`. -/
+lemma fixesPow (n : ℕ) (a : MulAut G) (ha : a ∈ center (MulAut G))
+    (hf : ∀ z ∈ center G, z ^ p = 1 → a z = z) (x : G)
+    (hx : (x⁻¹ * a x) ^ p ^ n = 1) : (a ^ p ^ n) x = x := by
+  induction n generalizing a with
+  | zero =>
+    rw [pow_zero, pow_one, inv_mul_eq_one] at hx
+    rw [pow_zero, pow_one, ← hx]
+  | succ n ih =>
+    rw [pow_succ, pow_mul] at hx
+    have hd := hf _ ((center G).pow_mem (displacement a ha x) (p ^ n)) hx
+    have he := autPow a (displacementPow a ha x (p ^ n)) hd p
+    rw [hx, mul_one] at he
+    have hap := (center (MulAut G)).pow_mem ha p
+    rw [pow_succ', pow_mul]
+    apply ih (a ^ p) hap
+    · intro z hz hzp
+      have hz' : a z = z * 1 := by rw [hf z hz hzp, mul_one]
+      simpa using autPow a hz' (map_one a) p
+    · rw [displacementPow _ hap x (p ^ n), mul_eq_left] at he
+      exact he
+
+lemma bound (hG : IsPGroup p G) (hA : IsPGroup p (MulAut G)) (hn : ¬ IsCyclic G)
+    (n : ℕ) (h : ∀ a ∈ center (MulAut G), ∀ x : G, (x⁻¹ * a x) ^ p ^ n = 1) :
+    zExp (MulAut G) ≤ p ^ n := by
+  apply Nat.le_of_dvd (pow_pos hp.out.pos n)
+  apply Monoid.exponent_dvd_of_forall_pow_eq_one
+  intro a
+  apply Subtype.ext
+  apply MulEquiv.ext
+  intro x
+  exact fixesPow n a.val a.property
+    (fun _ => fixesTorsion hG hA hn a.val a.property) x (h a.val a.property x)
+
+end ZExpStep
+
+variable {p : ℕ} {P : Type} [Group P]
+
+theorem zexp_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hA : IsPGroup p (MulAut P))
+    (hn : ¬ IsCyclic P) :
+    zExp (MulAut P) ≤ zExp P ∧ (IsMulCommutative P → zExp (MulAut P) < zExp P) := by
+  have : Fact p.Prime := ⟨hp⟩
+  obtain ⟨n, he⟩ := isPGroup_iff_exponent_eq_pow.mp (hP.to_subgroup (center P))
+  have kill (x : P) (hx : x ∈ center P) : x ^ p ^ n = 1 := by
+    rw [← he]
+    exact Subgroup.pow_exponent_eq_one hx
+  change zExp P = p ^ n at he
+  rw [he]
+  constructor
+  · exact ZExpStep.bound hP hA hn n fun a ha x => kill _ (ZExpStep.displacement a ha x)
+  intro hc
+  have : Nontrivial P := Nontrivial.of_not_isCyclic hn
+  have : Nontrivial (center P) := hP.center_nontrivial
+  have hne : n ≠ 0 := by
+    intro h
+    have hlt : 1 < zExp P := Monoid.one_lt_exponent
+    rw [he, h, pow_zero] at hlt
+    exact lt_irrefl _ hlt
+  obtain ⟨m, rfl⟩ := Nat.exists_eq_succ_of_ne_zero hne
+  refine lt_of_le_of_lt (ZExpStep.bound hP hA hn m ?_) (Nat.pow_lt_pow_succ hp.one_lt)
+  intro a ha x
+  -- In the abelian case every `x ^ (p ^ m)` is central and killed by `p`.
+  have hx : x ∈ center P := (center_eq_top_iff.mpr hc).symm ▸ mem_top x
+  have hpw := kill x hx
+  rw [pow_succ, pow_mul] at hpw
+  have hf := ZExpStep.fixesTorsion hP hA hn a ha ((center P).pow_mem hx (p ^ m)) hpw
+  rw [ZExpStep.displacementPow a ha x (p ^ m), mul_eq_left] at hf
+  exact hf
+end Proved_zexp_step
+
+section Proved_center_elem_step
+-- source: lean\r28\center_elem_step_a1.lean (nexus)
+variable {p : ℕ} {P : Type} [Group P]
+
+namespace CenterElem
+
+theorem primeQuotient {G H : Type} [Group G] [Group H] [Finite G] [Nontrivial G]
+    [hp : Fact p.Prime] (hg : IsPGroup p G) (hh : Nat.card H = p) :
+    ∃ f : G →* H, Function.Surjective f := by
+  obtain ⟨n, hn, he⟩ := hg.nontrivial_iff_card.mp (inferInstance : Nontrivial G)
+  obtain ⟨m, rfl⟩ := Nat.exists_eq_succ_of_ne_zero hn.ne'
+  obtain ⟨L, hL⟩ := Sylow.exists_subgroup_card_pow_prime (G := G) p (n := m)
+    (by rw [he, pow_succ]; exact dvd_mul_right _ _)
+  have hi : L.index = p := by
+    apply Nat.eq_of_mul_eq_mul_right (Nat.card_pos (α := L))
+    rw [L.index_mul_card, hL, he, pow_succ, Nat.mul_comm]
+  have hmin := Nat.minFac_prime (Finite.one_lt_card (α := G)).ne'
+  have heq := (Nat.prime_dvd_prime_iff_eq hmin hp.out).mp
+    (hmin.dvd_of_dvd_pow (show (Nat.card G).minFac ∣ p ^ (m+1) by
+      exact (Nat.minFac_dvd (Nat.card G)).trans (dvd_of_eq he)))
+  have : L.Normal := normal_of_index_eq_minFac_card (hi.trans heq.symm)
+  let e := mulEquivOfPrimeCardEq (G := G ⧸ L) (L.index_eq_card.symm.trans hi) hh
+  exact ⟨e.toMonoidHom.comp (QuotientGroup.mk' L),
+    e.surjective.comp (QuotientGroup.mk'_surjective L)⟩
+
+theorem displacement {a : MulAut P} (ha : a ∈ center (MulAut P)) (x : P) :
+    x⁻¹ * a x ∈ center P := by
+  have ce : MulAut.conj (a x) = MulAut.conj x := by
+    apply MulEquiv.ext
+    intro y
+    obtain ⟨w,rfl⟩ := a.surjective y
+    simpa only [MulAut.mul_apply, MulAut.conj_apply, map_mul, map_inv] using
+      DFunLike.congr_fun (mem_center_iff.mp ha (MulAut.conj x)).symm w
+  have one : MulAut.conj (x⁻¹ * a x) = 1 := by rw [map_mul, map_inv, ce, inv_mul_cancel]
+  exact mem_center_iff.mpr fun y =>
+    (mul_inv_eq_iff_eq_mul.mp (show (x⁻¹ * a x) * y * (x⁻¹ * a x)⁻¹ = y from
+      DFunLike.congr_fun one y)).symm
+
+/-- A shear from the quotient by a central line onto that line forces every
+element of the centre of the automorphism group to preserve the line. -/
+theorem preserveLine [Finite P] [Fact p.Prime] (hP : IsPGroup p P) (hn : ¬ IsCyclic P)
+    {a : MulAut P} (ha : a ∈ center (MulAut P)) {z : P} (hc : z ∈ center P)
+    (ho : orderOf z = p) : a z ∈ zpowers z := by
+  have hle : zpowers z ≤ center P := zpowers_le.mpr hc
+  have : (zpowers z).Normal := by
+    constructor
+    intro y hy w
+    rw [mem_center_iff.mp (hle hy) w, mul_inv_cancel_right]
+    exact hy
+  have : Nontrivial (P ⧸ zpowers z) := not_subsingleton_iff_nontrivial.mp fun h =>
+    hn (isCyclic_iff_exists_zpowers_eq_top.mpr
+      ⟨z,QuotientGroup.subgroup_eq_top_of_subsingleton (zpowers z) h⟩)
+  obtain ⟨u,hu⟩ := primeQuotient (hP.to_quotient (zpowers z)) ((Nat.card_zpowers z).trans ho)
+  let v := u.comp (QuotientGroup.mk' (zpowers z))
+  let f := (zpowers z).subtype.comp v
+  have hf (x : P) : f x ∈ zpowers z := (v x).property
+  have hk (x : P) : f (f x) = 1 := by
+    have e : QuotientGroup.mk' (zpowers z) (f x) = 1 := (QuotientGroup.eq_one_iff _).mpr (hf x)
+    change (zpowers z).subtype (u (QuotientGroup.mk' (zpowers z) (f x))) = 1
+    rw [e, map_one, map_one]
+  let b : MulAut P :=
+    { toFun := fun x => x * f x
+      invFun := fun x => x / f x
+      left_inv := by intro x; simp [hk]
+      right_inv := by intro x; simp [hk]
+      map_mul' := by
+        intro x y
+        rw [map_mul, mul_assoc, mul_assoc, ← mul_assoc y, mem_center_iff.mp (hle (hf x)) y,
+          mul_assoc] }
+  obtain ⟨x,hx⟩ := (hu.comp (QuotientGroup.mk'_surjective (zpowers z))) ⟨z,mem_zpowers _⟩
+  have hx' : f x = z := congrArg Subtype.val hx
+  have eq : a x * f (a x) = a (x * f x) := DFunLike.congr_fun (mem_center_iff.mp ha b) x
+  rw [hx', map_mul, mul_right_inj] at eq
+  rw [← eq]
+  exact hf _
+
+/-- On a line of order `p`, raising the scalar to a `p`-power does not change it. -/
+theorem fixedLine [Fact p.Prime] (hA : IsPGroup p (MulAut P)) {a : MulAut P} {z : P}
+    (ho : orderOf z = p) (h : a z ∈ zpowers z) : a z = z := by
+  obtain ⟨m,hm⟩ := mem_zpowers_iff.mp h
+  have iter (n : ℕ) : (a ^ n) z = z ^ (m ^ n) := by
+    induction n with
+    | zero => simp
+    | succ n ih =>
+      rw [pow_succ' a, MulAut.mul_apply, ih, map_zpow, ← hm, ← zpow_mul, pow_succ' m]
+  obtain ⟨k,hk⟩ := hA a
+  calc
+    a z = z ^ m := hm.symm
+    _ = z ^ (m ^ (p ^ k)) := by
+      rw [zpow_eq_zpow_iff_modEq, ho, ← ZMod.intCast_eq_intCast_iff, Int.cast_pow,
+        ZMod.pow_card_pow]
+    _ = z := by rw [← iter, hk, MulAut.one_apply]
+
+end CenterElem
+
+theorem center_elem_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hA : IsPGroup p (MulAut P))
+    (hn : ¬ IsCyclic P) (hz : ZElem p P) : ZElem p (MulAut P) := by
+  have : Fact p.Prime := ⟨hp⟩
+  intro a ha
+  apply MulEquiv.ext
+  intro x
+  let z := x⁻¹ * a x
+  have hc : z ∈ center P := CenterElem.displacement ha x
+  have ht := hz z hc
+  have hf : a z = z := by
+    by_cases h : z = 1
+    · rw [h, map_one]
+    have ho : orderOf z = p := orderOf_eq_prime_iff.mpr ⟨ht,h⟩
+    exact CenterElem.fixedLine hA ho (CenterElem.preserveLine hP hn ha hc ho)
+  have hx : a x = x * z := by simp [z]
+  have iter (n : ℕ) : (a ^ n) x = x * z ^ n := by
+    induction n with
+    | zero => simp
+    | succ n ih =>
+      rw [pow_succ', MulAut.mul_apply, ih, map_mul, hx, map_pow, hf, mul_assoc, ← pow_succ']
+  rw [iter, ht, mul_one, MulAut.one_apply]
+end Proved_center_elem_step
+
 section Leaves
 variable {p : ℕ} {P : Type} [Group P]
 
@@ -635,13 +960,7 @@ theorem cyclic_aut_card {X : Type} [Group X] [Finite X] [IsCyclic X] :
 
 -- aut_noncomm: proved (nexus r27 02d2cef5), spliced in section Proved_aut_noncomm
 
-/-- **[L03] P3 §1 (1), used in L2p4 §5 / Lp5b §1 ("all members nonabelian").** For a finite
-noncyclic `p`-group `P` with `Aut P` a `p`-group, `exp Z(Aut P) ≤ exp (Z(P) ∩ Φ(P)) ≤ exp Z(P)`;
-for abelian `P` the inequality is strict since `Φ(P) = P^p`. Difficulty: medium. -/
-theorem zexp_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hA : IsPGroup p (MulAut P))
-    (hn : ¬ IsCyclic P) :
-    zExp (MulAut P) ≤ zExp P ∧ (IsMulCommutative P → zExp (MulAut P) < zExp P) := by
-  sorry
+-- zexp_step: proved (nexus), spliced in section Proved_zexp_step
 
 /-- **[L04] L2p4 §§1–4 (rank monotonicity), Lp5b §1.** For a finite nonabelian `p`-group `P`
 (here also with `Aut P` a `p`-group), `a(Aut P) ≥ a(P)`. Uses the obstruction matrix / twisted group
@@ -699,12 +1018,7 @@ theorem big_contra [Finite P] (hp : p.Prime) (hE : Edge p P) (hEA : Edge p (MulA
     (hU : UniqAbove p P) (hUA : UniqAbove p (MulAut P)) : False := by
   sorry
 
-/-- **[L12] P1 §1 (elementary centres propagate), Lp5b §5 end.** If `P` is a finite noncyclic
-`p`-group with `Aut P` a `p`-group and `Z(P)` elementary abelian, then `Z(Aut P)` is elementary
-abelian. Difficulty: medium. -/
-theorem center_elem_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hA : IsPGroup p (MulAut P))
-    (hn : ¬ IsCyclic P) (hz : ZElem p P) : ZElem p (MulAut P) := by
-  sorry
+-- center_elem_step: proved (nexus), spliced in section Proved_center_elem_step
 
 /-- **[L13] Lp5b §6, case `r = 1` (Gaschütz's theorem).** A finite nonabelian `p`-group with
 `|Z(P)| ≤ p` has `|Aut P| ≥ |P|` (Gaschütz: a noninner `p`-automorphism exists).
