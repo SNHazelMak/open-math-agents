@@ -1,0 +1,62 @@
+OUT2 8 3 expZ=2
+DONE 8 rec(
+  e4notphi := 0,
+  out2 := 1,
+  outlowE := 0,
+  tot := 2,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 2 )
+OUT2 16 8 expZ=2
+DONE 16 rec(
+  e4notphi := 1,
+  out2 := 2,
+  outlowE := 0,
+  tot := 11,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 8 )
+DONE 32 rec(
+  e4notphi := 8,
+  out2 := 2,
+  outlowE := 0,
+  tot := 55,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 38 )
+DONE 64 rec(
+  e4notphi := 46,
+  out2 := 2,
+  outlowE := 0,
+  tot := 311,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 225 )
+DONE 128 rec(
+  e4notphi := 284,
+  out2 := 2,
+  outlowE := 0,
+  tot := 2624,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 2116 )
+DONE 256 part1 [1..28046] rec(
+  e4notphi := 1842,
+  out2 := 2,
+  outlowE := 0,
+  tot := 30654,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 27559 )

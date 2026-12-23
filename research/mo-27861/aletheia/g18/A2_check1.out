@@ -1,0 +1,5 @@
+SELFTEST OK
+A2 p-group bounds: 2=2048, 3=19683, 5+ >=390625
+A2 mixed/direct/nondirect: 157464, 118098, 18432
+A2 twisted Kx bound: 25165824
+A2 CHECK1 PASS

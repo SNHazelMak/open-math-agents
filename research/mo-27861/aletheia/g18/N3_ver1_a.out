@@ -1,0 +1,41 @@
+SELFTEST OK
+control |V| = 16 brute = 16
+(32,6): Y=[ 64, 202 ] shift=rec(
+  D := 2,
+  g := 0,
+  m := 2,
+  r := 1,
+  s := 1,
+  t := 2 ) b=2
+(32,6): Y=[ 64, 202 ] shift=rec(
+  D := 2,
+  g := 0,
+  m := 2,
+  r := 1,
+  s := 1,
+  t := 2 ) b=2
+family [ 16, 8 ] last id 14 stats rec(
+  c1tight := 0,
+  eqm := 7,
+  gpos := 0,
+  n := 11,
+  noncentralp := 0,
+  nonp := 0,
+  skipped := 0 ) time 1891
+family [ 32, 8 ] last id 51 stats rec(
+  c1tight := 0,
+  eqm := 46,
+  gpos := 46,
+  n := 96,
+  noncentralp := 50,
+  nonp := 8,
+  skipped := 0 ) time 31156
+family [ 81, 27 ] last id 15 stats rec(
+  c1tight := 0,
+  eqm := 56,
+  gpos := 46,
+  n := 106,
+  noncentralp := 50,
+  nonp := 14,
+  skipped := 0 ) time 4829
+N3 VER1 RUN A DONE

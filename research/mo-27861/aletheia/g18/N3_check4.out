@@ -1,0 +1,9 @@
+
+SELFTEST OK
+GAP 4.16.1
+[covers,p-group W,noncentral W,noncentral and V=M,sharp noncentral]
+16 [ 11, 11, 0, 0, 0 ]
+32 [ 198, 190, 61, 61, 15 ]
+81 [ 16, 10, 0, 0, 0 ]
+total [ 225, 211, 61, 61, 15 ]
+N3 CHECK4 PASS

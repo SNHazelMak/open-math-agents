@@ -1,0 +1,19 @@
+SELFTEST OK
+family [ 243, 27 ] last id 67 stats rec(
+  c1tight := 0,
+  eqm := 61,
+  gpos := 35,
+  n := 96,
+  noncentralp := 0,
+  nonp := 94,
+  skipped := 0 ) time 240875
+time limit reached after id 58
+family [ 64, 16 ] last id 58 stats rec(
+  c1tight := 0,
+  eqm := 231,
+  gpos := 63,
+  n := 294,
+  noncentralp := 111,
+  nonp := 94,
+  skipped := 0 ) time 349703
+N3 VER1 RUN D DONE

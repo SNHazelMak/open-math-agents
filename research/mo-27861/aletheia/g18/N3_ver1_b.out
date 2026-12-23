@@ -1,0 +1,10 @@
+SELFTEST OK
+family [ 64, 8 ] last id 140 stats rec(
+  c1tight := 0,
+  eqm := 267,
+  gpos := 188,
+  n := 425,
+  noncentralp := 141,
+  nonp := 0,
+  skipped := 60 ) time 536156
+N3 VER1 RUN B DONE

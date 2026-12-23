@@ -1,0 +1,10 @@
+
+SELFTEST OK
+GAP 4.16.1
+centreless through 143=104, odd abelianization through 127=
+14, nonabelian Sylow 2 in nilpotent quotient=2 
+[ [ [ 72, 40 ], [ 8, 3 ] ], [ [ 72, 41 ], [ 8, 4 ] ] ]
+[D,s,m,b,g,t,q lower bound] at q<=10: 
+[ [ 3, 2, 6, 2, 2, 2, 10 ], [ 3, 2, 6, 3, 1, 3, 10 ] ]
+nondirect bounds by cases=[ 1062882, 147456, 147456 ]
+N3 CHECK1 PASS

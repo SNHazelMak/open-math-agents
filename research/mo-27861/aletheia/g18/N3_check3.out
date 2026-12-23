@@ -1,0 +1,8 @@
+
+SELFTEST OK
+GAP 4.16.1
+tensor subgroups=16, [g,t,Id(E:H),second-centre index]=[ [ [ 1, 3, [ 128, 1578 ], 1 ], 4 ], [ [ 2, 2, [ 256, 16888 ], 8 ], 6 ] ]
+central extension models [Id,Id quotient,relation rank,relative automorphism order]=[ [ [ 256, 56083 ], [ 8, 3 ], 0, 3 ], 
+  [ [ 256, 55646 ], [ 8, 3 ], 1, 3 ], [ [ 256, 27526 ], [ 8, 3 ], 2, 3 ], [ [ 256, 56084 ], [ 8, 4 ], 0, 3 ], [ [ 256, 55645 ], [ 8, 4 ], 1, 3 ], 
+  [ [ 256, 27526 ], [ 8, 4 ], 2, 3 ] ]
+N3 CHECK3 PASS

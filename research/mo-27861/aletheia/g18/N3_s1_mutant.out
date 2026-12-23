@@ -1,0 +1,5 @@
+SELFTEST OK
+controls OK, |V| = 16
+SCREEN FAIL m vs t p^g bound violated at [ [ 8, 3 ], 32, 6 ] rec( P := [ 32, 6\
+ ], Y := [ 64, 202 ], b := 2, central := false, dQ := 2, g := 0, logW := 8, m \
+:= 2, mbound := 2, rhs := 5, sX := 2048, sY := 64, t := 2 )

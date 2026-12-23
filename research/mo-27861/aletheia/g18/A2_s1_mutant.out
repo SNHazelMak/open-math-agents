@@ -1,0 +1,3 @@
+SELFTEST OK
+cycle found from [ 6, 1 ]: period 1 ids [ [ 6, 1 ] ]
+SCREEN FAIL periodic orbit member of order 6 < 2048 from [ 6, 1 ]

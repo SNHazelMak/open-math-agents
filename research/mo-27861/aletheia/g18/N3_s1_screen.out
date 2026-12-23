@@ -1,0 +1,6 @@
+SELFTEST OK
+controls OK, |V| = 16
+local cases tested=88 with g>0: 38 equality m=t p^g: 53 central W skipped: 
+2 time=85531
+towers scanned=211 time=123860
+SCREEN PASS

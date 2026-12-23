@@ -1,0 +1,11 @@
+S3: |Aut|=6, target isomorphic, fixed=True
+D8: |Aut|=8, target isomorphic, fixed=True
+C8: |Aut|=4, target isomorphic, fixed=False
+V4: |Aut|=6, target isomorphic, fixed=False
+Q8: |Aut|=24, target isomorphic, fixed=False
+P4: |Aut|=64, target isomorphic, fixed=False
+Thresholds: [2048, 18432, 19683, 118098, 157464, 262144, 25165824]
+Records, centreless 2..127 and 2..143: [92804, 95, 104]
+Odd prime power orders (degree >= 2): 111 records; 99 noncyclic; none with same-prime Aut
+Identified edges: 4099 fixed points: 10 nonconstant cycles: 0
+A2 VER1 PASS

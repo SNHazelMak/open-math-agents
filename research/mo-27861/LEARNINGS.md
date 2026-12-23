@@ -408,3 +408,12 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
   | N3 | Raise the nondirect-component frontier 18432 → ~98304 | gpt → opus → opus → mai |
 
 - Upstream unchanged (404 / 200 / API null / only #335764). GAP ag workers alive. Paid total ≈ 32,821 cr.
+- **Watchdog 20:57 PST:**
+  - **Round 18:** run 65b746f3 halted after an extension disconnect (14 agents, 3,301 cr). Resumed.
+  - **Interim verdicts:**
+    - G1 revised is verified correct (ver2) as a local obstruction. If a 2-group P has |Aut P : Inn P| = 2 on an orbit, then u ≥ n+d−2 and Z² ≤ D.
+    - N3 ver1 is correct.
+    - A2 ver1 check PASS, with new thresholds [2048, 18432, 19683, 118098, 157464, 262144, 25165824].
+    - P8 is drafted (34 kB).
+  - **Upstream:** 404 / 200 control / API null, steps 0 / only #335764. No change.
+  - GAP ag513–1023 PIDs are alive.

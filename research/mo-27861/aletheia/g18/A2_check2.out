@@ -1,0 +1,4 @@
+SELFTEST OK
+A2 complete-base control: |K|=6, K^ab=C2
+A2 all-direct alternatives: odd=118098, binary=262144, twisted=25165824
+A2 CHECK2 PASS

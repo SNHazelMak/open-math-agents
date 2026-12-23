@@ -1,0 +1,42 @@
+SELFTEST OK
+lemma |K|>=9|Q2|: centreless tested=54 violations=[  ] time=68515
+complete, odd abelianization, order<=127: [  ]
+complete, odd abelianization, 128..200 (no 192): [ [ 168, 43 ] ]
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g18/N3_ver1_e.g:72
+      fixsp := NullspaceMat(List([1..6], r -> Concatenation(List(mats, M -> (M\
+ - I6)[r]))));
+                                                                 ^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g18/N3_ver1_e.g:74
+             RankMat(Concatenation(List(IdentityMat(6,f), v -> v*(M - I6)), fi\
+xsp)) <= Length(fixsp));
+                                                                            ^^\
+^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g18/N3_ver1_e.g:74
+             RankMat(Concatenation(List(IdentityMat(6,f), v -> v*(M - I6)), fi\
+xsp)) <= Length(fixsp));
+                                                                              \
+                ^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g18/N3_ver1_e.g:75
+      someOut := ForAny(mats, M -> RankMat(Concatenation(List(IdentityMat(6,f)\
+, v -> v*(M - I6)), fixsp)) > Length(fixsp));
+                                                                              \
+                    ^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g18/N3_ver1_e.g:75
+      someOut := ForAny(mats, M -> RankMat(Concatenation(List(IdentityMat(6,f)\
+, v -> v*(M - I6)), fixsp)) > Length(fixsp));
+                                                                              \
+                                     ^^^^^
+row A tensor subgroups: [g,t] collected=[ [ [ 0, 6 ], 1 ], [ [ 1, 0 ], 1 ], 
+  [ [ 1, 3 ], 12 ], [ [ 1, 4 ], 3 ], [ [ 2, 2 ], 18 ], [ [ 2, 4 ], 1 ], 
+  [ [ 3, 2 ], 3 ] ] bad=[ [ 1, 0, false, 0, true ] ]
+N3 VER1 RUN E DONE

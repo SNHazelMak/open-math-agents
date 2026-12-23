@@ -1,0 +1,10 @@
+SELFTEST OK
+rec(
+  a := 231,
+  c := 46,
+  tightA := 3,
+  tightB := 84,
+  total := 317,
+  twists := 996,
+  two := [ [ 8, 3 ], [ 16, 8 ] ] )
+SCREEN PASS

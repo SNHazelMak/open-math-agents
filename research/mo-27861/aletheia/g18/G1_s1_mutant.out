@@ -1,0 +1,2 @@
+SELFTEST OK
+SCREEN FAIL A exponent bound [id,lhs,rhs] [ [ 16, 8 ], 4, 5 ]

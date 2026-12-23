@@ -1,0 +1,25 @@
+
+OUT2 8 3 expZ=2
+through 8: 2; direct 2
+OUT2 16 8 expZ=2
+through 16: 11; direct 11
+through 32: 55; direct 55
+through 64: 311; direct 311
+through 128: 2624; direct 359
+through 256: 3258; direct 387
+rec(
+  e4notphi := 333,
+  out2 := 2,
+  outlowE := 0,
+  tot := 3258,
+  v1 := 0,
+  v2 := 0,
+  v3 := 0,
+  v4 := 0,
+  zphi := 2676 )
+rec(
+  direct := 387,
+  e2 := 46,
+  e4 := 54,
+  two := [ [ 8, 3, 2 ], [ 16, 8, 2 ] ] )
+G1 VERIFICATION PASS

@@ -1,0 +1,23 @@
+
+through 8: 2
+through 16: 11
+through 32: 55
+through 64: 311
+through 128: 316
+through 256: 320
+through 512: 323
+rec(
+  above := 12,
+  contained := 237,
+  fixed := 118,
+  kernels := 4020,
+  out2 := [ [ 8, 3 ], [ 16, 8 ] ],
+  outside2 := 40,
+  outsideMore := 46,
+  ratioStrict := 79,
+  small := 311,
+  smallExponent := 5,
+  tight := [ [ 16, 8 ] ],
+  topRatio := 237,
+  total := 323 )
+G1 VER2 PASS
