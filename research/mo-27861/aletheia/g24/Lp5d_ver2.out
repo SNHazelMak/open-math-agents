@@ -1,0 +1,46 @@
+
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g24/Lp5d_lib.g:168
+   ok:=Lp5dHasEA(Image(IsomorphismPcGroup(A)),p,a+1);
+       ^^^^^^^^^
+Aut [ 729, 90 ] 2187 action on V trivial=true dim K 3
+rank at least 4: true
+[ 729, 90 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=7 h=[ 0, 1 ] cert [N,L,h,F<=N,Z1]=[  ]
+Aut [ 2187, 119 ] 6561 action on V trivial=true dim K 3
+rank at least 4: true
+[ 2187, 119 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=11 h=[ 0, 1 ] cert [N,L,h,F<=N,Z1]=[  ]
+[ 2187, 269 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=8 h=[ 0, 1, 2, 3 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 27, 2, false, 81 ], [ 27, 27, 3, false, 243 ] ]
+[ 2187, 227 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 234 ] a=4 r=1 |M|=81 normal=false |M^P|=243 |K|=27 M<=K=false rows=6 h=[ 0, 1 ] cert [N,L,h,F<=N,Z1]=[  ]
+[ 2187, 234 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 353 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=8 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 27, 2, false, 81 ], [ 27, 27, 2, false, 81 ] ]
+[ 2187, 355 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=8 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 27, 2, false, 81 ], [ 27, 27, 2, false, 81 ] ]
+[ 2187, 356 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=8 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 27, 2, false, 81 ], [ 27, 27, 2, false, 81 ] ]
+[ 2187, 376 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=8 h=[ 0, 1, 2, 3 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 27, 2, false, 81 ], [ 27, 27, 3, false, 243 ] ]
+[ 2187, 377 ] a=3 r=1 |M|=27 normal=true |M^P|=27 |K|=27 M<=K=true rows=8 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 27, 2, false, 81 ], [ 27, 27, 2, false, 81 ] ]
+[ 2187, 230 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 232 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 332 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 333 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 334 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 338 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=10 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 343 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 344 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 345 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 346 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 2187, 347 ] a=4 r=1 |M|=81 normal=true |M^P|=81 |K|=27 M<=K=false rows=7 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 81, 81, 2, false, 243 ] ]
+[ 3125, 38 ] a=3 r=1 |M|=125 normal=true |M^P|=125 |K|=125 M<=K=true rows=8 h=[ 0, 1, 2 ] cert [N,L,h,F<=N,Z1]=[ [ 125, 125, 2, true, 625 ] ]
+Without no-involution assumption [27,3]: |Aut|=432 ranks=[ 2, 2 ] d=2 t=1 |L|=3
+RECHECK [ 729, 90 ] class=4 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 729, 135 ] class=2 d=3 r=3 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 9 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 361 ] class=3 d=3 r=2 a=4 nMax=1 [ [ 1, [ [ "b-h", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 467 ] class=2 d=4 r=2 a=3 nMax=4 [ [ 1, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK TOTAL [ 3, 6 ] inputs=4 residual=[ [ 729, 90 ] ]
+RECHECK [ 2187, 119 ] class=4 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 227 ] class=5 d=2 r=1 a=4 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 269 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 353 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK TOTAL [ 3, 7 ] inputs=4 residual=[ [ 2187, 119 ], [ 2187, 227 ], [ 2187, 269 ], [ 2187, 353 ] ]
+RECHECK [ 3125, 38 ] class=4 d=2 r=1 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 2 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK TOTAL [ 5, 5 ] inputs=1 residual=[  ]
+SCREEN PASS

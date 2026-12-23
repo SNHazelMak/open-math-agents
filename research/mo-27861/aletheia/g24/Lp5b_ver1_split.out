@@ -1,0 +1,11 @@
+C2^2 |V|= 4 H^2 classes 8 modules 60 {'eq': 166, 'offeq': 314, 'tested': 185, 'fail': 0, 'mutant_fail': 128, 'jchecked': 158}
+C4 |V|= 4 H^2 classes 2 modules 40 {'eq': 48, 'offeq': 32, 'tested': 8, 'fail': 0, 'mutant_fail': 32, 'jchecked': 48}
+C2^3 |V|= 8 H^2 classes 64 modules 40 {'eq': 352, 'offeq': 2208, 'tested': 1056, 'fail': 0, 'mutant_fail': 352, 'jchecked': 0}
+C2xC4 |V|= 8 H^2 classes 8 modules 40 {'eq': 52, 'offeq': 268, 'tested': 52, 'fail': 0, 'mutant_fail': 52, 'jchecked': 0}
+D8 |V|= 8 H^2 classes 8 modules 40 {'eq': 60, 'offeq': 260, 'tested': 96, 'fail': 0, 'mutant_fail': 108, 'jchecked': 0}
+Q8 |V|= 8 H^2 classes 4 modules 30 {'eq': 0, 'offeq': 120, 'tested': 0, 'fail': 0, 'mutant_fail': 0, 'jchecked': 0}
+C8 |V|= 8 H^2 classes 2 modules 20 {'eq': 21, 'offeq': 19, 'tested': 1, 'fail': 0, 'mutant_fail': 19, 'jchecked': 0}
+C3^2 |V|= 9 H^2 classes 27 modules 40 {'eq': 234, 'offeq': 846, 'tested': 234, 'fail': 0, 'mutant_fail': 306, 'jchecked': 234}
+C9 |V|= 9 H^2 classes 3 modules 20 {'eq': 40, 'offeq': 20, 'tested': 0, 'fail': 0, 'mutant_fail': 40, 'jchecked': 0}
+TOTAL {'eq': 973, 'offeq': 4087, 'tested': 1632, 'fail': 0, 'mutant_fail': 1037, 'jchecked': 440}
+RESULT PASS

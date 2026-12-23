@@ -1,0 +1,15 @@
+SELFTEST OK
+case [ 64, 32 ] class 4 |Z|=2 [d,r,s,a,aI,rI,delta,rho,zc] [ 2, 1, 0, 4, 3, 1, 0, 1, 0 ] b=4 a(Aut)=5 |Aut|=128
+  E-preimage C2 x C2 x C2 x C2 |E'C|=16 |Cent|=16 #p-torsion=16 maximal=true a(Cent)=4
+  E-preimage C2 x D8 |E'C|=16 |Cent|=32 #p-torsion=32 maximal=false a(Cent)=5
+64#32: strict growth, but one choice of E'C is a maximal (non-maximum) elementary subgroup
+case [ 128, 52 ] class 4 |Z|=4 [d,r,s,a,aI,rI,delta,rho,zc] [ 2, 1, 0, 4, 3, 1, 0, 1, 0 ] b=4 a(Aut)=5 |Aut|=512
+  E-preimage C4 x C2 x C2 x C2 |E'C|=16 |Cent|=32 #p-torsion=16 maximal=true a(Cent)=4
+  E-preimage C2 x (C8 : C2) |E'C|=16 |Cent|=64 #p-torsion=32 maximal=false a(Cent)=5
+128#52: same phenomenon with |Z|=4
+case [ 128, 117 ] class 4 |Z|=4 [d,r,s,a,aI,rI,delta,rho,zc] [ 2, 1, 0, 3, 2, 2, 0, 0, 0 ] b=2 a(Aut)=5 |Aut|=2048
+  E-preimage C4 x C2 x C2 |E'C|=4 |Cent|=1024 #p-torsion=256 maximal=false a(Cent)=5
+128#117: b=2 < a=3; strictness via E'C needs a-b+1=2 new directions; a(Cent) per choice [ 5 ]
+C2 [d,r,s,|P/Z|,|Aut|] [ 1, 1, 1, 1, 1 ]
+C2: unqualified d*r bound would give 1 > a(Aut)=0; (A) with (d-s)r gives 0
+SCREEN PASS

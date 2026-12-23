@@ -1,0 +1,8 @@
+Cygwin_PID=45274
+SELFTEST OK
+MAX [ 256, 328 ] [ [ 1, 32, 1, [ 8, 1 ], 2 ], [ 1, 32, 1, [ 8, 1 ], 2 ] ]
+MAX [ 256, 330 ] [ [ 2, 64, 2, [ 4, 1 ], 2 ] ]
+MAX [ 512, 871 ] [ [ 1, 32, 1, [ 16, 1 ], 2 ] ]
+MAX [ 512, 1714 ] [ [ 1, 64, 1, [ 8, 1 ], 2 ] ]
+AUTOMORPHISM GROUPS ISOMORPHIC [ f1, f2*f6, f1*f3, f1*f4, f5*f6, f6, f7, f8, f9, f6*f8*f10*f11*f12, f11, f12 ]
+SCREEN PASS

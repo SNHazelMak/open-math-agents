@@ -1,0 +1,22 @@
+Cygwin_PID=46383
+SELFTEST OK
+VRANK SELFTEST OK
+EQ [ 8, 3 ] a=2 d=2 r=1 e=0 class=2 pAut=true
+INEQ 8 equality cases=1 violations=0
+INEQ 16 equality cases=0 violations=0
+INEQ 32 equality cases=0 violations=0
+INEQ 64 equality cases=0 violations=0
+EQ [ 27, 3 ] a=2 d=2 r=1 e=0 class=2 pAut=false
+EQ [ 27, 4 ] a=2 d=2 r=1 e=0 class=2 pAut=false
+INEQ 27 equality cases=2 violations=0
+EQ [ 81, 6 ] a=2 d=2 r=1 e=0 class=2 pAut=false
+EQ [ 81, 7 ] a=3 d=2 r=1 e=0 class=3 pAut=false
+INEQ 81 equality cases=2 violations=0
+EQ [ 243, 16 ] a=3 d=2 r=1 e=0 class=3 pAut=false
+EQ [ 243, 24 ] a=2 d=2 r=1 e=0 class=2 pAut=false
+INEQ 243 equality cases=2 violations=0
+EQ [ 625, 6 ] a=2 d=2 r=1 e=0 class=2 pAut=false
+EQ [ 625, 7 ] a=3 d=2 r=1 e=0 class=3 pAut=false
+EQ [ 625, 8 ] a=3 d=2 r=1 e=0 class=3 pAut=false
+INEQ 625 equality cases=3 violations=0
+DONE

@@ -1,0 +1,17 @@
+SELFTEST OK
+DATA [ 8, 2 ] [rank, cost, number normal] [ 2, 0, 1 ] -> [ 2, 0, 2 ]
+CENTRALIZER quotient 2 chain [ 1, 2 ]
+CHARACTERISTIC maxima 1
+DATA [ 8, 3 ] [rank, cost, number normal] [ 2, 0, 2 ] -> [ 2, 0, 2 ]
+CENTRALIZER quotient 1 chain [ 1 ]
+CENTRALIZER quotient 1 chain [ 1 ]
+CHARACTERISTIC maxima 0
+EXCEPTIONAL witness [ 8, 2 ]
+DATA [ 256, 328 ] [rank, cost, number normal] [ 5, 0, 2 ] -> [ 5, 0, 3 ]
+CENTRALIZER quotient 1 chain [ 1 ]
+CENTRALIZER quotient 1 chain [ 1 ]
+CHARACTERISTIC maxima 0
+EXCEPTIONAL witness [ 64, 16 ]
+DATA [ 256, 330 ] [rank, cost, number normal] [ 5, 1, 0 ] -> [ 5, 0, 3 ]
+CHARACTERISTIC maxima 0
+SCREEN PASS

@@ -43,3 +43,21 @@ TOP [ 7, 8, 0 ] [ 1024, 7, 7, 2, 2 ] |A|=32768 index=1 d(A)=6 min(a(A),k+1)=8
 #I  You are creating a Pc group with non-prime relative orders.
 #I  Many algorithms require prime relative orders.
 #I  Use `RefinedPcGroup' to convert.
+TOP [ 7, 8, 1 ] [ 1024, 7, 7, 2, 2 ] |A|=32768 index=1 d(A)=6 min(a(A),k+1)=7
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 9, 16, 0 ] [ 8192, 9, 9, 2, 2 ] |A|=1048576 index=1 d(A)=6 min(a(A),k+1)=not computed
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 9, 16, 1 ] [ 8192, 9, 9, 2, 2 ] |A|=2097152 index=2 d(A)=7 min(a(A),k+1)=not computed
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 10, 16, 0 ] [ 16384, 10, 10, 2, 2 ] |A|=4194304 index=1 d(A)=6 min(a(A),k+1)=not computed
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 10, 16, 1 ] [ 16384, 10, 10, 2, 2 ] |A|=4194304 index=1 d(A)=6 min(a(A),k+1)=not computed
+SCREEN PASS

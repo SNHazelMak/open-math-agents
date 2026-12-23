@@ -1,0 +1,7 @@
+Cygwin_PID=46414
+SELFTEST OK
+VRANK SELFTEST OK
+WREATH8 P=[ 2048, 8, 8, 2, 2 ] |Z|=2 |A|=65536 log2=16 pgrp=true
+  a(A)=8 ms=123156
+CENSUS 729 autcalls=89 eq=[  ]
+DONE

@@ -1,0 +1,6 @@
+Cygwin_PID=46332
+SELFTEST OK
+VRANK SELFTEST OK
+CENSUS 64 autcalls=32 eq=[  ]
+CENSUS 128 autcalls=178 eq=[  ]
+DONE

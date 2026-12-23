@@ -1,0 +1,27 @@
+SELFTEST OK
+EQ [ 8, 3 ] a=2 aY=2 class=2 D=rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 ) delta=1
+TOTAL 8 tested=1 S<=Phi=1 newstrict=0 oldstrict=0 newonly=0 equality=[ [ 8, 3 ] ]
+TOTAL 16 tested=7 S<=Phi=6 newstrict=6 oldstrict=4 newonly=2 equality=[  ]
+TOTAL 32 tested=33 S<=Phi=27 newstrict=30 oldstrict=24 newonly=6 equality=[  ]
+TOTAL 64 tested=207 S<=Phi=180 newstrict=199 oldstrict=172 newonly=27 equality=[  ]
+TOTAL 729 tested=28 S<=Phi=28 newstrict=23 oldstrict=23 newonly=0 equality=[  ]
+IDS 27 [  ]
+TOTAL 27 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 81 [  ]
+TOTAL 81 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 243 [  ]
+TOTAL 243 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 125 [  ]
+TOTAL 125 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 625 [  ]
+TOTAL 625 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+SCREEN PASS

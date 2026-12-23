@@ -1,0 +1,19 @@
+Cygwin_PID=46321
+SELFTEST OK
+VRANK SELFTEST OK
+SEED 256.328 P=[ 256, 5, 5, 2, 2 ] S<=Phi=true |A|=4096 pgrp=true
+  A=[ 4096, 5, 5, 2, 5 ]
+  |AutA|=131072 pgrp=true a(AutA)>=10 d=9
+SEED 256.330 P=[ 256, 5, 5, 2, 2 ] S<=Phi=true |A|=4096 pgrp=true
+  A=[ 4096, 5, 5, 2, 5 ]
+  |AutA|=131072 pgrp=true a(AutA)>=10 d=9
+SEED 512.871 P=[ 512, 5, 5, 4, 2 ] S<=Phi=true |A|=4096 pgrp=true
+  A=[ 4096, 5, 5, 4, 5 ]
+  |AutA|=131072 pgrp=true a(AutA)>=10 d=10
+SEED 512.1714 P=[ 512, 6, 6, 2, 2 ] S<=Phi=true |A|=8192 pgrp=true
+  A=[ 8192, 6, 6, 2, 6 ]
+  |AutA|=262144 pgrp=true a(AutA)>=11 d=10
+ISO P(5,8,1)~ [ 256, 328 ] P(5,8,0)~ [ 256, 326 ]
+ISO P(5,16,1)~512.871: true
+ISO P(6,8,1)~512.1714: true
+DONE

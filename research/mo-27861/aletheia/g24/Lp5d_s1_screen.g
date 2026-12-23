@@ -88,9 +88,10 @@ end;;
 
 hits:=rec(groups:=0,maximum:=0,normal:=0,nonfrattini:=0,pairs:=0,
           cyclic:=0,other:=0,eps1:=0,residual:=0);;
+disputed:=[];;
 CheckExample:=function(P,A,p,expectedResidual)
   local id,check,F,S,K,d,r,E,a,b,normals,M,t,MF,N,D,data,bound,
-        certified,L,B,eps,dimW;
+        certified,L,B,eps,dimW,oc;
   id:=IdGroup(P);
   check:=function(ok,label)
     if not ok then ScreenFail(Concatenation(String(id)," ",label)); fi;
@@ -125,6 +126,15 @@ CheckExample:=function(P,A,p,expectedResidual)
       data:=CrossedData(P,N,D,p);
       bound:=a-r+data.h;
       check(b>=bound,"B: cohomology bound");
+      if expectedResidual and bound>a and not certified then
+        if D=N then
+          oc:=OneCocycles(P,N);
+          check(Dimension(oc.oneCocycles)-Dimension(oc.oneCoboundaries)=data.h,
+                "independent OneCocycles control");
+        fi;
+        Print(id," B certifies: |N|=",Size(N)," F<=N: ",IsSubgroup(N,F),
+              " a=",a," r=",r," h=",data.h," rank(Aut)=",b,"\n");
+      fi;
       certified:=certified or bound>a;
       if b<=a then check(data.h<=r,"consequence 2"); fi;
       if not IsSubgroup(N,F) then hits.nonfrattini:=hits.nonfrattini+1;
@@ -161,7 +171,7 @@ CheckExample:=function(P,A,p,expectedResidual)
       fi;
     fi;
   od;
-  check(certified<>expectedResidual,"residual classification");
+  if certified=expectedResidual then Add(disputed,id); fi;
   if expectedResidual then
     hits.residual:=hits.residual+1;
     check(b>a,"residual automorphism rank");
@@ -192,5 +202,8 @@ Lp5dExamples();
 Print(hits,"\n");
 if hits.residual<>21 or Minimum([hits.eps1,hits.cyclic,hits.other,hits.pairs])=0 then
   ScreenFail("missing test cases");
+fi;
+if Length(disputed)>0 then
+  ScreenFail(Concatenation("residual classification under unrestricted (B): ",String(disputed)));
 fi;
 ScreenPass();

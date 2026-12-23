@@ -553,3 +553,29 @@ Lessons:
 2. The skeleton now reduces mo-27861's disproof exactly to: **no nonconstant periodic automorphism orbit of finite p-groups** (p = 2: L_two; p odd: L_odd). Both are genuine open research; cycle 5 (ae6782cc) is attacking them.
 
 Watchdog 2026-12-23 11:03: upstream clean (raw 404 / control 200 / API solution null, stepsTotal 0 / desk empty / only #335764, unchanged). Cycle 5 ae6782cc running (15 agents, 4,052 cr so far). Daemon healthy. Skeleton: 2 sorries.
+
+## Per-leaf cycle 5 result (gen 24, run ae6782cc, 4,673 cr; 2026-12-23): 3 verified
+
+- **Lp5b** (gpt generator; verdict correct with 1 verifier; the GAP screen writer failed). It **claims the full p-group leaf**: for a finite p-group P, Aut^n P ≅ P ⇒ Aut P ≅ P, for every prime. If true, this closes L_two and L_odd, and therefore the whole disproof. The route:
+  - L2p4 rank tools give S = Ω1Z(P) ≤ Φ(P), a ≥ d·r, and a twisted-group-ring splitting lemma.
+  - A potential q(P), the min over maxima of log_p|⟨M^P⟩'|, strictly drops unless it is 0, so every level has a normal maximum.
+  - Centraliser analysis follows, and centres are elementary.
+  - Orders cannot drop (Gaschütz plus a cohomology count).
+  - Hence orders are constant. With r ≥ 2 somewhere (Müller / Singh–Garg via P1 §1), the Jordan-block bound propagates "C > M at every level", which contradicts §5.
+  - Verifier 1 flagged that the r ≥ 2, claim (5) and §6-drop branches have **no computational coverage**: all known equality edges have d = 2, r = 1.
+- **Lp5a** (correct): rank bounds on the equality locus a(Aut P) = a(P).
+- **Lp5c** (correct): exhaustive census at orders 128, 256, 512, 729 and 2187. There are only 4 one-step equality groups: 256#328, 256#330, 512#871 and 512#1714. All have a rank jump of 5 at step 2. No witness.
+- **Lp5d** (fixable): odd-p tools; residual cases 729#90 and 2187#119.
+
+Lesson: with the reduction pinned to the exact p-group statement, the same S2 pipeline (cycle 5) produced a candidate global proof in one cycle, building on the cycle-4 rank-monotonicity theorem (L2p4). A claim settling an open MO question needs a much heavier check than 1 verifier.
+
+**Audit (run 9e904056, launched 2026-12-23).** The workflow is `mo27861-audit`, newly authored: parallel adversarial auditors with no barrier. Six auditors from four families, each with its own focus area:
+- A1 (gpt-6.3-astra): §§0–3 and the splitting lemma, with a brute-force cochain test.
+- A2 (opus-5.5): §§4–5.
+- A3 (gpt-6.3-astra): §§6–7, the exact Müller hypotheses and the global logic.
+- A4 (opus-5.5): an independent re-verification of L2p4, with a GAP stress test.
+- A5 (grok-4.7): constructing r ≥ 2 / d ≥ 3 test groups against the intermediate lemmas.
+- A6 (mai-code-2): P1 §1 and the literature.
+
+If the audit is clean, the plan is DSP formalisation of Lp5b as a sub-skeleton (`pgroup_cycle_false`, with one sorried lemma per section).
+Upstream check before launch (2026-12-23): raw 404 / control 200 / API solution null / desk empty / only #335764, unchanged.

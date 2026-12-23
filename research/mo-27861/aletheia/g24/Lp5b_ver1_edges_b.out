@@ -1,0 +1,11 @@
+SELFTEST OK
+ONECOCYCLES CONTROL OK
+DONE 128 2328 ms=657500 rec(
+bigC := 0,
+edges := 0,
+five := 0,
+free := 0,
+normmax := 0,
+r2 := 0,
+realiz := 0 )
+SCREEN PASS

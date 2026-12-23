@@ -1,0 +1,14 @@
+SELFTEST OK
+ONECOCYCLES CONTROL OK
+EDGE [ 729, 62 ] a=3 d=2 r=1 maxima=1 normal=1
+EDGE [ 729, 67 ] a=4 d=2 r=1 maxima=1 normal=1
+EDGE [ 729, 94 ] a=2 d=2 r=1 maxima=1 normal=1
+DONE 729 504 ms=575828 rec(
+bigC := 2,
+edges := 3,
+five := 0,
+free := 0,
+normmax := 3,
+r2 := 0,
+realiz := 4 )
+SCREEN PASS

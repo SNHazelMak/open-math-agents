@@ -1,0 +1,642 @@
+SELFTEST OK
+case [ 32, 6 ] class 3 [a,ap,b,order A,Z] [ 3, 4, 3, 64, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 16, 16 ] maximal false
+case [ 32, 7 ] class 3 [a,ap,b,order A,Z] [ 3, 4, 3, 128, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 16, 16 ] maximal false
+case [ 64, 25 ] class 3 [a,ap,b,order A,Z] [ 3, 5, 3, 256, [ 4 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 48 ] maximal false
+case [ 64, 30 ] class 3 [a,ap,b,order A,Z] [ 3, 4, 3, 128, [ 4 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 32, 16 ] maximal false
+case [ 64, 32 ] class 4 [a,ap,b,order A,Z] [ 4, 5, 4, 128, [ 2 ] ] rec(
+aI := 3,
+c := 1,
+d := 2,
+p := 2,
+r := 1,
+rI := 1,
+rho := 1,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 16, 16, 16 ] maximal true
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 16, 32, 32 ] maximal false
+case [ 64, 42 ] class 4 [a,ap,b,order A,Z] [ 3, 4, 3, 256, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 32, 16 ] maximal false
+case [ 64, 46 ] class 4 [a,ap,b,order A,Z] [ 2, 4, 2, 128, [ 2 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 2, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 4, 4, 128, 40 ] maximal false
+case [ 128, 52 ] class 4 [a,ap,b,order A,Z] [ 4, 5, 4, 512, [ 4 ] ] rec(
+aI := 3,
+c := 1,
+d := 2,
+p := 2,
+r := 1,
+rI := 1,
+rho := 1,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 16, 32, 16 ] maximal true
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 16, 64, 32 ] maximal false
+case [ 128, 71 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 512, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 256, 64 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+case [ 128, 72 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 512, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 256, 64 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+case [ 128, 73 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 512, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 256, 64 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+case [ 128, 74 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 512, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 256, 64 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+case [ 128, 87 ] class 4 [a,ap,b,order A,Z] [ 3, 4, 3, 512, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 32, 16 ] maximal false
+case [ 128, 89 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 2048, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+case [ 128, 91 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 1024, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 32 ] maximal false
+case [ 128, 98 ] class 4 [a,ap,b,order A,Z] [ 2, 4, 2, 512, [ 2 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 2, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 4, 4, 512, 80 ] maximal false
+case [ 128, 101 ] class 4 [a,ap,b,order A,Z] [ 2, 4, 2, 512, [ 4 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 2, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 4, 4, 256, 48 ] maximal false
+case [ 128, 110 ] class 3 [a,ap,b,order A,Z] [ 3, 5, 3, 512, [ 8 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 128, 48 ] maximal false
+case [ 128, 116 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 2, 2048, [ 4 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 4, 4, 1024, 256 ] maximal false
+case [ 128, 117 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 2, 2048, [ 4 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 4, 4, 1024, 256 ] maximal false
+case [ 128, 120 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 1024, [ 4 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 128, 64 ] maximal false
+case [ 128, 121 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 1024, [ 4 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 128, 64 ] maximal false
+case [ 128, 132 ] class 3 [a,ap,b,order A,Z] [ 3, 4, 3, 256, [ 8 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 16 ] maximal false
+case [ 128, 151 ] class 5 [a,ap,b,order A,Z] [ 3, 4, 3, 1024, [ 2 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 8, 8, 64, 16 ] maximal false
+case [ 128, 158 ] class 5 [a,ap,b,order A,Z] [ 2, 4, 2, 512, [ 2 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 2,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 2, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 4, 4, 4, 512, 72 ] maximal false
+case [ 128, 560 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 2048, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal M, t=0 #choices 7
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 561 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 4096, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 635 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 636 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+case [ 128, 642 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 2048, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 643 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 2048, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+case [ 128, 645 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal M, t=0 #choices 7
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 646 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 2048, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 740 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 742 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 4 ] ] rec(
+aI := 3,
+c := 2,
+d := 3,
+p := 2,
+r := 1,
+rI := 2,
+rho := 1,
+s := 0,
+zc := 0 )
+normal M, t=1 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 4, 5, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 8, 16, 128, 96 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 8, 16, 128, 96 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 8, 16, 128, 80 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 8, 16, 128, 96 ] maximal false
+case [ 128, 780 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 256, 144 ] maximal false
+case [ 128, 813 ] class 3 [a,ap,b,order A,Z] [ 4, 6, 4, 1024, [ 2 ] ] rec(
+aI := 4,
+c := 3,
+d := 3,
+p := 2,
+r := 1,
+rI := 3,
+rho := 0,
+s := 0,
+zc := 0 )
+non-normal maximum
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 16, 16, 128, 80 ] maximal false
+case [ 128, 887 ] class 4 [a,ap,b,order A,Z] [ 3, 5, 3, 1024, [ 4 ] ] rec(
+aI := 2,
+c := 2,
+d := 3,
+p := 2,
+r := 1,
+rI := 2,
+rho := 1,
+s := 0,
+zc := 1 )
+normal M, t=1 #choices 3
+normal case [d0,d1,h,rank U,gain] [ 2, 3, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 8, 4, 8, 256, 80 ] maximal false
+case [ 729, 31 ] class 3 [a,ap,b,order A,Z] [ 3, 5, 2, 19683, [ 9 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 3,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 4
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 3, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 9, 9, 6561, 729 ] maximal false
+case [ 729, 46 ] class 4 [a,ap,b,order A,Z] [ 3, 6, 3, 6561, [ 3 ] ] rec(
+aI := 3,
+c := 2,
+d := 2,
+p := 3,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 4
+normal case [d0,d1,h,rank U,gain] [ 4, 4, 3, 1, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 4, 3, 1, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 4, 3, 1, 1 ]
+normal case [d0,d1,h,rank U,gain] [ 4, 4, 3, 1, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 27, 27, 729, 729 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 27, 27, 243, 243 ] maximal false
+case [ 729, 69 ] class 4 [a,ap,b,order A,Z] [ 4, 6, 4, 19683, [ 3 ] ] rec(
+aI := 4,
+c := 2,
+d := 2,
+p := 3,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 4
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 5, 6, 3, 0, 2 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 1, 0, 0 ]
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 1, 0, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 81, 81, 243, 243 ] maximal false
+case [ 729, 90 ] class 4 [a,ap,b,order A,Z] [ 3, 4, 3, 2187, [ 9 ] ] rec(
+aI := 2,
+c := 1,
+d := 2,
+p := 3,
+r := 1,
+rI := 1,
+rho := 1,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 3, 4, 2, 0, 1 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 9, 27, 729, 81 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 9, 27, 243, 81 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 9, 27, 243, 81 ] maximal false
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 9, 27, 243, 81 ] maximal false
+case [ 729, 92 ] class 3 [a,ap,b,order A,Z] [ 2, 3, 2, 2187, [ 9 ] ] rec(
+aI := 2,
+c := 2,
+d := 2,
+p := 3,
+r := 1,
+rI := 2,
+rho := 0,
+s := 0,
+zc := 0 )
+normal M, t=0 #choices 1
+normal case [d0,d1,h,rank U,gain] [ 2, 2, 2, 1, 0 ]
+[|C|,|I|,|B|,|cent|,#cent elements killed by p] [ 9, 9, 9, 729, 27 ] maximal false
+SCREEN PASS

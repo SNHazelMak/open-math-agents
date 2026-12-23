@@ -1,0 +1,8 @@
+SELFTEST OK
+through 8 [eligible,strict RHS,exact,equality] [ 1, 0, 1, 1 ]
+through 16 [eligible,strict RHS,exact,equality] [ 8, 6, 8, 1 ]
+through 32 [eligible,strict RHS,exact,equality] [ 41, 36, 41, 1 ]
+through 64 [eligible,strict RHS,exact,equality] [ 248, 235, 248, 1 ]
+through 128 [eligible,strict RHS,exact,equality] [ 2310, 2257, 332, 1 ]
+through 729 [eligible,strict RHS,exact,equality] [ 28, 23, 28, 0 ]
+SCREEN PASS

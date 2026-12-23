@@ -1,0 +1,9 @@
+SELFTEST OK
+128 source [tested,newstrict,oldstrict,newonly] [ 697, 663, 589, 74 ]
+TOTAL 128 tested=34 S<=Phi=33 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+128 source [tested,newstrict,oldstrict,newonly] [ 699, 693, 634, 59 ]
+TOTAL 128 tested=6 S<=Phi=6 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+128 source [tested,newstrict,oldstrict,newonly] [ 666, 666, 662, 4 ]
+TOTAL 128 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+128 total [tested,newstrict,oldstrict,newonly] [ 2062, 2022, 1885, 137 ]
+SCREEN PASS

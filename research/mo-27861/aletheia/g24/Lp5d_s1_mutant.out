@@ -1,0 +1,2 @@
+SELFTEST OK
+SCREEN FAIL [ 729, 467 ] C: rank 8 < 9, epsilon 1

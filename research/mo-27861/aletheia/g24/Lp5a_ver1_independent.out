@@ -1,0 +1,38 @@
+SELFTEST OK
+B applicable [ 1, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+through 1 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 1, 1, 0, 0, 1, 0, 0, 0 ]
+through 2 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 2, 2, 0, 1, 1, 0, 0, 0 ]
+B applicable [ 4, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 1, 1, 1, 1, 1, 0, 0, 1, 1 ]
+through 4 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 4, 4, 1, 2, 2, 0, 0, 0 ]
+B applicable [ 8, 3 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 2, 2, 2, 2, 1, 1, 2, 0, 0 ]
+through 8 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 9, 9, 3, 4, 3, 0, 0, 0 ]
+maximal product [ 16, 7 ] [a,ap,b,order A,order Z,rank E,order p-torsion set] [ 2, 3, 3, 32, 2, 2, 8 ] preimage D8
+maximal product [ 16, 7 ] [a,ap,b,order A,order Z,rank E,order p-torsion set] [ 2, 3, 3, 32, 2, 2, 8 ] preimage D8
+maximal product [ 16, 8 ] [a,ap,b,order A,order Z,rank E,order p-torsion set] [ 2, 3, 3, 16, 2, 2, 8 ] preimage Q8
+maximal product [ 16, 8 ] [a,ap,b,order A,order Z,rank E,order p-torsion set] [ 2, 3, 3, 16, 2, 2, 8 ] preimage D8
+maximal product [ 16, 9 ] [a,ap,b,order A,order Z,rank E,order p-torsion set] [ 1, 3, 3, 32, 2, 2, 8 ] preimage Q8
+through 16 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 23, 23, 8, 9, 3, 6, 6, 0 ]
+through 32 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 74, 59, 16, 13, 3, 33, 26, 0 ]
+through 3 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 75, 60, 16, 14, 3, 33, 26, 0 ]
+B applicable [ 9, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 1, 1, 1, 1, 1, 0, 0, 1, 1 ]
+through 9 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 77, 62, 18, 15, 4, 33, 26, 0 ]
+B applicable [ 27, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 1, 1, 1, 1, 1, 0, 0, 1, 1 ]
+B applicable [ 27, 3 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 2, 2, 2, 2, 1, 1, 2, 0, 0 ]
+B applicable [ 27, 4 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 2, 2, 2, 2, 1, 1, 2, 0, 0 ]
+through 27 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 82, 67, 23, 17, 7, 33, 26, 0 ]
+B applicable [ 81, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 1, 1, 1, 1, 1, 0, 0, 1, 1 ]
+B applicable [ 81, 6 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 2, 2, 2, 2, 1, 1, 2, 0, 0 ]
+B applicable [ 81, 7 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 3, 3, 3, 2, 1, 0, 1, 1, 0 ]
+through 81 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 97, 73, 29, 18, 10, 33, 26, 0 ]
+through 5 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 98, 74, 29, 19, 10, 33, 26, 0 ]
+B applicable [ 25, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 1, 1, 1, 1, 1, 0, 0, 1, 1 ]
+through 25 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 100, 76, 31, 20, 11, 33, 26, 0 ]
+B applicable [ 125, 1 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 1, 1, 1, 1, 1, 0, 0, 1, 1 ]
+B applicable [ 125, 3 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 2, 2, 2, 2, 1, 1, 2, 0, 0 ]
+B applicable [ 125, 4 ] [a,ap,b,d,r,delta,rq,rho,zc] [ 2, 2, 2, 2, 1, 1, 2, 0, 0 ]
+through 125 [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 105, 81, 36, 22, 14, 33, 26, 0 ]
+64#32 preimage C2 x C2 x C2 x C2 [|B|, #centralizing involutions + 1] [ 16, 16 ]
+maximal product [ 64, 32 ] [a,ap,b,order A,order Z,rank E,order p-torsion set] [ 4, 5, 4, 128, 2, 3, 16 ] preimage C2 x C2 x C2 x C2
+64#32 preimage C2 x D8 [|B|, #centralizing involutions + 1] [ 16, 32 ]
+final [cases,exact,mixed,s>0,B,products,maximal,maximal-not-maximum] [ 107, 83, 36, 22, 14, 36, 27, 1 ]
+SCREEN PASS

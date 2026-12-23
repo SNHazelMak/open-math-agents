@@ -1,0 +1,25 @@
+SELFTEST OK
+case [ 64, 32 ] class 4 [d,r,s,a,a(Aut)] [ 2, 1, 0, 4, 5 ]
+  normal maximum, t=1, #kernels=1
+    [h,rank U,r,gain=h-1-rankU] [ 1, 0, 1, 0 ]
+case [ 128, 52 ] class 4 [d,r,s,a,a(Aut)] [ 2, 1, 0, 4, 5 ]
+  normal maximum, t=1, #kernels=1
+    [h,rank U,r,gain=h-1-rankU] [ 1, 0, 1, 0 ]
+case [ 128, 117 ] class 4 [d,r,s,a,a(Aut)] [ 2, 1, 0, 3, 5 ]
+  normal maximum, t=0, #kernels=3
+    [h,rank U,r,gain=h-1-rankU] [ 1, 0, 1, 0 ]
+    [h,rank U,r,gain=h-1-rankU] [ 2, 1, 1, 0 ]
+    [h,rank U,r,gain=h-1-rankU] [ 2, 1, 1, 0 ]
+case [ 64, 46 ] class 4 [d,r,s,a,a(Aut)] [ 2, 1, 0, 2, 4 ]
+  normal maximum, t=0, #kernels=1
+    [h,rank U,r,gain=h-1-rankU] [ 2, 1, 1, 0 ]
+case [ 729, 92 ] class 3 [d,r,s,a,a(Aut)] [ 2, 1, 0, 2, 3 ]
+  normal maximum, t=0, #kernels=1
+    [h,rank U,r,gain=h-1-rankU] [ 2, 1, 1, 0 ]
+case [ 729, 46 ] class 4 [d,r,s,a,a(Aut)] [ 2, 1, 0, 3, 6 ]
+  normal maximum, t=0, #kernels=4
+    [h,rank U,r,gain=h-1-rankU] [ 3, 1, 1, 1 ]
+    [h,rank U,r,gain=h-1-rankU] [ 3, 1, 1, 1 ]
+    [h,rank U,r,gain=h-1-rankU] [ 3, 1, 1, 1 ]
+    [h,rank U,r,gain=h-1-rankU] [ 3, 1, 1, 1 ]
+SCREEN PASS

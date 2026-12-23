@@ -1,0 +1,5 @@
+
+SELFTEST OK
+controls OK  t=2796
+lemma: 260 p-group Aut's, 3 hypothesis cases (0 with q(P)>0), 
+251 certified-skip, 0 untested  t=286656

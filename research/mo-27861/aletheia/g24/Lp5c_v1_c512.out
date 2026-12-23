@@ -1,0 +1,18 @@
+Cygwin_PID=46350
+SELFTEST OK
+VRANK SELFTEST OK
+RANKS [ 1, 2, 2, 3, 3, 4 ]
+AT 200 autcalls=55 ms=23625
+AT 400 autcalls=203 ms=81781
+AT 600 autcalls=290 ms=116390
+AT 800 autcalls=394 ms=162500
+EQ 871 [ 512, 5, 5, 4, 2 ] [ 4096, 5, 5, 4, 5 ]
+AT 1000 autcalls=497 ms=201968
+AT 1200 autcalls=612 ms=245421
+AT 1400 autcalls=745 ms=295421
+AT 1600 autcalls=890 ms=348906
+EQ 1714 [ 512, 6, 6, 2, 2 ] [ 8192, 6, 6, 2, 6 ]
+AT 1800 autcalls=1047 ms=415656
+AT 2000 autcalls=1190 ms=454203
+C512D2 autcalls=1222 eq=[ 871, 1714 ]
+DONE

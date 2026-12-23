@@ -1,0 +1,78 @@
+SELFTEST OK
+ONECOCYCLES CONTROL OK
+DONE 16 14 ms=406 rec(
+bigC := 0,
+edges := 0,
+five := 0,
+free := 0,
+normmax := 0,
+r2 := 0,
+realiz := 0 )
+DONE 32 51 ms=2875 rec(
+bigC := 0,
+edges := 0,
+five := 0,
+free := 0,
+normmax := 0,
+r2 := 0,
+realiz := 0 )
+DONE 64 267 ms=37625 rec(
+bigC := 0,
+edges := 0,
+five := 0,
+free := 0,
+normmax := 0,
+r2 := 0,
+realiz := 0 )
+EDGE [ 27, 3 ] a=2 d=2 r=1 maxima=4 normal=4
+EDGE [ 27, 4 ] a=2 d=2 r=1 maxima=1 normal=1
+DONE 27 5 ms=203 rec(
+bigC := 0,
+edges := 2,
+five := 0,
+free := 0,
+normmax := 5,
+r2 := 0,
+realiz := 5 )
+EDGE [ 81, 6 ] a=2 d=2 r=1 maxima=1 normal=1
+EDGE [ 81, 7 ] a=3 d=2 r=1 maxima=1 normal=1
+DONE 81 15 ms=953 rec(
+bigC := 1,
+edges := 4,
+five := 0,
+free := 0,
+normmax := 7,
+r2 := 0,
+realiz := 7 )
+EDGE [ 243, 16 ] a=3 d=2 r=1 maxima=1 normal=1
+EDGE [ 243, 24 ] a=2 d=2 r=1 maxima=1 normal=1
+DONE 243 67 ms=15797 rec(
+bigC := 3,
+edges := 6,
+five := 0,
+free := 0,
+normmax := 9,
+r2 := 0,
+realiz := 9 )
+EDGE [ 125, 3 ] a=2 d=2 r=1 maxima=6 normal=6
+EDGE [ 125, 4 ] a=2 d=2 r=1 maxima=1 normal=1
+DONE 125 5 ms=328 rec(
+bigC := 3,
+edges := 8,
+five := 0,
+free := 0,
+normmax := 16,
+r2 := 0,
+realiz := 16 )
+EDGE [ 625, 6 ] a=2 d=2 r=1 maxima=1 normal=1
+EDGE [ 625, 7 ] a=3 d=2 r=1 maxima=1 normal=1
+EDGE [ 625, 8 ] a=3 d=2 r=1 maxima=1 normal=1
+DONE 625 15 ms=9969 rec(
+bigC := 4,
+edges := 11,
+five := 0,
+free := 0,
+normmax := 19,
+r2 := 0,
+realiz := 19 )
+SCREEN PASS

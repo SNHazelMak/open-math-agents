@@ -1,0 +1,14 @@
+SELFTEST OK
+[ 8, 3 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 2, 1, 0, 2, 0, 2, 2, 2, 2 ]
+[ 64, 32 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 2, 1, 0, 1, 1, 4, 3, 4, 5 ]
+  maxima=2 centralizer ranks=[ 4, 5 ]
+[ 128, 52 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 2, 1, 0, 1, 1, 4, 3, 4, 5 ]
+  maxima=2 centralizer ranks=[ 4, 5 ]
+[ 128, 117 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 2, 1, 0, 2, 0, 3, 2, 2, 5 ]
+  maxima=1 centralizer ranks=[ 5 ]
+[ 64, 46 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 2, 1, 0, 2, 0, 2, 2, 2, 4 ]
+  maxima=1 centralizer ranks=[ 4 ]
+[ 729, 92 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 2, 1, 0, 2, 0, 2, 2, 2, 3 ]
+  maxima=1 centralizer ranks=[ 3 ]
+[ 16, 11 ] [d,r,s,rQ,rho,a,aQ,b,aAut]=[ 3, 2, 1, 2, 1, 3, 2, 4, 4 ]
+SCREEN FAIL [ 16, 11 ] A: automorphism rank bound

@@ -26,6 +26,8 @@ but every such edge escapes at the next step:
 * At orders $128,256,512,729,2187$, the complete list in $\mathcal E_p$ is
   `SmallGroup(256,328)`, `SmallGroup(256,330)`, `SmallGroup(512,871)`,
   `SmallGroup(512,1714)`. In each case $a(\operatorname{Aut}^2P)=a(P)+5$.
+  The two order-256 groups have **isomorphic automorphism groups**
+  even though only the first has a normal maximum elementary subgroup.
   This part is computer-assisted, conditional on GAP and the SmallGroups catalogue.
 * The **unique seed on this list with centre larger than two**, `512.871`,
   belongs to a two-parameter family of members of $\mathcal E_2$ of
@@ -164,6 +166,26 @@ gives (1).
 
 For example (1) already excludes $d\ge4$ at order $512$, $d\ge3$
 at order $2187$, and $d\ge5$ at orders $4096$ and $8192$.
+
+**Test for cyclic pullbacks.** If $e=\dim S/(S\cap P')>0$, then in
+fact all maxima are in $F$, and
+$$
+       \log_p|P|\ \ge\ d+a(P)\ \ge\ d+e\big(1+(d-1)p^d\big). \tag{3}
+$$
+Indeed $t=1$ would force $I_M$ to contain the whole space of central
+shifts vanishing on $U$: the intersection has dimension at least
+$(d-1)r$ by counting, and these shifts have exactly that dimension.
+As $d\ge2$ their displacements cover $S$, whereas inner displacements
+belong to $P'$. Thus $t=0$, $K\le M\le F$, and
+$\dim H^1(V,K)\le r$ by (2). Choose $S_0$ complementary to $S\cap P'$
+in $S$. A linear complement $K_1$ of $S_0$ in $K$ containing $K\cap P'$
+is $V$-stable since $[K,P]\le K\cap P'$. The trivial summand $S_0$
+contributes $de$ dimensions to cohomology, leaving
+$h_1=\dim H^1(V,K_1)\le r-de$ by additivity of cocycles and
+coboundaries. The preceding module construction embeds
+$K_1\subset R^{r-e}$ with quotient embedding in $R^{h_1}$ for
+$R=\mathbb F_p[V]$. Hence $\dim K_1\ge (r-e-h_1)p^d\ge (d-1)e p^d$,
+which proves (3).
 
 ### 2. Cyclic-centre lifts of the equality seed
 
@@ -589,6 +611,38 @@ of those second ranks, (1) applied to the first successors already
 forces strict growth there: their cyclic centres exclude abelian factors,
 and $d\ge5$ contradicts (1) if the next rank does not increase.
 
+**Structural cross-checks.** [Check 14](Lp5c_check14.out) computes
+cohomology from the basis relations (for general $p$ the norm equation
+is $T_i^{p-1}y_i=0$). Across orders $8,16,32,64,27,81,243$, among
+316 nonabelian groups with $S\le F$ it finds 24 with
+$\dim H^1(V,K)\le r$, of which 20 attain $\dim K=p^{d-1}$. It also
+checks the module $X$ in §1 when $r=1$ for each coset represented by
+an order-$p$ element outside $F$ centralizing $F$; in three examples at
+order 64 both cohomology tests hold and $\dim K=p^{d-1}-p$.
+These are tests of module estimates, not assertions of rank equality.
+
+[Check 15](Lp5c_check15.out) enumerates elementary normal subgroups
+with cyclic quotient in the four seeds: their orders, in table order,
+are $[32,32],[],[32],[64]$. It also checks both choices of $x^N$
+at $D=N$ for $k=3,4,5,6,7,9,10$. The stabilizer in §4 really can
+have index two: this occurs precisely at $k=3,5,9$ with nonzero
+$x^N$ among these tests. For $k=5,6,7$ the split choice gives strict
+rank growth and the nonzero choice gives one-step equality.
+
+[Check 17](Lp5c_check17.out) enumerates the conjugacy classes of
+maximum elementary subgroups. For `256.328` the two maxima are
+normal; for `256.330` the two maxima are conjugate, their common
+normal closure has order 64, derived group of order two and quotient
+in the source cyclic of order four. Each order-512 seed has just
+one maximum. The `MAX` rows give, for each class, the class size,
+normal-closure order, its derived order, the SmallGroups ID of the
+quotient by that closure, and the order of the image of the maximum
+modulo the Frattini subgroup. The last test constructs the two
+order-256 seeds' actual successors, obtains an `IsomorphismGroups`
+map and checks `IsBijective`; the images are in the log. Thus the
+two rows in the table agree from step one *up to isomorphism*, not
+just in their five displayed invariants.
+
 **Lifting experiments.**
 
 * [Check 7](Lp5c_check7.out) takes central products of `256.328` and
@@ -621,6 +675,23 @@ and $d\ge5$ contradicts (1) if the next rank does not increase.
   $P(8,16)$ gives $(4096,8,8,4,2)\to(262144,8,8,4,6)$,
   then a 2-group of order $2^{26}$, rank at least 10, class 7,
   elementary centre of order 64 and $d=15$.
+  [Check 11](Lp5c_check11.out) also computes the first successor for
+  $P(16,32)$: order $2^{35}$, class 16, cyclic centre of order four
+  and $d=6$ (rank 16 by §2, not a graph computation).
+* [Check 16](Lp5c_check16.out) uses the list in
+  [Lodd4 verification, finding 2](../g23/Lodd4_ver2.md). For its eight
+  two-generator class-at-least-three seeds $B$ of order $729$, take
+  the pullbacks $P=B\times_{C_3} C_{81}$ for all four projective
+  directions $B\twoheadrightarrow C_3$, using reduction on $C_{81}$.
+  All 32 constructions have order $3^9$; this is not an isomorphism
+  count. The rank is $1+a(\ker(B\to C_3))$, since all order-three
+  elements in the cyclic coordinate reduce to zero. The observed
+  ranks are 3–5. The §5 inner-centre test rejects 22 at `rc=5`,
+  and 10 more fail the rank tests at `rc=7` before computing Aut.
+  Independently, no such pullback belongs to $\mathcal E_3$:
+  its central element $(1,c^{27})$ for
+  a generator $c$ of $C_{81}$ lies outside the derived group by
+  projection, so (3) would give $\log_3|P|\ge12$.
 
 ## Relevance
 
@@ -632,5 +703,7 @@ tested steps, and elementary rank on an edge is insufficient: a
 two-step test can still give a uniform contradiction. Unlike the
 long-top trees in [L2c2](../g21/L2c2_gen.md), §2 does not require
 the logarithm of the top order to exceed the block length. It includes
-the verified seed and arbitrary block lengths. This does not settle
-whether two consecutive equality edges occur elsewhere.
+the verified seed and arbitrary block lengths. Section 4 excludes all
+elementary-abelian-by-cyclic members, including nonsplit extensions
+and groups with several Jordan blocks. This does not settle whether
+two consecutive equality edges occur elsewhere.

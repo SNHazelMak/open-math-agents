@@ -1,0 +1,39 @@
+SELFTEST OK
+checked order 729 at 50187 ms
+checked order 243 at 52515 ms
+checked order 3125 at 57765 ms
+[ 2187, 227 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=6
+[ 2187, 230 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=6
+[ 2187, 232 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=6
+[ 2187, 234 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=6
+[ 2187, 269 ] B certifies: |N|=81 F<=N: false a=3 r=1 h=2 rank(Aut)=5
+[ 2187, 332 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 333 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 334 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 338 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 343 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=6
+[ 2187, 344 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 345 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 346 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 347 ] B certifies: |N|=81 F<=N: false a=4 r=1 h=2 rank(Aut)=5
+[ 2187, 353 ] B certifies: |N|=81 F<=N: false a=3 r=1 h=2 rank(Aut)=5
+[ 2187, 355 ] B certifies: |N|=81 F<=N: false a=3 r=1 h=2 rank(Aut)=5
+[ 2187, 356 ] B certifies: |N|=81 F<=N: false a=3 r=1 h=2 rank(Aut)=5
+[ 2187, 376 ] B certifies: |N|=81 F<=N: false a=3 r=1 h=2 rank(Aut)=5
+[ 2187, 377 ] B certifies: |N|=81 F<=N: false a=3 r=1 h=2 rank(Aut)=5
+checked order 2187 at 178015 ms
+rec(
+  cyclic := 1,
+  eps1 := 5,
+  groups := 51,
+  maximum := 71,
+  nonfrattini := 45,
+  normal := 975,
+  other := 21,
+  pairs := 345,
+  residual := 21 )
+SCREEN FAIL residual classification under unrestricted (B): [ [ 2187, 227 ], [\
+ 2187, 230 ], [ 2187, 232 ], [ 2187, 234 ], [ 2187, 269 ], [ 2187, 332 ], [ 21\
+87, 333 ], [ 2187, 334 ], [ 2187, 338 ], [ 2187, 343 ], [ 2187, 344 ], [ 2187,\
+ 345 ], [ 2187, 346 ], [ 2187, 347 ], [ 2187, 353 ], [ 2187, 355 ], [ 2187, 35\
+6 ], [ 2187, 376 ], [ 2187, 377 ] ]
