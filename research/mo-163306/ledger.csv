@@ -71,3 +71,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-23,8de9d5b2,mo-163306,L4b-chunkB(halted),aletheia+gap-yes,gpt->opus;opus->grok;yes gpt/opus/grok/mai,3458,1,math-split,open11,open11 (O6_plane_s1_eq E4a+E2a closed; yes best 91.43 no witness; O4_equalEven gen cut off)
 2026-12-23,70237af9,mo-163306,L4c-chunkC(halted),lean-debt,gpt-6.3-astra,2053,0,lean-partial,sorry20,sorry20 (killed at 20 min; partials on disk)
 2026-12-23,299e273e,mo-163306,L4d-chunkD(halted),lean-O5,gpt-6.3-astra,473,0,lean-partial,sorry20,sorry20 (killed at 18 min; partials on disk)
+2026-12-23,0c9a08d1,mo-163306,L5b,gap-yes,opus/gpt/grok/mai,1621,0,yes-search+no-lemmas,yes91.43,yes91.43 (L5 best 89.29 O7 cand_6 mai; 83.93 s1_eq cand_6 gpt; planeStrict amalgam 0/680 Da~Db (opus); partialLarge abelian rank-3 kernels excluded (grok))
