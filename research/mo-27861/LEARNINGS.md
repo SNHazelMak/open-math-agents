@@ -536,3 +536,5 @@ Models: claude-opus-5.5, gpt-6.3-astra, mai-code-2, grok-4.7 (reviser). The run 
 - **Lpc4 (counterexample search):** the mai generator was cancelled at 90 min; no witness. Next time, use gpt or opus for search tasks.
 
 **Key realisation.** Lnd3b §4 (g22, verified; Lnd3b_ver1 finding 5 confirms the global step) proves **L_nondirect unconditionally**. So L_nondirect is a pure formalisation node: nexus r24 (run 043f29a3) targets `nondirect_false` by three routes (NdA literal, NdB bottom-up pieces, NdC intrinsic invariant m_p). After that, only L_two and L_odd remain, and they are genuine open research: no nonconstant periodic automorphism orbit of p-groups.
+
+**Per-leaf cycle 5 launched** (gen 24, run ae6782cc, parallel with nexus r24). Lp5a: equality locus of L2p4 (opus gen). Lp5b: second monotone invariant (gpt). Lp5c: constrained counterexample search (gpt; mai no longer used for search after the Lpc4 timeout). Lp5d: odd-p tools for L_odd (opus). Briefs are in aletheia/round24_args.json. Pre-round upstream check: raw 404, control 200, API solution null, only #335764 open (unchanged).
