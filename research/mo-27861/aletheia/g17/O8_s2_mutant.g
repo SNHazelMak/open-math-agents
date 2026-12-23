@@ -1,74 +1,86 @@
 Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/screenlib.g");; ScreenSelfTest();
 
-requireReturn := false;;
-RunO8 := function()
-  local seeds, exits, fixed, cut, segments, boundary, check, n, i, a, h, j;
-  seeds := 0; exits := 0; fixed := 0; cut := 0; segments := 0; boundary := 0;
-  check := function(g, label)
-    local path, m, next, k, step, orders;
-    seeds := seeds + 1;
-    if Size(g) = 3^8 then boundary := boundary + 1; fi;
-    path := [g];
-    for step in [1..6] do
-      m := Size(AutomorphismGroup(Last(path)));
-      if m <> 3^LogInt(m, 3) then
+O8RequirePeriod := false;;
+
+O8Search := function()
+  local follow, exits, fixed, truncated, starts, pairs, triples,
+        n, i, indices, source, parent, h;
+  exits := 0; fixed := 0; truncated := 0;
+  starts := 0; pairs := 0; triples := 0;
+
+  follow := function(seed, label)
+    local orbit, g, m, a, j, orders;
+    starts := starts + 1;
+    orbit := [seed];
+    while Length(orbit) <= 8 do
+      g := Last(orbit);
+      # Test the full automorphism order before converting to a pc group.
+      m := Size(AutomorphismGroup(g));
+      if 3^LogInt(m,3) <> m then
         exits := exits + 1;
         return;
       fi;
-      # Larger jumps are inconclusive, not evidence of nonperiodicity.
-      if m > 3^10 then break; fi;
-      next := AutSucc(Last(path));
-      if Size(next) <> m then ScreenFail("successor size mismatch"); fi;
-      orders := Concatenation(List(path, Size), [m]);
-      if step = 2 then
-        segments := segments + 1;
-        if not requireReturn and Minimum(orders) < 3^9 then
-          ScreenFail(Concatenation(label, " nonconstant segment ", String(orders)));
+      if Length(orbit) = 1 then pairs := pairs + 1; fi;
+      if Length(orbit) = 2 then
+        # A fixed first step would already have stopped the walk.
+        triples := triples + 1;
+        orders := [Size(seed), Size(g), m];
+        if not O8RequirePeriod and Minimum(orders) < 3^9 then
+          ScreenFail(Concatenation(label, ": nonconstant two-step segment ",
+                                   String(orders)));
         fi;
       fi;
-      # Only the repeated suffix is periodic; ignore any incoming tail.
-      for k in [1..Length(path)] do
-        if Size(path[k]) = m and IsomorphismGroups(path[k], next) <> fail then
-          if k = Length(path) then
+      # A larger successor cannot close a cycle yet. Record a cutoff, not an exit.
+      if m > 3^9 then
+        truncated := truncated + 1;
+        return;
+      fi;
+      a := AutSucc(g);
+      if Size(a) <> m then ScreenFail("inconsistent successor order"); fi;
+      for j in [1..Length(orbit)] do
+        if Size(orbit[j]) = m and IsomorphismGroups(orbit[j], a) <> fail then
+          if j = Length(orbit) then
             fixed := fixed + 1;
-          elif Minimum(orders{[k..step]}) < 3^9 then
-            ScreenFail(Concatenation(label, " cycle from index ", String(k),
-                                     " in ", String(orders)));
+          else
+            # Only the repeated suffix is periodic; ignore the initial tail.
+            orders := List([j..Length(orbit)], k -> Size(orbit[k]));
+            if Minimum(orders) < 3^9 then
+              ScreenFail(Concatenation(label, ": nonconstant cycle ",
+                                       String(orders)));
+            fi;
           fi;
           return;
         fi;
       od;
-      Add(path, next);
+      Add(orbit, a);
     od;
-    cut := cut + 1;
+    truncated := truncated + 1;
   end;
 
-  check(SmallGroup(1,1), "trivial fixed point");
-  check(SmallGroup(729,92), "729:92");
-  for n in List([1..6], e -> 3^e) do
-    for i in [1..NumberSmallGroups(n)] do
-      if n <> 729 or i <> 92 then
-        check(SmallGroup(n,i), String([n,i]));
+  for n in [0..6] do
+    for i in [1..NrSmallGroups(3^n)] do
+      follow(SmallGroup(3^n,i), String([3^n,i]));
+    od;
+  od;
+  # Concentrate on early 2187 entries with small successors; also sample across
+  # the catalog. At 6561 use index-three subgroups, not unavailable SmallGroups.
+  indices := Filtered([1..NrSmallGroups(2187)], k -> k <= 400 or k mod 100 = 1);
+  for i in indices do
+    follow(SmallGroup(2187,i), String([2187,i]));
+  od;
+  for source in [[729,31],[729,69],[2187,227],[2187,338]] do
+    parent := AutSucc(SmallGroup(source[1],source[2]));
+    i := 0;
+    for h in MaximalSubgroupClassReps(parent) do
+      i := i + 1;
+      if Size(h) = 3^8 then
+        follow(h, Concatenation("maximal ", String(i), " of Aut ", String(source)));
       fi;
     od;
   od;
-  for i in Concatenation([1..140], [150,200..1900], [2000,2250..9000]) do
-    check(SmallGroup(2187,i), String([2187,i]));
-  od;
-  # The installed catalogue stops before 6561. Generate boundary seeds
-  # as index-three subgroups of actual order-19683 automorphism groups.
-  for i in [31,69,209] do
-    a := AutSucc(SmallGroup(729,i));
-    j := 0;
-    for h in MaximalSubgroups(a) do
-      j := j + 1;
-      check(h, Concatenation("maximal subgroup ", String(j), " of Aut(729:",
-                             String(i), ")"));
-    od;
-  od;
-  Print("seeds=", seeds, " boundary=", boundary, " three-term segments=", segments,
-        " exits=", exits, " fixed=", fixed, " inconclusive=", cut, "\n");
-  if fixed = 0 or segments = 0 or boundary = 0 then ScreenFail("missing controls"); fi;
+  Print("starts=", starts, " first 3-steps=", pairs, " two-step segments=",
+        triples, " exits=", exits, " fixed=", fixed, " truncated=", truncated, "\n");
+  if triples = 0 or fixed = 0 then ScreenFail("missing orbit controls"); fi;
 end;;
-RunO8();
+O8Search();;
 ScreenPass();

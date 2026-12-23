@@ -1,0 +1,2 @@
+SELFTEST OK
+SCREEN FAIL [ 729, 31 ]: nonconstant two-step segment [ 729, 19683, 1594323 ]

@@ -1,0 +1,13 @@
+SELFTEST OK
+PRES m=4 |P1|=64 |P2|=64 iso=true
+PRES m=5 |P1|=128 |P2|=128 iso=true
+PRES m=6 |P1|=256 |P2|=256 iso=true
+PRES m=7 |P1|=512 |P2|=512 iso=true
+PRES m=8 |P1|=1024 |P2|=1024 iso=true
+PRES m=9 |P1|=2048 |P2|=2048 iso=true
+PRES m=10 |P1|=4096 |P2|=4096 iso=true
+PARENT m=5 nInvZ=1 |Q|=64 clQ=2 ZQ=[ 2, 8 ] id=[ 64, 29 ]
+PARENT m=6 nInvZ=1 |Q|=128 clQ=2 ZQ=[ 2, 16 ] id=[ 128, 131 ]
+PARENT m=7 nInvZ=1 |Q|=256 clQ=2 ZQ=[ 2, 32 ] id=[ 256, 500 ]
+ISO2014 true
+OTHERHITS [  ]

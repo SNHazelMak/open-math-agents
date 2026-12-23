@@ -1,0 +1,25 @@
+Syntax warning: Unbound global variable in C7_ver1v_ctrl.g:17
+        " containsPm=",ForAny(hits,P->IsomorphismGroups(P,A)<>fail),"\n");
+                                                          ^
+CONTROL m=5 |Q|=64 exts=16 hits=4 containsPm=true
+CONTROL m=6 |Q|=128 exts=16 hits=4 containsPm=true
+SAMPLE 256 150 n=16 idx=[ 4, 8, 9, 13 ] auts=[ 8192, 8192, 8192, 8192 
+ ] hit=false
+SAMPLE 256 5585 n=32 idx=[ 6, 11, 21, 22, 28 ] auts=
+[ 16384, 32768, 8192, 8192, 8192 ] hit=false
+SAMPLE 256 5672 n=256 idx=[ 1, 106, 168, 179, 187, 253 ] auts=
+[ 98304, 4096, 8192, 4096, 8192, 4096 ] hit=false
+SAMPLE 256 13775 n=256 idx=[ 3, 25, 66, 92, 159, 241 ] auts=
+[ 16384, 131072, 65536, 8192, 32768, 32768 ] hit=false
+SAMPLE 256 14465 n=1024 idx=[ 84, 226, 921, 930, 964, 997 ] auts=
+[ 8192, 16384, 16384, 16384, 8192, 8192 ] hit=false
+SAMPLE 256 14546 n=512 idx=[ 162, 223, 333, 344, 368, 465 ] auts=
+[ 8192, 16384, 16384, 16384, 8192, 32768 ] hit=false
+SAMPLE 256 16821 n=256 idx=[ 26, 84, 92, 120, 134, 149 ] auts=
+[ 8192, 32768, 8192, 16384, 16384, 16384 ] hit=false
+SAMPLE 256 26328 n=1024 idx=[ 14, 302, 463, 552, 796, 983 ] auts=
+[ 8192, 8192, 8192, 16384, 8192, 8192 ] hit=false
+SAMPLE 256 26429 n=512 idx=[ 18, 131, 288, 381, 434, 440 ] auts=
+[ 8192, 16384, 4096, 8192, 8192, 4096 ] hit=false
+SAMPLE 256 26431 n=512 idx=[ 117, 213, 274, 332, 353, 494 ] auts=
+[ 4096, 4096, 16384, 4096, 65536, 8192 ] hit=false

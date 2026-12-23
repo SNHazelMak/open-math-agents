@@ -141,6 +141,7 @@ Inn = G/Z is much smaller than G and Out is small.
 | 14 | **Aletheia-S** g14 — P3 gpt→opus→mai / D1 opus→gpt→grok / O7 gpt→opus→mai / C4 mai→gpt→opus | 8b77bd49 (completed, 12 agents) | 3657 | **4 verified** (P3: p-group cycle members have order ≥ 2⁹ (p=2), ≥ p⁸ (odd p); ≥ p¹¹ with elementary centre. D1: Aut(K×N) ≅ K×F_A(N) for complete K, nilpotent N; all-direct non-nilpotent witness ⇔ p-group witness or nonconstant twisted 2-orbit. O7: for every G of order ≤ 511 and every n, Aut^n G ≅ G ⇒ Aut G ≅ G (908 incoming-edge candidate pairs resolved). C4 (weakened after ver1 = false): family P_m, order 2^(m+2), \|Aut\| = \|P\|, Aut ≅ D8×C_q×C2 ≇ P_m) | 511 (now: no G ≤ 511 lies on any nonconstant cycle, partners unbounded) | 0 | **improved** (verified 11→15) | 0/0 |
 | 15 | **Aletheia-S** g15 — P4 / T1 / C5 / S1 | 9d498c6d (completed, 12 agents) | 3639 | **4 verified**, independent re-screen 6c04de75 (341 cr) 4/4 PASS (P4 partial residue: 21 pairs + m=7 i>1090 + m=8 333..28046; T1 twisted orbits ≥ 2¹⁷; C5 split census; S1 global: every cycle member ≥ 512, members < 18432 are 2- or 3-groups) | 511 | 0 | **improved** (verified 15→19) | 0/0 |
 | 16 | **Aletheia-S2** g16 (independent screen) — P5 gpt→mai(screen)→opus→grok / P6 opus→gpt→gpt→mai / T2 gpt→grok(screen)→opus→mai / C6 mai→gpt→opus→gpt | e5f4e763 (completed, 12 agents) | 3199 | **4 verified, 3 screens PASS, T2 screen writer failed (grok timeout) → re-screen 6b015929** (P5: P4's 21 explicit (I,Z) pairs give 469 types, all \|Aut P\| ≥ 1024, none periodic. P6: m=7 i≥1091 and m=8 333..28046 have no surviving pair (Webb centre-fixing + Hom(W,Z) + Schur bounds). **P5+P6 ⇒ 2-group cycle minimum ≥ 2¹⁰; every cycle member ≥ 1024.** T2: twisted F_A-orbits ≥ 2²². C6: 3,134 cyclic/metacyclic extensions, 0 with \|Aut P\|=\|P\| — wiki f5) | **cycle-member lower bound 512 → 1024** | 0 | **improved** (verified 19→23) | 0/0 |
+| 17 | **Aletheia-S2** g17 — A1 mai→opus(screen)→gpt→grok / P7 gpt→mai→opus→grok / O8 opus→gpt→gpt→mai / C7 mai→gpt→opus→gpt | e72b366e (completed after 2 provider-disconnect halts + resumes, 25 agents) | 3851 | **4 verified, all screens PASS** (P7: 2-group cycle minimum 2¹⁰ impossible → every 2-group cycle member ≥ 2048; 27 residual (I,Z) pairs → 1,007 types all \|Aut\| ≥ 2048. O8: 3-group cycle members ≥ 3⁹. A1: audited 2¹⁰ chain, fixed e·d_j→2^e·d_j. C7: SmallGroup(512,2014)=P_7 of C4w, 0 equal-order hits in 128/256 descendant census → 3rd flat constructive round, track retired, wiki f6) | 1024 | **2048** (and 3-group members ≥ 19683, so below 18432 only 2-groups) | **improved** (verified 23→27) | 0/0 |
 
 **Models per round:** rounds 1–6 used claude-opus-5.5 (high reasoning) for every island, the workflow default. From round 7 on, at the user's
 request ("use the most recent model from each family"), the workflow takes `models[]` per island and records `model` in db.jsonl rows and
@@ -392,3 +393,18 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
     - **A1** audit: "fixable". §3 had a typo, e·d_j for 2^e·d_j.
     - **C7:** SmallGroup(512,2014) = P_7 of the C4w family. Tower orders 512, 512, 32768, 2⁴¹ (blow-up). One screen FAIL on the m=8 expectation, routed to the reviser.
   - Upstream unchanged (404 / 200 / API null / only #335764). GAP workers alive.
+- **Round 17 completed (18:56 PST watchdog):**
+  - Run e72b366e: 3,851 cr, 4/4 verified, all independent screens PASS.
+  - **2-group cycle members are ≥ 2048 (P7), and 3-group cycle members are ≥ 3⁹ (O8).**
+  - Constructive track retired after 3 flat rounds (C5, C6, C7).
+  - Workflow lesson: the provider disconnected twice (about 13:52 and 15:53). `resumeFromRunId` replays the journal, and finished steps are kept.
+- **Round 18 launched immediately:** run 65b746f3, aletheia-s2, args in `aletheia/round18_args.json`.
+
+  | Task | Aim | Models (gen → screen → verify → revise) |
+  |---|---|---|
+  | P8 | 2¹¹ rung | gpt → mai → opus → grok |
+  | G1 | n-uniform theory for the 2-group ladder | opus → gpt → gpt → mai |
+  | A2 | Updated global S1 table | mai → opus → gpt → grok |
+  | N3 | Raise the nondirect-component frontier 18432 → ~98304 | gpt → opus → opus → mai |
+
+- Upstream unchanged (404 / 200 / API null / only #335764). GAP ag workers alive. Paid total ≈ 32,821 cr.

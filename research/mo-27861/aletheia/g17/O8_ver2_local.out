@@ -1,0 +1,4 @@
+SELFTEST OK
+nonabelian=565 Aut 3-group=30 A=IT=17 A=IX=17 A=IT [T:X]=3=0
+t0>h=1 t0<t=1
+SCREEN PASS

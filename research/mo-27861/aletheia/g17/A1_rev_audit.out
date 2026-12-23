@@ -1,0 +1,19 @@
+D 8 x C 1 Aut order 8 central twists 4
+D 16 x C 1 Aut order 32 central twists 4
+D 16 x C 4 Aut order 512 central twists 64
+P4 Counter({128: 27, 64: 17, 32: 8, 16: 5, 8: 1}) F1/F2 Counter({128: 20, 64: 14, 32: 5, 16: 3}) strict A1 Counter({64: 10, 32: 5, 16: 3, 128: 3})
+P4 prefix 192 passes raw, fails exact; R = 4
+P4 prefix 193 passes raw, fails exact; R = 0
+P4 prefix 332 passes raw, fails exact; R = 2
+P4 prefix 333 passes raw, fails exact; R = 2
+P6 [(7, 1091, 2328, 68, 0, 68, 0), (8, 333, 2500, 1182, 683, 497, 2), (8, 2501, 6500, 1215, 572, 642, 1), (8, 6501, 12000, 1040, 940, 100, 0), (8, 12001, 28046, 1305, 300, 1003, 2)] zero good maps [1984, 2198, 3922, 14369, 14843]
+PC 42784860775328234557735411889901537150 Aut order 1024 Aut centre exponent 16
+PC 21905848716968056093551307990581687486335 Aut order 1024 Aut centre exponent 16
+PC 83249150839585634398777855942198262 Aut order 1024 Aut centre exponent 32
+Counterexample to A1 line 160: P^ab=C2 x C64, W=C2 x C4, Z=C32
+PC 11173386608746697408489790737437056179507198 Aut order 1024 Aut centre exponent 16
+PC 2928801490531862028180344059438719271261738639356 Aut order 1024 Aut centre exponent 4
+PC 767761891905265081009713907208306835781371571320012735 Aut order 1024 Aut centre exponent 4
+P5 all 21 masses agree, 4248 marked, Counter({512: 375, 1024: 94}) by order
+First decline 357 second 112
+A1 INDEPENDENT PASS

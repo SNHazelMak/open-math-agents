@@ -1,0 +1,25 @@
+# C7 — verifier report 1 (independent)
+
+**Verdict: correct** (no fatal or serious findings; two fixable-wording items, both cosmetic in effect).
+
+Inputs read: `C7_gen.md`, `../g14/C4_rev.md` status in `claims.jsonl` (C4 verdict `correct`), screen files `C7_s1_screen/mutant`, author scripts/outputs (`C7_check2`, `C7_desclib`, `C7_desc128/256*`, `C7_sources`).
+New verifier runs (all GAP 4.16.1, `timeout -s KILL 900`): `C7_ver1v_pres.g/.out`, `C7_ver1v_solv.g/.out`, `C7_ver1v_solv8.g/.out`, `C7_ver1v_src256.g/.out`, `C7_ver1v_ctrl.g/.out`; earlier partial verifier runs `C7_ver1_family/tower/cen128/cen256` were also re-read and agree.
+
+## Findings
+
+1. **(ok) Presentations (1) and (2).** Hand-checked the substitution y = z^{q+1}a^{-q-2}: y^2 = 1, tat = a^{q+1}y, and tyt = z^{-(q+1)^2}a^{q+2} = z^{-1}a^{q+2} = a^{2q}y (uses q^2 ≡ 0 mod 2q and (q+2)^2 ≡ 4 mod 4q, valid because 4 | q). Also checked that a ↦ a^{q+1}b, b ↦ a^{2q}b is an involutory automorphism of C_{4q}×C_2, so |(1)| = 16q. GAP: (1) ≅ (2) with order 2^{m+2} for m = 4..10 (`C7_ver1v_pres.out`).
+2. **(fixable, cosmetic) Order of (2) for general m.** The text proves a surjection (1) → (2) and says (2) has "normal form a^i z^ε t^δ"; that gives only |(2)| ≤ 16q. Equality (hence injectivity) needs either uniqueness of the normal form or an explicit inverse map (2) → (1) (send z to the element (b a^{q+2})^k with k(q+1) ≡ 1 mod 2q and check the relators). This does not affect any conclusion: (1) is the defining presentation, all Aut statements come from (1) through the verified C4 theorem, and the isomorphism is checked by computer for m ≤ 10.
+3. **(ok) Aut(P_m) ≅ D8 × C_q × C_2 ≇ P_m.** This is the verified g14 C4 claim (verdict `correct`). Rechecked by computer for m = 4..7 (`C7_ver1_family.out`: AutIsoD8xCqxC2 true, AutIsoP false, class of Aut = 2).
+4. **(ok) |Aut² P_m| = 1024q.** BCM formula hypotheses hold (D8 is indecomposable and non-abelian, so it shares no direct factor with C_q×C_2). Hand count: |Aut D8| = 8; |Aut(C_q×C_2)| = 2q for q ≥ 4 (α odd, δ = 1, β and γ free); |Hom(D8, C_q×C_2)| = |Hom(C_2^2, C_q×C_2)| = 16; |Hom(C_q×C_2, C_2)| = 4. Product 1024q. Matches the computer results for m = 4..9.
+5. **(ok) SmallGroup(512,2014) ≅ P_7.** Reconfirmed by `IsomorphismGroups`. As a discrimination check, P_7 is not isomorphic to any SmallGroup(512,i) with 2000 ≤ i ≤ 2030 and i ≠ 2014 (`C7_ver1v_pres.out`: `OTHERHITS [ ]`).
+6. **(ok) Tower orders (5) and (6), confirmed by a different algorithm.** The author used AUTPGRP. I recomputed Aut of the pc image of Aut(D8×C_q×C_2) with the GAP library routine `AutomorphismGroupSolvableGroup`, which does not use AUTPGRP. Results: m=7 gives 2^41 and m=8 gives 2^42, both exactly as claimed. Known-answer rows were also computed: m=4 gives 2^27·3 (matching the AUTPGRP result in `C7_ver1_tower.out`), m=5 gives 2^36·3, and m=6 gives 2^40. The m=9 third term is 131072 = 1024·128. The screen's mutant (2^41 at m=8) is correctly rejected.
+7. **(ok) Source counts.** Independently re-enumerated all 56092 groups of order 256 using class ≥ 3, cyclic centre and |Z| ≥ 8. This found exactly 78 groups, with the same ID list as the author (`C7_ver1v_src256.out`). For order 128 the count is 14, also with the same list (`C7_ver1_cen128.out`).
+8. **(ok) Census counts.** Σ|H²(Q,F_2)| over the 14 order-128 sources is 880. A full independent rerun using `IdGroup` and the full `AutomorphismGroup` gave 880 extensions, 328 distinct isomorphism types and 0 hits. For the 78 order-256 sources, Σ|H²| = 26840. Removing the two unfinished rows leaves 26840 − 512 − 16384 = 9944, which matches 5336+512+768+3328 from the author's logs covering 67+1+2+6 = 76 parents. All logs report `hits=0`. A random spot-sample of 55 order-512 extensions over 10 parents was checked with the independent route (`AutomorphismGroup` + pc image), and none had |Aut| = 512 (`C7_ver1v_ctrl.out`).
+9. **(ok) Positive control for the census pipeline.** The same `ExtensionClassesCR` + AUTPGRP-size pipeline, run on P_m/⟨z_0⟩ for m = 5 and 6, does find P_m among the hits (`CONTROL ... containsPm=true`). So a zero count is meaningful and not a silent failure.
+10. **(cosmetic) Wording and scope of the census.**
+    - "880 groups" really means 880 extension classes, which cover only 328 isomorphism types.
+    - The census is restricted to class ≥ 3 parents. The known C4w members have class-2 parents: P_5/Z_0 = (64,29), P_6/Z_0 = (128,131) and P_7/Z_0 = (256,500), with centres C2×C8, C2×C16 and C2×C32. So the census by design cannot see this family. That is consistent with hits = 0, but the exclusion is narrower than the "Relevance" paragraph suggests.
+    - The no-return statement covers only the computed tower terms. That is how the claim is phrased.
+
+## Conclusion
+All the mathematical statements are correct, and every computational statement was reproduced, including the critical 2^41/2^42 values via an AUTPGRP-independent algorithm. The only gaps are in presentation: the lower bound on the order of (2) for general m, and the "groups" vs "extension classes" wording.

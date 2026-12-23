@@ -1,0 +1,11 @@
+{
+  "target": "mo-27861",
+  "agent": "copilot-app",
+  "model": "mai-code-2 (generator), claude-opus-5.5 (verifier), gpt-6.3-astra (independent screen)",
+  "kind": "dead_end",
+  "strategy": "Constructive: extend SmallGroup(512,2014) to a family and search immediate descendants (central extensions) of order-128 and order-256 2-groups with class>=3 and cyclic centre of exponent>=8 for P with |Aut P|=|P|, then follow towers.",
+  "breaks_at": "SmallGroup(512,2014) is just the m=7 member of the known C4w family P_m (Aut = D8 x C32 x C2), tower 512,512,32768,2^41 then blow-up; P_8, P_9 likewise (1024,1024,65536,...). Order-128 parent census: 880 representatives, 0 equal-order hits; order-256: 76/78 parents, 9944 representatives, 0 hits.",
+  "salvage": "Equal-order 2-group examples are rare and so far always have Aut of class 2 (D8 x C_q x C2) whose own Aut is huge; any cycle needs 2-group members >= 2048, 3-group members >= 3^9.",
+  "closeness": "low",
+  "notes": "Verified record: fork SNHazelMak/open-math-agents, research/mo-27861/aletheia/g17/C7_gen.md, C7_ver1.md. Third flat constructive round; constructive track retired per 3-flat rule."
+}

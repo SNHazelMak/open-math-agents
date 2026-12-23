@@ -1,0 +1,5 @@
+m=3 tentative pair removed by F1: [(3, [64], [2, 2], 2, 7)]
+21 centres in 4..64, exponent >= 4, n<=6
+exp K divides exp Z on all 21 BASE rows
+wrong factors [10, 20] cannot give 2-exponent 64; corrected [64, 128]
+A1 REV FIBRE PASS

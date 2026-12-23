@@ -1,0 +1,10 @@
+H2 m=4 |H2|=4096
+Error, no method found! For debugging hints type ?Recovery from NoMethodFound
+Error, no 1st choice method found for `Size' on 1 arguments
+The 1st argument is 'fail' which might point to an earlier problem
+*[1] Size( A )
+   @ C7_ver1v_nilp.g:8
+<function "unknown">( <arguments> )
+ called from read-eval loop at C7_ver1v_nilp.g:9
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31m

@@ -1,0 +1,41 @@
+{
+  "tasks": [
+    {
+      "verifier": "claude-opus-5.5",
+      "screener": "mai-code-2",
+      "generator": "gpt-6.3-astra",
+      "brief": "Next rung of the 2-group ladder. Verified: every member of a nonconstant periodic Aut-orbit of finite 2-groups has order >= 2048 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g17\\P7_gen.md / P7_rev.md if present / P7_ver*.md; method from C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\P4_rev.md and C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g16\\P5_gen.md, P6_gen.md). Exclude minimum order 2^11 exactly as P7 excluded 2^10: selected incoming edge P -> Aut P with |Aut P| = 2^11, admissible quotient orders |I| = |P:Z(P)| (show |I| <= 2^10 and constrain d(I) at the top orders via central transvections), GAP filters over SmallGroup(2^m,i) for m <= 8 (for m = 9, 10 use invariant-only arguments; the libraries of order 512 and 1024 are not enumerable: argue via d(I), |Z(I)|, Hom(W,Z) and Schur multiplier bounds, or the existence of an outer automorphism of order 2 acting trivially on large sections), then enumerate exact-centre marked extensions for the residual (I,Z) pairs and show all have |Aut P| >= 2^12. Goal: all members >= 4096. Reuse P7's scripts where possible. Resumable GAP jobs, <=4 processes, <=15 min each; record residues exactly; if the residue is too large to close in this round, return a precise residue list as a partial theorem.",
+      "reviser": "grok-4.7",
+      "id": "P8",
+      "polarity": "obstruct"
+    },
+    {
+      "verifier": "gpt-6.3-astra",
+      "screener": "gpt-6.3-astra",
+      "generator": "claude-opus-5.5",
+      "brief": "Uniform theory for the 2-group ladder. P4/P6/P7 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\P4_rev.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g16\\P6_gen.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g17\\P7_gen.md, P7_ver*.md) exclude minimum orders 2^9 and 2^10 by case enumeration. Find n-uniform inequalities for a nonconstant periodic 2-group Aut-orbit of minimum order 2^n with selected edge P -> A = Aut P, |A| = 2^n: e.g. (a) a lower bound |Aut P| >= |Z(P)| * |Hom(P/P'Z, Z)| * |Inn P| / correction, giving m = log2|P:Z| <= n - f(e, d) ; (b) an upper bound on d(P/Z) and on |Z| in terms of n; (c) Webb/Gaschutz centre-fixing when |A:Inn P| is small; (d) behaviour of exp Z(G) and the P3 identity exp(Z(G) ∩ Φ(G)) = 2^e along the orbit. Aim: prove that the residual search at minimum 2^n only involves quotients I of order <= 2^(n-c) with small d(I) for an explicit c >= 2, or better, a parametric argument excluding all n (a full disproof for 2-group cycles). Every inequality must be checked by GAP on all 2-groups of order <= 256 (with P not necessarily on an orbit) where it is stated unconditionally. Resumable GAP jobs <=4 processes <=15 min each.",
+      "reviser": "mai-code-2",
+      "id": "G1",
+      "polarity": "obstruct"
+    },
+    {
+      "verifier": "gpt-6.3-astra",
+      "screener": "claude-opus-5.5",
+      "generator": "mai-code-2",
+      "brief": "Global integration audit after round 17. Inputs: S1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\S1_gen.md, S1_ver*.md: per-type bounds 2-group 2^9, odd p-group p^8, elementary centre p^11, nilpotent non-p-group 52488, non-nilpotent all-direct 39366, some nondirect component 18432; minimal witness types), A1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g17\\A1_*.md), P7 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g17\\P7_*.md: 2-group members >= 2048), O8 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g17\\O8_*.md: 3-group members >= 3^9), T1/T2 twisted orbits (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\T1_gen.md, C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g16\\T2_gen.md: >= 2^22), N1f (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g13\\N1f*.md), D1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g14\\D1*.md). Recompute S1's per-type table with the new inputs (the nilpotent non-p-group bound, all-direct non-nilpotent bound, and the K x twisted-orbit bound all depend on the p-group bounds) and state ONE updated theorem: the global lower bound on any member of any nonconstant periodic Aut-orbit of finite groups, and the precise list of member types possible below the next threshold (expected: >= 2048, and below 18432 only 2-groups on pure 2-group orbits). Audit every dependency and repair any gap; cheap GAP spot checks only (<=15 min, <=2 processes).",
+      "reviser": "grok-4.7",
+      "id": "A2",
+      "polarity": "obstruct"
+    },
+    {
+      "verifier": "claude-opus-5.5",
+      "screener": "claude-opus-5.5",
+      "generator": "gpt-6.3-astra",
+      "brief": "Raise the non-p-group frontier. By S1 (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g15\\S1_gen.md) and N1f (C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g13\\N1f*.md), an orbit with some nondirect component has every member of order >= 18432 (the extremal case 9216 over D8/Q8 is excluded below 18432), and all-direct non-nilpotent members are >= 39366. With the new p-group bounds (2-groups >= 2048, 3-groups >= 3^9, P7/O8 in C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-shiny-goggles\\research\\mo-27861\\aletheia\\g17), redo N1f's nondirect-component analysis: the nondirect cover structure (a complete-by-p or p-by-complete component whose Aut is not a direct product) and show every member of such an orbit has order >= 2^15 * 3 = 98304 or better, or give the exact surviving shapes below that. Check all structural lemmas on small groups with GAP (orders <= 2000 where IdGroup available). Resumable GAP jobs <=4 processes <=15 min each.",
+      "reviser": "mai-code-2",
+      "id": "N3",
+      "polarity": "obstruct"
+    }
+  ],
+  "gen": 18
+}
