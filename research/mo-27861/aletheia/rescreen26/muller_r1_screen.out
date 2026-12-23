@@ -1,0 +1,27 @@
+SELFTEST OK
+p=
+2
+  counts: all, nonabelian with small center, equal order, self, weak, weak with\
+ S<=Phi, full, weak violations, full violations
+order 2: [ 1, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 4: [ 2, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 8: [ 5, 2, 1, 1, 0, 0, 0, 0, 0 ]
+P=[ 16, 8 ] Aut=[ 16, 11 ] ranks=[ 2, 3 ] S<=Phi=true |Z(Aut)|=4 full=false
+order 16: [ 14, 3, 1, 0, 1, 1, 0, 0, 0 ]
+order 32: [ 51, 10, 0, 0, 0, 0, 0, 0, 0 ]
+order 64: [ 267, 27, 0, 0, 0, 0, 0, 0, 0 ]
+order 128: [ 2328, 121, 0, 0, 0, 0, 0, 0, 0 ]
+order 256: [ 56092, 605, 0, 0, 0, 0, 0, 0, 0 ]
+total p=2: [ 58760, 768, 2, 1, 1, 1, 0, 0, 0 ]
+p=
+3
+  counts: all, nonabelian with small center, equal order, self, weak, weak with\
+ S<=Phi, full, weak violations, full violations
+order 3: [ 1, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 9: [ 2, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 27: [ 5, 2, 0, 0, 0, 0, 0, 0, 0 ]
+order 81: [ 15, 4, 0, 0, 0, 0, 0, 0, 0 ]
+order 243: [ 67, 14, 0, 0, 0, 0, 0, 0, 0 ]
+order 729: [ 504, 73, 0, 0, 0, 0, 0, 0, 0 ]
+total p=3: [ 594, 93, 0, 0, 0, 0, 0, 0, 0 ]
+SCREEN PASS

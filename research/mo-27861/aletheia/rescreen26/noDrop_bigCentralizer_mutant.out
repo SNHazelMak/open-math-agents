@@ -1,0 +1,3 @@
+SELFTEST OK
+MUTANT COUNTEREXAMPLE 2 [ 32, 2 ] |P|=32 |AutP|=384
+/usr/bin/bash: line 1: 49366 Killed                  timeout -s KILL 1200 /opt/gap-4.16.1/gap -q -b -o 8g /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/noDrop_bigCentralizer_mutant.g < /dev/null

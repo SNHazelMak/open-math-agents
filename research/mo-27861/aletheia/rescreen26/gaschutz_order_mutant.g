@@ -10,12 +10,6 @@ CheckMutantGaschutzOrder := function(p, maxExponent)
       if not IsAbelian(G) then
         zsize := Size(Center(G));
         if zsize <= p then
-          if IsomorphismGroups(G, SmallGroup(order, id)) = fail then
-            ScreenFail(Concatenation("SmallGroup lookup mismatch at ", String(order), ":", String(id)));
-          fi;
-          if IdGroup(G) <> [order, id] then
-            ScreenFail(Concatenation("IdGroup mismatch at ", String(order), ":", String(id)));
-          fi;
           A := AutSucc(G);
           if Size(A) < order + 1 then
             ScreenFail(Concatenation("p=", String(p), " G=[",

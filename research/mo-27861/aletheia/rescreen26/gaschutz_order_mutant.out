@@ -1,0 +1,2 @@
+SELFTEST OK
+SCREEN FAIL p=2 G=[8,3] |Z|=2 mutant requires |Aut| >= 9 but gets 8

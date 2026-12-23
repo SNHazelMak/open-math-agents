@@ -1,0 +1,18 @@
+SELFTEST OK
+Control with rank tolerance 2 (excluded from totals):
+P=[ 64, 28 ] ranks=[ 2, 4, 6 ] |M|=4 H=3
+Screen with rank tolerance 2:
+through 1 [P,M candidates,A candidates,B tests,eligible P,instances]=
+[ 1, 0, 0, 0, 0, 0 ]
+through 2 [P,M candidates,A candidates,B tests,eligible P,instances]=
+[ 2, 0, 0, 0, 0, 0 ]
+through 4 [P,M candidates,A candidates,B tests,eligible P,instances]=
+[ 4, 0, 0, 0, 0, 0 ]
+through 8 [P,M candidates,A candidates,B tests,eligible P,instances]=
+[ 9, 1, 0, 0, 0, 0 ]
+through 16 [P,M candidates,A candidates,B tests,eligible P,instances]=
+[ 23, 5, 2, 0, 0, 0 ]
+through 32 [P,M candidates,A candidates,B tests,eligible P,instances]=
+[ 74, 20, 8, 0, 0, 0 ]
+P=[ 64, 28 ] ranks=[ 2, 4, 6 ] |M|=4 H=3
+SCREEN FAIL wrong H count at [ 64, 28 ]

@@ -1,0 +1,25 @@
+SELFTEST OK
+MUTANT: Edge(P) replaces a(Aut P)=a(P) by a(Aut P)=a(P)+1
+[1m[34m[0m[31mError, reached the pre-set memory limit
+(change it with the -o command line option)
+*[1] ConvertToMatrixRep( nm, f );
+   @ /opt/gap-4.16.1/lib/grppclat.gi:188
+ [2] InvariantSubgroupsElementaryAbelianGroup( f, efunc )
+   @ /opt/gap-4.16.1/lib/grppclat.gi:720
+ [3] SubgroupsSolvableGroup( G, rec(
+    consider := ElementaryAbelianConsider ) )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_mu\
+tant.g:8
+ [4] ElementaryAbelianRank( G )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_mu\
+tant.g:16
+ [5] ComputeRankData( B )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_mu\
+tant.g:62
+...  at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_muta\
+nt.g:89
+you can 'return;'

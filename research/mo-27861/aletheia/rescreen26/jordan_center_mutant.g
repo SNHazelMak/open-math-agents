@@ -50,7 +50,10 @@ end;
 JCM_IdCheck := function(G)
   local id, iso;
   id := SafeId(G);
-  if id=fail or IsomorphismGroups(G,SmallGroup(id[1],id[2]))=fail then
+  if id=fail then
+    return Concatenation("size=",String(Size(G)));
+  fi;
+  if IsomorphismGroups(G,SmallGroup(id[1],id[2]))=fail then
     ScreenFail("IdGroup/isomorphism check in mutant");
   fi;
   return id;
@@ -64,24 +67,21 @@ JCM_Check := function()
   examined := 0;
   mutantWitnesses := [];
   for p in [2,3] do
-    for n in [1..7] do
-      if p=3 and n>6 then continue; fi;
+    for n in [1..6] do
+      if p=3 then continue; fi;
       ord := p^n;
       for P in AllSmallGroups(ord) do
-        examined := examined+1;
-        if RemInt(examined,100)=0 then
-          Print("JORDAN MUTANT PROGRESS examined=",examined,
-                " weak=",weak," full=",full,"\n");
-        fi;
         if IsAbelian(P) or not JCM_StructuralP(P,p) then continue; fi;
+        examined := examined+1;
+        Print("MUTANT CANDIDATE p=",p," P=",SafeId(P),"\n");
+        A := AutSucc(P);
+        if not IsPGroup(A) then continue; fi;
         Pdata := JCM_EAMaxima(P,p);
         norm := Pdata.normalMaxima;
         if Length(norm)=0 then continue; fi;
         good := Filtered(norm,
           M -> IsSubgroup(Centralizer(P,M),M) and Centralizer(P,M)<>M);
         if Length(good)=0 then continue; fi;
-        A := AutSucc(P);
-        if Size(A)<>Size(P) or not IsPGroup(A) then continue; fi;
         idP := JCM_IdCheck(P);
         idA := JCM_IdCheck(A);
         Adata := JCM_EAMaxima(A,p);
@@ -98,7 +98,7 @@ JCM_Check := function()
         Bdata := JCM_EAMaxima(B,p);
         if Bdata.rank<>Adata.rank then continue; fi;
         full := full+1;
-        if Size(Center(A))<=p^2 then
+        if Size(Center(A))<=p then
           Add(mutantWitnesses,[p,idP,idA,Size(Center(A))]);
         fi;
       od;
@@ -112,7 +112,7 @@ JCM_Check := function()
   elif Length(mutantWitnesses)=0 then
     ScreenFail("MUTANT WAS NOT REJECTED");
   fi;
-  Print("JORDAN MUTANT REJECTED stronger conclusion |Z(Aut(P))|>p^2; ",
+  Print("JORDAN MUTANT REJECTED after dropping |Aut(P)|=|P|; ",
         "witnesses=",mutantWitnesses,"\n");
   ScreenFail("MUTANT REJECTED");
 end;

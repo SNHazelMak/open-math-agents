@@ -1,0 +1,51 @@
+SELFTEST OK
+JORDAN ORDER DONE 2 count=1 weak=0 full=0
+JORDAN ORDER DONE 4 count=2 weak=0 full=0
+JORDAN ORDER DONE 8 count=5 weak=0 full=0
+JORDAN ORDER DONE 16 count=14 weak=0 full=0
+JORDAN ORDER DONE 32 count=51 weak=0 full=0
+JORDAN PROGRESS 2^6 examined=100 weak=0 full=0
+JORDAN PROGRESS 2^6 examined=200 weak=0 full=0
+JORDAN PROGRESS 2^6 examined=300 weak=0 full=0
+JORDAN ORDER DONE 64 count=267 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=400 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=500 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=600 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=700 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=800 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=900 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1000 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1100 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1200 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1300 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1400 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1500 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1600 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1700 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1800 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=1900 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2000 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2100 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2200 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2300 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2400 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2500 weak=0 full=0
+JORDAN PROGRESS 2^7 examined=2600 weak=0 full=0
+JORDAN ORDER DONE 128 count=2328 weak=0 full=0
+JORDAN ORDER DONE 3 count=1 weak=0 full=0
+JORDAN ORDER DONE 9 count=2 weak=0 full=0
+JORDAN ORDER DONE 27 count=5 weak=0 full=0
+JORDAN ORDER DONE 81 count=15 weak=0 full=0
+JORDAN PROGRESS 3^5 examined=2700 weak=0 full=0
+JORDAN ORDER DONE 243 count=67 weak=0 full=0
+JORDAN PROGRESS 3^6 examined=2800 weak=0 full=0
+JORDAN PROGRESS 3^6 examined=2900 weak=0 full=0
+JORDAN PROGRESS 3^6 examined=3000 weak=0 full=0
+JORDAN PROGRESS 3^6 examined=3100 weak=0 full=0
+JORDAN PROGRESS 3^6 examined=3200 weak=0 full=0
+JORDAN ORDER DONE 729 count=504 weak=0 full=0
+JORDAN COUNTS examined=3262 full=0 weakened=0 fullConclusionFailures=
+0 weakenedConclusionFailures=0
+JORDAN SCREEN DETAILS conclusion checked on every full instance; weakened coun\
+t drops Edge(A), S(A), Z(A), and uniqueness
+SCREEN PASS

@@ -1,12 +1,10 @@
-for n in ["RankPGroup","PRank","PGroupRank","AbelianRank","Rank",
- "ElementaryAbelianRank","IsElementaryAbelian","DirectFactorsOfGroup",
- "ConjugacyClassesSubgroups","LatticeSubgroups"] do
- Print(n, " ", IsBoundGlobal(n), "\n");
+G := SmallGroup(8,3);;
+e := Elements(G);;
+vs := Filtered(e, x -> Order(x)=2);;
+Print("e=",Length(e)," vs=",Length(vs),"\n");
+for i in [1..Length(vs)] do
+  Print(i, " adj ", Filtered([1..Length(vs)],
+    j -> Comm(vs[i],vs[j])=One(G)), "\n");
 od;
-for G in [SmallGroup(8,3), SmallGroup(8,4), SmallGroup(4,2),
- CyclicGroup(8), DirectProduct(SmallGroup(8,3),CyclicGroup(2))] do
- Print(IdGroup(G)," order ",Size(G)," RankPGroup=",RankPGroup(G),
- " AbelianRank=",AbelianRank(G),"\n");
- Print(" factors ", List(DirectFactorsOfGroup(G), H -> [IdGroup(H),IsAbelian(H),Size(H)]), "\n");
-od;
+Print("range ", [Length(vs),Length(vs)-1..1], "\n");
 QUIT;

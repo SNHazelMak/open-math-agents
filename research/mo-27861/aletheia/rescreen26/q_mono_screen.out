@@ -1,0 +1,15 @@
+SELFTEST OK
+order=8 hits=1 [a,qP,qAut] counts=[ [ [ 2, 0, 0 ], 1 ] ]
+order=16 hits=0 [a,qP,qAut] counts=[  ]
+order=32 hits=0 [a,qP,qAut] counts=[  ]
+order=64 hits=0 [a,qP,qAut] counts=[  ]
+order=128 hits=0 [a,qP,qAut] counts=[  ]
+order=27 hits=0 [a,qP,qAut] counts=[  ]
+order=81 hits=0 [a,qP,qAut] counts=[  ]
+order=243 hits=0 [a,qP,qAut] counts=[  ]
+order=729 hits=0 [a,qP,qAut] counts=[  ]
+order=125 hits=0 [a,qP,qAut] counts=[  ]
+order=625 hits=0 [a,qP,qAut] counts=[  ]
+order=3125 hits=0 [a,qP,qAut] counts=[  ]
+p=2,3,5 hits=[ 1, 0, 0 ] total=1
+SCREEN PASS

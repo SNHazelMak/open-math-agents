@@ -5,31 +5,66 @@ IsElementaryAbelianAt := function(H, p)
     and ForAll(GeneratorsOfGroup(H), x -> x^p = One(H));
 end;
 
-ElementaryAbelianSubgroupData := function(G, p)
-  local classes, C, H, rank, maxOrder, normalMaxima;
-  classes := ConjugacyClassesSubgroups(G);
-  maxOrder := 1;
-  for C in classes do
-    H := Representative(C);
-    if IsElementaryAbelianAt(H, p) and Size(H) > maxOrder then
-      maxOrder := Size(H);
+ElementaryAbelianSubgroupOfRank := function(G, p, target)
+  local allElements, candidates, lineKeys, x, L, key, Search, answer;
+  allElements := Elements(G);
+  candidates := [];
+  lineKeys := [];
+  for x in allElements do
+    if x <> One(G) and x^p = One(G) then
+      L := Subgroup(G, [x]);
+      key := List(Elements(L), y -> Position(allElements, y));
+      if not key in lineKeys then
+        Add(lineKeys, key);
+        Add(candidates, First(Elements(L), y -> y <> One(G)));
+      fi;
     fi;
   od;
-  rank := LogInt(maxOrder, p);
-  normalMaxima := [];
-  for C in classes do
-    H := Representative(C);
-    if Size(H) = maxOrder
-        and IsElementaryAbelianAt(H, p)
-        and IsNormal(G, H) then
-      Add(normalMaxima, H);
+  Search := function(H, allowed)
+    local need, i, x, N, nextAllowed, later;
+    if Size(H) = p^target then
+      return H;
+    fi;
+    need := target - LogInt(Size(H), p);
+    if Length(allowed) < need then
+      return fail;
+    fi;
+    for i in [1..Length(allowed)] do
+      x := allowed[i];
+      N := ClosureGroup(H, [x]);
+      later := allowed{[i+1..Length(allowed)]};
+      nextAllowed := Filtered(later,
+        y -> not y in N
+          and ForAll(GeneratorsOfGroup(N), z -> Comm(y, z) = One(G)));
+      if Length(nextAllowed) >= need - 1 then
+        answer := Search(N, nextAllowed);
+        if answer <> fail then
+          return answer;
+        fi;
+      fi;
+    od;
+    return fail;
+  end;
+  return Search(TrivialSubgroup(G), candidates);
+end;
+
+ElementaryAbelianRank := function(G, p)
+  local target;
+  for target in Reversed([1..LogInt(Size(G), p)]) do
+    if ElementaryAbelianSubgroupOfRank(G, p, target) <> fail then
+      return target;
     fi;
   od;
-  return rec(rank := rank, normalMaxima := normalMaxima);
+  return 0;
+end;
+
+NormalElementaryAbelianMaxima := function(G, p, rank)
+  return Filtered(NormalSubgroups(G),
+    H -> Size(H) = p^rank and IsElementaryAbelianAt(H, p));
 end;
 
 SmallScreenOnce := function(P, p)
-  local Z, S, F, PD, A, AD, biting, M;
+  local Z, S, F, PD, A, biting, M;
   if IsAbelian(P) then
     return [0, 0, false];
   fi;
@@ -39,13 +74,16 @@ SmallScreenOnce := function(P, p)
   if not IsSubset(F, S) then
     return [0, 0, false];
   fi;
-  PD := ElementaryAbelianSubgroupData(P, p);
+  PD := rec(
+    rank := ElementaryAbelianRank(P, p),
+    normalMaxima := []);
+  PD.normalMaxima := NormalElementaryAbelianMaxima(P, p, PD.rank);
   A := AutSucc(P);
   if not IsPGroup(A) or PrimePGroup(A) <> p then
     return [0, 0, false];
   fi;
-  AD := ElementaryAbelianSubgroupData(A, p);
-  if AD.rank <> PD.rank then
+  if ElementaryAbelianSubgroupOfRank(A, p, PD.rank) = fail
+      or ElementaryAbelianSubgroupOfRank(A, p, PD.rank + 1) <> fail then
     return [0, 0, false];
   fi;
   biting := [];

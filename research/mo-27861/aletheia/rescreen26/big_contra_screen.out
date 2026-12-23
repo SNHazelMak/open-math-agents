@@ -1,0 +1,27 @@
+SELFTEST OK
+p=2 completed order 8 seen=2 counts=[ 2, 1, 0, 0, 0, 0, 0, 0 ] seconds=0
+p=2 completed order 16 seen=11 counts=[ 9, 5, 1, 0, 0, 0, 0, 0 ] seconds=0
+p=2 completed order 32 seen=55 counts=[ 44, 31, 3, 0, 0, 0, 0, 0 ] seconds=4
+p=2 completed order 64 seen=311 counts=[ 256, 210, 7, 0, 0, 0, 0, 0 ] seconds=
+50
+[1m[34m[0m[31mError, reached the pre-set memory limit
+(change it with the -o command line option)
+*[1] return SemiEchelonMatTransformation( mat ).relations;
+   @ /opt/gap-4.16.1/lib/matrix.gi:2346
+ [2] NullspaceMat( TransposedMat( newmat ) )
+   @ /opt/gap-4.16.1/lib/grppclat.gi:187
+ [3] InvariantSubgroupsElementaryAbelianGroup( f, efunc )
+   @ /opt/gap-4.16.1/lib/grppclat.gi:720
+ [4] SubgroupsSolvableGroup( G, rec(
+    consider := ElementaryAbelianConsider ) )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_sc\
+reen.g:8
+ [5] ElementaryAbelianRank( G )
+   @ /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-age\
+nts/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_sc\
+reen.g:16
+...  at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/big_contra_scre\
+en.g:132
+you can 'return;'

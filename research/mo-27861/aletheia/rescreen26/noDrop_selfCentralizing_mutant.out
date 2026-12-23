@@ -1,0 +1,11 @@
+SELFTEST OK
+P=[ 64, 4 ] ranks=[ 4, 6 ] |A|=256 weak=false full=false
+P=[ 64, 23 ] ranks=[ 4, 6 ] |A|=512 weak=false full=false
+P=[ 128, 48 ] ranks=[ 5, 7 ] |A|=1024 weak=false full=false
+P=[ 128, 75 ] ranks=[ 4, 7 ] |A|=512 weak=false full=false
+P=[ 128, 76 ] ranks=[ 4, 7 ] |A|=512 weak=false full=false
+P=[ 128, 83 ] ranks=[ 4, 7 ] |A|=512 weak=false full=false
+P=[ 128, 84 ] ranks=[ 4, 7 ] |A|=512 weak=false full=false
+p=2 tested=2668 full=0 weakened=0 rank-mismatch controls=7
+p=3 tested=594 full=0 weakened=0 rank-mismatch controls=0
+SCREEN FAIL P=[ 64, 4 ] ranks=[ 4, 6 ] |A|=256

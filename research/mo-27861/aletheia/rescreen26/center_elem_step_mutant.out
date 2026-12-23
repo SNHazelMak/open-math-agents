@@ -1,0 +1,7 @@
+SELFTEST OK
+order=2 instances=0
+order=4 instances=0
+order=8 instances=2
+order=16 instances=7
+order=32 instances=32
+SCREEN FAIL P=[ 64, 28 ] exp(Z(P))=4 |Aut(P)|=128 central automorphism order=4

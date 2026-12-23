@@ -18,6 +18,7 @@ UAProfile := function(G,p,cap,needNormal)
   # Every maximum contains Omega(Z(C)) when it lies in C. If it has a
   # noncentral element, conjugate that element to its class representative
   # and descend to its centralizer. Normal maxima are unchanged by conjugacy.
+  # C centralizes exactly the chosen chain, which lies in E, so C=C_G(E).
   visit := function(C)
     local E, seen, cl, y, T;
     E := Omega(Center(C),p);
@@ -46,12 +47,19 @@ UAProfile := function(G,p,cap,needNormal)
   return result;
 end;;
 
-UAInspect := function(P,p,slack,counts)
-  local u,A,v,B,w,M,Q,h,ranks;
+UAInspect := function(P,p,slack,counts,expected)
+  local S,lower,u,A,v,B,w,M,Q,h,ranks;
   counts[1]:=counts[1]+1;
-  if IsAbelian(P) or not IsSubgroup(FrattiniSubgroup(P),Omega(Center(P),p)) then return; fi;
+  if IsAbelian(P) then return; fi;
+  S:=Omega(Center(P),p);
+  if not IsSubgroup(FrattiniSubgroup(P),S) then return; fi;
+  # Each f:P/Phi(P)->S gives x |-> x f(x Phi(P)). These automorphisms
+  # compose by addition since S<=Phi(P), giving an elementary subgroup of A.
+  lower:=Size(S)^RankPGroup(P);
+  if lower>Size(P)/p*p^slack or
+     lower>(1+Number(AsList(P),x->Order(x)=p))*p^slack then return; fi;
   u:=UAProfile(P,p,Size(P),true);
-  if IsEmpty(u.good) then return; fi;
+  if IsEmpty(u.good) or lower>u.top*p^slack then return; fi;
   counts[2]:=counts[2]+1;
   A:=AutSucc(P);
   if not IsPGroup(A) or Size(A) mod p<>0 or IsAbelian(A)
@@ -72,19 +80,25 @@ UAInspect := function(P,p,slack,counts)
     Q:=FactorGroup(P,M);
     h:=Number(AsList(Q),x->Order(x)=p)/(p-1);
     Print("P=",IdGroup(P)," ranks=",ranks," |M|=",Size(M)," H=",h,"\n");
-    if h<>1 then ScreenFail(Concatenation("nonunique H at ",String(IdGroup(P)))); fi;
+    if h<>expected then ScreenFail(Concatenation("wrong H count at ",String(IdGroup(P)))); fi;
   od;
 end;;
 
 UARun := function(slack)
   local pair,p,k,n,i,counts,total;
+  # Exercise both automorphism steps and the quotient test even if vacuous.
+  Print("Control with rank tolerance 2 (excluded from totals):\n");
+  counts:=[0,0,0,0,0,0];
+  UAInspect(SmallGroup(64,28),2,2,counts,3);
+  if counts[6]<>1 then ScreenFail("missing control"); fi;
+  Print("Screen with rank tolerance ",slack,":\n");
   total:=0;
   for pair in [[2,7],[3,6]] do
     p:=pair[1]; counts:=[0,0,0,0,0,0];
     for k in [0..pair[2]] do
       n:=p^k;
       for i in [1..NrSmallGroups(n)] do
-        UAInspect(SmallGroup(n,i),p,slack,counts);
+        UAInspect(SmallGroup(n,i),p,slack,counts,1);
       od;
       Print("through ",n," [P,M candidates,A candidates,B tests,eligible P,instances]=",counts,"\n");
     od;

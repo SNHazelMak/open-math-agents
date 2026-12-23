@@ -1,0 +1,37 @@
+SELFTEST OK
+CANDIDATE DIRECT-PRODUCT GROUPS p=2: 51
+INSTANCE p=2 id=[ 32, 25 ] autsize=128 a(P)=3
+INSTANCE p=2 id=[ 64, 58 ] autsize=2048 a(P)=4
+INSTANCE p=2 id=[ 64, 59 ] autsize=2048 a(P)=3
+INSTANCE p=2 id=[ 64, 85 ] autsize=1024 a(P)=3
+INSTANCE p=2 id=[ 64, 115 ] autsize=256 a(P)=3
+INSTANCE p=2 id=[ 64, 118 ] autsize=512 a(P)=3
+INSTANCE p=2 id=[ 64, 119 ] autsize=256 a(P)=3
+INSTANCE p=2 id=[ 64, 120 ] autsize=512 a(P)=2
+INSTANCE p=2 id=[ 64, 196 ] autsize=4096 a(P)=4
+INSTANCE p=2 id=[ 128, 181 ] autsize=2048 a(P)=3
+INSTANCE p=2 id=[ 128, 307 ] autsize=1024 a(P)=3
+INSTANCE p=2 id=[ 128, 308 ] autsize=512 a(P)=3
+INSTANCE p=2 id=[ 128, 309 ] autsize=1024 a(P)=2
+INSTANCE p=2 id=[ 128, 457 ] autsize=32768 a(P)=3
+INSTANCE p=2 id=[ 128, 480 ] autsize=8192 a(P)=4
+INSTANCE p=2 id=[ 128, 483 ] autsize=4096 a(P)=4
+INSTANCE p=2 id=[ 128, 486 ] autsize=2048 a(P)=4
+INSTANCE p=2 id=[ 128, 487 ] autsize=4096 a(P)=4
+INSTANCE p=2 id=[ 128, 488 ] autsize=4096 a(P)=3
+INSTANCE p=2 id=[ 128, 490 ] autsize=2048 a(P)=3
+INSTANCE p=2 id=[ 128, 492 ] autsize=4096 a(P)=4
+INSTANCE p=2 id=[ 128, 493 ] autsize=4096 a(P)=3
+INSTANCE p=2 id=[ 128, 498 ] autsize=8192 a(P)=3
+INSTANCE p=2 id=[ 128, 501 ] autsize=4096 a(P)=3
+INSTANCE p=2 id=[ 128, 506 ] autsize=8192 a(P)=3
+INSTANCE p=2 id=[ 128, 507 ] autsize=8192 a(P)=3
+INSTANCE p=2 id=[ 128, 509 ] autsize=4096 a(P)=3
+INSTANCE p=2 id=[ 128, 839 ] autsize=2048 a(P)=3
+INSTANCE p=2 id=[ 128, 899 ] autsize=512 a(P)=3
+INSTANCE p=2 id=[ 128, 904 ] autsize=2048 a(P)=3
+INSTANCE p=2 id=[ 128, 905 ] autsize=1024 a(P)=3
+INSTANCE p=2 id=[ 128, 906 ] autsize=2048 a(P)=2
+INSTANCE p=2 id=[ 128, 1000 ] autsize=131072 a(P)=5
+INSTANCE p=2 id=[ 128, 1001 ] autsize=131072 a(P)=4
+/usr/bin/bash: line 1: 49369 Killed                  timeout -s KILL 1200 /opt/gap-4.16.1/gap -q -b -o 8g /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/rank_strict_of_abelian_factor_mutant.g < /dev/null

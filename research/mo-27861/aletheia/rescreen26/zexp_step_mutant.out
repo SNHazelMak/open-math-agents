@@ -1,0 +1,4 @@
+SELFTEST OK
+order=2 scanned=1 abelian=0 nonabelian=0
+order=4 scanned=2 abelian=0 nonabelian=0
+SCREEN FAIL SmallGroup[ 8, 3 ] abelian=false |Aut|=8 exp(Z(Aut))=2 exp(Z(P))=2

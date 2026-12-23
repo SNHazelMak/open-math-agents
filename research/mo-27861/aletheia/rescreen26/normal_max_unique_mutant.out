@@ -1,0 +1,2 @@
+SELFTEST OK
+/usr/bin/bash: line 1: 49368 Killed                  timeout -s KILL 1200 /opt/gap-4.16.1/gap -q -b -o 8g /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/rescreen26/normal_max_unique_mutant.g < /dev/null

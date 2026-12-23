@@ -1,0 +1,11 @@
+G := SmallGroup(64,5);
+Print("P structure ", StructureDescription(G), "\n");
+Print("S size ", Size(Subgroup(G, Filtered(Elements(Center(G)), x -> x^2=One(G)))), "\n");
+Print("Phi ", StructureDescription(FrattiniSubgroup(G)), "\n");
+Print("gens ", RankPGroup(G), " center ", StructureDescription(Center(G)), "\n");
+Print("aut start\n");
+A := AutomorphismGroup(G);
+Print("aut done ", Size(A), " ", IsPGroup(A), "\n");
+Print("aut d ", RankPGroup(A), " struct ", StructureDescription(A), "\n");
+Print("aut normal count ", Length(NormalSubgroups(A)), "\n");
+QUIT_GAP(0);

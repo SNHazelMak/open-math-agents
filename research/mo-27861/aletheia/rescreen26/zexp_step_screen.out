@@ -1,0 +1,21 @@
+SELFTEST OK
+order=2 scanned=1 abelian=0 nonabelian=0
+order=4 scanned=2 abelian=0 nonabelian=0
+order=8 scanned=5 abelian=1 nonabelian=1
+order=16 scanned=14 abelian=1 nonabelian=7
+order=32 scanned=51 abelian=2 nonabelian=33
+order=64 scanned=267 abelian=3 nonabelian=207
+order=128 scanned=2328 abelian=4 nonabelian=2062
+order=3 scanned=1 abelian=0 nonabelian=0
+order=9 scanned=2 abelian=0 nonabelian=0
+order=27 scanned=5 abelian=0 nonabelian=0
+order=81 scanned=15 abelian=0 nonabelian=0
+order=243 scanned=67 abelian=0 nonabelian=0
+order=729 scanned=504 abelian=0 nonabelian=30
+order=5 scanned=1 abelian=0 nonabelian=0
+order=25 scanned=2 abelian=0 nonabelian=0
+order=125 scanned=5 abelian=0 nonabelian=0
+order=625 scanned=15 abelian=0 nonabelian=0
+order=3125 scanned=77 abelian=0 nonabelian=1
+total scanned=3362 abelian=11 nonabelian=2341 equalities=1837
+SCREEN PASS

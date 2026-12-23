@@ -1,0 +1,24 @@
+SELFTEST OK
+order=2 instances=0
+order=4 instances=0
+order=8 instances=1
+order=16 instances=6
+order=32 instances=23
+order=64 instances=146
+order=128 instances=1608
+p=2 instances=1784
+order=3 instances=0
+order=9 instances=0
+order=27 instances=0
+order=81 instances=0
+order=243 instances=0
+order=729 instances=27
+p=3 instances=27
+order=5 instances=0
+order=25 instances=0
+order=125 instances=0
+order=625 instances=0
+order=3125 instances=1
+p=5 instances=1
+Total instances=1812
+SCREEN PASS

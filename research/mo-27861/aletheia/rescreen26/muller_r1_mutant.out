@@ -1,0 +1,9 @@
+SELFTEST OK
+p=
+2
+  counts: all, nonabelian with small center, equal order, self, weak, weak with\
+ S<=Phi, full, weak violations, full violations
+order 2: [ 1, 0, 0, 0, 0, 0, 0, 0, 0 ]
+order 4: [ 2, 0, 0, 0, 0, 0, 0, 0, 0 ]
+P=[ 8, 3 ] Aut=[ 8, 3 ] ranks=[ 2, 2 ] S<=Phi=true |Z(Aut)|=2 full=true
+SCREEN FAIL full counterexample P=[ 8, 3 ] Aut=[ 8, 3 ] |Z(Aut)|=2
