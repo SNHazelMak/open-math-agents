@@ -36,6 +36,10 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code censuses, saddle and path landscape mapping) all stall at or above
 2√3 − 3; the record's passes lead back to it and its conjugate sits at aligned overlap √3 − 1 (numerical). See LEARNINGS.md §7 and notes/dead_ends.md.
 
+**OVERALL STATUS (2026-12-23 ~07:30 Pacific).** AME(8,4) is still open (upstream as well). The best numerical state is 2√3 − 3 (since 2026-12-12; 11 search approaches flat afterwards).
+**Refereed exact results:** (i) no AME state supported on subgroup cosets of size 256/512/1024; (ii) ψ* is a strict local minimum mod LU; (iii) the twisted (4,4) no-go has L1, L2, L4, C1, C2, S1 and S2 proved
+and C3 open (S3 ⇔ a Nullstellensatz statement; certificates excluded up to degree 5); (iv) **R2.H1 has no witness with k ≤ 2**, and any witness has k ∈ {3..254, 256} with an exact dyadic histogram test (L1, L2).
+**Paid runs paused** except cheap monitoring; the next run needs a genuinely new idea (a literature trick, a structural lemma for k = 3 / full support, or a new construction).
 **Search lane summary (2026-12-22, lane idle after 10 approaches; overall flat streak 24).** The best maximum cut error is **2√3 − 3 = 0.46410**, unchanged since
 2026-12-12. It is an exact [[16,3]]-code state in the twisted eigenspace V and a strict local minimum mod LU. Approaches tried after it:
 1. Cold AlphaEvolve islands. 2. Quantum Agents-style teams (reached the record). 3. Twisted-sector census. 4–5. Two Co-Scientist tournaments (15 constructions).
@@ -59,6 +63,8 @@ the dependent-high-row seeds give error ≥ 1. The search lane restarts only for
 - **QED `11401b0f` (r2h1-all-k; 4,029 credits, limit reached), cross-family accepted:** **L1** if R2.H1 has a witness then **k ∈ {3, …, 254, 256}** (k = 255 is impossible by balance); at k = 3 every cut
   graph is a union of K_{4,4} minus a perfect matching and the minimum distance is ≥ 3. **L2:** the matched-rectangle condition is equivalent to an exact dyadic histogram test (mod 2^{N−24}). **Open:** L3
   (full support, k = 256: a uniform-modulus dyadic-phase labelling of all 65,536 words passing all 35 tests) and L4 (proper supports 3 ≤ k ≤ 254). [plan](notes/qed/r2h1-all-k-11401b0f/plan.md)
+- **k = 3 attempt** (`63c704de`, 2026-12-23): the witness space splits exactly into 2 size-6 and 37 size-8 distance-three transport orbits (verified), but **all 39 cases stayed open** at
+  10^7-conflict budgets over 4 hours. The k = 3 SAT route is stopped; it needs a new structural idea.
 This is not a refutation of R2.H1 (k is unbounded) and does not close a board step.
 **Twisted (4,4) no-go: status of the partial result (2026-12-22, after 9 C3 cycles, ~11,700 credits).**
 *Claim (open):* no AME(8,4) state lies in V = ker(T + iI), T = D₀D₁P_π, π = (0 4 2 6)(1 3 7 5), D = diag(1,1,−1,−1) (the eigenspace of the 2√3 − 3 record).
