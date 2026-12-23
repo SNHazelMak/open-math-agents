@@ -1,0 +1,175 @@
+{
+ "work": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306",
+ "round": "L3",
+ "prior": "Phase 2 round L3 (cycle 2 for every open branch). L2 took sorries 25 -> 21 (16 debt proved in Lean, O9 closed, O3/O4 split). Now 21 = 12 open (O1,O2,O3_I_na,O3_II_na,O4 x4 residual,O5,O6,O7,O8) + 9 debt.",
+ "targets": [
+  {
+   "leaf": "leaf_O3_I_ab",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O3_I_ab [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O3_II_ab",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O3_II_ab [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "split_O4",
+   "kind": "lean",
+   "hint": "Read section '## split_O4 [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O4_equalSmall",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O4_equalSmall [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O4_equalMixedTwo",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O4_equalMixedTwo [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O4_strictTwo",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O4_strictTwo [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O4_strictMixedSmall",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O4_strictMixedSmall [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O4_strictFour",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O4_strictFour [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O9",
+   "kind": "lean",
+   "hint": "Read section '## leaf_O9 [lean]' of lean/L3_hints.md (under work) first."
+  },
+  {
+   "leaf": "leaf_O1",
+   "kind": "math",
+   "hint": "Read section '## leaf_O1 [math]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O5",
+   "kind": "math",
+   "hint": "Read section '## leaf_O5 [math]' of lean/L3_hints.md (under work) first.",
+   "model": "claude-opus-5.5",
+   "verModel": "grok-4.7"
+  },
+  {
+   "leaf": "leaf_O2",
+   "kind": "math",
+   "hint": "Read section '## leaf_O2 [math]' of lean/L3_hints.md (under work) first.",
+   "model": "claude-opus-5.5",
+   "verModel": "gpt-6.3-astra"
+  },
+  {
+   "leaf": "leaf_O3_I_na",
+   "kind": "math",
+   "hint": "Read section '## leaf_O3_I_na [math]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O3_II_na",
+   "kind": "math",
+   "hint": "Read section '## leaf_O3_II_na [math]' of lean/L3_hints.md (under work) first.",
+   "model": "claude-opus-5.5",
+   "verModel": "mai-code-2"
+  },
+  {
+   "leaf": "leaf_O4_equalEven",
+   "kind": "math",
+   "hint": "Read section '## leaf_O4_equalEven [math]' of lean/L3_hints.md (under work) first.",
+   "model": "claude-opus-5.5",
+   "verModel": "gpt-6.3-astra"
+  },
+  {
+   "leaf": "leaf_O4_strictEven",
+   "kind": "math",
+   "hint": "Read section '## leaf_O4_strictEven [math]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O6",
+   "kind": "math",
+   "hint": "Read section '## leaf_O6 [math]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O7",
+   "kind": "math",
+   "hint": "Read section '## leaf_O7 [math]' of lean/L3_hints.md (under work) first.",
+   "model": "claude-opus-5.5",
+   "verModel": "grok-4.7"
+  },
+  {
+   "leaf": "leaf_O8",
+   "kind": "math",
+   "hint": "Read section '## leaf_O8 [math]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O1",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O1_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "mai-code-2",
+   "suffix": "_c2"
+  },
+  {
+   "leaf": "leaf_O2",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O2_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "suffix": "_c2"
+  },
+  {
+   "leaf": "leaf_O3_I_na",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O3_I_na_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "grok-4.7",
+   "suffix": "_c2"
+  },
+  {
+   "leaf": "leaf_O4_equalEven",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O4_equalEven_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "grok-4.7",
+   "suffix": "_c2"
+  },
+  {
+   "leaf": "leaf_O6",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O6_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "mai-code-2",
+   "suffix": "_c2"
+  },
+  {
+   "leaf": "leaf_O7",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O7_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "suffix": "_c2"
+  },
+  {
+   "leaf": "leaf_O8",
+   "kind": "yes",
+   "hint": "Read section '## leaf_O8_c2 [yes]' of lean/L3_hints.md (under work) first.",
+   "model": "gpt-6.3-astra",
+   "suffix": "_c2"
+  }
+ ],
+ "leanModel": "gpt-6.3-astra",
+ "mathModel": "claude-opus-5.5",
+ "verModel": "gpt-6.3-astra",
+ "reviewModel": "claude-opus-5.5"
+}
