@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O3_I_na",
+ "kind": "lean",
+ "result": {
+  "success": true,
+  "summary": "Verified the resumed O3I local-induction proof in L4c\\leaf_O3_I_na.lean. Full checker: RESULT rc=0 errors=0 sorries=19. The statement and all other skeleton content remain unchanged; LF endings confirmed.",
+  "sorries_after": 19
+ }
+}

@@ -1,0 +1,10 @@
+
+normal copies: N, good T, alternatives, split, split/good, bad maxima, odd sets: [ 273, 261, 637, 619, 597, 18, 605 ]
+sample 16 done, GAP CPU ms 406
+sample 32 done, GAP CPU ms 9343
+sample 64 done, GAP CPU ms 24031
+sample 128 done, GAP CPU ms 24031
+planes, equal counts, common Omega, F controls, moving class-two, parity, abelian octets: [ 668, 249, 4, 296, 4032, 528, 19 ]
+full transports, simultaneous order-four quotients: [ 416, 33 ]
+order-8 automorphisms, norm tests, tight, kernel lines, nonelementary tight: [ 4, 24, 24, 24, 16 ]
+rank-two directions, rank-two paired groups, word controls: [ 24, 2, 2 ]

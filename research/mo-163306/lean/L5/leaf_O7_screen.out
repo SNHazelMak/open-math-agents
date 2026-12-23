@@ -1,0 +1,10 @@
+
+fibres 32 [points, same, same-nonempty, different] [ 15, 15, 15, 0 ]
+fibres 64 [points, same, same-nonempty, different] [ 227, 227, 150, 98 ]
+squeeze 16 [marked, full, full nonabelian M, sharp, line-or-full, moving W] [ 0, 0, 0, 0, 0, 0 ]
+squeeze 32 [marked, full, full nonabelian M, sharp, line-or-full, moving W] [ 48, 48, 16, 48, 48, 0 ]
+squeeze 64 [marked, full, full nonabelian M, sharp, line-or-full, moving W] [ 896, 812, 348, 800, 832, 0 ]
+squeeze 128 [marked, full, full nonabelian M, sharp, line-or-full, moving W] [ 688, 256, 160, 256, 688, 0 ]
+small 32 [rows, central, noncentral, square-trivial action, non-elementary T] [ 4, 0, 4, 4, 4 ]
+small 64 [rows, central, noncentral, square-trivial action, non-elementary T] [ 1868, 1600, 268, 252, 252 ]
+small 128 [rows, central, noncentral, square-trivial action, non-elementary T] [ 96, 0, 96, 16, 16 ]

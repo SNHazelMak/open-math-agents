@@ -1,0 +1,15 @@
+{
+ "leaf": "leaf_O7",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 89.28571428571429,
+  "best_candidate": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\lean\\L5\\yes_leaf_O7\\cand_6.g",
+  "summary": "1. O7 Case I needs W/R to be moved by every one of the three V-lines.\n2. The stem matched all 14 kernel invariants but retained one fixed W-direction.\n3. That produced centre orders 4,8,4 and root counts 256,416,256.\n4. Direct Hall–Witt repairs either collapsed the central tail or broke M/N matching.\n5. Symmetry must be imposed at construction time, before fixing the exotic kernel isomorphism; the full 10-candidate log is in lean/L5/leaf_O7_yes.md.",
+  "no_side_lemmas": [
+   "In the O7 full-top shape, C_W(G_v)=R for every line; otherwise one G_v has B(G_v)=W while another has B(G_v)=R, contradicting overgroup isomorphism.",
+   "A witness cannot retain a line fixing W/R: it creates a fixed-centre and exterior-involution imbalance forbidden by Lemma C."
+  ]
+ },
+ "witnessCheck": null
+}

@@ -13226,6 +13226,8 @@ namespace O5
 open Subgroup
 open scoped commutatorElement
 
+set_option maxHeartbeats 2000000
+
 variable {Q : Type} [Group Q] {A X Y J : Subgroup P}
 
 omit [Finite P] in
@@ -13237,7 +13239,7 @@ private theorem word_map (u : FreeGroup ℕ) (f : P →* Q) (a : ℕ → P) :
   exact DFunLike.congr_fun e u
 
 private def wordRule (u : FreeGroup ℕ) : Rule where
-  obj G _ _ := closure (Set.range fun a : ℕ → G => FreeGroup.lift a u)
+  obj G _ _ := Subgroup.closure (Set.range fun a : ℕ → G => FreeGroup.lift a u)
   transport := by
     intro G H _ _ _ _ e
     rw [MonoidHom.map_closure]
@@ -13249,13 +13251,12 @@ private def wordRule (u : FreeGroup ℕ) : Rule where
     · rintro ⟨a, rfl⟩
       refine ⟨_, ⟨e.symm ∘ a, rfl⟩, ?_⟩
       rw [word_map]
-      congr 1
-      funext i
-      exact e.apply_symm_apply _
+      exact congrArg (fun b : ℕ → H => FreeGroup.lift b u)
+        (funext fun i => e.apply_symm_apply (a i))
 
 private theorem word_inside (u : FreeGroup ℕ) (X : Subgroup P) :
     (wordRule u).inside X = verbal u X := by
-  change (closure (Set.range fun a : ℕ → X => FreeGroup.lift a u)).map X.subtype = _
+  change (Subgroup.closure (Set.range fun a : ℕ → X => FreeGroup.lift a u)).map X.subtype = _
   rw [MonoidHom.map_closure, ← Set.range_comp]
   rfl
 
@@ -13284,7 +13285,7 @@ private theorem word_image (u : FreeGroup ℕ) (f : P →* Q)
     (h : X.map f ≤ Y.map f) : (verbal u X).map f ≤ (verbal u Y).map f := by
   unfold verbal
   rw [MonoidHom.map_closure, MonoidHom.map_closure]
-  apply closure_mono
+  apply Subgroup.closure_mono
   rintro _ ⟨_, ⟨a, rfl⟩, rfl⟩
   have ex (i : ℕ) : ∃ y : Y, f y = f (a i) := by
     obtain ⟨y, hy, e⟩ := h (mem_map.mpr ⟨(a i : P), (a i).property, rfl⟩)
@@ -13304,10 +13305,13 @@ private theorem word_step [A.Normal] (j : J ≤ A) (u : FreeGroup ℕ)
   have im : Y.map f ≤ X.map f := by
     refine (map_mono yx).trans ?_
     rw [Subgroup.map_sup]
-    refine sup_le le_rfl ((Subgroup.map_eq_bot_iff.mpr ?_).le.trans bot_le)
+    refine sup_le le_rfl (le_trans ?_ (bot_le : (⊥ : Subgroup (MulAut A)) ≤ X.map f))
+    rw [le_bot_iff, Subgroup.map_eq_bot_iff]
     intro x hx
     apply MonoidHom.mem_ker.mpr
-    ext a
+    apply MulEquiv.ext
+    intro a
+    apply Subtype.ext
     change x * (a : P) * x⁻¹ = (a : P)
     exact mul_inv_eq_iff_eq_mul.mpr (mem_centralizer_iff.mp hx a a.property).symm
   have aux {B C : Subgroup P} (bc : B.map f ≤ C.map f) : ⁅B, J⁆ ≤ ⁅C, J⁆ := by
@@ -13317,7 +13321,7 @@ private theorem word_step [A.Normal] (j : J ≤ A) (u : FreeGroup ℕ)
     have eq : d * z * d⁻¹ = b * z * b⁻¹ :=
       congrArg (fun g : MulAut A => (g ⟨z, j hz⟩ : P)) e
     rw [commutatorElement_def, ← eq, ← commutatorElement_def]
-    exact Escape.bracket hd hz
+    exact commutator_mem_commutator hd hz
   rw [commutator_comm J, commutator_comm J]
   exact le_antisymm (aux (word_image u f im)) (aux (word_image u f (map_mono xy)))
 
@@ -13436,7 +13440,7 @@ private theorem small_direction (c : w.Branch 1 1) (hb : w.b = 1)
 
 private theorem action_S (c : w.Branch 1 1) (hb : w.b = 1)
     (idx : (w.U ⊔ w.W : Subgroup P).relIndex w.SD ≤ 2) :
-    ⁅⊤, w.SD⁆ ≤ w.U ∧ ⁅w.M, w.SD⁆ ≤ w.R := by
+    ⁅(⊤ : Subgroup P), w.SD⁆ ≤ w.U ∧ ⁅w.M, w.SD⁆ ≤ w.R := by
   have nu : w.U.Normal := centerRule.inside_normal _
   have nw : w.W.Normal := centerRule.inside_normal _
   have ns : w.SD.Normal := centerRule.inside_normal _
@@ -13463,7 +13467,7 @@ private theorem action_S (c : w.Branch 1 1) (hb : w.b = 1)
       have e : ⁅m^2,s⁆ = 1 := commutatorElement_eq_one_iff_mul_comm.mpr
         (mem_centralizer_iff.mp (mem_B.mp hs).2.2 _ m2)
       rw [pow_two, Escape.mul_bracket] at e
-      have d := (mem_B.mp (Escape.norm_bracket _ hs m)).2.1
+      have d := (mem_B.mp (Escape.norm_bracket w.SD hs m)).2.1
       rw [pow_two] at d
       exact mul_inv_eq_iff_eq_mul.mp (mul_right_cancel (e.trans d.symm))
     obtain ⟨m, hm, out, r⟩ := small_direction c hb diff
@@ -13513,7 +13517,7 @@ private theorem plane_M (plane : w.HM ⊔ w.N = ⊤)
 
 private theorem plane_line (c : w.Branch 1 1) (hb : w.b = 1)
     (plane : w.HM ⊔ w.N = ⊤) (kn : cdK w.N ≤ cdK w.M ⊔ w.SD)
-    (su : ⁅⊤, w.SD⁆ ≤ w.U) (sr : ⁅w.M, w.SD⁆ ≤ w.R)
+    (su : ⁅(⊤ : Subgroup P), w.SD⁆ ≤ w.U) (sr : ⁅w.M, w.SD⁆ ≤ w.R)
     {G : Subgroup P} (hg : w.Intermediate G) (u : FreeGroup ℕ) (us : List (FreeGroup ℕ)) :
     chain (u :: us) G = chain (u :: us) w.N := by
   have : (cdK w.M).Normal := CD.bottomRule.inside_normal _

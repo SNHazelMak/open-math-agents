@@ -1,0 +1,24 @@
+{
+ "leaf": "leaf_O4_equalMixed",
+ "kind": "math",
+ "gen": "Reduced `leaf_O4_equalMixed`; full proof remains open.  \nExcluded cyclic \\(L/X\\) uniformly; at \\(a=4\\), \\(J_2/X\\) must be elementary abelian.  \nProved full kernel transport and new involution/normal-copy descent obstructions.  \nRemaining cells: exterior-only residual, kernel/top-confined, kernel/top-moving.  \nSaved draft and GAP controls in `lean\\L5`; checks passed, though the initial broad run exceeded ten minutes wall time.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The draft only splits the leaf; it does not close it, and every closure it claims checks out. The GAP screen ran in 67 s, no assertion failed, and its counters match the draft's §6 exactly. Every cited fact is proved in CONTEXT.md, CASETREE.md or an earlier review, and nothing comes from a do-not-cite list. The leaf stays open in three residual cells. The main issue is an unjustified but unused sentence in §4: 'At [D:T]=8 both embedded groups have the same order', since f(F∩T)≠L∩T in general. It should be deleted or proved. Two steps are also too terse: the 'transposes under ψ' pairing step in §2 and the order-two-image step at a=4 in §3. Review written to lean/L5/leaf_O4_equalMixed_review.md; GAP output saved to lean/L5/leaf_O4_equalMixed_review_check.out.",
+  "closed_subbranches": [
+   "L/X cyclic (any a)",
+   "a=4 with J_2/X non-elementary (so a=4 forces J_2/X≅C2^3)",
+   "c=0 (no exterior involutions), closed by T-descent",
+   "exterior-only (c>0,d_0=0) with T≤J or T≤H",
+   "exterior-only with [D:T]<8",
+   "exterior-only with μ<4",
+   "exterior-only with T abelian, or every maximal subgroup of T involution-generated, or no maximal Y_0 with a positive even coset count and T(J)≤T(Y_0)",
+   "kernel cell (d_0>0) with T(H)≤F and μ<4"
+  ],
+  "new_open_subbranches": [
+   "EM-ext-res: d_0=0, c>0, T nonabelian with a maximal Y_0 having an even positive coset count and T(J)≤T(Y_0), [T:T(J)]≥4, [D:T]≥8, μ≥4 (L/X noncyclic, a≥4, p∈[4,2a])",
+   "EM-ker-conf: d_0>0, T(H)≤F, μ≥4, y centralizes Ω1(E) (L/X noncyclic, a≥4, p∈[4,2a])",
+   "EM-ker-mov: d_0>0, T(H)⊄F (L/X noncyclic, a≥4, p∈[4,2a])"
+  ]
+ }
+}

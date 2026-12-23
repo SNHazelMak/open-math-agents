@@ -1,0 +1,15 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 83.92857142857143,
+  "best_candidate": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\lean\\L5\\yes_leaf_O6_plane_s1_eq\\cand_6.g",
+  "summary": "Seven order-16384 E2b/E4c models passed marked CD checks.\nAll matched kernel involution counts and had 64 or 128 exterior involutions per line.\nCandidates 2 and 6 tied for best score.\nTheir kernels have classes 3 and 4; only the class/order histogram separates their overgroups.\nCrossed shears separated the bottom commutators but broke derived-order equality.",
+  "no_side_lemmas": [
+   "Proposed, unreviewed: every least witness in this leaf has T_N=[K_N,N] strictly larger than the central plane Z, by CD label support descent and strict commutator pairing.",
+   "Consequently [D:H_D] >= q. The remaining size-cap calculation would give |P| >= 32768 in this leaf. Proof and GAP screens are recorded in lean\\L5\\leaf_O6_plane_s1_eq_yes.md."
+  ]
+ },
+ "witnessCheck": null
+}

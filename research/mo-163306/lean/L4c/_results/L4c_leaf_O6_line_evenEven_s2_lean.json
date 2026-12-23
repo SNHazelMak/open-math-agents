@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O6_line_evenEven_s2",
+ "kind": "lean",
+ "result": {
+  "success": false,
+  "summary": "Repaired the mass rewrite and both oddDiff call sites in L4c. Verified LF endings and byte-identical skeleton outside the added helpers and target proof. Final checker timed out with rc=-1, errors=0; retry on port 8741 still pending at the deadline. No confirmed rc=0.",
+  "sorries_after": 19
+ }
+}

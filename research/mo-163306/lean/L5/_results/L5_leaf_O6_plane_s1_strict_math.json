@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "math",
+ "gen": "Proved: S4a is impossible; every surviving strict-plane witness has order at least 32,768.  \nProved: cyclic \\(\\Delta/U\\) is excluded, and binary \\(\\Lambda/U\\) forces class three.  \nReduced: S2-full, S2-partial, S4b-full, S4b-partial remain open.  \nGAP: all final local checks passed, including 229,952 power corrections.  \nSaved `lean\\L5\\leaf_O6_plane_s1_strict_draft.md` and `o6strict_check.g`; no Lean changes.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "The draft's only claimed closure, sub-branch S4a (j=4, [B:I]=4), is fully proved, so the verdict is accept; the leaf's Lean sorry stays open. With j=4, H contains an odd element h, and the commutator map u ↦ [u,h] shows that h moves every u in U−R. Since H centralizes B, u ∉ B. But u ∈ Z(M) ≤ C and u ∈ D (F10), so u ∈ T−I, giving [B:I] ≥ 8 and leaving S4a empty. I checked the rest of the draft by hand and found no errors; it states these results as necessary conditions, not closures. They are: the order bound |P| ≥ 32768 (§§5.4–5.5, including the three T=I contradictions); the bound |P| ≥ 65536 for elementary C with |Q_M|=8 (§5.3); the index-eight restriction to the S2-partial cell (§5.6); class exactly three; and the binary square profiles. The draft cites only F10, F13, F15, the L3 O6 §1/§8 reductions and the repaired L4b index, none of which is on a do-not-cite list. I ran o6strict_check.g under GAP 4.16.1: every assertion passed and the counts match the draft's §7 exactly. The output is in lean/L5/review_o6strict_check.out and the review is in lean/L5/leaf_O6_plane_s1_strict_review.md. One minor remark: the case 'Q_0 elementary and distinct from L^0' cannot occur when Q_N ≅ C4×C2, though the argument is still correct when Q_N is elementary abelian.",
+  "closed_subbranches": [
+   "S4a"
+  ],
+  "new_open_subbranches": [
+   "S2-full (j=2, n=1, I=U, T_0/U noncyclic, 4<=k<=a, |P|>=32768)",
+   "S2-partial (j=2, n>=2, U<=I, 1<=k<=a, |P|>=32768; the only cell possible when [M:C]=8)",
+   "S4b-full (j=4, n=1, I=R, T_0/U noncyclic, 8<=k<=a, |P|>=32768)",
+   "S4b-partial (j=4, n>=2, U∩I=R, 2<=k<=a, |P|>=32768)"
+  ]
+ }
+}

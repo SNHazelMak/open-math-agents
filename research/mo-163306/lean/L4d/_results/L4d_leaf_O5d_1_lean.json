@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O5d_1",
+ "kind": "lean",
+ "result": {
+  "success": true,
+  "summary": "Formalized the uniform plane-transport proof in L4d\\leaf_O5d_1.lean, closing both O5d leaves without changing their statements or unrelated skeleton content. Full Lean checker: rc=0, errors=0, sorries=18 (down from 20). Verified LF endings.",
+  "sorries_after": 18
+ }
+}

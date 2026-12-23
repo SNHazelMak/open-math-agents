@@ -13340,6 +13340,7 @@ private theorem middle_lt : w.HD < w.HN ⊓ w.D := by
   have k : w.D.relIndex w.HN = 2 := by rw [← relIndex_sup_right]; exact d.middle
   rw [d.meet, i, CD.topRule.card_inside w.iso.some] at h
   rw [k] at j
+  have eq : Nat.card w.HD * 4 = Nat.card ↥(w.HN ⊓ w.D) * 2 := h.trans j.symm
   refine ⟨le_inf d.hdN (biggest _).left, fun l => ?_⟩
   have := card_le_of_le l
   have := Nat.card_pos (α := w.HD)
@@ -13555,7 +13556,8 @@ end Data
 
 private theorem sqdiff (Z : Subgroup P) [Z.Normal] (x z : P) (hz : z ∈ Z) :
     (x^2)⁻¹ * (x*z)^2 ∈ Z := by
-  rw [show (x^2)⁻¹ * (x*z)^2 = (x⁻¹*z*(x⁻¹)⁻¹)*z by group]
+  rw [show (x^2)⁻¹ * (x*z)^2 = (x⁻¹*z*(x⁻¹)⁻¹)*z by
+    simp only [pow_two, mul_inv_rev, inv_inv, mul_assoc, inv_mul_cancel_left]]
   exact Z.mul_mem (Subgroup.Normal.conj_mem inferInstance _ hz _) hz
 
 -- X = X_i, F = F_i, Z = F_{i-1}, starting at i = 1.
@@ -13658,7 +13660,8 @@ private theorem step (s : State w e X Z F L) :
       rw [map_mul, coe_mul]
       exact (L10.send e X ⊔ w.HD : Subgroup P).mul_mem (mem_sup_left ⟨x, hx, rfl⟩)
         (hn ((Escape.rule_mem CD.topRule e z).mpr (s.zh hz)))
-    exact (by simpa using (L10.send e X ⊔ w.HD : Subgroup P).mul_mem h (mem_sup_right he))
+    simpa only [mul_inv_cancel_left] using
+      (L10.send e X ⊔ w.HD : Subgroup P).mul_mem h (mem_sup_right he)
   obtain ⟨op, el⟩ := d.advance e s.opt s.el s.shift
   refine ⟨⟨op, el, sup_le_sup_left (send_mono e s.shift) _, inf_le_left,
     inf_le_inf_left _ (send_mono e s.dec), fa.trans d.hdM, ?_, inf_le_right, ?_, ?_⟩, ?_⟩
@@ -13670,8 +13673,9 @@ private theorem step (s : State w e X Z F L) :
   · intro t ht
     obtain ⟨_, ⟨y, hy, rfl⟩, a, ha, eq⟩ := mem_sup_of_normal_right.mp (onto ht)
     obtain ⟨x, hx, z, hz, eq'⟩ := mem_sup_of_normal_right.mp (onto (s.xd hy).2)
+    change x * z = (y : P) at eq'
     have xd : x ∈ w.D := (w.D.mul_mem_cancel_right ((biggest _).left hz)).mp
-      (eq'.symm ▸ s.xd hy)
+      (eq'.symm ▸ (show (y : P) ∈ w.D from s.xd hy))
     have xx := s.dec ⟨xd, hx⟩
     have zx := (X.mul_mem_cancel_left xx).mp (eq'.symm ▸ (show (y : P) ∈ X from hy))
     let u : w.M := ⟨x, xd.1⟩

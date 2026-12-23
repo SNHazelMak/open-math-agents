@@ -1,0 +1,9 @@
+non-elementary [cuts, corrections, order-four h, nontrivial correction] = [ 6089, 229952, 9120, 4832 ]
+square cut |N|=1024, image on B_D and B: 4
+central-action plane: quotient 8, fixed-image operators 4, image rank 4
+eta=[ 0, 0 ] orders 64/128; [noncentral derived index, power centralizer] [ [ 4, 16 ], [ 2, 64 ], [ 4, 16 ] ]
+eta=[ 0, 1 ] orders 64/128; [noncentral derived index, power centralizer] [ [ 4, 16 ], [ 4, 16 ], [ 2, 64 ] ]
+eta=[ 1, 0 ] orders 64/128; [noncentral derived index, power centralizer] [ [ 4, 32 ], [ 2, 64 ], [ 2, 64 ] ]
+eta=[ 1, 1 ] orders 64/128; [noncentral derived index, power centralizer] [ [ 4, 32 ], [ 4, 16 ], [ 4, 16 ] ]
+cyclic action |L/U|=4, orders 64/128; third-power orders [ 1, 2, 2 ]
+small [fixed, binary, CD, line top, CD dual, plane, w, class three, central extension, power correction] = [ 440, 12, 146, 111, 800, 100, 44, 36, 220, 68 ]

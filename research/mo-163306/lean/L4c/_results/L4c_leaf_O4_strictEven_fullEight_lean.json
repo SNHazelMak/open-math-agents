@@ -1,0 +1,8 @@
+{
+ "leaf": "leaf_O4_strictEven_fullEight",
+ "kind": "lean",
+ "result": {
+  "success": false,
+  "summary": "Replaced the target sorry in L4c/leaf_O4_strictEven_fullEight.lean. Verified unchanged statement, surrounding skeleton, LF endings, and 20→19 sorries. Corrected the latest probe errors, but full checker runs remained pending at the deadline. No rc=0 result confirmed."
+ }
+}

@@ -13100,7 +13100,7 @@ private theorem narrow (d : Data w) {g : P} (sm : Nat.card (SF4.delta w g).range
   rw [tCent d] at fix
   obtain ⟨x,hx,c,hc,e⟩ := mem_sup_of_normal_right.mp fix
   have cb : Commute c b := by
-    have co : Commute (x*c) b := e.symm ▸ mem_centralizer_singleton_iff.mp bk
+    have co : Commute (x*c) b := e.symm ▸ (mem_centralizer_singleton_iff.mp bk).symm
     simpa only [inv_mul_cancel_left] using ((SF4.commute hx bb).inv_left.mul_left co)
   exact e ▸ w.M.mul_mem ((best w.M).left hx) ((best w.M).left (fixed d bb bn hc cb).1)
 
@@ -13332,6 +13332,1983 @@ private theorem compare (d : Data w)
   exact out ((sup_le ((squareRule.inside_le w.D).trans inf_le_left)
     (d.c.safe.trans inf_le_left)) (eq.ge (mem_sup_left (square_le.mp le_rfl t ht))))
 
+private abbrev Φ (A : Subgroup P) := squareRule.inside A
+
+private theorem ut (d : Data w) : w.U ≤ T w :=
+  fun _ h => ⟨(d.ie.ge h).1,ud d.c h⟩
+
+private theorem jc (d : Data w) (hj : x ∈ w.HN) (hu : y ∈ w.U) :
+    Commute x y := SF4.commute hj (d.ie.ge hu).2
+
+private theorem split (d : Data w) (hx : x ∈ w.M) :
+    ∃ f ∈ w.HM, ∃ j ∈ w.HN, j ∈ w.M ∧ f*j = x := by
+  obtain ⟨f,hf,j,hj,rfl⟩ := mem_sup_of_normal_right.mp (d.fill hx)
+  exact ⟨f,hf,j,hj,(w.M.mul_mem_cancel_left ((best w.M).left hf)).mp hx,rfl⟩
+
+private theorem splitJ (d : Data w) (hx : x ∈ w.HN) :
+    ∃ c ∈ C w, ∃ m ∈ w.M, c*m = x := by
+  obtain ⟨c,hc,cm⟩ := SetLike.not_le_iff_exists.mp d.nc
+  by_cases h : x ∈ w.M
+  · exact ⟨1,one_mem _,x,h,one_mul _⟩
+  have i := projN w
+  rw [d.j] at i
+  exact ⟨c,hc,_,(show c⁻¹*x ∈ w.D from
+    SF4.off i (w.HN.inv_mem (Stationary.val_pair w.N hc))
+      (mt inv_mem_iff.mp (fun h' => cm h'.1)) hx (fun h' => h h'.1)).1,by group⟩
+
+private theorem jT (d : Data w) : ⁅w.HN,T w⁆ ≤ w.U := by
+  refine commutator_le.mpr ?_
+  intro j hj t ht
+  obtain ⟨c,hc,m,hm,rfl⟩ := splitJ d hj
+  rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr
+    (SF4.commute (d.tj ht) hc).symm,mul_one,
+    (SF4.commute (d.tj (Escape.norm_bracket _ ht m)) hc).symm.mul_inv_cancel]
+  exact commutator_le.mp (regular d) m hm t ht
+
+private theorem move (d : Data w) :
+    ∃ m ∈ w.M, ∃ b ∈ B₀ w, ⁅m,b⁆ ∉ w.U := by
+  by_contra! h
+  refine compare d ((commutator_mono le_rfl (commutator_le.mpr h)).trans ?_)
+  exact (commutator_eq_bot_iff_le_centralizer.mpr (le_centralizer_iff.mp
+    (show w.U ≤ cent w.M from fun _ hu => (mem_B.mp hu).2.2))).le.trans bot_le
+
+private theorem lineSq (d : Data w) {X : Subgroup P} (hg : w.Intermediate X)
+    (hb : b ∈ B₀ w) (bn : b ∉ w.N) (good : ∀ j ∈ w.HN, ⁅j,b⁆ ∈ w.U) :
+    Φ ⁅w.HN,X⁆ = Φ ⁅w.HN,w.N⁆ := by
+  obtain ⟨G,hG,bg⟩ := w.covered b
+  have iso := (Escape.squareOn FullTwo.br).card_inside
+    (w.overIso X G hg.1 hg.2 hG.1 hG.2).some
+  rw [FullTwo.squareOnEq,FullTwo.squareOnEq,FullTwo.brEq,FullTwo.brEq,
+    (SF4.line d.hb hg).1,(SF4.line d.hb hG).1] at iso
+  refine (eq_of_le_of_card_ge (FullTwo.phiMono (commutator_mono le_rfl hg.1.le))
+    (iso.le.trans (card_le_of_le ?_))).symm
+  have l : ⁅G,w.HN⁆ ≤ ⁅w.HN,w.N⁆ ⊔ w.U := by
+    apply extend2 (w.index_line hG).1 bg bn
+    · rw [commutator_comm]; exact le_sup_left
+    · exact fun _ hj => mem_sup_right (Escape.flip_mem (good _ hj))
+    exact fun _ hj => Escape.norm_bracket _ hj _
+  rw [commutator_comm w.HN G]
+  refine (FullTwo.phiMono l).trans (square_le.mpr ?_)
+  intro a ha
+  obtain ⟨z,hz,t,ht,rfl⟩ := mem_sup_of_normal_right.mp ha
+  rw [(jc d (commutator_le_left _ _ hz) ht).mul_pow,(mem_B.mp ht).2.1,mul_one]
+  exact square_le.mp le_rfl _ hz
+
+private theorem transferJ (d : Data w) (bb : b ∈ B₀ w)
+    (h : ∀ m ∈ w.M, ⁅m,b⁆ ∈ w.U) (j : P) (hj : j ∈ w.HN) : ⁅j,b⁆ ∈ w.U := by
+  obtain ⟨c,hc,m,hm,rfl⟩ := splitJ d hj
+  rw [Escape.mul_bracket]
+  exact w.U.mul_mem ((centerRule.inside_normal w.M).conj_mem _ (h _ hm) c) (br d hc bb)
+
+-- A difference with values in a single binary direction and zero
+-- diagonal is annihilated by every operator.
+private theorem polar {S A Y : Subgroup P} [A.Normal] [Y.Normal]
+    (i : A.relIndex S = 2) (small : ∀ g ∈ w.M, ⁅g,b⁆ ∈ S)
+    (fix : ∀ g ∈ w.M, ∀ x ∈ A, ⁅g,x⁆ ∈ Y)
+    (diag : ∀ g ∈ w.M, ⁅g,⁅g,b⁆⁆ ∈ Y) :
+    ∀ g ∈ w.M, ⁅g,b⁆ ∈ A ∨ ⁅w.M,S⁆ ≤ Y := by
+  intro g gm
+  by_cases hg : ⁅g,b⁆ ∈ A
+  · exact Or.inl hg
+  right
+  have all (m : P) (mm : m ∈ w.M) (mn : ⁅m,b⁆ ∉ A) : m ∈ fixing S Y := by
+    refine fixing_iff.mpr ?_
+    intro s hs
+    by_cases sa : s ∈ A
+    · exact fix m mm _ sa
+    have a := twoCoset i hs (small m mm) sa mn
+    have e := Y.mul_mem (fix m mm _ a)
+      ((inferInstance : Y.Normal).conj_mem _ (diag m mm) (s*⁅m,b⁆⁻¹))
+    rw [← Escape.bracket_mul,mul_assoc,inv_mul_cancel,mul_one] at e
+    exact e
+  apply commutator_le.mpr
+  intro m mm
+  apply fixing_iff.mp
+  by_cases ma : ⁅m,b⁆ ∈ A
+  · have ne : ⁅g*m,b⁆ ∉ A := by
+      rw [Escape.mul_bracket]
+      exact fun h => hg ((A.mul_mem_cancel_left
+        ((inferInstance : A.Normal).conj_mem _ ma g)).mp h)
+    exact ((fixing S Y).mul_mem_cancel_left (all g gm hg)).mp (all _ (w.M.mul_mem gm mm) ne)
+  exact all m mm ma
+
+private abbrev torsion (w : Witness P) : Subgroup P :=
+  { carrier := {t | t ∈ T w ∧ t^2 = 1}
+    one_mem' := ⟨one_mem _,one_pow _⟩
+    mul_mem' := fun {a b} ha hb => ⟨mul_mem ha.1 hb.1,by
+      rw [(SF4.ab ha.1.1 hb.1.1).mul_pow,ha.2,hb.2,one_mul]⟩
+    inv_mem' := fun {a} ha => ⟨inv_mem ha.1,by rw [inv_pow,ha.2,inv_one]⟩ }
+
+private instance normTors (w : Witness P) : (torsion w).Normal := by
+  constructor
+  intro a ha g
+  refine ⟨(inferInstance : (T w).Normal).conj_mem _ ha.1 g,?_⟩
+  change (MulAut.conj g a)^2 = 1
+  rw [← map_pow,show a^2 = 1 from ha.2,map_one]
+
+private theorem torsionStep (d : Data w) (nt : ¬ T w ≤ torsion w) :
+    w.U.relIndex (torsion w) = 2 ∧ (torsion w).relIndex (T w) = 2 := by
+  obtain ⟨p,pt,pn,p2,_⟩ := lift d
+  exact middle4 (fun _ hu => ⟨ut d hu,(mem_B.mp hu).2.1⟩)
+    (fun _ h => h.1) (fun l => pn (l ⟨pt,p2⟩)) nt d.ut
+
+private theorem good (d : Data w) (nt : ¬ T w ≤ torsion w) (el : Φ w.M ≤ w.HM)
+    (bb : b ∈ B₀ w) (sb : b^2 ∈ w.U) : ∀ m ∈ w.M, ⁅m,b⁆ ∈ w.U := by
+  have s (g : P) (gm : g ∈ w.M) : ⁅g,b⁆ ∈ torsion w := by
+    refine ⟨SF4.brT bb _,?_⟩
+    rw [← SF4.square bb]
+    exact commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp
+      (mem_B.mp sb).2.2 _ gm)
+  have dg (g : P) (gm : g ∈ w.M) : Commute g ⁅g,b⁆ := by
+    have e := commutatorElement_eq_one_iff_mul_comm.mpr
+      (SF4.commute (el (square_le.mp le_rfl g gm)) bb)
+    rw [SF4.twice bb,(s g gm).2,mul_one] at e
+    exact commutatorElement_eq_one_iff_mul_comm.mp e
+  intro m hm
+  rcases polar (Y := ⊥) (torsionStep d nt).1 s
+    (fun _ gm _ hu => mem_bot.mpr (commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ gm)))
+    (fun g gm => mem_bot.mpr (commutatorElement_eq_one_iff_mul_comm.mpr (dg g gm))) m hm with h|h
+  · exact h
+  exact cut d (s m hm).1 ((le_centralizer_iff.mp
+    (commutator_eq_bot_iff_le_centralizer.mp (bot_unique h))) (s m hm))
+
+private theorem sqInto (d : Data w) (nt : ¬ T w ≤ torsion w) (el : Φ w.M ≤ w.HM) :
+    Φ (T w) ≤ Φ (Φ w.N) ∧ Φ (Φ w.N) ≠ ⊥ := by
+  obtain ⟨b,hb,bn,sb⟩ := goodLift d
+  obtain ⟨m,hm,a,ha,n⟩ := move d
+  have ns : a^2 ∉ w.U := fun k => n (good d nt el ha k m hm)
+  have na : ¬ ∀ g ∈ w.M, ⁅g,a⁆^2 = 1 := by
+    intro h
+    refine ns (cut d (SF4.sqK ha) (mem_centralizer_iff.mpr ?_))
+    intro g hg
+    exact commutatorElement_eq_one_iff_mul_comm.mp ((SF4.square ha g).trans (h g hg))
+  push Not at na
+  obtain ⟨g,hg,ne⟩ := na
+  obtain ⟨f,hf,j,hj,_,rfl⟩ := split d hg
+  rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hf ha),
+    mul_one,(SF4.commute hf (SF4.brT ha j).1).mul_inv_cancel] at ne
+  obtain ⟨X,hx,ax⟩ := w.covered a
+  have y : ⁅j,a⁆^2 ∈ Φ ⁅w.HN,X⁆ := square_le.mp le_rfl _ (Escape.bracket hj ax)
+  rw [lineSq d hx hb bn (transferJ d hb (good d nt el hb sb))] at y
+  have cy := FullTwo.phiMono (FullTwo.brPhi (w := w)) y
+  refine ⟨square_le.mpr ?_,fun e => ne (mem_bot.mp (e.le cy))⟩
+  intro t ht
+  by_cases h : t ∈ torsion w
+  · rw [h.2]; exact one_mem _
+  have k := twoCoset (torsionStep d nt).2 ht (SF4.brT ha j) h (fun r => ne r.2)
+  have eq := k.2
+  rw [(SF4.ab ht.1 (SF4.brT ha j).1).inv_right.mul_pow,inv_pow,mul_inv_eq_one] at eq
+  rwa [eq]
+
+private abbrev floorT (w : Witness P) := T w ⊓ fixing w.M (Φ (T w))
+
+private theorem inFloor (d : Data w) (bb : b ∈ B₀ w) : b^2 ∈ floorT w := by
+  refine ⟨SF4.sqK bb, fixing_iff.mpr fun g _ => Escape.flip_mem ?_⟩
+  rw [SF4.square bb]
+  exact square_le.mp le_rfl _ (SF4.brT bb _)
+
+private theorem uFloor (d : Data w) : w.U ≤ floorT w := by
+  refine fun _ hu => ⟨ut d hu,fixing_iff.mpr fun g gm => ?_⟩
+  rw [commutatorElement_eq_one_iff_mul_comm.mpr
+    (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ gm).symm]
+  exact one_mem _
+
+private theorem floorMain (d : Data w) (nt : ¬ T w ≤ torsion w) (el : Φ w.M ≤ w.HM) :
+    ⁅w.M,B₀ w⁆ ≤ floorT w ∧ (floorT w).relIndex (T w) ≤ 2 := by
+  by_cases full : T w ≤ floorT w
+  · exact ⟨commutator_le.mpr (fun _ _ _ ha => full (SF4.brT ha _)),by
+      rw [relIndex_eq_one.mpr full]; decide⟩
+  obtain ⟨m,hm,a,ha,n⟩ := move d
+  have ns : a^2 ∉ w.U := fun k => n (good d nt el ha k m hm)
+  have i := (middle4 (uFloor d) inf_le_left
+    (fun l => ns (l (inFloor d ha))) full d.ut).2
+  refine ⟨commutator_le.mpr ?_,i.le⟩
+  intro g gm b hb
+  have diag (q : P) (qm : q ∈ w.M) : ⁅q,⁅q,b⁆⁆ ∈ Φ (T w) := by
+    have e := commutatorElement_eq_one_iff_mul_comm.mpr
+      (SF4.commute (el (square_le.mp le_rfl q qm)) hb)
+    rw [SF4.twice hb,mul_eq_one_iff_eq_inv] at e
+    rw [e]
+    exact inv_mem (square_le.mp le_rfl _ (SF4.brT hb _))
+  rcases polar i (fun q _ => SF4.brT hb q)
+    (fun q hq _ hx => Escape.flip_mem (fixing_iff.mp hx.2 q hq)) diag g gm with h|h
+  · exact h
+  exact full.elim (fun t ht => ⟨ht,fixing_iff.mpr fun _ hq =>
+    Escape.flip_mem (commutator_le.mp h _ hq _ ht)⟩)
+
+private theorem exterior (d : Data w) {S : Subgroup P}
+    (i : S.relIndex (T w) ≤ 2) (g : P) :
+    ∃ b ∈ B₀ w, b ∉ w.N ∧ ⁅g,b⁆ ∈ S := by
+  have miss {G : Subgroup P} (ng : w.N ≤ G) (gt : G < ⊤) : ¬ B₀ w ≤ G :=
+    fun le => gt.not_ge (d.gen.ge.trans (sup_le le ng))
+  obtain ⟨G,hg,_⟩ := w.covered 1
+  obtain ⟨b,bb,bn⟩ := SetLike.not_le_iff_exists.mp (miss le_rfl (hg.1.trans hg.2))
+  obtain ⟨X,hx,bx⟩ := w.covered b
+  obtain ⟨a,ba,ax⟩ := SetLike.not_le_iff_exists.mp (miss hx.1.le hx.2)
+  by_cases ha : ⁅g,a⁆ ∈ S
+  · exact ⟨a,ba,fun l => ax (hx.1.le l),ha⟩
+  by_cases hb : ⁅g,b⁆ ∈ S
+  · exact ⟨b,bb,bn,hb⟩
+  have nz := rel_ne_zero S (T w)
+  have n : S.relIndex (T w) ≠ 1 := fun e => hb (relIndex_eq_one.mp e (SF4.brT bb _))
+  refine ⟨a*b,(B₀ w).mul_mem ba bb,fun l => ax ((X.mul_mem_cancel_right bx).mp (hx.1.le l)),?_⟩
+  rw [Escape.bracket_mul,(SF4.ab ba (SF4.brT bb g).1).mul_inv_cancel]
+  exact SF4.off (by omega : S.relIndex (T w) = 2) (SF4.brT ba _) ha (SF4.brT bb _) hb
+
+private theorem spans (d : Data w) {S : Subgroup P} (l : w.M ≤ S) {g : P}
+    (gm : g^2 ∉ w.M) (gs : g ∈ S) : ⊤ ≤ S := by
+  obtain ⟨f,_,kf⟩ := quotient_map w.M w.cyclic.some
+  have n : f g ^ 2 ≠ 1 := fun eq => gm ((kf _).mp (by rw [map_pow,eq]))
+  intro y _
+  have incl (z : P) (zs : z ∈ S) (e : f y = f z) : y ∈ S :=
+    (S.mul_mem_cancel_right (S.inv_mem zs)).mp (l ((kf _).mp
+      (by rw [map_mul,map_inv,e,mul_inv_cancel])))
+  rcases (by decide : ∀ u v : Four, u ^ 2 ≠ 1 →
+      v = 1 ∨ v = u ∨ v = u ^ 2 ∨ v = u ^ 3) (f g) (f y) n with h|h|h|h
+  · exact l ((kf _).mp h)
+  · exact incl g gs h
+  · exact incl _ (S.pow_mem gs 2) (by rw [map_pow,h])
+  · exact incl _ (S.pow_mem gs 3) (by rw [map_pow,h])
+
+private theorem allMove (d : Data w) {S : Subgroup P} [S.Normal]
+    (i : S.relIndex (T w) ≤ 2) (h : ⁅w.M,B₀ w⁆ ≤ S) :
+    ∃ b ∈ B₀ w, b ∉ w.N ∧ ∀ g : P, ⁅g,b⁆ ∈ S := by
+  obtain ⟨t,_,nt⟩ := w.square_outside d.c.full
+  obtain ⟨b,bb,bn,bt⟩ := exterior d i t
+  let q := QuotientGroup.mk' S
+  let V := (centralizer ({q b} : Set (P ⧸ S))).comap q
+  have iff (x : P) : x ∈ V ↔ ⁅x,b⁆ ∈ S := by
+    rw [mem_comap,mem_centralizer_singleton_iff,← commutatorElement_eq_one_iff_mul_comm,
+      ← map_commutatorElement]
+    exact QuotientGroup.eq_one_iff _
+  have f := spans d (S := V) (fun _ hm => (iff _).mpr (commutator_le.mp h _ hm _ bb))
+    nt ((iff t).mpr bt)
+  exact ⟨b,bb,bn,fun g => (iff g).mp (f (mem_top _))⟩
+
+private theorem phiJ (d : Data w) : Φ w.N ≤ w.M ⊔ C w := by
+  obtain ⟨c,hc,nc⟩ := SetLike.not_le_iff_exists.mp d.nc
+  refine square_le.mpr ?_
+  intro n hn
+  have nn : (n^2)^2 ∈ w.M := by
+    obtain ⟨f,_,kf⟩ := quotient_map w.M w.cyclic.some
+    exact (kf _).mp (by rw [map_pow,map_pow]; exact (by decide : ∀ x : Four, (x^2)^2=1) _)
+  rcases O4Two.even_split ((best w.N).right hc) nc (O4Two.even_bot d.c hc)
+    (w.N.pow_mem hn _) nn with h|h
+  · exact mem_sup_left h.1
+  exact ((w.M ⊔ C w : Subgroup P).mul_mem_cancel_right (mem_sup_right
+    ((C w).inv_mem hc))).mp (mem_sup_left h.1)
+
+private theorem noSquares (d : Data w) (el : Φ w.M ≤ w.HM) : T w ≤ torsion w := by
+  by_contra nt
+  obtain ⟨l,i⟩ := floorMain d nt el
+  obtain ⟨q,nq⟩ := sqInto d nt el
+  have z : ⁅Φ w.N,floorT w⁆ ≤ Φ (T w) := by
+    refine (commutator_mono (phiJ d) le_rfl).trans (Stationary.comm_join ?_ ?_)
+    · exact commutator_le.mpr fun _ hm _ he => Escape.flip_mem (fixing_iff.mp he.2 _ hm)
+    exact (commutator_eq_bot_iff_le_centralizer.mpr
+      ((best w.N).cent.trans (centralizer_le (inf_le_left.trans d.tj)))).le.trans bot_le
+  have up : Φ (Φ w.N ⊔ floorT w) ≤ Φ (Φ w.N) := by
+    refine square_le.mpr ?_
+    intro a ha
+    obtain ⟨t,ht,g,hg,rfl⟩ := mem_sup_of_normal_left.mp (show a ∈ floorT w ⊔ Φ w.N by
+      rwa [sup_comm])
+    rw [FullTwo.productSq ht.1.1]
+    exact mul_mem (q (commutator_le.mp z _ hg _ ht))
+      (mul_mem (q (square_le.mp le_rfl _ ht.1)) (square_le.mp le_rfl _ hg))
+  have m : Φ w.M ≤ Φ w.N ⊔ floorT w := by
+    refine square_le.mpr ?_
+    intro a ha
+    obtain ⟨b,hb,n,hn,rfl⟩ := mem_sup_of_normal_right.mp
+      (show a ∈ B₀ w ⊔ w.N by rw [d.gen];exact mem_top _)
+    have nm := (w.M.mul_mem_cancel_left ((best w.M).right hb)).mp ha
+    rw [FullTwo.productSq hb]
+    exact mul_mem (mem_sup_right (commutator_le.mp l _ nm _ hb))
+      (mul_mem (mem_sup_right (inFloor d hb)) (mem_sup_left (square_le.mp le_rfl _ hn)))
+  obtain ⟨b,bb,bn,h⟩ := allMove d i l
+  obtain ⟨G,hg,bg⟩ := w.covered b
+  have g : Φ G ≤ Φ w.N ⊔ floorT w := by
+    refine square_le.mpr ?_
+    intro a ha
+    by_cases an : a ∈ w.N
+    · exact mem_sup_left (square_le.mp le_rfl _ an)
+    have n := SF4.off (w.index_line hg).1 (G.inv_mem bg) (mt inv_mem_iff.mp bn) ha an
+    have aux : (b*(b⁻¹*a))^2 ∈ Φ w.N ⊔ floorT w := by
+      rw [FullTwo.productSq bb]
+      exact mul_mem (mem_sup_right (h _))
+        (mul_mem (mem_sup_right (inFloor d bb)) (mem_sup_left (square_le.mp le_rfl _ n)))
+    simpa using aux
+  let r := Escape.squareOn squareRule
+  have e (X : Subgroup P) : r.inside X = Φ (Φ X) := FullTwo.squareOnEq _ _
+  have small : r.inside w.M ≤ r.inside w.N := by
+    rw [e,e]; exact (FullTwo.phiMono m).trans up
+  have sameG (X : Subgroup P) (hx : w.Intermediate X) : r.inside X = r.inside w.N := by
+    have k := r.card_inside (w.overIso X G hx.1 hx.2 hg.1 hg.2).some
+    rw [e,e] at k ⊢
+    exact (eq_of_le_of_card_ge (FullTwo.phiMono (FullTwo.phiMono hx.1.le))
+      (k.le.trans (card_le_of_le ((FullTwo.phiMono g).trans up)))).symm
+  exact nq ((e w.N).symm.trans (Escape.common_zero w d.c.minimal r sameG (.inl small)))
+
+private theorem diag (d : Data w) (el : Φ w.M ≤ w.HM)
+    (xm : x ∈ w.M) (bb : b ∈ B₀ w) : Commute x ⁅x,b⁆ := by
+  have e := commutatorElement_eq_one_iff_mul_comm.mpr
+    (SF4.commute (el (square_le.mp le_rfl x xm)) bb)
+  rw [SF4.twice bb,(noSquares d el (SF4.brT bb x)).2,mul_one] at e
+  exact commutatorElement_eq_one_iff_mul_comm.mp e
+
+-- In the elementary quotient each nonzero direction of the difference
+-- pairing gives the whole plane, by polarization of its zero diagonal.
+private theorem onto (d : Data w) (el : Φ w.M ≤ w.HM) (bb : b ∈ B₀ w)
+    (xm : x ∈ w.M) (nm : ⁅x,b⁆ ∉ w.U) {S : Subgroup P}
+    (us : w.U ≤ S) (st : S ≤ T w) (h : ∀ m ∈ w.M, ⁅m,b⁆ ∈ S) : T w ≤ S := by
+  by_contra ns
+  have idx := (middle4 us st (fun l => nm (l (h x xm))) ns d.ut).1
+  have cen := (polar (Y := ⊥) idx h
+    (fun _ gm _ hu => mem_bot.mpr (commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ gm)))
+    (fun g gm => mem_bot.mpr (commutatorElement_eq_one_iff_mul_comm.mpr
+      (diag d el gm bb))) x xm).resolve_left nm
+  exact nm (cut d (SF4.brT bb _) ((le_centralizer_iff.mp
+    (commutator_eq_bot_iff_le_centralizer.mp (bot_unique cen))) (h x xm)))
+
+private theorem representatives (d : Data w) (el : Φ w.M ≤ w.HM) (bb : b ∈ B₀ w)
+    (xm : x ∈ w.M) (nm : ⁅x,b⁆ ∉ w.U) {s : P} (st : s ∈ T w) :
+    ∃ g ∈ w.M, s * ⁅g,b⁆⁻¹ ∈ w.U := by
+  let q := QuotientGroup.mk' w.U
+  let f : w.M →* (P ⧸ w.U) :=
+    { toFun := fun g => q ⁅(g : P),b⁆
+      map_one' := by simp [commutatorElement_def]
+      map_mul' := by
+        intro a c
+        have k := (QuotientGroup.eq_one_iff _).mpr
+          (commutator_le.mp (regular d) _ a.property _ (SF4.brT bb (c : P)))
+        change q ⁅(a : P)*(c : P),b⁆ = q ⁅(a : P),b⁆ * q ⁅(c : P),b⁆
+        rw [Escape.br_mul, map_mul, map_mul, show q ⁅(a : P),⁅(c : P),b⁆⁆ = 1 from k,
+          one_mul, ← map_mul, (SF4.ab (SF4.brT bb (c : P)).1 (SF4.brT bb (a : P)).1).eq,
+          map_mul] }
+  have l : T w ≤ T w ⊓ f.range.comap q := by
+    apply onto d el bb xm nm _ inf_le_left
+    · exact fun g gm => ⟨SF4.brT bb _,⟨⟨g,gm⟩,rfl⟩⟩
+    intro a ha
+    refine ⟨ut d ha,?_⟩
+    change q a ∈ f.range
+    rw [show q a = 1 from (QuotientGroup.eq_one_iff _).mpr ha]
+    exact one_mem _
+  obtain ⟨g,hg⟩ := (l st).2
+  refine ⟨g,g.property,(QuotientGroup.eq_one_iff _).mp ?_⟩
+  change q (s*⁅(g : P),b⁆⁻¹) = 1
+  rw [map_mul,map_inv,show q ⁅(g : P),b⁆ = q s from hg,mul_inv_cancel]
+
+private theorem kernel (d : Data w) (el : Φ w.M ≤ w.HM) :
+    ∃ b ∈ B₀ w, b ∉ w.N ∧ ∀ m ∈ w.M, ⁅m,b⁆ ∈ w.U := by
+  obtain ⟨g,gm,a,ba,ng⟩ := move d
+  let S := T w ⊓ centralizer ({g} : Set P)
+  have no : ¬ T w ≤ S := by
+    intro l
+    have co : g ∈ cent (T w) := mem_centralizer_iff.mpr fun y hy =>
+      mem_centralizer_singleton_iff.mp (l hy).2
+    rw [tCent d] at co
+    obtain ⟨f,hf,c,hc,rfl⟩ := mem_sup_of_normal_right.mp co
+    rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hf ba),
+      mul_one,(SF4.commute hf (SF4.brT ba c).1).mul_inv_cancel] at ng
+    exact ng (br d hc ba)
+  have us : w.U ≤ S := fun _ hu => ⟨ut d hu,mem_centralizer_singleton_iff.mpr
+    (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ gm).symm⟩
+  have inS {v : P} (vB : v ∈ B₀ w) : ⁅g,v⁆ ∈ S :=
+    ⟨SF4.brT vB _,mem_centralizer_singleton_iff.mpr (diag d el gm vB).symm⟩
+  have i := (middle4 us inf_le_left (fun h => ng (h (inS ba))) no d.ut).1
+  have miss {G : Subgroup P} (hz : w.N ≤ G) (ht : G < ⊤) : ¬ B₀ w ≤ G :=
+    fun le => ht.not_ge (d.gen.ge.trans (sup_le le hz))
+  obtain ⟨X,hx,_⟩ := w.covered 1
+  obtain ⟨p,bp,pn⟩ := SetLike.not_le_iff_exists.mp (miss le_rfl (hx.1.trans hx.2))
+  obtain ⟨G,hG,pg⟩ := w.covered p
+  obtain ⟨r,br',rg⟩ := SetLike.not_le_iff_exists.mp (miss hG.1.le hG.2)
+  obtain ⟨b,bb,bn,gb⟩ : ∃ b ∈ B₀ w, b ∉ w.N ∧ ⁅g,b⁆ ∈ w.U := by
+    by_cases hp : ⁅g,p⁆ ∈ w.U
+    · exact ⟨p,bp,pn,hp⟩
+    by_cases hr : ⁅g,r⁆ ∈ w.U
+    · exact ⟨r,br',fun h => rg (hG.1.le h),hr⟩
+    refine ⟨p*r,mul_mem bp br',fun k => rg ((G.mul_mem_cancel_left pg).mp (hG.1.le k)),?_⟩
+    rw [Escape.bracket_mul,(SF4.ab bp (SF4.brT br' g).1).mul_inv_cancel]
+    exact SF4.off i (inS bp) hp (inS br') hr
+  refine ⟨b,bb,bn,?_⟩
+  intro m hm
+  by_contra mb
+  apply no
+  refine onto d el bb hm mb us inf_le_left ?_
+  intro k hk
+  refine ⟨SF4.brT bb _,mem_centralizer_singleton_iff.mpr ?_⟩
+  have co := diag d el (w.M.mul_mem hk gm) bb
+  rw [Escape.mul_bracket,(show Commute k ⁅g,b⁆ from
+    mem_centralizer_iff.mp (mem_B.mp gb).2.2 _ hk).mul_inv_cancel] at co
+  have co' : Commute (k*g) ⁅g,b⁆ := mem_centralizer_iff.mp (mem_B.mp gb).2.2 _ (w.M.mul_mem hk gm)
+  have v : Commute (k*g) ⁅k,b⁆ := by simpa only [inv_mul_cancel_left] using co'.inv_right.mul_right co
+  simpa using ((diag d el hk bb).inv_left.mul_left v).symm.eq
+
+private abbrev K₃ (w : Witness P) := ⁅w.N,⁅w.N,w.N⁆⁆
+private abbrev Z₃ (w : Witness P) := ⁅w.N,⁅w.N,C w⁆⁆
+private abbrev lineThree := Escape.bracketRule CD.topRule FullTwo.br
+
+private theorem lineThree_eq (X : Subgroup P) :
+    lineThree.inside X = ⁅cdH X,⁅cdH X,X⁆⁆ := by
+  rw [← FullTwo.brEq]
+  exact map_commutator _ _ _
+
+private theorem lineThree_le (d : Data w) (el : Φ w.M ≤ w.HM) (X : Subgroup P)
+    (hx : w.Intermediate X) : ⁅w.HN,⁅w.HN,X⁆⁆ ≤ K₃ w := by
+  obtain ⟨b,bb,bn,k⟩ := kernel d el
+  obtain ⟨G,hg,bg⟩ := w.covered b
+  have iso := lineThree.card_inside (w.overIso X G hx.1 hx.2 hg.1 hg.2).some
+  rw [lineThree_eq,lineThree_eq,(SF4.line d.hb hx).1,(SF4.line d.hb hg).1] at iso
+  have l : ⁅G,w.HN⁆ ≤ ⁅w.HN,w.N⁆ ⊔ w.U := by
+    apply extend2 (w.index_line hg).1 bg bn
+    · rw [commutator_comm]; exact le_sup_left
+    · exact fun _ hj => mem_sup_right (Escape.flip_mem (transferJ d bb k _ hj))
+    exact fun _ hj => Escape.norm_bracket _ hj _
+  rw [commutator_comm G] at l
+  have r : ⁅w.HN,⁅w.HN,G⁆⁆ ≤ ⁅w.HN,⁅w.HN,w.N⁆⁆ := by
+    refine (commutator_mono le_rfl l).trans (Stationary.comm_join' le_rfl ?_)
+    exact commutator_le.mpr fun _ hj _ hu => by
+      rw [commutatorElement_eq_one_iff_mul_comm.mpr (jc d hj hu)]; exact one_mem _
+  have eq := eq_of_le_of_card_ge (commutator_mono (le_refl w.HN)
+    (commutator_mono (le_refl w.HN) hx.1.le)) (iso.le.trans (card_le_of_le r))
+  exact eq.ge.trans (commutator_mono (best w.N).left (commutator_mono (best w.N).left le_rfl))
+
+private theorem generate (d : Data w) (el : Φ w.M ≤ w.HM) :
+    T w ≤ w.U ⊔ ⁅w.M,B₀ w⁆ := by
+  obtain ⟨g,gm,a,ba,ng⟩ := move d
+  exact onto d el ba gm ng le_sup_left (sup_le (ut d)
+    (commutator_le.mpr fun _ _ _ hb => SF4.brT hb _))
+    (fun _ h => mem_sup_right (commutator_mem_commutator h ba))
+
+private theorem actionK (d : Data w) (el : Φ w.M ≤ w.HM) : ⁅w.M,T w⁆ ≤ K₃ w := by
+  have l : ⁅w.HN,⁅w.HN,B₀ w⁆⁆ ≤ K₃ w := by
+    rw [commutator_comm w.HN ⁅w.HN,B₀ w⁆]
+    apply commutator_le.mpr
+    intro a ha
+    apply fixing_iff.mp
+    refine (show ⁅w.HN,B₀ w⁆ ≤ fixing w.HN (K₃ w) from commutator_le.mpr ?_) ha
+    intro j hj b _
+    obtain ⟨X,hx,bx⟩ := w.covered b
+    exact fixing_iff.mpr fun _ hk => Escape.flip_mem
+      (commutator_le.mp (lineThree_le d el X hx) _ hk _ (commutator_mem_commutator hj bx))
+  have h : ⁅w.HM,B₀ w⁆ = ⊥ := commutator_eq_bot_iff_le_centralizer.mpr
+    (le_centralizer_iff.mp (best w.M).cent)
+  have r : ⁅w.M,B₀ w⁆ ≤ ⁅w.HN,B₀ w⁆ :=
+    (commutator_mono d.fill le_rfl).trans (Stationary.comm_join (h.le.trans bot_le) le_rfl)
+  refine (commutator_mono le_rfl (generate d el)).trans (Stationary.comm_join' ?_ ?_)
+  · exact (commutator_eq_bot_iff_le_centralizer.mpr (le_centralizer_iff.mp
+      (show w.U ≤ cent w.M from fun _ hu => (mem_B.mp hu).2.2))).le.trans bot_le
+  exact (commutator_mono d.fill r).trans (Stationary.comm_join
+    ((commutator_mono le_rfl (commutator_le_right _ _)).trans (h.le.trans bot_le)) l)
+
+private theorem nzK (d : Data w) (el : Φ w.M ≤ w.HM) : K₃ w ≠ ⊥ := by
+  intro h
+  refine compare d ?_
+  have i : ⁅w.M,B₀ w⁆ ≤ T w := commutator_le.mpr fun _ _ _ hb => SF4.brT hb _
+  exact (commutator_mono le_rfl i).trans ((actionK d el).trans (h.le.trans bot_le))
+
+private theorem zleGen (d : Data w) (sp : T w ≤ w.U ⊔ ⁅w.M,B₀ w⁆) :
+    ⁅(⊤ : Subgroup P),w.U⁆ ≤ Z₃ w := by
+  let e := w.iso.some
+  have toU (u : P) (hu : u ∈ w.U) : u ∈ w.W ⊔ ⁅w.N,C w⁆ := by
+    let p := e.symm ⟨u,(ud d.c hu).2⟩
+    have ep : (e p : P) = u := by simp [p]
+    have pb : (p : P) ∈ B₀ w := (Escape.rule_mem CD.bottomRule e p).mp
+      (by rw [ep]; exact (d.ie.ge hu).2)
+    have pc : w.W ≤ cent (zpowers (p : P)) := by
+      apply le_centralizer_iff.mpr
+      apply zpowers_le.mpr
+      apply mem_centralizer_iff.mpr
+      intro a ha
+      let a' : w.M := ⟨a,(d.c.safe ha).1⟩
+      have a2 : (e a' : P)^2 = 1 := by
+        have aa : a'^2 = 1 := Subtype.ext (by rw [coe_pow,coe_one]; exact (mem_B.mp ha).2.1)
+        rw [← coe_pow,← map_pow,aa,map_one,coe_one]
+      change (↑(a'*p) : P) = ↑(p*a')
+      apply congrArg Subtype.val
+      apply e.injective
+      rw [map_mul,map_mul]
+      apply Subtype.ext
+      rw [coe_mul,coe_mul,ep]
+      obtain ⟨v,hv,vo⟩ := SetLike.not_le_iff_exists.mp d.nc
+      have co : Commute v u := (mem_centralizer_iff.mp (evenK d.c d.hb hv) _ hu).symm
+      rcases O4Two.even_split ((best w.N).right hv) vo (O4Two.even_bot d.c hv)
+        (e a').property (by rw [a2]; exact w.M.one_mem) with h | h
+      · exact mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ h.1
+      have h' : Commute ((e a' : P)*v⁻¹) u := mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ h.1
+      simpa using (h'.mul_left co).eq
+    have pt : zpowers (p : P) ≤ w.N := Classical.byContradiction fun no => movedW d.c no pc
+    let r := Escape.joinRule centerRule Stationary.commRule
+    have eq (X : Subgroup P) : r.inside X = centerRule.inside X ⊔ ⁅X,cdK X⁆ := by
+      rw [← Stationary.commRule_eq]; exact Subgroup.map_sup _ _ _
+    have k := Escape.rule_mem r e p
+    rw [eq,eq,ep] at k
+    exact k.mpr (sp ⟨pb,p.property,pt (mem_zpowers _)⟩)
+  rw [← d.gen]
+  apply Stationary.comm_join
+  · exact commutator_le.mpr fun _ hb _ hu => by
+      rw [commutatorElement_eq_one_iff_mul_comm.mpr (SF4.ab hb (ut d hu).1)];exact one_mem _
+  refine (commutator_mono le_rfl (show w.U ≤ w.W ⊔ ⁅w.N,C w⁆ from fun _ hu =>
+    toU _ hu)).trans (Stationary.comm_join' ?_ le_rfl)
+  exact (commutator_eq_bot_iff_le_centralizer.mpr (le_centralizer_iff.mp
+    (show w.W ≤ cent w.N from fun _ hu => (mem_B.mp hu).2.2))).le.trans bot_le
+
+private theorem zle (d : Data w) (el : Φ w.M ≤ w.HM) : ⁅(⊤ : Subgroup P),w.U⁆ ≤ Z₃ w :=
+  zleGen d (generate d el)
+
+private theorem movedT (d : Data w) (el : Φ w.M ≤ w.HM)
+    {s : P} (st : s ∈ T w) (su : s ∉ w.U) :
+    ∃ m ∈ w.M, ⁅m,s⁆ ∉ Z₃ w := by
+  by_contra! h
+  let A := T w ⊓ fixing w.M (Z₃ w)
+  have as' : s ∈ A := ⟨st,fixing_iff.mpr fun m hm => Escape.flip_mem (h m hm)⟩
+  have ua : w.U ≤ A := fun _ hu => ⟨ut d hu,fixing_iff.mpr fun _ hm => by
+    rw [commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ hm).symm];exact one_mem _⟩
+  apply compare d
+  have l : ⁅w.M,B₀ w⁆ ≤ T w := commutator_le.mpr fun _ _ _ hb => SF4.brT hb _
+  by_cases k : T w ≤ A
+  · exact commutator_le.mpr fun _ hm _ hz => Escape.flip_mem
+      (fixing_iff.mp (k (l hz)).2 _ hm)
+  have idx := (middle4 ua inf_le_left (fun le => su (le as')) k d.ut).2
+  suffices hA : ⁅w.M,B₀ w⁆ ≤ A from commutator_le.mpr fun _ hm _ hz =>
+    Escape.flip_mem (fixing_iff.mp (hA hz).2 _ hm)
+  apply commutator_le.mpr
+  intro g gm b hb
+  rcases polar idx (fun q _ => SF4.brT hb q)
+    (fun q hq _ hx => Escape.flip_mem (fixing_iff.mp hx.2 q hq))
+    (fun q hq => by
+      rw [commutatorElement_eq_one_iff_mul_comm.mpr (diag d el hq hb)]
+      exact (Z₃ w).one_mem) g gm with a|a
+  · exact a
+  exact ⟨SF4.brT hb _,fixing_iff.mpr fun _ hu => Escape.flip_mem
+    (commutator_le.mp a _ hu _ (SF4.brT hb _))⟩
+
+private theorem skew (d : Data w) (el : Φ w.M ≤ w.HM)
+    {m g : P} (mm : m ∈ w.M) (gm : g ∈ w.M) (bb : b ∈ B₀ w)
+    (h : ⁅g,b⁆ ∈ w.U) : Commute g ⁅m,b⁆ := by
+  have co := diag d el (w.M.mul_mem mm gm) bb
+  rw [Escape.mul_bracket,(show Commute m ⁅g,b⁆ from
+    mem_centralizer_iff.mp (mem_B.mp h).2.2 _ mm).mul_inv_cancel] at co
+  have co' : Commute (m*g) ⁅g,b⁆ := mem_centralizer_iff.mp (mem_B.mp h).2.2 _ (w.M.mul_mem mm gm)
+  have v : Commute (m*g) ⁅m,b⁆ := by simpa only [inv_mul_cancel_left] using co'.inv_right.mul_right co
+  simpa using ((diag d el mm bb).inv_left.mul_left v)
+
+private theorem exchange {t g : P} (bb : b ∈ B₀ w) (f : ⁅t,g⁆ ∈ cent (T w)) :
+    ⁅t,⁅g,b⁆⁆ = ⁅g,⁅t,b⁆⁆ * ⁅⁅t,g⁆,b⁆ := by
+  have e : ⁅t*g,b⁆ = ⁅⁅t,g⁆*(g*t),b⁆ := by
+    rw [show ⁅t,g⁆*(g*t) = t*g by rw [commutatorElement_def]; group]
+  rw [Escape.mul_bracket ⁅t,g⁆,
+    (show Commute ⁅t,g⁆ ⁅g*t,b⁆ from (mem_centralizer_iff.mp f _ (SF4.brT bb _)).symm).mul_inv_cancel,
+    Escape.br_mul, Escape.br_mul] at e
+  have c := SF4.ab (SF4.brT bb g).1 (SF4.brT bb t).1
+  have k := SF4.ab ((B₀ w).mul_mem (SF4.brT bb g).1 (SF4.brT bb t).1)
+    (SF4.brT bb ⁅t,g⁆).1
+  rw [← c.eq,mul_assoc ⁅g,⁅t,b⁆⁆,k.eq,← mul_assoc ⁅g,⁅t,b⁆⁆] at e
+  exact mul_right_cancel e
+
+private theorem commFix (d : Data w) (el : Φ w.M ≤ w.HM)
+    {t : P} (tm : t^2 ∉ w.M) (tu : ∀ s ∈ T w, ⁅t,s⁆ ∈ w.U) (g : P) (gm : g ∈ w.M) :
+    ⁅t,g⁆ ∈ cent (T w) := by
+  have l : ⁅⁅(⊤ : Subgroup P),w.M⁆,B₀ w⁆ ≤ w.U := by
+    have pt : ⁅(⊤ : Subgroup P),T w⁆ ≤ w.U := by
+      have v : ⊤ ≤ fixing (T w) w.U := spans d
+        (fun _ hm => fixing_iff.mpr (commutator_le.mp (regular d) _ hm)) tm
+        (fixing_iff.mpr tu)
+      exact commutator_le.mpr fun _ h => fixing_iff.mp (v h)
+    apply rotate
+    · rw [commutator_comm]
+      exact (commutator_mono le_rfl (commutator_le.mpr
+        (fun _ _ _ hb => SF4.brT hb _))).trans pt
+    rw [commutator_comm]
+    exact (commutator_mono le_rfl (commutator_le.mpr
+      (fun _ hb _ _ => Escape.flip_mem (SF4.brT hb _)))).trans (regular d)
+  have cg : ⁅t,g⁆ ∈ w.M := Escape.norm_bracket _ gm _
+  have s : T w ≤ centralizer ({⁅t,g⁆} : Set P) := by
+    refine (generate d el).trans (sup_le ?_ ?_)
+    · exact fun _ hu => mem_centralizer_singleton_iff.mpr
+        (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ cg).symm
+    apply commutator_le.mpr
+    exact fun _ hm _ hb => mem_centralizer_singleton_iff.mpr
+      (skew d el hm cg hb (commutator_le.mp l _
+        (commutator_mem_commutator (mem_top _) gm) _ hb)).symm
+  exact mem_centralizer_iff.mpr fun _ hy => mem_centralizer_singleton_iff.mp (s hy)
+
+private theorem jK (d : Data w) (el : Φ w.M ≤ w.HM) : ⁅w.HN,T w⁆ ≤ K₃ w := by
+  refine commutator_le.mpr ?_
+  intro j hj t ht
+  obtain ⟨c,hc,m,hm,rfl⟩ := splitJ d hj
+  rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr
+    (SF4.commute (d.tj ht) hc).symm,mul_one,
+    (SF4.commute (d.tj (Escape.norm_bracket _ ht m)) hc).symm.mul_inv_cancel]
+  exact commutator_le.mp (actionK d el) m hm t ht
+
+private theorem zK (w : Witness P) : Z₃ w ≤ K₃ w :=
+  commutator_mono le_rfl (commutator_mono le_rfl (best w.N).right)
+
+private theorem odd (d : Data w) (el : Φ w.M ≤ w.HM)
+    (bb : b ∈ B₀ w) (k : ∀ m ∈ w.M, ⁅m,b⁆ ∈ w.U)
+    {t : P} (tn : t ∈ w.N) (nt : t^2 ∉ w.M) : ⁅t,⁅t,b⁆⁆ ∈ K₃ w := by
+  let s := ⁅t,b⁆
+  have st : s ∈ T w := SF4.brT bb t
+  have zu := (zle d el).trans (zK w)
+  by_cases su : s ∈ w.U
+  · exact commutator_le.mp zu t (mem_top _) _ su
+  by_cases tu : ∀ r ∈ T w, ⁅t,r⁆ ∈ w.U
+  · obtain ⟨m,mm,ns⟩ := movedT d el st su
+    have cf := commFix d el nt tu
+    have n : ⁅⁅t,m⁆,b⁆ ∉ Z₃ w := by
+      intro h
+      apply ns
+      apply ((Z₃ w).mul_mem_cancel_right h).mp
+      rw [← exchange bb (cf m mm)]
+      exact commutator_le.mp (zle d el) _ (mem_top _) _ (k m mm)
+    obtain ⟨f,fm,a,ba,fa⟩ := move d
+    obtain ⟨g,gm,hg⟩ := representatives d el ba fm fa st
+    have co : Commute g s := by
+      have u : Commute g (s*⁅g,a⁆⁻¹) := mem_centralizer_iff.mp (mem_B.mp hg).2.2 _ gm
+      simpa only [mul_assoc,inv_mul_cancel,mul_one] using u.mul_right (diag d el gm ba)
+    have i : ⁅⁅t,g⁆,b⁆ ∈ Z₃ w := by
+      have e := exchange bb (cf g gm)
+      rw [commutatorElement_eq_one_iff_mul_comm.mpr co,one_mul] at e
+      rw [← e]
+      exact commutator_le.mp (zle d el) _ (mem_top _) _ (k g gm)
+    have v : ⁅t,g⁆ ∈ w.HM := by
+      let V := w.M ⊓ cent (T w)
+      have mv : ⁅t,m⁆ ∈ V := ⟨Escape.norm_bracket _ mm _,cf m mm⟩
+      have gv : ⁅t,g⁆ ∈ V := ⟨Escape.norm_bracket _ gm _,cf g gm⟩
+      have nh : ⁅t,m⁆ ∉ w.HM := by
+        intro h
+        apply n
+        rw [commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute h bb)]
+        exact one_mem _
+      have l : w.HM ≤ V := le_inf (best w.M).left
+        ((le_centralizer_iff.mp (best w.M).cent).trans (centralizer_le inf_le_left))
+      have idx : w.HM.relIndex V = 2 := by
+        have a := relIndex_mul_relIndex _ _ _ l (show V ≤ w.M from inf_le_left)
+        have e : w.HM.relIndex V ≠ 1 := fun eq => nh (relIndex_eq_one.mp eq mv)
+        have nz := rel_ne_zero w.HM V
+        have vv : V.relIndex w.M ≥ 4 := by
+          have k := relIndex_mul_index (show V ≤ cent (T w) from inf_le_right)
+          rw [← relIndex_mul_index (show V ≤ w.M from inf_le_left),w.indexM,tIndex d] at k
+          have n : V.relIndex (cent (T w)) ≠ 1 := by
+            intro eq
+            apply d.nc
+            exact (show C w ≤ cent (T w) by rw [tCent d]; exact le_sup_right).trans
+              ((relIndex_eq_one.mp eq).trans inf_le_left)
+          have z := rel_ne_zero V (cent (T w))
+          omega
+        rw [d.me] at a
+        have z := (Nat.mul_le_mul_left (w.HM.relIndex V) vv).trans a.le
+        omega
+      by_contra ng
+      have u := twoCoset idx mv gv nh ng
+      have e := commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute u bb)
+      have uc : Commute (⁅t,m⁆ * ⁅t,g⁆⁻¹) b := SF4.commute u bb
+      have k' : ⁅(⁅t,m⁆ * ⁅t,g⁆⁻¹)*⁅t,g⁆,b⁆ ∈ Z₃ w := by
+        rw [Escape.mul_bracket,e,mul_one]
+        exact (inferInstance : (Z₃ w).Normal).conj_mem _ i _
+      exact n (by simpa only [mul_assoc,inv_mul_cancel,mul_one] using k')
+    have e := exchange ba (cf g gm)
+    rw [commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute v ba),mul_one] at e
+    have r : ⁅t,⁅g,a⁆⁆ ∈ K₃ w := by
+      rw [e]
+      exact commutator_le.mp (actionK d el) _ gm _ (SF4.brT ba t)
+    have z := (K₃ w).mul_mem (commutator_le.mp zu _ (mem_top t) _ hg)
+      ((inferInstance : (K₃ w).Normal).conj_mem _ r (s*⁅g,a⁆⁻¹))
+    rw [← Escape.bracket_mul,mul_assoc,inv_mul_cancel,mul_one] at z
+    exact z
+  push Not at tu
+  obtain ⟨r,rt,nr⟩ := tu
+  have phi : t^2 ∈ w.HN := by
+    let e := w.iso.some.symm
+    let a : w.N := ⟨t,tn⟩
+    exact (Escape.rule_mem CD.topRule e (a^2)).mp
+      (el ((Escape.rule_mem squareRule e (a^2)).mpr (square_le.mp le_rfl _ tn)))
+  have ru := commutator_le.mp (jT d) _ phi _ rt
+  have rk := commutator_le.mp (jK d el) _ phi _ rt
+  have bu := transferJ d bb k _ phi
+  rw [SF4.twice rt.1,(noSquares d el (Escape.norm_bracket _ rt t)).2,mul_one] at ru rk
+  rw [SF4.twice bb,(noSquares d el st).2,mul_one] at bu
+  let V := T w ⊓ (((w.U.comap (SF4.diff w.M t)).map (B₀ w).subtype))
+  have mem {u : P} (hu : u ∈ T w) (e : ⁅t,u⁆ ∈ w.U) : u ∈ V :=
+    ⟨hu,⟨⟨u,hu.1⟩,e,rfl⟩⟩
+  have vr := mem (Escape.norm_bracket _ rt t) ru
+  have vs := mem st bu
+  have no : ¬ T w ≤ V := by
+    intro l
+    obtain ⟨a,h,ea⟩ := (l rt).2
+    exact nr (ea ▸ (show ⁅t,(a : P)⁆ ∈ w.U from h))
+  have idx := (middle4 (fun _ hu => mem (ut d hu) (Escape.norm_bracket _ hu _))
+    inf_le_left (fun l => nr (l vr)) no d.ut).1
+  have h := twoCoset idx vs vr su nr
+  have z := (K₃ w).mul_mem (commutator_le.mp zu _ (mem_top t) _ h)
+    ((inferInstance : (K₃ w).Normal).conj_mem _ rk (s*⁅t,r⁆⁻¹))
+  rw [← Escape.bracket_mul,mul_assoc,inv_mul_cancel,mul_one] at z
+  exact z
+
+private theorem centralExtend {X Y K : Subgroup P} [X.Normal] [Y.Normal] [K.Normal]
+    (y : Y ≤ B₀ w) (xk : ⁅X,⁅X,X⁆⁆ ≤ K)
+    (xy : ⁅X,⁅X,Y⁆⁆ ≤ K) : ⁅X ⊔ Y,⁅X ⊔ Y,X ⊔ Y⁆⁆ ≤ K := by
+  have ab : ⁅B₀ w,B₀ w⁆ ≤ K :=
+    (commutator_eq_bot_iff_le_centralizer.mpr
+      ((best w.M).cent.trans (centralizer_le (Stationary.val_pair _)))).le.trans bot_le
+  have yy : ⁅Y,Y⁆ ≤ ⊥ := (commutator_mono y y).trans
+    (commutator_eq_bot_iff_le_centralizer.mpr
+      ((best w.M).cent.trans (centralizer_le (Stationary.val_pair _)))).le
+  have z : ⁅X ⊔ Y,X ⊔ Y⁆ ≤ ⁅X,X⁆ ⊔ ⁅X,Y⁆ := by
+    exact Stationary.comm_join (Stationary.comm_join' le_sup_left le_sup_right)
+      (Stationary.comm_join' (by rw [commutator_comm];exact le_sup_right) (yy.trans bot_le))
+  refine (commutator_mono le_rfl z).trans
+    (Stationary.comm_join (Stationary.comm_join' xk xy) (Stationary.comm_join' ?_ ?_))
+  · rw [commutator_comm]
+    apply rotate
+    · rw [commutator_comm];exact xy
+    rw [commutator_comm,commutator_comm Y];exact xy
+  exact (commutator_mono y ((commutator_le_right _ _).trans y)).trans ab
+
+private theorem elementary (d : Data w) (el : Φ w.M ≤ w.HM) : False := by
+  have dm : ⁅w.D,⁅w.D,B₀ w⁆⁆ ≤ K₃ w :=
+    (commutator_mono inf_le_left (commutator_le.mpr
+      (fun _ _ _ hb => SF4.brT hb _))).trans (actionK d el)
+  have md : w.M ≤ w.D ⊔ B₀ w := by
+    intro a ha
+    obtain ⟨b,hb,n,hn,rfl⟩ := mem_sup_of_normal_right.mp
+      (show a ∈ B₀ w ⊔ w.N by rw [d.gen];exact mem_top _)
+    exact mul_mem (mem_sup_right hb) (mem_sup_left
+      ⟨(w.M.mul_mem_cancel_left ((best w.M).right hb)).mp ha,hn⟩)
+  have im : third.inside w.M ≤ third.inside w.N := by
+    rw [third_eq,third_eq]
+    exact (commutator_mono md (commutator_mono md md)).trans
+      (centralExtend le_rfl (commutator_mono inf_le_right
+        (commutator_mono inf_le_right inf_le_right)) dm)
+  obtain ⟨t,tn,tm⟩ := w.square_outside d.c.full
+  obtain ⟨b,bb,bn,k⟩ := kernel d el
+  let S := fixing (⊤ : Subgroup P) (K₃ w)
+  let Y := B₀ w ⊓ fixing (⊤ : Subgroup P) S
+  have us : w.U ≤ S := fun _ hu => fixing_iff.mpr fun g _ => Escape.flip_mem
+    (commutator_le.mp ((zle d el).trans (zK w)) _ (mem_top g) _ hu)
+  have all {v : P} {A : Subgroup P} [A.Normal]
+      (l : ∀ m ∈ w.M, ⁅m,v⁆ ∈ A) (rt : ⁅t,v⁆ ∈ A) : v ∈ fixing ⊤ A := by
+    let q := QuotientGroup.mk' A
+    let V := (centralizer ({q v} : Set (P ⧸ A))).comap q
+    have iff (x : P) : x ∈ V ↔ ⁅x,v⁆ ∈ A := by
+      rw [mem_comap,mem_centralizer_singleton_iff,← commutatorElement_eq_one_iff_mul_comm,
+        ← map_commutatorElement]
+      exact QuotientGroup.eq_one_iff _
+    have f := spans d (S := V) (fun _ hm => (iff _).mpr (l _ hm)) tm ((iff t).mpr rt)
+    exact fixing_iff.mpr fun g h => Escape.flip_mem ((iff g).mp (f h))
+  have by' : b ∈ Y := ⟨bb,all (fun _ hm => us (k _ hm))
+    (all (fun _ hm => commutator_le.mp (actionK d el) _ hm _ (SF4.brT bb t))
+      (odd d el bb k tn tm))⟩
+  have yn : ⁅w.N,⁅w.N,Y⁆⁆ ≤ K₃ w := by
+    have l : ⁅w.N,Y⁆ ≤ S := commutator_le.mpr fun _ _ _ hy => Escape.flip_mem
+      (fixing_iff.mp hy.2 _ (mem_top _))
+    exact commutator_le.mpr fun _ _ _ h => Escape.flip_mem (fixing_iff.mp (l h) _ (mem_top _))
+  obtain ⟨G,hg,bg⟩ := w.covered b
+  have sub : G ≤ w.N ⊔ Y := by
+    intro x hx
+    by_cases h : x ∈ w.N
+    · exact mem_sup_left h
+    have a := twoCoset (w.index_line hg).1 hx bg h bn
+    simpa using (w.N ⊔ Y : Subgroup P).mul_mem (mem_sup_left a) (mem_sup_right by')
+  have gl : third.inside G ≤ third.inside w.N := by
+    rw [third_eq,third_eq]
+    exact (commutator_mono sub (commutator_mono sub sub)).trans
+      (centralExtend (show Y ≤ B₀ w from inf_le_left) le_rfl yn)
+  have cmp (X : Subgroup P) (hx : w.Intermediate X) : third.inside X = third.inside w.N := by
+    have l : third.inside w.N ≤ third.inside X := by
+      rw [third_eq,third_eq]
+      exact commutator_mono hx.1.le (commutator_mono hx.1.le hx.1.le)
+    exact (eq_of_le_of_card_ge l ((third.card_inside
+      (w.overIso X G hx.1 hx.2 hg.1 hg.2).some).le.trans (card_le_of_le gl))).symm
+  exact nzK d el ((third_eq w.N).symm.trans
+    (Escape.common_zero w d.c.minimal third cmp (.inl im)))
+
+-- In the nonelementary quotient the square operator has rank two.
+-- Its kernel on B is T. The induced maps distinguish the lines.
+private abbrev V (w : Witness P) := w.M ⊓ cent (T w)
+private abbrev Z (w : Witness P) := ⁅w.W,B₀ w⁆
+
+local instance tCentNorm (w : Witness P) : (cent (T w)).Normal := by
+  rw [show cent (T w) = fixing (T w) ⊥ by
+    ext x
+    rw [mem_centralizer_iff,fixing_iff]
+    simp only [mem_bot,commutatorElement_eq_one_iff_mul_comm]
+    exact ⟨fun h a ha => (h a ha).symm,fun h a ha => (h a ha).symm⟩]
+  infer_instance
+
+private theorem vshape (d : Data w) :
+    V w = w.HM ⊔ w.W ∧ (V w).relIndex w.M = 4 ∧ w.HM.relIndex (V w) = 2 := by
+  obtain ⟨i,f,_⟩ := smallFix d
+  have a : w.HM ⊔ w.W ≤ V w := le_inf
+    (sup_le (best w.M).left (d.c.safe.trans inf_le_left)) f
+  have k := relIndex_mul_index (show V w ≤ cent (T w) from inf_le_right)
+  rw [← relIndex_mul_index (show V w ≤ w.M from inf_le_left),w.indexM,tIndex d] at k
+  have n : (V w).relIndex (cent (T w)) ≠ 1 := by
+    intro eq
+    apply d.nc
+    exact (show C w ≤ cent (T w) by rw [tCent d]; exact le_sup_right).trans
+      ((relIndex_eq_one.mp eq).trans inf_le_left)
+  have z := rel_ne_zero (V w) (cent (T w))
+  have eq := eq_of_le_of_card_ge a (by
+    apply Nat.le_of_mul_le_mul_right _ (by decide : 0 < 4)
+    have cj := Stationary.card_idx (show w.HM ⊔ w.W ≤ w.M from a.trans inf_le_left)
+    rw [i] at cj
+    rw [cj,← Stationary.card_idx (show V w ≤ w.M from inf_le_left)]
+    exact Nat.mul_le_mul_left _ (by omega))
+  have s := relIndex_mul_relIndex w.HM (w.HM ⊔ w.W) w.M le_sup_left
+    (sup_le (best w.M).left (d.c.safe.trans inf_le_left))
+  rw [i,d.me] at s
+  rw [← eq]
+  exact ⟨rfl,i,by omega⟩
+
+private theorem vFix (d : Data w) (hx : x ∈ V w) (nh : x ∉ w.HM)
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) : ⁅x,b⁆ ≠ 1 := by
+  intro e
+  rw [(vshape d).1] at hx
+  obtain ⟨f,hf,u,hu,rfl⟩ := mem_sup_of_normal_right.mp hx
+  have c : Commute u b := by
+    have co : Commute (f*u) b := commutatorElement_eq_one_iff_mul_comm.mp e
+    simpa using (SF4.commute hf bb).inv_left.mul_left co
+  exact nh (w.HM.mul_mem hf (fixed d bb bn (Stationary.centerK _ hu) c).1)
+
+private theorem vComm (d : Data w) (hx : x ∈ V w) (nh : x ∉ w.HM)
+    (hy : y ∈ V w) (bb : b ∈ B₀ w) : ⁅y,b⁆ = 1 ∨ ⁅y,b⁆ = ⁅x,b⁆ := by
+  by_cases h : y ∈ w.HM
+  · exact Or.inl (commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute h bb))
+  right
+  have k := twoCoset (vshape d).2.2 hy hx h nh
+  have l : ⁅(y*x⁻¹)*x,b⁆ = ⁅x,b⁆ := by
+    rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute k bb),
+      mul_one,(SF4.commute k (SF4.brT bb x).1).mul_inv_cancel]
+  simpa using l
+
+private theorem vSq (d : Data w) (hx : x ∈ w.M) : x^2 ∈ V w := by
+  refine ⟨w.M.pow_mem hx _,mem_centralizer_iff.mpr ?_⟩
+  intro t ht
+  symm
+  apply commutatorElement_eq_one_iff_mul_comm.mp
+  have u := commutator_le.mp (regular d) _ hx _ ht
+  rw [SF4.twice ht.1,(mem_B.mp u).2.1,mul_one]
+  exact commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (mem_B.mp u).2.2 _ hx)
+
+private theorem vBr (d : Data w) : ⁅w.M,w.M⁆ ≤ V w := by
+  refine commutator_le.mpr ?_
+  intro a ma b mb
+  have e : ⁅a,b⁆ = a^2 * (a⁻¹*b)^2 * (b^2)⁻¹ := by
+    simp only [commutatorElement_def,pow_two,mul_inv_rev];group
+  rw [e]
+  exact mul_mem (mul_mem (vSq d ma) (vSq d (w.M.mul_mem (w.M.inv_mem ma) mb)))
+    (inv_mem (vSq d mb))
+
+variable {g : P}
+
+private theorem zEq (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    (SF4.diff w.M (g^2)).range = Z w ∧ (SF4.delta w g).range = Z w ∧
+    Nat.card (Z w) = 4 ∧ ∀ t ∈ T w, Commute g t → t ∈ w.U := by
+  have sub : ⁅V w,B₀ w⁆ ≤ Z w := by
+    rw [(vshape d).1]
+    exact Stationary.comm_join ((commutator_eq_bot_iff_le_centralizer.mpr
+      (le_centralizer_iff.mp (best w.M).cent)).le.trans bot_le) le_rfl
+  have e : (SF4.diff w.M (g^2)).range = Z w := by
+    refine le_antisymm ?_ (commutator_le.mpr ?_)
+    · rintro _ ⟨b,rfl⟩
+      exact commutator_le.mp sub _ (vSq d gm) _ b.property
+    intro u hu b hb
+    have v : u ∈ V w := by rw [(vshape d).1];exact mem_sup_right hu
+    rcases vComm d (vSq d gm) gn v hb with h | h
+    · rw [h];exact one_mem _
+    rw [h];exact ⟨⟨b,hb⟩,rfl⟩
+  have l : Z w ≤ (SF4.delta w g).range := e.ge.trans (SF4.double w g)
+  have up := (SF4.deltaSize (w := w) (g := g) (A := w.U) (fun _ hu =>
+    mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ gm)).trans d.ut.le
+  have lo : 4 ≤ Nat.card (Z w) := by
+    rw [← e,SF4.size]
+    have s : centralizer ({g^2} : Set P) ⊓ B₀ w ≤ T w := fun _ h =>
+      ⟨h.2,(best w.M).right h.2, Classical.byContradiction fun n =>
+        vFix d (vSq d gm) gn h.2 n (commutatorElement_eq_one_iff_mul_comm.mpr
+          (mem_centralizer_singleton_iff.mp h.1).symm)⟩
+    have a := relIndex_le_of_le_left s (rel_ne_zero _ (B₀ w))
+    rwa [inf_relIndex_right,d.te] at a
+  refine ⟨e,(eq_of_le_of_card_ge l (up.trans lo)).symm,le_antisymm
+    ((card_le_of_le l).trans up) lo,?_⟩
+  intro t ht co
+  let S := T w ⊓ centralizer ({g} : Set P)
+  have u : w.U ≤ S := fun _ hu => ⟨ut d hu,mem_centralizer_singleton_iff.mpr
+    (mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ gm).symm⟩
+  have i := SF4.deltaSize (w := w) (g := g) (A := S)
+    (fun _ h => (mem_centralizer_singleton_iff.mp h.2).symm)
+  have eq := eq_of_le_of_card_ge u (by
+    apply Nat.le_of_mul_le_mul_right _ (by decide : 0 < 4)
+    have z := lo.trans ((card_le_of_le l).trans i)
+    have cj := Stationary.card_idx (ut d)
+    rw [d.ut] at cj
+    rw [cj,← Stationary.card_idx (show S ≤ T w from inf_le_left)]
+    exact Nat.mul_le_mul_left _ z)
+  exact eq.ge ⟨ht,mem_centralizer_singleton_iff.mpr co.symm⟩
+
+private theorem mu (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) {s : P} (st : s ∈ T w) :
+    ∃ b ∈ B₀ w, s*⁅g,b⁆⁻¹ ∈ w.U := by
+  let q := QuotientGroup.mk' w.U
+  let f := q.comp (SF4.diff w.M g)
+  have inj : f.ker ≤ (T w).subgroupOf (B₀ w) := by
+    intro a ha
+    have u : ⁅g,(a : P)⁆ ∈ w.U := (QuotientGroup.eq_one_iff _).mp (MonoidHom.mem_ker.mp ha)
+    refine ⟨a.property,(best w.M).right a.property,Classical.byContradiction fun n =>
+      vFix d (vSq d gm) gn a.property n ?_⟩
+    rw [SF4.twice a.property,(mem_B.mp u).2.1,mul_one]
+    exact commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (mem_B.mp u).2.2 _ gm)
+  have i : 4 ≤ Nat.card f.range := by
+    rw [← index_ker,← d.te]
+    change ((T w).subgroupOf (B₀ w)).index ≤ _
+    rw [← relIndex_top_right,← relIndex_top_right]
+    exact relIndex_le_of_le_left inj (rel_ne_zero _ _)
+  have sub : f.range ≤ (T w).map q := by
+    rintro _ ⟨a,rfl⟩
+    exact mem_map_of_mem _ (SF4.brT a.property g)
+  have eq := eq_of_le_of_card_ge sub (by
+    have c := index_ker (q.comp (T w).subtype)
+    have r : (q.comp (T w).subtype).range = (T w).map q := by
+      refine le_antisymm ?_ ?_
+      · rintro _ ⟨a,rfl⟩
+        exact mem_map_of_mem q a.property
+      rintro _ ⟨a,ha,rfl⟩
+      exact ⟨⟨a,ha⟩,rfl⟩
+    have k : (q.comp (T w).subtype).ker = w.U.subgroupOf (T w) := by
+      ext t; rw [MonoidHom.mem_ker];exact QuotientGroup.eq_one_iff _
+    rw [k,r] at c
+    exact c.ge.trans (d.ut.le.trans i))
+  obtain ⟨b,hb⟩ := eq.ge (mem_map_of_mem q st)
+  refine ⟨b,b.property,(QuotientGroup.eq_one_iff _).mp ?_⟩
+  change q (s*⁅g,(b : P)⁆⁻¹) = 1
+  rw [map_mul,map_inv,show q ⁅g,(b : P)⁆ = q s from hb,mul_inv_cancel]
+
+private theorem vZ (d : Data w) : ⁅V w,B₀ w⁆ ≤ Z w := by
+  rw [(vshape d).1]
+  exact Stationary.comm_join ((commutator_eq_bot_iff_le_centralizer.mpr
+    (le_centralizer_iff.mp (best w.M).cent)).le.trans bot_le) le_rfl
+
+private theorem zu (d : Data w) : Z w ≤ w.U :=
+  commutator_le.mpr fun _ hw _ hb => br d (Stationary.centerK _ hw) hb
+
+private theorem zr (d : Data w) : Z w ≤ w.R :=
+  commutator_le.mpr fun _ hw _ hb => Escape.flip_mem (central d hb (Stationary.centerK _ hw))
+
+private theorem spanT (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    T w ≤ w.U ⊔ ⁅w.M,B₀ w⁆ := by
+  intro s hs
+  obtain ⟨b,bb,e⟩ := mu d gm gn hs
+  simpa only [mul_assoc,inv_mul_cancel,mul_one] using (w.U ⊔ ⁅w.M,B₀ w⁆ : Subgroup P).mul_mem
+    (mem_sup_left e) (mem_sup_right (commutator_mem_commutator gm bb))
+
+private theorem actZ (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    ⁅w.M,T w⁆ ≤ Z w := by
+  refine commutator_le.mpr ?_
+  intro m mm s st
+  obtain ⟨b,bb,e⟩ := mu d gm gn st
+  have k : ⁅m,g⁆ ∈ V w := vBr d (commutator_mem_commutator mm gm)
+  have h : ⁅m,⁅g,b⁆⁆ ∈ Z w := by
+    rw [exchange bb k.2]
+    exact mul_mem ((zEq d gm gn).2.1.le ⟨⟨_,SF4.brT bb m⟩,rfl⟩)
+      (commutator_le.mp (vZ d) _ k _ bb)
+  have u := Escape.bracket_mul m (s*⁅g,b⁆⁻¹) ⁅g,b⁆
+  rw [mul_assoc,inv_mul_cancel,mul_one,commutatorElement_eq_one_iff_mul_comm.mpr
+    (mem_centralizer_iff.mp (mem_B.mp e).2.2 _ mm),one_mul,
+    (SF4.ab (ut d e).1 (ut d (zu d h)).1).mul_inv_cancel] at u
+  exact u.symm ▸ h
+
+private theorem self (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    Z w ≤ ⁅w.M,⁅w.M,B₀ w⁆⁆ := by
+  have l : ⁅w.M,T w⁆ ≤ ⁅w.M,⁅w.M,B₀ w⁆⁆ :=
+    (commutator_mono le_rfl (spanT d gm gn)).trans (Stationary.comm_join'
+      ((commutator_eq_bot_iff_le_centralizer.mpr (le_centralizer_iff.mp
+        (show w.U ≤ cent w.M from fun _ h => (mem_B.mp h).2.2))).le.trans bot_le) le_rfl)
+  rw [← (zEq d gm gn).2.1]
+  rintro _ ⟨s,rfl⟩
+  exact l (commutator_mem_commutator gm s.property)
+
+-- An operator trivial from B/T to T/U fixes T. If its commutator
+-- with g is nontrivial modulo H, it is injective on T/U, forcing
+-- all squares of B into U; then xg fixes T, again impossible.
+private theorem nonzero (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    (mm : x ∈ w.M) (v : ∀ b ∈ B₀ w, ⁅x,b⁆ ∈ w.U) : x ∈ V w := by
+  by_cases h : ⁅x,g⁆ ∈ w.HM
+  · refine ⟨mm,mem_centralizer_iff.mpr ?_⟩
+    intro t ht
+    obtain ⟨b,bb,e⟩ := mu d gm gn ht
+    have co : Commute x ⁅g,b⁆ := by
+      apply commutatorElement_eq_one_iff_mul_comm.mp
+      rw [exchange bb (vBr d (commutator_mem_commutator mm gm)).2,
+        commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute h bb),mul_one]
+      exact commutatorElement_eq_one_iff_mul_comm.mpr
+        (mem_centralizer_iff.mp (mem_B.mp (v b bb)).2.2 _ gm)
+    have k : Commute x (t*⁅g,b⁆⁻¹) := mem_centralizer_iff.mp (mem_B.mp e).2.2 _ mm
+    simpa only [mul_assoc,inv_mul_cancel,inv_mul_cancel_left,mul_one] using (k.mul_right co).symm.eq
+  have inj (t : P) (ht : t ∈ T w) (co : Commute x t) : t ∈ w.U := by
+    obtain ⟨b,bb,e⟩ := mu d gm gn ht
+    have k : Commute x (t*⁅g,b⁆⁻¹) := mem_centralizer_iff.mp (mem_B.mp e).2.2 _ mm
+    have u : Commute x ⁅g,b⁆ := by simpa only [mul_inv_rev,inv_inv,mul_assoc,inv_mul_cancel,mul_one] using (k.inv_right.mul_right co)
+    have bn : b ∈ w.N := by
+      by_contra n
+      apply vFix d (vBr d (commutator_mem_commutator mm gm)) h bb n
+      have i := exchange bb (vBr d (commutator_mem_commutator mm gm)).2
+      rwa [commutatorElement_eq_one_iff_mul_comm.mpr u,
+        commutatorElement_eq_one_iff_mul_comm.mpr
+          (mem_centralizer_iff.mp (mem_B.mp (v b bb)).2.2 _ gm),one_mul,eq_comm] at i
+    simpa only [mul_assoc,inv_mul_cancel,mul_one] using w.U.mul_mem e (commutator_le.mp (regular d) _ gm _
+      (show b ∈ T w from ⟨bb,(best w.M).right bb,bn⟩))
+  have sq (b : P) (bb : b ∈ B₀ w) : b^2 ∈ w.U := by
+    apply inj _ (SF4.sqK bb)
+    apply commutatorElement_eq_one_iff_mul_comm.mp
+    rw [SF4.square bb,(mem_B.mp (v b bb)).2.1]
+  have co (b : P) (bb : b ∈ B₀ w) : Commute (x*g) ⁅g,b⁆ := by
+    apply commutatorElement_eq_one_iff_mul_comm.mp
+    have c := vComm d (vSq d gm) gn (vBr d (commutator_mem_commutator mm gm)) bb
+    have k : ⁅⁅x,g⁆,b⁆ = ⁅g^2,b⁆ := by
+      by_cases bn : b ∈ w.N
+      · have bt : b ∈ T w := ⟨bb,(best w.M).right bb,bn⟩
+        rw [commutatorElement_eq_one_iff_mul_comm.mpr
+          (mem_centralizer_iff.mp (vBr d (commutator_mem_commutator mm gm)).2 _ bt).symm,
+          commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (vSq d gm).2 _ bt).symm]
+      exact c.resolve_left (vFix d (vBr d (commutator_mem_commutator mm gm)) h bb bn)
+    have l := commutator_le.mp (regular d) _ gm _ (SF4.brT bb g)
+    rw [Escape.mul_bracket,(show Commute x ⁅g,⁅g,b⁆⁆ from
+      mem_centralizer_iff.mp (mem_B.mp l).2.2 _ mm).mul_inv_cancel,
+      exchange bb (vBr d (commutator_mem_commutator mm gm)).2,
+      commutatorElement_eq_one_iff_mul_comm.mpr
+        (mem_centralizer_iff.mp (mem_B.mp (v b bb)).2.2 _ gm),one_mul,k,
+      SF4.twice bb,← SF4.square bb,commutatorElement_eq_one_iff_mul_comm.mpr
+        (mem_centralizer_iff.mp (mem_B.mp (sq b bb)).2.2 _ gm),mul_one,
+      ← pow_two,(mem_B.mp l).2.1]
+  have xg : x*g ∈ V w := by
+    refine ⟨w.M.mul_mem mm gm,mem_centralizer_iff.mpr ?_⟩
+    intro t ht
+    obtain ⟨b,bb,e⟩ := mu d gm gn ht
+    have k : Commute (x*g) (t*⁅g,b⁆⁻¹) :=
+      mem_centralizer_iff.mp (mem_B.mp e).2.2 _ (w.M.mul_mem mm gm)
+    simpa only [mul_assoc,inv_mul_cancel,inv_mul_cancel_left,mul_one] using (k.mul_right (co b bb)).symm.eq
+  have sub : ∀ b ∈ B₀ w, ⁅g,b⁆ ∈ w.U := by
+    intro b bb
+    have e := zu d (commutator_le.mp (vZ d) _ xg _ bb)
+    rw [Escape.mul_bracket] at e
+    simpa [mul_assoc] using (centerRule.inside_normal w.M).conj_mem _
+      ((w.U.mul_mem_cancel_right (v _ bb)).mp e) x⁻¹
+  exact False.elim (gn (SF4.small (w.M.pow_mem gm _) (by
+    have k : (SF4.diff w.M (g^2)).range ≤ ⊥ := by
+      rintro _ ⟨b,rfl⟩
+      apply mem_bot.mpr
+      change ⁅g^2,(b : P)⁆ = 1
+      rw [SF4.twice b.property,(mem_B.mp (sub _ b.property)).2.1,mul_one]
+      exact commutatorElement_eq_one_iff_mul_comm.mpr
+        (mem_centralizer_iff.mp (mem_B.mp (sub _ b.property)).2.2 _ gm)
+    exact (card_le_of_le k).trans (by simp))))
+
+private abbrev fixedPlane (E A : Subgroup P) [A.Normal] := E ⊓ fixing ⊤ A
+private abbrev S (w : Witness P) := fixedPlane (T w) w.U
+private abbrev F₀ (w : Witness P) := fixedPlane w.M (V w)
+
+private theorem fixIn {E A : Subgroup P} [A.Normal] (l : A ≤ E) :
+    A ≤ fixedPlane E A :=
+  fun _ h => ⟨l h,fixing_iff.mpr fun _ _ => Escape.flip_mem (Escape.norm_bracket _ h _)⟩
+
+private theorem fix4 (w : Witness P) {E A : Subgroup P} [E.Normal] [A.Normal]
+    (l : A ≤ E) (i : A.relIndex E = 4) :
+    ⁅E,⊤⁆ ≤ fixedPlane E A ∧ A.relIndex (fixedPlane E A) ≠ 1 := by
+  let K := A ⊔ ⁅E,⊤⁆
+  have e : K ≤ E := sup_le l (commutator_le_left _ _)
+  have n : ¬ E ≤ K := fun h => by
+    rw [relIndex_eq_one.mpr (shrink w h)] at i
+    contradiction
+  by_cases k : K ≤ A
+  · have f : E ≤ fixedPlane E A := fun _ he =>
+      ⟨he,fixing_iff.mpr fun _ h => k (mem_sup_right (commutator_mem_commutator he h))⟩
+    refine ⟨(commutator_le_left _ _).trans f,fun a => ?_⟩
+    exact n (f.trans ((relIndex_eq_one.mp a).trans le_sup_left))
+  have j := middle4 le_sup_left e k n i
+  have z : K ≤ fixedPlane E A := fun _ h =>
+    ⟨e h,fixing_iff.mpr (commutator_le.mp (trivial2 j.1) _ h)⟩
+  exact ⟨le_sup_right.trans z,fun a => k (z.trans (relIndex_eq_one.mp a))⟩
+
+private theorem onS (d : Data w) : ⁅F₀ w,B₀ w⁆ ≤ S w := by
+  have r : ⁅⁅F₀ w,B₀ w⁆,⊤⁆ ≤ w.U := by
+    apply rotate
+    · rw [commutator_comm,commutator_comm (B₀ w)]
+      exact (commutator_mono inf_le_left (commutator_le.mpr
+        (fun _ _ _ hb => SF4.brT hb _))).trans (regular d)
+    rw [commutator_comm (⊤ : Subgroup P)]
+    have a : ⁅F₀ w,⊤⁆ ≤ V w := commutator_le.mpr fun _ hf => fixing_iff.mp hf.2
+    exact (commutator_mono a le_rfl).trans ((vZ d).trans (zu d))
+  exact le_inf (commutator_le.mpr fun _ _ _ hb => SF4.brT hb _)
+    (fun _ h => fixing_iff.mpr (commutator_le.mp r _ h))
+
+private theorem fixesF (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    (h : T w ≤ S w) : w.M ≤ F₀ w := by
+  have c : ⁅⁅(⊤ : Subgroup P),w.M⁆,B₀ w⁆ ≤ w.U := by
+    apply rotate
+    · exact (commutator_mono (show ⁅w.M,B₀ w⁆ ≤ S w from
+        (commutator_le.mpr fun _ _ _ hb => SF4.brT hb _).trans h) le_rfl).trans
+        (commutator_le.mpr fun _ hs => fixing_iff.mp hs.2)
+    rw [commutator_comm,commutator_comm (B₀ w)]
+    exact (commutator_mono le_rfl (commutator_le.mpr
+      (fun _ _ _ hb => SF4.brT hb _))).trans (regular d)
+  intro m hm
+  exact ⟨hm,fixing_iff.mpr fun x hx => Escape.flip_mem
+    (nonzero d gm gn (Escape.norm_bracket _ hm x)
+      (commutator_le.mp c _ (commutator_mem_commutator hx hm)))⟩
+
+-- If the odd square moves T, its M-component represents the
+-- unique nonzero fixed direction on M/V. Shift by a moved lift.
+private theorem centralSq (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    ∃ t : P, t^2 ∉ w.M ∧ t^2 ∈ cent (T w) := by
+  obtain ⟨t,tn,nt⟩ := w.square_outside d.c.full
+  by_cases h : t^2 ∈ cent (T w)
+  · exact ⟨t,nt,h⟩
+  obtain ⟨m,mm,c,hc,e⟩ := mem_sup_of_normal_right.mp
+    (phiJ d (square_le.mp le_rfl _ tn) : t^2 ∈ w.M ⊔ C w)
+  have cc : c ∈ cent (T w) := by rw [tCent d];exact mem_sup_right hc
+  have mv : m ∉ V w := fun a => h (e ▸ mul_mem a.2 cc)
+  have notF : ¬ w.M ≤ F₀ w := by
+    intro ff
+    have tl : T w ≤ S w := by
+      intro a ha
+      obtain ⟨b,bb,ab⟩ := mu d gm gn ha
+      simpa only [mul_assoc,inv_mul_cancel,mul_one] using (S w).mul_mem (fixIn (ut d) ab)
+        (commutator_le.mp (onS d) _ (ff gm) _ bb)
+    apply mv
+    apply nonzero d gm gn mm
+    intro b bb
+    have k : ⁅t^2,b⁆ ∈ w.U := by
+      rw [SF4.twice bb]
+      exact mul_mem (Escape.flip_mem (fixing_iff.mp (tl (SF4.brT bb t)).2 t (mem_top _)))
+        (squareT d (SF4.brT bb t))
+    rw [← e,Escape.mul_bracket] at k
+    exact (w.U.mul_mem_cancel_left ((centerRule.inside_normal w.M).conj_mem _
+      (br d hc bb) m)).mp k
+  have v : V w ≤ w.M := inf_le_left
+  have f := fix4 w v (vshape d).2.1
+  have idx := (middle4 (fixIn v) inf_le_left (mt relIndex_eq_one.mpr f.2)
+    notF (vshape d).2.1).1
+  have mf : m ∈ F₀ w := by
+    let q := QuotientGroup.mk' (V w)
+    let X := (centralizer ({q m} : Set (P ⧸ V w))).comap q
+    have iff (x : P) : x ∈ X ↔ ⁅x,m⁆ ∈ V w := by
+      rw [mem_comap,mem_centralizer_singleton_iff,← commutatorElement_eq_one_iff_mul_comm,
+        ← map_commutatorElement]
+      exact QuotientGroup.eq_one_iff _
+    have l : ⊤ ≤ X := by
+      apply spans d _ nt
+      · have cm : ⁅t,m⁆ ∈ V w := by
+          have z : ⁅t,m*c⁆ ∈ V w := by
+            rw [e,commutatorElement_eq_one_iff_mul_comm.mpr ((Commute.refl t).pow_right 2)]
+            exact one_mem _
+          rw [Escape.bracket_mul] at z
+          have hv : w.HM ≤ V w := by rw [(vshape d).1]; exact le_sup_left
+          exact ((V w).mul_mem_cancel_right ((inferInstance : (V w).Normal).conj_mem _
+            (hv (image d hc t).1) m)).mp z
+        exact (iff _).mpr cm
+      exact fun _ hu => (iff _).mpr (commutator_le.mp (vBr d) _ hu _ mm)
+    exact ⟨mm,fixing_iff.mpr fun a ha => Escape.flip_mem ((iff _).mp (l ha))⟩
+  have a : ¬ ∀ x ∈ w.M, ⁅t,x⁆ ∈ V w := by
+    intro r
+    have l : ⊤ ≤ fixing w.M (V w) := spans d
+      (fun _ hm => fixing_iff.mpr (commutator_le.mp (vBr d) _ hm)) nt (fixing_iff.mpr r)
+    exact notF (fun _ hx => ⟨hx,fixing_iff.mpr fun _ ha => Escape.flip_mem
+      (fixing_iff.mp (l ha) _ hx)⟩)
+  push Not at a
+  obtain ⟨x,xm,xv⟩ := a
+  have xf := f.1 (commutator_mem_commutator xm (mem_top t))
+  have k := twoCoset idx mf xf mv (fun l => xv (Escape.flip_mem l))
+  let A := cent (T w)
+  have l : (t*x)^2 ∈ A := by
+    let q := QuotientGroup.mk' A
+    have u : q m = q ⁅x,t⁆ := by
+      have a : q (m * ⁅x,t⁆⁻¹) = 1 := (QuotientGroup.eq_one_iff _).mpr k.2
+      rwa [map_mul,map_inv,mul_inv_eq_one] at a
+    have z : q (t^2) = q m := by
+      rw [← e,map_mul,show q c = 1 from (QuotientGroup.eq_one_iff _).mpr cc,mul_one]
+    have eq : (t*x)^2 = ⁅x,t⁆⁻¹ * (x * t^2 * x) := by
+      simp only [commutatorElement_def,pow_two];group
+    have co : Commute (q x) (q m) := commutatorElement_eq_one_iff_mul_comm.mp (by
+      rw [← map_commutatorElement]
+      exact (QuotientGroup.eq_one_iff _).mpr (vBr d (commutator_mem_commutator xm mm)).2)
+    apply (QuotientGroup.eq_one_iff _).mp
+    change q ((t*x)^2) = 1
+    rw [eq,map_mul,map_inv,← u,map_mul,map_mul,z,co.eq,mul_assoc (q m),
+      ← pow_two,← map_pow,show q (x^2) = 1 from (QuotientGroup.eq_one_iff _).mpr
+        (vSq d xm).2,mul_one,inv_mul_cancel]
+  refine ⟨t*x,?_,l⟩
+  intro hh
+  obtain ⟨q,_,kq⟩ := quotient_map w.M w.cyclic.some
+  apply nt
+  apply (kq _).mp
+  have z := (kq _).mpr hh
+  rwa [map_pow,map_mul,(kq _).mpr xm,mul_one,← map_pow] at z
+
+private theorem other4 {A E : Subgroup P} [A.Normal] (i : A.relIndex E = 4) (x : P) :
+    ∃ a ∈ E, a ∉ A ∧ a*x⁻¹ ∉ A := by
+  classical
+  let q := QuotientGroup.mk' A
+  let f := q.comp E.subtype
+  have k : f.ker = A.subgroupOf E := by
+    ext t; rw [MonoidHom.mem_ker];exact QuotientGroup.eq_one_iff _
+  have c := index_ker f
+  rw [k] at c
+  by_contra! h
+  let F : Finset (P ⧸ A) := {1,q x}
+  have l : (f.range : Set (P ⧸ A)) ⊆ (↑F : Set (P ⧸ A)) := by
+    rintro _ ⟨a,rfl⟩
+    simp only [F,Finset.mem_coe,Finset.mem_insert,Finset.mem_singleton]
+    by_cases aa : (a : P) ∈ A
+    · exact Or.inl ((QuotientGroup.eq_one_iff _).mpr aa)
+    have e : q ((a : P)*x⁻¹) = 1 := (QuotientGroup.eq_one_iff _).mpr (h a a.property aa)
+    rw [map_mul,map_inv,mul_inv_eq_one] at e
+    exact Or.inr e
+  have u : Nat.card f.range ≤ 2 := by
+    have p := Nat.card_le_card_of_injective (Set.inclusion l) (Set.inclusion_injective l)
+    have s : F.card ≤ 2 := by
+      by_cases h : 1 = q x
+      · simp [F,h]
+      simp [F,h]
+    change Nat.card f.range ≤ Nat.card F at p
+    exact p.trans (by simpa using s)
+  exact (by decide : ¬ 4 ≤ 2) (i.ge.trans (c.le.trans u))
+
+private theorem actHom (d : Data w) (bb : b ∈ B₀ w)
+    (x y : P) (hx : x ∈ w.M) :
+    QuotientGroup.mk' w.U ⁅x*y,b⁆ =
+      QuotientGroup.mk' w.U ⁅x,b⁆ * QuotientGroup.mk' w.U ⁅y,b⁆ := by
+  let q := QuotientGroup.mk' w.U
+  have k : q ⁅x,⁅y,b⁆⁆ = 1 := (QuotientGroup.eq_one_iff _).mpr
+    (commutator_le.mp (regular d) _ hx _ (SF4.brT bb y))
+  rw [Escape.br_mul, map_mul,map_mul,k,one_mul,← map_mul,
+    (SF4.ab (SF4.brT bb y).1 (SF4.brT bb x).1).eq,map_mul]
+
+-- Evaluation at a suitable exterior b maps F₀ onto S/U. For the
+-- full plane, avoid the two proper kernels for m and mg⁻¹.
+private theorem strong (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    ∃ b ∈ B₀ w, b ∉ w.N ∧ ∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m,b⁆⁻¹ ∈ w.U := by
+  let q := QuotientGroup.mk' w.U
+  have rep (b : P) (bb : b ∈ B₀ w) (bn : b ∉ w.N)
+      (h : ∀ A : Subgroup P, w.U ≤ A → A ≤ S w →
+        (∀ m ∈ F₀ w, ⁅m,b⁆ ∈ A) → S w ≤ A) :
+      ∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m,b⁆⁻¹ ∈ w.U := by
+    let f : F₀ w →* (P ⧸ w.U) :=
+      { toFun := fun m => q ⁅(m : P),b⁆
+        map_one' := by simp [commutatorElement_def]
+        map_mul' := fun x y => actHom d bb x y x.property.1 }
+    have l : S w ≤ S w ⊓ f.range.comap q := by
+      apply h _ _ inf_le_left
+      · exact fun m hm => ⟨commutator_le.mp (onS d) _ hm _ bb,⟨⟨m,hm⟩,rfl⟩⟩
+      intro t ht
+      refine ⟨fixIn (ut d) ht,?_⟩
+      change q t ∈ f.range
+      rw [show q t = 1 from (QuotientGroup.eq_one_iff _).mpr ht]
+      exact one_mem _
+    intro a ha
+    obtain ⟨m,hm⟩ := (l ha).2
+    refine ⟨m,m.property,(QuotientGroup.eq_one_iff _).mp ?_⟩
+    change q (a*⁅(m : P),b⁆⁻¹) = 1
+    rw [map_mul,map_inv,show q ⁅(m : P),b⁆ = q a from hm,mul_inv_cancel]
+  have out {m : P} (mm : m ∈ w.M) (mv : m ∉ V w) :
+      ∃ b ∈ B₀ w, ⁅m,b⁆ ∉ w.U := by
+    by_contra! k
+    exact mv (nonzero d gm gn mm k)
+  have ext {m b : P} (mm : m ∈ w.M) (bb : b ∈ B₀ w) (n : ⁅m,b⁆ ∉ w.U) :
+      b ∉ w.N := fun h => n (commutator_le.mp (regular d) _ mm _
+        (show b ∈ T w from ⟨bb,(best w.M).right bb,h⟩))
+  by_cases h : T w ≤ S w
+  · have f := fixesF d gm gn h
+    obtain ⟨m,mm,mv,mn⟩ := other4 (vshape d).2.1 g
+    have lm := w.M.mul_mem mm (w.M.inv_mem gm)
+    obtain ⟨a,ba,am⟩ := out mm mv
+    obtain ⟨c,bc,cm⟩ := out lm mn
+    obtain ⟨b,bb,nm,nl⟩ : ∃ b ∈ B₀ w, ⁅m,b⁆ ∉ w.U ∧ ⁅m*g⁻¹,b⁆ ∉ w.U := by
+      by_cases k : ⁅m*g⁻¹,a⁆ ∈ w.U
+      · by_cases u : ⁅m,c⁆ ∈ w.U
+        · refine ⟨a*c,mul_mem ba bc,?_,?_⟩
+          · rw [Escape.bracket_mul,(SF4.ab ba (SF4.brT bc m).1).mul_inv_cancel]
+            exact fun v => am ((w.U.mul_mem_cancel_right u).mp v)
+          rw [Escape.bracket_mul,(SF4.ab ba (SF4.brT bc (m*g⁻¹)).1).mul_inv_cancel]
+          exact fun v => cm ((w.U.mul_mem_cancel_left k).mp v)
+        exact ⟨c,bc,u,cm⟩
+      exact ⟨a,ba,am,k⟩
+    have bn := ext mm bb nm
+    refine ⟨b,bb,bn,rep b bb bn ?_⟩
+    intro A ua as' acts
+    by_contra ne
+    have idx := (middle4 ua (as'.trans inf_le_left) (fun l => nm (l (acts m (f mm))))
+      (fun l => ne (inf_le_left.trans l)) d.ut).1
+    have ng : ⁅g,b⁆ ∉ w.U := by
+      intro u
+      apply vFix d (vSq d gm) gn bb bn
+      rw [SF4.twice bb,(mem_B.mp u).2.1,mul_one]
+      exact commutatorElement_eq_one_iff_mul_comm.mpr
+        (mem_centralizer_iff.mp (mem_B.mp u).2.2 _ gm)
+    have k := twoCoset idx (acts m (f mm)) (acts g (f gm)) nm ng
+    apply nl
+    apply (QuotientGroup.eq_one_iff _).mp
+    change q ⁅m*g⁻¹,b⁆ = 1
+    have ii := actHom d bb g⁻¹ g (w.M.inv_mem gm)
+    rw [inv_mul_cancel,show ⁅(1 : P),b⁆ = 1 by simp [commutatorElement_def],
+      map_one,eq_comm,mul_eq_one_iff_eq_inv] at ii
+    rw [actHom d bb _ _ mm,ii,← map_inv,← map_mul]
+    exact (QuotientGroup.eq_one_iff _).mpr k
+  have f := (fix4 w (show V w ≤ w.M from inf_le_left) (vshape d).2.1).2
+  obtain ⟨m,mf,mv⟩ := SetLike.not_le_iff_exists.mp (mt relIndex_eq_one.mpr f)
+  obtain ⟨b,bb,n⟩ := out mf.1 mv
+  have bn := ext mf.1 bb n
+  refine ⟨b,bb,bn,rep b bb bn ?_⟩
+  intro A ua as' acts
+  have a := acts m mf
+  have idx := (middle4 (fixIn (ut d)) inf_le_left (fun l => n (l (as' a))) h d.ut).1
+  intro y hy
+  by_cases yU : y ∈ w.U
+  · exact ua yU
+  simpa only [mul_assoc,inv_mul_cancel,mul_one] using A.mul_mem
+    (ua (twoCoset idx hy (as' a) yU n)) a
+
+private abbrev D₀ (w : Witness P) (b : P) := (SF4.diff w.N b).range
+
+private theorem inD (cy : y ∈ C w) (b : P) : ⁅y,b⁆ ∈ D₀ w b :=
+  Escape.flip_mem (show ⁅b,y⁆ ∈ D₀ w b from ⟨⟨y,cy⟩,rfl⟩)
+
+private theorem inDV (d : Data w) (bb : b ∈ B₀ w) (vy : y ∈ cent (T w)) :
+    ⁅y,b⁆ ∈ D₀ w b := by
+  rw [tCent d] at vy
+  obtain ⟨h,hh,u,hu,rfl⟩ := mem_sup_of_normal_right.mp vy
+  rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hh bb),
+    mul_one,(SF4.commute hh (SF4.brT bb u).1).mul_inv_cancel]
+  exact inD hu _
+
+private theorem dCard (d : Data w) (bb : b ∈ B₀ w) (bn : b ∉ w.N) :
+    Nat.card (D₀ w b) = 4 := by
+  have e : centralizer ({b} : Set P) ⊓ C w = C₁ w := by
+    exact le_antisymm (fun _ h =>
+      fixed d bb bn h.2 (mem_centralizer_singleton_iff.mp h.1))
+      (fun _ h => ⟨mem_centralizer_singleton_iff.mpr (SF4.commute h.1 bb),h.2⟩)
+  rw [D₀,SF4.size,← inf_relIndex_right,e]
+  exact d.ci
+
+private theorem diffS (d : Data w) {t : P} (nt : t^2 ∉ w.M) (ct : t^2 ∈ cent (T w))
+    (bb : b ∈ B₀ w) : ⁅t,b⁆ ∈ S w := by
+  have h : ⁅t^2,b⁆ ∈ w.U := by
+    rw [tCent d] at ct
+    obtain ⟨f,hf,c,hc,e⟩ := mem_sup_of_normal_right.mp ct
+    rw [← e,Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hf bb),
+      mul_one,(SF4.commute hf (SF4.brT bb c).1).mul_inv_cancel]
+    exact br d hc bb
+  rw [SF4.twice bb] at h
+  let q := QuotientGroup.mk' w.U
+  let X := (centralizer ({q ⁅t,b⁆} : Set (P ⧸ w.U))).comap q
+  have iff (x : P) : x ∈ X ↔ ⁅x,⁅t,b⁆⁆ ∈ w.U := by
+    rw [mem_comap,mem_centralizer_singleton_iff,← commutatorElement_eq_one_iff_mul_comm,
+      ← map_commutatorElement]
+    exact QuotientGroup.eq_one_iff _
+  have l : ⊤ ≤ X := spans d (fun _ hm => (iff _).mpr
+    (commutator_le.mp (regular d) _ hm _ (SF4.brT bb t))) nt
+    ((iff _).mpr ((w.U.mul_mem_cancel_right (squareT d (SF4.brT bb t))).mp h))
+  exact ⟨SF4.brT bb t,fixing_iff.mpr fun _ hx => Escape.flip_mem ((iff _).mp (l hx))⟩
+
+private theorem adjust (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    ∃ b ∈ B₀ w, b ∉ w.N ∧ (∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m,b⁆⁻¹ ∈ w.U) ∧
+    ∃ t : P, t^2 ∉ w.M ∧ t^2 ∈ cent (T w) ∧ ⁅t,b⁆ ∈ w.U := by
+  obtain ⟨b,bb,bn,k⟩ := strong d gm gn
+  obtain ⟨t,nt,ct⟩ := centralSq d gm gn
+  obtain ⟨m,mf,e⟩ := k _ (diffS d nt ct bb)
+  refine ⟨b,bb,bn,k,m⁻¹*t,?_,?_,?_⟩
+  · intro h
+    obtain ⟨q,_,kq⟩ := quotient_map w.M w.cyclic.some
+    apply nt
+    apply (kq _).mp
+    have z := (kq _).mpr h
+    rwa [map_pow,map_mul,(kq _).mpr (w.M.inv_mem mf.1),one_mul,← map_pow] at z
+  · let q := QuotientGroup.mk' (cent (T w))
+    have co : Commute (q (m⁻¹)) (q t) := commutatorElement_eq_one_iff_mul_comm.mp (by
+      rw [← map_commutatorElement]
+      exact (QuotientGroup.eq_one_iff _).mpr
+        (fixing_iff.mp ((F₀ w).inv_mem mf).2 t (mem_top _)).2)
+    apply (QuotientGroup.eq_one_iff _).mp
+    change q ((m⁻¹*t)^2) = 1
+    rw [map_pow,map_mul,co.mul_pow,← map_pow,← map_pow,
+      show q ((m⁻¹)^2) = 1 from (QuotientGroup.eq_one_iff _).mpr (vSq d (w.M.inv_mem mf.1)).2,
+      one_mul]
+    exact (QuotientGroup.eq_one_iff _).mpr ct
+  let q := QuotientGroup.mk' w.U
+  have a : q (⁅t,b⁆ * ⁅m,b⁆⁻¹) = 1 := (QuotientGroup.eq_one_iff _).mpr e
+  rw [map_mul,map_inv,mul_inv_eq_one] at a
+  apply (QuotientGroup.eq_one_iff _).mp
+  change q ⁅m⁻¹*t,b⁆ = 1
+  rw [actHom d bb _ _ (w.M.inv_mem mf.1),a,← actHom d bb _ _ (w.M.inv_mem mf.1),
+    inv_mul_cancel]
+  simp [commutatorElement_def]
+
+private theorem oddFix (d : Data w) {t : P} (nt : t^2 ∉ w.M) (ct : t^2 ∈ cent (T w))
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) : ⁅t^2,b⁆ ≠ 1 := by
+  intro a
+  rw [tCent d] at ct
+  obtain ⟨h,hh,c,hc,e⟩ := mem_sup_of_normal_right.mp ct
+  rw [← e,Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hh bb),
+    mul_one,(SF4.commute hh (SF4.brT bb c).1).mul_inv_cancel] at a
+  exact nt (e ▸ w.M.mul_mem ((best w.M).left hh)
+    ((best w.M).left (fixed d bb bn hc (commutatorElement_eq_one_iff_mul_comm.mp a)).1))
+
+private theorem hiS (d : Data w) {t : P} (nt : t^2 ∉ w.M) (ct : t^2 ∈ cent (T w))
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) (tb : ⁅t,b⁆ ∈ w.U) {u : P} (hu : u ∈ w.U) :
+    ⁅t,u⁆ = 1 ∨ ⁅t,u⁆ = ⁅t^2,b⁆ := by
+  have h := oddFix d nt ct bb bn
+  rw [SF4.twice bb,(mem_B.mp tb).2.1,mul_one] at h ⊢
+  have z {a : P} (r : a ∈ w.R) : ⁅t,a⁆ = 1 :=
+    commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (mem_B.mp r).2.2 _ (mem_top _))
+  by_cases r : u ∈ w.R
+  · exact Or.inl (z r)
+  have a := z (twoCoset (rIdx d.c d.hb) hu tb r (fun k => h (z k)))
+  change SF4.diff w.M t ((⟨u,(ut d hu).1⟩ : B₀ w) * (⟨_,(ut d tb).1⟩ : B₀ w)⁻¹) = 1 at a
+  rw [map_mul,map_inv,mul_inv_eq_one] at a
+  exact Or.inr a
+
+private theorem inY (d : Data w) {t : P} (nt : t^2 ∉ w.M) (ct : t^2 ∈ cent (T w))
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) (tb : ⁅t,b⁆ ∈ w.U)
+    (k : ∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m,b⁆⁻¹ ∈ w.U)
+    {a : P} (ha : a ∈ S w) : ⁅t,a⁆ ∈ D₀ w b := by
+  obtain ⟨m,mf,u⟩ := k a ha
+  have h : ⁅t,a*⁅m,b⁆⁻¹⁆ ∈ D₀ w b := by
+    rcases hiS d nt ct bb bn tb u with e|e
+    · rw [e];exact one_mem _
+    rw [e];exact inDV d bb ct
+  have v : ⁅t,m⁆ ∈ V w := Escape.flip_mem (fixing_iff.mp mf.2 t (mem_top _))
+  have z : ⁅t,⁅m,b⁆⁆ ∈ D₀ w b := by
+    rw [exchange bb v.2,commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (mem_B.mp tb).2.2 _ mf.1),one_mul]
+    exact inDV d bb v.2
+  have l := (D₀ w b).mul_mem h z
+  rw [← (SF4.ab (ut d u).1 (SF4.brT (SF4.brT bb m).1 t).1).mul_inv_cancel,
+    ← Escape.bracket_mul,mul_assoc,inv_mul_cancel,mul_one] at l
+  exact l
+
+private theorem inY2 (d : Data w) {t : P} (nt : t^2 ∉ w.M) (ct : t^2 ∈ cent (T w))
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) (tb : ⁅t,b⁆ ∈ w.U)
+    (k : ∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m,b⁆⁻¹ ∈ w.U)
+    {a : P} (ha : a ∈ B₀ w) : ⁅t^2,a⁆ ∈ D₀ w b := by
+  rw [SF4.twice ha,← SF4.square ha]
+  refine mul_mem (inY d nt ct bb bn tb k (diffS d nt ct ha))
+    (inY d nt ct bb bn tb k ⟨SF4.sqK ha,fixing_iff.mpr ?_⟩)
+  intro x _
+  apply Escape.flip_mem
+  rw [SF4.square ha]
+  exact squareT d (SF4.brT ha _)
+
+private theorem lineEq {A : Subgroup P} (i : Nat.card A = 2)
+    {x y : P} (ax : x ∈ A) (ay : y ∈ A) (nx : x ≠ 1) (ny : y ≠ 1) : x = y := by
+  have k : (⊥ : Subgroup P).relIndex A = 2 := by rw [relIndex_bot_left,i]
+  have h := twoCoset k ax ay (mt mem_bot.mp nx) (mt mem_bot.mp ny)
+  exact mul_inv_eq_one.mp (mem_bot.mp h)
+
+private theorem cutZ (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    {A : Subgroup P} (na : ¬ Z w ≤ A) {x y : P} (ax : x ∈ Z w ⊓ A)
+    (ay : y ∈ Z w ⊓ A) (nx : x ≠ 1) (ny : y ≠ 1) : x = y := by
+  have h := (middle4 (show (⊥ : Subgroup P) ≤ Z w ⊓ A from bot_le) inf_le_left (fun l => nx (mem_bot.mp (l ax)))
+    (fun l => na (l.trans inf_le_right)) (show (⊥ : Subgroup P).relIndex (Z w) = 4 by
+      rw [relIndex_bot_left,(zEq d gm gn).2.2.1])).1
+  rw [relIndex_bot_left] at h
+  exact lineEq h ax ay nx ny
+
+private theorem diffCancel (bb : b ∈ B₀ w) (cy : y ∈ B₀ w) (x : P) :
+    ⁅x,b*y⁻¹⁆ = ⁅x,b⁆ * ⁅x,y⁆⁻¹ := by
+  change SF4.diff w.M x ((⟨b,bb⟩ : B₀ w) * (⟨y,cy⟩ : B₀ w)⁻¹) = _
+  rw [map_mul,map_inv] <;> rfl
+
+private theorem select (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) (ne : ¬ Z w ≤ D₀ w b) :
+    ∃ a ∈ B₀ w, ⁅g^2,a⁆ ∉ D₀ w b ∧ (a^2 ∈ w.U ∨ b^2 ∈ w.U) := by
+  obtain ⟨c,hc,cn,c2⟩ := goodLift d
+  by_cases h : ⁅g^2,c⁆ ∈ D₀ w b
+  · have k {a : P} (ba : a ∈ B₀ w) (an : a ∉ w.N) : ⁅g^2,a⁆ ≠ 1 :=
+      vFix d (vSq d gm) gn ba an
+    have e := cutZ d gm gn ne
+      ⟨commutator_le.mp (vZ d) _ (vSq d gm) _ bb,inDV d bb (vSq d gm).2⟩
+      ⟨commutator_le.mp (vZ d) _ (vSq d gm) _ hc,h⟩ (k bb bn) (k hc cn)
+    have bc : b*c⁻¹ ∈ T w := by
+      have u := (B₀ w).mul_mem bb ((B₀ w).inv_mem hc)
+      refine ⟨u,(best w.M).right u,Classical.byContradiction fun n => k u n ?_⟩
+      rw [diffCancel bb hc,e,mul_inv_cancel]
+    have bs := squareT d bc
+    rw [(SF4.ab bb hc).inv_right.mul_pow,inv_pow] at bs
+    rw [← (zEq d gm gn).1] at ne
+    obtain ⟨_,⟨a,rfl⟩,ha⟩ := SetLike.not_le_iff_exists.mp ne
+    exact ⟨a,a.property,ha,.inr ((w.U.mul_mem_cancel_right (w.U.inv_mem c2)).mp bs)⟩
+  exact ⟨c,hc,h,.inl c2⟩
+
+-- Compare with a direction a missing from [b,C], choosing m with
+-- [m,b] = [t,a] mod U. The cross-difference on a forces [t,m] into H.
+-- Evaluating on b then puts [t²,a] and [t²,b] on the same binary line.
+private theorem oddPlane (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    {t : P} (nt : t^2 ∉ w.M) (ct : t^2 ∈ cent (T w))
+    (bb : b ∈ B₀ w) (bn : b ∉ w.N) (tb : ⁅t,b⁆ ∈ w.U)
+    (k : ∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m,b⁆⁻¹ ∈ w.U) :
+    Z w = D₀ w b := by
+  have y {a : P} (ha : a ∈ S w) : ⁅t,a⁆ ∈ D₀ w b := inY d nt ct bb bn tb k ha
+  have z {u : P} (hu : u ∈ w.U) : ⁅t,u⁆ = 1 ∨ ⁅t,u⁆ = ⁅t^2,b⁆ := hiS d nt ct bb bn tb hu
+  refine eq_of_le_of_card_ge ?_ (by rw [dCard d bb bn,(zEq d gm gn).2.2.1])
+  by_contra ne
+  obtain ⟨a,ha,na,sq⟩ := select d gm gn bb bn ne
+  have an : a ∉ w.N := by
+    intro h
+    apply na
+    rw [commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (vSq d gm).2 _
+        (show a ∈ T w from ⟨ha,(best w.M).right ha,h⟩)).symm]
+    exact one_mem _
+  have l := diffS d nt ct ha
+  obtain ⟨m,mf,u⟩ := k _ l
+  have eq : ⁅t,a⁆^2 = ⁅m,b⁆^2 := by
+    have r := (mem_B.mp u).2.1
+    rwa [(SF4.ab (SF4.brT ha t).1 (SF4.brT bb m).1).inv_right.mul_pow,
+      inv_pow,mul_inv_eq_one] at r
+  have sm : ⁅t,a⁆^2 = 1 ∨ ⁅t,a⁆^2 = ⁅t^2,b⁆ := by
+    rcases sq with h|h
+    · rw [← SF4.square ha];exact z h
+    left
+    rw [eq,← SF4.square bb]
+    exact commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (mem_B.mp h).2.2 _ mf.1)
+  have dy : ⁅m,b⁆^2 ∈ D₀ w b := by
+    rw [← eq]
+    rcases sm with s|s
+    · rw [s];exact one_mem _
+    rw [s];exact inDV d bb ct
+  have vb : ⁅t,m⁆ ∈ V w := Escape.flip_mem (fixing_iff.mp mf.2 t (mem_top _))
+  have mc : ⁅m,⁅t,a⁆⁆ ∈ D₀ w b := by
+    have e := inDV d bb (vSq d mf.1).2
+    rw [SF4.twice bb] at e
+    have u' := commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (mem_B.mp u).2.2 _ mf.1)
+    rw [diffCancel (SF4.brT ha t).1 (SF4.brT bb m).1,mul_inv_eq_one] at u'
+    rwa [u',← (D₀ w b).mul_mem_cancel_right dy]
+  have hv : ⁅t,m⁆ ∈ w.HM := by
+    have h := y (commutator_le.mp (onS d) _ mf _ ha)
+    rw [exchange ha vb.2] at h
+    rcases vComm d (vSq d gm) gn vb ha with e|e
+    · by_contra n
+      exact vFix d vb n ha an e
+    exact (na (e ▸ ((D₀ w b).mul_mem_cancel_left mc).mp h)).elim
+  have tm : ⁅t,⁅m,b⁆⁆ = 1 := by
+    rw [exchange bb vb.2,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hv bb),
+      mul_one]
+    exact commutatorElement_eq_one_iff_mul_comm.mpr
+      (mem_centralizer_iff.mp (mem_B.mp tb).2.2 _ mf.1)
+  have h := z u
+  rw [diffCancel (SF4.brT ha t).1 (SF4.brT bb m).1,tm,inv_one,mul_one] at h
+  have e : ⁅t^2,a⁆ = ⁅t^2,b⁆ := by
+    have i := oddFix d nt ct ha an
+    have e2 := (mem_B.mp (show ⁅t^2,b⁆ ∈ w.U by
+      rw [SF4.twice bb,(mem_B.mp tb).2.1,mul_one]
+      exact Escape.norm_bracket _ tb t)).2.1
+    rw [SF4.twice ha] at i ⊢
+    rcases h with h|h <;> rcases sm with s|s <;>
+      simp only [h,s,one_mul,mul_one,← pow_two,e2,one_pow] at i ⊢ <;> contradiction
+  have n : a*b⁻¹ ∈ w.N := by
+    by_contra h
+    apply oddFix d nt ct ((B₀ w).mul_mem ha ((B₀ w).inv_mem bb)) h
+    rw [diffCancel ha bb,e,mul_inv_cancel]
+  have aa : a*b⁻¹ ∈ T w :=
+    ⟨(B₀ w).mul_mem ha ((B₀ w).inv_mem bb),w.M.mul_mem ((best w.M).right ha)
+      (w.M.inv_mem ((best w.M).right bb)),n⟩
+  have co := commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp (vSq d gm).2 _ aa).symm
+  rw [diffCancel ha bb,mul_inv_eq_one] at co
+  exact na (co.symm ▸ inDV d bb (vSq d gm).2)
+
+private theorem cv (d : Data w) (cy : y ∈ C w) (ym : y ∈ w.M) : y ∈ V w :=
+  ⟨ym,by rw [tCent d];exact mem_sup_right cy⟩
+
+private theorem cyZ (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    ⁅C w,B₀ w⁆ ≤ Z w ∧ ∃ j ∈ Z w, j ∈ Z₃ w ∧ j ≠ 1 := by
+  obtain ⟨b,bb,bn,k,t,nt,ct,tb⟩ := adjust d gm gn
+  have e := oddPlane d gm gn nt ct bb bn tb k
+  refine ⟨?_,⁅t^2,b⁆,e.ge (inDV d bb ct),?_,oddFix d nt ct bb bn⟩
+  · have a {r : P} (hr : r ∈ B₀ w) : ⁅t^2,r⁆ ∈ D₀ w b := inY2 d nt ct bb bn tb k hr
+    rw [tCent d] at ct
+    obtain ⟨h,hh,c,hc,he⟩ := mem_sup_of_normal_right.mp ct
+    have nm : c ∉ w.M := fun l => nt (he ▸ w.M.mul_mem ((best w.M).left hh) l)
+    refine commutator_le.mpr ?_
+    intro y cy r hr
+    by_cases ym : y ∈ w.M
+    · exact commutator_le.mp (vZ d) _ (cv d cy ym) _ hr
+    have r₀ := a hr
+    rw [← he,Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hh hr),
+      mul_one,(SF4.commute hh (SF4.brT hr c).1).mul_inv_cancel] at r₀
+    have l : y*c⁻¹ ∈ w.M :=
+      (twoCoset (show w.D.relIndex w.HN = 2 from (projN w).trans d.j)
+        (Stationary.val_pair _ cy) (Stationary.val_pair _ hc)
+        (fun h => ym h.1) (fun h => nm h.1)).1
+    have cy' := (C w).mul_mem cy ((C w).inv_mem hc)
+    have v := commutator_le.mp (vZ d) _ (cv d cy' l) _ hr
+    have u : ⁅(y*c⁻¹)*c,r⁆ ∈ Z w := by
+      rw [Escape.mul_bracket,(SF4.ab cy' (Escape.flip_mem (Escape.norm_bracket _ hc r))).mul_inv_cancel]
+      exact mul_mem (e.ge r₀) v
+    simpa using u
+  rw [SF4.twice bb,(mem_B.mp tb).2.1,mul_one]
+  exact commutator_le.mp (zleGen d (spanT d gm gn)) _ (mem_top _) _ tb
+
+private theorem surjC (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    (cy : y ∈ C w) (ny : y ∉ w.HM) {j : P} (jz : j ∈ Z w) (nj : j ≠ 1) :
+    ∃ b ∈ B₀ w, b ∉ w.N ∧ ⁅b,y⁆ = j := by
+  have i : (SF4.diff w.M y).range = Z w := by
+    refine eq_of_le_of_card_ge ?_ ?_
+    · rintro _ ⟨a,rfl⟩
+      exact commutator_le.mp (cyZ d gm gn).1 _ cy _ a.property
+    rw [SF4.size,(zEq d gm gn).2.2.1]
+    have s : centralizer ({y} : Set P) ⊓ B₀ w ≤ T w := fun _ h =>
+      ⟨h.2,(best w.M).right h.2,Classical.byContradiction fun n =>
+        ny (fixed d h.2 n cy (mem_centralizer_singleton_iff.mp h.1).symm).1⟩
+    have a := relIndex_le_of_le_left s (rel_ne_zero _ (B₀ w))
+    rwa [inf_relIndex_right,d.te] at a
+  obtain ⟨b,hb⟩ := i.ge ((Z w).inv_mem jz)
+  change ⁅y,(b : P)⁆ = j⁻¹ at hb
+  have e : ⁅(b : P),y⁆ = j := by
+    rw [← inv_inj,← hb,commutatorElement_def,commutatorElement_def];group
+  exact ⟨b,b.property,fun n => nj (e.symm.trans
+    (commutatorElement_eq_one_iff_mul_comm.mpr
+      (SF4.commute (d.tj ⟨b.property,(best w.M).right b.property,n⟩) cy))),e⟩
+
+private abbrev spanRule := Escape.joinRule centerRule Stationary.commRule
+
+private theorem spanRule_eq (X : Subgroup P) :
+    spanRule.inside X = centerRule.inside X ⊔ ⁅X,cdK X⁆ := by
+  rw [← Stationary.commRule_eq]
+  exact Subgroup.map_sup _ _ _
+
+private theorem spM (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    spanRule.inside w.M = T w := by
+  rw [spanRule_eq]
+  exact le_antisymm (sup_le (ut d) (commutator_le.mpr fun _ _ _ hb => SF4.brT hb _))
+    (spanT d gm gn)
+
+private theorem spN (d : Data w) : spanRule.inside w.N ≤ w.M := by
+  rw [spanRule_eq]
+  exact sup_le (d.c.safe.trans inf_le_left) (commutator_le.mpr fun _ _ _ cy =>
+    (best w.M).left (image d cy _).1)
+
+private theorem spN_le (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    spanRule.inside w.N ≤ C w ∧ (spanRule.inside w.N).relIndex (C w) = 4 := by
+  have l : spanRule.inside w.N ≤ C w := by
+    rw [spanRule_eq]
+    exact sup_le (Stationary.centerK _) (commutator_le_right _ _)
+  refine ⟨l,Nat.eq_of_mul_eq_mul_left (Nat.card_pos (α := ↥(spanRule.inside w.N))) ?_⟩
+  rw [Stationary.card_idx l,← spanRule.card_inside w.iso.some,spM d gm gn,
+    ← (show Nat.card (B₀ w) = Nat.card (C w) from CD.bottomRule.card_inside w.iso.some)]
+  exact (Stationary.card_idx (show T w ≤ B₀ w from inf_le_left)).symm.trans
+    (by rw [d.te])
+
+private theorem centralRule_mem (A : Rule) {X : Subgroup P} :
+    x ∈ (Escape.centralRule A).inside X ↔ x ∈ X ∧ x ∈ cent (A.inside X) := by
+  constructor
+  · rintro ⟨a,ha,rfl⟩
+    refine ⟨a.property,mem_centralizer_iff.mpr ?_⟩
+    rintro _ ⟨b,hb,rfl⟩
+    exact congrArg X.subtype (mem_centralizer_iff.mp ha b hb)
+  rintro ⟨hx,h⟩
+  exact ⟨⟨x,hx⟩,mem_centralizer_iff.mpr fun b hb =>
+    Subtype.ext (mem_centralizer_iff.mp h _ (mem_map_of_mem X.subtype hb)),rfl⟩
+
+private theorem commCent (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    (Escape.centralRule Stationary.commRule).inside w.M = V w := by
+  ext a
+  rw [centralRule_mem,Stationary.commRule_eq]
+  constructor
+  · rintro ⟨am,ac⟩
+    refine ⟨am,mem_centralizer_iff.mpr ?_⟩
+    intro t ht
+    obtain ⟨u,hu,r,hr,rfl⟩ := mem_sup_of_normal_right.mp (spanT d gm gn ht)
+    exact ((show Commute a u from mem_centralizer_iff.mp (mem_B.mp hu).2.2 _ am).mul_right
+      (show Commute a r from (mem_centralizer_iff.mp ac _ hr).symm)).symm.eq
+  exact fun h => ⟨h.1,centralizer_le (commutator_le.mpr fun _ _ _ hb => SF4.brT hb _) h.2⟩
+
+private structure Test (w : Witness P) (v : P) : Prop where
+  vn : v ∈ w.N
+  vh : v ∉ w.HN
+  ker : ∀ y ∈ C w, ⁅v,y⁆ = 1 ↔ y ∈ spanRule.inside w.N
+  values : (SF4.diff w.N v).range = Z₃ w
+  recover : ∀ u ∈ w.N, u ∈ cent ⁅w.N,C w⁆ → u ∈ w.HN ∨ u*v⁻¹ ∈ w.HN
+  fixes : v ∈ cent ⁅w.N,C w⁆
+
+private theorem test (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) :
+    ∃ v : P, Test w v := by
+  let f := w.iso.some
+  let a : w.M := ⟨g^2,w.M.pow_mem gm _⟩
+  let v : P := f a
+  have va : (a : P) ∈ V w := vSq d gm
+  have it : iter.inside w.M = Z w := by
+    rw [iter_eq]
+    exact le_antisymm ((commutator_mono le_rfl (commutator_le.mpr fun _ _ _ hb =>
+      SF4.brT hb _)).trans (actZ d gm gn)) (self d gm gn)
+  have c := iter.card_inside f
+  rw [it,iter_eq,(zEq d gm gn).2.2.1] at c
+  have cv := Escape.rule_mem (Escape.centralRule Stationary.commRule) f a
+  rw [commCent d gm gn,centralRule_mem,Stationary.commRule_eq] at cv
+  have ker (y : P) (cy : y ∈ C w) : ⁅v,y⁆ = 1 ↔ y ∈ spanRule.inside w.N := by
+    let u := f.symm ⟨y,(best w.N).right cy⟩
+    have e : (f u : P) = y := by simp [u]
+    have ub : (u : P) ∈ B₀ w := (Escape.rule_mem CD.bottomRule f u).mp (e.symm ▸ cy)
+    have l := Escape.rule_mem spanRule f u
+    rw [spM d gm gn,e] at l
+    have co : ⁅v,y⁆ = 1 ↔ ⁅g^2,(u : P)⁆ = 1 := by
+      rw [← e]
+      change (↑⁅f a,f u⁆ : P) = 1 ↔ (↑⁅a,u⁆ : P) = 1
+      rw [← map_commutatorElement]
+      constructor
+      · intro h
+        exact congrArg w.M.subtype (f.map_eq_one_iff.mp (Subtype.ext h))
+      intro h
+      exact congrArg w.N.subtype (f.map_eq_one_iff.mpr (Subtype.ext h))
+    rw [co,l]
+    exact ⟨fun h => ⟨ub,u.property,Classical.byContradiction fun n => vFix d va gn ub n h⟩,
+      fun h => commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_iff.mp va.2 _ h).symm⟩
+  refine ⟨v,(f a).property,fun k => gn ((Escape.rule_mem CD.topRule f a).mp k),
+    ker,?_,?_,(cv.mpr va).2⟩
+  · have l : (SF4.diff w.N v).range ≤ Z₃ w := by
+      rintro _ ⟨y,rfl⟩
+      let m := f.symm ⟨y,(best w.N).right y.property⟩
+      have b : (m : P) ∈ B₀ w := (Escape.rule_mem CD.bottomRule f m).mp (by
+        simp only [m,MulEquiv.apply_symm_apply]; exact y.property)
+      have h := (Escape.rule_mem iter f ⁅a,m⁆).mpr (by
+        rw [it];exact commutator_le.mp (vZ d) _ va _ b)
+      rw [iter_eq,map_commutatorElement,show f m = ⟨y,(best w.N).right y.property⟩ by simp [m]] at h
+      exact h
+    refine eq_of_le_of_card_ge l ?_
+    rw [SF4.size,← inf_relIndex_right]
+    have eq : centralizer ({v} : Set P) ⊓ C w = spanRule.inside w.N := by
+      refine le_antisymm (fun _ h => (ker _ h.2).mp
+        (commutatorElement_eq_one_iff_mul_comm.mpr (mem_centralizer_singleton_iff.mp h.1).symm)) ?_
+      intro y hy
+      have cy := (spN_le d gm gn).1 hy
+      exact ⟨mem_centralizer_singleton_iff.mpr
+        (commutatorElement_eq_one_iff_mul_comm.mp ((ker _ cy).mpr hy)).symm,cy⟩
+    exact c.ge.trans (by rw [eq,(spN_le d gm gn).2])
+  intro x hx xc
+  let m := f.symm ⟨x,hx⟩
+  have e : (f m : P) = x := by simp [m]
+  have l := Escape.rule_mem (Escape.centralRule Stationary.commRule) f m
+  rw [commCent d gm gn,centralRule_mem,Stationary.commRule_eq,e] at l
+  by_cases h : x ∈ w.HN
+  · exact Or.inl h
+  have nh : (m : P) ∉ w.HM := fun k => h (e ▸ (Escape.rule_mem CD.topRule f m).mpr k)
+  have u := (Escape.rule_mem CD.topRule f (m*a⁻¹)).mpr
+    (twoCoset (vshape d).2.2 (l.mp ⟨hx,xc⟩) va nh gn)
+  rw [map_mul,map_inv,coe_mul,coe_inv,e] at u
+  exact Or.inr u
+
+private theorem outsideW (d : Data w) : ∃ u ∈ w.W, u ∉ w.HM := by
+  apply SetLike.not_le_iff_exists.mp
+  intro h
+  have b := (vshape d).2.2
+  rw [(vshape d).1,sup_eq_left.mpr h,relIndex_eq_one.mpr (le_refl w.HM)] at b
+  contradiction
+
+private abbrev A₀ (w : Witness P) := C₁ w ⊓ spanRule.inside w.N
+
+private theorem sameAction {a m : P} (h : a*m⁻¹ ∈ w.HN) (cy : y ∈ C w) :
+    ⁅a,y⁆ = ⁅m,y⁆ := by
+  have e : ⁅(a*m⁻¹)*m,y⁆ = ⁅m,y⁆ := by
+    rw [Escape.mul_bracket,commutatorElement_eq_one_iff_mul_comm.mpr
+      (SF4.commute h cy),mul_one,(SF4.commute h (Escape.norm_bracket _ cy m)).mul_inv_cancel]
+  simpa only [mul_assoc,inv_mul_cancel,mul_one] using e
+
+private theorem diffIff {a m : P} : Commute (a⁻¹*m) y ↔ ⁅m,y⁆ = ⁅a,y⁆ := by
+  rw [commutatorElement_def,commutatorElement_def,mul_right_cancel_iff]
+  change a⁻¹*m*y = y*(a⁻¹*m) ↔ _
+  constructor
+  · intro h
+    calc
+      _ = a * (a⁻¹*m*y) * m⁻¹ := by group
+      _ = _ := by rw [h];group
+  intro h
+  calc
+    _ = a⁻¹ * (m*y*m⁻¹) * m := by group
+    _ = _ := by rw [h];group
+
+private theorem actionD (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    (bb : b ∈ B₀ w) (cy : y ∈ C w) : ⁅b,y⁆ ∈ Z w :=
+  Escape.flip_mem (commutator_le.mp (cyZ d gm gn).1 _ cy _ bb)
+
+-- A coincidence of nonzero differences must have value j, the
+-- common point of the two planes. Its preimages under v all have
+-- the same M-parity, so one choice of [a,u] excludes coincidences.
+private theorem directions (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    {v : P} (h : Test w v) :
+    (∃ a ∈ B₀ w, a ∉ w.N ∧ ∀ y ∈ C w, ⁅v,y⁆ = ⁅a,y⁆ → y ∈ A₀ w) ∧
+    (∃ b ∈ B₀ w, b ∉ w.N ∧ ∃ y ∈ C w, y ∉ A₀ w ∧ ⁅v,y⁆ = ⁅b,y⁆) := by
+  obtain ⟨j,jz,jk,nj⟩ := (cyZ d gm gn).2
+  obtain ⟨u,uw,nu⟩ := outsideW d
+  have uc : u ∈ C w := Stationary.centerK _ uw
+  have vu : ⁅v,u⁆ = 1 := commutatorElement_eq_one_iff_mul_comm.mpr
+    (mem_centralizer_iff.mp (mem_B.mp uw).2.2 _ h.vn)
+  obtain ⟨y,cy,ny,vy⟩ : ∃ y ∈ C w, y ∉ w.HM ∧ ⁅v,y⁆ = j := by
+    obtain ⟨r,er⟩ := h.values.ge jk
+    change ⁅v,(r : P)⁆ = j at er
+    by_cases rh : (r : P) ∈ w.HM
+    · refine ⟨(r : P)*u,mul_mem r.property uc,fun a => nu ((w.HM.mul_mem_cancel_left rh).mp a),?_⟩
+      rw [Escape.bracket_mul,er,vu,mul_one,mul_inv_cancel,mul_one]
+    exact ⟨r,r.property,rh,er⟩
+  have ne : ¬ Z w ≤ Z₃ w := by
+    intro l
+    exact compare d ((commutator_mono le_rfl (commutator_le.mpr fun _ _ _ hb =>
+      SF4.brT hb _)).trans ((actZ d gm gn).trans l))
+  constructor
+  · obtain ⟨a,ba,an,alt⟩ : ∃ a ∈ B₀ w, a ∉ w.N ∧ (⁅a,u⁆ = j ↔ y ∉ w.M) := by
+      by_cases ym : y ∈ w.M
+      · obtain ⟨k,kz,kn⟩ := SetLike.not_le_iff_exists.mp ne
+        obtain ⟨a,ba,an,au⟩ := surjC d gm gn uc nu kz (fun e => kn (by rw [e];exact one_mem _))
+        exact ⟨a,ba,an,fun z n => kn ((au.symm.trans z).symm ▸ jk),fun n => (n ym).elim⟩
+      obtain ⟨a,ba,an,au⟩ := surjC d gm gn uc nu jz nj
+      exact ⟨a,ba,an,fun _ => ym,fun _ => au⟩
+    refine ⟨a,ba,an,?_⟩
+    intro x cx ex
+    by_cases vx : ⁅v,x⁆ = 1
+    · exact ⟨fixed d ba an cx (commutatorElement_eq_one_iff_mul_comm.mp
+        (ex.symm.trans vx)).symm,(h.ker x cx).mp vx⟩
+    have eq := cutZ d gm gn ne
+      (show ⁅v,x⁆ ∈ Z w ⊓ Z₃ w from ⟨ex.symm ▸ actionD d gm gn ba cx,
+        h.values.le ⟨⟨x,cx⟩,rfl⟩⟩) ⟨jz,jk⟩ vx nj
+    have ax := ex.symm.trans eq
+    have mxy : x*y⁻¹ ∈ w.M := by
+      apply spN d
+      apply (h.ker _ (mul_mem cx (inv_mem cy))).mp
+      change SF4.diff w.N v ((⟨x,cx⟩ : C w) * (⟨y,cy⟩ : C w)⁻¹) = 1
+      rw [map_mul,map_inv,mul_inv_eq_one]
+      exact eq.trans vy.symm
+    exfalso
+    by_cases ym : y ∈ w.M
+    · have xm : x ∈ w.M := by simpa using w.M.mul_mem mxy ym
+      have nh : x ∉ w.HM := fun l => nj (ax.symm.trans
+        (commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute l ba).symm))
+      have xu := twoCoset (vshape d).2.2 (cv d cx xm) (cv d uc (d.c.safe uw).1) nh nu
+      have e := commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute xu ba).symm
+      change SF4.diff w.N a ((⟨x,cx⟩ : C w) * (⟨u,uc⟩ : C w)⁻¹) = 1 at e
+      rw [map_mul,map_inv,mul_inv_eq_one] at e
+      exact alt.mp ((show ⁅a,u⁆ = ⁅a,x⁆ from e.symm).trans ax) ym
+    have e : ⁅a,x*u⁻¹⁆ = 1 := by
+      change SF4.diff w.N a ((⟨x,cx⟩ : C w) * (⟨u,uc⟩ : C w)⁻¹) = 1
+      rw [map_mul,map_inv,mul_inv_eq_one]
+      exact ax.trans (alt.mpr ym).symm
+    have xm := (best w.M).left (fixed d ba an (mul_mem cx (inv_mem uc))
+      (commutatorElement_eq_one_iff_mul_comm.mp e).symm).1
+    have xx : x ∈ w.M := by simpa using w.M.mul_mem xm (d.c.safe uw).1
+    exact ym (inv_mem_iff.mp ((w.M.mul_mem_cancel_left xx).mp mxy))
+  obtain ⟨b,bb,bn,by'⟩ := surjC d gm gn cy ny jz nj
+  exact ⟨b,bb,bn,y,cy,fun k => ny k.1.1,vy.trans by'.symm⟩
+
+private theorem fixB (d : Data w) (bb : b ∈ B₀ w) :
+    b ∈ cent ⁅(⊤ : Subgroup P),C w⁆ := by
+  have k : ⁅(⊤ : Subgroup P),C w⁆ ≤ w.HM :=
+    commutator_le.mpr fun _ _ _ cy => (image d cy _).1
+  exact centralizer_le k ((best w.M).cent bb)
+
+private theorem fixV (d : Data w) {v : P} (h : Test w v) :
+    v ∈ cent ⁅(⊤ : Subgroup P),C w⁆ := by
+  have cb : ⁅B₀ w,C w⁆ ≤ w.R := commutator_le.mpr fun _ bb _ cy => central d bb cy
+  have pc : ⁅(⊤ : Subgroup P),C w⁆ ≤ ⁅w.N,C w⁆ ⊔ w.R := by
+    rw [← d.gen]
+    exact Stationary.comm_join (cb.trans le_sup_right) le_sup_left
+  refine centralizer_le pc (mem_centralizer_iff.mpr ?_)
+  intro z hz
+  obtain ⟨x,hx,r,hr,rfl⟩ := mem_sup_of_normal_right.mp hz
+  exact ((show Commute x v from mem_centralizer_iff.mp h.fixes _ hx).mul_left
+    (show Commute r v from (mem_centralizer_iff.mp (mem_B.mp hr).2.2 _ (mem_top v)).symm)).eq
+
+private abbrev fixedAt (w : Witness P) (x : P) := C w ⊓ centralizer ({x} : Set P)
+
+private theorem more (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM)
+    {v : P} (h : Test w v) (bb : b ∈ B₀ w) (bn : b ∉ w.N)
+    (good : ∃ y ∈ C w, y ∉ A₀ w ∧ ⁅v,y⁆ = ⁅b,y⁆)
+    {X : Subgroup P} (hx : w.Intermediate X) (bx : b ∈ X)
+    (xx : x ∈ X) (fx : x ∈ cent ⁅X,C w⁆) : A₀ w < fixedAt w x := by
+  obtain ⟨u,uw,nu⟩ := outsideW d
+  have uc : u ∈ C w := Stationary.centerK _ uw
+  have ku : u ∈ spanRule.inside w.N := by rw [spanRule_eq];exact mem_sup_left uw
+  have ns : ¬ C₁ w ≤ spanRule.inside w.N := by
+    intro l
+    have eq := eq_of_le_of_card_ge l (by
+      apply Nat.le_of_mul_le_mul_right _ (by decide : 0 < 4)
+      have a := Stationary.card_idx (show C₁ w ≤ C w from inf_le_right)
+      have c := Stationary.card_idx (spN_le d gm gn).1
+      rw [d.ci] at a
+      rw [(spN_le d gm gn).2] at c
+      exact c.le.trans a.ge)
+    exact nu (eq.ge ku).1
+  obtain ⟨r,hr,rn⟩ := SetLike.not_le_iff_exists.mp ns
+  have z (m : P) (mn : m ∈ w.N) (mf : m ∈ cent ⁅w.N,C w⁆) (y : P) (cy : y ∈ C w) :
+      ⁅m,y⁆ = 1 ∨ ⁅m,y⁆ = ⁅v,y⁆ := by
+    rcases h.recover m mn mf with k|k
+    · exact .inl (commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute k cy))
+    exact .inr (sameAction k cy)
+  have xn : x ∈ cent ⁅w.N,C w⁆ := centralizer_le (commutator_mono hx.1.le le_rfl) fx
+  have l : A₀ w ≤ fixedAt w x := by
+    intro y hy
+    have ve : ⁅v,y⁆ = 1 := (h.ker y hy.1.2).mpr hy.2
+    have be := commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hy.1.1 bb).symm
+    refine ⟨hy.1.2,mem_centralizer_singleton_iff.mpr ?_⟩
+    by_cases nx : x ∈ w.N
+    · exact (commutatorElement_eq_one_iff_mul_comm.mp
+        ((z x nx xn y hy.1.2).elim id fun k => k.trans ve)).symm
+    have bx' := SF4.off (w.index_line hx).1 bx bn xx nx
+    have bn' := centralizer_le (commutator_mono (show w.N ≤ ⊤ from le_top) le_rfl) (fixB d bb)
+    have vv := (z _ bx' (mul_mem bn' xn) y hy.1.2).elim id fun k => k.trans ve
+    have a := diffIff.mpr (vv.trans be.symm)
+    simpa using a.symm.eq
+  refine ⟨l,?_⟩
+  intro le
+  by_cases nx : x ∈ w.N
+  · exact nu (le ⟨uc,mem_centralizer_singleton_iff.mpr
+      (mem_centralizer_iff.mp (mem_B.mp uw).2.2 _ nx).symm⟩).1.1
+  have bx' := SF4.off (w.index_line hx).1 bx bn xx nx
+  have bn' := centralizer_le (commutator_mono (show w.N ≤ ⊤ from le_top) le_rfl) (fixB d bb)
+  rcases h.recover _ bx' (mul_mem bn' xn) with j|j
+  · apply rn
+    have a := diffIff.mpr ((commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute j hr.2)).trans
+      (commutatorElement_eq_one_iff_mul_comm.mpr (SF4.commute hr.1 bb).symm).symm)
+    exact (le ⟨hr.2,mem_centralizer_singleton_iff.mpr (by simpa using a.symm.eq)⟩).2
+  obtain ⟨y,cy,ny,ey⟩ := good
+  have a := diffIff.mpr ((sameAction j cy).trans ey)
+  exact ny (le ⟨cy,mem_centralizer_singleton_iff.mpr (by simpa using a.symm.eq)⟩)
+
+private theorem notElementary (d : Data w) (gm : g ∈ w.M) (gn : g^2 ∉ w.HM) : False := by
+  obtain ⟨v,h⟩ := test d gm gn
+  obtain ⟨⟨a,ba,an,bad⟩,⟨b,bb,bn,good⟩⟩ := directions d gm gn h
+  obtain ⟨G,hg,ag⟩ := w.covered a
+  obtain ⟨X,hx,bx⟩ := w.covered b
+  let f := (w.overIso G X hg.1 hg.2 hx.1 hx.2).some
+  let m : G := ⟨a⁻¹*v,G.mul_mem (G.inv_mem ag) (hg.1.le h.vn)⟩
+  let x : P := f m
+  have e := Escape.rule_mem (Escape.centralRule Stationary.commRule) f m
+  rw [centralRule_mem,centralRule_mem,Stationary.commRule_eq,Stationary.commRule_eq,
+    (SF4.line d.hb hg).2.1,(SF4.line d.hb hx).2.1] at e
+  have fx : x ∈ cent ⁅X,C w⁆ := (e.mpr ⟨m.property,centralizer_le
+    (commutator_mono le_top le_rfl) (mul_mem (inv_mem (fixB d ba)) (fixV d h))⟩).2
+  have lt := more d gm gn h bb bn good hx bx (f m).property fx
+  have l : fixedAt w x ≤ X :=
+    inf_le_left.trans ((best w.N).right.trans hx.1.le)
+  let p := f.symm.toMonoidHom.comp (inclusion l)
+  have sub (y : fixedAt w x) : (p y : P) ∈ A₀ w := by
+    have u := Escape.rule_mem CD.bottomRule f.symm (inclusion l y)
+    change (p y : P) ∈ cdK G ↔ (y : P) ∈ cdK X at u
+    rw [(SF4.line d.hb hg).2.1,(SF4.line d.hb hx).2.1] at u
+    have cy : (p y : P) ∈ C w := u.mpr y.property.1
+    apply bad _ cy
+    apply diffIff.mp
+    change (↑(m*p y) : P) = ↑(p y*m)
+    apply congrArg Subtype.val
+    apply f.injective
+    have k : f (p y) = inclusion l y := f.apply_symm_apply _
+    rw [map_mul,map_mul,k]
+    exact Subtype.ext (mem_centralizer_singleton_iff.mp y.property.2).symm
+  let φ : fixedAt w x → A₀ w := fun y => ⟨p y,sub y⟩
+  have inj : Function.Injective φ := by
+    intro y z e
+    have a : p y = p z := Subtype.ext (congrArg (fun r : A₀ w => (r : P)) e)
+    exact Subtype.ext (congrArg (fun r : X => (r : P)) (f.symm.injective a))
+  exact lt.ne (eq_of_le_of_card_ge lt.le (Nat.card_le_card_of_injective φ inj))
+
 end O4.Eight
 
 /-- [CLOSED-VERIFIED] L3/leaf_O4_strictEven_draft.md §10, using §§3–5, 7–8. -/
@@ -13339,8 +15316,12 @@ theorem leaf_O4_strictEven_fullEight (w : Witness P) (c : w.Branch 1 1) (hb : w.
     (plane : w.HM ⊔ w.N = ⊤) (hs : w.s = 1) (h : O4.strictEven w)
     (row : 2 * O4.a w = O4.e w ∧ O4.e w = 8) : False := by
   have d := O4.Eight.setup c hb plane hs h row
-  apply O4.Eight.compare d
-  sorry
+  by_cases e : squareRule.inside w.M ≤ w.HM
+  · exact O4.Eight.elementary d e
+  have n := mt square_le.mpr e
+  push Not at n
+  obtain ⟨g,gm,gn⟩ := n
+  exact O4.Eight.notElementary d gm gn
 
 /-- [OPEN] L3/leaf_O4_strictEven_draft.md §11: n = 1, large e and k. -/
 theorem leaf_O4_strictEven_fullLarge (w : Witness P) (c : w.Branch 1 1) (hb : w.b = 1)

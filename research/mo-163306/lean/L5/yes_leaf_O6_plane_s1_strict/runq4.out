@@ -1,0 +1,21 @@
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+# Q=4 pool dims [ 8, 1, 7, 2, 6, 2, 6, 2, 6, 3, 5, 4, 4, 4, 5, 3, 7 ]
+# modules 55
+DIAG Q4_m[ 6, 6, 14 ]_c3 A:[ [ [ [ 2, 2, 2, 2, 8 ], 4, 32, 8, 128, 5 ], 8 ] ]
+ B:[ [ [ [ 2, 2, 2, 2, 4 ], 8, 16, 8, 64, 5 ], 2 ], [ [ [ 2, 2, 4, 4 ], 8, 16, 8, 64, 4 ], 14 ] ]
+DIAG Q4_m[ 6, 6, 14 ]_c4 A:[ [ [ [ 2, 2, 2, 2, 8 ], 4, 32, 8, 128, 5 ], 8 ] ]
+ B:[ [ [ [ 2, 2, 2, 2, 4 ], 8, 16, 8, 64, 5 ], 2 ], [ [ [ 2, 2, 4, 4 ], 8, 16, 8, 64, 4 ], 14 ] ]
+DIAG Q4_m[ 6, 6, 14 ]_c5 A:[ [ [ [ 2, 2, 2, 2, 8 ], 4, 32, 8, 128, 5 ], 8 ] ]
+ B:[ [ [ [ 2, 2, 2, 2, 4 ], 8, 16, 8, 64, 5 ], 2 ], [ [ [ 2, 2, 4, 4 ], 8, 16, 8, 64, 4 ], 14 ] ]
+DIAG Q4_m[ 6, 6, 14 ]_c6 A:[ [ [ [ 2, 2, 2, 2, 8 ], 4, 32, 8, 128, 5 ], 8 ] ]
+ B:[ [ [ [ 2, 2, 2, 2, 4 ], 8, 16, 8, 64, 5 ], 2 ], [ [ [ 2, 2, 4, 4 ], 8, 16, 8, 64, 4 ], 14 ] ]
+# done Q4 rec(
+  Y := 608,
+  both := 370,
+  cand := 0,
+  haveA := 476,
+  haveB := 370,
+  hit := 0 ) ms 259750
+NHITS 0

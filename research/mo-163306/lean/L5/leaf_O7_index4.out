@@ -1,0 +1,6 @@
+
+index4 32 [index4 fixed, flags, intrinsic, other, full, same-action] [ 56, 98, 0, 0, 0, 168 ]
+index4 64 [index4 fixed, flags, intrinsic, other, full, same-action] [ 371, 759, 0, 0, 0, 345 ]
+index4 128 [index4 fixed, flags, intrinsic, other, full, same-action] [ 604, 1516, 0, 148, 0, 57 ]
+index4 full module rows 36
+intrinsic noncentral order-128 control and three central extensions passed

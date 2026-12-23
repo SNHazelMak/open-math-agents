@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 0,
+  "best_candidate": "none: no cand_<k>.g was written and no evaluator call was used; the in-branch amalgam needs Da ≅ Db, and no searched Y had a pair matching even on cheap invariants. Log: research\\mo-163306\\lean\\L5\\leaf_O6_plane_s1_strict_yes.md",
+  "summary": "Method: for Q = SmallGroup(8,1..5) I took every faithful 8-dimensional F2Q-module built from pieces of permutation modules with coinvariant dimension at least 2. For each module I built Y = E.Q from all extension classes, or a random 15 plus the split class when H^2 had more than 16 classes. In each Y I enumerated every C4-kernel Da with [E Da : Da] = 2 and every C2^2-kernel Db with E Db = Y. Pairs were compared on abelian invariants, |D'|, |Z|, exponent, number of involutions and d(D); matches would go to IsomorphismGroups. Coverage: Q = C8 and Q = Q8 were fully covered at that sampling, C2^3 stopped at its time limit after 1359 Y, and C4 x C2 and D8 are only partial. That gives about 2050 Y built and about 680 with both kernels present. There were 0 invariant matches and 0 isomorphisms Da ≅ Db, so no P could be built and nothing could be scored. The closest pair is near-abelian (|D'| = 2) and differs only in involution count, far from the requirement |N'| >= 16. 5-line structural lesson: (1) planeStrict forces Y/E0 ≅ C2^2 x Q with E0 = E ∩ Db of index 4 in E, and [E,Y] <= E0 ∩ E1. (2) Da contains E1 (index 2 in E) acted on by a group of order 4; Db contains only E0 (index 4) acted on by all of Q (order 8). (3) So Da comes out more abelian than Db: larger d, larger centre, smaller derived subgroup, and never Da ≅ Db in the search. (4) Da ≅ Db would need an abelian subgroup of index 4 in Db, which forces Q to centralise a large part of E0 (Lemma P2). (5) A witness in this cell looks unlikely; a NO proof could aim at d(Da) > d(Db) using P1 and P2.",
+  "no_side_lemmas": [
+   "P1 (proof sketch). In planeStrict with K_Y = E abelian of index 8, Q = Y/E, E0 = E ∩ Db and E1 = E ∩ Da: Y' <= Da ∩ Db, so [E,Y] <= E0 ∩ E1 and E/E0 is central in Y/E0. Db/E0 and E/E0 are normal, meet trivially and generate Y/E0, so Y/E0 ≅ (E/E0) x Q ≅ C2^2 x Q and d(Y) >= 2 + d(Q).",
+   "P2 (proof sketch). If Da ≅ Db, then since E1 is abelian of index 4 in Da, Db has an abelian subgroup A with |A| = 2|E0|. A ∩ E <= E0 is centralised by R = AE/E <= Q, so |A| <= |C_{E0}(R)|·|R|. Hence some R ≠ 1 has |C_{E0}(R)|·|R| >= 2|E0|: an involution centralising E0, or |R| = 4 with |C_{E0}(R)| >= |E0|/2, or R = Q with |C_{E0}(Q)| >= |E0|/4.",
+   "E1 (empirical, not proved). For |Q| = 8 and dim E = 8, with modules built from pieces of permutation modules, about 680 Y had both kernels and none had Da ≅ Db. The pairs always separated: d(Da) > d(Db) or |Z(Da)| > |Z(Db)|. Proposed NO lemma: d(Da) >= d(Db) + 1 in planeStrict."
+  ]
+ },
+ "witnessCheck": null
+}

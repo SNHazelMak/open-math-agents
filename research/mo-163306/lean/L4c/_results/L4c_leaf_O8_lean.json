@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O8",
+ "kind": "lean",
+ "result": {
+  "success": true,
+  "summary": "Proved leaf_O8 in lean/L4c/leaf_O8.lean. Full checker: RESULT rc=0 errors=0 sorries=19. Reduced proof also passed with zero sorries. Verified LF endings and byte-identical skeleton restoration outside the added helpers and assigned proof.",
+  "sorries_after": 19
+ }
+}

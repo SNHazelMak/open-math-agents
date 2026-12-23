@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O5d_2",
+ "kind": "lean",
+ "result": {
+  "success": true,
+  "summary": "Proved both leaf_O5d_1 and leaf_O5d_2 using the shared uniform plane-transport argument in lean/L4d/leaf_O5d_2.lean. Full checker: RESULT rc=0 errors=0 sorries=18. Both statements and all unrelated code are unchanged. Axiom checks confirmed neither proof depends on sorryAx.",
+  "sorries_after": 18
+ }
+}

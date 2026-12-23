@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O1",
+ "kind": "lean",
+ "result": {
+  "success": true,
+  "summary": "Proved leaf_O1 in lean/L4c/leaf_O1.lean. Full check.py validation returned rc=0, errors=0, sorries=19. Verified that only the assigned proof and its helpers differ from Skeleton.lean; all statements and other sorries are unchanged.",
+  "sorries_after": 19
+ }
+}

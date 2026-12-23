@@ -1,0 +1,5 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/fullLarge_gammaJ.g:18
+  for N in Filtered(nor,X->Index(G0,X)=2) do
+                                 ^^
+gammaJ screen [gamma tests, J tests] [ 16864, 67448 ] time 193125

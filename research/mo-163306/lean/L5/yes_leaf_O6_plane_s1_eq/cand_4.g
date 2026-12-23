@@ -1,0 +1,44 @@
+# Index four; marked roots including 1: [448, 448, 576, 576, 576].
+# Pc order: g1,g2,x,y,t,e,a,b1,b2,b,r,u,z1,z2.
+cand_4Mark := function()
+  local a,c,p,g,u,m,n;
+  a:=GeneratorsOfGroup(FreeGroup(14));
+  c:=SingleCollector(a,2);
+  SetPower(c,1,a[12]);
+  SetPower(c,3,a[9]);
+  SetPower(c,5,a[6]);
+  SetConjugate(c,8,1,a[8]*a[13]);
+  SetConjugate(c,8,4,a[8]*a[14]);
+  SetConjugate(c,8,5,a[8]*a[13]);
+  SetConjugate(c,9,2,a[9]*a[14]);
+  SetConjugate(c,9,4,a[9]*a[14]);
+  SetConjugate(c,9,5,a[9]*a[13]);
+  SetConjugate(c,7,3,a[7]*a[13]);
+  SetConjugate(c,7,4,a[7]*a[14]);
+  SetConjugate(c,7,5,a[7]*a[12]);
+  SetConjugate(c,7,6,a[7]*a[13]);
+  SetConjugate(c,10,3,a[10]*a[14]);
+  SetConjugate(c,11,4,a[11]*a[13]*a[14]);
+  SetConjugate(c,11,5,a[11]*a[14]);
+  SetConjugate(c,12,5,a[12]*a[13]);
+  SetConjugate(c,3,1,a[3]*a[11]);
+  SetConjugate(c,4,1,a[4]*a[10]*a[12]);
+  SetConjugate(c,3,2,a[3]*a[10]*a[12]);
+  SetConjugate(c,4,2,a[4]*a[10]*a[12]);
+  SetConjugate(c,4,3,a[4]*a[8]*a[9]*a[10]*a[12]);
+  SetConjugate(c,5,1,a[5]*a[7]*a[8]*a[10]);
+  SetConjugate(c,6,1,a[6]*a[12]*a[13]);
+  SetConjugate(c,5,2,a[5]*a[7]*a[11]);
+  SetConjugate(c,6,2,a[6]*a[12]*a[14]);
+  SetConjugate(c,5,3,a[5]*a[7]*a[8]);
+  SetConjugate(c,6,3,a[6]*a[12]*a[13]);
+  SetConjugate(c,5,4,a[5]*a[7]*a[8]*a[12]);
+  SetConjugate(c,6,4,a[6]*a[12]);
+  p:=GroupByRws(c);
+  g:=Pcgs(p);
+  u:=g{[7..14]};
+  m:=Subgroup(p,Concatenation(u,g{[1..4]}));
+  n:=Subgroup(p,Concatenation(u,g{[3..5]}));
+  return [p,m,n,[g[1],g[2],g[1]*g[2]*g[4]]];
+end;
+Candidate := function() return cand_4Mark()[1]; end;

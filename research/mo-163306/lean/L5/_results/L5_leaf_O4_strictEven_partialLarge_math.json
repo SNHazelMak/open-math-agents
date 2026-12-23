@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "math",
+ "gen": "1. **Proved:** I did not close `leaf_O4_strictEven_partialLarge`. I did prove one new sub-cell (call it \"Lemma CT\"): if `S_M/U` is cyclic of order at least 4, then `Ω₁(S_M)=U`, and every `b` with `2b ∈ 2S_M+U` lies in `E+S_M`. So the sub-cell (iii-cyc-β), where `S_M/U` is cyclic and `2B ⊆ 2S_M+U`, is **CLOSED**.\n2. **Reduced:** In (iii-cyc-α), where `2B ⊄ 2S_M+U`, I proved: `[B:B₀]=2` with `T≤B₀`; `M₀=C_M(S/U)` centralizes `S_M`; `[B,M₀]≤U`; `M/M₀` embeds in `(Z/2^m)^×`. This narrows the cell sharply but does not close it.\n3. **Open sub-branches (the split is exhaustive):** (i) and (ii) from L4b, unchanged; (iii-cyc-α); and (iii-nc), where `S_M/U` is not cyclic. The YES-side constraints are in draft §6. The lemma should also apply to the matching sub-cells of the fullLarge and partialOne leaves when `a>1` (draft §7).\n4. **GAP:** The lemma's group-theory claims, which do not use the E-lemma, held on all 33 cases found at orders 16, 32 and 64 (no FAIL). The order-128 run hit the 9-minute cap and is incomplete. Every case found was of type α, so the screen does not show whether (iii-cyc-α) is actually empty.\n5. **Failed:** I could not close (i), (ii), (iii-cyc-α) or (iii-nc). The draft is `research\\mo-163306\\lean\\L5\\leaf_O4_strictEven_partialLarge_draft.md`; the GAP script and output are `L5\\..._ct.g` and `.out`.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The cyclic-beta subbranch is fully proved and mechanically supported. The cyclic-alpha reduction needs two repairs: 4.5(a)'s exact congruence is not established, and 4.5(c) assumes M0>H without proof. The leaf remains open.",
+  "closed_subbranches": [
+   "iii-cyc-beta"
+  ],
+  "new_open_subbranches": [
+   "iii-cyc-alpha",
+   "iii-nc"
+  ]
+ }
+}

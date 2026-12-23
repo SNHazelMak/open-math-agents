@@ -1,0 +1,35 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:8
+  w:=List(subs,S->Size(S)*Size(Centralizer(G,S)));
+                                           ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:10
+  mem:=subs{Filtered([1..Length(subs)],i->w[i]=m)};
+                                          ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:10
+  mem:=subs{Filtered([1..Length(subs)],i->w[i]=m)};
+                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:11
+  K:=First(mem,S->ForAll(mem,T->IsSubset(T,S)));
+                         ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:12
+  H:=First(mem,S->ForAll(mem,T->IsSubset(S,T)));
+                         ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:13
+  minm:=Number(mem,S->Size(S)=2*Size(K));
+                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:14
+  idx2:=Number(mem,S->Size(S)=Size(H)/2);
+                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:15
+  cs:=Filtered(Elements(H),c->not c in K and c^2 in K and Index(H,Centralizer(H,c))=2);
+                                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:15
+  cs:=Filtered(Elements(H),c->not c in K and c^2 in K and Index(H,Centralizer(H,c))=2);
+                                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:15
+  cs:=Filtered(Elements(H),c->not c in K and c^2 in K and Index(H,Centralizer(H,c))=2);
+                                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L5/o6big_cdcount.g:15
+  cs:=Filtered(Elements(H),c->not c in K and c^2 in K and Index(H,Centralizer(H,c))=2);
+                                                                              ^
+tested 332 bad 0

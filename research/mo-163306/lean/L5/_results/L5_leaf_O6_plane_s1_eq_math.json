@@ -1,0 +1,21 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "math",
+ "gen": "The leaf is not fully closed: I proved two new reductions and split what remains into smaller open cells. Neither result has been reviewed yet. The GAP check of T1's key counting step passed (4580 cases, 0 failures).\n\n1. **Proved:** T1 shows that if H/A is cyclic then q = imageN = 4. This closes E2c and the cyclic parts of E2d and E4c. T2 shows that in image 2 we cannot have D ≤ H, which closes that sub-cell of E2b and E2d. E2b therefore needs [D:A] ≥ 4.\n2. **Image-2 structure:** in every image-2 cell, u ∈ B and at most one lift is odd. This splits each remaining image-2 cell into Case I (exactly one odd line) and Case II (all lines even).\n3. **Still open:** E4b (image 4, q = 4, A nonabelian, H/A ≅ C4), E4c with H/A noncyclic, E2b with [D:A] ≥ 4 in Cases I and II, and E2d with H/A noncyclic and D ⊄ H in Cases I and II.\n4. **Checks:** the GAP screen covered every abelian 2-group of order ≤ 64. The draft also lists the constraints a YES witness in E4b must satisfy and notes where T1 and T2 may transfer to other leaves.\n5. **Failed:** the full leaf, and E4b in particular. Prop 3 does not carry over when A is nonabelian.\n\nFiles are in `research\\mo-163306\\lean\\L5`:\n- `leaf_O6_plane_s1_eq_draft.md`\n- `o6eq_norm.g`\n- `o6eq_norm.out`",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "T1 is fully proved, so E2c, E2d-cyc and E4c-cyc are closed. T2's image-2 closure D≤H is true only after inserting that [B,y]=Z forces y odd when H=N_0; as written, step 5 does not prove it. Section 3's claim that steps 3–5 avoid D≤H is false, but Case I/II remains exhaustive from the at-most-one-odd-lift count. GAP screen rerun: tested 4580 fails 0. The leaf stays OPEN and the sorry stays.",
+  "closed_subbranches": [
+   "E2c: imageN=2, q=4, H/A cyclic",
+   "E2d-cyc: imageN=2, q≥8, H/A cyclic",
+   "E4c-cyc: imageN=4, q≥8, H/A cyclic",
+   "image-2 D≤H (E2b-DH and E2d-DH), closed only after the two-line [B,y]=Z repair"
+  ],
+  "new_open_subbranches": [
+   "E4b: imageN=4, q=4, A nonabelian, H/A≅C4",
+   "E4c-nc: imageN=4, q≥8, H/A noncyclic",
+   "E2b-I and E2b-II: imageN=2, q=4, H/A≅C2², [D:A]≥4, D≰H",
+   "E2d-I and E2d-II: imageN=2, q≥8, H/A noncyclic, D≰H"
+  ]
+ }
+}

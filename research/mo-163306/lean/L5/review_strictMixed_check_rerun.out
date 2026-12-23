@@ -1,0 +1,5 @@
+
+through 32 [planes, scalar, active4, activeK, central, rank1, movedPhi]=[ 1972, 16, 0, 26, 3260, 108, 12 ]
+through 64 [planes, scalar, active4, activeK, central, rank1, movedPhi]=[ 2372, 16, 0, 26, 3920, 120, 20 ]
+through 128 [planes, scalar, active4, activeK, central, rank1, movedPhi]=[ 5044, 16, 0, 50, 6176, 144, 20 ]
+full doubling [split, field]=[ 3, 1 ]; transvection [before,after]=[ 1, 1 ]

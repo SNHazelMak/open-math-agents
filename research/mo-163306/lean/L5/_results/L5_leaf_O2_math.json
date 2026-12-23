@@ -1,0 +1,19 @@
+{
+ "leaf": "leaf_O2",
+ "kind": "math",
+ "gen": "leaf_O2 is not proved. I closed one new family in branch (γ); the rest of (γ) is split into smaller open cells, and the other eight rows were not touched this round.\n\n1. **Proved:**\n   - **Lemma Ω_k^G:** if, for some k, the elements of order dividing 2^k in every G_i reach exactly the y-line Q_0 of G_i/B_i ≅ C2², we get a smaller witness. This generalises (β) from k = 1 to every k and closes the sub-case (γ1). The consolidated cell list also keeps (α), (β) and e′=3 with E ⊄ R as closed.\n   - **Lemma 2.1:** in R1.2a/R3.2a, with A* = H∩D: HD = K, [D:A*] = 2, P′ ≤ A*, and P/A* is abelian of order 32. It also gives the bound |P| ≥ 256 for any surviving witness.\n2. **Sketched, not proved:** that t² ∈ F (Lemma 2.1(3)), so that P/A* ≅ C4×C2³ and H/A* is elementary. It is marked for the reviewer. Parts of Corollary 2.2 (the squares facts) depend on it.\n3. **Open sub-branches** of (γ), at the least level k0 ≥ 2 where the G_i are reached outside B_i:\n   - (γ2a): a minimal-order element g outside K has g² ∈ F∖D.\n   - (γ2b): g² ∈ t²dA*.\n   - (γ3): the ξy-coset is hit in every G_i. The Ω_k argument fails here, because nothing shows that α preserves (X+Y)C.\n   - (γ4): the ξ- and y-lines swap between G_i, which forces c(dF) = c(tF) = 0.\n\n   Each of these is open for e′=4 and for e′=3 with E ≤ R.\n4. **GAP screen (orders 32/64):** Lemma 2.1 and the claim \"g ∉ K implies g² ∈ (N∩K)∖D\" held with 0 failures over 10,752 (marking, H) pairs at order 64 (order 32 was vacuous). (γ2b) never occurred, which supports the sketched step but does not prove it.\n5. **Not attacked:** rows R1.1, R1.2b, R1.3, R2.2, R2.3, R3.1, R3.2b, R3.3.\n\nThe draft also corrects the L4b \"equivalently\" sentence to χ(M)H = χ(N)H.\n\nFiles are in `lean\\L5`:\n- leaf_O2_draft.md\n- leaf_O2_screen.g\n- leaf_O2_screen.out",
+ "verdict": {
+  "verdict": "major",
+  "summary": "GAP rerun passed. Lemma 3.1 survives after replacing the false kernel-rule assertion with direct quotient transport. The structural sketches are repaired, excluding γ2b. The proposed residual split is not exhaustive, and §5 incorrectly discards eight untouched rows. The review supplies a corrected split and stronger orientation descent.",
+  "closed_subbranches": [
+   "R1.2a/R3.2a γ1",
+   "R1.2a/R3.2a γ2b",
+   "R1.2a/R3.2a aligned short-line orientations or a short-line-swapping automorphism"
+  ],
+  "new_open_subbranches": [
+   "Only ξy hit",
+   "One short class hit with mixed orientations, with or without ξy",
+   "Both short classes hit, with or without ξy"
+  ]
+ }
+}

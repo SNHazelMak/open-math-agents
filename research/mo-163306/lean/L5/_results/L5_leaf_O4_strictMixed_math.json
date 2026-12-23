@@ -1,0 +1,33 @@
+{
+ "leaf": "leaf_O4_strictMixed",
+ "kind": "math",
+ "gen": "Partial proof saved in `lean\\L5\\leaf_O4_strictMixed_draft.md`.  \n`fullEight`: excluded odd transvections, class above three, and five of nine doubling-rank pairs.  \nRemaining ranks: \\((0,0),(1,1),(2,1),(2,2)\\), with further index and action restrictions.  \n`fullLarge` and `partial`: binary action forces \\(a=k\\), class three and additional power constraints; other cases remain open.  \nGAP controls passed on 5,044 supplement markings plus targeted examples; no complete proof or counterexample.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "ACCEPT as a split. The leaf stays OPEN. Both GAP reruns reproduce every saved count. An independent F2 enumeration finds 3 split pencils and 1 field pencil, matching GAP [3,1]. Every claimed fullEight sub-cell closure was checked line by line and holds. This includes formula (S) and its consequence, the off-diagonal assertion, the (1,1) table with dρ=0, and the (2,1) displays. The injectivity steps rely on N/D being cyclic of order four, so t^2 is not in D. The draft cites only F13, the unconditional part of F5, c4 H2.1 via the L4b standing facts, and the accepted r6 fact C_P(N)=W. Nothing on a do-not-cite list is used, and the L4b square assertion is avoided. Minor issues with no effect on the verdict: conjugation factors are omitted, which is harmless because the outputs are central; one phrase in (2,1) is inverted ('gives z∉Q(N)' should read 'would give z∈Q(N)'); and the z∉Q+(N) proof contains an unnecessary case split, since [T0,P]≤Y. The fullLarge and partial cells get restrictions only.",
+  "closed_subbranches": [
+   "fullEight_transvection_moving_odd_action",
+   "fullEight_class_ge4",
+   "fullEight_(j2,r)=(0,1),(0,2),(1,0),(2,0)",
+   "fullEight_(1,1)_drho_ne0",
+   "fullEight_(1,1)_drho0_a8",
+   "fullEight_(1,2)",
+   "fullEight_(2,1)_a_gt_8",
+   "fullEight_(2,1)_a8_p_ne_v_pi_line",
+   "fullEight_(2,1)_a8_p_eq_v_pi_plane",
+   "fullEight_(2,2)_field_a8",
+   "fullEight_(2,2)_field_a_gt_8_z_in_Y",
+   "fullEight_(2,2)_split_b1c1_eq0_all_a"
+  ],
+  "new_open_subbranches": [
+   "fullEight_(0,0)_exponent_four",
+   "fullEight_(1,1)_drho0_a_gt_8",
+   "fullEight_(2,1)_a8_p_eq_v_pi_line",
+   "fullEight_(2,1)_a8_p_ne_v_pi_plane",
+   "fullEight_(2,2)_split_b1_eq_c1_eq1",
+   "fullEight_(2,2)_field_a_gt_8_z_notin_Y",
+   "fullLarge",
+   "partial"
+  ]
+ }
+}

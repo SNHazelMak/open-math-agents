@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O4_strictEven_partialOne",
+ "kind": "math",
+ "gen": "**Reduced, not solved.** Saved `lean/L5/leaf_O4_strictEven_partialOne_draft.md`.\nExcluded cyclic \\(Q\\) throughout; for \\(a=1\\), proved \\(\\exp C\\le4\\).\nResiduals: alpha0 (exponent 2 or 4), alpha1 (2), beta (4, faithful action), and aLarge.\nFor aLarge, \\(a\\ge n\\) forces \\([I:U]=n\\); \\(n=2\\) forces elementary \\(I\\).\nThirteen GAP screens completed. Informal arguments await independent review; no Lean changes.",
+ "verdict": {
+  "verdict": "major",
+  "summary": "Unsplit leaf stays open. Only aLarge with cyclic Q is fully proved. Cyclic Q at a=1, cyclic Q0, the a=n index bound, elementary Q, and the alpha1 exclusion are not proved. Skeleton.lean must keep the sorry.",
+  "closed_subbranches": [
+   "aLarge_Q_cyclic"
+  ],
+  "new_open_subbranches": [
+   "aOne_alpha_eps0",
+   "aOne_alpha_eps1",
+   "aOne_beta",
+   "aLarge_Q_noncyclic"
+  ]
+ }
+}

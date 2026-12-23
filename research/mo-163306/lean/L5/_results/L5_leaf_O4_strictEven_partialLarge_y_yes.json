@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 41.07,
+  "best_candidate": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306\\lean\\L5\\yes_leaf_O4_strictEven_partialLarge\\cand_1.g",
+  "summary": "No witness. Both natural families are blocked before the isomorphism test. An order-3 auto cycling the three involutions and fixing the C4 generator forces the complement to act trivially mod 2, so d(P)=d(N)+2, violating d(P)<=d(N) at every rank. Separately, a split extension of an abelian rank-3 module by C4xC2^2 cannot meet d(M)=d(N), d(N)>=4 and d(P)<=d(N) together: the mod-2 rank conditions contradict. So a witness needs nonabelian D or abelian D of rank >=4; the exponent-8 Heisenberg group (order 512) has no order-3 automorphism, and Q8^3 has centralizers too small for a commuting C4xC2^2 action.",
+  "no_side_lemmas": [
+   "Lemma A: In P = D rtimes (C4 x C2^2) with D abelian of rank 3, d(N)=4-r_T, d(M)=5-r_XY, d(P)=6-r_all. The conditions d(N)>=4, d(P)<=d(N) and d(M)=d(N) force r_T=0 and then both r_XY=1 and r_XY>=2, a contradiction. No split extension of an abelian rank-3 group by C4xC2^2 is a witness.",
+   "Lemma B: An order-3 auto cycling the three coordinates of D=(Z/2^k)^3, fixing t and cycling x->y->xy, forces every complement element to act by a polynomial in it, hence trivially mod 2. So r_T=r_XY=r_all=0 and d(P)=d(N)+2, violating d(P)<=d(N) for every rank. Exhaustive for k=3: all 32 order-4 elements of the commutant are ==I mod 2 and all 63 cycled order-2 complements have |M'|<=8.",
+   "Lemma C (extends the L4b log): with D abelian and t^2 in D the action of t has order dividing 2 and t^2 lies in Z(N) minus M; if Z(M)=Z(N) cap D then |Z(N)|=2|Z(M)|, so M is not isomorphic to N. Together with Lemma A this excludes every abelian rank-3 kernel, split or not."
+  ]
+ },
+ "witnessCheck": null
+}

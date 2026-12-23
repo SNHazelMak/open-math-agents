@@ -1,0 +1,15 @@
+{
+ "leaf": "leaf_O4_strictEven_fullLarge",
+ "kind": "math",
+ "gen": "I did not prove `leaf_O4_strictEven_fullLarge` for k ≥ 8; I split it into one closed cell and an open residual, written up in `lean\\L5\\leaf_O4_strictEven_fullLarge_draft.md`.\n\n1. **Proved (Lemma Γ, any k):** if some exterior b₀ ∈ B∖T has all r−1-fold commutators with N inside γ_r(N), for some 2 ≤ r ≤ class(N), then γ_r is the same subgroup in M, N and all three lines, giving descent and a contradiction. It needs only M = D·B with B abelian normal, so it also applies to the sibling leaves.\n2. **Also proved (Lemma Γ_J):** if some exterior b₀ is killed by the top L-commutator power of B, then γ_ℓ(M) = γ_ℓ(N) ≠ 1 (ℓ = length of B under L). Only the three lines still need to be shown to share this subgroup.\n3. **Open residual:** every exterior b keeps the r−1-fold commutators outside γ_r(N) for all r ≤ c (c = class(N)). §6 lists the exact constraints a witness here must meet, for the YES side.\n4. **Why the k = 4 proof stops at k = 8:**\n   - L3 §8 needs T₀/S of order ≤ 2, but it is k/2.\n   - The odd-element step and the flat-case rank table both depend on rank-2 coordinates.\n   - Inducting on k needs a subgroup common to M and N, and any nontrivial one is already a descent.\n5. **Failed:** the moving case for general k (the odd-element step) and the flat case with k ≥ 8. The two commutator identities behind Γ and Γ_J passed GAP screens on groups of order 32–128 (`L5\\fullLarge_gamma*.g` / `.out`, 0 failures).",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accept as a split only. Both GAP screens reproduced exactly. Lemma Γ closes its claimed subbranch, and Γ_J correctly gives a kernel-side reduction. The review corrects unsupported transfer, quotient-faithfulness, rank and flat-case remarks. The saturated residual remains open.",
+  "closed_subbranches": [
+   "k ≥ 8, Γ: some exterior b satisfies Δ_N^(c−1)b ⊆ γ_c(N), equivalently containment at some 2 ≤ r ≤ c"
+  ],
+  "new_open_subbranches": [
+   "k ≥ 8, saturated S: every exterior b satisfies Δ_N^(c−1)b ⊄ γ_c(N); Γ_J gives an additional reduction when a silent exterior lift exists"
+  ]
+ }
+}

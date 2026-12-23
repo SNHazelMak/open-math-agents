@@ -1,0 +1,9 @@
+{
+ "leaf": "leaf_O5b",
+ "kind": "lean",
+ "result": {
+  "success": false,
+  "summary": "Updated L4c/leaf_O5b.lean and addressed every reported error. Verified the unchanged statement, surrounding skeleton, LF endings and 19 remaining sorries. The final full checker run was still pending at the 70-minute deadline; rc=0 is unconfirmed.",
+  "sorries_after": 19
+ }
+}

@@ -14666,7 +14666,7 @@ private theorem mkBase (c : w.Branch 1 1) (hb : w.b = 2) (ind : w.Independent)
     · exact fun l => c.moving (le_inf (CD.topRule.inside_le _) (xm.trans l))
     · exact (relIndex_le_of_le_right (show X ≤ G₀ w from inf_le_right)
         (rel_ne_zero _ _)).trans_eq (w.index_line g).1
-  have md : val w.M = val w.D := by
+  have md : O4.mass w.M = O4.mass w.D := by
     have wall := L12.wall xd ix c.safe
       (show w.W ≤ centralizer (w.D : Set P) from fun _ hz =>
         centralizer_le inf_le_right (mem_B.mp hz).2.2)
@@ -14682,10 +14682,10 @@ private theorem mkBase (c : w.Branch 1 1) (hb : w.b = 2) (ind : w.Independent)
   have r := (O4.best w.D).enlarge (show w.D ≤ w.N from inf_le_right)
   rw [← md] at p
   rw [← nd] at r
-  have am := O4.upper p
-  have an := O4.upper r
-  have ce := O4.lower p.flip
-  have be := O4.lower r.flip
+  have am : w.HD ≤ w.HM := O4.upper p
+  have an : w.HD ≤ w.HN := O4.upper r
+  have ce : C w ≤ E w := O4.lower p.flip
+  have be : Bn w ≤ E w := O4.lower r.flip
   change w.HD.relIndex w.HM = 2 at q
   have ai : w.HD.relIndex w.HN = 2 := by
     apply Nat.eq_of_mul_eq_mul_left (Nat.card_pos (α := ↥w.HD))
@@ -15069,8 +15069,8 @@ private theorem evenBr (d : Base w) (hx : x ∈ w.N) (ex : x^2 ∈ w.M)
   rw [← sameBr (kd h hb)]
   exact bracket ha hb
 
-private theorem oddDiff (w : Witness P) (hx : x ∈ w.N) (ox : x^2 ∉ w.M)
-    (hy : y ∈ w.N) (oy : y^2 ∉ w.M) : (x⁻¹*y)^2 ∈ w.M := by
+private theorem oddDiff (w : Witness P) (ox : x^2 ∉ w.M)
+    (oy : y^2 ∉ w.M) : (x⁻¹*y)^2 ∈ w.M := by
   obtain ⟨f,_,kf⟩ := quotient_map w.M w.cyclic.some
   have a := mt (kf _).mp ox
   have b := mt (kf _).mp oy
@@ -15085,7 +15085,7 @@ private theorem oddBr (d : Base w) (hx : x ∈ w.N) (ox : x^2 ∉ w.M)
   have : (Bn w).Normal := CD.bottomRule.inside_normal _
   let D := zpowers (x⁻¹*y)
   have l : ⁅D,Bn w⁆ ≤ Fd w := by
-    obtain ⟨a,ha,h⟩ := sameEven d (w.N.mul_mem (w.N.inv_mem hx) hy) (oddDiff w hx ox hy oy)
+    obtain ⟨a,ha,h⟩ := sameEven d (w.N.mul_mem (w.N.inv_mem hx) hy) (oddDiff w ox oy)
     have sub : D ≤ w.D ⊔ w.HN := zpowers_le.mpr
       (by simpa using (w.D ⊔ w.HN).mul_mem (mem_sup_left ha) (mem_sup_right h))
     exact (commutator_mono sub le_rfl).trans
@@ -15156,7 +15156,7 @@ private theorem key (d : Base w) : ∃ k u z, Key w k u z := by
       ((move v (CD.topRule.inside_le _ hv) (evenHN d hv) vm).trans hz)
   · intro v hv n
     exact (sameBr (commutatorElement_eq_one_iff_mul_comm.mp (ev (v⁻¹*t)
-      (w.N.mul_mem (w.N.inv_mem hv) ht) (oddDiff w hv n ht to')))).trans zz
+      (w.N.mul_mem (w.N.inv_mem hv) ht) (oddDiff w n to')))).trans zz
 
 private theorem joinEl [Y.Normal] (a : El X) (b : El Y)
     (h : ∀ x ∈ X, ∀ y ∈ Y, Commute x y) : El (X ⊔ Y) := by
@@ -15571,7 +15571,7 @@ private theorem forceZ (d : Base w) (s : Key w k u z) {A : Subgroup P} (ma : Bes
     exact push v rv a ha h
 
 private theorem labelNe (d : Base w) (g : w.Intermediate G) (j : w.Intermediate J)
-    (gj : G ≠ J) (hx : x ∈ cdH G) (xn : x ∉ w.N) (hy : y ∈ cdH J) (yn : y ∉ w.N)
+    (gj : G ≠ J) (hx : x ∈ cdH G) (hy : y ∈ cdH J) (yn : y ∉ w.N)
     (ha : u ∈ w.W) (an : u ∉ C w) : ⁅x,u⁆ ≠ ⁅y,u⁆ := by
   intro diff
   have co : Commute (x⁻¹*y) u := by
@@ -15615,7 +15615,7 @@ private theorem initial (d : Base w) (s : Key w k u z)
   have nx := ext0 d g gn (CD.topRule.inside_le _ hx) xn
   have ny := ext0 d j jn (CD.topRule.inside_le _ hy) yn
   have eq := sameBr (cg0 d (diff0 d nx ny) (w.M.mul_mem (w.M.inv_mem xm) ym) s.kc s.ks)
-  refine ⟨_,_,xm,ym,labelNe d g j gj hx xn hy yn ha an,⟨k,s.kc,rfl,eq.symm⟩,?_,?_,?_⟩
+  refine ⟨_,_,xm,ym,labelNe d g j gj hx hy yn ha an,⟨k,s.kc,rfl,eq.symm⟩,?_,?_,?_⟩
   · obtain ⟨b,ib,jb,gb⟩ := horiz d g j gn jn gj
     exact ⟨b,ib.1,((label d g hx xn ha an ib.2).resolve_left (fun e => gb e.1)).2,
       fixed (kd hy jb)⟩

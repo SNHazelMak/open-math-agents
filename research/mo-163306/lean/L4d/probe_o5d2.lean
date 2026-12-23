@@ -1127,7 +1127,7 @@ private theorem cover (hb : w.b = 1) (hs : 2 ≤ w.s) (md : L15.mass w.D = L15.m
     L15.ranked_iso w.iso.some.symm (L15.rank_M w hb hs md (Nat.find_spec base))
   obtain ⟨r, bound, strict⟩ := rk
   have range (A E : Subgroup P) (a : L15.Opt w.D A E) :
-      1 ≤ r A E ∧ r A E < n := by
+      1 ≤ r A E ∧ r A E ≤ n := by
     have b := a.extend inf_le_right nd
     have bot : cdK w.N < A := by
       refine lt_of_le_of_ne b.bottom ?_
@@ -1169,7 +1169,7 @@ private theorem setup (c : w.Branch 1 1) (hb : w.b = 1) (plane : w.HM ⊔ w.N = 
   have nd := md.trans (L15.mass_iso w.iso.some)
   have a := (L15.biggest w.D).extend inf_le_left md
   have b := (L15.biggest w.D).extend inf_le_right nd
-  have km := a.swap.bottom.trans a.right
+  have km := a.swap.bottom.trans (L15.biggest w.D).right
   have p := (L15.retract_pair w hs (L15.biggest w.M) (Or.inr plane) (Or.inl km)).1
   have meet : w.HM ⊓ w.D = w.HD :=
     le_antisymm (le_sup_left.trans p.top) (le_inf a.top (L15.biggest _).left)
@@ -1193,9 +1193,8 @@ private theorem middle_lt : w.HD < w.HN ⊓ w.D := by
   rw [d.meet, O4.idx4 d.plane (best w.M).left, CD.topRule.card_inside w.iso.some] at h
   rw [k] at j
   refine ⟨le_inf d.hdN (best _).left, fun l => ?_⟩
-  have := card_le_of_le l
-  have := Nat.card_pos (α := w.HD)
-  omega
+  have lt := Nat.mul_lt_mul_of_pos_left (show 2 < 4 by decide) (Nat.card_pos (α := w.HD))
+  exact lt.not_ge ((h.trans j.symm).le.trans (Nat.mul_le_mul_right 2 (card_le_of_le l)))
 
 private theorem out : ¬ w.HN ≤ w.D := by
   intro l
@@ -1237,6 +1236,7 @@ private theorem pigeon {I Q : Type} [Finite Q] (p q : I → Q)
     have e : a = b := Subtype.ext (ha.trans (h.trans hb.symm))
     rw [← hx, ← hy, e]
 
+omit [Finite P] in
 private theorem send_mono (e : X ≃* Y) (h : A ≤ T) : send e A ≤ send e T :=
   map_mono (subgroupOf_mono _ h)
 
@@ -1372,7 +1372,8 @@ end Data
 
 private theorem sqdiff (Z : Subgroup P) [Z.Normal] (x z : P) (hz : z ∈ Z) :
     (x^2)⁻¹ * (x*z)^2 ∈ Z := by
-  rw [show (x^2)⁻¹ * (x*z)^2 = (x⁻¹*z*(x⁻¹)⁻¹)*z by group]
+  rw [show (x^2)⁻¹ * (x*z)^2 = (x⁻¹*z*(x⁻¹)⁻¹)*z by
+    simp only [pow_two, mul_inv_rev, inv_inv, mul_assoc, inv_mul_cancel_left]]
   exact Z.mul_mem (Subgroup.Normal.conj_mem inferInstance _ hz _) hz
 
 -- X = D_i, F = F_i.  At i = 0 use Z = H_M; subsequently Z = F_{i-1}.
@@ -1475,7 +1476,8 @@ private theorem step (s : State w e X Z F L) :
       rw [map_mul, coe_mul]
       exact (send e X ⊔ w.HD : Subgroup P).mul_mem (mem_sup_left ⟨x, hx, rfl⟩)
         (hn ((Escape.rule_mem CD.topRule e z).mpr (s.zh hz)))
-    exact (by simpa using (send e X ⊔ w.HD : Subgroup P).mul_mem h (mem_sup_right he))
+    simpa only [mul_inv_cancel_left] using
+      (send e X ⊔ w.HD : Subgroup P).mul_mem h (mem_sup_right he)
   obtain ⟨op, el⟩ := d.advance e s.opt s.el s.shift
   refine ⟨⟨op, el, sup_le_sup_left (send_mono e s.shift) _, inf_le_left,
     inf_le_inf_left _ (send_mono e s.dec), fa.trans d.hdM, ?_, inf_le_right, ?_, ?_⟩, ?_⟩
@@ -1490,7 +1492,7 @@ private theorem step (s : State w e X Z F L) :
     have xd : x ∈ w.D := (w.D.mul_mem_cancel_right ((best _).left hz)).mp
       (eq'.symm ▸ s.xd hy)
     have xx := s.dec ⟨xd, hx⟩
-    have zx := (X.mul_mem_cancel_left xx).mp (eq'.symm ▸ (show (y : P) ∈ X from hy))
+    have zx := (X.mul_mem_cancel_left xx).mp (show x * z ∈ X by rw [eq']; exact hy)
     let u : w.M := ⟨x, xd.1⟩
     let v : w.M := ⟨z, (s.xd zx).1⟩
     refine ⟨u, v, ⟨xd, hx⟩, s.meet.le ⟨zx, hz⟩, ?_⟩

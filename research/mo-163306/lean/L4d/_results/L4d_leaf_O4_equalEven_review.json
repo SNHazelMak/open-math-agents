@@ -1,0 +1,25 @@
+{
+ "leaf": "leaf_O4_equalEven",
+ "kind": "review",
+ "verdict": {
+  "verdict": "major",
+  "summary": "The draft is complete (871 lines) and does not claim to close leaf_O4_equalEven. It proves several cuts and splits the rest into six residual rows. All of its scripts (tensor.py, tensor.g, check.g, rows.g, uniform.g) exit 0 and reproduce every number in the draft; my own script also tested the §3 norm bound without finding a counterexample. Every citation is allowed (c4 H2.1/H2.3, F13/F15/F17, the L2 setup, the L3 repairs, equalMixed kappa=1), and nothing on the do-not-cite lists is used. Every proof in §§2-8 is correct. The issues are minor and presentational: the H2.3 cover exclusion is re-proved for a section rather than cited literally, a wording slip in §3b ('jX outside L/X') is harmless because §1 rules that case out, F13 is used in its preserved-subgroup form, and §7 is ordered awkwardly. The partial closures are accepted, but the leaf stays open with the six residual rows. Review written to lean/L4d/leaf_O4_equalEven_review.md.",
+  "closed_subbranches": [
+   "a>1 with L/X cyclic (so A is noncyclic in every surviving row)",
+   "a=2 with H/X or J/X non-elementary",
+   "§4 power-cut rows, including EE1 with A cyclic",
+   "EE1 (a=1) with [I:U]<=2, including nonabelian X",
+   "a=2, e=4 with any failure of [C,H]<=U, [B,J]<=U, [C,P]<=R or 2C<=R, or with |[C,H]|=4",
+   "a=2, e=4, |[C,N]|=4 with P_0=P_1, or |[C,H]| not in {16,32}, or b_0=8, or [X,H] a cover",
+   "every row without a paired first exit (closes by descent)"
+  ],
+  "new_open_subbranches": [
+   "EE1r: a=1, [I:U]>=4, §4 power containment fails for every k, A noncyclic, paired exit",
+   "EE2s: a=2, e=4, |[C,N]|=4, |[C,H]| in {16,32}, b_0=4, P_0∩P_1=<alpha>, §6 inclusions, paired exit",
+   "EE2t: a=2, e=4, |[C,N]|>=8, |[C,H]|>=8, §6 inclusions, paired exit",
+   "EE2l: a>=4, e=2a, L/X noncyclic, paired exit",
+   "EE3s: a=2, e>4, H/X and J/X elementary, paired exit",
+   "EE3l: a>=4, e>2a, L/X noncyclic, paired exit"
+  ]
+ }
+}

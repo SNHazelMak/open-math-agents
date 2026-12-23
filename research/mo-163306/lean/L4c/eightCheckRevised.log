@@ -1,0 +1,599 @@
+3645:5: warning: Variable name `plane` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plane
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+4259:5: warning: Variable name `plane` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plane
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+4263:8: warning: declaration uses `sorry`
+4344:8: warning: declaration uses `sorry`
+4814:8: warning: declaration uses `sorry`
+5066:58: warning: Variable name `moves` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _moves
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5067:40: warning: Variable name `lo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5068:5: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5233:68: warning: Variable name `moves` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _moves
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5234:5: warning: Variable name `allP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _allP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5234:40: warning: Variable name `lo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5235:38: warning: Variable name `na` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _na
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5404:13: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+5404:21: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+6012:72: warning: Variable name `moves` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _moves
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+6013:40: warning: Variable name `lo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+6014:38: warning: Variable name `na` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _na
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+6014:58: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+6270:34: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+6590:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.cdCut`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+7167:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.twoCoset`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+7218:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.conjDiff`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+7449:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+8883:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.MixedTwo.two_cosets`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+8936:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+8991:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.MixedTwo.restrictChain`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+9545:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+9567:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+9587:25: warning: Variable name `w` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+9649:29: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+9695:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4Two.z_send`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+9803:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4Two.prod_two`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+10429:5: warning: Variable name `plane` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plane
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+10429:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+10796:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+10817:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.SF4.card`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+10820:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.SF4.cut`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+10993:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.SF4.off`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+11140:31: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+11416:22: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+11432:29: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+11902:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+11910:8: warning: declaration uses `sorry`
+11915:8: warning: declaration uses `sorry`
+11980:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+12044:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+12412:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+12662:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.Eight.rotate`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+12816:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.Eight.fixing_iff`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+13376:5: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+13506:25: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+13559:23: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+14438:72: error: Invalid projection: Projection operates on types of the form `C ...` where C is a constant. The expression
+  hf
+has type
+  (toSubmonoid ?m.119).toSubsemigroup.1 x✝
+which does not have the necessary form.
+14526:51: error: unsolved goals
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+g : P
+d : Data w
+gm : g ∈ w.M
+gn : g ^ 2 ∉ w.HM
+t : P
+tn : t ∈ w.N
+nt : t ^ 2 ∉ w.M
+h : t ^ 2 ∉ cent (T w)
+m : P
+mm : m ∈ w.M
+c : P
+hc : c ∈ C w
+e : m * c = t ^ 2
+cc : c ∈ cent (T w)
+mv : m ∉ V w
+notF : ¬w.M ≤ F₀ w
+v : V w ≤ w.M
+f : ⁅w.M, ⊤⁆ ≤ fixedPlane w.M (V w) ∧ (V w).relIndex (fixedPlane w.M (V w)) ≠ 1
+idx : (V w).relIndex (fixedPlane w.M (V w)) = 2
+mf : m ∈ F₀ w
+x : P
+xm : x ∈ w.M
+xv : ⁅t, x⁆ ∉ V w
+xf : ⁅x, t⁆ ∈ fixedPlane w.M (V w)
+k : m * ⁅x, t⁆⁻¹ ∈ V w
+A : Subgroup P := cent (T w)
+q : P →* P ⧸ A := QuotientGroup.mk' A
+u : q m = q ⁅x, t⁆
+z : q (t ^ 2) = q m
+⊢ (t * x) ^ 2 = t * x * t * x
+14813:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+14899:62: error: Tactic `contradiction` failed
+
+case inl.inl
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+b g : P
+d : Data w
+gm : g ∈ w.M
+gn : g ^ 2 ∉ w.HM
+t : P
+nt : t ^ 2 ∉ w.M
+ct : t ^ 2 ∈ cent (T w)
+bb : b ∈ B₀ w
+bn : b ∉ w.N
+tb : ⁅t, b⁆ ∈ w.U
+k : ∀ a ∈ S w, ∃ m ∈ F₀ w, a * ⁅m, b⁆⁻¹ ∈ w.U
+y : ∀ {a : P}, a ∈ S w → ⁅t, a⁆ ∈ D₀ w b
+z : ∀ {u : P}, u ∈ w.U → ⁅t, u⁆ = 1 ∨ ⁅t, u⁆ = ⁅t ^ 2, b⁆
+ne : ¬Z w ≤ D₀ w b
+a : P
+ha : a ∈ B₀ w
+na : ⁅g ^ 2, a⁆ ∉ D₀ w b
+sq : a ^ 2 ∈ w.U ∨ b ^ 2 ∈ w.U
+an : a ∉ w.N
+l : ⁅t, a⁆ ∈ S w
+m : P
+mf : m ∈ F₀ w
+u : ⁅t, a⁆ * ⁅m, b⁆⁻¹ ∈ w.U
+eq : ⁅t, a⁆ ^ 2 = ⁅m, b⁆ ^ 2
+dy : ⁅m, b⁆ ^ 2 ∈ D₀ w b
+vb : ⁅t, m⁆ ∈ V w
+mc : ⁅m, ⁅t, a⁆⁆ ∈ D₀ w b
+hv : ⁅t, m⁆ ∈ w.HM
+tm : ⁅t, ⁅m, b⁆⁆ = 1
+e2 : ⁅t ^ 2, b⁆ ^ 2 = 1
+h : ⁅t, ⁅t, a⁆⁆ = 1
+s : ⁅t, a⁆ ^ 2 = 1
+i : 1 ^ 2 ≠ 1
+⊢ 1 ^ 2 = ⁅t ^ 2, b⁆
+14905:17: error: failed to synthesize instance of type class
+  InvMemClass (Submonoid P) P
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+15058:21: error: Application type mismatch: The argument
+  va
+has type
+  ↑a ∈ V w
+but is expected to have type
+  ↑(f a) ∈ w.N ∧ ↑(f a) ∈ cent ⁅w.N, cdK w.N⁆
+in the application
+  cv.mp va
+15087:37: error: Application type mismatch: The argument
+  hx
+has type
+  x ∈ w.N
+but is expected to have type
+  ↑m ∈ ↑w.M.toSubmonoid
+in the application
+  And.intro hx
+15107:8: warning: automatically included section variable(s) unused in theorem `_private.0.OMA.Sk163306.O4.Eight.diffIff`:
+  [Finite P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+15281:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  cdK G
+in the target expression
+  ↑(f.symm ((inclusion l) y)) ∈ CD.bottomRule.inside G ↔ ↑((inclusion l) y) ∈ CD.bottomRule.inside X
+
+P : Type
+inst✝¹ : Group P
+inst✝ : Finite P
+w : Witness P
+g : P
+d : Data w
+gm : g ∈ w.M
+gn : g ^ 2 ∉ w.HM
+v : P
+h : Test w v
+a : P
+ba : a ∈ B₀ w
+an : a ∉ w.N
+bad : ∀ y ∈ C w, ⁅v, y⁆ = ⁅a, y⁆ → y ∈ A₀ w
+b : P
+bb : b ∈ B₀ w
+bn : b ∉ w.N
+good : ∃ y ∈ C w, y ∉ A₀ w ∧ ⁅v, y⁆ = ⁅b, y⁆
+G : Subgroup P
+hg : w.Intermediate G
+ag : a ∈ G
+X : Subgroup P
+hx : w.Intermediate X
+bx : b ∈ X
+f : ↥G ≃* ↥X := ⋯.some
+m : ↥G := ⟨a⁻¹ * v, ⋯⟩
+x : P := ↑(f m)
+e : ↑(f m) ∈ X ∧ ↑(f m) ∈ cent ⁅X, SF4.C w⁆ ↔ ↑m ∈ G ∧ ↑m ∈ cent ⁅G, SF4.C w⁆
+fx : x ∈ cent ⁅X, C w⁆
+lt : A₀ w < fixedAt w ↑(f m)
+l : fixedAt w x ≤ X
+p : ↥(fixedAt w x) →* ↥G := f.symm.toMonoidHom.comp (inclusion l)
+y : ↥(fixedAt w x)
+u : ↑(f.symm ((inclusion l) y)) ∈ CD.bottomRule.inside G ↔ ↑((inclusion l) y) ∈ CD.bottomRule.inside X
+⊢ ↑(p y) ∈ A₀ w
+15294:60: error: Application type mismatch: The argument
+  e
+has type
+  φ y = φ z
+but is expected to have type
+  p y = p z
+in the application
+  congrArg Subtype.val e
+15295:44: error: Application type mismatch: The argument
+  MulEquiv.injective f.symm a
+has type
+  (inclusion l) y = (inclusion l) z
+but is expected to have type
+  y = z
+in the application
+  congrArg Subtype.val (MulEquiv.injective f.symm a)
+15313:8: warning: declaration uses `sorry`
+15319:8: warning: declaration uses `sorry`
+15325:8: warning: declaration uses `sorry`
+15341:8: warning: declaration uses `sorry`
+15415:53: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+15416:5: warning: Variable name `plane` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plane
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+15416:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+16076:8: warning: declaration uses `sorry`
+16082:53: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+16083:5: warning: Variable name `plane` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plane
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+16083:30: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+16083:45: warning: Variable name `middle` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _middle
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+16112:8: warning: declaration uses `sorry`
+16171:8: warning: declaration uses `sorry`
+16177:8: warning: declaration uses `sorry`
+16356:35: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+16356:54: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+17231:5: warning: Variable name `indep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _indep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+17406:5: warning: Variable name `indep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _indep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+17427:8: warning: declaration uses `sorry`
+17464:42: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+18387:5: warning: Variable name `indep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _indep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+18392:8: warning: declaration uses `sorry`
+18397:8: warning: declaration uses `sorry`
+18402:8: warning: declaration uses `sorry`
+18424:8: warning: declaration uses `sorry`
+19158:25: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+19242:53: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+19243:5: warning: Variable name `common` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _common
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+19243:25: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+19243:40: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+19248:8: warning: declaration uses `sorry`
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+warning: declaration uses 'sorry'
+RESULT rc=1 errors=9 sorries=19

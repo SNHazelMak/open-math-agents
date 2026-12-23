@@ -1,0 +1,17 @@
+{
+ "leaf": "leaf_O6_line_evenEven_s1_big",
+ "kind": "math",
+ "gen": "1. **Proved:** not the whole leaf. The hinted route (\"exterior involutions all on one line\") is moot here, because L3 §6 gives every line an exterior largest elementary subgroup, so all three lines carry exterior involutions.\n2. **New invariant:** a lemma on the smallest non-trivial Chermak–Delgado members, which counts them as B_v⟨c⟩ with |H_v:C(c)| = 2. GAP passed it on all 65 groups of orders 16 and 32; the order-64 run hadn't finished. The draft also adds three elementary facts on where involutions lie and how many there are.\n3. **Closed sub-cell:** imgMixed ∧ Sat. The count of such members inside E is 2, 2, 1 across the three lines, which forces n_out(i) = n_out(0)+1 = n_out(j)+1, impossible under Sat.\n4. **Still open:**\n   - imgMixed.extraMember: G_i has an extra member B_i⟨c⟩ with c ∈ (A∖E) ∪ eA, |H:C_H(c)| = 2 and c² ∈ B_i.\n   - imgEven.Sat*: a ∉ ⟨z_0⟩, c_l ∈ a+⟨z_l⟩ for l = 1, 2, and g(Y) ⊄ T_N.\n   - imgEven.nonSat: some n_out(v) > 0.\n5. **Failed:** I found no isomorphism-invariant way to pick out E (or A) inside G_v; that would close imgMixed outright. Draft: `research\\mo-163306\\lean\\L5\\leaf_O6_line_evenEven_s1_big_draft.md`.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The claimed imgMixed ∧ Sat closure is valid; the leaf remains open. Both GAP scripts passed (65 and 332 groups), as did 2,940 independent local models. The review corrects nonessential errors in F2, F3, the commutator-rank explanation, module transport and sibling transfer. The extra mixed CD member can be chosen elementary abelian.",
+  "closed_subbranches": [
+   "imgMixed ∧ Sat; more generally imgMixed with n_out(i)=0"
+  ],
+  "new_open_subbranches": [
+   "imgMixed.extraMember: n_out(i)=n_out(0)+1=n_out(j)+1, with an extra involutory generator in H minus E",
+   "imgEven.Sat*: all outside counts zero, with Proposition 3.3 constraints",
+   "imgEven.nonSat: at least one positive outside count"
+  ]
+ }
+}

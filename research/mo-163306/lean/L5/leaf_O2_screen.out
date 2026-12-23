@@ -1,0 +1,6 @@
+
+
+order 32 cumulative (markings,H-checks,T4-elements,T4-sq-not-in-F-minus-D(info),bad) = [ 112, 0, 0, 0, 0 ]
+order 64 cumulative (markings,H-checks,T4-elements,T4-sq-not-in-F-minus-D(info),bad) = [ 4032, 10752, 114688, 0, 0 ]
+DONE bad=0
+

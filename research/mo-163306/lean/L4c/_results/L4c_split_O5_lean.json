@@ -1,0 +1,9 @@
+{
+ "leaf": "split_O5",
+ "kind": "lean",
+ "result": {
+  "success": true,
+  "summary": "Verified the recovered L4c\\split_O5.lean with check.py: rc=0, errors=0, sorries=19. Only the split_O5 proof and its helpers differ from Skeleton.lean. All statements and other proofs are unchanged; line endings are LF.",
+  "sorries_after": 19
+ }
+}

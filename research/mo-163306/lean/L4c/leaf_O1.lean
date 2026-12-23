@@ -4342,6 +4342,7 @@ private theorem middle_lt : w.HD < w.HN ⊓ w.D := by
   have k : w.D.relIndex w.HN = 2 := by rw [← relIndex_sup_right]; exact d.middle
   rw [d.meet, i, CD.topRule.card_inside w.iso.some] at h
   rw [k] at j
+  have sizes : Nat.card w.HD * 4 = Nat.card ↥(w.HN ⊓ w.D) * 2 := h.trans j.symm
   refine ⟨le_inf d.hdN (best _).left, fun l => ?_⟩
   have := card_le_of_le l
   have := Nat.card_pos (α := w.HD)
@@ -4562,7 +4563,7 @@ end Data
 
 private theorem sqdiff (Z : Subgroup P) [Z.Normal] (x z : P) (hz : z ∈ Z) :
     (x^2)⁻¹ * (x*z)^2 ∈ Z := by
-  rw [show (x^2)⁻¹ * (x*z)^2 = (x⁻¹*z*(x⁻¹)⁻¹)*z by group]
+  rw [show (x^2)⁻¹ * (x*z)^2 = (x⁻¹*z*(x⁻¹)⁻¹)*z by rw [pow_two, pow_two]; group]
   exact Z.mul_mem (Subgroup.Normal.conj_mem inferInstance _ hz _) hz
 
 -- X = D_i, F = F_i.  At i = 0 use Z = H_M; subsequently Z = F_{i-1}.
@@ -4665,7 +4666,8 @@ private theorem step (s : State w e X Z F L) :
       rw [map_mul, coe_mul]
       exact (send e X ⊔ w.HD : Subgroup P).mul_mem (mem_sup_left ⟨x, hx, rfl⟩)
         (hn ((Escape.rule_mem CD.topRule e z).mpr (s.zh hz)))
-    exact (by simpa using (send e X ⊔ w.HD : Subgroup P).mul_mem h (mem_sup_right he))
+    simpa only [mul_inv_cancel_left] using
+      (send e X ⊔ w.HD : Subgroup P).mul_mem h (mem_sup_right he)
   obtain ⟨op, el⟩ := d.advance e s.opt s.el s.shift
   refine ⟨⟨op, el, sup_le_sup_left (send_mono e s.shift) _, inf_le_left,
     inf_le_inf_left _ (send_mono e s.dec), fa.trans d.hdM, ?_, inf_le_right, ?_, ?_⟩, ?_⟩
@@ -4677,10 +4679,11 @@ private theorem step (s : State w e X Z F L) :
   · intro t ht
     obtain ⟨_, ⟨y, hy, rfl⟩, a, ha, eq⟩ := mem_sup_of_normal_right.mp (onto ht)
     obtain ⟨x, hx, z, hz, eq'⟩ := mem_sup_of_normal_right.mp (onto (s.xd hy).2)
+    change x * z = (y : P) at eq'
     have xd : x ∈ w.D := (w.D.mul_mem_cancel_right ((best _).left hz)).mp
       (eq'.symm ▸ s.xd hy)
     have xx := s.dec ⟨xd, hx⟩
-    have zx := (X.mul_mem_cancel_left xx).mp (eq'.symm ▸ (show (y : P) ∈ X from hy))
+    have zx : z ∈ X := (X.mul_mem_cancel_left xx).mp (by rw [eq']; exact hy)
     let u : w.M := ⟨x, xd.1⟩
     let v : w.M := ⟨z, (s.xd zx).1⟩
     refine ⟨u, v, ⟨xd, hx⟩, s.meet.le ⟨zx, hz⟩, ?_⟩

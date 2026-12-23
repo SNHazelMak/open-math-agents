@@ -1,0 +1,28 @@
+{
+ "leaf": "leaf_O7",
+ "kind": "math",
+ "gen": "Partial proof saved in `lean\\L5\\leaf_O7_draft.md`; O7 remains open.\nClosed IIb-1, IIb-2, all \\(q_0=4\\), and aligned \\(b_0=4\\).\nRepaired L4b and strengthened Case I’s second-centre restrictions.\nRemaining: I.low, I.in, I.out for both λ values; IIa.large and IIb-3.\nGAP local checks passed; scripts and outputs saved alongside the draft.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "Leaf O7 is still open; the draft itself says it is only partial. I re-ran all three GAP scripts: no assertion fired, and the output matches the saved .out files and the draft's §8. Lemma E, Theorem B (IIb-1 and IIb-2), §5 IIa (q0=4 and b0=4) and Theorem C (IIb-3 with q0=4) are correct step by step. Every citation is proved in CONTEXT.md and none is on a do-not-cite list. One gap: in Case I Claim I, the 'Z<=T1' paragraph asserts 'Z∩Y is a line', which fails when Y=f(Z)=Z. In that subcase T1∩Z=Z, so T1∩Z=1 is not proved. Repair: the rule X -> [E(X), ∩ index-two CD members] gives Z on M, N and G_v and is fixed by f, so single-isomorphism descent through central Z contradicts minimality. Every other claimed closure is valid. Full audit in lean/L5/leaf_O7_review.md.",
+  "closed_subbranches": [
+   "O7.II.any-full (Lemma E)",
+   "O7.IIb-1",
+   "O7.IIb-2 (b0=2 entire)",
+   "O7.IIa.q0=4",
+   "O7.IIa.b0=4",
+   "O7.IIb-3.q0=4 (Thm C)",
+   "O7.I.Efull ([E(M):E(M)∩D]=4, Lemma E)",
+   "O7.I.e2.EGv!=EN",
+   "O7.I.e2.f(w)inD",
+   "O7.I.e2.T1∩Z!=1 (after the Y=Z repair)"
+  ],
+  "new_open_subbranches": [
+   "O7.I.low (λ=2,4: e=2, z∉Z, E(G_v)=E(N), T1∩Z=1, f(w)∉D, dim R>=4)",
+   "O7.I.in (e>=3, z∈Z, not allz)",
+   "O7.I.out (e>=3, z∉Z)",
+   "O7.IIa.large (p=1, b0>=8, 8<=q0<=2b0)",
+   "O7.IIb-3 (p>=2, b0>=4, 8<=q0<=2b0)"
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+
+Case IIb-1 norm rows 896
+small-bottom norm and interchange rows 64
+derived size formula [sections,elements] [ 598, 36544 ]
+quotient order 4 marked independent pairs 0
+quotient order 8 marked independent pairs 48
+quotient order 16 marked independent pairs 704
+quotient order 32 marked independent pairs 7418
+Case IIa [jointly injective, mixed] [ 3906, 42 ]
+Case I rank 3 [restriction rows, point tests] [ 24, 576 ]
+Case I rank 4 [restriction rows, point tests] [ 360, 17280 ]
