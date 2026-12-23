@@ -1,6 +1,6 @@
 # mo-128865: amenable groups with cyclic centralizers. Learnings
 
-Status: **paused after triage (no-go)**. Last literature check: 2026-12-22.
+Status: **paused after triage (no-go)**. Last literature check: 2026-12-23.
 
 ## Phase 0 (2026-12-22)
 - Freshness: `proofs/mo-128865.lean` returned 404 (open) and the control returned 200. The detail API shows `solution: null`.
