@@ -1,0 +1,5 @@
+k range 700000 850000 DMAX 10^26 steps cap 400
+first-hit index histogram {'None': 148143, '2': 1772}
+orbits that hit the step cap before DMAX: 0
+hits at index != 2: []
+time 290.8 s

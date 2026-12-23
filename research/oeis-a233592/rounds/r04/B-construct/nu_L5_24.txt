@@ -1,0 +1,1 @@
+L=5, b_1..b_{L-1} <= 24 (t unrestricted): 5143 ordered (i)-solutions; unit branches by n: {1: 5132, 2: 10, 3: 1}; NON-UNIT: 0   time 1206.9s

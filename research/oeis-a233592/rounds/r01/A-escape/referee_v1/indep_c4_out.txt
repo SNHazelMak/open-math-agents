@@ -1,0 +1,9 @@
+Q = 10000 {'escape': 87248, 'lower': 362}
+c<=7: {(3, 'escape'): 826, (5, 'escape'): 532, (6, 'escape'): 808, (7, 'escape'): 396}
+lower: min c = 8
+lower with c^2 | q+4: []
+lower with odd prime power c: []
+lower with w <= 3j: []
+lower max index: 2
+lower tail p < 2q/5 always: True
+first few lower: [(12, 8, 3, 1, 2, 2, 6, False, False), (32, 24, 2, 1, 2, 4, 10, False, False), (32, 24, 2, 2, 2, 4, 20, False, False), (45, 21, 5, 1, 2, 16, 5, False, False), (45, 21, 5, 2, 2, 16, 10, False, False), (45, 21, 5, 3, 2, 16, 15, False, False), (45, 21, 5, 4, 2, 16, 20, False, False), (50, 30, 3, 1, 2, 2, 22, False, False)]

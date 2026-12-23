@@ -1,0 +1,8 @@
+('real', 'checked') 217800
+('real', 'denominator only') 673
+('real', 'mixed') 176490
+('real', 'nonintegral') 196172
+('real', 'row only') 19009
+('scaled', 'checked') 515
+('scaled', 'nonintegral') 33
+('scaled', 'row only') 33

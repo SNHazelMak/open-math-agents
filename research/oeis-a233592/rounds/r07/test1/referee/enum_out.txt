@@ -1,0 +1,7 @@
+L 4 BMAX 40 tails 2972
+L 5 BMAX 12 tails 699
+L 6 BMAX 7 tails 326
+L 7 BMAX 5 tails 174
+{'tails': 7715, 'unit e=1': 7694, 'unit e=2': 19, 'unit e=3': 2}
+nonunit words: []
+violations: 0

@@ -1,0 +1,5 @@
+Pell-side events 6304 formula exact 6304 beta integral 0
+L 5 events 775 beta denominators min/median/max 55 15485278 21575555435209
+L 6 events 5524 beta denominators min/median/max 649 1908081125001 5672584332067464009
+L 7 events 4 beta denominators min/median/max 21628357411 11235477530448 95054829422132822
+L 9 events 1 beta denominators min/median/max 592605 592605 592605

@@ -1,0 +1,3 @@
+third-power algebra (flint, independent): OK
+offset-two partial data (e<=40): {'eq': 0, 'lt': 0, 'lt_rad': 0}
+small box total/first/both: 1991734 4344 0

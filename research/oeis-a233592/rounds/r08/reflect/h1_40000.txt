@@ -1,0 +1,3 @@
+qmax 40000 odd-ray cases 334 even-ray cases 41 viol 0 []
+best odd (Fraction(67628, 15), 1152, 21, [29, 44, 53, 68, 476])
+best even (Fraction(605925892, 261), 841, 24, [53, 66, 79, 88, 299, 1495])

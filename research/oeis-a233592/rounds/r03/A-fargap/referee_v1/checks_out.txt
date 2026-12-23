@@ -1,0 +1,73 @@
+--- C9 polynomial bounds
+row R=10/3 L=169/50 d=137/50 k0=5
+  P(k0) = -17*q**2/75 + 217*q/3 + 200 | bound ok: True
+  P(q/L-2) cubic coeff -41/85683 quad 14843929/4284150 lin -17366/2535 const 40/3 | bound ok: True
+  convex in B (coef of B^2): 2*q + 20/3
+   v=2 B=3: P=-2*q**2 + 24*q + 80 ; <= -2q^2+60q+210 for q>=10000: True
+   v=2 B=4: P=-10*q**2/3 + 40*q + 400/3 ; <= -2q^2+60q+210 for q>=10000: True
+   v=2 B=5: P=-14*q**2/3 + 60*q + 200 ; <= -2q^2+60q+210 for q>=10000: True
+row R=7/2 L=169/50 d=29/10 k0=5
+  P(k0) = -q**2/10 + 303*q/4 + 210 | bound ok: True
+  P(q/L-2) cubic coeff -70/28561 quad 552588/142805 lin -14387/1690 const 14 | bound ok: True
+  convex in B (coef of B^2): 2*q + 7
+   v=2 B=3: P=-5*q**2/2 + 24*q + 84 ; <= -2q^2+60q+210 for q>=10000: True
+   v=2 B=4: P=-4*q**2 + 40*q + 140 ; <= -2q^2+60q+210 for q>=10000: True
+   v=2 B=5: P=-11*q**2/2 + 60*q + 210 ; <= -2q^2+60q+210 for q>=10000: True
+row R=5/2 L=13/4 d=47/25 k0=4
+  P(k0) = -3*q**2/5 + 194*q/5 + 100 | bound ok: True
+  P(q/L-2) cubic coeff -6/4225 quad 6992/4225 lin -1/65 const 10 | bound ok: True
+  convex in B (coef of B^2): 2*q + 5
+   v=1 B=3: P=-7*q**2/2 + 33*q/2 + 60 ; <= -2q^2+60q+210 for q>=10000: True
+   v=1 B=4: P=-5*q**2 + 30*q + 100 ; <= -2q^2+60q+210 for q>=10000: True
+   v=1 B=5: P=-13*q**2/2 + 95*q/2 + 150 ; <= -2q^2+60q+210 for q>=10000: True
+row R=7/2 L=4 d=299/100 k0=6
+  P(k0) = -7*q**2/100 + 10479*q/100 + 294 | bound ok: True
+  P(q/L-2) cubic coeff -1/400 quad 3051/800 lin -409/50 const 14 | bound ok: True
+  convex in B (coef of B^2): 2*q + 7
+   v=2 B=3: P=-5*q**2/2 + 24*q + 84 ; <= -2q^2+60q+210 for q>=10000: True
+   v=2 B=4: P=-4*q**2 + 40*q + 140 ; <= -2q^2+60q+210 for q>=10000: True
+   v=2 B=5: P=-11*q**2/2 + 60*q + 210 ; <= -2q^2+60q+210 for q>=10000: True
+nonsquare j^2u<36, j>1: [8, 12, 18, 20, 24, 27, 28, 32]
+  k=8 m=2 g=4 g|2m^2:True x1=2.41421
+  k=12 m=3 g=3 g|2m^2:True x1=6.46410
+  k=18 m=4 g=2 g|2m^2:True x1=16.4853
+  k=20 m=4 g=4 g|2m^2:True x1=8.47214
+  k=24 m=4 g=8 g|2m^2:True x1=4.44949
+  k=27 m=5 g=2 g|2m^2:True x1=25.4904
+  k=28 m=5 g=3 g|2m^2:False x1=17.1525
+  k=32 m=5 g=7 g|2m^2:False x1=7.61204
+--- C8 / C10 inequalities
+  d22 identity (should be 0 -> prints False)              positive for q>=5: False
+  d22 - stated: 0  d23 - stated: 0  d33 - stated: 0
+  C8 (2,2): 2q/5 - t/den                                  positive for q>=12: True
+  C8 (2,3): 2q/7 - t/den                                  positive for q>=12: True
+  C8 (3,3): 3q/10 - t/den                                 positive for q>=12: True
+  C8 D>H-1 at H=2 (eps<1/20)                              positive for q>=20: True
+  C8 D>H-1 at H=3 (eps<1/20)                              positive for q>=20: True
+  C10 D>H-1 at H=3 (eps<1/13)                             positive for q>=12: True
+  C10 H>=4: (2q-3)/7 - ((q-3)/(4-1/q)+1/5)                positive for q>=12: True
+  C10 H>=4 middle step                                    positive for q>=12: True
+  C10 H=2 even: (2q-3)/7 - (t/den - 2/5)                  positive for q>=12: True
+  C10 H=3,D>=4                                            positive for q>=12: True
+  C10 H=D=3                                               positive for q>=12: True
+  C10 odd H=2                                             positive for q>=12: True
+  (2q-3)/7 < (3q-4)/10                                    positive for q>=12: True
+  (q+2)*3/10-1 = 3*q/10 - 2/5  (q+2)*2/7-1 = 2*q/7 - 3/7
+  C8 small even q=20: ceil(q/4)=5 < 2q/7=40/7 : True
+  C8 small even q=22: ceil(q/4)=6 < 2q/7=44/7 : True
+  C8 small even q=24: ceil(q/4)=6 < 2q/7=48/7 : True
+  C8 small even q=26: ceil(q/4)=7 < 2q/7=52/7 : True
+--- C1 identities on real orbits (exact in Q(sqrt k))
+  k=7 (True, [2, 3, 30, 34, 111, 235, 3775, 5052])
+  k=13 (True, [3, 4, 4, 20, 24, 48, 49, 53])
+  k=14 (True, [3, 4, 88, 97, 122, 151, 196, 692])
+  k=19 (True, [4, 11, 75, 98, 108, 269, 890, 1533])
+  k=28 (False, [5, 17, 111, 235, 3775, 5052, 7352, 9091])
+  k=43 (True, [6, 10, 13, 133, 198, 204, 433, 2342])
+  k=61 (True, [7, 8, 12, 23, 61, 66, 70, 426])
+  k=94 (True, [9, 12, 12, 16, 30, 70, 3448, 12294])
+  k=115 (True, [10, 13, 15, 16, 259, 275, 299, 567])
+28 (True, [5, 17, 111, 235, 3775, 5052, 7352, 9091])
+32 (True, [5, 7, 11, 25, 155, 577, 13816, 23819])
+45 (True, [6, 8, 16, 16, 16, 16, 16, 16])
+72 (True, [8, 16, 32, 32, 32, 32, 32, 32])

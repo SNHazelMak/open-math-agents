@@ -1,0 +1,1 @@
+prefix length 6, b_1 in [1,13], digits <= 13: 121372 divisor candidates, 0 relaxed hits, 0 FULL hits, 2.6s

@@ -1,0 +1,2 @@
+J 100 {'cand': 17755, 'den>0': 14858, 'A int': 7, 'b4 int>=b3': 0}
+crosscheck missed 0 f1set 2236 f2set 3

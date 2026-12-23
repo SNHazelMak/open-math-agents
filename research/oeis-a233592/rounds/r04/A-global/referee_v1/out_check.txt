@@ -1,0 +1,17 @@
+('real', 'exponent', 0) 981
+('real', 'formal') 217800
+('real', 'least index', 2) 981
+('real', 'steps') 237600
+('real', 'tails') 981
+('scaled', 'defect') 421
+('scaled', 'exponent', 1) 505
+('scaled', 'exponent', 2) 8
+('scaled', 'exponent', 3) 2
+('scaled', 'nonintegral M') 33
+('scaled', 'steps') 4841
+('scaled', 'tails') 515
+('word', 'exponent', 1) 505
+('word', 'exponent', 2) 8
+('word', 'exponent', 3) 2
+('word', 'steps') 4841
+('word', 'tails') 515

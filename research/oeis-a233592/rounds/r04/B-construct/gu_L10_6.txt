@@ -1,0 +1,7 @@
+L=10 prefix(b_1..b_{L-2})<=6 NMAX=10  time 8.3s
+  n=2 L even: 6 solutions, killed by K or G: 6
+  n=3 L even: 1 solutions, killed by K or G: 0
+  (ii)-hits: []
+  min n0/b1 overall: (Fraction(205, 4), (4, 4, 4, 5, 5, 5, 5, 5, 6, 288), 328, 3, 205)
+  survivors of K/G: 1; smallest n0/b1:
+    (Fraction(205, 4), (4, 4, 4, 5, 5, 5, 5, 5, 6, 288), 328, 3, 205, 1, 1)

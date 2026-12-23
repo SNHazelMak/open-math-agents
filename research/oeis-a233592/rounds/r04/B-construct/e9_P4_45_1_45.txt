@@ -1,0 +1,4 @@
+prefix length 4, b_1 in [1,45], digits <= 45: 575383 divisor candidates, 3 relaxed hits, 0 FULL hits, 16.2s
+  relaxed ((4, 4, 20, 24), 1296, 3, '636/13', '1272', '13/9')
+  relaxed ((6, 6, 6, 6), 108, 4, '6/7', '54', '21/16')
+  relaxed ((25, 25, 26, 27), 39204, 22, '39177/29', '39177', '261/242')

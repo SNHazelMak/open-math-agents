@@ -1,0 +1,15 @@
+{('words', 6): 34222, ('records', 6): 102666, ('L6 d|z', 6): 102666, ('cuts', 6): 307998, ('C10 primes', 6): 2130, ('negative', 6): 2130}
+{('words', 6): 34222, ('records', 6): 102666, ('L6 d|z', 6): 102666, ('cuts', 6): 307998, ('C10 primes', 6): 2130, ('negative', 6): 2130, ('words', 8): 17632, ('records', 8): 52896, ('cuts', 8): 264480, ('C10 primes', 8): 1708, ('negative', 8): 1708, ('L8 primes', 8): 110}
+{('words', 6): 34222, ('records', 6): 102666, ('L6 d|z', 6): 102666, ('cuts', 6): 307998, ('C10 primes', 6): 2130, ('negative', 6): 2130, ('words', 8): 17632, ('records', 8): 52896, ('cuts', 8): 264480, ('C10 primes', 8): 1708, ('negative', 8): 1708, ('L8 primes', 8): 110, ('words', 10): 3971, ('records', 10): 11913, ('cuts', 10): 83391, ('C10 primes', 10): 379, ('negative', 10): 379}
+C9 aA' 316791936 Gam 87579648 E 87427600
+z 2
+M 274993/76024 M^2 13.08403946271352
+k 14 D 5293930015
+k 15 D 11073578591
+C2 bound 549986/322559
+cut 2 K 323104 b_i | zK True
+cut 3 K 19599 b_i | zK True
+cut 4 K 2800 b_i | zK True
+cut 5 K 17 b_i | zK True
+cut 6 K 559 b_i | zK True
+C10 gcd(m,j)|z for C9 example: 1 2

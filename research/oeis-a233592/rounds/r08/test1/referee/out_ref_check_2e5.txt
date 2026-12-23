@@ -1,0 +1,5 @@
+C1/C2 algebra on random rationals: ok
+C3/C6/C7 continuant identities: ok
+upper True True True True content 3 z 3 compl True good False crossing False a 5 p//h 5 m/(2(a+1)h) 0.00021889980955716568 F|4k False
+lower True True True True content 3 z 3 compl True good False crossing False a 4 p//h 4 m/(2(a+1)h) 0.0007267771973654327 F|4k False
+C16 N-formula checked on 6297806 rays; hypotheses met 2010 C14 large-prime cases 391 C15 split cases (L0|z) 175

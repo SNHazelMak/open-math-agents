@@ -1,0 +1,4 @@
+[1, 1, 1, 1, 1, 80] 128 eta (Fraction(1, 1), Fraction(1, 1)) n 1 e1/((1+w)(xi+p)) (Fraction(-160, 33), Fraction(5, 66))
+[1, 1, 1, 1, 2, 160] 208 eta (Fraction(1, 1), Fraction(1, 1)) n 1 e1/((1+w)(xi+p)) (Fraction(-260, 53), Fraction(5, 106))
+[1, 1, 1, 1, 3, 240] 288 eta (Fraction(1, 1), Fraction(1, 1)) n 1 e1/((1+w)(xi+p)) (Fraction(-360, 73), Fraction(5, 146))
+498 {1: 495, 2: 3}

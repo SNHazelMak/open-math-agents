@@ -1,0 +1,1 @@
+fields 111 pairs 2391 q>1e12 1835 weak 0 strong 0

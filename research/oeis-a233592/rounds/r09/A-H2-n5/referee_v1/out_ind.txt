@@ -1,0 +1,4 @@
+symbolic checks OK
+C1 eq (1) and trace-zero verified on 300 rational shapes
+numeric bound checks OK
+C7 falsification: shapes with e >= bound: 47 violations: 0 Z!|nh: 0

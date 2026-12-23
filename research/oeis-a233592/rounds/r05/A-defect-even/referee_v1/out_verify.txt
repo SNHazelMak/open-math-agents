@@ -1,0 +1,5 @@
+4 18 45 words 1909 cuts 1909 negative cases 0
+6 10 30 words 6933 cuts 20799 negative cases 196
+8 7 20 words 6444 cuts 32220 negative cases 276
+10 5 15 words 3676 cuts 25732 negative cases 160
+12 4 12 words 2076 cuts 18684 negative cases 135

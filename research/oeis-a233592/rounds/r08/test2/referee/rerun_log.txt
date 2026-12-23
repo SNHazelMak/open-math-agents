@@ -1,0 +1,38 @@
+Author reruns (python -B, from rounds/r08/test2), exact match to the report table:
+
+scan.py dense 5000000 6
+  starts 4951417 checked 14854251 equal {6: 1, 4: 1} unit {} failures 373
+  i=4 k=7 3/5; i=5 k=857 13/11; i=6 k=247 17/7
+  first printed failures are the C2 family (k=7,75,215,...)
+
+scan.py fields 25000 12
+  starts 371242 checked 3341178 equal {6: 1} unit {} failures 5
+  minima at 5 and 6 again 13/11 and 17/7
+
+scan.py edges 30000 12
+  starts 369709 checked 3327381 equal {} unit {} failures 0
+
+scan.py dense 2500 24
+  starts 2055 checked 43155 equal {6: 1} unit {} failures 8
+  no failure at i>=5
+
+offset.py 100
+  n=1: shapes 15282 maxm 4018795130294 D-integral 23, no survivor line
+  n=2: shapes 64 maxm 264732 D-integral 0, no survivor line
+
+third.py 1000
+  ordered 0 2 2 8 12 15 20
+  0 1000 4365758 1426 1 1
+  1 1000 208508 12369 3 0
+
+Independent checks (referee/check.py and inline integer/sympy scripts):
+- Floor identity: sign(F)=(-1)^i and sign(AB-kCD)=(-1)^{i+1} on every nonsquare k<=5000, depth 8 (39440 steps). The isqrt error is <1 and cannot cross an integer, so the digit formula is exact.
+- C1: den Q = de/m^2, c^2 | num(Q+4), unit iff d=e|h, on every nongood k<=3000, i=2..7 (15006 steps), 0 failures, 0 units.
+- C11: I = num(Q+4)/c^2 = 4k V^2/(gF gG), and gcd(|F|,4A^2)=gcd(|F|,4k) after stripping column content, same corpus, 0 failures. Odd valuation formula checked on 4264 prime instances, 0 failures.
+- C2: positivity table matches the three claimed polynomials identically in n. 2(216n^2+189n+41)-1 = (8n+3)(54n+27), so the index-3 numerator is coprime to 8n+3. Ratio (8n+3)/(12n+5) reproduced for n=0..39.
+- C6: defect identity F=(h(z^3+2z^2-2z-2)-d)/t is an identity under t=dz+h, Q=t+z+1. Small search prints exactly the five reported tuples; each fails odd A_0 or A_0<2(d+1)^2. z=10 gives d=560. Only positive divisor of 21 that is 2z+1 with z>=5 is 21.
+- C7: the normalized evaluation is exactly (12x^2+8x-3)/((2x+1)^2(2x+3)), nonzero for x>=1/sqrt(2). Discriminant of W(W+3)-1 is 13.
+- C8: K+D-(z+h+2)W = 0 and J+GD-(z+h)H = 0 for F=0 and F=1. Even z gives D=2 mod 4.
+- C10 word: matrix M_5 on digits (a,8,12,15,20) gives k=2107 a^2/1692. For a<p=8 this is nonintegral.
+- C12: H=[[8,21],[3,8]], d0=12, det stays 6120, ratio stays 3/5, first-column denominator stays 1.
+- False side sentence: Z does not divide n h. Among shapes with Z<=15 and an integral positive h, 306/372 counterexamples; smallest is n=1,Z=2,R=2,e=3,j=1,a=6,p=7,h=23.

@@ -1,0 +1,1 @@
+L=8 B=4 Blast=400 prefixes with R<=b1: 0, distinguished words: 0, C7 failures: 0

@@ -1,0 +1,40 @@
+generator ratio identities (symbolic c,f): OK
+verified 0 32 0
+verified 0 39 0
+verified 0 10 0
+verified 0 6 0
+verified 0 6 0
+verified 1 16 0
+verified 1 16 0
+verified 1 4 0
+verified 1 32 0
+verified 1 32 0
+verified 1 8 0
+verified 2 5 0
+verified 2 5 0
+verified 2 5 0
+verified 2 3 0
+verified 2 5 0
+verified 2 3 0
+verified 2 3 0
+verified 2 3 0
+c=0 f=1: 32 intervals verified, max S0/bound=0.9908
+c=0 f=2: 39 intervals verified, max S0/bound=0.9316
+c=0 f=4: 10 intervals verified, max S0/bound=0.8808
+c=0 f=8: 6 intervals verified, max S0/bound=0.0705
+c=0 f=16: 6 intervals verified, max S0/bound=0.0901
+c=1 f=1: 16 intervals verified, max S0/bound=0.8042
+c=1 f=2: 16 intervals verified, max S0/bound=0.5581
+c=1 f=4: 4 intervals verified, max S0/bound=0.6762
+c=1 f=5: 32 intervals verified, max S0/bound=0.6708
+c=1 f=10: 32 intervals verified, max S0/bound=0.9681
+c=1 f=20: 8 intervals verified, max S0/bound=0.4744
+c=2 f=1: 5 intervals verified, max S0/bound=0.5722
+c=2 f=2: 5 intervals verified, max S0/bound=0.8132
+c=2 f=3: 5 intervals verified, max S0/bound=0.5979
+c=2 f=4: 3 intervals verified, max S0/bound=0.1088
+c=2 f=6: 5 intervals verified, max S0/bound=0.7525
+c=2 f=8: 3 intervals verified, max S0/bound=0.0403
+c=2 f=12: 3 intervals verified, max S0/bound=0.0836
+c=2 f=24: 3 intervals verified, max S0/bound=0.0359
+total certified intervals: 233

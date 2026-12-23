@@ -1,0 +1,61 @@
+# D-invariants — independent referee
+
+**Overall verdict: accept** for the new finite data (C3, C5 and the narrow C6). C1 and C2 are routine; C4 has three incorrect printed counts; D1 is an acknowledged incomplete and also faulty classifier. No global theorem on late onset is established.
+
+Scope: the assertions in `report.md`, including its numerical tables, are distinguished from the larger proposed invariant hunt. I used the dossier §2(a,c,d,f), NB6–NB8 (in particular C-ecf C4 and D-compute C7), and the earlier finite searches, not the conjecture.
+
+## First checkpoint: transition laws and source audit
+
+- **C1 — trivial_or_known (PROVED).** On the intended orbits $k>1$ is nonsquare, so $x_0>1$ and $x'_0<0$. Each invertible rational transformation has determinant $-b\ne0$ and preserves irrationality and field; $x_{i+1}>b\ge1$ and $-1<x'_{i+1}<0$. Substitution of $b+b/X$ in the primitive polynomial and multiplication by $-X^2$ give exactly the displayed triple and its raw discriminant $b^2D$. The positive root and sign conditions ensure the new leading and constant magnitudes are positive. The divisibility argument for the multiplier ring is correct (interpret End as scalar endomorphisms); $Ax$ has monic polynomial $T^2-BT-AC$, hence its basis with 1 has discriminant $D$. This rank-two order in the fixed quadratic field has conductor equal to its index in the maximal order, by writing it in an integral basis $1,\omega$ as $\mathbb Z+f\mathbb Z\omega$. Thus the conductor update is exact. Multiplying the new basis by $x-b$ gives $x-b,b$, spanning $x,b$ with index $b$. Proper invertibility, if required, follows from $AL\bar L=\langle A,Ax,Ax',-C\rangle=\mathbb Z[Ax]$ by primitivity. The form $[A,-B,-C]$ is reduced in the root convention from index 1, not at index 0. The earlier checkpoint and code instead give $[C,B,-A]$; this is the negative of the variable-swapped form, not the same signed form. Do not infer proper equivalence or identify distinct reduced triples with distinct classes. These are routine consequences of the dossier recursion and standard order arithmetic, not a new obstruction.
+- **C2 — trivial_or_known (PROVED).** This follows by conjugation and multiplicativity directly from dossier §2(d,f). The denominators $b_i-x_i$ are nonzero by irrationality. Coefficient integrality follows from the cited continuants: $U_0=1$, $U_1=a+\sqrt k$, $U_{i+1}=b_iU_i+b_{i-1}U_{i-1}$ for $i\ge1$. The report overloads $A_i,C_i$ for two unrelated pairs of coefficients. Its later phrase “$-e_i$ times an exact denominator” should read $-e_i A_{i+1}/A_i$ in polynomial notation.
+- **D1 — source check.** The legacy script's `sl` takes the minimum across *both* even and odd phases, so is identically `gl`; its cache also discards phase. A small rerun (`invariant_scan.py --kmax 3 --steps 4 --qmax 1 --depth 1 --output referee_v1\legacy.json` from D-invariants) fails in `scan_backward`: `levels[-1]` iterates a triple and the empty word separately instead of a list of pairs. `main` also pops keys required by `serialise_actual`. None of the final numerical tables depends on this code.
+
+## Second checkpoint: backward comparison, numerical corrections, legacy test
+
+**C5 — accept (COMPUTED), for the reduced tree.** `backward.py` independently represented $x=(r+s\sqrt D)/t$, $D=q(q+4)$, and used $x_{\rm prev}=u(1+1/x)$. Its digit is $u$ precisely when $u<x$; at the first edge impose $u<q$ to exclude the self-loop. If $y=-x'$ with $0<y<1$, reducedness of the preceding state means $0<u(1/y-1)<1$, i.e. $y>u/(u+1)$. This is exactly the extra restriction in `max_pre` (the search upper bound exceeds the digit cap: the positive root of $AX^2-BX-C$ is at most $(B+C)/A$ when $x>1$). The strict test is monotone in $u$. For an allowed edge $y>1/2$, so $B/C=1/y-1/x<2$ and `pre` does not inadvertently discard any allowed state. Every $\rho=2$ state has $y=1/(2+1/x)\in(0,1/2)$, and all its forward iterates are reduced, so this restriction loses no relevant nodes. **Not** all legal real preimages are counted: $q=2$, word $(1,1)$ gives $x=\sqrt3$ with legal digits but nonreduced conjugate.
+
+Depth totals independently verified: 19,900; 60,902; 152,839; 198,295; 207,272 (sum 639,208). The $\rho=2$ counts are 100, 0, 146, 46, 26 (sum 318). I checked the complete set of 218 deep words and triples against `backward-analysis.json`. Absence at depth 2 is already known by C-ecf C4 in NB6–NB8. For actual $k=a^2+g$ let $h=\gcd(a^2,g)$; the primitive triple is $(g,2a^2,a^2)/h$ and its discriminant is $4a^2 k/h^2$. None of the 166,085 distinct discriminants from $k\le200000$ equals any deep discriminant $4C(A+C)$. No factorization is needed. To verify exclusion for arbitrary $k$, (6) gives integral $g=a^2 A/C$ and $g\le 2a$, hence $1\le a\le\lfloor2C/A\rfloor$ and $C\mid a^2$ by coprimality. The largest upper bound is 9, and no integer in any such interval passes. This also justifies the original script's first-failure stopping rule. Thus the finite order separation and all-radicand exclusion for these nodes hold; they do not address greater depths or larger $q$.
+
+**C4 — minor (COMPUTED).** `details.py` sums the signed histograms from `aggregate.json`. Three of the five displayed norm counts are wrong; these are transcription errors, not a change to the qualitative result.
+
+| Prime | Reported nonzero norm steps | Correct nonzero norm steps | Positive | Negative |
+|---:|---:|---:|---:|---:|
+| 2 | 4,956,480 | 4,956,480 | 3,282,738 | 1,673,742 |
+| 3 | 3,570,258 | 3,570,258 | 2,234,472 | 1,335,786 |
+| 5 | 2,383,613 | **2,389,613** | 1,416,277 | 973,336 |
+| 7 | 1,809,245 | **1,809,515** | 1,039,749 | 769,766 |
+| 11 | 1,224,591 | **1,224,151** | 680,618 | 543,533 |
+
+The five displayed valuation ranges and conductor counts agree, including 3,632,816 changes at 2 (2,340,153 up, 1,292,663 down). All 25 primes have changes of both signs in both histograms. Norm rows count nonzero $v_p(N(U_{i+1})/N(U_i))$ over **all** steps, not differences between adjacent multipliers or a subset conditioned on changing conductor. `tables.csv` contains only the conductor part of the prime data. Content totals are correct for **$U_1,\ldots,U_{40}$**, not $U_0,\ldots,U_{39}$: 459,676 primitive, 7,522,444 nonprimitive; 842,902 powers of two, 7,139,218 others; 1,240,021 distinct, largest 382 bits.
+
+**D1 — minor (DEAD END, not a theorem).** `details.py` confirms $k=52$, index 4, the stated triple and an exact ordinary CF period of 12,752. Constructing all cyclic rotations is quadratic in that period; the reported timing is plausible, not an impossibility proof. Besides the code defects above, the two successive CF states $(2,2,1)$ and $(1,2,2)$ receive identical legacy codes, yet the signed forms $[2,-2,-1]$ and $[1,-2,-2]$ are not even GL-equivalent: modulo 3 the first is $2(X+Y)^2$, never 1, whereas the second represents 1. The abandoned method would not classify signed forms correctly even if fast. The narrower statement of noncompletion and the use of unequal discriminants to rule out equivalence are sound.
+
+## Third checkpoint: C6 and boundaries of inference
+
+**C6 — accept (COMPUTED) in its stated changed-versus-unchanged sense.** For every good case $g\mid2a^2$ (upstream `explicit_two`), $q=4a^2/g$, whence $D_2/D_1=(2h/g)^2$. Thus the conductor stays equal if $g=2h$ and doubles if $g=h$; since $g/h$ divides 2 these are exhaustive. The two primitive triples always differ because $\rho$ changes from 2 to 1. Direct counting in `backward.py` gives 6,529 cases, of which 1,578 keep and 4,951 change conductor. This agrees with the separate fixed-point count, without assuming the conjecture. An explicit mixed-direction witness from `details.py` is $k=522$, digits $22,25,25,26,27,1350,1398$. Through index 7:
+
+- Contents: $1,1,1,50,25,25,675,5400$.
+- Absolute norms: $1,38,934,22500,583750,326250,425553750,128333160000$.
+- Discriminants: $2088,252648,157905000,252648,170790048,1537110432,426975120000,643890341380000$.
+
+Both sizes and the 2-adic valuations of norms and discriminants have reversals on this orbit. The fixed field makes this a conductor reversal as well. Triples admit no intrinsic monotonicity without a specified order; even lexicographically their leading coefficients go $19,467,18$ from index 1. These checks do **not** show that no refined obstruction exists. In particular the finite backward discriminant separator compares the same index on both sides, and needs no constancy along an orbit. The study did not classify all ideals, check unbounded primes in conductor ratios, or compute genuine backward continuants: `backward_scan` writes a placeholder `U:1` for each record. Its forward output is mostly histograms, not a list of every state or ideal. Neither a full negative result on all proposed invariants nor a solution of Sykora's conjecture follows.
+
+## Forward verification protocol
+
+Commands from the repository root (PowerShell); all referee scripts are in `D-invariants\referee_v1`. `replay.py` uses a local mirror because several published scripts assume paths relative to the repository root rather than their own directory.
+
+```powershell
+$p='research\oeis-a233592\rounds\r04\D-invariants\referee_v1'
+py -X utf8 -B "$p\replay.py" summaries
+py -X utf8 -B "$p\replay.py" 0
+py -X utf8 -B "$p\backward.py"
+py -X utf8 -B "$p\details.py"
+py -X utf8 -B "$p\forward.py" 0 10
+py -X utf8 -B "$p\forward.py" 10 20
+```
+
+The original comparator, aggregation over the 20 saved shards, consistency verifier and table writer reproduced the saved comparison, aggregate data and CSV rows. The original fast scanner rerun on the first 10,000 block (9,900 nonsquares, 396,000 steps) exactly matched that shard. The supplied verifier by itself only tests coverage and a few specific results, not all arithmetic. Shard files report 152.293 to 230.530 seconds; my replay of the first took 245.806 seconds, so original elapsed times should be treated as machine-specific.
+
+`forward.py` independently recomputes orbits rather than relying on the original scanner for the full range. Write $x=(r+s\sqrt k)/t$ with $s,t>0$ and primitive coordinates. Set $b=(r+\lfloor\sqrt{s^2k}\rfloor)\operatorname{div}t$, $\delta=bt-r$, $z=s^2k-\delta^2$. Rationalization gives the next coordinates $(bt\delta,bts,z)$ modulo common gcd. Here $z>0$ since $x>b>x'$. Equality of successive normalized coordinates detects a true fixed point without any tail assumption. For $H=\gcd(t^2,2rt,s^2k-r^2)$, the primitive polynomial has discriminant $4k(st/H)^2$, so the conductor is proportional to $st/H$ with constant depending only on $k$. Thus comparisons and valuations need no field factorization. The continuants are computed by the second-order recursion in C2 rather than the scanner's Fraction multiplication. The independent code checks $|N(U_{i+1})|t^2=|N(U_i)|z$ and uses successive absolute norms directly for the valuation histograms. GCD against the product of the 25 primes merely selects relevant prime factors of each positive numerator/denominator after cancellation; exact repeated division counts every exponent.
+
+**C3 — accept (COMPUTED).** Both independent forward runs finished (542.94 and 549.41 seconds), matching all 20 shards on each tested statistic, including the entire C4 content and signed prime histograms. There are 199,553 nonsquares, 7,982,120 source states $x_0,\ldots,x_{39}$ and as many transitions through $x_{40}$. Only $x_1$ had $\rho=2$; first fixed states within the **source indices** were 6,529 at index 2 and none elsewhere. No first-hit claim for index 40 itself follows. There were 250,670 unchanged, 7,714,013 increased and 17,437 decreased conductors, hence the displayed content-vs-digit counts by C1. Of the equal-conductor transitions 248,102 had identical triples and 2,568 did not. The independent maximum continuant coefficient size was 2,628 bits. The scanner's discriminant assertion checks the current source rather than explicitly checking the final target; the independent calculation compares all transitions. The nonmonotonicity and part of the finite tail search were previously known (dossier §3 and NB6–NB8, D-compute C7); the enlarged range and exact distributions are the new evidence.

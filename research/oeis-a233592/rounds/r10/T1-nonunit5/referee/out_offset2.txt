@@ -1,0 +1,2 @@
+offset-two partial data (e<=1200): {'eq': 28, 'lt': 0, 'lt_rad': 0, 'pre': 28}
+elapsed 00:02:33.5673266

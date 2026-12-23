@@ -1,0 +1,18 @@
+Referee re-runs of team scripts (2026-12-22), from s2/.
+
+> py -X utf8 -B check.py        (69 s)
+C1-C2, by exponent: Counter({2: 24, 3: 1})
+D1-D5 algebra and endpoints: OK
+D6, e < 10000 Counter({'ordered': 233})
+r07 integral-row contacts: Counter({'shapes': 13004, 'even': 4291, 'odd': 508})
+Algebra and inequalities: OK
+Small box: total, first cut, both cuts: 1991734 4344 0
+
+(no 'cut' key in D6 => 0 records pass e+Z | AbZ+2j; no 'd' key in contacts => 0 contacts reach d >= H)
+
+> py -X utf8 -B discover.py     (python-flint 0.9.0, 217 s)
+verified c F count maxfloor:
+0 1 32 9908 | 0 2 39 9316 | 0 4 10 8808 | 0 8 6 705 | 0 16 6 901
+1 1 16 8041 | 1 2 16 5580 | 1 4 4 6762 | 1 5 32 6708 | 1 10 32 9680 | 1 20 8 4744
+2 1 5 5722 | 2 2 5 8132 | 2 3 5 5978 | 2 4 3 1087 | 2 6 5 7524 | 2 8 3 402 | 2 12 3 835 | 2 24 3 358
+total 233 subintervals, all asserted.

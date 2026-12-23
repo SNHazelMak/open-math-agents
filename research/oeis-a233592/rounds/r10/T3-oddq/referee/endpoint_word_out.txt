@@ -1,0 +1,5 @@
+class 657 mod 10080 true N 6
+digits b_5..b_1: [q - 1, q/2 - 3/2, 2*q/5 - 14/5, 2*q/9 - 2, 45*q/224 - 445/224]
+rational part numerator degree 4
+integer roots of numerator: []
+integer roots in class and >= 10000: []

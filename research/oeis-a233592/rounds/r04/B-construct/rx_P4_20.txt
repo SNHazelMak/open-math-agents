@@ -1,0 +1,4 @@
+L=6 (even) prefix bound 20: divisor candidates 67065, relaxed hits 12
+failure pattern counts: {('r~Z', 'r<b', 'r>t'): 11, ('r~Z', 'r<b'): 1}
+FULL HITS (all conditions): []
+hits failing only integrality of r: 0

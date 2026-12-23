@@ -1,0 +1,10 @@
+23540 535 M 1070/7
+1 U 153 1 b 357 trace 46818/131 power False
+2 U 54774 357 b 401 trace 1603/4 power True
+3 U 22018995 143514 b 535 trace 1604/3 power True
+4 U 11802126699 76923147 b 805 trace 125366550/155831 power False
+2 32 M 4/3
+1 U 1 1 b 2 trace 2 power False
+2 U 3 2 b 4 trace 4 power False
+3 U 14 10 b 4 trace 4 power False
+4 U 68 48 b 4 trace 4 power False

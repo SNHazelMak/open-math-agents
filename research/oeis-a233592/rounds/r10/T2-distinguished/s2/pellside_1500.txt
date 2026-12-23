@@ -1,0 +1,22 @@
+Pell-side satisfied, by L: [(5, 775), (6, 5524), (7, 4), (9, 1)]  with z integral: []
+strictly increasing from w_1: [(5, 471), (6, 15), (7, 4)]
+strict L 5 max defect 0.771301 882 [29, 41, 79, 948]
+strict L 6 max defect 1.694967 641474 [800, 868, 980, 1349, 2769]
+strict L 7 max defect 0.016622 577344 [759, 912, 1229, 12328, 21168, 23114]
+L 5 defect f range [0.000367, 1.575277] argmax k 11858 [108, 120, 160, 160]
+L 6 defect f range [0.002001, 2.434262] argmax k 47882 [218, 265, 265, 266, 267]
+L 7 defect f range [0.001473, 0.016622] argmax k 577344 [759, 912, 1229, 12328, 21168, 23114]
+L 9 defect f range [0.385223, 0.385223] argmax k 31 [5, 8, 9, 9, 11, 23, 32, 32]
+L 5 k 7 prefix [2, 3, 30, 34] R 2 z~0.7113 next digit 111
+L 5 k 21 prefix [4, 6, 6, 6] R 1 z~0.6545 next digit 12
+L 5 k 33 prefix [5, 6, 8, 20] R 3 z~0.7407 next digit 30
+L 5 k 75 prefix [8, 12, 102, 106] R 6 z~4.5316 next digit 1299
+L 6 k 13 prefix [3, 4, 4, 20, 24] R 13 z~2.2188 next digit 48
+L 6 k 29 prefix [5, 12, 12, 52, 56] R 29 z~4.4567 next digit 336
+L 6 k 53 prefix [7, 24, 24, 100, 104] R 53 z~6.5933 next digit 1248
+L 6 k 85 prefix [9, 40, 40, 164, 168] R 85 z~8.6772 next digit 3360
+L 7 k 164492 prefix [405, 702, 729, 1215, 2405, 7770] R 472 z~1.9917 next digit 1372298
+L 7 k 331102 prefix [575, 1386, 1804, 5951, 34624, 547392] R 2 z~0.9985 next digit 2440147
+L 7 k 577344 prefix [759, 912, 1229, 12328, 21168, 23114] R 1 z~7.9834 next digit 39786
+L 7 k 1324408 prefix [1150, 1386, 1804, 5951, 34624, 547392] R 8 z~1.9971 next digit 2440147
+L 9 k 31 prefix [5, 8, 9, 9, 11, 23, 32, 32] R 2 z~0.6148 next digit 34

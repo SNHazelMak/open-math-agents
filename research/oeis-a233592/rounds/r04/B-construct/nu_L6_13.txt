@@ -1,0 +1,1 @@
+L=6, b_1..b_{L-1} <= 13 (t unrestricted): 2569 ordered (i)-solutions; unit branches by n: {1: 2559, 2: 10}; NON-UNIT: 0   time 359.0s

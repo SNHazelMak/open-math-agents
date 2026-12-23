@@ -1,0 +1,11 @@
+checked 999000
+nongood violations at i 1 981476 [7, 13, 14, 19, 21, 22, 23, 28, 29, 31, 32, 33, 34, 41, 43]
+nongood violations at i 2 993 [13, 43, 135, 139, 189, 218, 307, 386, 395, 422, 461, 759, 947, 978, 995]
+nongood i 1 min floor(C_i frac x_i) (0, 7)
+nongood i 2 min floor(C_i frac x_i) (0, 13)
+nongood i 3 min floor(C_i frac x_i) (1, 35179)
+nongood i 4 min floor(C_i frac x_i) (31, 46)
+good i 1 min floor(C_i frac x_i) (0, 2)
+good i 2 min floor(C_i frac x_i) (0, 3)
+good i 3 min floor(C_i frac x_i) (2, 3)
+good i 4 min floor(C_i frac x_i) (5, 3)

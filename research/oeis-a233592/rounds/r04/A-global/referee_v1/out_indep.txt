@@ -1,0 +1,18 @@
+fixed-index histogram [(2, 981), (None, 8919)]
+('formal', 'C1C2') 207900
+('formal', 'C5fact') 207900
+('formal', 'C6 d>1') 187253
+('formal', 'C6') 207900
+('real', 'C1C2') 981
+('real', 'L<2 h', 0) 981
+('scaled', 'C1C2') 515
+('scaled', 'C3 d>1') 33
+('scaled', 'C4') 421
+('scaled', 'C5 f') 431
+('scaled', 'C5fact') 515
+('scaled', 'C6 d>1') 33
+('scaled', 'C6') 515
+('scaled', 'h', 1) 505
+('scaled', 'h', 2) 8
+('scaled', 'h', 3) 2
+('scaled', 'h2 e0') 2

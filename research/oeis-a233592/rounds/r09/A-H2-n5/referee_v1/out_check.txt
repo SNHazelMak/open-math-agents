@@ -1,0 +1,6 @@
+Symbolic identities: OK
+Shape counts: [13476, 2205] ordered: [(0, 2, 2, 8, 12, 15, 20, 42, 43)]
+Large-box parity counts: [311262, 155860, 155611]
+Residues surviving mod 162: 27
+Second power A <= 100 offset 1 counts [22648, 2351, 0]
+Second power A <= 100 offset 2 counts [328, 2, 0]

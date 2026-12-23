@@ -1,0 +1,10 @@
+L=8 prefix(b_1..b_{L-2})<=9 NMAX=10  time 5.6s
+  n=2 L even: 55 solutions, killed by K or G: 54
+  n=3 L even: 3 solutions, killed by K or G: 0
+  (ii)-hits: []
+  min n0/b1 overall: (Fraction(19, 1), (1, 1, 1, 1, 1, 4, 4, 60), 72, 2, 19)
+  survivors of K/G: 4; smallest n0/b1:
+    (Fraction(34, 1), (1, 1, 2, 4, 4, 4, 5, 30), 34, 3, 34, 1, 1)
+    (Fraction(105, 2), (2, 2, 2, 6, 6, 6, 8, 64), 70, 3, 105, 1, 1)
+    (Fraction(70, 1), (1, 3, 3, 7, 7, 8, 8, 702), 780, 2, 70, 1, 1)
+    (Fraction(476, 1), (2, 3, 3, 8, 9, 9, 10, 110), 119, 3, 952, 1, 1)

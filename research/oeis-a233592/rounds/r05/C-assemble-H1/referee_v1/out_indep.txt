@@ -1,0 +1,14 @@
+(a) forced-A identity  al5*(m^2 al4^2 - k ga4^2) = 2 k p ga4  on formal distinguished words
+   tested 3000 failures 0
+(a') alpha = 2rD/(B-rD) satisfies y^2 = q y + q (formal words)
+   failures 0
+(b) radicands j^2u, 2<=j<=1000: first hit at 2: 372, none to index 10: 4623, late: 0
+(c) C3 violations for m<=3000: 0
+(d) C6 table
+   (5, 5, 12) 2 4 254200 1848000 68600
+   (5, 6, 9) 2 4 214200 1490400 205200
+   (6, 6, 7) 2 4 144864 1330560 26784
+   (6, 6, 7) 3 5 280800 1995840 30240
+   j=3 defect-1 solutions with b1<=6, b2<200, b3<2000: [(3, 7, 56), (3, 8, 32), (3, 9, 24), (3, 10, 20), (3, 12, 16), (3, 14, 14), (4, 5, 25), (4, 6, 15), (4, 8, 10), (4, 9, 9), (5, 5, 12), (5, 6, 9), (6, 6, 7)]
+(e) C8 identity Nu(j-2)-2p = 0
+    smallest t with 9t^2 > 2(2t+2)^2: 17

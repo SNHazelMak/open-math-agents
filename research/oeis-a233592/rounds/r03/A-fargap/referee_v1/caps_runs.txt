@@ -1,0 +1,61 @@
+=== 169/50 10000 4 0 -v
+ root 0 2 slope 1 offset 1 error -100 0 /10^6
+   (Fraction(2, 1),) 0 2 slope 2 offset -1/4 error -63 0 /10^6
+   (Fraction(3, 1),) 0 2 slope 3 offset -5/9 error -41 0 /10^6
+     (Fraction(10, 9),) 2 6 slope 10/3 offset -139/100 error -73 0 /10^6
+       (Fraction(101, 100),) 8 30 slope 101/30 offset -22071/10201 error -192 0 /10^6
+survivors: 0 endpoints: 0
+
+=== 13/4 10000 5 1 -v
+ root 1 2 slope 1 offset 1 error -100 0 /10^6
+   (Fraction(2, 1),) 1 2 slope 2 offset -1/4 error -63 0 /10^6
+     (Fraction(5, 4),) 1 2 slope 5/2 offset -1 error -89 0 /10^6
+       (Fraction(1, 1),) 5 10 slope 5/2 offset -206/125 error -203 0 /10^6
+       (Fraction(6, 5),) 3 10 slope 3 offset -143/90 error -157 0 /10^6
+         (Fraction(97, 90),) 23 30 slope 97/30 offset -19054/9409 error -343 0 /10^6
+   (Fraction(3, 1),) 1 2 slope 3 offset -5/9 error -41 0 /10^6
+survivors: 0 endpoints: 0
+
+=== 4 10000 4 0
+interior 88 378 slope 209/54 (Fraction(2, 1), Fraction(7, 4), Fraction(54, 49), Fraction(1463, 1458))
+interior 1088 3030 slope 10249/3030 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10249, 10201))
+interior 2768 3030 slope 345/101 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10350, 10201))
+interior 1418 3030 slope 10451/3030 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10451, 10201))
+interior 68 3030 slope 5276/1515 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10552, 10201))
+interior 1748 3030 slope 3551/1010 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10653, 10201))
+interior 398 3030 slope 5377/1515 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10754, 10201))
+interior 2078 3030 slope 2171/606 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10855, 10201))
+interior 728 3030 slope 1826/505 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(10956, 10201))
+interior 2408 3030 slope 11057/3030 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11057, 10201))
+interior 1058 3030 slope 5579/1515 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11158, 10201))
+interior 2738 3030 slope 3753/1010 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11259, 10201))
+interior 1388 3030 slope 1136/303 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11360, 10201))
+interior 38 3030 slope 11461/3030 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11461, 10201))
+interior 1718 3030 slope 1927/505 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11562, 10201))
+interior 368 3030 slope 11663/3030 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11663, 10201))
+interior 2048 3030 slope 5882/1515 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11764, 10201))
+interior 698 3030 slope 791/202 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11865, 10201))
+interior 2378 3030 slope 5983/1515 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(11966, 10201))
+interior 1028 3030 slope 12067/3030 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100), Fraction(12067, 10201))
+survivors: 20 endpoints: 0
+
+=== 4 10000 4 1
+interior 5 10 slope 169/50 (Fraction(2, 1), Fraction(5, 4), Fraction(1, 1), Fraction(169, 125))
+interior 23 30 slope 97/30 (Fraction(2, 1), Fraction(5, 4), Fraction(6, 5), Fraction(97, 90))
+interior 51 70 slope 127/35 (Fraction(2, 1), Fraction(5, 4), Fraction(7, 5), Fraction(254, 245))
+interior 485 1110 slope 4127/1110 (Fraction(3, 1), Fraction(10, 9), Fraction(111, 100), Fraction(4127, 4107))
+interior 215 1110 slope 2119/555 (Fraction(3, 1), Fraction(10, 9), Fraction(111, 100), Fraction(4238, 4107))
+interior 1055 1110 slope 4349/1110 (Fraction(3, 1), Fraction(10, 9), Fraction(111, 100), Fraction(4349, 4107))
+survivors: 6 endpoints: 0
+
+=== 5 10000 3 0
+interior 4 14 slope 27/7 (Fraction(2, 1), Fraction(7, 4), Fraction(54, 49))
+interior 8 14 slope 61/14 (Fraction(2, 1), Fraction(7, 4), Fraction(61, 49))
+interior 12 14 slope 34/7 (Fraction(2, 1), Fraction(7, 4), Fraction(68, 49))
+interior 8 30 slope 101/30 (Fraction(3, 1), Fraction(10, 9), Fraction(101, 100))
+interior 2 30 slope 121/30 (Fraction(3, 1), Fraction(10, 9), Fraction(121, 100))
+interior 26 30 slope 47/10 (Fraction(3, 1), Fraction(10, 9), Fraction(141, 100))
+interior 6 78 slope 60/13 (Fraction(3, 1), Fraction(13, 9), Fraction(180, 169))
+interior 54 78 slope 193/39 (Fraction(3, 1), Fraction(13, 9), Fraction(193, 169))
+survivors: 8 endpoints: 0
+

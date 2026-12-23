@@ -1,0 +1,23 @@
+P1 ok 20000
+P2 continuant-norm identity ok on 4547 steps
+ good tail k 2 digits [1, 2] q 4 N(U_N) 1 2Pj/c 1
+ good tail k 5 digits [2, 8] q 16 N(U_N) 4 2Pj/c 4
+ good tail k 3 digits [1, 1] q 2 N(U_N) 1 2Pj/c 1
+ good tail k 6 digits [2, 4] q 8 N(U_N) 4 2Pj/c 4
+ good tail k 8 digits [2, 2] q 4 N(U_N) 4 2Pj/c 4
+ good tail k 11 digits [3, 9] q 18 N(U_N) 9 2Pj/c 9
+P5 fails 0
+P7 ok; 5 does not divide q(q+4) for all 6666 q = 23 mod 30 (trivial)
+L=4 depth4 odd: 6 endpoints 0
+  suffix parity ('interior', 5, 10, [0, 1])
+  suffix parity ('interior', 23, 30, [0, 1])
+  suffix parity ('interior', 51, 70, [0, 1])
+  suffix parity ('interior', 485, 1110, [0, 1])
+  suffix parity ('interior', 215, 1110, [0, 1])
+  suffix parity ('interior', 1055, 1110, [0, 1])
+  P8 '5 mod 10, k even => v2(t)=2' counterexamples k = [2, 6, 10, 14, 18]
+L=5 depth4 odd: 117 endpoints 1
+  constant-parity nodes: [('interior', 3603, 15054, [0])]
+  ENDPOINT 657 mod 10080 path (Fraction(2, 1), Fraction(5, 4), Fraction(9, 5), Fraction(224, 405), Fraction(1, 6272)) true N = 6 digit count incl b1 = 5
+  endpoint word: q tested 300 nondecreasing failures 0 rational part of 1+1/x_1 nonzero in 300
+REFEREE_CHECKS_DONE

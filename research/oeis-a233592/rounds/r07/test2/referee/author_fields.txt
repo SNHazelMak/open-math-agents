@@ -1,0 +1,17 @@
+247 [15, 20, 21, 99, 319, 928] 14549450527/925759368 19809001/21323 13073940660 1 0
+7384 [85, 91, 240, 272, 316, 962, 2053, 19752] 4630289828665974736111/53884310759486031405 776634576979165130/39318985548807 74152686290329375456 3721 17
+nongood 795070
+3 gap violations 0 min and witness (13, 32) unit 1003 integral norm 0
+4 gap violations 0 min and witness (203, 13) unit 20 integral norm 0
+5 gap violations 0 min and witness (9984, 13) unit 981 integral norm 0
+6 gap violations 0 min and witness (468524, 13) unit 0 integral norm 0
+7 gap violations 0 min and witness (4369540, 13) unit 0 integral norm 0
+8 gap violations 0 min and witness (299702267, 13) unit 0 integral norm 0
+9 gap violations 0 min and witness (280964878956, 13) unit 0 integral norm 0
+10 gap violations 0 min and witness (256067350590512, 13) unit 0 integral norm 0
+11 gap violations 0 min and witness (236381290535217856, 13) unit 0 integral norm 0
+12 gap violations 0 min and witness (1431426096595845472507, 13) unit 0 integral norm 0
+13 gap violations 0 min and witness (816227163100268089647015, 13) unit 0 integral norm 0
+14 gap violations 0 min and witness (1218329249879309078923394827945, 13) unit 0 integral norm 0
+15 gap violations 0 min and witness (230732971731535750414974045005431217107, 13) unit 0 integral norm 0
+16 gap violations 0 min and witness (182559700806214390379983890167428518786041615885, 13) unit 0 integral norm 0

@@ -1,0 +1,1 @@
+digit generators agree on 1993 radicands, 12 digits each

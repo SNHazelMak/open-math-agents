@@ -1,0 +1,2 @@
+L 6 instances with all forced data integral 1 Lean-check failures 0
+example word (9, 1, 1, 2, 1, 1) k 200 t 126 q 196
