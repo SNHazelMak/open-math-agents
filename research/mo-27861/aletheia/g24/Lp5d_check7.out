@@ -1,0 +1,16 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g24/Lp5d_lib.g:168
+   ok:=Lp5dHasEA(Image(IsomorphismPcGroup(A)),p,a+1);
+       ^^^^^^^^^
+RECHECK [ 2187, 343 ] class=5 d=2 r=1 a=4 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 344 ] class=5 d=2 r=1 a=4 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 345 ] class=5 d=2 r=1 a=4 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 346 ] class=5 d=2 r=1 a=4 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 347 ] class=5 d=2 r=1 a=4 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 353 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 355 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 356 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 376 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 2187, 377 ] class=5 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK TOTAL [ 3, 7 ] inputs=10 residual=[ [ 2187, 343 ], [ 2187, 344 ], [ 2187, 345 ], [ 2187, 346 ], [ 2187, 347 ], [ 2187, 353 ], [ 2187, 355 ], [ 2187, 356 ], [ 2187, 376 ], [ 2187, 377 ] ]
+SCREEN PASS

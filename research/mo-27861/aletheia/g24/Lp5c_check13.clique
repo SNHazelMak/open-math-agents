@@ -1,0 +1,6 @@
+input=4096.5 n=20 involutions=11775 |S|=16 reps=735
+exact rank=10 clique=63
+input=8192.5 n=21 involutions=11775 |S|=16 reps=735
+exact rank=10 clique=63
+input=16384.9 n=21 involutions=4095 |S|=2 reps=2047
+exact rank=9 clique=255

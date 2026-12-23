@@ -1,0 +1,14 @@
+input=512.5 n=12 involutions=191 |S|=2 reps=95
+exact rank=5 clique=15
+input=1024.5 n=13 involutions=191 |S|=2 reps=95
+exact rank=5 clique=15
+input=2048.5 n=14 involutions=191 |S|=2 reps=95
+exact rank=5 clique=15
+input=4096.5 n=15 involutions=191 |S|=2 reps=95
+exact rank=5 clique=15
+input=8192.5 n=16 involutions=191 |S|=2 reps=95
+exact rank=5 clique=15
+input=1024.6 n=14 involutions=511 |S|=2 reps=255
+exact rank=6 clique=31
+input=2048.7 n=16 involutions=895 |S|=2 reps=447
+exact rank=7 clique=63

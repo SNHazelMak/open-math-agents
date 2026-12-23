@@ -1,0 +1,12 @@
+SELFTEST OK
+IDS 27 [  ]
+TOTAL 27 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 81 [  ]
+TOTAL 81 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 243 [  ]
+TOTAL 243 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 125 [  ]
+TOTAL 125 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+IDS 625 [  ]
+TOTAL 625 tested=0 S<=Phi=0 newstrict=0 oldstrict=0 newonly=0 equality=[  ]
+SCREEN PASS

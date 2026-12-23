@@ -1,0 +1,11 @@
+Cygwin_PID=44879
+SELFTEST OK
+EDGE 328 [ 256, 5, 5, 2, 2 ] [ 4096, 5, 5, 2, 5 ] Z(P)=[ 2 ] b=2
+SECOND 328 |B|=131072 factors=[ [ 2, 17 ] ]
+Bdata (rank lower bound) [ 131072, 4, 4, 16, 9 ] central rank=4 s=1
+STRICT 328 a(B)>=6
+EDGE 330 [ 256, 5, 5, 2, 2 ] [ 4096, 5, 5, 2, 5 ] Z(P)=[ 2 ] b=2
+SECOND 330 |B|=131072 factors=[ [ 2, 17 ] ]
+Bdata (rank lower bound) [ 131072, 4, 4, 16, 9 ] central rank=4 s=1
+STRICT 330 a(B)>=6
+SCREEN PASS

@@ -538,3 +538,16 @@ Models: claude-opus-5.5, gpt-6.3-astra, mai-code-2, grok-4.7 (reviser). The run 
 **Key realisation.** Lnd3b §4 (g22, verified; Lnd3b_ver1 finding 5 confirms the global step) proves **L_nondirect unconditionally**. So L_nondirect is a pure formalisation node: nexus r24 (run 043f29a3) targets `nondirect_false` by three routes (NdA literal, NdB bottom-up pieces, NdC intrinsic invariant m_p). After that, only L_two and L_odd remain, and they are genuine open research: no nonconstant periodic automorphism orbit of p-groups.
 
 **Per-leaf cycle 5 launched** (gen 24, run ae6782cc, parallel with nexus r24). Lp5a: equality locus of L2p4 (opus gen). Lp5b: second monotone invariant (gpt). Lp5c: constrained counterexample search (gpt; mai no longer used for search after the Lpc4 timeout). Lp5d: odd-p tools for L_odd (opus). Briefs are in aletheia/round24_args.json. Pre-round upstream check: raw 404, control 200, API solution null, only #335764 open (unchanged).
+
+## Nexus round 24 result (run 043f29a3, 1,501 cr; 2026-12-23): sorries 3 → 2
+
+All three routes passed the gate for `nondirect_false` (standard axioms only).
+- **NdA:** gpt-6.3-astra, attempt 1, ~900 lines. Hypercentre / residual invariance, centraliser-preserving shear growth and a characteristic nilpotent projection. Intrinsic quotients avoid the base-twist bookkeeping.
+- **NdB:** opus attempt 1 was partial; gpt attempt 2 passed. Used bottom-up pieces plus NdC's splitting.
+- **NdC:** gpt, attempt 1. Intrinsic elementary-subgroup growth plus a characteristic intersection of primary kernels.
+
+I re-gated NdA independently: PASS, with no suspicious tokens. I then spliced it as a self-contained `namespace NdA` before the leaves, with L_nondirect := `nondirect_false G hG hnil hnd`. No name clashes. Cold check: rc 0 with exactly 2 sorry warnings, **L_two and L_odd**.
+
+Lessons:
+1. Once a leaf is verified informally (Lnd3b §4), nexus closes it in one round, even though the informal proof leant on fibre-product / N1f transfer machinery that is absent from the skeleton. Route C, "an intrinsic monotone invariant instead of covers over Q", was the cheapest and was effectively what all routes converged on. gpt-6.3-astra won all three slots.
+2. The skeleton now reduces mo-27861's disproof exactly to: **no nonconstant periodic automorphism orbit of finite p-groups** (p = 2: L_two; p odd: L_odd). Both are genuine open research; cycle 5 (ae6782cc) is attacking them.

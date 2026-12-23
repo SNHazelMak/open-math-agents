@@ -1,0 +1,8 @@
+Cygwin_PID=45064
+SELFTEST OK
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+COVER 16 [ 2097152, 16, 16, 4, 2 ] Z=[ 4 ]
+FIRST 16 [ 34359738368, 16, 16, 4, 6 ] (rank by theorem) Z=[ 4 ]
+SCREEN PASS

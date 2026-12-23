@@ -1,0 +1,7 @@
+45076
+SELFTEST OK
+[p,n]=[ 2, 2 ] [tests,equality,free lines,nonfree lines off equality] [ 32, 12, 12, 24 ]
+[p,n]=[ 2, 3 ] [tests,equality,free lines,nonfree lines off equality] [ 224, 0, 0, 336 ]
+[p,n]=[ 2, 4 ] [tests,equality,free lines,nonfree lines off equality] [ 3584, 960, 936, 3552 ]
+[p,n]=[ 3, 3 ] [tests,equality,free lines,nonfree lines off equality] [ 8019, 2592, 2592, 6804 ]
+SCREEN PASS

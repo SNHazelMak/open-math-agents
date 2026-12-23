@@ -1,0 +1,38 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g24/Lp5d_lib.g:168
+   ok:=Lp5dHasEA(Image(IsomorphismPcGroup(A)),p,a+1);
+       ^^^^^^^^^
+RECHECK [ 3125, 38 ] class=4 d=2 r=1 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 2 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK TOTAL [ 5, 5 ] inputs=1 residual=[  ]
+RECHECK [ 729, 31 ] class=3 d=2 r=1 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 3 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 41 ] class=4 d=2 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 4 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 46 ] class=4 d=2 r=1 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 3 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 50 ] class=4 d=2 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 4 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 53 ] class=4 d=2 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 4 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 69 ] class=4 d=2 r=1 a=4 nMax=1 [ [ 0, [ [ "b-h", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 90 ] class=4 d=2 r=1 a=3 nMax=1 [ [ 0, [  ] ] ] certified=false direct_a(Aut)>a=true
+RECHECK [ 729, 92 ] class=3 d=2 r=1 a=2 nMax=1 [ [ 0, [ [ "b-h", 0, 2 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 135 ] class=2 d=3 r=3 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 9 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 173 ] class=3 d=3 r=2 a=3 nMax=3 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 178 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 181 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 183 ] class=3 d=3 r=2 a=3 nMax=3 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 184 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 186 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 209 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 211 ] class=3 d=3 r=2 a=3 nMax=3 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 213 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 215 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 224 ] class=3 d=3 r=2 a=3 nMax=3 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 232 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 234 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 5 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 351 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 361 ] class=3 d=3 r=2 a=4 nMax=1 [ [ 1, [ [ "b-h", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 362 ] class=3 d=3 r=2 a=3 nMax=1 [ [ 0, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 363 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 377 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 387 ] class=3 d=3 r=2 a=3 nMax=2 [ [ 0, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 414 ] class=4 d=3 r=1 a=3 nMax=1 [ [ 1, [ [ "b-h", 0, 2 ], [ "b-z", 0, 2 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK [ 729, 467 ] class=2 d=4 r=2 a=3 nMax=4 [ [ 1, [ [ "b-h", 0, 6 ], [ "b-z", 0, 3 ] ] ] ] certified=true direct_a(Aut)>a=true
+RECHECK TOTAL [ 3, 6 ] inputs=30 residual=[ [ 729, 90 ] ]
+SCREEN PASS

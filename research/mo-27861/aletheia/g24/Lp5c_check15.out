@@ -1,0 +1,45 @@
+Cygwin_PID=45150
+SELFTEST OK
+SEED [ 256, 328 ] cyclic quotient kernels [ 32, 32 ]
+SEED [ 256, 330 ] cyclic quotient kernels [  ]
+SEED [ 512, 871 ] cyclic quotient kernels [ 32 ]
+SEED [ 512, 1714 ] cyclic quotient kernels [ 64 ]
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 3, 4, 0 ] [ 32, 3, 3, 2, 2 ] |A|=64 index=1 d(A)=3 min(a(A),k+1)=4
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 3, 4, 1 ] [ 32, 3, 3, 2, 2 ] |A|=128 index=2 d(A)=3 min(a(A),k+1)=4
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 4, 4, 0 ] [ 64, 4, 4, 2, 2 ] |A|=128 index=1 d(A)=4 min(a(A),k+1)=5
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 4, 4, 1 ] [ 64, 4, 4, 2, 2 ] |A|=128 index=1 d(A)=4 min(a(A),k+1)=5
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 5, 8, 0 ] [ 256, 5, 5, 2, 2 ] |A|=2048 index=1 d(A)=5 min(a(A),k+1)=6
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 5, 8, 1 ] [ 256, 5, 5, 2, 2 ] |A|=4096 index=2 d(A)=5 min(a(A),k+1)=5
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 6, 8, 0 ] [ 512, 6, 6, 2, 2 ] |A|=8192 index=1 d(A)=6 min(a(A),k+1)=7
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 6, 8, 1 ] [ 512, 6, 6, 2, 2 ] |A|=8192 index=1 d(A)=6 min(a(A),k+1)=6
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+TOP [ 7, 8, 0 ] [ 1024, 7, 7, 2, 2 ] |A|=32768 index=1 d(A)=6 min(a(A),k+1)=8
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.

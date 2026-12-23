@@ -1,0 +1,13 @@
+Read("Lp5c_check.g");;
+N5:=16;;
+F5:=FreeGroup(IsSyllableWordsFamily,N5+1);;
+g5:=GeneratorsOfGroup(F5);;
+C5:=SingleCollector(F5,Concatenation([2*N5],List([1..N5],i->2)));;
+SetPower(C5,1,g5[N5+1]);
+for i5 in [2..N5] do SetConjugate(C5,i5,1,g5[i5]*g5[i5+1]); od;
+P5:=RefinedPcGroup(GroupByRws(C5));;
+Print("COVER ",N5," ",Data5(P5,N5)," Z=",AbelianInvariants(Centre(P5)),"\n");
+Y5:=AutSucc(P5);;
+Print("FIRST ",N5," ",Data5(Y5,N5)," (rank by theorem) Z=",AbelianInvariants(Centre(Y5)),"\n");
+if Size(Y5)<>2^(2*N5-1)*N5 or AbelianInvariants(Centre(Y5))<>[4] or RankPGroup(Y5)<4 then ScreenFail("cover"); fi;
+ScreenPass();

@@ -1,0 +1,11 @@
+Cygwin_PID=44953
+SELFTEST OK
+LIFT [ 256, 328, 5 ] [ 4096, 5, 5, 32, 3 ] |Aut|=262144 guaranteed rank>=7
+LIFTOK [ 256, 328, 5 ] [ 262144, 6, 5, 8, 8 ] (rank lower bound)
+LIFT [ 256, 328, 6 ] [ 8192, 5, 5, 64, 3 ] |Aut|=524288 guaranteed rank>=7
+LIFTOK [ 256, 328, 6 ] [ 524288, 6, 5, 16, 8 ] (rank lower bound)
+LIFT [ 256, 330, 5 ] [ 4096, 5, 5, 32, 3 ] |Aut|=262144 guaranteed rank>=7
+LIFTOK [ 256, 330, 5 ] [ 262144, 6, 5, 8, 8 ] (rank lower bound)
+LIFT [ 256, 330, 6 ] [ 8192, 5, 5, 64, 3 ] |Aut|=524288 guaranteed rank>=7
+LIFTOK [ 256, 330, 6 ] [ 524288, 6, 5, 16, 8 ] (rank lower bound)
+SCREEN PASS

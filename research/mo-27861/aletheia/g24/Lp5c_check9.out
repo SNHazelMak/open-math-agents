@@ -1,0 +1,16 @@
+Cygwin_PID=45029
+SELFTEST OK
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+WREATH 8 [ 2048, 8, 8, 2, 2 ]
+FIRST 8 [ 65536, 8, 7, 4, 6 ] (rank by theorem) Z=[ 2, 2 ]
+TABLE [ 2048, 0, 16 ] [ 0, 0, 4, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 16, 272, 0, 0, 0, 0, 0, 0, 0, 256, 0, 128, 128, 0, 0, 0, 0, 0, 256, 0, 256, 0, 0, 0, 0, 0, 0, 0, 0, 0, 33792, 36864, 33280, 0, 33280, 0, 49152, 40960, 34816, 0, 33792, 36864, 33280, 0, 33280, 33280, 16896, 40960, 34816, 0, 0, 33792, 36864, 33280, 0, 33280, 0, 17408, 8704, 34816, 0, 0, 0, 33792, 4608, 33280, 33280, 33280, 2560, 18432, 9216, 34816, 0, 0, 0, 0, 33792, 5120, 33280, 0, 33280, 2560, 20480, 10240, 2560, 0, 0, 0, 0, 0, 1536, 6144, 33280, 3072, 33280, 12288, 24576, 12288, 3072, 0, 0, 0, 0, 0, 0, 33792, 36864, 33280, 0, 33280, 0, 49152, 40960, 34816, 0, 0, 0, 0, 0, 0, 0 ]
+SECOND 8 |B|=33554432 factors=[ [ 2, 25 ] ]
+SECOND DATA [ 33554432, 9, 6, 4096, 17 ] (rank lower bound)
+#I  You are creating a Pc group with non-prime relative orders.
+#I  Many algorithms require prime relative orders.
+#I  Use `RefinedPcGroup' to convert.
+WREATH 16 [ 1048576, 16, 16, 2, 2 ]
+FIRST 16 [ 8589934592, 16, 15, 4, 6 ] (rank by theorem) Z=[ 2, 2 ]
+SCREEN PASS

@@ -1,0 +1,16 @@
+input=512.871 n=12 involutions=191 |S|=2 reps=95
+exact rank=5 clique=15
+input=512.871 n=17 involutions=11775 |S|=16 reps=735
+exact rank=10 clique=63
+input=512.1714 n=13 involutions=511 |S|=2 reps=255
+exact rank=6 clique=31
+input=512.1714 n=18 involutions=25599 |S|=16 reps=1599
+exact rank=11 clique=127
+input=256.328 n=12 involutions=319 |S|=2 reps=159
+exact rank=5 clique=15
+input=256.328 n=17 involutions=11519 |S|=16 reps=719
+exact rank=10 clique=63
+input=256.330 n=12 involutions=319 |S|=2 reps=159
+exact rank=5 clique=15
+input=256.330 n=17 involutions=11519 |S|=16 reps=719
+exact rank=10 clique=63

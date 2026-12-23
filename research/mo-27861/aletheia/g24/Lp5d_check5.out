@@ -1,0 +1,21 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g24/Lp5d_lib.g:168
+   ok:=Lp5dHasEA(Image(IsomorphismPcGroup(A)),p,a+1);
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g24/Lp5d_check5.g:6
+ h1:=Lp5dH1(List(B,x->Lp5dMat(K,x,p)),p); h2:=Lp5dH1Gen(P,F,K,p);
+                              ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/g24/Lp5d_check5.g:6
+ h1:=Lp5dH1(List(B,x->Lp5dMat(K,x,p)),p); h2:=Lp5dH1Gen(P,F,K,p);
+                                  ^
+CONSIST [ 3125, 38 ] 2 2
+CONSIST [ 729, 31 ] 3 3
+CONSIST [ 729, 41 ] 4 4
+CONSIST [ 729, 90 ] 1 1
+CONSIST [ 729, 135 ] 9 9
+CONSIST [ 729, 173 ] 5 5
+CONSIST [ 729, 414 ] 3 3
+CONSIST [ 729, 467 ] 8 8
+GENB 729#90 M=[ 3, 3, 3 ] M normal=true viol=[  ]
+729#90 info: class 4 Z [ 9 ] Phi [ 81, 11 ] K [ 3, 3, 3 ] exp 27 normals 19
+SCREEN PASS

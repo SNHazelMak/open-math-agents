@@ -1,0 +1,7 @@
+SELFTEST OK
+CASE [ 15625, 186 ] class=3 d=2 r=1 a=3 nMax=1 analyses=[ [ 0, 3, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 15625, 187 ] class=3 d=2 r=1 a=2 nMax=1 analyses=[ [ 0, 2, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 15625, 206 ] class=4 d=2 r=1 a=3 nMax=1 analyses=[ [ 0, 2, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 15625, 215 ] class=4 d=2 r=2 a=4 nMax=1 analyses=[ [ 0, 4, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 15625, 232 ] class=2 d=3 r=3 a=3 nMax=1 analyses=[ [ 0, 9, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 15625, 256 ] class=2 d=4 r=2 a=3 nMax=6 analyses=[ [ 1, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true

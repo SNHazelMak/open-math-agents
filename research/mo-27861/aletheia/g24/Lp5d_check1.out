@@ -1,0 +1,36 @@
+SELFTEST OK
+CASE [ 3125, 38 ] class=4 d=2 r=1 a=3 nMax=1 analyses=[ [ 0, 2, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+TOTAL [ 5, 5, 1, 77 ] pAut=1 certified=1 (t>=2:0, t=0:1, t=1:0) residual=[  ] runtime=11296
+TOTAL [ 3, 5, 1, 67 ] pAut=0 certified=0 (t>=2:0, t=0:0, t=1:0) residual=[  ] runtime=13687
+CASE [ 729, 31 ] class=3 d=2 r=1 a=3 nMax=1 analyses=[ [ 0, 3, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 41 ] class=4 d=2 r=2 a=3 nMax=2 analyses=[ [ 0, 4, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 46 ] class=4 d=2 r=1 a=3 nMax=1 analyses=[ [ 0, 3, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 50 ] class=4 d=2 r=2 a=3 nMax=1 analyses=[ [ 0, 4, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 53 ] class=4 d=2 r=2 a=3 nMax=1 analyses=[ [ 0, 4, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 69 ] class=4 d=2 r=1 a=4 nMax=1 analyses=[ [ 0, 2, 1, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 90 ] class=4 d=2 r=1 a=3 nMax=1 analyses=[ [ 0, 1, 1, "ok" ] ] certified=false direct_a(Aut)>a=true
+CASE [ 729, 92 ] class=3 d=2 r=1 a=2 nMax=1 analyses=[ [ 0, 2, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 135 ] class=2 d=3 r=3 a=3 nMax=1 analyses=[ [ 0, 9, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 173 ] class=3 d=3 r=2 a=3 nMax=3 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 178 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 181 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 183 ] class=3 d=3 r=2 a=3 nMax=3 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 184 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 186 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 209 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 211 ] class=3 d=3 r=2 a=3 nMax=3 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 213 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 215 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 224 ] class=3 d=3 r=2 a=3 nMax=3 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 232 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 234 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 5, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 351 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 361 ] class=3 d=3 r=2 a=4 nMax=1 analyses=[ [ 1, 4, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 362 ] class=3 d=3 r=2 a=3 nMax=1 analyses=[ [ 0, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 363 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 377 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 387 ] class=3 d=3 r=2 a=3 nMax=2 analyses=[ [ 0, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 414 ] class=4 d=3 r=1 a=3 nMax=1 analyses=[ [ 1, 2, 2, "viol" ] ] certified=true direct_a(Aut)>a=true
+CASE [ 729, 467 ] class=2 d=4 r=2 a=3 nMax=4 analyses=[ [ 1, 6, 3, "viol" ] ] certified=true direct_a(Aut)>a=true
+TOTAL [ 3, 6, 1, 504 ] pAut=30 certified=29 (t>=2:0, t=0:26, t=1:3) residual=[ [ 729, 90 ] ] runtime=61406
+SCREEN PASS
