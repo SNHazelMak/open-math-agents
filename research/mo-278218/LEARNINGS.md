@@ -1,6 +1,6 @@
 # mo-278218 learnings
 
-Last updated 2026-12-22 (daily literature check: 2026-12-22, MO thread has no answers; no upstream proof; 0 open PRs).
+Last updated 2026-12-22 (daily literature check: 2026-12-23, MO thread has no answers; no upstream proof; 0 open PRs).
 
 ## Status: NO-GO (paused after triage)
 H1 (same prime) is already proved upstream (proofs/mo-278218.R1.H1.lean). The open content is H2
@@ -48,3 +48,4 @@ reduction toward H2, not a solve, and H2 itself would still need CFSG-level inpu
 
 ## Wiki
 Failure report c6b48d1ca6c3b701bfc8e24d (kind known_barrier, target mo-278218.R1.H2).
+
