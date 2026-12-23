@@ -1081,3 +1081,5 @@ The running compute `b87da293` targeted the now-moot rank-3/4 frames, so I stopp
 (308,772 conflicts; proof written, not yet checked). Open (deadline-limited): 1-00002, 2-00001, 2-00002, 2-00005, 2-00011. New structural facts (to be referee'd): every five-set has exactly one special site,
 each site is special in 7 five-sets, and each fixed-triple fibre's distance-5 graph is an 8-cycle or two 4-cycles. **Continuation** `fb91b42f` (240 minutes, limit 900): check the 0-00001 proof, add provably sound clauses,
 and give the 5 open frames about 40 minutes each. Spend about 44,495 plus in-flight.
+
+**2026-12-22 17:17 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are the known ones. No hits. k2-eight continuation `fb91b42f` started: 0-00001 proof check pending; 1-00002, 2-00001, 2-00002, 2-00005 and 2-00011 are queued; 1-00001 and 2-00003 are checked UNSAT. Search lane idle. Spend about 44,495 plus in-flight.
