@@ -1111,3 +1111,5 @@ phases are excluded at full support. L4 is a gap: block rigidity and distance-th
 **2026-12-23 ~05:00 Pacific: approach #11 round 1 `efa1985e` complete (112 credits). Flat.** Exact syndrome-compressed cubic/quartic searches over Z/8 and Z/16: best max_err about 1.29 (parity-16), and a single cubic term
 reduces the graph's passing cuts from 34 to 13. Continuous uniform-modulus descent from the best discrete starts reaches **0.6397** (verified), far above 2√3−3. **Overall streak 25.** **Decision:** retire approach #11 after 1 round
 (uniform-modulus full-support states stall at about 0.64 even in the continuous relaxation, so further rounds would only spend toward the 30-round pause); the search lane is idle again. The full-support L3 case stays open as a proof question.
+
+**2026-12-23 05:23 Pacific, scheduled review.** Step 0 (light): all open targets return 404; board unchanged; open PRs are the known ones. No hits. k3-exclude `63c704de` at about 220 of 240 minutes is working through orbit cases (now orbit35, about 72k conflicts); no case resolved yet. Search lane idle. Spend about 49,250 plus in-flight.
