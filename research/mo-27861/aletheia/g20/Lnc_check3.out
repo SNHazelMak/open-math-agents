@@ -1,20 +1,9 @@
-SELFTEST OK
+
+SELFTEST OK
 [all, T p-group <=512, nontrivial p-kernel at T^2, nontrivial section action at T^2, nonincreasing second edge, noncentral original kernel tested]
 16 [ 11, 11, 0, 3, 0, 0 ]
 32 [ 93, 85, 50, 38, 0, 55 ]
 81 [ 16, 10, 0, 4, 0, 0 ]
-Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
-61/aletheia/g20/Lnc_check3.g:74
-  LCf:=First(AsList(LCZ),x->Order(x)=LCexp);
-                                     ^^^^^
-Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
-61/aletheia/g20/Lnc_check3.g:76
-  if not ForAll(GeneratorsOfGroup(LCS),x->Image(LCt,x)=x) or
-                                                ^^^
-Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-278\
-61/aletheia/g20/Lnc_check3.g:77
-     ForAll(GeneratorsOfGroup(LCN),x->Image(LCt,x)=x) then Error("high-order line"); fi;
-                                            ^^^
 direct [|N|,|R|,exp Z(R),rank Z(R)] = [ 16, 32, 4, 4 ]
 direct [|N|,|R|,exp Z(R),rank Z(R)] = [ 32, 64, 8, 4 ]
 direct [|N|,|R|,exp Z(R),rank Z(R)] = [ 64, 128, 16, 4 ]

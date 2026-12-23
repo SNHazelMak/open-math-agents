@@ -1,0 +1,12 @@
+SELFTEST OK
+columns: abelian, split involution, shifts, inner, class-2 involution, shear
+27 total=5 [ 3, 0, 0, 0, 2, 0 ]
+81 total=15 [ 5, 2, 3, 4, 1, 0 ]
+243 total=67 [ 7, 10, 39, 9, 1, 1 ]
+729 total=504 [ 11, 60, 385, 40, 1, 7 ]
+125 total=5 [ 3, 0, 0, 0, 2, 0 ]
+625 total=15 [ 5, 2, 3, 4, 1, 0 ]
+3125 total=77 [ 7, 10, 46, 12, 1, 1 ]
+343 total=5 [ 3, 0, 0, 0, 2, 0 ]
+2401 total=15 [ 5, 2, 3, 4, 1, 0 ]
+CHECK 9 END

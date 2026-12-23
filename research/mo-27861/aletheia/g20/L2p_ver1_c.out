@@ -1,0 +1,190 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:12
+  MkHom:=function(ix,iy) local h; h:=GroupHomomorphismByImages(P,P,[x,y],[ix,i\
+y]);
+                                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:12
+  MkHom:=function(ix,iy) local h; h:=GroupHomomorphismByImages(P,P,[x,y],[ix,i\
+y]);
+                                                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:12
+  MkHom:=function(ix,iy) local h; h:=GroupHomomorphismByImages(P,P,[x,y],[ix,i\
+y]);
+                                                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:12
+  MkHom:=function(ix,iy) local h; h:=GroupHomomorphismByImages(P,P,[x,y],[ix,i\
+y]);
+                                                                      ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:14
+  Rr:=u->MkHom(x^u,y);
+         ^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:14
+  Rr:=u->MkHom(x^u,y);
+               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:14
+  Rr:=u->MkHom(x^u,y);
+                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:16
+  d:=b->1+Ez*b/2;
+          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:17
+  Tt:=b->MkHom(x*y^b,y^d(b));
+         ^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:17
+  Tt:=b->MkHom(x*y^b,y^d(b));
+               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:17
+  Tt:=b->MkHom(x*y^b,y^d(b));
+                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:17
+  Tt:=b->MkHom(x*y^b,y^d(b));
+                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:17
+  Tt:=b->MkHom(x*y^b,y^d(b));
+                       ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:19
+  Cmp:=function(arg) local r,i; r:=IdentityMapping(P); for i in [Length(arg),L\
+ength(arg)-1..1] do r:=r*arg[i]; od; return r; end;
+                                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:21
+  Chk(ForAll([0..m-1],b->Tt(b)<>fail),"T defined");
+                         ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:22
+  Chk(ForAll(Filtered([1..m*Ez],IsOddInt),u->Rr(u)<>fail),"R defined");
+                                             ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                         ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                             ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                                                  ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                                                      ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                                                           ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:25
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3\
+");
+                                                                 ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:26
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))\
+),"id4");
+                                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:26
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))\
+),"id4");
+                                            ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:26
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))\
+),"id4");
+                                                ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:26
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))\
+),"id4");
+                                                      ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:26
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))\
+),"id4");
+                                                             ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:26
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))\
+),"id4");
+                                                                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:35
+    Chk(ForAll(GeneratorsOfGroup(A),g->g*lam=lam*g),"lambda central");
+                                         ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/L2p_ver1_c.g:35
+    Chk(ForAll(GeneratorsOfGroup(A),g->g*lam=lam*g),"lambda central");
+                                             ^^^
+Ez=4 m=2 done bad=0
+Ez=4 m=4 done bad=0
+Ez=8 m=2 done bad=0
+Ez=8 m=4 done bad=0
+Ez=8 m=8 done bad=0
+Ez=16 m=4 done bad=0
+Ez=16 m=8 done bad=0
+Ez=16 m=16 done bad=0
+Ez=32 m=4 done bad=0
+VER Cmp PASS

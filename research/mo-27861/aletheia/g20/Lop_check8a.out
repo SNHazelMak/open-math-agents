@@ -1,0 +1,15 @@
+SELFTEST OK
+RUN8 9 1..2 class<=2 2 with tau 2 converse OK 2 FAIL 0 none 0
+RUN8 27 1..5 class<=2 5 with tau 5 converse OK 5 FAIL 0 none 0
+RUN8 81 1..15 class<=2 11 with tau 11 converse OK 11 FAIL 0 none 0
+RUN8 243 1..67 class<=2 35 with tau 35 converse OK 35 FAIL 0 none 0
+NO automorphism of order dividing p-1: [ 729, 135 ] |Aut|=[ [ 3, 10 ] ]
+NO automorphism of order dividing p-1: [ 729, 467 ] |Aut|=[ [ 3, 9 ] ]
+RUN8 729 1..504 class<=2 144 with tau 142 converse OK 142 FAIL 0 none 2
+RUN8 25 1..2 class<=2 2 with tau 2 converse OK 2 FAIL 0 none 0
+RUN8 125 1..5 class<=2 5 with tau 5 converse OK 5 FAIL 0 none 0
+RUN8 625 1..15 class<=2 11 with tau 11 converse OK 11 FAIL 0 none 0
+RUN8 3125 1..77 class<=2 37 with tau 37 converse OK 37 FAIL 0 none 0
+RUN8 49 1..2 class<=2 2 with tau 2 converse OK 2 FAIL 0 none 0
+RUN8 343 1..5 class<=2 5 with tau 5 converse OK 5 FAIL 0 none 0
+RUN8 2401 1..15 class<=2 11 with tau 11 converse OK 11 FAIL 0 none 0

@@ -1,0 +1,12 @@
+SELFTEST OK
+NONINCREASING [ 2, 1 ] A=[ 2 ] Z=[ 2 ] Aut=1 Hom=2 F=2
+NONINCREASING [ 2, 1 ] A=[ 4 ] Z=[ 2 ] Aut=1 Hom=2 F=2
+NONINCREASING [ 2, 1 ] A=[ 8 ] Z=[ 2 ] Aut=1 Hom=2 F=2
+NONINCREASING [ 4, 1 ] A=[ 2 ] Z=[ 4 ] Aut=2 Hom=2 F=4
+NONINCREASING [ 8, 1 ] A=[ 2 ] Z=[ 8 ] Aut=4 Hom=2 F=8
+NONINCREASING [ 16, 1 ] A=[ 2 ] Z=[ 16 ] Aut=8 Hom=2 F=16
+NONINCREASING [ 32, 1 ] A=[ 2 ] Z=[ 32 ] Aut=16 Hom=2 F=32
+NONINCREASING [ 64, 1 ] A=[ 2 ] Z=[ 64 ] Aut=32 Hom=2 F=64
+NONINCREASING [ 128, 1 ] A=[ 2 ] Z=[ 128 ] Aut=64 Hom=2 F=128
+NONINCREASING [ 256, 1 ] A=[ 2 ] Z=[ 256 ] Aut=128 Hom=2 F=256
+Ltc CHECK1 PASS checked=96 nonincreasing=10

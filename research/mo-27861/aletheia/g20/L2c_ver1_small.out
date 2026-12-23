@@ -1,0 +1,8 @@
+SELFTEST OK
+SMALL [ 4, 2, 2 ] classes=7 distinct ids=7 brute split ids=7 equal=true
+   min aut=128 |G|=32 nonincreasing=0
+SMALL [ 8, 2, 2 ] classes=14 distinct ids=14 brute split ids=14 equal=true
+   min aut=128 |G|=64 nonincreasing=0
+SMALL [ 4, 4, 2 ] classes=13 distinct ids=13 brute split ids=13 equal=true
+   min aut=256 |G|=64 nonincreasing=0
+DONE

@@ -1,0 +1,412 @@
+SELFTEST OK
+chain [ 32, 4 ] m=2 |Y|=512 |AutY|=524288 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+triv [ 32, 5 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+triv [ 32, 12 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+VFAIL Aut Y 2-group
+triv [ 32, 25 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+chain [ 32, 37 ] m=2 |Y|=512 |AutY|=1048576 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2 ] cT=3
+  universal rows=0
+triv [ 64, 6 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 64, 7 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 64, 15 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+triv [ 64, 16 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+VFAIL Aut Y 2-group
+chain [ 64, 22 ] m=2 |Y|=2048 |AutY|=67108864 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=0
+chain [ 64, 27 ] m=2 |Y|=1024 |AutY|=8388608 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+triv [ 64, 29 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 4 ]
+triv [ 64, 44 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 4 ]
+VFAIL Aut Y 2-group
+chain [ 64, 88 ] m=2 |Y|=4096 |AutY|=1073741824 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+chain [ 64, 104 ] m=2 |Y|=4096 |AutY|=1073741824 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+chain [ 64, 110 ] m=2 |Y|=2048 |AutY|=67108864 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=0
+triv [ 64, 113 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+nontriv no s [ 64, 114 ] m=2
+triv [ 64, 115 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 64, 116 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 64, 117 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 64, 118 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 64, 119 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 64, 120 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 64, 127 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+chain [ 64, 184 ] m=2 |Y|=1024 |AutY|=33554432 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2 ] cT=3
+  universal rows=0
+VFAIL Aut Y 2-group
+triv [ 64, 210 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+chain [ 128, 6 ] m=2 |Y|=8192 |AutY|=2147483648 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=1
+triv [ 128, 7 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+chain [ 128, 13 ] m=2 |Y|=8192 |AutY|=2147483648 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2, 2 ] cT=10
+  universal rows=1
+triv [ 128, 14 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 15 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+chain [ 128, 29 ] m=2 |Y|=8192 |AutY|=8589934592 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2, 2 ] cT=10
+  universal rows=1
+chain [ 128, 30 ] m=2 |Y|=8192 |AutY|=2147483648 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2, 2 ] cT=10
+  universal rows=1
+triv [ 128, 31 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 32 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 33 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 34 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 35 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+chain [ 128, 45 ] m=2 |Y|=2048 |AutY|=268435456 ZY=[ 2, 2, 4 ] hypX=true hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=1
+VFAIL trivial action c_{i+1}>=3
+triv [ 128, 46 ] m=2 hypX=true succ U=[ 2, 2 ] W=[ 2, 4 ]
+chain [ 128, 47 ] m=2 |Y|=2048 |AutY|=134217728 ZY=[ 2, 2, 4 ] hypX=true hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=1
+VFAIL trivial action c_{i+1}>=3
+triv [ 128, 54 ] m=2 hypX=true succ U=[ 2, 2 ] W=[ 2, 4 ]
+nontriv no s [ 128, 55 ] m=2
+triv [ 128, 61 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 4 ]
+VFAIL trivial action c_{i+1}>=3
+triv [ 128, 62 ] m=2 hypX=true succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+triv [ 128, 63 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 64 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 69 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 4 ]
+VFAIL trivial action c_{i+1}>=3
+triv [ 128, 70 ] m=2 hypX=true succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+triv [ 128, 99 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 4 ]
+triv [ 128, 102 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 4 ]
+triv [ 128, 103 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+triv [ 128, 104 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+chain [ 128, 107 ] m=2 |Y|=4096 |AutY|=8388608 ZY=[ 2, 4 ] hypX=true hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=7
+  universal rows=1
+chain [ 128, 108 ] m=2 |Y|=4096 |AutY|=1073741824 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=0
+chain [ 128, 109 ] m=2 |Y|=4096 |AutY|=67108864 ZY=[ 2, 4 ] hypX=true hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=1
+chain [ 128, 111 ] m=2 |Y|=2048 |AutY|=137438953472 ZY=[ 2, 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=0
+chain [ 128, 113 ] m=2 |Y|=8192 |AutY|=536870912 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2, 2 ] cT=6
+  universal rows=0
+chain [ 128, 114 ] m=2 |Y|=4096 |AutY|=274877906944 ZY=[ 2, 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=0
+chain [ 128, 129 ] m=2 |Y|=2048 |AutY|=67108864 ZY=[ 2, 2, 8 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+triv [ 128, 131 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 8 ]
+triv [ 128, 153 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 8 ]
+triv [ 128, 190 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 191 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 192 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 193 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 209 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 210 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 211 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 212 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 213 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 214 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 215 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 216 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 217 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 218 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 219 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 220 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 221 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 222 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 223 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 224 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 225 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 226 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 227 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 228 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 229 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 232 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 233 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 234 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 235 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 256 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+skip big [ 128, 257 ] m=2 |Y|=16384
+nontriv no s [ 128, 258 ] m=2
+triv [ 128, 272 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 274 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+skip big [ 128, 275 ] m=2 |Y|=16384
+nontriv no s [ 128, 276 ] m=2
+triv [ 128, 297 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 298 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+triv [ 128, 299 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+triv [ 128, 300 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2 ]
+triv [ 128, 301 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 302 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 303 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 304 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 305 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 306 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 307 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 308 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 309 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 310 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 311 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 312 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 313 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 314 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 315 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 316 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 317 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 318 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 319 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 320 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 321 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 322 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 323 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 324 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 325 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 326 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+skip big [ 128, 462 ] m=2 |Y|=16384
+skip big [ 128, 465 ] m=2 |Y|=16384
+skip big [ 128, 470 ] m=2 |Y|=32768
+skip big [ 128, 472 ] m=2 |Y|=32768
+skip big [ 128, 474 ] m=2 |Y|=32768
+VFAIL Aut Y 2-group
+triv [ 128, 486 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 487 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 488 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+chain [ 128, 491 ] m=2 |Y|=8192 |AutY|=2199023255552 ZY=[ 2, 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=8
+  universal rows=0
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+chain [ 128, 505 ] m=2 |Y|=8192 |AutY|=68719476736 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=1
+skip big [ 128, 510 ] m=2 |Y|=16384
+triv [ 128, 521 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 538 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+skip big [ 128, 542 ] m=2 |Y|=16384
+skip big [ 128, 543 ] m=2 |Y|=16384
+triv [ 128, 558 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+skip big [ 128, 569 ] m=2 |Y|=32768
+skip big [ 128, 570 ] m=2 |Y|=32768
+skip big [ 128, 580 ] m=2 |Y|=32768
+skip big [ 128, 581 ] m=2 |Y|=32768
+triv [ 128, 587 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 598 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 603 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 608 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+chain [ 128, 628 ] m=2 |Y|=8192 |AutY|=137438953472 ZY=[ 2, 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=8
+  universal rows=0
+chain [ 128, 629 ] m=2 |Y|=8192 |AutY|=137438953472 ZY=[ 2, 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=8
+  universal rows=0
+triv [ 128, 654 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 661 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+chain [ 128, 678 ] m=2 |Y|=8192 |AutY|=68719476736 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=1
+triv [ 128, 682 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+skip big [ 128, 694 ] m=2 |Y|=16384
+skip big [ 128, 695 ] m=2 |Y|=16384
+VFAIL Aut Y 2-group
+chain [ 128, 707 ] m=2 |Y|=8192 |AutY|=68719476736 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=1
+triv [ 128, 712 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 718 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+skip big [ 128, 726 ] m=2 |Y|=16384
+skip big [ 128, 727 ] m=2 |Y|=16384
+chain [ 128, 840 ] m=2 |Y|=4096 |AutY|=68719476736 ZY=[ 2, 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=0
+chain [ 128, 841 ] m=2 |Y|=4096 |AutY|=8388608 ZY=[ 2, 4 ] hypX=true hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=7
+  universal rows=1
+chain [ 128, 844 ] m=2 |Y|=8192 |AutY|=34359738368 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+chain [ 128, 845 ] m=2 |Y|=4096 |AutY|=68719476736 ZY=[ 2, 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=0
+chain [ 128, 846 ] m=2 |Y|=4096 |AutY|=67108864 ZY=[ 2, 4 ] hypX=true hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=1
+chain [ 128, 848 ] m=2 |Y|=2048 |AutY|=137438953472 ZY=[ 2, 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=0
+VFAIL Aut Y 2-group
+chain [ 128, 874 ] m=2 |Y|=4096 |AutY|=274877906944 ZY=[ 2, 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=0
+chain [ 128, 882 ] m=2 |Y|=8192 |AutY|=34359738368 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+chain [ 128, 883 ] m=2 |Y|=4096 |AutY|=68719476736 ZY=[ 2, 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=0
+chain [ 128, 884 ] m=2 |Y|=4096 |AutY|=2147483648 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=0
+skip big [ 128, 890 ] m=2 |Y|=16384
+chain [ 128, 892 ] m=2 |Y|=8192 |AutY|=536870912 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=7
+  universal rows=0
+triv [ 128, 895 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 4 ]
+nontriv no s [ 128, 896 ] m=2
+triv [ 128, 899 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 4 ]
+triv [ 128, 900 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 4 ]
+triv [ 128, 901 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 4 ]
+triv [ 128, 904 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 905 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 906 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 915 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 4 ]
+chain [ 128, 989 ] m=2 |Y|=2048 |AutY|=67108864 ZY=[ 2, 2, 8 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2 ] cT=4
+  universal rows=0
+skip big [ 128, 1605 ] m=2 |Y|=65536
+skip big [ 128, 1611 ] m=2 |Y|=65536
+skip big [ 128, 1614 ] m=2 |Y|=32768
+skip big [ 128, 1619 ] m=2 |Y|=32768
+skip big [ 128, 1628 ] m=2 |Y|=32768
+skip big [ 128, 1632 ] m=2 |Y|=16384
+skip big [ 128, 1637 ] m=2 |Y|=65536
+skip big [ 128, 1643 ] m=2 |Y|=65536
+skip big [ 128, 1647 ] m=2 |Y|=32768
+skip big [ 128, 1653 ] m=2 |Y|=32768
+skip big [ 128, 1655 ] m=2 |Y|=16384
+triv [ 128, 1656 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1657 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+skip big [ 128, 1663 ] m=2 |Y|=16384
+skip big [ 128, 1664 ] m=2 |Y|=16384
+triv [ 128, 1665 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1666 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1667 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+skip big [ 128, 1675 ] m=2 |Y|=16384
+triv [ 128, 1676 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1677 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+VFAIL Aut Y 2-group
+chain [ 128, 1686 ] m=2 |Y|=8192 |AutY|=68719476736 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2 ] W=[ 2, 2, 2, 2 ] cT=5
+  universal rows=1
+skip big [ 128, 1692 ] m=2 |Y|=16384
+skip big [ 128, 1693 ] m=2 |Y|=16384
+triv [ 128, 1694 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1698 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1699 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1700 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1701 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1702 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1704 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 1705 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 1706 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1707 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 1708 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+VFAIL Aut Y 2-group
+VFAIL Aut Y 2-group
+skip big [ 128, 1711 ] m=2 |Y|=16384
+skip big [ 128, 1712 ] m=2 |Y|=16384
+triv [ 128, 1713 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1715 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2 ]
+triv [ 128, 1717 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+nontriv no s [ 128, 1718 ] m=2
+nontriv no s [ 128, 1719 ] m=2
+triv [ 128, 1721 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1722 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1724 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1725 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1726 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1727 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2 ]
+triv [ 128, 1734 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1767 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+skip big [ 128, 1782 ] m=2 |Y|=16384
+skip big [ 128, 1786 ] m=2 |Y|=16384
+triv [ 128, 1808 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1823 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1832 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1833 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1834 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1835 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1836 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1837 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1838 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1839 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1840 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+skip big [ 128, 1863 ] m=2 |Y|=32768
+skip big [ 128, 1867 ] m=2 |Y|=32768
+skip big [ 128, 1879 ] m=2 |Y|=65536
+skip big [ 128, 1882 ] m=2 |Y|=65536
+skip big [ 128, 1892 ] m=2 |Y|=65536
+skip big [ 128, 1894 ] m=2 |Y|=65536
+triv [ 128, 1899 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1900 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1901 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1902 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 1903 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 1904 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+skip big [ 128, 2143 ] m=2 |Y|=16384
+skip big [ 128, 2181 ] m=2 |Y|=131072
+skip big [ 128, 2187 ] m=2 |Y|=32768
+triv [ 128, 2192 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 2193 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 2207 ] m=2 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+skip big [ 128, 2213 ] m=2 |Y|=32768
+skip big [ 128, 2312 ] m=2 |Y|=65536
+chain [ 64, 27 ] m=4 |Y|=2048 |AutY|=8388608 ZY=[ 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=8
+  universal rows=1
+triv [ 64, 29 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+triv [ 64, 44 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+chain [ 64, 86 ] m=4 |Y|=4096 |AutY|=4294967296 ZY=[ 2, 2, 2 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=1
+triv [ 64, 115 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+chain [ 64, 184 ] m=4 |Y|=2048 |AutY|=16777216 ZY=[ 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2 ] cT=6
+  universal rows=1
+skip big [ 128, 43 ] m=4 |Y|=32768
+triv [ 128, 44 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+triv [ 128, 61 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+triv [ 128, 69 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+triv [ 128, 99 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+triv [ 128, 102 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+chain [ 128, 108 ] m=4 |Y|=8192 |AutY|=536870912 ZY=[ 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2, 2 ] cT=10
+  universal rows=1
+chain [ 128, 111 ] m=4 |Y|=4096 |AutY|=34359738368 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2 ] cT=4
+  universal rows=1
+chain [ 128, 129 ] m=4 |Y|=4096 |AutY|=33554432 ZY=[ 2, 8 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=8
+  universal rows=1
+triv [ 128, 131 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 8 ]
+triv [ 128, 153 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 8 ]
+triv [ 128, 181 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+skip big [ 128, 182 ] m=4 |Y|=65536
+triv [ 128, 307 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+triv [ 128, 308 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+triv [ 128, 309 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2 ]
+VFAIL Aut Y 2-group
+skip big [ 128, 504 ] m=4 |Y|=16384
+skip big [ 128, 839 ] m=4 |Y|=32768
+chain [ 128, 840 ] m=4 |Y|=8192 |AutY|=17179869184 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=9
+  universal rows=1
+skip big [ 128, 844 ] m=4 |Y|=16384
+chain [ 128, 845 ] m=4 |Y|=8192 |AutY|=17179869184 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=9
+  universal rows=1
+chain [ 128, 848 ] m=4 |Y|=4096 |AutY|=34359738368 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2 ] cT=4
+  universal rows=1
+skip big [ 128, 882 ] m=4 |Y|=16384
+chain [ 128, 883 ] m=4 |Y|=8192 |AutY|=17179869184 ZY=[ 2, 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=9
+  universal rows=1
+chain [ 128, 884 ] m=4 |Y|=8192 |AutY|=536870912 ZY=[ 2, 4 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2, 2, 2 ] cT=10
+  universal rows=1
+triv [ 128, 894 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+triv [ 128, 895 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 4 ]
+nontriv no s [ 128, 896 ] m=4
+triv [ 128, 899 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+triv [ 128, 900 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 4 ]
+triv [ 128, 901 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+triv [ 128, 915 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 4 ]
+chain [ 128, 989 ] m=4 |Y|=4096 |AutY|=33554432 ZY=[ 2, 8 ] hypX=false hypY=false T-centre U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ] cT=8
+  universal rows=1
+skip big [ 128, 1661 ] m=4 |Y|=16384
+skip big [ 128, 1663 ] m=4 |Y|=32768
+skip big [ 128, 1685 ] m=4 |Y|=16384
+skip big [ 128, 1692 ] m=4 |Y|=32768
+triv [ 128, 1698 ] m=4 hypX=false succ U=[ 2, 2 ] W=[ 2, 2, 2, 2, 2, 2 ]
+rec(
+  cElts := 216,
+  chainHyp := 0,
+  chains := 79,
+  hyp := 13,
+  inputs := 812,
+  nontriv := 147,
+  rank2 := 342,
+  theta := 26,
+  triv := 195,
+  w2 := 64,
+  withS := 139 )
+U1 VERIFIER FAILURES 31

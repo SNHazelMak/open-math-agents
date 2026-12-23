@@ -1,4 +1,5 @@
-SELFTEST OK
+
+SELFTEST OK
 Q kind [N,P,R,Y,compatible u,orbit(s(z)),outer in,outer out,[R,Q]]
 [ 8, 3 ] trivial [ 8, 64, 32, 256, 8, 1, 1, 1, 1 ]
 [ 8, 3 ] inner [ 8, 64, 32, 256, 8, 1, 1, 1, 1 ]

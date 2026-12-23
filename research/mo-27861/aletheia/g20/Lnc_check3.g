@@ -66,6 +66,8 @@ for LCn in [16,32,81] do
 od;
 # The direct control has a centre exponent strictly above exp(Q^ab)
 # both before and after a step. This tests the independent high-order line.
+LCexp:=0;
+LCt:=fail;
 for LCn in [16,32,64] do
   LCQ:=SmallGroup(8,3); LCP:=DirectProduct(LCQ,CyclicGroup(LCn));
   LCN:=Image(Embedding(LCP,2)); LCS:=Image(Embedding(LCP,1));

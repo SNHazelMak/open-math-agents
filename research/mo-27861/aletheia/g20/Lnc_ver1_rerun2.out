@@ -1,0 +1,4 @@
+SELFTEST OK
+[K,residual,quotient,Aut K] = [ 1152, 144, [ 8, 3 ], 1152 ]
+[G,Z(G),hypercentre,P,Aut G,Y] = [ 4608, 2, 4, [ 32, 28 ], 18432, [ 128, 2194 ] ]
+Lnc CHECK2 PASS

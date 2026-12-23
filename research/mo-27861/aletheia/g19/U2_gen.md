@@ -59,8 +59,13 @@ theorem central_lifts_to_successor {P Q : Type} [Group P] [Group Q] [Finite P]
     (hc : ∀ q, q⁻¹ * l q ∈ Subgroup.center Q) :
     ∃ Φ : MulAut (Succ π), (succProj π).comp Φ.toMonoidHom = l.toMonoidHom.comp (succProj π)
 -- (C) the reduction; NDL p is the Prop "a nondirect local orbit at p exists"
-theorem nondirect_iff (two : ∀ G, OnCycle G → ¬IsPGroup 2 G) (odd : ...) (twist : ...) :
-    (∀ G [Group G], OnCycle G → ¬Group.IsNilpotent G → (∀ K N, ¬DirectShape G K N) → False)
+theorem nondirect_iff
+    (two : ∀ (G : Type) [Group G], OnCycle G → ¬ IsPGroup 2 G)
+    (odd : ∀ (p : ℕ) (G : Type) [Group G], p.Prime → p ≠ 2 → OnCycle G → ¬ IsPGroup p G)
+    (twist : ∀ (G K N : Type) [Group G] [Group K] [Group N], OnCycle G → DirectShape G K N →
+        Even (Nat.card (Abelianization K)) → False) :
+    (∀ (G : Type) [Group G], OnCycle G → ¬ Group.IsNilpotent G →
+        (∀ (K N : Type) [Group K] [Group N], ¬ DirectShape G K N) → False)
       ↔ ∀ p, p.Prime → ¬ NDL p
 ```
 
@@ -138,7 +143,7 @@ If $P_{1,p}\cong P_{0,p}$ over $Q_p$ for all $p$, then $P_1\cong P_0$ over $Q$, 
 
 * A direct cover has direct successor: $T_Q(Q\times X)\cong Q\times F_{Q^{\rm ab}}(X)$ over $Q$, where $F_A(X)=\operatorname{Hom}(A,Z(X))\rtimes\operatorname{Aut}X$ (O5 (3), S1 §2). So $P_{i,p}\cong Q_p\times X_i$ with $X_{i+1}\cong F_{Q_p^{\rm ab}}(X_i)$.
 * Direct covers $Q\times X$ and $Q\times X'$ are isomorphic over $Q$ iff $X\cong X'$. In one direction take $\mathrm{id}\times\iota$; in the other, compare the kernels. Hence $X_M\cong X_0$ and $X_1\not\cong X_0$.
-* $p$ is odd is impossible (S1 §2, O5 §5: for a nontrivial kernel, inverting the Hom-part gives a non-$p$ automorphism of the next local successor). So $p=2$.
+* $X_0\ne1$, since $F_A(1)=1$ would give $X_1\cong X_0$. Hence the kernel is nontrivial, and $p$ odd is impossible (S1 §2, O5 §5: for a nontrivial kernel, inverting the Hom-part gives a non-$p$ automorphism of the next local successor). So $p=2$.
 * Write $A:=Q_2^{\rm ab}\cong\prod_jC_{2^{a_j}}$, which is nontrivial. By Dirichlet choose distinct primes $q_j$ with $v_2(q_j-1)=a_j$ and put $K'=\prod_j\operatorname{Hol}(C_{q_j})$. This $K'$ is complete and centreless (D1(b), S1 §2), and $|K'^{\rm ab}|=\prod_j(q_j-1)$ is even.
 * By D1(a), $\operatorname{Aut}(K'\times X)\cong K'\times F_{K'^{\rm ab}}(X)$ for nilpotent $X$. Moreover $\operatorname{Hom}(K'^{\rm ab},Z(X))=\operatorname{Hom}(A,Z(X))$ for a 2-group $X$, since the 2-part of $K'^{\rm ab}$ is $A$. Hence $\operatorname{Aut}^i(K'\times X_0)\cong K'\times X_i$.
 * $Z_\infty(K'\times X)=1\times X$, so $K'\times X_1\cong K'\times X_0$ would force $X_1\cong X_0$. Therefore $K'\times X_0$ is on a cycle, with $n=M$. This gives (ii).
@@ -191,7 +196,7 @@ The structure part of (D) is also covered by S1 (10): $|\ker\pi_j|\ge p^{2d^2-d+
 
 **Remarks.**
 
-* For $D_8$, $Q_8$ and the extraspecial groups of order 27, $\operatorname{Aut}_c(Q)=\operatorname{Inn}(Q)$, so (A3) adds nothing there. Several of the order-16 bases tested have $\operatorname{Inn}\operatorname{Aut}_c$ strictly larger than $\operatorname{Inn}$ (order 4): `SmallGroup(16,3)` (16), $C_4\rtimes C_4=$ (16,4) (16), $M_{16}=$ (16,6) (8) and $C_2\times D_8=$ (16,11) (32); see the table. In those cases (B) is a real new restriction on the incomplete bases $K$ admissible for any non-nilpotent cycle.
+* For $D_8$, $Q_8$ and the extraspecial groups of order 27, $\operatorname{Aut}_c(Q)=\operatorname{Inn}(Q)$, so (A3) adds nothing there. Every one of the nine nonabelian groups of order 16 has $\operatorname{Inn}\operatorname{Aut}_c$ strictly larger than $\operatorname{Inn}$ (orders 8–32 against 4 or 8; see the table). For such $Q$, (B) and (D) are real new restrictions: an incomplete base $K$ must not realise any non-inner central automorphism of $Q$, and $\Lambda\ge\operatorname{Inn}\operatorname{Aut}_c>\operatorname{Inn}$ at every level of an NDL over $Q$.
 * (B) is consistent with N1f(g): for the exceptional bases $(72,40)$ and $(72,41)$, $r_K$ is onto and $\operatorname{Inn}\operatorname{Aut}_c=\operatorname{Inn}$.
 * What remains open is exactly the local statement "no NDL exists". Lemma (A) and (D) are uniform necessary conditions on it. The equality case $\Lambda_i=\Lambda_{i+1}$ produces **no** contradiction when $K$ is complete; (C2) shows that complete $K$ is always available. So the N1f-equality obstruction cannot be made uniform through $K$ alone. Any proof of `L_nondirect` must be a statement about $p$-group covers of nonabelian $p$-groups.
 
@@ -223,7 +228,28 @@ Results (`U2_check1.out`, `U2_check2.out`, `U2_check3.out`):
 | $D_8$ | 32 | 72 | 4 | 0/0/0/0/0/0/0 | 25 / 0 | 768 |
 | $Q_8$ (8,4) | 16 | 3 | 4 | 0/0/0/0/0/0/0 | 0 / 0 | 32 |
 | $Q_8$ | 32 | 21 | 4 | 0/0/0/0/0/0/0 | 1 / 0 | 768 |
-CHECK23_TABLE
+| (16,3) | 32 | 14 | 16 | 0/0/0/0/0/0/0 | 7 / 3 | 64 |
+| (16,4) $C_4\rtimes C_4$ | 32 | 11 | 16 | 0/0/0/0/0/0/0 | 4 / 2 | 64 |
+| (16,6) $M_{16}$ | 32 | 6 | 8 | 0/0/0/0/0/0/0 | 0 / 0 | 64 |
+| (16,7) $D_{16}$ | 32 | 7 | 16 ($\lvert\mathrm{Inn}\rvert=8$) | 0/0/0/0/0/0/0 | 3 / 0 | 64 |
+| (16,8) $SD_{16}$ | 32 | 6 | 16 ($\lvert\mathrm{Inn}\rvert=8$) | 0/0/0/0/0/0/0 | 0 / 0 | 64 |
+| (16,9) $Q_{16}$ | 32 | 4 | 16 ($\lvert\mathrm{Inn}\rvert=8$) | 0/0/0/0/0/0/0 | 0 / 0 | 64 |
+| (16,11) $C_2\times D_8$ | 32 | 28 | 32 | 0/0/0/0/0/0/0 | 19 / 14 | 128 |
+| (16,12) $C_2\times Q_8$ | 32 | 12 | 32 | 0/0/0/0/0/0/0 | 5 / 5 | 128 |
+| (16,13) $C_4\circ D_8$ | 32 | 17 | 8 | 0/0/0/0/0/0/0 | 11 / 0 | 128 |
+| (27,3) $3^{1+2}_+$ | 81 | 8 | 9 | 0/0/0/0/0/0/0 | 4 / 0 | 486 |
+| (27,4) $3^{1+2}_-$ | 81 | 8 | 9 | 0/0/0/0/0/0/0 | 0 / 0 | 486 |
+
+`A2skip = 0` in every row, i.e. $\Lambda(T)$ was actually computed for every cover, so (A3) and $\Lambda(P)\le\Lambda(T)$ were tested on all 225 covers. (`U2_check2.out` was cut by the 900 s limit inside $Q=(16,13)$; `U2_check2b.g` reran $(16,13),(16,7),(16,8),(16,9),(16,12)$ to completion, and the two $(16,12)$ runs agree.) The nonzero `autcPfalse` counts for $(16,3),(16,4),(16,11),(16,12)$ show that (A3) is a genuine property of successors: for those inputs $P$ some central automorphism of $Q$ does not lift to $P$, but it always lifts to $T_Q(P)$. Likewise the nonzero `liftPfalse` counts show that the central lift (A2) fails for many inputs but never for a successor.
+
+**Order-64 screen (partial), `U2_check5a.g`, `U2_check5b.g` (with `U2_check5lib.g`, `U2_driver_progress.g`) → `.out`.** Covers by groups of order 64 are enumerated with `GQuotients` (one cover per kernel; abelian $P$ skipped, as they have no nonabelian quotient). The runs are cut by the time limit (660 s) and print cumulative counters every 10 covers; the last complete counters are:
+
+| $Q$ | covers enumerated | covers tested | fails (order/A1/A1lift/A2/mono/centralN/directP) | $\Lambda(T)$ skipped ($\lvert T\rvert>1024$) | mutants liftPfalse / autcPfalse | max $\lvert T\rvert$ |
+|---|---|---|---|---|---|---|
+| (16,3), $\lvert\operatorname{Inn}\operatorname{Aut}_c\rvert=16>4$ | 181 | 20 | 0/0/0/0/0/0/0 | 0 | 18 / 8 | 256 |
+| $Q_8$ | 175 | 30 | 0/0/0/0/0/0/0 | 9 | 9 / 0 | 2048 |
+
+For $(16,3)$, 8 of the 20 inputs fail to lift some central automorphism of $Q$, while all 20 successors lift all of $\operatorname{Inn}\operatorname{Aut}_c$, as (A3) predicts. (Earlier attempts that enumerated all normal subgroups of all 267 groups of order 64 did not finish the enumeration within the limit and are not reported.)
 
 For $D_8$ at order 32, 29 of the 66 nondirect inputs have nondirect successors. These are the starting points for (iii). Inputs with a central kernel (28 for $D_8$, 10 for $Q_8$ at order 32) all have direct successors, as proved.
 

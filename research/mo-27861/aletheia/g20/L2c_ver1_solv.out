@@ -1,0 +1,8 @@
+SELFTEST OK
+CROSS [ 128, 4, 2 ] autpgrp=16384 second=16384 agree=true
+CROSS [ 128, 4, 2 ] autpgrp=16384 second=16384 agree=true
+CROSS [ 128, 4, 2 ] autpgrp=16384 second=16384 agree=true
+CROSS [ 64, 8, 2 ] autpgrp=32768 second=32768 agree=true
+CROSS [ 64, 8, 2 ] autpgrp=32768 second=32768 agree=true
+CROSS [ 64, 8, 2 ] autpgrp=32768 second=32768 agree=true
+DONE

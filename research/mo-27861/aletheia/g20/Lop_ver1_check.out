@@ -1,0 +1,10 @@
+order 27 exponent 3 diagonal 3 Aut 432 recovered by order {2: 45} adjustments 108
+order 27 exponent 9 diagonal 1 Aut 54 recovered by order {2: 9} adjustments 18
+order 125 exponent 5 diagonal 15 Aut 12000 recovered by order {2: 175, 4: 2600} adjustments 20400
+order 125 exponent 25 diagonal 3 Aut 500 recovered by order {2: 25, 4: 50} adjustments 300
+order 343 exponent 7 diagonal 35 Aut 98784 recovered by order {2: 441, 3: 3626, 6: 25578} adjustments 343980
+order 343 exponent 49 diagonal 5 Aut 2058 recovered by order {2: 49, 3: 98, 6: 98} adjustments 1470
+mixed 15625 B 125 Z 625 order 4, adjustments 1220
+729 135 induced pairs 3 Aut 59049
+729 467 induced pairs 3 Aut 19683
+PASS

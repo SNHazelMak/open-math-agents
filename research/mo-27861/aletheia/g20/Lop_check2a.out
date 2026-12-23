@@ -33,3 +33,18 @@ HIT [ 2187, 62 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
 [ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
 HIT [ 2187, 63 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
 [ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+Error, reached the pre-set memory limit
+(change it with the -o command line option)
+*[1] <corrupted statement> 
+ [2] PostMakeImmutable( m );
+   @ /opt/gap-4.16.1/lib/mat8bit.gi:1064
+ [3] TriangulizeMat( base );
+   @ /opt/gap-4.16.1/pkg/autpgrp/gap/matrstab.gi:72
+ [4] fpt( orbit[k][s], oper[i], info )
+   @ /opt/gap-4.16.1/pkg/autpgrp/gap/hybrstab.gi:266
+ [5] BlockOrbitStabilizer( A, glMats, os, oper, info )
+   @ /opt/gap-4.16.1/pkg/autpgrp/gap/hybrstab.gi:330
+...  at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/g20/Lop_check2a.g:2
+you can 'return;'
+[1m[34m[0m[31m

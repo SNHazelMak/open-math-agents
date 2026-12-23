@@ -1,0 +1,4 @@
+SELFTEST OK
+T0 ok
+T1 ok
+SCREEN FAIL T2 order statement at A=C4 P=[ 4 ] |F|=8 |P|=4

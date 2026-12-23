@@ -1,0 +1,4 @@
+SELFTEST OK
+determinant model [|Y|, |Aut Y|, moving generators, index, roots] = [ 4096, 4194304, 3, 2, 0 ]
+incoming inversion [|X|, |M|, determinant mod 4] = [ 512, 16, 3 ]
+U1 CHECK6 PASS

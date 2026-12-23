@@ -1,0 +1,64 @@
+missing Aut_c: [ 8, 3 ] N [ f3 ] Q [ 4, 2 ] count 4
+missing Aut_c: [ 12, 4 ] N [ f3 ] Q [ 4, 2 ] count 4
+missing Aut_c: [ 16, 7 ] N [ f3, f4 ] Q [ 4, 2 ] count 4
+missing Aut_c: [ 32, 6 ] N [ f3, f4, f5 ] Q [ 4, 2 ] count 4
+missing Aut_c: [ 32, 6 ] N [ f3, f5 ] Q [ 8, 2 ] count 4
+missing Aut_c: [ 32, 6 ] N [ f5 ] Q [ 16, 3 ] count 8
+Edge cases: [covers, maps, missing lift, center not onto] [ 51, 117, 6, 25 ]
+missing Aut_c: [ 32, 5 ] N [ f5 ] Q [ 16, 3 ] count 8
+missing Aut_c: [ 32, 6 ] N [ f5 ] Q [ 16, 3 ] count 8
+missing Aut_c: [ 32, 11 ] N [ f5 ] Q [ 16, 3 ] count 8
+Order 32 onto (16,3): [ 14, 224, 3, 6 ]
+Extra K: |K|=1296 |Aut K|=20736 |ker r|=324 |Inn Q|=4 Q=
+[ 16, 11 ] swap central outer: PASS
+SELFTEST OK
+Q = [ 8, 3 ] |Aut Q| = 8 |Inn| = 4 |Aut_c| = 4 |Inn.Aut_c| = 4
+|P| = 16 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 8,
+  centralNnotDirectT := 0,
+  covers := 8,
+  directP := 2,
+  directPnotDirectT := 0,
+  liftPfalse := 3,
+  maxSizeT := 32,
+  monoFail := 0,
+  nondirectP := 6,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+Q = [ 8, 4 ] |Aut Q| = 24 |Inn| = 4 |Aut_c| = 4 |Inn.Aut_c| = 4
+|P| = 16 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 3,
+  centralNnotDirectT := 0,
+  covers := 3,
+  directP := 2,
+  directPnotDirectT := 0,
+  liftPfalse := 0,
+  maxSizeT := 32,
+  monoFail := 0,
+  nondirectP := 1,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+DONE
+Local rerun [ 32, 5 ] -> [ 16, 3 ] |T|=64 PASS
+Local rerun [ 32, 9 ] -> [ 16, 8 ] |T|=64 PASS
+Local rerun [ 81, 3 ] -> [ 27, 3 ] |T|=243 PASS
+Local rerun [ 81, 3 ] -> [ 27, 4 ] |T|=243 PASS
+Local rerun [ 64, 4 ] -> [ 16, 3 ] |T|=256 PASS
+Local rerun [ 64, 15 ] -> [ 8, 4 ] |T|=256 PASS
+K = [ 72, 40 ] Q = [ 8, 3 ]
+K = [ 72, 40 ] |P| = 16 covers tested 8 (T non-nilpotent, skipped: 
+0) failures 0
+K = [ 72, 41 ] Q = [ 8, 4 ]
+K = [ 72, 41 ] |P| = 16 covers tested 3 (T non-nilpotent, skipped: 
+0) failures 0
+U2 VERIFIER DONE

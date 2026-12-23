@@ -1,0 +1,19 @@
+SELFTEST OK
+order 2401 oddAut=0 bad=0 evenAut-with-small-K=0
+odd Aut: [ 16807, 38 ] |Aut|=352947 |K|=
+117649 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 16807, 39 ] |Aut|=352947 |K|=
+117649 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 16807, 40 ] |Aut|=352947 |K|=
+117649 K>=C_p^3: true rank(Aut)>=3: true
+order 16807 oddAut=3 bad=0 evenAut-with-small-K=0
+odd Aut: [ 117649, 198 ] |Aut|=40353607 |K|=
+5764801 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 117649, 199 ] |Aut|=823543 |K|=
+117649 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 117649, 222 ] |Aut|=2470629 |K|=
+823543 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 117649, 223 ] |Aut|=2470629 |K|=
+823543 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 117649, 224 ] |Aut|=2470629 |K|=
+823543 K>=C_p^3: true rank(Aut)>=3: true

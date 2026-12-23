@@ -1,0 +1,7 @@
+SELFTEST OK
+[m, |X|, |B|, |H|, d(B), d(H), socle coinv, module coinv] = [ 2, 128, 4096, 2, 6, 1, 1, 1 ]
+[m, |X|, |B|, |H|, d(B), d(H), socle coinv, module coinv] = [ 2, 512, 1048576, 4, 9, 2, 2, 2 ]
+[m, |X|, |B|, |H|, d(B), d(H), socle coinv, module coinv] = [ 4, 512, 262144, 2, 6, 1, 1, 1 ]
+[m, |X|, |B|, |H|, d(B), d(H), socle coinv, module coinv] = [ 4, 4096, 2147483648, 4, 9, 2, 2, 2 ]
+coinvariants [m2,m4,strict,multiple] = [ 44, 11, 6, 21 ]
+U1 CHECK5 PASS

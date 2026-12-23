@@ -1,0 +1,33 @@
+SELFTEST OK
+[ 729, 135 ] Z |Aut|=59049 torsion=0 graded=0 inversion=false
+[ 729, 60 ] Z |Aut|=4374 torsion=81 graded=81 inversion=false
+[ 1, 1 ] Z |Aut|=1 torsion=0 graded=0 inversion=false
+[ 3, 1 ] Z |Aut|=2 torsion=1 graded=1 inversion=false
+[ 3, 1 ] derived |Aut|=2 torsion=1 graded=1 inversion=true
+[ 9, 1 ] Z |Aut|=6 torsion=1 graded=1 inversion=false
+[ 9, 1 ] derived |Aut|=6 torsion=1 graded=1 inversion=true
+[ 9, 2 ] Z |Aut|=48 torsion=13 graded=13 inversion=false
+[ 9, 2 ] derived |Aut|=48 torsion=13 graded=13 inversion=true
+[ 27, 3 ] Z |Aut|=432 torsion=45 graded=45 inversion=true
+[ 27, 4 ] Z |Aut|=54 torsion=9 graded=9 inversion=false
+[ 81, 3 ] Z |Aut|=972 torsion=63 graded=63 inversion=false
+[ 81, 3 ] derived |Aut|=972 torsion=63 graded=63 inversion=true
+[ 81, 4 ] Z |Aut|=486 torsion=27 graded=27 inversion=false
+[ 81, 4 ] derived |Aut|=486 torsion=27 graded=27 inversion=false
+[ 81, 6 ] Z |Aut|=162 torsion=9 graded=9 inversion=false
+[ 81, 6 ] derived |Aut|=162 torsion=9 graded=9 inversion=false
+[ 81, 12 ] Z |Aut|=23328 torsion=567 graded=567 inversion=true
+[ 81, 12 ] derived |Aut|=23328 torsion=567 graded=567 inversion=true
+[ 81, 13 ] Z |Aut|=2916 torsion=135 graded=135 inversion=false
+[ 81, 13 ] derived |Aut|=2916 torsion=135 graded=135 inversion=false
+[ 81, 14 ] Z |Aut|=1296 torsion=45 graded=45 inversion=true
+[ 81, 14 ] derived |Aut|=1296 torsion=45 graded=45 inversion=false
+[ 25, 1 ] Z |Aut|=20 torsion=3 graded=3 inversion=false
+[ 25, 1 ] derived |Aut|=20 torsion=3 graded=3 inversion=true
+[ 25, 2 ] Z |Aut|=480 torsion=183 graded=183 inversion=false
+[ 25, 2 ] derived |Aut|=480 torsion=183 graded=183 inversion=true
+[ 125, 3 ] Z |Aut|=12000 torsion=2775 graded=2775 inversion=true
+[ 125, 4 ] Z |Aut|=500 torsion=75 graded=75 inversion=false
+[ 625, 6 ] Z |Aut|=2500 torsion=75 graded=75 inversion=false
+[ 625, 6 ] derived |Aut|=2500 torsion=75 graded=75 inversion=false
+SCREEN PASS

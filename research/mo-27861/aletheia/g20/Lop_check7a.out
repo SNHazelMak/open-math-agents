@@ -1,0 +1,48 @@
+SELFTEST OK
+RUN7 27 nonabelian class2 2 instances 18 nontrivial tau verified 12 failures 
+0 groups with nontrivial graded instance 2 without 0 Aut p-group 
+0 contradictions 0
+RUN7 81 nonabelian class2 6 instances 137 nontrivial tau verified 
+101 failures 0 groups with nontrivial graded instance 6 without 0 Aut p-group 
+0 contradictions 0
+RUN7 243 nonabelian class2 28 instances 544 nontrivial tau verified 
+415 failures 0 groups with nontrivial graded instance 28 without 
+0 Aut p-group 0 contradictions 0
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 126 ]
+AUTPGROUP class2 [ 729, 135 ] no graded instance (as predicted)
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 136 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 137 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 286 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 287 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 446 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 452 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 459 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 461 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 463 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 465 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 466 ]
+AUTPGROUP class2 [ 729, 467 ] no graded instance (as predicted)
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 468 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 470 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 471 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 472 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 473 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 729, 474 ]
+RUN7 729 nonabelian class2 133 instances 2533 nontrivial tau verified 
+1897 failures 0 groups with nontrivial graded instance 113 without 
+20 Aut p-group 2 contradictions 0
+RUN7 125 nonabelian class2 2 instances 60 nontrivial tau verified 54 failures 
+0 groups with nontrivial graded instance 2 without 0 Aut p-group 
+0 contradictions 0
+RUN7 625 nonabelian class2 6 instances 684 nontrivial tau verified 
+648 failures 0 groups with nontrivial graded instance 6 without 0 Aut p-group 
+0 contradictions 0
+RUN7 3125 nonabelian class2 30 instances 3717 nontrivial tau verified 
+3582 failures 0 groups with nontrivial graded instance 30 without 
+0 Aut p-group 0 contradictions 0
+RUN7 343 nonabelian class2 2 instances 126 nontrivial tau verified 
+120 failures 0 groups with nontrivial graded instance 2 without 0 Aut p-group 
+0 contradictions 0
+RUN7 2401 nonabelian class2 6 instances 1936 nontrivial tau verified 
+1900 failures 0 groups with nontrivial graded instance 6 without 
+0 Aut p-group 0 contradictions 0

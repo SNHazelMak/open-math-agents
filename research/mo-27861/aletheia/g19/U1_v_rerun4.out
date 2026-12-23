@@ -1,0 +1,6 @@
+SELFTEST OK
+modular model [tested,rank3] = [ 1, 1 ]
+full Aut pairs [tested,rank3] = [ 80, 24 ]
+cyclic count [period,admissible,sharp] = [ [ 1, 1, 0 ], [ 2, 1, 0 ], [ 3, 4, 0 ], [ 4, 9, 0 ], [ 5, 11, 5 ], [ 6, 16, 0 ], [ 7, 29, 0 ], [ 8, 49, 0 ], [ 9, 76, 0 ], 
+  [ 10, 121, 5 ], [ 11, 199, 0 ], [ 12, 324, 0 ], [ 13, 521, 0 ], [ 14, 841, 0 ] ]
+U1 CHECK4 PASS

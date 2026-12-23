@@ -1,0 +1,28 @@
+SELFTEST OK
+order 625 oddAut=0 bad=0 evenAut-with-small-K=0
+odd Aut: [ 3125, 38 ] |Aut|=15625 |K|=15625 K>=C_p^3: true rank(Aut)>=3: true
+order 3125 oddAut=1 bad=0 evenAut-with-small-K=0
+odd Aut: [ 15625, 186 ] |Aut|=1953125 |K|=
+390625 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 15625, 187 ] |Aut|=78125 |K|=
+15625 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 15625, 206 ] |Aut|=78125 |K|=
+78125 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 15625, 215 ] |Aut|=1953125 |K|=
+390625 K>=C_p^3: true rank(Aut)>=3: true
+Error, reached the pre-set memory limit
+(change it with the -o command line option)
+*[1] igs := PcgsByPcSequenceCons( IsPcgsDefaultRep, filter, efam, pcs, attl );
+   @ /opt/gap-4.16.1/lib/pcgsind.gi:163
+ [2] InducedPcgsByPcSequenceNC( pcgs, pcs )
+   @ /opt/gap-4.16.1/lib/pcgsind.gi:282
+ [3] InducedPcgsByPcSequence( home, i.cengen )
+   @ /opt/gap-4.16.1/lib/claspcgs.gi:965
+ [4] ClassesSolvableGroup( G, 0 )
+   @ /opt/gap-4.16.1/lib/clas.gi:442
+ [5] ConjugacyClassesForSolvableGroup( G )
+   @ /opt/gap-4.16.1/lib/clas.gi:459
+...  at /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agent\
+s/hazelmak-shiny-goggles/research/mo-27861/aletheia/g20/Loc_ver1_b.g:23
+you can 'return;'
+[1m[34m[0m[31m

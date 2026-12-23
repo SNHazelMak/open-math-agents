@@ -1,0 +1,23 @@
+SELFTEST OK
+family ids [ [ [ 8, 3 ], 2, 2 ], [ [ 16, 6 ], 4, 2 ], [ [ 64, 28 ], 4, 4 ], [ [ 32, 17 ], 8, 2 ], [ [ 128, 130 ], 8, 4 ], [ [ 64, 51 ], 16, 2 ], 
+  [ [ 256, 499 ], 16, 4 ], [ [ 128, 160 ], 32, 2 ], [ [ 256, 538 ], 64, 2 ] ]
+[ 8, 3 ] Ez=2 |A|=8 expZA=2 expAb=2 fam=[ [ 8, 3 ], 2, 2 ]
+done order 8 class2cyc=2 cand=1
+[ 16, 6 ] Ez=4 |A|=16 expZA=2 expAb=2 fam=[ [ 16, 6 ], 4, 2 ]
+done order 16 class2cyc=4 cand=2
+[ 32, 17 ] Ez=8 |A|=32 expZA=4 expAb=2 fam=[ [ 32, 17 ], 8, 2 ]
+done order 32 class2cyc=8 cand=3
+[ 64, 18 ] Ez=4 |A|=512 expZA=2 expAb=2 fam=fail
+[ 64, 28 ] Ez=4 |A|=128 expZA=4 expAb=2 fam=[ [ 64, 28 ], 4, 4 ]
+[ 64, 51 ] Ez=16 |A|=64 expZA=8 expAb=4 fam=[ [ 64, 51 ], 16, 2 ]
+done order 64 class2cyc=15 cand=6
+[ 128, 130 ] Ez=8 |A|=256 expZA=8 expAb=2 fam=[ [ 128, 130 ], 8, 4 ]
+[ 128, 160 ] Ez=32 |A|=128 expZA=16 expAb=8 fam=[ [ 128, 160 ], 32, 2 ]
+[ 128, 842 ] Ez=8 |A|=1024 expZA=4 expAb=2 fam=fail
+done order 128 class2cyc=24 cand=9
+[ 256, 499 ] Ez=16 |A|=512 expZA=16 expAb=4 fam=[ [ 256, 499 ], 16, 4 ]
+[ 256, 538 ] Ez=64 |A|=256 expZA=32 expAb=16 fam=[ [ 256, 538 ], 64, 2 ]
+[ 256, 6539 ] Ez=16 |A|=2048 expZA=8 expAb=4 fam=fail
+done order 256 class2cyc=37 cand=12
+bad=0
+VER A PASS

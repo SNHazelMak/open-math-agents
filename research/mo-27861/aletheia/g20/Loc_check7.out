@@ -1,0 +1,47 @@
+SELFTEST OK
+case [ 3, 2, 2, 1, 4 ] identities OK |P|=6561
+case [ 3, 2, 3, 1, 5 ] identities OK |P|=59049
+case [ 3, 3, 2, 1, 5 ] identities OK |P|=59049
+case [ 3, 3, 3, 2, 6 ] identities OK |P|=531441
+case [ 3, 3, 5, 2, 9 ] identities OK |P|=129140163
+case [ 3, 4, 3, 1, 8 ] identities OK |P|=14348907
+case [ 5, 2, 2, 1, 4 ] identities OK |P|=390625
+case [ 5, 2, 3, 1, 5 ] identities OK |P|=9765625
+case [ 5, 3, 2, 1, 5 ] identities OK |P|=9765625
+case [ 5, 3, 3, 2, 6 ] identities OK |P|=244140625
+case [ 5, 3, 5, 2, 9 ] identities OK |P|=762939453125
+case [ 5, 4, 3, 1, 8 ] identities OK |P|=30517578125
+case [ 7, 2, 2, 1, 4 ] identities OK |P|=5764801
+case [ 7, 2, 3, 1, 5 ] identities OK |P|=282475249
+case [ 7, 3, 2, 1, 5 ] identities OK |P|=282475249
+case [ 7, 3, 3, 2, 6 ] identities OK |P|=13841287201
+case [ 7, 3, 5, 2, 9 ] identities OK |P|=232630513987207
+case [ 7, 4, 3, 1, 8 ] identities OK |P|=4747561509943
+case [ 3, 1, 2, 1, 3 ] identities OK |P|=729
+  |A|=2187 expZA=9 beta OK
+  |B|=19683 p-group=true expZB=3 bound=3
+case [ 5, 1, 2, 1, 3 ] identities OK |P|=15625
+  |A|=78125 expZA=25 beta OK
+  |B|=1953125 p-group=true expZB=5 bound=5
+case [ 7, 1, 2, 1, 3 ] identities OK |P|=117649
+  |A|=823543 expZA=49 beta OK
+  |B|=40353607 p-group=true expZB=7 bound=7
+case [ 3, 1, 2, 1, 6 ] identities OK |P|=19683
+  |A|=59049 expZA=243 beta OK
+  |B|=531441 p-group=true expZB=81 bound=81
+case [ 3, 1, 4, 1, 5 ] identities OK |P|=59049
+  |A|=177147 expZA=9 beta OK
+  |B|=4782969 p-group=true expZB=3 bound=3
+case [ 3, 2, 2, 1, 4 ] identities OK |P|=6561
+  |A|=177147 expZA=27 beta OK
+  |B|=4782969 p-group=true expZB=3 bound=9
+case [ 3, 2, 3, 2, 5 ] identities OK |P|=59049
+  |A|=531441 expZA=81 beta OK
+  |B|=4782969 p-group=true expZB=27 bound=27
+case [ 3, 2, 3, 1, 5 ] identities OK |P|=59049
+  |A|=1594323 expZA=27 beta OK
+  |B|=129140163 p-group=true expZB=9 bound=9
+case [ 3, 3, 2, 1, 5 ] identities OK |P|=59049
+  |A|=14348907 expZA=81 beta OK
+  |B|=387420489 p-group=true expZB=9 bound=27
+CHECK 7 END

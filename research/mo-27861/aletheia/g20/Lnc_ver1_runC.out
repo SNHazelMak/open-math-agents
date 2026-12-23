@@ -1,0 +1,11 @@
+SELFTEST OK
+FINAL rec(
+  FIin := 48,
+  FIout_ok := 144,
+  descent_ok := 48,
+  eq4_ok := 144,
+  eq5_ok := 48,
+  eq6_ok := 48,
+  eq8_ok := 144,
+  exp_ok := 144,
+  tested := 144 )

@@ -1,0 +1,4 @@
+SELFTEST OK
+F_A known answers OK
+A=[ 2, 2 ] P=[ 2, 1 ] |F|=4 pred=true
+SCREEN FAIL equality characterisation mismatch

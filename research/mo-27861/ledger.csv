@@ -24,3 +24,11 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-23,65b746f3,mo-27861,round18,Aletheia-S2 (independent screen),gpt-6.3-astra|claude-opus-5.5|mai-code-2|grok-4.7,4082,4,theorems (P8 G1 A2 N3),cycle-member bound 2048,2-group members >= 4096; non-prime-power >= 118098
 2026-12-23,skeleton0,mo-27861,lean-skeleton,DSP/Nexus skeleton (manual),claude-opus-5.5 (orchestrator),0,1,Lean skeleton (6 sorries),n/a,sorries 6
 2026-12-23,6c673b76,mo-27861,lean19,Nexus (Lean prover ladder + mechanical gate),gpt-6.3-astra,802,2,Lean proofs (R_nil R_direct),sorries 6,sorries 4
+2026-12-23,ecaf8cc0/U1,mo-27861,leaf-cycle1 L_twist(proof),Aletheia-S2,gpt-6.3-astra|mai-code-2|claude-opus-5.5|grok-4.7,1359,1,subclass theorem (centre-rank c_i<r_i; rank-2 forcing),sorries 4,sorries 4 (leaf open)
+2026-12-23,ecaf8cc0/U2,mo-27861,leaf-cycle1 L_nondirect(reduction),Aletheia-S2,claude-opus-5.5|gpt-6.3-astra|mai-code-2,1359,1,exact reduction L_nondirect <-> no NDL (C1/C2: NDL => genuine example),sorries 4,sorries 4 (leaf open; reformulated)
+2026-12-23,a523cc16/L2p,mo-27861,leaf-cycle1 L_two(proof),Aletheia-S2,gpt-6.3-astra|mai-code-2|claude-opus-5.5|grok-4.7,665,1,subclass theorem (class<=2 + cyclic centre impossible),sorries 4,sorries 4 (leaf open)
+2026-12-23,a523cc16/L2c,mo-27861,leaf-cycle1 L_two(counterexample),Aletheia-S2,mai-code-2|gpt-6.3-astra|claude-opus-5.5,665,1,negative search ((Ca x Cb x Cc) x| C2 family dead),sorries 4,sorries 4 (no witness)
+2026-12-23,a523cc16/Lop,mo-27861,leaf-cycle1 L_odd(proof),Aletheia-S2,claude-opus-5.5|gpt-6.3-astra|mai-code-2,665,1,subclass theorem (class<=2 graded-data criterion),sorries 4,sorries 4 (leaf open)
+2026-12-23,a523cc16/Loc,mo-27861,leaf-cycle1 L_odd(counterexample),Aletheia-S2,gpt-6.3-astra|mai-code-2|claude-opus-5.5|grok-4.7,665,1,obstruction (members contain C_p^3; no metacyclic),sorries 4,sorries 4 (no witness)
+2026-12-23,a523cc16/Ltc,mo-27861,leaf-cycle1 L_twist(counterexample),Aletheia-S2,mai-code-2|claude-opus-5.5|gpt-6.3-astra,665,0,trivial_or_known (abelian P only constant orbits),sorries 4,sorries 4 (no witness)
+2026-12-23,a523cc16/Lnc,mo-27861,leaf-cycle1 L_nondirect(counterexample),Aletheia-S2,gpt-6.3-astra|mai-code-2|claude-opus-5.5,665,1,reduction (class-two Q: N x| Q normal form; D constant),sorries 4,sorries 4 (no witness)

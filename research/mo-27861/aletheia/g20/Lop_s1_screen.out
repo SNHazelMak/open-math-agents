@@ -1,0 +1,44 @@
+SELFTEST OK
+[ 3, 1 ] Aut=2 maps [total,Z,proper]=
+[ 2, 1, 1 ] recovered up to conjugacy (weighted)=1
+[ 9, 1 ] Aut=6 maps [total,Z,proper]=
+[ 3, 1, 2 ] recovered up to conjugacy (weighted)=1
+[ 9, 2 ] Aut=48 maps [total,Z,proper]=
+[ 43, 13, 30 ] recovered up to conjugacy (weighted)=13
+[ 27, 1 ] Aut=18 maps [total,Z,proper]=
+[ 4, 1, 3 ] recovered up to conjugacy (weighted)=1
+[ 27, 2 ] Aut=108 maps [total,Z,proper]=
+[ 83, 19, 64 ] recovered up to conjugacy (weighted)=19
+[ 27, 3 ] Aut=432 maps [total,Z,proper]=
+[ 162, 162, 0 ] recovered up to conjugacy (weighted)=45
+[ 27, 4 ] Aut=54 maps [total,Z,proper]=
+[ 27, 27, 0 ] recovered up to conjugacy (weighted)=9
+[ 27, 5 ] Aut=11232 maps [total,Z,proper]=[ 2770, 235, 2535 
+ ] recovered up to conjugacy (weighted)=235
+[ 25, 1 ] Aut=20 maps [total,Z,proper]=
+[ 9, 3, 6 ] recovered up to conjugacy (weighted)=3
+[ 25, 2 ] Aut=480 maps [total,Z,proper]=[ 498, 183, 315 
+ ] recovered up to conjugacy (weighted)=183
+[ 81, 3 ] Aut=972 maps [total,Z,proper]=
+[ 39, 12, 27 ] recovered up to conjugacy (weighted)=63
+[ 81, 4 ] Aut=486 maps [total,Z,proper]=
+[ 12, 3, 9 ] recovered up to conjugacy (weighted)=27
+[ 81, 6 ] Aut=162 maps [total,Z,proper]=
+[ 6, 3, 3 ] recovered up to conjugacy (weighted)=9
+[ 81, 12 ] Aut=23328 maps [total,Z,proper]=
+[ 864, 90, 774 ] recovered up to conjugacy (weighted)=567
+[ 81, 13 ] Aut=2916 maps [total,Z,proper]=
+[ 192, 30, 162 ] recovered up to conjugacy (weighted)=135
+[ 81, 14 ] Aut=1296 maps [total,Z,proper]=
+[ 96, 18, 78 ] recovered up to conjugacy (weighted)=45
+[ 125, 3 ] Aut=12000 maps [total,Z,proper]=
+[ 225, 225, 0 ] recovered up to conjugacy (weighted)=2775
+[ 125, 4 ] Aut=500 maps [total,Z,proper]=
+[ 15, 15, 0 ] recovered up to conjugacy (weighted)=75
+[ 343, 3 ] Aut=98784 maps [total,Z,proper]=
+[ 980, 980, 0 ] recovered up to conjugacy (weighted)=29645
+[ 343, 4 ] Aut=2058 maps [total,Z,proper]=
+[ 35, 35, 0 ] recovered up to conjugacy (weighted)=245
+[ 729, 135 ] Aut=59049 maps [total,Z,proper]=
+[ 0, 0, 0 ] recovered up to conjugacy (weighted)=0
+SCREEN PASS

@@ -1,0 +1,40 @@
+Read("/cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-27861/aletheia/screenlib.g");;
+ScreenSelfTest();
+bad:=0;
+Chk:=function(c,msg) if not c then bad:=bad+1; Print("BAD ",msg,"\n"); fi; end;;
+for pr in [[4,2],[4,4],[8,2],[8,4],[8,8],[16,4],[16,8],[16,16],[32,4]] do
+  Ez:=pr[1]; m:=pr[2];
+  F:=FreeGroup("x","y");
+  Q:=F/[F.1^(m*Ez), F.2^m, F.2^-1*F.1*F.2*F.1^-(1+Ez)];
+  epi:=EpimorphismPGroup(Q,2,30); P:=Image(epi);
+  x:=Image(epi,Q.1); y:=Image(epi,Q.2); t:=x^(m*Ez/2);
+  Chk(Size(P)=m^2*Ez,"size");
+  MkHom:=function(ix,iy) local h; h:=GroupHomomorphismByImages(P,P,[x,y],[ix,iy]);
+     if h=fail or not IsBijective(h) then return fail; fi; return h; end;
+  Rr:=u->MkHom(x^u,y);
+  Ss:=MkHom(x,x^Ez*y);
+  d:=b->1+Ez*b/2;
+  Tt:=b->MkHom(x*y^b,y^d(b));
+  # compose: paper f g = f after g  ->  GAP g*f
+  Cmp:=function(arg) local r,i; r:=IdentityMapping(P); for i in [Length(arg),Length(arg)-1..1] do r:=r*arg[i]; od; return r; end;
+  Chk(Ss<>fail,"S");
+  Chk(ForAll([0..m-1],b->Tt(b)<>fail),"T defined");
+  Chk(ForAll(Filtered([1..m*Ez],IsOddInt),u->Rr(u)<>fail),"R defined");
+  Chk(Cmp(Rr(-1),Ss,Rr(-1))=Ss^-1,"id1");
+  Chk(Cmp(Ss,Tt(1))=Cmp(Rr(1+Ez),Tt(1),Ss),"id2");
+  Chk(ForAll([0..m-1],b->Cmp(Rr(-1),Tt(b),Rr(-1))=Cmp(Rr(1+Ez*b),Tt(-b))),"id3");
+  Chk(ForAll([0..m-1],b->ForAll([0..m-1],c->Cmp(Tt(b),Tt(c))=Tt(b+c+Ez*b*c/2))),"id4");
+  A:=AutomorphismGroup(P);
+  gens:=Concatenation([Ss],List(Filtered([1..m*Ez],IsOddInt),Rr),List([0..m-1],Tt));
+  Agen:=Group(gens);
+  Chk(Size(Agen)=Size(A) and Size(A)=m^3*Ez/2,"generation/order");
+  if m>=4 then
+    lam:=MkHom(x^(1+m),y*t);
+    Chk(lam<>fail,"lambda");
+    Chk(Order(lam)=Ez,"lambda order");
+    Chk(ForAll(GeneratorsOfGroup(A),g->g*lam=lam*g),"lambda central");
+  fi;
+  Print("Ez=",Ez," m=",m," done bad=",bad,"\n");
+od;
+if bad=0 then Print("VER Cmp PASS\n"); else Print("VER Cmp FAIL\n"); fi;
+QUIT;

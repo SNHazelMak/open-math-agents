@@ -1,0 +1,9 @@
+SELFTEST OK
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 2187, 4125 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 2187, 4130 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 2187, 4322 ]
+UNEXPLAINED (Aut not p-group, no graded instance found) [ 2187, 4414 ]
+AUTPGROUP class2 [ 2187, 4439 ] no graded instance (as predicted)
+RUN7 2187 nonabelian class2 99 instances 994 nontrivial tau verified 
+598 failures 0 groups with nontrivial graded instance 94 without 
+5 Aut p-group 1 contradictions 0

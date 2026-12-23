@@ -1,0 +1,7 @@
+SELFTEST OK
+case [ 3, 2, 3, 2, 4 ] |P|=19683 expZP=27 |A|=177147 ZA=[ 27 ] Aab=[ 3, 3, 9 ]
+  |B|=1594323 p-group=true ZB=[ 3, 3, 9 ]
+case [ 3, 2, 4, 2, 5 ] |P|=177147 expZP=27 |A|=1594323 ZA=[ 27 ] Aab=
+[ 3, 3, 27 ]
+  |B|=43046721 p-group=true ZB=[ 3, 9 ]
+CHECK 8 END

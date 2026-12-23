@@ -1,0 +1,8 @@
+
+SELFTEST OK
+[Q,N,D,[D,Q],fixed implementers,derived lift fixed,R,orbit,D0 next,D next,slack]
+inner [ 8, 8, 8, 2, true, true, 96, 1, 8, 8, 6 ]
+twist [ 8, 16, 2, 1, true, true, 512, 2, 2, 8, 1 ]
+inflate [ 32, 16, 8, 2, true, true, 2048, 2, 8, 32, 1 ]
+mutant [ 27, 27, 27, 3, false, false, 3888, 2, 3, 27, 24 ]
+Lnc CHECK4 PASS

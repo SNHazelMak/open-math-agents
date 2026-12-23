@@ -1,0 +1,9 @@
+SELFTEST OK
+model [m, |Y|, |Aut Y|, |S|, |D|, |D2|, index, invariant] = [ 2, 1024, 262144, 8, 4, 2, 2, 1 ]
+model [m, |Y|, |Aut Y|, |S|, |D|, |D2|, index, invariant] = [ 4, 4096, 8388608, 8, 4, 2, 2, 1 ]
+model [m, |Y|, |Aut Y|, |S|, |D|, |D2|, index, invariant] = [ 2, 128, 4096, 4, 2, 1, 2, 1 ]
+model [m, |Y|, |Aut Y|, |S|, |D|, |D2|, index, invariant] = [ 4, 512, 262144, 4, 2, 1, 2, 1 ]
+twist [ 2 ] [hyp,active,moved-generators,detected,characters] = [ 2, 0, 0, 0, 0 ] [full,scalar,short1,cyclic,translation sizes] = [ 13, 216, 2, 2, 4 ]
+twist [ 4 ] [hyp,active,moved-generators,detected,characters] = [ 0, 0, 0, 0, 0 ] [full,scalar,short1,cyclic,translation sizes] = [ 0, 0, 5, 0, 0 ]
+twist [ 2, 2 ] [hyp,active,moved-generators,detected,characters] = [ 2, 0, 0, 0, 0 ] [full,scalar,short1,cyclic,translation sizes] = [ 13, 216, 0, 0, 0 ]
+U1 CHECK3 PASS

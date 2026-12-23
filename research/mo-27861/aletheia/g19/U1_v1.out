@@ -1,0 +1,80 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in U1_v1.g:58
+     Need(ForAll(Elements(G), x -> Disp(rho,x) in d.Z), "W displacement central");
+                                                  ^
+Syntax warning: Unbound global variable in U1_v1.g:67
+       Need(ForAll(Elements(G), x -> Disp(rho,x) in d.S), "fact1 elementary displacement");
+                                                    ^
+Syntax warning: Unbound global variable in U1_v1.g:69
+     Need(ForAll(Elements(G), x -> Disp(rho^m,x) in Group(List(Elements(d.Z), z->z^m), One(G))), "fact2 power displacement");
+                                                                        ^
+Syntax warning: Unbound global variable in U1_v1.g:74
+   Need(ForAll(GeneratorsOfGroup(C), c -> ForAll(GeneratorsOfGroup(d.S), z -> Image(c,z)=z)), "(3a)");
+                                                                   ^
+Syntax warning: Unbound global variable in U1_v1.g:85
+   w := First(Elements(d.S), z -> z <> One(G) and z in Group(List(Elements(d.Z), x->x^(d.E/2)), One(G)));
+                                                                           ^
+Syntax warning: Unbound global variable in U1_v1.g:85
+   w := First(Elements(d.S), z -> z <> One(G) and z in Group(List(Elements(d.Z), x->x^(d.E/2)), One(G)));
+                                                                                       ^
+Syntax warning: Unbound global variable in U1_v1.g:86
+   u := First(Elements(d.S), z -> z <> One(G) and z <> w);
+                                                       ^
+Syntax warning: Unbound global variable in U1_v1.g:87
+   Need(Size(Group(List(Elements(d.Z), x->x^(d.E/2)), One(G))) = 2, "Z^{E/2} order two");
+                                             ^
+Syntax warning: Unbound global variable in U1_v1.g:88
+   chi := ForAny(GeneratorsOfGroup(d.B), b -> Image(b,u) <> u);
+                                                      ^
+Syntax warning: Unbound global variable in U1_v1.g:88
+   chi := ForAny(GeneratorsOfGroup(d.B), b -> Image(b,u) <> u);
+                                                            ^
+Syntax warning: Unbound global variable in U1_v1.g:98
+   s := First(Elements(d.B), b -> b^m = One(d.B) and Image(b,u) <> u);
+                                            ^
+Syntax warning: Unbound global variable in U1_v1.g:98
+   s := First(Elements(d.B), b -> b^m = One(d.B) and Image(b,u) <> u);
+                                                             ^
+Syntax warning: Unbound global variable in U1_v1.g:98
+   s := First(Elements(d.B), b -> b^m = One(d.B) and Image(b,u) <> u);
+                                                                   ^
+Syntax warning: Unbound global variable in U1_v1.g:115
+   invs := Filtered(Elements(Y.Y), y -> y^2 = One(Y.Y));
+                                                  ^
+Syntax warning: Unbound global variable in U1_v1.g:117
+   for z in Filtered(Elements(SY), z -> z <> One(Y.Y)) do
+                                                 ^
+Syntax warning: Unbound global variable in U1_v1.g:118
+     P := Set(Filtered(List(invs, y -> List(gens, g -> Comm(y,g))), L -> ForAll(L, c -> c = One(Y.Y) or c = z)),
+                                            ^^^^
+Syntax warning: Unbound global variable in U1_v1.g:118
+     P := Set(Filtered(List(invs, y -> List(gens, g -> Comm(y,g))), L -> ForAll(L, c -> c = One(Y.Y) or c = z)),
+                                                                                                ^
+Syntax warning: Unbound global variable in U1_v1.g:119
+              L -> List(L, c -> Position([One(Y.Y), z], c) - 1));
+                                              ^
+Syntax warning: Unbound global variable in U1_v1.g:128
+     Need(ForAll(GeneratorsOfGroup(Centre(Y.Y)), z -> Image(th,z) = ()), "theta kills centre");
+                                                            ^^
+Syntax warning: Unbound global variable in U1_v1.g:130
+     Need(ForAll(GeneratorsOfGroup(dY.B), a -> ForAll(gens, g -> Image(th, Image(a,g)) = Image(th,g))), "theta invariant");
+                                                      ^^^^
+Syntax warning: Unbound global variable in U1_v1.g:130
+     Need(ForAll(GeneratorsOfGroup(dY.B), a -> ForAll(gens, g -> Image(th, Image(a,g)) = Image(th,g))), "theta invariant");
+                                                                       ^^
+Syntax warning: Unbound global variable in U1_v1.g:130
+     Need(ForAll(GeneratorsOfGroup(dY.B), a -> ForAll(gens, g -> Image(th, Image(a,g)) = Image(th,g))), "theta invariant");
+                                                                                               ^^
+rec(
+  cElts := 8,
+  chainHyp := 0,
+  chains := 0,
+  hyp := 2,
+  inputs := 496,
+  nontriv := 0,
+  rank2 := 0,
+  theta := 0,
+  triv := 0,
+  w2 := 4,
+  withS := 0 )
+U1 VERIFIER PASS

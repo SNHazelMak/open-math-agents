@@ -467,3 +467,20 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
   | Loc | L_odd | counterexample | gpt → mai → opus → grok |
   | Ltc | L_twist | counterexample | mai → opus → gpt → gpt |
   | Lnc | L_nondirect | counterexample | gpt → mai → opus → mai |
+
+### Per-leaf cycle 1 result (gen 19 ecaf8cc0 2718 cr + gen 20 a523cc16 3987 cr; 2026-12-23 ~02:30 PST)
+| task | leaf/dir | verdict | content |
+|---|---|---|---|
+| U1 | L_twist proof | correct | F_A orbits: 1<=c_i<r_i; rank-2 centre forces extra short factors within 2 steps |
+| U2 | L_nondirect reduction | correct | **exact**: given L_two/L_odd/L_twist, L_nondirect <=> no NDL (nondirect local orbit of T_Q). (C2): any NDL => genuine example G=K x_Q P_0 |
+| L2p | L_two proof | correct | no 2-group cycle member has class<=2 AND cyclic centre |
+| L2c | L_two cex | correct (negative) | (C_a x C_b x C_c) x| C_2 family: |Aut|>|G| always |
+| Lop | L_odd proof | correct | class<=2 odd: automorphism of order | p-1 <=> graded data |
+| Loc | L_odd cex | correct (obstruction) | every odd member contains C_p^3 (in a specific Aut subgroup); no metacyclic member |
+| Ltc | L_twist cex | trivial_or_known | abelian P give only constant F_A orbits |
+| Lnc | L_nondirect cex | correct | class-two Q: covers are N x|_alpha Q, D=ker alpha constant, reduce to faithful outer action |
+**Metric: sorries 4 -> 4 (flat round 1/5).** No leaf closed, no witness. All outputs are subclass lemmas, the same pattern as rounds 10-18: Aletheia produces true partial theorems but none closes a leaf.
+Lesson: ask for counterexample-direction work as *non-increase* searches (gain = log|Aut P| - log|P|), since a periodic orbit needs some non-increasing edge. Avoid "find a cycle" briefs: global bounds (>=2^12, >=3^9) make small exhaustive searches vacuous, and N3's kernel bound p^(2d^2+1) also kills tiny local NDL searches.
+
+### Per-leaf cycle 2 launched: gen 21 run b031f428 (8 tasks, both directions per leaf)
+L2p2 (class<=2 without cyclic centre + class induction; opus gen), L2c2 (non-increase search 2^10..2^13; gpt gen), Lop2 (odd class<=2 complete; gpt), Loc2 (Gonzalez-Sanchez & Jaikin-Zapirain |Aut G|<|G| seeds; mai), Ltw2 (monotone invariant for F_A; opus), Ltc2 (|F_A(P)|<=2|P| table over <=512; gpt), Lnp2 (no NDL for class-two Q; gpt), Lnd2 (local non-increase |R(P)|<=|ker pi|; mai). Briefs in aletheia/round21_args.json. Pre-round upstream check 02:40: raw 404 / control 200 / API solution null / only #335764 open.

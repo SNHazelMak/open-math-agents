@@ -1,0 +1,22 @@
+SELFTEST OK
+Ez=4 m=2 |P|=16 |A|=16 pred=16 expZA=2 expAb=2 pred=2
+Ez=4 m=4 |P|=64 |A|=128 pred=128 expZA=4 expAb=2 pred=2
+Ez=8 m=2 |P|=32 |A|=32 pred=32 expZA=4 expAb=2 pred=2
+Ez=8 m=4 |P|=128 |A|=256 pred=256 expZA=8 expAb=2 pred=2
+Ez=8 m=8 |P|=512 |A|=2048 pred=2048 expZA=8 expAb=2 pred=2
+Ez=16 m=2 |P|=64 |A|=64 pred=64 expZA=8 expAb=4 pred=4
+Ez=16 m=4 |P|=256 |A|=512 pred=512 expZA=16 expAb=4 pred=4
+Ez=16 m=8 |P|=1024 |A|=4096 pred=4096 expZA=16 expAb=4 pred=4
+Ez=16 m=16 |P|=4096 |A|=32768 pred=32768 expZA=16 expAb=4 pred=4
+Ez=32 m=2 |P|=128 |A|=128 pred=128 expZA=16 expAb=8 pred=8
+Ez=32 m=4 |P|=512 |A|=1024 pred=1024 expZA=32 expAb=8 pred=8
+Ez=32 m=8 |P|=2048 |A|=8192 pred=8192 expZA=32 expAb=8 pred=8
+Ez=32 m=16 |P|=8192 |A|=65536 pred=65536 expZA=32 expAb=8 pred=8
+Ez=64 m=2 |P|=256 |A|=256 pred=256 expZA=32 expAb=16 pred=16
+Ez=64 m=4 |P|=1024 |A|=2048 pred=2048 expZA=64 expAb=16 pred=16
+Ez=64 m=8 |P|=4096 |A|=16384 pred=16384 expZA=64 expAb=16 pred=16
+Ez=128 m=2 |P|=512 |A|=512 pred=512 expZA=64 expAb=32 pred=32
+Ez=128 m=4 |P|=2048 |A|=4096 pred=4096 expZA=128 expAb=32 pred=32
+Ez=128 m=8 |P|=8192 |A|=32768 pred=32768 expZA=128 expAb=32 pred=32
+bad=0
+VER B PASS

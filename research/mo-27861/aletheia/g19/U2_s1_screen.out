@@ -1,0 +1,96 @@
+SELFTEST OK
+Testing [ 16, 3 ] -> [ 8, 3 ] kernel [ f4 ]
+Testing [ 16, 3 ] -> [ 8, 3 ] kernel [ f3*f4 ]
+Testing [ 16, 4 ] -> [ 8, 3 ] kernel [ f4 ]
+Testing [ 16, 4 ] -> [ 8, 4 ] kernel [ f3*f4 ]
+Testing [ 16, 7 ] -> [ 8, 3 ] kernel [ f4 ]
+Testing [ 16, 8 ] -> [ 8, 3 ] kernel [ f4 ]
+Testing [ 16, 9 ] -> [ 8, 3 ] kernel [ f4 ]
+Testing [ 16, 11 ] -> [ 8, 3 ] kernel [ f3 ]
+Testing [ 16, 11 ] -> [ 8, 3 ] kernel [ f3*f4 ]
+Testing [ 16, 12 ] -> [ 8, 4 ] kernel [ f3 ]
+Testing [ 16, 12 ] -> [ 8, 4 ] kernel [ f3*f4 ]
+Through order 16: rec(
+  central := 11,
+  direct := 4,
+  fibers := 0,
+  missingCenter := 3,
+  missingLift := 0,
+  nondirectNext := 0,
+  strict := 4,
+  total := 11 )
+Testing [ 32, 2 ] -> [ 8, 3 ] kernel [ f4, f5 ]
+Testing [ 32, 2 ] -> [ 8, 3 ] kernel [ f3*f4, f5 ]
+Testing [ 32, 2 ] -> [ 8, 4 ] kernel [ f3*f5, f4*f5 ]
+Testing [ 32, 2 ] -> [ 16, 3 ] kernel [ f5 ]
+Testing [ 32, 2 ] -> [ 16, 4 ] kernel [ f3*f5 ]
+Testing [ 32, 2 ] -> [ 16, 4 ] kernel [ f4*f5 ]
+Testing [ 32, 2 ] -> [ 16, 3 ] kernel [ f3*f4*f5 ]
+Testing [ 32, 2 ] -> [ 16, 3 ] kernel [ f4 ]
+Testing [ 32, 4 ] -> [ 16, 6 ] kernel [ f4 ]
+Testing [ 32, 4 ] -> [ 16, 6 ] kernel [ f4*f5 ]
+Testing [ 32, 5 ] -> [ 16, 3 ] kernel [ f5 ]
+Testing [ 32, 6 ] -> [ 8, 3 ] kernel [ f4, f5 ]
+Testing [ 32, 6 ] -> [ 8, 3 ] kernel [ f3*f4, f5 ]
+Testing [ 32, 9 ] -> [ 16, 7 ] kernel [ f4 ]
+Testing [ 32, 9 ] -> [ 16, 8 ] kernel [ f4*f5 ]
+Testing [ 32, 10 ] -> [ 16, 8 ] kernel [ f4 ]
+Testing [ 32, 10 ] -> [ 16, 9 ] kernel [ f4*f5 ]
+Testing [ 32, 12 ] -> [ 8, 4 ] kernel [ f3*f4, f5 ]
+Testing [ 32, 13 ] -> [ 8, 4 ] kernel [ f3*f4, f5 ]
+Testing [ 32, 14 ] -> [ 8, 4 ] kernel [ f3*f4, f5 ]
+Testing [ 32, 14 ] -> [ 16, 7 ] kernel [ f4 ]
+Testing [ 32, 14 ] -> [ 16, 9 ] kernel [ f4*f5 ]
+Testing [ 32, 22 ] -> [ 16, 11 ] kernel [ f5 ]
+Testing [ 32, 22 ] -> [ 16, 11 ] kernel [ f4*f5 ]
+Testing [ 32, 23 ] -> [ 16, 12 ] kernel [ f4*f5 ]
+Testing [ 32, 24 ] -> [ 16, 13 ] kernel [ f5 ]
+Testing [ 32, 24 ] -> [ 16, 13 ] kernel [ f4*f5 ]
+Testing [ 32, 26 ] -> [ 16, 12 ] kernel [ f4*f5 ]
+Through order 32: rec(
+  central := 35,
+  direct := 4,
+  fibers := 2,
+  missingCenter := 3,
+  missingLift := 1,
+  nondirectNext := 2,
+  strict := 16,
+  total := 39 )
+Testing [ 81, 3 ] -> [ 27, 3 ] kernel [ f4 ]
+Testing [ 81, 3 ] -> [ 27, 4 ] kernel [ f3*f4 ]
+Testing [ 81, 3 ] -> [ 27, 4 ] kernel [ f3^2*f4 ]
+Testing [ 81, 7 ] -> [ 27, 3 ] kernel [ f4 ]
+Through order 81: rec(
+  central := 39,
+  direct := 4,
+  fibers := 2,
+  missingCenter := 3,
+  missingLift := 1,
+  nondirectNext := 2,
+  strict := 18,
+  total := 43 )
+Testing [ 64, 8 ] -> [ 16, 8 ] kernel [ f4*f6, f5*f6 ]
+Testing [ 64, 9 ] -> [ 16, 8 ] kernel [ f4, f5*f6 ]
+Testing [ 6, 1 ] -> [ 2, 1 ] kernel [ f2 ]
+Testing [ 6, 1 ] -> [ 6, 1 ] kernel [  ]
+Testing [ 12, 3 ] -> [ 3, 1 ] kernel [ f2, f3 ]
+Testing [ 12, 3 ] -> [ 12, 3 ] kernel [  ]
+Testing [ 12, 4 ] -> [ 2, 1 ] kernel [ f2, f3 ]
+Testing [ 12, 4 ] -> [ 2, 1 ] kernel [ f1*f2, f3 ]
+Testing [ 12, 4 ] -> [ 2, 1 ] kernel [ f1, f3 ]
+Testing [ 12, 4 ] -> [ 6, 1 ] kernel [ f2 ]
+Testing [ 12, 4 ] -> [ 4, 2 ] kernel [ f3 ]
+Testing [ 12, 4 ] -> [ 12, 4 ] kernel [  ]
+Testing [ 24, 12 ] -> [ 2, 1 ] kernel [ f2, f3, f4 ]
+Testing [ 24, 12 ] -> [ 6, 1 ] kernel [ f3, f4 ]
+Testing [ 24, 12 ] -> [ 24, 12 ] kernel [  ]
+Final cases: rec(
+  central := 44,
+  direct := 11,
+  fibers := 4,
+  missingCenter := 3,
+  missingLift := 1,
+  nondirectNext := 5,
+  strict := 19,
+  total := 58 )
+SCREEN PASS

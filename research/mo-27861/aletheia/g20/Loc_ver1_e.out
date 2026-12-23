@@ -1,0 +1,90 @@
+SELFTEST OK
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/Loc_ver1_e.g:14
+        if ForAny(Elements(Q), t -> IsOne(t^p) and not t in Centre(Q)) then ta\
+lly.inner := tally.inner + 1;
+                                            ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot\
+/repos/copilot-worktrees/open-math-agents/hazelmak-shiny-goggles/research/mo-2\
+7861/aletheia/g20/Loc_ver1_e.g:14
+        if ForAny(Elements(Q), t -> IsOne(t^p) and not t in Centre(Q)) then ta\
+lly.inner := tally.inner + 1;
+                                                                   ^
+shear case [ 729, 31 ]
+low-dim odd case [ 729, 31 ] dV=2 dW=1
+low-dim odd case [ 729, 46 ] dV=2 dW=1
+low-dim odd case [ 729, 69 ] dV=2 dW=1
+low-dim odd case [ 729, 90 ] dV=2 dW=1
+shear case [ 729, 92 ]
+low-dim odd case [ 729, 92 ] dV=2 dW=1
+729 rec(
+  inner := 3,
+  needShear := 2,
+  shifts := 25 )
+low-dim odd case [ 3125, 38 ] dV=2 dW=1
+3125 rec(
+  inner := 4,
+  needShear := 2,
+  shifts := 25 )
+low-dim odd case [ 16807, 38 ] dV=2 dW=1
+low-dim odd case [ 16807, 39 ] dV=2 dW=1
+low-dim odd case [ 16807, 40 ] dV=2 dW=1
+16807 rec(
+  inner := 7,
+  needShear := 2,
+  shifts := 25 )
+low-dim odd case [ 2187, 119 ] dV=2 dW=1
+low-dim odd case [ 2187, 167 ] dV=2 dW=1
+low-dim odd case [ 2187, 219 ] dV=2 dW=1
+low-dim odd case [ 2187, 223 ] dV=2 dW=1
+low-dim odd case [ 2187, 227 ] dV=2 dW=1
+low-dim odd case [ 2187, 230 ] dV=2 dW=1
+low-dim odd case [ 2187, 232 ] dV=2 dW=1
+low-dim odd case [ 2187, 234 ] dV=2 dW=1
+low-dim odd case [ 2187, 241 ] dV=2 dW=1
+low-dim odd case [ 2187, 242 ] dV=2 dW=1
+low-dim odd case [ 2187, 243 ] dV=2 dW=1
+low-dim odd case [ 2187, 244 ] dV=2 dW=1
+low-dim odd case [ 2187, 246 ] dV=2 dW=1
+low-dim odd case [ 2187, 254 ] dV=2 dW=1
+low-dim odd case [ 2187, 255 ] dV=2 dW=1
+low-dim odd case [ 2187, 256 ] dV=2 dW=1
+low-dim odd case [ 2187, 261 ] dV=2 dW=1
+low-dim odd case [ 2187, 263 ] dV=2 dW=1
+low-dim odd case [ 2187, 264 ] dV=2 dW=1
+low-dim odd case [ 2187, 265 ] dV=2 dW=1
+low-dim odd case [ 2187, 268 ] dV=2 dW=1
+low-dim odd case [ 2187, 269 ] dV=2 dW=1
+low-dim odd case [ 2187, 274 ] dV=2 dW=1
+low-dim odd case [ 2187, 280 ] dV=2 dW=1
+low-dim odd case [ 2187, 281 ] dV=2 dW=1
+low-dim odd case [ 2187, 282 ] dV=2 dW=1
+low-dim odd case [ 2187, 283 ] dV=2 dW=1
+low-dim odd case [ 2187, 292 ] dV=2 dW=1
+low-dim odd case [ 2187, 294 ] dV=2 dW=1
+low-dim odd case [ 2187, 296 ] dV=2 dW=1
+low-dim odd case [ 2187, 298 ] dV=2 dW=1
+low-dim odd case [ 2187, 300 ] dV=2 dW=1
+low-dim odd case [ 2187, 332 ] dV=2 dW=1
+low-dim odd case [ 2187, 333 ] dV=2 dW=1
+low-dim odd case [ 2187, 334 ] dV=2 dW=1
+low-dim odd case [ 2187, 338 ] dV=2 dW=1
+low-dim odd case [ 2187, 341 ] dV=2 dW=1
+low-dim odd case [ 2187, 343 ] dV=2 dW=1
+low-dim odd case [ 2187, 344 ] dV=2 dW=1
+low-dim odd case [ 2187, 345 ] dV=2 dW=1
+low-dim odd case [ 2187, 346 ] dV=2 dW=1
+low-dim odd case [ 2187, 347 ] dV=2 dW=1
+low-dim odd case [ 2187, 353 ] dV=2 dW=1
+low-dim odd case [ 2187, 354 ] dV=2 dW=1
+low-dim odd case [ 2187, 355 ] dV=2 dW=1
+low-dim odd case [ 2187, 356 ] dV=2 dW=1
+low-dim odd case [ 2187, 373 ] dV=2 dW=1
+low-dim odd case [ 2187, 374 ] dV=2 dW=1
+low-dim odd case [ 2187, 375 ] dV=2 dW=1
+low-dim odd case [ 2187, 376 ] dV=2 dW=1
+low-dim odd case [ 2187, 377 ] dV=2 dW=1
+low-dim odd case [ 2187, 379 ] dV=2 dW=1
+shear case [ 2187, 383 ]
+low-dim odd case [ 2187, 383 ] dV=2 dW=1

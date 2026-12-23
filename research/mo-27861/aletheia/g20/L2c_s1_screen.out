@@ -1,0 +1,7 @@
+SELFTEST OK
+[ 128, 4, 2 ]: classes=60, direct tests=7, order=2048, minimum=16384
+[ 256, 4, 2 ]: classes=60, direct tests=7, order=4096, minimum=32768
+[ 64, 8, 2 ]: classes=100, direct tests=7, order=2048, minimum=32768
+[ 128, 8, 2 ]: classes=100, direct tests=7, order=4096, minimum=65536
+[ 128, 4, 4 ]: classes=72, direct tests=2, order=4096, minimum=65536
+SCREEN PASS

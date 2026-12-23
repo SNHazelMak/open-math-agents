@@ -1,0 +1,55 @@
+SELFTEST OK
+DONE
+Q = [ 8, 4 ] |Aut Q| = 24 |Inn| = 4 |Aut_c| = 4 |Inn.Aut_c| = 4
+covers enumerated: 175
+progress 10 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 1,
+  centralNnotDirectT := 0,
+  covers := 175,
+  directP := 0,
+  directPnotDirectT := 0,
+  liftPfalse := 5,
+  maxSizeT := 512,
+  monoFail := 0,
+  nondirectP := 10,
+  nondirectPnondirectT := 7,
+  orderFail := 0 )
+progress 20 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 2,
+  autcPfalse := 0,
+  centralN := 5,
+  centralNnotDirectT := 0,
+  covers := 175,
+  directP := 0,
+  directPnotDirectT := 0,
+  liftPfalse := 9,
+  maxSizeT := 2048,
+  monoFail := 0,
+  nondirectP := 20,
+  nondirectPnondirectT := 11,
+  orderFail := 0 )
+progress 30 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 9,
+  autcPfalse := 0,
+  centralN := 6,
+  centralNnotDirectT := 0,
+  covers := 175,
+  directP := 0,
+  directPnotDirectT := 0,
+  liftPfalse := 9,
+  maxSizeT := 2048,
+  monoFail := 0,
+  nondirectP := 30,
+  nondirectPnondirectT := 11,
+  orderFail := 0 )

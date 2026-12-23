@@ -1,0 +1,13 @@
+SELFTEST OK
+[ 3, 1 ] Aut=2 maps [total,Z,proper]=
+[ 2, 1, 1 ] recovered up to conjugacy (weighted)=1
+[ 9, 1 ] Aut=6 maps [total,Z,proper]=
+[ 3, 1, 2 ] recovered up to conjugacy (weighted)=1
+[ 9, 2 ] Aut=48 maps [total,Z,proper]=
+[ 43, 13, 30 ] recovered up to conjugacy (weighted)=13
+[ 27, 1 ] Aut=18 maps [total,Z,proper]=
+[ 4, 1, 3 ] recovered up to conjugacy (weighted)=1
+[ 27, 2 ] Aut=108 maps [total,Z,proper]=
+[ 83, 19, 64 ] recovered up to conjugacy (weighted)=19
+SCREEN FAIL not an automorphism id=[ 27, 3 ] weights=[ 0, 0 ] component sizes=\
+[ 1, 3 ]

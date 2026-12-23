@@ -1,0 +1,26 @@
+SELFTEST OK
+order 27 oddAut=0 bad=0 evenAut-with-small-K=2
+order 81 oddAut=0 bad=0 evenAut-with-small-K=3
+order 243 oddAut=0 bad=0 evenAut-with-small-K=4
+odd Aut: [ 729, 31 ] |Aut|=19683 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 41 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 46 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 50 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 53 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 69 ] |Aut|=19683 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 90 ] |Aut|=2187 |K|=2187 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 92 ] |Aut|=2187 |K|=729 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 135 ] |Aut|=59049 |K|=19683 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 173 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 178 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 181 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 183 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 184 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 186 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 209 ] |Aut|=19683 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 211 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 213 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 215 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 224 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 232 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true
+odd Aut: [ 729, 234 ] |Aut|=6561 |K|=6561 K>=C_p^3: true rank(Aut)>=3: true

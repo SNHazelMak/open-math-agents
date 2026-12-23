@@ -1,0 +1,25 @@
+SELFTEST OK
+after 32: rec(
+  FIin := 128,
+  FIout_ok := 190,
+  descent_ok := 92,
+  eq4_ok := 190,
+  eq5_ok := 128,
+  eq6_ok := 128,
+  eq8_ok := 190,
+  exp_ok := 190,
+  level1 := 74,
+  level2 := 18,
+  tested := 190 )
+FINAL rec(
+  FIin := 146,
+  FIout_ok := 208,
+  descent_ok := 110,
+  eq4_ok := 208,
+  eq5_ok := 146,
+  eq6_ok := 146,
+  eq8_ok := 208,
+  exp_ok := 208,
+  level1 := 74,
+  level2 := 18,
+  tested := 208 )

@@ -1,0 +1,9 @@
+SELFTEST OK
+done 4 cnt=1
+done 8 cnt=5
+done 16 cnt=18
+done 32 cnt=68
+done 64 cnt=334
+done 128 cnt=2661
+bad=0
+VER D PASS
