@@ -1,0 +1,11 @@
+FAMILY [ 128, 4, 2 ] |G|=2048 actions=60
+SUMMARY [ 128, 4, 2 ] hits=0 shrink=0 smallest=16384 aut2=57 minaut2=16384
+FAMILY [ 256, 4, 2 ] |G|=4096 actions=60
+SUMMARY [ 256, 4, 2 ] hits=0 shrink=0 smallest=32768 aut2=57 minaut2=32768
+FAMILY [ 64, 8, 2 ] |G|=2048 actions=100
+SUMMARY [ 64, 8, 2 ] hits=0 shrink=0 smallest=32768 aut2=97 minaut2=32768
+FAMILY [ 128, 8, 2 ] |G|=4096 actions=100
+SUMMARY [ 128, 8, 2 ] hits=0 shrink=0 smallest=65536 aut2=97 minaut2=65536
+FAMILY [ 128, 4, 4 ] |G|=4096 actions=72
+SUMMARY [ 128, 4, 4 ] hits=0 shrink=0 smallest=65536 aut2=60 minaut2=65536
+DONE

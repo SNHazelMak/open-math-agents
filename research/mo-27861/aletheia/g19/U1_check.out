@@ -1,0 +1,12 @@
+SELFTEST OK
+census [ 2 ] [inputs, Z2, Z2ncyc, products, low1, derived, shearTests, movers, E0, E0act, hit, full, growth, outer, GL] = [ 261, 151, 109, 215, 3, 70, 2, 2, 115, 41, 1, 2, 141, 
+  37, 5 ]
+census [ 4 ] [inputs, Z2, Z2ncyc, products, low1, derived, shearTests, movers, E0, E0act, hit, full, growth, outer, GL] = [ 261, 151, 109, 206, 7, 63, 4, 0, 26, 5, 1, 0, 186, 
+  29, 0 ]
+census [ 2, 2 ] [inputs, Z2, Z2ncyc, products, low1, derived, shearTests, movers, E0, E0act, hit, full, growth, outer, GL] = [ 261, 151, 109, 125, 0, 0, 0, 0, 115, 41, 1, 2, 70, 
+  15, 0 ]
+shear control |X|=256 m=2 input mover order=4
+rows model |Y|=128 m=2 |Aut Y|=4096 nonzero=1 fixed=1 shifts=1
+shear control |X|=8192 m=4 input mover order=8
+rows model |Y|=512 m=4 |Aut Y|=262144 nonzero=1 fixed=1 shifts=1
+U1 CHECK PASS

@@ -1,0 +1,70 @@
+SELFTEST OK
+SUMMARY 27 1..5 tested 2 hits 0
+SUMMARY 81 1..15 tested 8 hits 0
+SUMMARY 243 1..67 tested 50 hits 0
+HIT [ 729, 31 ] cl=3 Z=[ 9 ] d=2 |A|/|P|=27 clA=4 ZA=
+[ 3 ] A2pgrp=true |A2|/|A|=81
+HIT [ 729, 41 ] cl=4 Z=[ 3, 3 ] d=2 |A|/|P|=9 clA=3 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=false |A2|/|A|=23876581248
+HIT [ 729, 46 ] cl=4 Z=[ 3 ] d=2 |A|/|P|=9 clA=3 ZA=
+[ 3, 3 ] A2pgrp=false |A2|/|A|=236196
+HIT [ 729, 50 ] cl=4 Z=[ 3, 3 ] d=2 |A|/|P|=9 clA=3 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=false |A2|/|A|=23876581248
+HIT [ 729, 53 ] cl=4 Z=[ 3, 3 ] d=2 |A|/|P|=9 clA=3 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=false |A2|/|A|=23876581248
+HIT [ 729, 69 ] cl=4 Z=[ 3 ] d=2 |A|/|P|=27 clA=4 ZA=
+[ 3 ] A2pgrp=false |A2|/|A|=324
+HIT [ 729, 90 ] cl=4 Z=[ 9 ] d=2 |A|/|P|=3 clA=3 ZA=
+[ 3, 9 ] A2pgrp=false |A2|/|A|=5832
+HIT [ 729, 92 ] cl=3 Z=[ 9 ] d=2 |A|/|P|=3 clA=3 ZA=
+[ 9 ] A2pgrp=true |A2|/|A|=9
+HIT [ 729, 135 ] cl=2 Z=[ 3, 3, 3 ] d=3 |A|/|P|=81 clA=3 ZA=
+[ 3, 3, 3 ] A2pgrp=false |A2|/|A|=107444615616
+HIT [ 729, 173 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 178 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 181 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 183 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 184 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 186 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 209 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=27 clA=3 ZA=
+[ 3, 3 ] A2pgrp=false |A2|/|A|=1417176
+HIT [ 729, 211 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 213 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 215 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 224 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 232 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 234 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 351 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=27 clA=3 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=false |A2|/|A|=148769467776
+HIT [ 729, 361 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 362 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 363 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 377 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=27 clA=3 ZA=
+[ 3, 3, 3 ] A2pgrp=false |A2|/|A|=12754584
+HIT [ 729, 387 ] cl=3 Z=[ 3, 3 ] d=3 |A|/|P|=9 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=449307595798364160
+HIT [ 729, 414 ] cl=4 Z=[ 3 ] d=3 |A|/|P|=3 clA=3 ZA=
+[ 3, 3, 3 ] A2pgrp=false |A2|/|A|=3779136
+HIT [ 729, 467 ] cl=2 Z=[ 3, 3 ] d=4 |A|/|P|=27 clA=2 ZA=[ 3, 3, 3, 3, 3, 3 
+ ] A2pgrp=false |A2|/|A|=2706985432537251840
+SUMMARY 729 1..504 tested 433 hits 30
+SUMMARY 125 1..5 tested 2 hits 0
+SUMMARY 625 1..15 tested 8 hits 0
+HIT [ 3125, 38 ] cl=4 Z=[ 5 ] d=2 |A|/|P|=5 clA=3 ZA=
+[ 5, 5 ] A2pgrp=false |A2|/|A|=1000000
+SUMMARY 3125 1..77 tested 60 hits 1

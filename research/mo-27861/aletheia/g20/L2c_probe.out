@@ -1,0 +1,5 @@
+TYPE [ 128, 4, 2 ] u=32768 invclasses=60
+TYPE [ 256, 4, 2 ] u=65536 invclasses=60
+TYPE [ 64, 8, 2 ] u=131072 invclasses=100
+TYPE [ 128, 8, 2 ] u=262144 invclasses=100
+TYPE [ 128, 4, 4 ] u=1572864 invclasses=72

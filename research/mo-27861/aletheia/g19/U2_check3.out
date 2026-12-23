@@ -1,0 +1,38 @@
+SELFTEST OK
+Q = [ 27, 3 ] |Aut Q| = 432 |Inn| = 9 |Aut_c| = 9 |Inn.Aut_c| = 9
+|P| = 81 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 8,
+  centralNnotDirectT := 0,
+  covers := 8,
+  directP := 3,
+  directPnotDirectT := 0,
+  liftPfalse := 4,
+  maxSizeT := 486,
+  monoFail := 0,
+  nondirectP := 5,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+Q = [ 27, 4 ] |Aut Q| = 54 |Inn| = 9 |Aut_c| = 9 |Inn.Aut_c| = 9
+|P| = 81 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 8,
+  centralNnotDirectT := 0,
+  covers := 8,
+  directP := 3,
+  directPnotDirectT := 0,
+  liftPfalse := 0,
+  maxSizeT := 486,
+  monoFail := 0,
+  nondirectP := 5,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+DONE

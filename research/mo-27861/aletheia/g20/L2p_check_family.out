@@ -1,0 +1,9 @@
+SELFTEST OK
+model E=8 m=8 |P|=512 |Aut|=2048 expZAut=8 expAutAb=2
+model E=16 m=8 |P|=1024 |Aut|=4096 expZAut=16 expAutAb=4
+model E=16 m=16 |P|=4096 |Aut|=32768 expZAut=16 expAutAb=4
+model E=32 m=4 |P|=512 |Aut|=1024 expZAut=32 expAutAb=8
+model E=32 m=8 |P|=2048 |Aut|=8192 expZAut=32 expAutAb=8
+model E=32 m=16 |P|=8192 |Aut|=65536 expZAut=32 expAutAb=8
+model E=64 m=8 |P|=4096 |Aut|=16384 expZAut=64 expAutAb=16
+L2p FAMILY PASS

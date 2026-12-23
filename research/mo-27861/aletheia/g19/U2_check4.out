@@ -1,0 +1,11 @@
+K = [ 72, 40 ] Q = [ 8, 3 ]
+K = [ 72, 40 ] |P| = 16 covers tested 8 (T non-nilpotent, skipped: 
+0) failures 0
+K = [ 72, 40 ] |P| = 32 covers tested 72 (T non-nilpotent, skipped: 
+4) failures 0
+K = [ 72, 41 ] Q = [ 8, 4 ]
+K = [ 72, 41 ] |P| = 16 covers tested 3 (T non-nilpotent, skipped: 
+0) failures 0
+K = [ 72, 41 ] |P| = 32 covers tested 21 (T non-nilpotent, skipped: 
+4) failures 0
+DONE

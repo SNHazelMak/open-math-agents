@@ -23,3 +23,4 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-22,e72b366e,mo-27861,round17,Aletheia-S2 (independent screen),gpt-6.3-astra|claude-opus-5.5|mai-code-2|grok-4.7,3851,4,theorems (P7 O8 A1 C7),cycle-member bound 1024,cycle-member bound 2048 (3-groups >= 3^9)
 2026-12-23,65b746f3,mo-27861,round18,Aletheia-S2 (independent screen),gpt-6.3-astra|claude-opus-5.5|mai-code-2|grok-4.7,4082,4,theorems (P8 G1 A2 N3),cycle-member bound 2048,2-group members >= 4096; non-prime-power >= 118098
 2026-12-23,skeleton0,mo-27861,lean-skeleton,DSP/Nexus skeleton (manual),claude-opus-5.5 (orchestrator),0,1,Lean skeleton (6 sorries),n/a,sorries 6
+2026-12-23,6c673b76,mo-27861,lean19,Nexus (Lean prover ladder + mechanical gate),gpt-6.3-astra,802,2,Lean proofs (R_nil R_direct),sorries 6,sorries 4

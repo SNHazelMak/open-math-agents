@@ -1,0 +1,7 @@
+SELFTEST OK
+nonsimple displacement model |P|=32 |B|=8 |Y|=32 PASS
+universal rows [tested,nonzero,multiple] = [ 264, 3, 0 ]
+m=2,4 [scalar,full,rank2,fixed,moved,nonsimple,universal,withAut] = [ [ 397, 23, 231, 133, 51, 17, 9, 1 ], [ 50, 2, 30, 14, 16, 2, 6, 0 ] ]
+universal rows model |Y|=128 m=2 nonzero=1
+universal rows model |Y|=512 m=4 nonzero=1
+U1 CHECK2 PASS

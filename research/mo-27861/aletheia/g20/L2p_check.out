@@ -1,0 +1,35 @@
+SELFTEST OK
+done 1 cumulative 1 class2=0 cyclic=0 time(ms)=4171
+done 2 cumulative 2 class2=0 cyclic=0 time(ms)=4171
+done 4 cumulative 4 class2=0 cyclic=0 time(ms)=4171
+done 8 cumulative 9 class2=2 cyclic=2 time(ms)=4203
+binary [ 16, 6 ] E=4 planes=[ 2 ] Aut=16 expZAut=2 expAutAb=2
+done 16 cumulative 23 class2=8 cyclic=4 time(ms)=4328
+binary [ 32, 17 ] E=8 planes=[ 2 ] Aut=32 expZAut=4 expAutAb=2
+done 32 cumulative 74 class2=34 cyclic=8 time(ms)=4703
+binary [ 64, 18 ] E=4 planes=[ 4 ] Aut=512 expZAut=2 expAutAb=2
+binary [ 64, 28 ] E=4 planes=[ 4 ] Aut=128 expZAut=4 expAutAb=2
+binary [ 64, 51 ] E=16 planes=[ 2 ] Aut=64 expZAut=8 expAutAb=4
+done 64 cumulative 341 class2=151 cyclic=15 time(ms)=5968
+binary [ 128, 130 ] E=8 planes=[ 4 ] Aut=256 expZAut=8 expAutAb=2
+binary [ 128, 160 ] E=32 planes=[ 2 ] Aut=128 expZAut=16 expAutAb=8
+binary [ 128, 842 ] E=8 planes=[ 4 ] Aut=1024 expZAut=4 expAutAb=2
+done 128 cumulative 2669 class2=1098 cyclic=24 time(ms)=12843
+binary [ 256, 499 ] E=16 planes=[ 4 ] Aut=512 expZAut=16 expAutAb=4
+binary [ 256, 538 ] E=64 planes=[ 2 ] Aut=256 expZAut=32 expAutAb=16
+binary [ 256, 6539 ] E=16 planes=[ 4 ] Aut=2048 expZAut=8 expAutAb=4
+done 256 cumulative 58761 class2=32840 cyclic=37 time(ms)=166343
+rec(
+  binary := 12,
+  class2 := 32840,
+  cyclic := 37,
+  displacements := 166,
+  drops := 8,
+  full := 3,
+  metacyclic := 8,
+  odd := 25,
+  planes := 57,
+  shear := 76,
+  total := 58761,
+  twists := 14 )
+L2p CHECK PASS

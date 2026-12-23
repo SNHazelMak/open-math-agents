@@ -1,0 +1,22 @@
+SELFTEST OK
+P class2 no pure B (as predicted) [ 729, 135 ]
+AUT class<=2 [ 729, 173 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 178 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 181 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 183 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 184 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 186 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 211 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 213 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 215 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 224 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 232 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 234 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 361 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 362 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 363 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+AUT class<=2 [ 729, 387 ] |A|=6561 pureB=2 sigma=OK Aut(A) p-group=false
+P class2 no pure B (as predicted) [ 729, 467 ]
+AUT class<=2 [ 729, 467 ] |A|=19683 pureB=212 sigma=OK Aut(A) p-group=false
+CHECK4 729 hits 30 Pclass2 2 Aclass2 17 Apure 17 Anopure 0
+CHECK4 3125 hits 1 Pclass2 0 Aclass2 0 Apure 0 Anopure 0

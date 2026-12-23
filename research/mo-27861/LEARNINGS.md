@@ -447,3 +447,23 @@ as open as the target, so it moves little difficulty, and formalising Aut(H × K
 - **Aletheia gen 19 (math feeder for the leaves)** launched in parallel, run **ecaf8cc0**. Args: `aletheia/round19_args.json`. Briefs demand uniform, Lean-formalisable arguments, with no finite-range GAP rungs.
   - U1: uniform nonexistence of twisted 2-orbits (L_twist). gpt → mai → opus → grok.
   - U2: uniform reduction of L_nondirect to the p-group or twisted leaves. opus → gpt → gpt → mai.
+- **Round 19 nexus RESULT (6c673b76, 802 cr, 2 agents, gpt-6.3-astra):**
+  - **R_nil and R_direct both GATE PASS on the first attempt.** Axioms are {propext, Classical.choice, Quot.sound}.
+  - Rnil_a1.lean is 673 lines: Sylow product decomposition, prime separation, component assembly. hnp turned out unused.
+  - Rdirect_a1.lean is 1087 lines: a two-level inversion kills odd twists, then cyclic Sylow descent and prime separation.
+  - Audit: no macro, syntax, notation, global instance, axiom or set_option; one `attribute [local instance]`.
+  - Spliced into Skeleton.lean (1799 lines; pre-splice copy kept as `lean/Skeleton_r18.lean`). Daemon compile: rc 0, **4 sorries**. **Metric 6 → 4.**
+  - Lesson: formalisation nodes with a verified informal proof and a precise brief closed in about 10 min of gpt-6.3-astra time each. The Nexus/DSP architecture beats the Aletheia GAP rungs on metric movement per credit (802 cr for −2 versus about 4k cr per Aletheia round with metric flat).
+- **User directive (via coordinator, 2026-12-23):** "we can also spend some cycles trying each subproblem to see if we can close the gap".
+  - Each open leaf gets its own dedicated cycles, both proof and counterexample. A false leaf would give a genuine example.
+  - At least 2 cycles per leaf before calling it stuck. Per-leaf credits and status go in ledger.csv. The 5-flat stop rule still applies to the overall count.
+- **Gen 20 (per-leaf cycle 1)** launched, run **a523cc16**, args `aletheia/round20_args.json`. The proof side of L_twist and L_nondirect is g19 run ecaf8cc0 (U1, U2).
+
+  | Task | Leaf | Direction | gen → screen → verify → revise |
+  |---|---|---|---|
+  | L2p | L_two | proof | gpt → mai → opus → grok |
+  | L2c | L_two | counterexample | mai → gpt → opus → gpt |
+  | Lop | L_odd | proof | opus → gpt → gpt → mai |
+  | Loc | L_odd | counterexample | gpt → mai → opus → grok |
+  | Ltc | L_twist | counterexample | mai → opus → gpt → gpt |
+  | Lnc | L_nondirect | counterexample | gpt → mai → opus → mai |

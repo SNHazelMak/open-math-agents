@@ -1,0 +1,37 @@
+SELFTEST OK
+[ 3, 4, 4 ] |P|,|A| 6561 19683 ZA=[ 9 ] Aab=[ 3, 3, 9 ] DA=[ 9 ]
+ |B| 531441 second_same_prime true
+ ZB=[ 3, 3 ] Bab=[ 3, 3, 9, 9 ] class=3
+[ 3, 4, 5 ] |P|,|A| 19683 59049 ZA=[ 27 ] Aab=[ 3, 9, 9 ] DA=[ 9 ]
+ |B| 1594323 second_same_prime true
+ ZB=[ 3, 3, 3 ] Bab=[ 3, 3, 3, 3, 9, 27 ] class=3
+[ 3, 5, 5 ] |P|,|A| 59049 177147 ZA=[ 9 ] Aab=[ 3, 3, 27 ] DA=[ 9 ]
+ |B| 4782969 second_same_prime true
+ ZB=[ 3, 3 ] Bab=[ 3, 9, 9, 9 ] class=4
+[ 3, 5, 6 ] |P|,|A| 177147 531441 ZA=[ 27 ] Aab=[ 3, 9, 27 ] DA=[ 9 ]
+ |B| 43046721 second_same_prime true
+ ZB=[ 3, 3 ] Bab=[ 3, 3, 3, 27, 27 ] class=4
+[ 3, 6, 6 ] |P|,|A| 531441 1594323 ZA=[ 9 ] Aab=[ 3, 3, 81 ] DA=[ 9 ]
+ |B| 43046721 second_same_prime true
+ ZB=[ 3, 3 ] Bab=[ 3, 9, 9, 27 ] class=5
+[ 3, 3, 3 ] |P|,|A| 729 2187 ZA=[ 9 ] Aab=[ 3, 3, 3 ] DA=[ 9 ]
+ |B| 19683 second_same_prime true
+ ZB=[ 3, 3, 3 ] Bab=[ 3, 3, 3, 3, 3, 9 ] class=2
+[ 3, 3, 4 ] |P|,|A| 2187 6561 ZA=[ 27 ] Aab=[ 3, 3, 9 ] DA=[ 9 ]
+ |B| 59049 second_same_prime true
+ ZB=[ 3, 3, 9 ] Bab=[ 3, 3, 3, 3, 3, 27 ] class=2
+[ 3, 3, 5 ] |P|,|A| 6561 19683 ZA=[ 81 ] Aab=[ 3, 3, 27 ] DA=[ 9 ]
+ |B| 177147 second_same_prime true
+ ZB=[ 3, 3, 27 ] Bab=[ 3, 3, 3, 3, 3, 81 ] class=2
+[ 5, 4, 4 ] |P|,|A| 390625 1953125 ZA=[ 25 ] Aab=[ 5, 5, 25 ] DA=[ 25 ]
+ |B| 244140625 second_same_prime true
+ ZB=[ 5, 5 ] Bab=[ 5, 5, 25, 25 ] class=3
+[ 5, 4, 5 ] |P|,|A| 1953125 9765625 ZA=[ 125 ] Aab=[ 5, 25, 25 ] DA=[ 25 ]
+ |B| 1220703125 second_same_prime true
+ ZB=[ 5, 5, 5 ] Bab=[ 5, 5, 5, 5, 25, 125 ] class=3
+[ 5, 5, 5 ] |P|,|A| 9765625 48828125 ZA=[ 25 ] Aab=[ 5, 5, 125 ] DA=[ 25 ]
+ |B| 6103515625 second_same_prime true
+ ZB=[ 5, 5 ] Bab=[ 5, 25, 25, 25 ] class=4
+[ 5, 5, 6 ] |P|,|A| 48828125 244140625 ZA=[ 125 ] Aab=[ 5, 25, 125 ] DA=[ 25 ]
+ |B| 152587890625 second_same_prime true
+ ZB=[ 5, 5 ] Bab=[ 5, 5, 5, 125, 125 ] class=4

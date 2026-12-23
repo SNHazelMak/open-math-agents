@@ -1,0 +1,92 @@
+SELFTEST OK
+Q = [ 16, 13 ] |Aut Q| = 48 |Inn| = 4 |Aut_c| = 8 |Inn.Aut_c| = 8
+|P| = 32 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 17,
+  centralNnotDirectT := 0,
+  covers := 17,
+  directP := 2,
+  directPnotDirectT := 0,
+  liftPfalse := 11,
+  maxSizeT := 128,
+  monoFail := 0,
+  nondirectP := 15,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+Q = [ 16, 7 ] |Aut Q| = 32 |Inn| = 8 |Aut_c| = 4 |Inn.Aut_c| = 16
+|P| = 32 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 7,
+  centralNnotDirectT := 0,
+  covers := 7,
+  directP := 2,
+  directPnotDirectT := 0,
+  liftPfalse := 3,
+  maxSizeT := 64,
+  monoFail := 0,
+  nondirectP := 5,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+Q = [ 16, 8 ] |Aut Q| = 16 |Inn| = 8 |Aut_c| = 4 |Inn.Aut_c| = 16
+|P| = 32 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 6,
+  centralNnotDirectT := 0,
+  covers := 6,
+  directP := 2,
+  directPnotDirectT := 0,
+  liftPfalse := 0,
+  maxSizeT := 64,
+  monoFail := 0,
+  nondirectP := 4,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+Q = [ 16, 9 ] |Aut Q| = 32 |Inn| = 8 |Aut_c| = 4 |Inn.Aut_c| = 16
+|P| = 32 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 0,
+  centralN := 4,
+  centralNnotDirectT := 0,
+  covers := 4,
+  directP := 2,
+  directPnotDirectT := 0,
+  liftPfalse := 0,
+  maxSizeT := 64,
+  monoFail := 0,
+  nondirectP := 2,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+Q = [ 16, 12 ] |Aut Q| = 192 |Inn| = 4 |Aut_c| = 32 |Inn.Aut_c| = 32
+|P| = 32 rec(
+  A1fail := 0,
+  A1liftFail := 0,
+  A2fail := 0,
+  A2skip := 0,
+  autcPfalse := 5,
+  centralN := 12,
+  centralNnotDirectT := 0,
+  covers := 12,
+  directP := 6,
+  directPnotDirectT := 0,
+  liftPfalse := 5,
+  maxSizeT := 128,
+  monoFail := 0,
+  nondirectP := 6,
+  nondirectPnondirectT := 0,
+  orderFail := 0 )
+DONE

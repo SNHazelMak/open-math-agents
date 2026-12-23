@@ -1,0 +1,35 @@
+SELFTEST OK
+HIT [ 2187, 18 ] cl=3 Z=[ 3, 9 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 24 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=81 clA=4 ZA=
+[ 3, 3 ] A2pgrp=true |A2|/|A|=2187
+HIT [ 2187, 28 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 30 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 32 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 46 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 47 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=false |A2|/|A|=13947137604
+HIT [ 2187, 48 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=81 clA=5 ZA=
+[ 3, 3 ] A2pgrp=true |A2|/|A|=243
+HIT [ 2187, 49 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=81 clA=5 ZA=
+[ 3, 3 ] A2pgrp=true |A2|/|A|=243
+HIT [ 2187, 50 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=81 clA=5 ZA=
+[ 3, 3 ] A2pgrp=true |A2|/|A|=243
+HIT [ 2187, 51 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 55 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 56 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 57 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 61 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 62 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
+HIT [ 2187, 63 ] cl=3 Z=[ 3, 3 ] d=2 |A|/|P|=27 clA=2 ZA=
+[ 3, 3, 3, 3 ] A2pgrp=true |A2|/|A|=4782969
