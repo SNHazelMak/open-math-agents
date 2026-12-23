@@ -250,3 +250,5 @@ Lessons (evidence: the rows above):
   - **Yes:** no witness in any branch. Best near-misses scored 77.5 (O8, order 8192, MN-match 0.5), 68.9 (O2) and 65.7 (O7), all failing on M≅N symmetry or abelianization. O1/O5 force |P| ≥ 2^17, beyond direct GAP evaluation.
   - Open problems grew from 9 to 12 by refinement (O3→2, O4→4 residual). The O4 residuals are now narrow numeric sub-cases.
   - Workflow bug: math/yes results came back null in the run result, so read the files instead.
+
+- Watchdog 2026-12-23 05:00: raw HEAD proofs/mo-163306.lean = 429 (UNKNOWN, control also 429; retry next cycle); API solution null, pending/claimed null, liveAgents 0, no solved-elsewhere field; open-PR search: only #335719 (open, unmerged, updated 02:06, unchanged). L3 run 7e8b98cb running (33/35 agents done). Lit check already done today.
