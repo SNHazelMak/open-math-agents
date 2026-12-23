@@ -22,3 +22,5 @@ notes/**/*.drat.gz
 notes/**/*.exe
 notes/**/*.obj
 teams/**/*.exe
+notes/**/*.rup
+teams/**/*.rup
