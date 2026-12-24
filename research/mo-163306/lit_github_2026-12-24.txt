@@ -1,0 +1,86 @@
+=== mo-163306  2026-12-24 08:58 UTC
+[link] "mathoverflow.net/questions/163306" -> 0 outside repos (1 files in all)
+[code] "isomorphic normal subgroups" extension:lean -> 0 outside repos (1 files in all)
+[code] "non-isomorphic quotients" extension:lean -> 1 outside repos (2 files in all)
+    Axiomatic-AI/AxQMLib: AxQM/Concrete/PairwiseSimpleQuotientCount.lean
+[code] "nonisomorphic quotients" extension:lean -> 1 outside repos (1 files in all)
+    SauersML/group-approximation: GroupApproximation/Monsters/NeumannNormalSubgroups.lean
+[code] "163306" extension:lean -> 13 outside repos (3128 files in all)
+    AxiomMath/CFSG: Certificates/Kernel/Co1M/Data10072Q.lean; Certificates/Kernel/BabyMonster/CTIB/HistData.lean
+    dickie81/number-theory: lib/core/CmLhD.lean
+    dpwoodru/general-courtade-kumar-lean: CKLaneC/RST2/U_0262.lean; CKLaneD/Fleet/S0327.lean; CKLaneM1/Pop/S0366.lean
+    JD-Jones-ASES/dr-lean: DR/Certificates/FiniteK3Cases/M4N118.lean
+    KitaKen1/green14-explicit-coloring: verification/full-sweep/src/CyclicGates281729To281857.lean
+    leochlon/tiny-bayes: pinn/poisson/RawShard0590.lean; pinn/poisson/RawShard1962.lean; pinn/poisson/RawShard2004.lean
+    Queuingtheorydotcom/11SquaresFormalized: Sqpack/S11Opt/Split/U2R/C1449/Data.lean
+    Quiller-Anonymous/Triple-interface: Goldbach/FiniteBase/Chunks/Chunk016_n_verified.lean
+    rainwangphy/aftd: lean/AFTD/Kb/Physics/SMRHNSMPlaneSevenB6.lean
+    RoryStolzenberg/sausage-conjecture-certs: lean/cert-gen-p55/rows/P55Rows/Cert/U42816.lean; lean/cert-gen-p55/rows/P55Rows/Sem/U42816.lean
+    tejasvi/areal-mahler-measure: lean/ArealUK/Chunk9394.lean; lean/ArealUK/Chunk9393.lean; lean/ArealUK/Chunk13899.lean
+    tejasvi/maximum-term-bound: lean/Mt51aK/J/G1/C039/M0000.lean; lean/Mt51aK/J/G1/C047/M0001.lean; lean/Mt51aK/K/C159/M0423.lean
+    thinkthoughts/lean-bgp212: Solution/SymReadCert/S_16_6_4_0.lean; Solution/SymReadProfData3.lean
+[code] IsPGroup "Multiplicative (ZMod 4)" "Multiplicative (ZMod 2)" extension:lean -> 14 outside repos (101 files in all)
+    AxiomMath/CFSG: CFSG/Quasithin/Background/F6ResPGammaL2.lean; CFSG/GH74/GLS/NT44/RigidCenterSylowEquiv.lean; CFSG/LocalAnalysis/SeitzReduction/HypothesisOneInnerBasic.lean
+    continuable-intelligence/continuable-intelligence-mathematical-results: problems/witte-pgroup-hamiltonian/lean/WittePGroupHamiltonian/Sanity.lean
+    google-deepmind/formal-papers: PaperLib/GroupTheory/Subgroup/Isolated.lean; PaperLib/GroupTheory/Finite/GroupEnumeration.lean; PaperLib/GroupTheory/PGroup/CoprimeCritical.lean
+    google-deepmind/formal-papers-2021: arxiv/2102.04598/Papers/arxiv_2102_04598/ElementOrderCharacterization.lean; arxiv/2102.04598/Papers/arxiv_2102_04598/Classification.lean; arxiv/2103.10598/Papers/arxiv_2103_10598/ClassificationSmall.lean
+    google-deepmind/formal-papers-2022: arxiv/2207.06005/Papers/arxiv_2207_06005/ExteriorCenterAndRank.lean; arxiv/2201.07504/Papers/arxiv_2201_07504/TheoremIIDisproof.lean; arxiv/2212.02217/Papers/arxiv_2212_02217/PureSubgroups.lean
+    google-deepmind/formal-papers-2023: arxiv/2308.01858/Papers/arxiv_2308_01858/SylowTwoDecomposition.lean; arxiv/2310.00181/Papers/arxiv_2310_00181/LowValues.lean; arxiv/2303.05765/Papers/arxiv_2303_05765/Witnesses.lean
+    google-deepmind/formal-papers-2024: arxiv/2401.07834/Papers/arxiv_2401_07834/TwoPrimes.lean; arxiv/2405.04141/Papers/arxiv_2405_04141/GeneralizedClassification.lean
+    google-deepmind/formal-papers-2025: arxiv/2506.21163/Papers/arxiv_2506_21163/TwoGroupUniqueInv.lean; arxiv/2512.22410/Papers/arxiv_2512_22410/Witnesses.lean; arxiv/2501.12307/Papers/arxiv_2501_12307/NilpotentCounterexamples.lean
+    google-deepmind/formal-papers-2026: arxiv/2609.20516/Papers/arxiv_2609_20516/Examples.lean; arxiv/2608.10035/Papers/arxiv_2608_10035/ZMSubgroups.lean; arxiv/2610.27846/Papers/arxiv_2610_27846/MainTheorem.lean
+    plasma-ai/erdos-1160: Erdos1160/Order256CyclicAdaptedLifts.lean; Erdos1160/TernaryThreeFourActions.lean; Erdos1160/HigmanNoncentralCyclicThirdLayerTail.lean
+    Qiuzhen-CFSG/CFSG: Theory/SpecificGroups/GL2/FiveWreathSylow.lean; Theory/GroupTheory/PGroup/Order128C4SquareBase.lean; Theory/GroupTheory/WreathedThirtyTwo.lean
+    roed-math/gq2-lean: GQ2/Roe/Sanity.lean
+    TauCetiProject/TauCeti: TauCeti/Examples/GroupTheory/Complement/CyclicFour.lean
+    the-omega-institute/trureturing: D5/S3/Factorization/PrimePowers/CrtNilpotentAbelianVictory.lean
+[code] "P ⧸ M ≃* Multiplicative (ZMod 4)" extension:lean -> 0 outside repos (1 files in all)
+[code] "isomorphic subgroups" "2-group" quotient extension:lean -> 0 outside repos (0 files in all)
+[code] "same subgroups different quotients" extension:lean -> 0 outside repos (0 files in all)
+[repo] p-groups -> 54
+    david44hello/paper_reduced_baum_connes_cat0_groups pushed 12/24/2026 07:30:28: Reduced Baum-Connes Conjecture Proven for New Families of CAT(0) Groups
+    david44hello/paper_profinite-rigidity-free-products-fuchsian-groups pushed 12/23/2026 18:23:36: Finite Quotients Identify the Modular Group and Its Cousins (Lean 4 Companion)
+    david44hello/paper_profinite-rigidity-surface-groups pushed 12/23/2026 16:52:56: Finite Quotients Determine Every Closed Surface Group (Lean 4 Companion)
+    david44hello/paper_profinite-rigidity-free-groups pushed 12/23/2026 15:30:41: Remeslennikov's (1976) Conjecture Proved; Finite Quotients Uniquely Identify Free Groups (Lean 4 Companion)
+    david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups pushed 12/23/2026 15:30:28: Finite Quotients Determine Every Cocompact Fuchsian Group (Lean 4 Companion)
+    GhoulRabbit/branch-groups-filtrations pushed 12/23/2026 02:47:55: Free pro-p subgroups of branch groups. Wilson’s question, Hausdorff spectra for all normal filtrations, the derived series of free subgroups and a common recurrence for derived lengths. 分支群中的自由 pro-p 子群、强豪斯多夫谱与有限商的导长。
+    GhoulRabbit/random-pairs-rooted-trees pushed 12/22/2026 13:30:08: Can the odometer on the rooted binary tree belong to a free pro-2 group? Yes, with full Hausdorff dimension. Sidki’s question, Abért and Virág’s Conjecture 7.3 for two random generators, exact minimum log index for large k and limiting laws in Sylow p-subgroups. 二叉树加法器与自由 pro-2 群、随机生成子群的精确指数。
+    elanroth/RAPs pushed 12/22/2026 00:26:05: Scott complexity of reduced abelian p-groups in Lean 4, with the first Lean 4 proof of Ulm's theorem; sorry-free, axiom-gated
+    sntntHb/form-21557-ordered-groups-p145-lean4 pushed 12/21/2026 06:11:54: Pure Lean 4.36.0 (zero-import) formal resolution: form-21557-ordered-groups-p145-lean4
+    elanroth/UlmsTheorem pushed 12/18/2026 19:38:53: A formalization of Ulm's theorem in Lean 4: two countable reduced abelian p-groups are isomorphic iff they have the same Ulm invariants at every ordinal.
+    vincentkoc/gaschutz-lean pushed 12/18/2026 11:28:53: Sorry-free Lean 4 proof of Gaschütz's theorem: non-abelian finite p-groups have non-inner automorphisms of p-power order
+    FelixDou/lean-inverse-galois pushed 12/18/2026 04:50:34: Lean 4 proofs of Shafarevich’s theorem over the rationals, split lifting for finite p-group kernels, specialization and alternating-group realizations.
+    He1ns/kourovka-20-4c-solution pushed 12/17/2026 16:28:11: Resolution of Kourovka Notebook Problem 20.4(c) for p = 5 and p = 7: counterexamples of finite solvable cut groups with exp(O_p(G)) > p, GAP 4 verification & zero-sorry Lean 4 proof (Gaoli Liu, Dec 2026).
+    sntntHb/alkauskas-problem-2-fermat-groups-lean4 pushed 12/17/2026 01:24:06: Pure Lean 4 (Init-only) formalization of Alkauskas Problem 2 (arXiv:1609.09842): Fermat-property algebraic and rational quotient groups
+    aliuyar1234/kourovka-3-44-plotkin-ascendant-lean4 pushed 12/16/2026 22:37:06: Lean 4.37.0 negative solution to B. I. Plotkin's Kourovka Notebook Problem 3.44 (1969): two-generator residually-p groups covered by metabelian ascendant subgroups of sharp length ω+1 that fail local solubility, for every prime p.
+[repo] 2-groups -> 57
+    cbnnexus/near-resolvable-designs-odd-prime-powers-lean pushed 12/23/2026 18:23:59: Lean 4 proof that simple near-resolvable 2-(q^2+1, q, q-1) designs exist for every odd prime power q, including 290 players in groups of 17, a case Abel (2017) lists as unknown.
+    sntntHb/epi-behavioral-vaccine-bifurcation-lean4 pushed 12/23/2026 09:18:26: Pure Lean 4.36.0 (Init-only) mathematical epidemiology model formalization & LaTeX manuscript: behavioral suppression of leaky-vaccine backward bifurcation, assortative 2-group NGM thresholds, and targeted vaccination.
+    math-commons/sym pushed 12/23/2026 02:16:32: Draft Lean challenge for constructing four-dimensional N=1 supersymmetric Yang–Mills theory with gauge group SU(2)
+    0thernes/erdos-142-battlespace-campaign-v67 pushed 12/23/2026 01:35:18: Seventeen-Metric Sovereign Zero-Mathlib Lean 4.36.0 Formalization Across the Erdős #142 Battlespace (Tier-5/6/7 Rankin, All-b Odd-Cycle Shannon Capacity C17..C45, Consecutive Paley-Sárközy Primes 269..401, 10 Non-Abelian Groups incl. F21, Mod-4 Saturation 800N<=1003m^2+800, 4-AP ILP Refutation, Erdos #160 h(23^t)<=7^t)
+    sntntHb/shtawzen-monic-metabelian-c2-lean4 pushed 12/22/2026 20:41:56: Machine-checked Lean 4 disproof of Conjecture 2 of Shtawzen (2022, DOI 10.54216/gjmsa.010105) on metabelianity of finite monic groups
+    sntntHb/shtawzen-ma-group-abelian-lean4 pushed 12/22/2026 20:41:11: Machine-checked Lean 4 classification of Shtawzen's MA-group F_G for arbitrary abelian groups (Open Problem 2, DOI 10.54216/gjmsa.010102)
+    cbnnexus/gdd-block-size-four-2-5-lean pushed 12/22/2026 19:57:33: Lean 4 proof that group divisible designs with block size four and type 2^t 5^s exist in the 17 cases left open by Abel, Britz, Bunjamin and Combe (2022).
+    wirkung-research/grand-rh pushed 12/22/2026 19:13:05: The Grand Riemann Hypothesis Frontier: Exact Normal-Closure Mixed-Signature Descent, Higher Simple Artin Groups, Universal Effective GL(2) No-Siegel-Zero Closure, and Q240 GL(3)/GL(4) Hyperbolicity
+    GhoulRabbit/random-pairs-rooted-trees pushed 12/22/2026 13:30:08: Can the odometer on the rooted binary tree belong to a free pro-2 group? Yes, with full Hausdorff dimension. Sidki’s question, Abért and Virág’s Conjecture 7.3 for two random generators, exact minimum log index for large k and limiting laws in Sylow p-subgroups. 二叉树加法器与自由 pro-2 群、随机生成子群的精确指数。
+    GhoulRabbit/abelian-group-epimorphisms pushed 12/22/2026 13:28:46: Gao, Li, Nies and Paolini Question 1.2: epimorphisms of countable torsion-free abelian groups form a complete analytic quasi-order. How hard is it to decide whether one countable group is a quotient of another? 可数阿贝尔群之间存在满射（满同态）的关系有多复杂？限制为无挠阿贝尔群，商群关系还是完备解析拟序吗？
+    crispinmuessle/tetrahedral-sign pushed 12/22/2026 19:19:59: Two rules, tested by computer and not proved, for the sign of a prime in an SL(2,3) number field (binary tetrahedral group, 24-cell)
+    sntntHb/form-21557-ordered-groups-p145-lean4 pushed 12/21/2026 06:11:54: Pure Lean 4.36.0 (zero-import) formal resolution: form-21557-ordered-groups-p145-lean4
+    SRestia/kourovka-9-71 pushed 12/20/2026 22:43:17: Kourovka Notebook Problem 9.71 (A. N. Fomin). Negative solution: an infinite 2-transitive permutation group with locally soluble point stabilizers has only trivial finite-dimensional representations over every field. Explicit counterexample and Lean 4 proof.
+    0thernes/erdos142-ut4f3-renyi64-frontier pushed 12/20/2026 20:40:15: Caps in the unitriangular group UT₄(F₃), the odd-prime exponent dichotomy and Rényi-2 calculations for groups of order 64. Lean 4 formalizations and finite examples.
+    CappuChira/projective-reflection-lean-certificates pushed 12/20/2026 17:31:56: Machine-Checked Non-Optimality and Universal Dominance of Reflection-Group Designs across RP^3, CP^2, CP^3, and S^11 (Lean 4 + Python + LaTeX)
+[repo] finite group isomorphism -> 2
+    Minkow/QuasigroupIsomorphism pushed 12/23/2026 11:10:42: Lean 4 proofs for finite quasigroup isomorphism. Theorem A.1 on coset correctness and operation counts under explicit group hypotheses.
+    ljcleo/coin pushed 04/07/2026 13:28:25: An interesting question about finite communicative groups and group isomorphisms.
+[repo] group theory counterexample -> 0
+=== done, 0 errors
+=== mo-163306  2026-12-24 08:59 UTC
+[link] "mathoverflow.net/questions/163306" -> 0 outside repos (1 files in all)
+[code] "M ≃* N" "Multiplicative (ZMod 4)" IsPGroup extension:lean -> 1 outside repos (2 files in all)
+    AxiomMath/CFSG: CFSG/Mathlib/SetTheory/Cardinal/Finite.lean
+[code] "isomorphic normal subgroups" quotient cyclic Klein extension:lean -> 0 outside repos (1 files in all)
+[code] "intermediate subgroups" isomorphic "2-group" extension:lean -> 0 outside repos (1 files in all)
+[code] "quotients are not isomorphic" normal subgroups extension:lean -> 0 outside repos (0 files in all)
+[repo] isomorphic normal subgroups -> 0
+[repo] mathoverflow group theory -> 0
+=== done, 0 errors
