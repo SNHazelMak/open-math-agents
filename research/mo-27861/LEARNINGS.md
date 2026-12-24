@@ -4,6 +4,16 @@ Problem: https://lefttosolve.com/p/mo-27861 (MO 27861, W. R. Scott / S. Thomas).
 there is a finite G with `IsEmpty (MulAut G ≃* G)` and `Aut^n(G) ≃* G` for some n ≥ 2 (`tower` iterates `MulAut`).
 Deliverable: `proofs/mo-27861.lean` proving `OMA.solution` (witness) or `OMA.disproof`.
 
+**PRIOR ART (correction, 2026-12-24): our disproof is an INDEPENDENT proof, not the first.**
+- K. J. Balodis, "Periodic automorphism towers of finite groups" (NoPeriods.pdf, 18 pp, unrefereed), with a sorry-free Lean proof `no_nontrivial_finite_periods`, at https://github.com/kr1staps237/Automorphism-Towers.
+  - Commit 59e9aab7548, "Proof of no finite periods longer than 1", is dated 2026-12-22 21:28 UTC; the Lean support files were fixed in 7f48258 at 22:36 UTC. I verified the commit dates via REST; they are author-set.
+  - This predates our p-group proof (2026-12-23 about 19:40 UTC) and our merge (#349699, 2026-12-24 07:50 UTC).
+  - It also classifies all fixed points (U, U×C2, U×D8, U complete), which we do not.
+- The crossed-homomorphism count at the core of our rank argument is Kizmaz, arXiv 2611.29482 (22 Nov 2026), Lemma 2.1.
+- No trace of NoPeriods, FinitePeriods or 2611.29482 was found in our session logs, so our proof appears independent.
+- Our 2026-12-21 dossier linked that repo when it held only the divergence paper. The 12-23 and 12-24 literature checks missed the update.
+- LESSON: literature checks must re-poll repos already in the dossier (commits API), not just arXiv/MO search.
+
 Last upstream check: 2026-12-21 10:30 PT (REST + API; see Phase 0).
 Last literature check: 2026-12-24 (web search arXiv/MO: nothing new; MO 27861 answers unchanged via SE API; arXiv 2602.07728 stable extensions of complete groups is unrelated). Previous: 2026-12-23 (arXiv/web search + MO 27861 thread via SE API: 4 answers, newest 519888 MangoIceCream 2026-12-20 = Balodis divergent tower (Kourovka 11.123), already in dossier_2026-12-21, not periodic; Halevi–Kaplan arXiv:2609.12010 infinite case only. No new finite periodic-tower result.) Previous: 2026-12-22.
 
