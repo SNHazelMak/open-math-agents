@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "math",
+ "gen": "I didn't close the leaf, and no residual cell is eliminated. I wrote a uniform reduction that applies to all four L5 residual cells, and it splits each partial cell in two.\n\n1. **Proved (new):** H_M H ∩ D = FL and [P : H_M H] = 4n/j. So m = j|I||P|/(4n), which gives j|I| ≥ 4n|R| in every cell.\n2. **Proved for S2-full and S4b-full:** m(P) = |P||Z(P)|, so P is its own CD-top. Also H_D = D, Z(D) = UW, and K_D = UW. In S2-full, H_M H = C_P(U) = K with C_P(K) = U. In S4b-full, H_M H = P and I = R is the bottom of CD(P).\n3. **Proved for the partial cells:** [I:U] ≥ n in S2-partial and [I:R] ≥ n in S4b-partial. Each partial cell now splits into Ptop (equality; then Z(D) = UW and D is its own CD-top) and Pstrict (index at least 2n).\n4. **Still open (6 sub-branches):** S2-full, S4b-full, and S2-partial and S4b-partial, each split into Ptop and Pstrict.\n5. **Failed:** I found no contradiction from \"P is its own CD-top\". In GAP, an order-64 screen ran with 0 failures and found no nonabelian equal-weight index-4 normal subgroup inside a CD-top group. But that pattern isn't a general lemma: 2^{1+4} × D8 (order 256) is a counterexample when P/M ≅ C2². Whether a cyclic P/M ≅ C4 changes this is the suggested next lemma; I couldn't test it at order 128 within the 10-minute run cap.\n\nFiles are in `research\\mo-163306\\lean\\L6\\`:\n- `leaf_O6_plane_s1_strict_draft.md`\n- `o6strict_cdcheck.g` (the GAP screen)",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "The weight formula and six-way refinement are valid, but no residual cell closes. GAP reproduced 541 checks with zero failures; 112 independent identity controls passed. The proposed S2-full use of L5 (12) lacks its required hypotheses and contradicts L5 §2(2). Review saved to the requested file.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "S2-full",
+   "S4b-full",
+   "S2-partial.Ptop",
+   "S2-partial.Pstrict",
+   "S4b-partial.Ptop",
+   "S4b-partial.Pstrict"
+  ]
+ }
+}

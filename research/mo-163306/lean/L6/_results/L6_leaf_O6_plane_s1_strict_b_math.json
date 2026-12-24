@@ -1,0 +1,21 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "math",
+ "gen": "Partial proof saved in `L6/leaf_O6_plane_s1_strict_b_draft.md`.\nClosed \\([\\Lambda:U]=2\\) uniformly and all \\([M:C]=8\\) cases.\nClosed the abelian-action self-centralizing \\(n=2\\) slice.\nS2-full now requires \\(|P|\\ge2^{21}\\); S4b-full requires \\(|P|\\ge2^{23}\\).\nAll four residual rows remain open. Both GAP scripts passed.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Both GAP scripts pass. The binary kernel layer, the [M:C]=8 self-centralizing slice, S2-full k=4, and S4b-full k=8 are rigorously excluded. The leaf itself remains open in four sharpened residual rows.",
+  "closed_subbranches": [
+   "S2-full / S2-partial / S4b-full / S4b-partial: [Lambda:U]=2",
+   "S2-partial: H_M=C, Q_M abelian, n=2, a=2, k=1 ([M:C]=8)",
+   "S2-full: k=4",
+   "S4b-full: k=8"
+  ],
+  "new_open_subbranches": [
+   "S2-full: j=2, n=1, I=U, 8<=k<=a",
+   "S2-partial: j=2, n>=2, U<=I, 1<=k<=a",
+   "S4b-full: j=4, n=1, I=R, 16<=k<=a, V_M<T0",
+   "S4b-partial: j=4, n>=2, U∩I=R, 2<=k<=a"
+  ]
+ }
+}

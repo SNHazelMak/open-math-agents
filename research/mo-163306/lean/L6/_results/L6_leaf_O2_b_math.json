@@ -1,0 +1,20 @@
+{
+ "leaf": "leaf_O2",
+ "kind": "math",
+ "gen": "I did not close `leaf_O2`. I proved some new partial closures and wrote them up in `lean\\L6\\leaf_O2_b_draft.md`.\n\n1. **Proved:** a separation lemma. If some property preserved by the overgroup isomorphisms holds for the y-class in one overgroup and can never hold for the ξ-class, the y-class is preserved and the configuration descends to a smaller witness. Also proved: in each overgroup, squaring induces a map from its four cosets to `B_i/(Φ(B_i)·K_i·G_i')`. This map is a homomorphism, it is preserved by the isomorphisms, and it sends ξ and ξy outside A*.\n2. **Closed:** in R1.2a(γ) and R3.2a(γ), the sub-cells where d² lies in `Φ(B_i)·K_i·G_i'`, or where that subgroup has index 4 in `B_i`. Also closed: `Φ(Y_y) ≤ Φ(Y_ξ)`, and a square from the y-coset lying in an isomorphism-preserved subgroup inside A*.\n3. **Reduced:** the 20 remaining (γ) cells (5 hit patterns × 2 e' types × the two rows) to the sub-cells where the square map is injective, the rank is at least 3, the two Frattini subgroups are incomparable, and the isomorphism that swaps the two short classes does not preserve A*.\n4. **Not attacked:** R1.1, R1.2b, R1.3, R2.2, R2.3, R3.1, R3.2b and R3.3.\n5. **Failed / GAP:** the full leaf stays open. A GAP check of the square-map facts on all 32,256 order-64 test cases found no failures (`leaf_O2_b_lambda.g`/`.out`). Order 64 is far below real witnesses (at least 2^15), so this only checks the lemma.",
+ "verdict": {
+  "verdict": "major",
+  "summary": "Leaf O2 is not closed. S★, Λ4, and conditional Λ2 are proved; stated Λ(1), Λ1, Λ3 and (N1)–(N2) depend on the false citation K_i ≤ C ≤ A*. Centre(H) escapes A* in all 10752 order-64 shape markings. A K_i-free repair closes only d²∈Φ(B_i)G_i' and [B_i:Φ(B_i)G_i']=4.",
+  "closed_subbranches": [
+   "S★ absolute separation",
+   "Λ4: Φ(Y_y)≤Φ(Y_ξ) in each of the 20 R1.2a/R3.2a (γ) cells",
+   "Λ2 conditional scheme only",
+   "repair: d²∈Φ(B_i)G_i' and [B_i:Φ(B_i)G_i']=4 in those 20 cells"
+  ],
+  "new_open_subbranches": [
+   "20 (γ) cells with d²∉Φ(B_i)G_i', rank≥3, incomparable Frattini subgroups, no proved T≤A*",
+   "stated d²∈Φ(B_i)K_iG_i' and [B_i:Ψ_i]=4",
+   "R1.1, R1.2b, R1.3, R2.2, R2.3, R3.1, R3.2b, R3.3"
+  ]
+ }
+}

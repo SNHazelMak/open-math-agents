@@ -1,0 +1,11 @@
+{
+ "leaf": "xcut",
+ "kind": "math",
+ "gen": "I did not close any residual cell of xcut. I found and proved one cross-leaf lemma, but it only adds constraints to the open cells. The write-up is in `lean\\L6\\xcut_draft.md`.\n\n1. **Proved (Lemma X):** if a 2-group Q acts faithfully on an abelian 2-group V and every involution has fixed index ≥ 4, then exp(Q)² ≤ 2[V:C_V(Q)]. It applies uniformly to equalEven (EE2l, EE3l) and equalMixed, on both the B and C sides, and recovers the old cyclic exclusion as a special case.\n2. **Reduced to sub-branches:** EE2l and EE3l now carry exp(L/X)² ≤ 8a. The equalMixed residuals EM-ext-res, EM-ker-conf and EM-ker-mov gain only the extra constraint exp(L/X)² ≤ 2[B:IU]. All three stay open.\n3. **Proved obstruction (Theorem O, checked in GAP):** the local constraints of these cells have explicit models for C2², C4×C2, D8, C2³ and two groups of order 16. So no norm- or weight-type lemma can close the noncyclic cells; a closure must use the paired exit, the C/J side, or transport.\n4. **Failed:** the O6 cells (s1_eq, s1_strict) are not claimed, because I did not check Lemma X's hypotheses in O6 notation.\n5. **GAP scripts:** `lean\\L6\\xcut_local.g`, `xcut_c23.g` (an unsuccessful structured search for C2³ models) and `xcut_c23b.g` (which found them).",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "Lemma X is valid and the GAP searches reproduce the listed local models, but no residual cell closes. Theorem O overstates what those models establish, and the proposed paired-exit containment Y_N ≤ L contradicts CD optimality. The review supplies corrected bounds and additional local examples.",
+  "closed_subbranches": [],
+  "new_open_subbranches": []
+ }
+}

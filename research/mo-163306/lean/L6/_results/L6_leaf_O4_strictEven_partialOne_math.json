@@ -1,0 +1,19 @@
+{
+ "leaf": "leaf_O4_strictEven_partialOne",
+ "kind": "math",
+ "gen": "The leaf is not closed: three of its residual cells still contain open parts. I closed the cyclic-Q part of all three a=1 rows (`aOne_alpha_eps0`, `aOne_alpha_eps1`, `aOne_beta`); `aLarge_Q_noncyclic` is unchanged.\n\n1. **Proved (cyclic Q, any a=1 row):** Lemma X shows ξ=f(w)C acts nontrivially on Ω1(I), using C_B(w)=I. Lemma Y shows d(g) ≤ d(φ(g))+1 on Ω1(I) for every g in Q, with no assumption on ε, α or β. Corollary Z combines them with an F2 fact: Q cannot be cyclic, and more generally no cyclic X ≤ Q with ξ∈X, φ(X)≤X and |X|≥8 exists. This replaces the L5 §4 argument the review rejected.\n2. **New closed sub-cells:** `aOne_alpha_eps0_Qcyclic`, `aOne_alpha_eps1_Qcyclic`, `aOne_beta_Qcyclic`.\n3. **Still open:** `aOne_alpha_eps0_Qnoncyclic`, `aOne_alpha_eps1_Qnoncyclic`, `aOne_beta_Qnoncyclic` (each narrowed: any φ-stable cyclic subgroup containing ξ has order ≤4) and `aLarge_Q_noncyclic`.\n4. **Failed:** Lemma Y gives nothing when Q has exponent ≤4 (for example elementary abelian Q). Lemma X does not carry over to a>1 because C_B(w)=I fails there.\n5. **GAP:** a script tested the F2 matrix facts Corollary Z relies on, on 3200 random cases in dimensions 2–9, with 0 failures. Lemmas X and Y themselves were not tested in GAP. The draft is `lean\\L6\\leaf_O4_strictEven_partialOne_draft.md`; the script is `lean\\L6\\leaf_O4_strictEven_partialOne_layer.g`.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Cyclic Q is impossible in all three a=1 rows (Lemma X: xi moves Omega1(I); Lemma Y: d(g,V)<=d(phi(g),V)+1; Z0). GAP 3200/0 and exhaustive unitriangular n<=5 confirm Z0. Leaf stays open: three Q-noncyclic a=1 cells and aLarge_Q_noncyclic.",
+  "closed_subbranches": [
+   "aOne_alpha_eps0_Qcyclic",
+   "aOne_alpha_eps1_Qcyclic",
+   "aOne_beta_Qcyclic"
+  ],
+  "new_open_subbranches": [
+   "aOne_alpha_eps0_Qnoncyclic",
+   "aOne_alpha_eps1_Qnoncyclic",
+   "aOne_beta_Qnoncyclic"
+  ]
+ }
+}

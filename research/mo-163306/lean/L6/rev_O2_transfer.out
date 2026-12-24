@@ -1,0 +1,5 @@
+order; square, commuting, labels, fibres, positive, non-involutory, delta, new bad: [ 8, [ 29, 80, 2, 2, 2, 0, 2, 0 ] ]
+order; square, commuting, labels, fibres, positive, non-involutory, delta, new bad: [ 16, [ 109, 293, 2, 3, 2, 0, 3, 1 ] ]
+order; square, commuting, labels, fibres, positive, non-involutory, delta, new bad: [ 32, [ 662, 1394, 13, 3, 2, 0, 3, 1 ] ]
+order; square, commuting, labels, fibres, positive, non-involutory, delta, new bad: [ 64, [ 4143, 7275, 34, 25, 12, 176, 18, 4 ] ]
+done ms 118844

@@ -1,0 +1,17 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "math",
+ "gen": "Proved the cyclic residual (iii-cyc-alpha) by third-Frattini descent.  \nProved both binary residuals (i) and (ii) by an intrinsic Engel count.  \nUnresolved: (iii-nc), split into three action rows with class and exponent bounds.  \nEleven GAP screens passed; these are local checks, not witness verification.  \nSaved the informal draft and GAP harness in `lean\\L6`; no Lean changes.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "The three claimed closures are proved, but the leaf is not closed: (iii-nc), noncyclic S/U, is still open. All 11 GAP selectors reproduce the draft's numbers exactly, and my own automorphism control for the §2 lemma found 0 counterexamples. §2 closes (iii-cyc-alpha): (2) holds; M acts on B with elementary image, so A≤H; equality holds in (1); 2S≤K, which uses r∉I via the B^h=C^h descent and the Φ([G,J]) transfer between lines; the third Frattini subgroup then descends. It does not use the disputed L5 §4.5 assertions. §3 proves (4) without `clean`: [D,t²]≤A because (t−1)²=0 on D/A, which gives formula (5) and class ≤3 (the γ4 sketch needs the three-subgroup lemma; this is exposition only). §4 is valid: the intrinsic count ℰ shows ℰ(G)⊊ℰ(G0), which contradicts line isomorphism in both the shallow case (i) and the deep case (ii). Every citation is to reviewed L3 §§1–3, L4b §§2–3 and §5b, or L5 §§2–4.2; none is on a do-not-cite list. In §5a, (t²d)^4=d^4 needs t^8=1, and the claim that V+ has exactly twice D's count of elements with x^4=1 is unjustified. So the odd element of order four and (9) are unproved. This affects only the optional §5b second finish and the §9 (iii-nc) row filters. §§5c–8 were not audited.",
+  "closed_subbranches": [
+   "(i) s_B=2, not deep, inner, movingSquare, z∉K, zy∈Φ(N'), I non-elementary",
+   "(ii) s_B=2, deep, not clean, largeMap (I non-elementary or k≥8)",
+   "iii-cyc-alpha: S/U cyclic of order ≥4 with 2B⊄2S+U (so all cyclic S/U are now closed)"
+  ],
+  "new_open_subbranches": [
+   "iii-nc: S/U noncyclic (unchanged). The §9 rows are only unverified necessary conditions; the §5a-derived conditions (odd element of order four in N, K(N)=KΦ(N')) still need proof"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "leaf": "leaf_O7",
+ "kind": "math",
+ "gen": "I did not close leaf_O7. I only worked on the I.low cell: I closed parts of it and split the rest into two smaller open cells. I.in, I.out, IIa.large and IIb-3 were not advanced. Everything is in `lean\\L6\\leaf_O7_draft.md`.\n\n1. **Proved (Lemma 1):** in I.low, y = f(w) has [y,P] ≤ R. So y lies in Z₂(P), and by c3 H8.3 in N₂∖D, where N₂ = D⟨t²⟩. The map ψ(g) = [y,g] is a homomorphism on P.\n2. **Proved (Lemma 2):** [y,D] = [y,N]. Each characteristic centraliser C_X(E(X)) has order |D|/2 in M and 2|D|/|[y,D]| in N, which forces the equality. This removes the \"rank-one\" branch of the L5 Claim I.\n3. **Proved (Lemma 3):** the commutator-rank multiset of E(G_v)/R must be the same on all three lines. This forces the map b_v = [y,k_v] mod Y into one of three classes, and the mixed class (I.low.B) is impossible. A GAP screen (`leaf_O7_rank.g`) found 0 failures on 712,416 linear-algebra configurations; it checks only this linear-algebra step, not a witness.\n4. **Conditional (Lemma 5):** N₂ is the intersection of all index-two \"points\" (centralisers of class-size-2 elements) in N and in every G_v. So if C_M(x)′ = N₂′, or the same holds for any other characteristic functor, descent closes I.low.\n5. **Still open:** I.low.A (b ≡ 0 or b_v = z_v; equivalently some y* has [y*,P] = [y*,D] = Y) and I.low.C (generic b). The draft lists the exact witness constraints for both.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "All three claimed I.low exclusions are valid. GAP reproduced 712,416 tests with zero failures. Corollary 2a, normalized A and the final constraints need corrections when z belongs to Y. Neither surviving cell excludes that case. O7 remains open. Review saved to lean/L6/leaf_O7_review.md.",
+  "closed_subbranches": [
+   "O7.I.low with Y0 != Y",
+   "O7.I.low.B and nonuniform rank profiles",
+   "O7.I.low with common nontrivial functor value as in Lemma 5, including C_M(x)' = N2'"
+  ],
+  "new_open_subbranches": [
+   "O7.I.low.A",
+   "O7.I.low.C",
+   "O7.I.in",
+   "O7.I.out",
+   "O7.IIa.large",
+   "O7.IIb-3"
+  ]
+ }
+}

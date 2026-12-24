@@ -1,0 +1,6 @@
+length,exit,maximum counts [ 1, false, [ 6 ] ]
+length,exit,maximum counts [ 1, true, [ 6 ] ]
+length,exit,maximum counts [ 2, false, [ 36, 6 ] ]
+length,exit,maximum counts [ 2, true, [ 36, 6 ] ]
+length,exit,maximum counts [ 3, false, [ 216, 36, 6 ] ]
+length,exit,maximum counts [ 3, true, [ 216, 36, 6 ] ]

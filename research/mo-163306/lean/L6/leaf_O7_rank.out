@@ -1,0 +1,29 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:24
+           2+dimsp([b[i]]), 2+dimsp([zb,b[i]]),
+                    ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:24
+           2+dimsp([b[i]]), 2+dimsp([zb,b[i]]),
+                                        ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:25
+           2+dimsp([Zb[i]+b[i]]), 2+dimsp([zb, Zb[i]+b[i]])]));
+                    ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:25
+           2+dimsp([Zb[i]+b[i]]), 2+dimsp([zb, Zb[i]+b[i]])]));
+                          ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:25
+           2+dimsp([Zb[i]+b[i]]), 2+dimsp([zb, Zb[i]+b[i]])]));
+                                               ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:25
+           2+dimsp([Zb[i]+b[i]]), 2+dimsp([zb, Zb[i]+b[i]])]));
+                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:29
+        C := ForAll([1..3], i -> dimsp([zb, b[i]]) > dimsp([zb])
+                                            ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:30
+               and dimsp([zb, Zb[i]+b[i]]) > dimsp([zb]));
+                              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O7_rank.g:30
+               and dimsp([zb, Zb[i]+b[i]]) > dimsp([zb]));
+                                    ^
+tests=712416 invariant=306120 classA=5892 classC=300228 fails=0

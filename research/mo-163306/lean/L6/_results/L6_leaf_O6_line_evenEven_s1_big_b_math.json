@@ -1,0 +1,14 @@
+{
+ "leaf": "leaf_O6_line_evenEven_s1_big",
+ "kind": "math",
+ "gen": "I did not close the leaf. I wrote the draft at `research\\mo-163306\\lean\\L6\\leaf_O6_line_evenEven_s1_big_b_draft.md`. It adds new lemmas, closes two sub-cells, and splits the three residual cells more finely; it is not reviewed yet.\n\n1. **Proved:**\n   - **Lemma J:** taking the intersection of the centralizers of the smallest CD members above the bottom gives a subgroup that every overgroup isomorphism must preserve. On a line where those members all lie inside E, it equals A.\n   - **Lemma J2 (rigidity):** on a line with n_E = 1 there are at most two outside members, all from one coset cB with c² = 1. Any isomorphism sends A to C_H(c) and E to B⟨c⟩.\n   - **Lemma S (for imgEven.Sat*):** every overgroup isomorphism preserves A, E, H, B, ⟨z_v⟩, ⟨a⟩ and T_N. This yields three new conditions: [E,N] ≤ I∩B_1∩B_2, the rank counts agree across lines, and the fixed-space sizes |I_{z_v}| are equal.\n2. **Closed sub-cells:**\n   - imgEven with n_out(0)=0, n_E(0)=3 and some n_E(l)=2.\n   - imgEven with n_out(0)=0 and a line having n_E=1 and three or more outside members.\n3. **Still open:**\n   - imgMixed: (M-a) n_out=(0,1,0), fully rigid; (M-b) n_out(i) ≥ 2.\n   - imgEven.Sat*, with all of Lemma S's transports.\n   - imgEven.nonSat: (N0.1), (N0.2) where a=z_0 and n_out=(0,2,2), and (N1) where n_out(0) ≥ 1.\n4. **GAP:** `L6\\o6big_b_lemmaJ.g` checked Lemma J on the earlier `s1` and `s2` control groups and all its checks passed. These controls are not witnesses, and Lemma S was not checked because neither control falls in the Sat* case.\n5. **Failed:** no contradiction for Sat*, (M-a) or (N0.x). The transported structure is symmetric across the lines, and there is still no isomorphism M→N that fixes a common normal subgroup, which the descent argument would need.",
+ "verdict": {
+  "verdict": "major",
+  "summary": "Review written. GAP screen passed and Lemmas J/J2 justify two new sub-cell exclusions, but the leaf remains open. Corollary S2 is unproved because isomorphisms need not preserve N/A; therefore no full leaf closure is established.",
+  "closed_subbranches": [
+   "imgEven.nonSat: n_out(0)=0, n_E(0)=3, some n_E(l)=2",
+   "imgEven.nonSat: n_out(0)=0, n_E(l)=1, n_out(l)>=3"
+  ],
+  "new_open_subbranches": []
+ }
+}

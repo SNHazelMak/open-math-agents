@@ -1,0 +1,48 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:18
+    Ms := Filtered(nor, X -> Index(P, X) = 4 and IsCyclic(P/X));
+                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:18
+    Ms := Filtered(nor, X -> Index(P, X) = 4 and IsCyclic(P/X));
+                                                          ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:19
+    Ns := Filtered(nor, X -> Index(P, X) = 4 and not IsCyclic(P/X));
+                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:19
+    Ns := Filtered(nor, X -> Index(P, X) = 4 and not IsCyclic(P/X));
+                                                              ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:26
+      for H in Filtered(nor, X -> Index(P,X) = 4 and IsSubset(K, X) and not IsCyclic(P/X)
+                                        ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:26
+      for H in Filtered(nor, X -> Index(P,X) = 4 and IsSubset(K, X) and not IsCyclic(P/X)
+                                                              ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:26
+      for H in Filtered(nor, X -> Index(P,X) = 4 and IsSubset(K, X) and not IsCyclic(P/X)
+                                                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:44
+              if ForAny(sq, s -> not s in As) then bad := bad + 1; Print("BAD S2a ", [n,k], "\n"); fi;
+                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:46
+              if ForAny(sq, s -> s in As) then bad := bad + 1; Print("BAD S2b ", [n,k], "\n"); fi;
+                                      ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:49
+            if ForAny(sq, s -> not s/sq[1] in Th) then bad := bad + 1; Print("BAD S3 ", [n,k], "\n"); fi;
+                                     ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:49
+            if ForAny(sq, s -> not s/sq[1] in Th) then bad := bad + 1; Print("BAD S3 ", [n,k], "\n"); fi;
+                                              ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:54
+            c := First(vals, v -> (a[1]*b[1])/v[1] in B);
+                                                      ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:57
+          yv := First(vals, v -> v[1] in K and not v[1] in B);
+                                         ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:57
+          yv := First(vals, v -> v[1] in K and not v[1] in B);
+                                                           ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/leaf_O2_b_lambda.g:59
+          xv := Filtered(vals, v -> not v[1] in K);
+                                                ^
+order 64 (markings,H,yclass-sq-in-Psi,not,odd-value-equal,bad) = [ 3920, 10752, 31680, 576, 31680, 0 ]
+DONE bad=0 time=230375

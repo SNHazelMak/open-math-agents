@@ -1,0 +1,7 @@
+C-not-in-A* [ 64, 193 ] |C|=16 |C cap A*|=2
+Z(B)-not-in-A* [ 64, 193 ] |Z(B)|=8 |Z(B) cap A*|=2
+Z(B)-not-in-A* [ 64, 193 ] |Z(B)|=8 |Z(B) cap A*|=2
+Z(B)-not-in-A* [ 64, 193 ] |Z(B)|=8 |Z(B) cap A*|=2
+C-not-in-A* [ 64, 193 ] |C|=16 |C cap A*|=2
+C-not-in-A* [ 64, 193 ] |C|=16 |C cap A*|=2
+DONE markings=3920 H=10752 C-escape=10752 ZB-escape=32256 time=130312

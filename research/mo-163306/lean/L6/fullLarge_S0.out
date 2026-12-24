@@ -1,0 +1,8 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S0.g:18
+  for N in Filtered(nor,X->Index(P,X) in [2,4] and IsAbelian(P/X)) do
+                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S0.g:18
+  for N in Filtered(nor,X->Index(P,X) in [2,4] and IsAbelian(P/X)) do
+                                                             ^
+S0 screen [instances, class(NB)=c, class(NB)=c+1] [ 30053, 25729, 4324 ] time 115516

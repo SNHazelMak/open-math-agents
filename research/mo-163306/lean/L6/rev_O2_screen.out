@@ -1,0 +1,5 @@
+order, top tests, diamonds, sections, retractions, scalar, independent actor, plane: [ 8, [ 2, 12, 2, 4, 2, 0, 0 ] ]
+order, top tests, diamonds, sections, retractions, scalar, independent actor, plane: [ 16, [ 4, 24, 3, 5, 3, 0, 0 ] ]
+order, top tests, diamonds, sections, retractions, scalar, independent actor, plane: [ 32, [ 13, 4320, 31, 136, 31, 0, 144 ] ]
+order, top tests, diamonds, sections, retractions, scalar, independent actor, plane: [ 64, [ 111, 15756, 110, 312, 95, 168, 288 ] ]
+done ms 261750

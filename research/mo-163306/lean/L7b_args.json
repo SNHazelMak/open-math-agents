@@ -1,0 +1,62 @@
+{
+ "work": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306",
+ "leanModel": "gpt-6.3-astra",
+ "mathModel": "claude-opus-5.5",
+ "verModel": "gpt-6.3-astra",
+ "reviewModel": "claude-opus-5.5",
+ "round": "L7",
+ "prior": "Phase 2 round L7 (REVISER cycles). Skeleton.lean = 11 sorries = 11 open maths leaves (Lean debt 0). L5+L6 closed ~75 sub-cells but no whole leaf (flat 2/5). Continue from your leaf's L6 draft(s)+review(s), apply corrections, close remaining residual cells, write a consolidated whole-leaf proof. Read lean/L7_hints.md (top section + your leaf's section).",
+ "integrate": false,
+ "integrateOnly": false,
+ "targets": [
+  {
+   "leaf": "leaf_O2",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O2 [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O2_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O4_equalEven",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O4_equalEven [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O4_equalEven_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "claude-opus-5.5",
+   "verModel": "gpt-6.3-astra"
+  },
+  {
+   "leaf": "leaf_O4_strictEven_fullLarge",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O4_strictEven_fullLarge [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O4_strictEven_fullLarge_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O4_strictMixed",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O4_strictMixed [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O4_strictMixed_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O6_plane_s1_eq",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O6_plane_s1_eq [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O6_plane_s1_eq_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "claude-opus-5.5",
+   "verModel": "gpt-6.3-astra"
+  },
+  {
+   "leaf": "leaf_O6_line_evenEven_s1_big",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O6_line_evenEven_s1_big [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O6_line_evenEven_s1_big_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  },
+  {
+   "leaf": "leaf_O7",
+   "kind": "math",
+   "hint": "Read the top section and section '## leaf_O7 [math]' of lean/L7_hints.md (under work) first. REVISER: build on lean/L6/leaf_O7_draft.md/_review.md (and _b versions if present). Another generator may work on the same leaf in parallel; write your own document.",
+   "model": "gpt-6.3-astra",
+   "verModel": "claude-opus-5.5"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O4_equalMixed",
+ "kind": "math",
+ "gen": "I could not close `leaf_O4_equalMixed`. All three residual cells (EM-ext-res, EM-ker-conf, EM-ker-mov) are still open.\n\n1. **Proved:** five new lemmas, L1–L4 and C′, with informal proofs in `lean\\L6\\leaf_O4_equalMixed_draft.md`:\n   - **L1:** index bookkeeping: M = DH, N = DJ, and |P| = 16ae|X|.\n   - **L2:** double centraliser of the CD tops (C_P(H) = B, C_P(B) = H) and faithful actions with index bounds.\n   - **L3:** a kernel isomorphism gives a module isomorphism B → C sending U to W.\n   - **L4:** the join HJ is in CD(P) with C_P(HJ) = I, so a ≤ e ≤ a[I:R], and e = a exactly when I = R.\n   - **C′:** a refined Lemma C for properties that depend only on x and J.\n2. **Reduced to sub-branches:** each residual cell splits by L4 into a FULL case (e = a) and a PARTIAL case (e > a), giving six cells:\n   - **FULL (e = a):** forces P = HJ and I = R. I reduced it to a compatibility condition (isomorphic H_v/X subgroups and matching modules) but did not close it.\n   - **PARTIAL (e > a):** D/FL acts faithfully on I with I strictly larger than R.\n3. **GAP:** the screen `leaf_O4_equalMixed_cd.g` (orders 32 and every third group of order 64) was still running when I wrote the draft. No assertion has failed so far, but the final result is not in yet; it goes to `leaf_O4_equalMixed_cd.out`.\n4. **Failed:** I closed no cell outright; the six sub-cells above are what remains open.\n5. **Not finished:** the idea most likely to give the T-descent, identifying X inside CD(M) and CD(N), is not finished.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "The GAP replay passed, but no residual cell was closed. The six-way refinement is valid. L4’s final converse is unsupported, and C′ must use a marked triple to include involution status. Independent GAP controls demonstrate both issues. Review saved.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "EM-ext-res FULL",
+   "EM-ext-res PARTIAL",
+   "EM-ker-conf FULL",
+   "EM-ker-conf PARTIAL",
+   "EM-ker-mov FULL",
+   "EM-ker-mov PARTIAL"
+  ]
+ }
+}

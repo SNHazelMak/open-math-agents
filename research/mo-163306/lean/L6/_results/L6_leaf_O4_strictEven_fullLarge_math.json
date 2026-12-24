@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O4_strictEven_fullLarge",
+ "kind": "math",
+ "gen": "I could not close the leaf: two cells of the residual k ≥ 8 saturated case stay open. The split is exhaustive and I closed one sub-cell with a new descent rule, but none of it uses k, so no new k ≥ 8 argument is in hand.\n\n1. **Proved (for every k):** Lemma S0: `class(N) ≤ class(N·B) ≤ class(N)+1`, and `γ_{c+1}(P) = [B,_c N] ≤ γ_c(N)`. This splits the saturated case S exactly into S_I (`class(P) = c`) and S_II (`class(P) = c+1`). Lemmas S1–S3 add structure: `γ_c(P)/γ_c(N)` is central and elementary, and the three lines' contributions are either all equal or pairwise distinct.\n2. **Proved, a new closed cell:** Lemma ΓZ uses the rule `γ_r(X) ∩ Z(X)`. It relies on `Z(G_v) ∩ N = R`, and closes every case where the kernels agree on this rule and one exterior lift trims to the same subgroup.\n3. **Still open:**\n   - **S_I:** here `γ_c(G_v) ≤ R` for every line and `γ_c(M), γ_c(N) ≤ R`. It splits into S_I^= (all three lines equal) and S_I^≠ (pairwise distinct).\n   - **S_II′:** `class(P) = c+1` and ΓZ fails at every `r`.\n4. **GAP:** both screens passed every assertion. The class-bound screen (`fullLarge_S0.g`) ran 30,053 instances and found both `class(P) = c` and `class(P) = c+1`. The three-lines screen (`fullLarge_S3.g`) ran 4,800 tests. The lemmas are only screened by GAP so far; none has been reviewed.\n5. **Not closed:** I found no kernel rule that gives the common line value in S_I, and no proof of the open cells.\n\nFiles are in `lean\\L6`:\n- leaf_O4_strictEven_fullLarge_draft.md\n- fullLarge_S0.g\n- fullLarge_S0.out\n- fullLarge_S3.g\n- fullLarge_S3.out",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted as a split only. ΓZ descent and its silent-lift specialization are valid. Both supplied GAP screens reproduced. The review corrects the residual centrality test and the interpretation of the 32 distinct-line examples. The full leaf remains open.",
+  "closed_subbranches": [
+   "S_I with ΓZ at some 2 ≤ r < c",
+   "S_II with ΓZ at some 2 ≤ r ≤ c"
+  ],
+  "new_open_subbranches": [
+   "S_I^=: k ≥ 8, saturated, class(P) = c, ΓZ fails at every depth, all V_v equal",
+   "S_I^≠: k ≥ 8, saturated, class(P) = c, ΓZ fails at every depth, V_v pairwise distinct",
+   "S_II′: k ≥ 8, saturated, class(P) = c+1, ΓZ fails at every depth"
+  ]
+ }
+}

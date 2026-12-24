@@ -1,0 +1,22 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "math",
+ "gen": "Partial proof saved to `lean/L6/leaf_O6_plane_s1_eq_draft.md`.\nClosed E2b-I; E4b reduced to its distinct-colour, elementary-dual case.\nVerified \\(T_N>Z\\); strengthened the leaf bound to \\(|P|\\ge65536\\).\nOpen: E4b-2, E4c-nc, E2b-II-small/large, E2d-I/II.\nBoth new GAP screens passed. The Lean leaf remains open.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "E2b-I and both excluded E4b dual types are proved. T_N>Z is true only after one kernel-isomorphism sentence the draft asserts but does not write; do not adopt the 32768/65536 bounds until it is inserted. The 262144 claim on E4b-2 is not proved. The leaf stays open.",
+  "closed_subbranches": [
+   "E2b-I",
+   "E4b-case1-elementary",
+   "E4b-cyclic"
+  ],
+  "new_open_subbranches": [
+   "E4b-2",
+   "E4c-nc",
+   "E2b-II-small",
+   "E2b-II-large",
+   "E2d-I",
+   "E2d-II"
+  ]
+ }
+}

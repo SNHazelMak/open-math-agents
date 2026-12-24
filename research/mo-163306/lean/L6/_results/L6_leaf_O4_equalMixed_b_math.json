@@ -1,0 +1,23 @@
+{
+ "leaf": "leaf_O4_equalMixed",
+ "kind": "math",
+ "gen": "Proved EM-ext-res in full by a common-module descent.  \nBoth kernel cells require exterior maximizers at every abelian square bound.  \nExcluded \\(\\Omega_1 Z(T(D))=UW\\); obtained further boundary constraints.  \nEM-ker-conf and EM-ker-mov remain open: equal-line, equal-plane-only, or double.  \nGAP checks passed; proof and script saved in `lean\\L6\\leaf_O4_equalMixed_b_*`.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "EM-ext-res is closed, as are the kernel rows where N-D or M-D involutions miss all maximum elementary subgroups and the region K_0=UW. The §2 index of Γ_D in Γ_N needs the order comparison |Γ_N|=|Γ_M|, not the action on w; with that sentence the closures stand. Both kernel cells stay open, split into Equal-line, Equal-plane, and Double.",
+  "closed_subbranches": [
+   "EM-ext-res",
+   "EM-ker-conf/mov: N-D involutions miss maximum elementary subgroups",
+   "EM-ker-conf/mov: M-D involutions miss maximum elementary subgroups",
+   "EM-ker-conf/mov: K_0=UW"
+  ],
+  "new_open_subbranches": [
+   "EM-ker-conf: Equal-line",
+   "EM-ker-conf: Equal-plane",
+   "EM-ker-conf: Double",
+   "EM-ker-mov: Equal-line",
+   "EM-ker-mov: Equal-plane",
+   "EM-ker-mov: Double"
+  ]
+ }
+}

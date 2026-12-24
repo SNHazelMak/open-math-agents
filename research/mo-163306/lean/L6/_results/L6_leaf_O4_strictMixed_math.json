@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O4_strictMixed",
+ "kind": "math",
+ "gen": "1. **Failed to close the leaf:** `leaf_O4_strictMixed` is still open. I only attacked one residual cell: fullEight (2,2) split pencil, b1=c1=1, a=8.\n2. **Proved:** Lemma A rules out `z = y_p + y_q` in that cell. If `Δ` is injective, then `Δ+Z` has rank at most 1, which contradicts injectivity.\n3. **Reduced to sub-branches:** 48 parameter tuples remain open: `z=y_p` (8), `z=y_q` (8, symmetric) and `z∉Y` (32). Proposition B shows that no combination of the order invariants used so far (Q, K, γ3, QK, Φ(G)Z, G'Z, Φ(G')) plus F13 descent can close any of them. Closing them needs a different input, such as data on the squaring map.\n4. **Conditional lemma to target next:** if `Φ(N)R∩T0 ≤ R` holds, only 8 tuples survive (`z∉Y`, `σ_g=(1,1)`, `σ_t∈{(0,1),(1,0)}`, any `a1,d1`).\n5. **Untouched, still open:** (0,0) exponent four; (1,1) a>8; both (2,1) a=8 cells; split a>8; field a>8; fullLarge; partial. One caveat: I re-derived the formulas for adding `b` to N from the L5 draft, so the reviewer should check them. The draft is `lean\\L6\\leaf_O4_strictMixed_draft.md`, and the F2 screen scripts are `split_model.py`, `split_model3.py` and `split_model_pi0.py`. I did not use GAP this round.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "Lemma A is proved. All three Python screens reproduced; 22,812 GAP line checks passed. Proposition B establishes feasibility of its finite relaxation, not impossibility of every invariant-based descent. The nonzero-Pi assertion is false for eight tuples. The review proves the conditional eight-tuple restriction directly and records further necessary conditions. The leaf remains open.",
+  "closed_subbranches": [
+   "fullEight_(2,2)_split_b1_eq_c1_eq1_a8_z_eq_yp_plus_yq",
+   "fullEight_(2,2)_split_b1_eq_c1_eq1_a8_Ntilde_zero_except_eight_tuples"
+  ],
+  "new_open_subbranches": [
+   "fullEight_(2,2)_split_b1_eq_c1_eq1_a8_z_eq_yp_or_yq",
+   "fullEight_(2,2)_split_b1_eq_c1_eq1_a8_z_notin_Y",
+   "fullEight_(2,2)_split_b1_eq_c1_eq1_a_gt_8"
+  ]
+ }
+}

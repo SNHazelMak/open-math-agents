@@ -1,0 +1,17 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S3.g:15
+  for N in Filtered(nor,X->Index(PP,X)=4 and IsElementaryAbelian(PP/X)) do
+                                 ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S3.g:15
+  for N in Filtered(nor,X->Index(PP,X)=4 and IsElementaryAbelian(PP/X)) do
+                                                                 ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S3.g:17
+   for B in Filtered(nor,X->IsAbelian(X) and ClosureGroup(N,X)=PP) do
+                                                               ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S3.g:21
+     if not b in N and ForAll(reps,x->not x^hom=b^hom) then Add(reps,b); fi;
+                                            ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L6/fullLarge_S3.g:21
+     if not b in N and ForAll(reps,x->not x^hom=b^hom) then Add(reps,b); fi;
+                                                  ^^^
+S3 screen [tests, equal-order distinct instances] [ 4800, 32 ] time 18610

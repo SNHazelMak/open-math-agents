@@ -1,0 +1,24 @@
+{
+ "leaf": "leaf_O4_strictEven_fullLarge",
+ "kind": "math",
+ "gen": "Partial reduction saved in `lean/L6/leaf_O4_strictEven_fullLarge_b_draft.md`.  \nProved \\(c\\in\\{\\ell,\\ell+1\\}\\), excluded maximal augmentation length, and obtained intrinsic even-subgroup tests.  \nResidual rows: I–II common terminal term; III absorbed module; IV nonsilent module.  \nFor \\(c=3,\\ \\gamma_3(D)=1\\), derived \\(k\\ge32\\) and \\(|P|\\ge2^{31}\\).  \nSix GAP scripts passed local checks. Whole leaf remains open; no Lean verification.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted as a split only: the leaf is NOT closed, and the draft says it is partial, with four residual rows (§8 I–IV). I reran all six GAP scripts with no assertion failures. Five match the draft's counters exactly. The upper script's counters differ only because it is cut off by time; the extra 288 nontrivial (i+2)-terms in the longer run still satisfy the asserted equality. A separate GAP check of the §2 upper-centre lemma found 0 failures in 5,155 cases. Every claimed sub-closure is correct, and the citations are all to accepted material (L3 §§2,3,7; L4b §1; L5 A0/A1/Γ/Γ_J/S6; CASETREE F4/F13), with nothing from a do-not-cite list. The claims are: §2 c−1 ≤ p ≤ ℓ ≤ c; §3 A noncyclic; the §4 first-closure, (7a) and (7b) descent cells; the §5 silent-lift and top-term-absorption cells; §6 the maximal augmentation-length cell is impossible, giving ℓ ≤ m+1; §7 for c=3 with K_D=1, a=k≥32, m≥5, (11) and (14). I re-derived (12) and (13) myself. The §8 table is exhaustive. The only correction is cosmetic: the §9 remark that the (i+2)-terms were trivial depends on where the sample was cut off. Review: lean\\L6\\leaf_O4_strictEven_fullLarge_b_review.md.",
+  "closed_subbranches": [
+   "saturated S with p<=c-2 (so c-1<=p<=l<=c)",
+   "maximal augmentation-length cell: Delta_L^{m-1}(T_0/U)!=0 / l=m+2 impossible (so l<=m+1)",
+   "K_M=K_D with V_v^*=K_D on some line (incl. index-2 V and (7a)/(7b) recovery of E_v)",
+   "A_l<=Y with gamma_l(D)<=gamma_l(V(G_v))Y on some line (silent-lift cut, incl. cl(D)<l with silent lift)",
+   "top-term absorption (9) with gamma_r(D)Y_M<=gamma_r(V(G_v))Y_N on some line",
+   "c=3, K_D=1 with a>k",
+   "c=3, K_D=1 with m<=4"
+  ],
+  "new_open_subbranches": [
+   "Row I: c=l+1, p=l, K_M=K_N=K_D!=1, all V_v^*<K_D, both parity characters on every line, (7b) fails",
+   "Row II: c=l, K_M=K_D, p in {c-1,c}, all V_v^*<K_D, parity characters, (7b) fails",
+   "Row III: c=l, K_M>K_D, A_l<=Y, p=c, K_M=K_N, K_D!=1, gamma_c(D) not<= V_v^*Y on every line, (7b) fails",
+   "Row IV: c=l, K_M>K_D, A_l not<=Y, p=c, no silent lift, (7); index-2 V forces equal a_v>1 and Z_{c-1}(M)<=D; if c=3 and K_D=1 also a=k>=32, m>=5, (11), (14), nontransport of R"
+  ]
+ }
+}

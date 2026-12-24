@@ -85,3 +85,5 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-23,e34528f2/O6_plane_s1_strict,mo-163306,L5a,aletheia,gpt->opus,~1000,1 cell,split,open1,open1 (S4a; 4 residual all |P|>=32768)
 2026-12-23,e34528f2/O6_line_evenEven_s1_big,mo-163306,L5a,aletheia,opus->gpt,~1000,1 cell,split,open1,open1 (imgMixed n_out=0; 3 residual)
 2026-12-23,e34528f2/O7,mo-163306,L5a,aletheia,gpt->opus,~1000,10 cells,split,open1,open1 (5 residual)
+2026-12-23,3b3afaaa,mo-163306,L6b,Lean-skeleton per-leaf math (opus/gpt gen; gpt/opus/grok ver),claude-opus-5.5+gpt-6.3-astra+grok-4.7,5419,9 sub-cells closed (O7 x3; EE2t-cover; partialOne Qcyclic x3; partialLarge i/ii/iii-cyc; strictMixed x2; s1_eq E2b-I/E4b x2); 0 leaves,math_partial,11,11
+2026-12-23,e10ae4e7,mo-163306,L6a,Lean-skeleton per-leaf math dual-gen (opus/gpt gen; gpt/opus/grok/mai ver),claude-opus-5.5+gpt-6.3-astra+grok-4.7+mai-code-2,10267,~26 sub-cells closed (O2 R1.1/R1.2a/R1.3a/R2.2/R2.3a/R3.1/R3.2a/R3.3a; equalMixed EM-ext-res+3; fullLarge 9; s1_big 6; s1_strict 4); 0 leaves,math_partial,11,11

@@ -1,0 +1,23 @@
+{
+ "leaf": "leaf_O6_line_evenEven_s1_big",
+ "kind": "math",
+ "gen": "Partial proof saved in `lean\\L6\\leaf_O6_line_evenEven_s1_big_draft.md`.\nProved that \\(D/H_D\\) is elementary abelian.\nClosed Sat* at index four and several nonSat subcases.\nMixed survivors require \\(|P|\\ge2^{27}\\); all GAP screens passed.\nStill open: mixed extraMember, larger Sat*, and constrained nonSat branches.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The leaf is not closed; the draft itself says it is partial. GAP screen o6line_screen.g passes and its counts match the draft. All citations are reviewed or accepted (L3 §§1,2,5,6; L4b Lemmas 1–7; corrected L5 table) and none is on a do-not-cite list. L3 §6 does give p=f^{-1}(k)∈A when n>0, which is how the draft uses it. Correct: Lemma 1 (Y elementary in all cells), Lemma 2, Prop 3, Cor 4, the variable-rank transfer, Prop 5, Cor 6 and Cor 7. Cor 7 has one minor gap: 'rank ≥2 as in Prop 5' for d+h_i and d+y is misattributed. Repair: [v,x]=b, and modulo Z the map agrees with δ_d, whose image is not inside Z. The mixed constraints in §5–6 are correct as necessary conditions. The §7 order bounds 2^26/2^27 were only partly checked and close nothing.",
+  "closed_subbranches": [
+   "all cells: Y=D/A non-elementary excluded (Lemma 1, reduction)",
+   "imgEven.Sat* with |Y|=4 (Cor 4)",
+   "imgEven with |Y|=4 and F*<=T_N (Prop 5 + Cor 6)",
+   "imgEven.nonSat |Y|=4, F* not<= T_N, one full line, dim F=3 (Cor 7, with repair)"
+  ],
+  "new_open_subbranches": [
+   "imgMixed.extraMember with Y elementary, the §5 rank-increasing failure and the §6 J(beta_0)=0 constraint",
+   "imgEven.Sat* with |Y|>=8 and g(Y_0) not<= F+<a>",
+   "imgEven.nonSat with |Y|>=8",
+   "imgEven.nonSat |Y|=4, F* not<= T_N, one full line, dim F=4",
+   "imgEven.nonSat |Y|=4, two full lines, dim F=4",
+   "imgEven.nonSat |Y|=4, two full lines, dim F=3 (Cor 8 constraints: fbar(y)!=y)"
+  ]
+ }
+}

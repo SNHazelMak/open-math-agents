@@ -1,0 +1,22 @@
+{
+ "leaf": "leaf_O4_equalEven",
+ "kind": "math",
+ "gen": "Reduced, not closed. Draft saved in `lean/L6/leaf_O4_equalEven_draft.md`.  \nExcluded EE2t with a full CD cover: 248,082 tensor configurations, zero survivors.  \nEE2s now requires \\(|P|\\ge2^{24}\\), strengthened to \\(2^{28}\\) when \\(t\\) moves \\(P_0\\).  \nProved uniform paired-exit growth bounds; GAP small-group controls passed.  \nRemaining: EE1r, refined EE2s/EE2t, EE2l, EE3s and EE3l.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "The draft says it is partial and does not claim the leaf, so leaf_O4_equalEven stays open. Its one claimed closure is the EE2t full-cover cell (a=2, e=4, |[C,N]|>=8, |[C,H]|>=8, [X,H] a CD cover, b_0=8). That closure is fully proved. The draft's scripts reproduce its numbers: the exhaustive tensor certificate gives 268 theta classes, 248082 marked pairs and 0 survivors, and the three GAP controls match. Independent checks confirm it: a brute force shows the t-equivariant parametrization (2) is complete, and the norm identity justifies the extra constraint at the (s,x) entry. A separate randomized re-implementation found 8536 valid configurations and 0 with equal profiles, while the random-beta control gives 167 equal out of 9839, so the invariant is not vacuous. The restrictions on EE2s and EE2t in sections 1, 4 and 5 are correct. One gap is filled in the review: Z∩P_0 is a line because f(Z∩P_0)=P_0∩P_1=<alpha>. The draft cites nothing from the do-not-cite lists.",
+  "closed_subbranches": [
+   "EE2t-cover: a=2, e=4, |[C,N]|>=8, |[C,H]|>=8, section-6 inclusions, [X,H] a CD cover (b_0=8, Y_M=H, Y_N=J)"
+  ],
+  "new_open_subbranches": [
+   "EE1r (unchanged from L4d, plus section-1 tests)",
+   "EE2s-fix: EE2s with t trivial on P_0; [X:E]>=64, some kernel map g with g(E)<=X, P_0,P_1<=H'∩J', s not in Y_N/X, |P|>=2^24",
+   "EE2s-move: EE2s with t moving P_0; as EE2s-fix plus shortest exit n>=5, [X:E]>=1024, |P|>=2^28",
+   "EE2t-fixLambda: EE2t with t trivial on Lambda; unique intermediate plane member Y/X with Y/X ⊕ F/X = H/X",
+   "EE2t-moveLambda: EE2t with t moving Lambda; unique intermediate H-side member, every kernel iso f has f(E)<=X (no one-step kernel exit), [X:E]>=64, no J-side plane member contains s",
+   "EE2l (unchanged)",
+   "EE3s (unchanged)",
+   "EE3l (unchanged)"
+  ]
+ }
+}
