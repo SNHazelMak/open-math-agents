@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O4_strictMixed",
+ "kind": "math",
+ "gen": "I could not close `leaf_O4_strictMixed`: none of the five L7 residual cells is fully closed.\n\n1. **Proved:** the review's R2 gap (the binary partial-row case at the end of L7 §11) is repaired, using U∩I = R. If c and e1 are independent on L, or e1|_L = 0, then Σ∩IU = U, so |IΣ| = 16|I|. Strict CD with K = H(D₁∩L) then gives a contradiction, except in the a = 4 case below.\n2. **Restricted, still open:** what is left of the binary cell is e1|_L = c|_L ≠ 0, with c and e1 independent on D, ε = 1, δ = 0, Zb₀ = z + y, Zb₁ = z_*, and u ∉ R.\n3. **New sub-branch (5b-i):** a = 4 with c and e1 independent on L. Strict CD says nothing here. It would close if Σ ≤ T, but I could not prove that.\n4. **Reduced to these open sub-branches:**\n   - cells 1–3 (fullEight: V = U/R, oblique line, plane);\n   - cell 4 (fullLarge with [U[B,M]:U] ≥ 4);\n   - cell 5a (partial with [U[B,M]:U] ≥ 4);\n   - 5b-i, and the restricted remainder of the binary cell.\n5. **Failed:** no single argument covers all cells; Lemma X and Lemma C give no contradiction on cells 1–4. I did no GAP runs. The only check was a Python brute force (`r2check.py`) confirming the repair's linear algebra, with 0 failures.\n\nThe draft is `research\\mo-163306\\lean\\L9\\leaf_O4_strictMixed_draft.md`; it ends with the table mapping each residual cell to its status.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "All five L7 residual cells remain open. The R2 repair is valid after corrections, including exclusion of 5b-i because Σ ≤ B ∩ D automatically. The proposed Lemma X applications fail faithfulness. Python and GAP screens passed. Detailed review saved to leaf_O4_strictMixed_review.md.",
+  "closed_subbranches": [
+   "partial_binary_e1_zero_on_L",
+   "partial_binary_c_e1_independent_on_L_including_a4"
+  ],
+  "new_open_subbranches": [
+   "partial_binary_normalized_e1_equals_c_on_L_epsilon1_delta0"
+  ]
+ }
+}

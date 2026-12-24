@@ -1,0 +1,15 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 91.428571,
+  "best_candidate": "research/mo-163306/lean/L3/yes_leaf_O6/cand_10.g",
+  "summary": "O6Mark11 is line-shaped, not plane-strict, and its confluent central neighbourhood cannot equalise both kernels and all three exterior lines. Consistency forces each lift square into the old central square image, which keeps a 2+1 involution split. Clearing every exterior involution needs a new central square in Phi(M) but not Phi(N), which splits M^ab from N^ab. Official scores: cand_7, cand_8 and cand_11 tie the seed at 91.428571; cand_9 and cand_10 fall to 66.785714. No score-100 witness; the family is blocked as a YES route but the strict-plane leaf stays open.",
+  "no_side_lemmas": [
+   "O6Mark11 dichotomy: every confluent central specialisation of the three lift squares either keeps a 2+1 exterior-involution split with M^ab=N^ab, or kills all exterior involutions only by a central square in Phi(M) minus Phi(N), splitting the abelianisations.",
+   "This blocks the cand_10 family as a YES route. It does not close leaf_O6_plane_s1_strict (the seed is line-shaped and the family does not exhaust the strict-plane branch) and does not close the line leaf."
+  ]
+ },
+ "witnessCheck": null
+}

@@ -1,0 +1,17 @@
+{
+ "leaf": "leaf_O4_strictEven_partialOne",
+ "kind": "math",
+ "gen": "1. **Failed:** `leaf_O4_strictEven_partialOne` is not closed. I found no uniform argument, and all 5 L7 residual cells remain open, so the `sorry` stays.\n2. **Proved (complete proofs, but they close no cell):**\n   - **Lemma T**, true in every cell: $[B,M]\\le T\\cap f^{-1}(C_0)$ and $[C,N]\\le C_0\\cap f(T)$.\n   - **Lemma S**, in the elementary alpha1 cell: $P_i\\cap P_j=0$, so $|[B,C]|=16$. A GAP check found 0 failures in 384 random cases.\n3. **Sketches that still need a referee:** Corollary S2 and Lemma P depend on facts taken from L7 that I have not re-checked in this setting. Lemma P gives $f\\langle p\\rangle=\\langle p\\rangle$ in sub-branch (β), but I could not show the three lines recognize $\\langle p\\rangle$.\n4. **Reduced to sub-branches (all open):**\n   - `aOne_alpha_eps1_elem` → Ψ-in / Ψ-out, each split by κ∈{0,1,2}.\n   - `aLarge_n2_derived2` → (α) X⊄Y, (β) X≤Y with odd q, (γ) X≤Y with q=d̄ (never treated at l=1).\n   - `aOne_alpha_eps0_elem`, `aLarge_nMore_tight` and `aLarge_nMore_slack` are unchanged.\n5. **Why the uniform approach fails, and files:** L7's machinery for m>2 does not apply in the elementary a=1 cells (C≠IZ(N)), and with l=1 the uniqueness of the abelian maximal subgroup is lost. Files are in `research\\mo-163306\\lean\\L9\\`: `leaf_O4_strictEven_partialOne_b_draft.md`, which ends with the residual-cell table, and the GAP script `leaf_O4_strictEven_partialOne_b_shear.g`.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "Review written and persisted. GAP and independent small-configuration screens passed for the new local lemmas, and the cited hypotheses are permitted, but no residual cell is closed. The three lemmas/refinements lack a proved common descent rule, so the whole leaf remains open and the Skeleton.lean sorry must remain.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "aOne_alpha_eps1_elem_Psi_in",
+   "aOne_alpha_eps1_elem_Psi_out",
+   "aLarge_n2_derived2_alpha",
+   "aLarge_n2_derived2_beta",
+   "aLarge_n2_derived2_gamma"
+  ]
+ }
+}

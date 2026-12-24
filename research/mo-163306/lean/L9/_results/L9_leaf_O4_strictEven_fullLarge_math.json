@@ -1,0 +1,24 @@
+{
+ "leaf": "leaf_O4_strictEven_fullLarge",
+ "kind": "math",
+ "gen": "**Reduced, not closed.** All five L7 rows remain open.  \nMoving \\(N\\) forces \\(P\\) and both kernels to satisfy identical group laws.  \nClass \\(c+1\\) is excluded in I–III and IVa; IVb then requires preservation of \\(N\\).  \nAdditional rank-three and simultaneous-exchange constraints established informally.  \nSaved the L9 draft and GAP script; all sampled assertions passed. No Lean proof claimed.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted as a split only. The leaf is NOT closed: rows I, II, III, IVa and IVb all stay open, as the draft itself says, so nothing closes toward the L9 whole-leaf metric. The draft's GAP screen reran with no failures, though counts differ from the draft's because of CPU cutoffs. Independent tests found 0 failures: lemmas (24)/(25) in 18,946 nontrivial cases on groups of order 16-64, and the §3a D2 lemma in 27,124 pairs on orders 16-64 plus a sample of order 128, with D2 approximated. I checked every step of §§2-4 and found them correct. No do-not-cite item is used. Minor: the '[C:W]=...=4a=2[N:J] by L3 §1' line is a typo with no accepted source (not load-bearing), and the GAP counts should be reported as lower bounds. Review written to lean/L9/leaf_O4_strictEven_fullLarge_review.md.",
+  "closed_subbranches": [
+   "II: class(P)=c+1 excluded",
+   "III: class(P)=c+1 excluded",
+   "IVa: class(P)=c+1 excluded",
+   "IVa: failure of (31) excluded",
+   "I-III: dim R=3 with z not in Z excluded",
+   "I-III: r_R=3 forces z not in Z, d,e' not in Z, dim R>=4"
+  ],
+  "new_open_subbranches": [
+   "I/II/III: class c with (24)-(29); if dim R=3 then z in Z and r_R>=4",
+   "I/II/III with r_R=3: z=d with dim<Z,z,e'>=4, or z,d,e' independent with dim(Q+Z)=5, or the star configuration Z<=Q",
+   "IVa: class c with (31); exp P=exp N and V(N),V(M)<=R; if the liftable character kills F then [K:K_D Lambda_v]>=2",
+   "IVb: class c with (31) and some line map moving N",
+   "IVb: every line map preserves N (including K_D=1)"
+  ]
+ }
+}

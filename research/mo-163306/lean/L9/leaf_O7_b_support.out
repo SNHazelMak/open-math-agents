@@ -1,0 +1,3 @@
+
+line supports [checks, nonzero] [ 10, 8 ]
+supports [subspaces, full projections, all axes] [ 90, 35, 4 ]

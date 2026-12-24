@@ -1,0 +1,11 @@
+{
+ "leaf": "leaf_O4_equalEven",
+ "kind": "math",
+ "gen": "1. **Proved:** Nothing new on the whole leaf. `leaf_O4_equalEven` is NOT closed, and I found no uniform argument that covers all nine L7 residual cells (the attempts that failed are in §2 of `lean\\L9\\leaf_O4_equalEven_draft.md`). The draft also restates the four repairs the L7 review requires.\n2. **Reduced:** W8f (b₀ = 8, type (0,0)) went from 85,869 line-test survivors to 1,935 marked pairs using the L7 review's signature test, which I first checked against the review's own (1,1) result (0 survivors). A second test I added, built from column combinations and rank counts, removes none of the 1,935, so these may be genuinely isomorphic triples. Closing W8f needs an exact tensor-isomorphism test on the survivors and then a group-level obstruction.\n3. **Still open, unchanged:** EE1r, EE2l, EE3s, EE3l, plus the four b₀ = 4 cells: EE2s-fix, EE2s-move, EE2t-fixΛ and EE2t-moveΛ.\n4. **Failed:** Lattice index counting, Lemma X, and the weight bound for JD give no contradiction. The idea \"members of M inside D are members of D\" is false, which rules out the natural uniform route.\n5. **Files:** in `lean\\L9`, the draft `leaf_O4_equalEven_draft.md` (ends with the 9-cell table), the script `leaf_O4_equalEven_w8f.py`, and the outputs `w8f_00.out` and `w8f_00_strong.out`.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "All nine L7 cells remain open. The W8f counts reproduce, but all 1,935 survivors already pass exact tensor isomorphism. Their output ranks range from 5 to 7. The claimed transitivity of conjugation is false; the witness hypothesis supplies line isomorphisms instead. Review saved.",
+  "closed_subbranches": [],
+  "new_open_subbranches": []
+ }
+}

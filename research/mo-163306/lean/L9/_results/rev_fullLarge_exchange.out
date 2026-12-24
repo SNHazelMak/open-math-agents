@@ -1,0 +1,10 @@
+
+exchange [ 6162, 6202, 2688, 2688, 96, 0 ] CPU ms 23937
+relative and label tests [ 0, 0, 0, 538, 5196, 2328 ] CPU ms 19766
+UT4 relative 1 [ 64, 16, 16, 4, 8 ]
+UT4 relative 2 [ 4, 2, 2, 1, 2 ]
+incidence [ 45, 39, 0 ]
+label tests 3 [ 36, 0, 24 ]
+label tests 4 [ 1452, 96, 72 ]
+label tests 5 [ 20412, 672, 10920 ]
+single exchange [ 12032, 6296, 96, 11936, 6296, 48128, 6744 ]

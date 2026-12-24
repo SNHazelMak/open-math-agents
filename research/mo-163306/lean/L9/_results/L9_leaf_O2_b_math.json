@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O2",
+ "kind": "math",
+ "gen": "`leaf_O2` is not closed: none of the four L7 residual cells closes completely. The draft is `lean\\L9\\leaf_O2_b_draft.md`; the GAP checks of its two basic group-theory facts found no failures (`leaf_O2_b_check.g` / `.out`).\n\n1. **Proved:** Lemma SQ, a square-chain argument that reproduces the earlier closures (L7 §2, L7 §7.2 for k=1, L6 §8). From it, Lemma SQ_k closes the part of each residual cell where an \"admissible start\" exists (Prop 4.1).\n2. **Reduced to sub-branches:** R1.3, plane alt1, alt2 and alt3 each split into a closed \"admissible start\" part and an open \"NS: no admissible start\" part. For k ≥ 2 the leaf is equivalent to showing an admissible start always exists. In R1.3's line case, §5 shows NS needs two conditions together: z_{l+k+1} ∉ J and no level-k lift squares into J.\n3. **Still open:** the NS part of every cell (needs gap k ≥ 2), and plane alt1 at k=1, which needs [u_1,u_2] ∈ ⟨b⟩.\n4. **Failed:** no single argument closes the whole leaf. For k ≥ 2 the subgroup V_{j+k−1} has no element over ξ (Lemma ST), so the chain cannot start there, and starting one level up leaves the square uncontrolled.\n5. **Tests:** these are sanity checks only, not tests of the open branch, which has no small model (|P| ≥ 8192).",
+ "verdict": {
+  "verdict": "major",
+  "summary": "Saved the adversarial review. GAP reproduced zero failures in the submitted tests. SQ survives a parity correction, but ST fails beyond the nil length, alternative 3 assumes the opposite colour condition, and the descent and square-membership claims are unsupported. No whole leaf or named L7 residual cell closes.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "R1.3",
+   "Plane alternative 1, including k=1",
+   "Plane alternative 2",
+   "Plane alternative 3, including k>l"
+  ]
+ }
+}

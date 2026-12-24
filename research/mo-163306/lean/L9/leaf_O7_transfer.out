@@ -1,0 +1,6 @@
+
+order 16 tests so far 62 fails 0
+order 32 tests so far 1729 fails 0
+order 64 tests so far 33308 fails 0
+runtime cap at order 64
+TOTAL tests 33308 fails 0

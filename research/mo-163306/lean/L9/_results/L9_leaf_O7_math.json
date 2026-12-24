@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O7",
+ "kind": "math",
+ "gen": "1. **Proved:** no whole leaf. None of the four L7 residual cells of `leaf_O7` closes, and I found no uniform argument that would. Two small new pieces: a \"common-module transfer\" lemma for Case II (Lemma T, short elementary proof), and a GAP screen of it (orders 16, 32, 64; 33308 tests, 0 failures). The L7 review repairs are restated in the draft, but only as the review gave them, not re-derived. They only patch cells L7 already closed.\n2. **Reduced to sub-branches:** none new. The open cells are unchanged: O7.I.in.large, O7.I.out.large, O7.IIa.larger, O7.IIb-3.\n3. **New conditions (IIa.larger and IIb-3 only):** Lemma T gives candidate necessary conditions, not contradictions. They depend on an unverified step: that these invariants qualify for the descent tool (T1). I also recorded the Lemma X bound exp(D/F)² ≤ 8b0, which rules out nothing.\n4. **Failed:** whole-leaf closure. Lemma T only produces inequalities, and with b0 ≥ 4 they leave room for the residual configurations. Closing them would need either an equality principle or a counting bound that rules out q0 ≥ 8; I found neither.\n5. **Files:** `lean\\L9\\leaf_O7_draft.md` (ends with the cell table: all four residual cells OPEN), plus `lean\\L9\\leaf_O7_transfer.g` and `.out`.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "Review written to lean/L9/leaf_O7_review.md. GAP rerun: 28,890 configurations, zero failures. Lemma T and the exponent bound hold, but T1 incorrectly identifies distinct CD bottoms and T2 reverses isomorphism transport. An order-32 countercontrol confirms the T1 failure. All four residual cells remain open.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "O7.I.in.large",
+   "O7.I.out.large",
+   "O7.IIa.larger",
+   "O7.IIb-3"
+  ]
+ }
+}

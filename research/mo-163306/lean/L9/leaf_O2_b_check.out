@@ -1,0 +1,20 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L9/leaf_O2_b_check.g:11
+      if ForAll([s,v],y->y*c=c*y) then tests:=tests+1;
+                           ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L9/leaf_O2_b_check.g:11
+      if ForAll([s,v],y->y*c=c*y) then tests:=tests+1;
+                             ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L9/leaf_O2_b_check.g:16
+   for M in Filtered(ns,X->Index(G,X)=4 and IsCyclic(G/X)) do
+                                 ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L9/leaf_O2_b_check.g:16
+   for M in Filtered(ns,X->Index(G,X)=4 and IsCyclic(G/X)) do
+                                                     ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L9/leaf_O2_b_check.g:17
+    for N in Filtered(ns,X->Index(G,X)=4 and not IsCyclic(G/X)) do
+                                  ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L9/leaf_O2_b_check.g:17
+    for N in Filtered(ns,X->Index(G,X)=4 and not IsCyclic(G/X)) do
+                                                          ^
+identity tests 212512 case2 markings 400 failures 0

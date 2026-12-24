@@ -1,0 +1,17 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "yes",
+ "gen": {
+  "found": false,
+  "best_score": 90.35714285714286,
+  "best_candidate": "research\\mo-163306\\lean\\L9\\yes_leaf_O6_plane_s1_strict\\cand_4.g",
+  "summary": "All six joint deformations equalized kernel and exterior involution counts.\nCandidate 2 matched complete element-order profiles.\nCandidate 4 also equalized Omega subgroup sizes, but second centres differed.\nCandidates 5 and 16 admitted abelian normal plane lifts with insufficient CD weight.\nNo whole leaf closed; the parallel central-twist search retained the 91.43 seed score.",
+  "no_side_lemmas": [
+   "Every marked cover of the seed modulo its central plane is excluded: two exterior lines admit no involutions.",
+   "For strict-plane witnesses, modulo J=Phi(D)[D,K], t^4 lies in J and the plane square map is either zero or the commutator map against t².",
+   "Abelian plane lifts in the two searched families have orders at most 256 and 128 respectively, below the required 512.",
+   "For the O6 line branch under the stated label increment identities, internal CD colours are central and linearly independent for arbitrary Y; kernel transport consists of cycles and one colour path from z0 to a."
+  ]
+ },
+ "witnessCheck": null
+}

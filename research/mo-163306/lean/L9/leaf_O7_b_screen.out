@@ -1,0 +1,11 @@
+
+adj 16 [supplements, tests, nontrivial equal terms, abelian, moving] [ 274, 1644, 126, 738, 162 ]
+layers 16 [sections, moving, tests, above first, sharp] [ 6, 3, 27, 9, 18 ]
+adj 32 [supplements, tests, nontrivial equal terms, abelian, moving] [ 750, 4500, 491, 2057, 442 ]
+layers 32 [sections, moving, tests, above first, sharp] [ 61, 16, 381, 198, 204 ]
+adj 64 [supplements, tests, nontrivial equal terms, abelian, moving] [ 382, 2292, 89, 940, 176 ]
+layers 64 [sections, moving, tests, above first, sharp] [ 270, 64, 1974, 1164, 992 ]
+adj 128 [supplements, tests, nontrivial equal terms, abelian, moving] [ 312, 1872, 24, 772, 148 ]
+layers 128 [sections, moving, tests, above first, sharp] [ 250, 60, 2112, 1362, 1014 ]
+aligned [extensions, old atoms, line atoms, trivial residual] [ 95, 7, 102, 5 ]
+markers [extensions, nontrivial triple, nontrivial powers] [ 5, 4, 4 ]

@@ -1,0 +1,24 @@
+BEGIN cand_6 2026-12-24T00:02:18.2356998-08:00
+{"score":87.14285714285714,"max":100,"valid":false,"summary":"Case2 |P|=8192 d=5 MNmatch=0.9285714285714286 Gmatch=0.7857142857142857","size":8192}
+
+END cand_6
+BEGIN cand_7 2026-12-24T00:02:50.5345117-08:00
+{"score":91.42857142857143,"max":100,"valid":false,"summary":"Case2 |P|=8192 d=5 MNmatch=0.9285714285714286 Gmatch=0.88095238095238093","size":8192}
+
+END cand_7
+BEGIN cand_8 2026-12-24T00:03:23.8305291-08:00
+{"score":91.42857142857143,"max":100,"valid":false,"summary":"Case2 |P|=8192 d=5 MNmatch=0.9285714285714286 Gmatch=0.88095238095238093","size":8192}
+
+END cand_8
+BEGIN cand_9 2026-12-24T00:03:51.0522268-08:00
+{"score":66.78571428571429,"max":100,"valid":false,"summary":"Case2 |P|=8192 d=5 MNmatch=0.6428571428571429 Gmatch=0.61904761904761907","size":8192}
+
+END cand_9
+BEGIN cand_10 2026-12-24T00:04:24.2564795-08:00
+{"score":66.78571428571429,"max":100,"valid":false,"summary":"Case2 |P|=8192 d=5 MNmatch=0.6428571428571429 Gmatch=0.61904761904761907","size":8192}
+
+END cand_10
+BEGIN cand_11 2026-12-24T00:04:54.7926339-08:00
+{"score":91.42857142857143,"max":100,"valid":false,"summary":"Case2 |P|=8192 d=5 MNmatch=0.9285714285714286 Gmatch=0.88095238095238093","size":8192}
+
+END cand_11

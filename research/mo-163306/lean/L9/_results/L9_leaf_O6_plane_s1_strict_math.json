@@ -1,0 +1,10 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "math",
+ "gen": "I did not close `leaf_O6_plane_s1_strict`. The draft is at `lean\\L9\\leaf_O6_plane_s1_strict_draft.md`.\n\n1. **Proved:** Lemma U1 shows the four Ptop cells (both full rows plus the two partial Ptop rows) are exactly the case P ∈ CD(P). Lemma U2 places every kernel and line CD coordinate in CD(P). Theorem A gives the full structure of the new slice a=1: T=I, L=FW, H_M=CF, H=BF, H_M∩H=F, and a nondegenerate pairing B/I × C/I → Ω₁(I) whose w-part is the central plane Z.\n2. **New split:** the two j=2 partial rows now divide into a=1 versus a≥2. The j=4 rows already have a≥2.\n3. **Still open:** none of the six L7 residual cells closes, including the new a=1 sub-branches. The draft's final table maps each cell to these sub-branches, and the draft explains why the L7 weighted-score method stalls when h=n or a=1.\n4. **GAP check:** a small-group check of the two abstract ingredients behind Theorem A (orders 16–64) found 0 failures (72,478 and 9,284 checks). The test file is `L9\\o6s1_a1_central.g`.\n5. **Verdict: failed** — no whole leaf closes.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "Extended the line-label argument to arbitrary Y: J_D lies in R, its distinct colours are linearly independent, and each occurs exactly twice. The proof is appended to the review. This does not close the large-Y cases or apply to the strict plane, where the CD maxima differ.",
+  "closed_subbranches": []
+ }
+}
