@@ -5,7 +5,7 @@ there is a finite G with `IsEmpty (MulAut G ≃* G)` and `Aut^n(G) ≃* G` for s
 Deliverable: `proofs/mo-27861.lean` proving `OMA.solution` (witness) or `OMA.disproof`.
 
 Last upstream check: 2026-12-21 10:30 PT (REST + API; see Phase 0).
-Last literature check: 2026-12-23 (arXiv/web search + MO 27861 thread via SE API: 4 answers, newest 519888 MangoIceCream 2026-12-20 = Balodis divergent tower (Kourovka 11.123), already in dossier_2026-12-21, not periodic; Halevi–Kaplan arXiv:2609.12010 infinite case only. No new finite periodic-tower result.) Previous: 2026-12-22.
+Last literature check: 2026-12-24 (web search arXiv/MO: nothing new; MO 27861 answers unchanged via SE API; arXiv 2602.07728 stable extensions of complete groups is unrelated). Previous: 2026-12-23 (arXiv/web search + MO 27861 thread via SE API: 4 answers, newest 519888 MangoIceCream 2026-12-20 = Balodis divergent tower (Kourovka 11.123), already in dossier_2026-12-21, not periodic; Halevi–Kaplan arXiv:2609.12010 infinite case only. No new finite periodic-tower result.) Previous: 2026-12-22.
 
 ## Phase 0 (2026-12-21, before any paid run)
 
