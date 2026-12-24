@@ -66,3 +66,26 @@ For our problem this still doesn't give a usable route:
 So mo-278218 stays NO-GO for LTS. A CFSG-based proof could now exist in principle *outside* LTS.
 Repos watched daily: AxiomMath/CFSG, AxiomMath/CFSG-applications, Qiuzhen-CFSG/CFSG.
 
+
+## 2026-12-24 RESTART (coordinator: CFSG may be used as a cited result): claim TRUE, conditional on CFSG
+- **Answer: YES (p = r and q = s), conditional on CFSG** via Baumeister–Burness–Guralnick–Tong-Viet, "On the maximal
+  overgroups of Sylow subgroups of finite groups", Adv. Math. 444 (2024) 109632, Corollary 3 / Table E.
+  Write-up: paper_proof.md.
+- Lemma A (Burnside transfer, elementary): a configuration forces L to be Sylow with M(L) = {N_G(L)}, |N:L| = q prime,
+  and C_G(L) = L. So (G,p) is in Table E. Walking Table E gives at most one odd prime per simple group whose Sylow
+  has prime order and prime normaliser index:
+  - A_r: r
+  - L2(ℓ) Borel: ℓ
+  - L2(q) nonsplit torus: (q+1)/d
+  - U3 and Singer-type L_n/U_n tori
+  - M23: 23; B: 47
+- The literature search found BBGT and nothing more direct. The MO thread has no answers; Holt (MO 275556) noted M23.
+  Li–Zhang and Chen's component tables were not needed.
+- GAP census (search/census_nec.g): of the 156 CTblLib simple tables, 11 groups pass the necessary conditions at
+  two primes (A5, L3(2), L3(4), M22, M23, L2(ℓ) for ℓ = 11, 23, 47, 59, 83, 107). Table E kills the second prime in
+  each case, so maximality and uniqueness are really needed.
+- Verified by gpt-6.3-astra and grok-4.7 (both "minor issues"). The main fix: a prime-order Sylow subgroup does not
+  imply a prime-order torus; Corollary A′ (S ≤ C_G(R) = R) repairs it. All fixes are applied.
+- Lean outlook: Lemma A is Mathlib-feasible (transfer / Burnside). The BBGT input cannot be stated faithfully
+  without new defs (Lie-type families are not in Mathlib, and reductions may not add defs), so any expressible
+  hypothesis is close to restating H2. Awaiting the coordinator's decision before any formalisation.
