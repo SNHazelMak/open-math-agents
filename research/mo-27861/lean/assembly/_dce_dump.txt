@@ -1,0 +1,2960 @@
+U	MO27861Skel.PG.BG.ComplexPair	3738	3741	35
+U	MO27861Skel.PG.Above30.Cyc.action	6839	6851	57
+U	MO27861Skel.PG.ZExpStep.fixesPow	668	687	14
+U	MO27861Skel.PG.Jordan.scalar_unit	15610	15613	28
+U	MO27861Skel.PG.MullerR1.gz_descent	3040	3051	68
+U	MO27861Skel.PG.Jordan.scalar	15603	15609	83
+U	MO27861Skel.PG.Jordan.comap_card	15185	15189	83
+U	MO27861Skel.PG.NilReduction.levelShift	79	82	22
+U	MO27861Skel.PG.BigContra.shift_elem	10193	10214	57
+U	MO27861Skel.PG.MullerR1.gz_fixed	2949	2993	89
+U	MO27861Skel.PG.GzStep.gen	1272	1272	5
+U	MO27861Skel.PG.Jordan.Cyc.card_lower	14890	14920	78
+U	MO27861Skel.PG.StrictLift.Resolution.constants	9445	9445	11
+U	MO27861Skel.PG.SC31.BG.orbit_embedding	11130	11160	27
+U	MO27861Skel.PG.NilReduction.levelNil	117	126	56
+U	MO27861Skel.PG.BigOrder31.cochainProjection	14483	14540	32
+U	MO27861Skel.PG.Above30.max_contains	7254	7288	76
+U	MO27861Skel.PG.BG.Resolution.toComplexPair	3742	3749	50
+U	MO27861Skel.Direct.flipShear	16956	16966	9
+U	MO27861Skel.PG.Above30.Cyc.ev	6936	6939	28
+U	MO27861Skel.PG.BigOrder31.Balance.primitive	14174	14197	59
+U	MO27861Skel.PG.BG.ComplexPair.zero	3741	3741	6
+U	MO27861Skel.PG.RankLift.central_part_normal	5789	5818	16
+N	MO27861Skel.PG.Unique30.Shifts.rec	7751	7755	34
+U	MO27861Skel.PG.Above30.large_unique	7512	7553	80
+U	MO27861Skel.PG.BG.inn	3369	3369	66
+N	MO27861Skel.PG.StrictLift.ComplexPair.casesOn	9439	9442	35
+U	MO27861Skel.PG.RankLift.tangent_const	6439	6444	46
+U	MO27861Skel.PG.RankLift.inner_product	5667	5701	94
+U	MO27861Skel.PG.BG.potential_const	3938	3944	9
+U	MO27861Skel.PG.SC31.BG.shift_of_cocycle	11663	11694	63
+U	MO27861Skel.PG.RankLift.obstruction_section	6445	6454	9
+U	MO27861Skel.PG.GzStep.le	1270	1270	4
+U	MO27861Skel.PG.SC31.BG.Shifts.mk	10738	10738	16
+U	MO27861Skel.PG.Line31.Cyc.act_one	12980	12984	26
+U	MO27861Skel.PG.SC31.BG.not_central	12339	12390	61
+U	MO27861Skel.PG.RankLift.tangent	6429	6430	77
+U	MO27861Skel.PG.SC31.BG.evaluation_bound	12436	12467	35
+U	MO27861Skel.PG.BigContra.OneLine	10248	10249	61
+U	MO27861Skel.PG.SC31.BG.restriction_bound	12506	12521	81
+U	MO27861Skel.PG.RankLift.Resolution.mul	6214	6214	5
+U	MO27861Skel.Direct.PrimeReduction.levelGroupPR	17082	17082	108
+U	MO27861Skel.PG.Unique30.displacement_mul	7756	7759	61
+U	MO27861Skel.PG.SC31.BG.Layers.knle	10736	10736	6
+N	MO27861Skel.PG.BG.ComplexPair.recOn	3738	3741	35
+U	MO27861Skel.PG.BigOrder31.ontoQuotient	14590	14597	73
+U	MO27861Skel.PG.BigOrder31.shiftInjection	14541	14574	72
+U	MO27861Skel.PG.BigOrder31.liftedBoundary	14456	14467	7
+U	MO27861Skel.PG.Unique30.orbit_embedding	8014	8044	27
+U	MO27861Skel.Direct.ea_mono	17708	17710	101
+U	MO27861Skel.PG.Unique30.shift_of_cocycle	8522	8553	63
+U	MO27861Skel.PG.MullerR1.gz_central_hit	2504	2513	35
+U	MO27861Skel.PG.StrictLift.shifts	8852	8865	44
+U	MO27861Skel.PG.RankLift.orbit_cokernel	6272	6294	17
+U	MO27861Skel.Direct.finiteNext	16829	16832	58
+U	MO27861Skel.PG.eaRank_sub	15835	15840	62
+U	MO27861Skel.PG.BigOrder31.fullNormal	13542	13552	26
+U	MO27861Skel.Direct.PrimeReduction.pCommute	17230	17242	49
+U	MO27861Skel.PG.SC31.BG.Layers.base	10732	10732	6
+U	MO27861Skel.PG.MullerR1.mr_coatom_index	2185	2192	85
+U	MO27861Skel.PG.GzStep.norm	1273	1273	6
+U	MO27861Skel.PG.MullerR1.gzTurn_pres	2942	2948	7
+U	MO27861Skel.Direct.shift	16703	16707	45
+U	MO27861Skel.PG.Line31.central_extension	13248	13312	35
+U	MO27861Skel.PG.SC31.BG.displacement_mul	10743	10746	61
+U	MO27861Skel.PG.ZExpStep.displacement	650	661	37
+U	MO27861Skel.PG.StrictLift.ComplexPair.mk	9439	9439	21
+U	MO27861Skel.PG.StrictLift.ComplexPair	9439	9442	35
+U	MO27861Skel.PG.gz_displace	1386	1390	42
+U	MO27861Skel.NdA.shSize	18796	18814	52
+U	MO27861Skel.PG.Jordan.Cyc.act_one	14784	14788	26
+U	MO27861Skel.PG.SC31.BG.single_obstruction	12112	12137	23
+N	MO27861Skel.PG.SC31.BG.Shifts.casesOn	10738	10742	34
+U	MO27861Skel.PG.eaRank	345	346	68
+U	MO27861Skel.PG.gzSecond	1012	1012	79
+N	MO27861Skel.PG.Unique30.ComplexPair.rec	7984	7987	35
+U	MO27861Skel.PG.Above30.inners	7595	7596	88
+U	MO27861Skel.PG.qInv_congr	15855	15857	57
+U	MO27861Skel.PG.Jordan.rank_bound	15117	15127	42
+U	MO27861Skel.PG.Line31.Cyc.card_lower	13086	13116	78
+U	MO27861Skel.PG.SC31.rank2_bound	12701	12723	33
+N	MO27861Skel.PG.BG.Shifts.recOn	3378	3382	34
+U	MO27861Skel.PG.StrictLift.conv_equation	9687	9691	31
+U	MO27861Skel.PG.BG.auto_max	3633	3637	24
+U	MO27861Skel.Direct.centerComm'	17683	17683	86
+U	MO27861Skel.PG.RankLift.Coordinates.trivial	5910	5910	9
+U	MO27861Skel.PG.BigContra.two_factors	10654	10673	48
+U	MO27861Skel.PG.SC31.BG.pow_index	11043	11048	32
+U	MO27861Skel.PG.MullerR1.mr_rigid	3211	3259	73
+U	MO27861Skel.Direct.small_product	16744	16747	69
+U	MO27861Skel.PG.RankLift.prime_layer	5919	5950	84
+U	MO27861Skel.PG.BigOrder31.one	14136	14138	66
+U	MO27861Skel.PG.StrictLift.central_part_normal	9054	9083	16
+U	MO27861Skel.PG.BG.Cp	3457	3457	44
+U	MO27861Skel.PG.SC31.BG.Layers.kn	10734	10734	4
+U	MO27861Skel.PG.BG.orbit_cokernel	3806	3828	17
+U	MO27861Skel.Direct.paired	17048	17059	75
+U	MO27861Skel.PG.StrictLift.Layer.index	9093	9093	7
+U	MO27861Skel.PG.SC31.index_count	12657	12671	6
+U	MO27861Skel.PG.MullerR1.GzStep	2582	2587	35
+U	MO27861Skel.PG.BigOrder31.Balance.upper	14198	14256	49
+U	MO27861Skel.NdA.pull_conj	18430	18446	58
+U	MO27861Skel.Direct.odd_of_ea	18239	18251	66
+U	MO27861Skel.NilReduction.autCycle	16151	16167	59
+U	MO27861Skel.PG.Above30.Cyc.act_mul	6828	6833	31
+U	MO27861Skel.DirectShape	58	59	65
+U	MO27861Skel.PG.BigContra.onCosets	10135	10144	89
+U	MO27861Skel.PG.ZExpStep.displacementPow	663	666	48
+U	MO27861Skel.PG.SC31.BG.invariant_hyperplane	12391	12405	9
+U	MO27861Skel.NdA.finiteSh	18738	18739	85
+U	MO27861Skel.PG.StrictLift.firstOrder	9494	9502	89
+N	MO27861Skel.PG.MullerR1.gzSecond.one	2468	2469	43
+U	MO27861Skel.PG.BigOrder31.actionEq	14398	14406	31
+U	MO27861Skel.Direct.splitNext	18197	18226	29
+U	MO27861Skel.PG.StrictLift.inner_product	8903	8937	94
+U	MO27861Skel.Direct.odd_square	18227	18229	58
+U	MO27861Skel.PG.BG.Resolution.equivariant	3749	3749	13
+U	MO27861Skel.Direct.PrimeReduction.sylPi	17188	17198	24
+U	MO27861Skel.Direct.evenOddCop	18266	18270	38
+U	MO27861Skel.PG.StrictLift.Line	8938	8938	46
+U	MO27861Skel.PG.BG.central_line	3696	3711	75
+U	_private.0.MO27861Skel.PG.MullerR1.mr_bdd	2180	2184	65
+U	MO27861Skel.PG.Jordan.scalar_mul	15628	15630	25
+N	MO27861Skel.PG.RankLift.Resolution.casesOn	6208	6215	50
+U	MO27861Skel.PG.maxCost	349	350	78
+U	MO27861Skel.PG.GzStep.period	1274	1274	8
+U	MO27861Skel.PG.gzSecond.mul	1024	1029	71
+U	MO27861Skel.PG.IsNormalMax	359	360	26
+U	MO27861Skel.PG.SC31.BG.log_index_add	12431	12435	74
+N	MO27861Skel.PG.Unique30.Shifts.move	7753	7753	6
+U	MO27861Skel.PG.RankLift.conv_equation	6525	6529	31
+U	MO27861Skel.NdA.coreStep	18537	18558	48
+U	MO27861Skel.PG.BigContra.line_cyclic	10294	10299	84
+U	MO27861Skel.PG.BigCent	361	362	65
+U	MO27861Skel.PG.BG.ComplexPair.augD	3739	3739	6
+U	MO27861Skel.NdA.levelAdd	18398	18404	26
+U	MO27861Skel.PG.BG.Resolution.exactB	3745	3745	8
+U	MO27861Skel.PG.gzGood	1231	1234	35
+U	MO27861Skel.PG.NilReduction.levelCongr	66	71	26
+N	_private.0.MO27861Skel.PG.SC31.BG.qInv_attained	10720	10727	29
+U	MO27861Skel.PG.RankLift.central_hit	5702	5716	34
+U	MO27861Skel.Direct.inverted_shear	16986	16997	42
+U	MO27861Skel.PG.Above30.Cyc.norm_surj	7023	7061	51
+U	MO27861Skel.Direct.PrimeReduction.odd_case	17647	17669	85
+U	MO27861Skel.PG.Jordan.scalar_act	15625	15627	15
+U	MO27861Skel.PG.BG.one_line	5321	5347	43
+U	MO27861Skel.PG.SC31.BG.primeQuotient	10818	10835	55
+U	MO27861Skel.PG.Jordan.dual_noncyclic	15540	15572	64
+U	MO27861Skel.PG.BigOrder31.multiplyTwo	14468	14482	7
+U	MO27861Skel.PG.RankLift.Resolution.mk	6208	6208	20
+U	MO27861Skel.PG.BG.defect	3920	3922	45
+U	MO27861Skel.Direct.product_bound	16730	16743	62
+U	MO27861Skel.PG.RankLift.shifts	5616	5629	44
+U	MO27861Skel.PG.BG.shift_product	5052	5057	79
+N	MO27861Skel.PG.MullerR1.GzStep.rec	2582	2587	35
+U	MO27861Skel.pgroup_case	19232	19237	31
+U	MO27861Skel.PG.BG.fibre_lower	4172	4186	11
+U	MO27861Skel.PG.NilReduction.oddNoncyclic	311	315	34
+U	MO27861Skel.PG.BG.Realizes	5183	5188	57
+U	MO27861Skel.PG.BG.shift_properties	3408	3428	60
+U	MO27861Skel.PG.BG.card_join	3643	3650	36
+U	MO27861Skel.PG.RankLift.ComplexPair	6204	6207	35
+U	MO27861Skel.PG.Jordan.shearAut	15258	15265	91
+U	MO27861Skel.PG.lvFinite	15930	15930	95
+U	MO27861Skel.PG.BigOrder31.bigKernel	13575	13594	71
+N	MO27861Skel.PG.RankLift.Layer.recOn	5819	5829	60
+U	MO27861Skel.PG.Line31.NormOnto	12889	12890	49
+U	MO27861Skel.PG.StrictLift.rank_test	9455	9485	20
+U	MO27861Skel.PG.Unique30.ComplexPair.mk	7984	7984	21
+U	MO27861Skel.PG.NilReduction.fixedShift	184	217	25
+U	MO27861Skel.PG.BG.socle_char	3450	3456	60
+U	MO27861Skel.PG.BigContra.normal_form	10471	10476	47
+U	MO27861Skel.PG.BG.derived_join	5254	5269	39
+U	MO27861Skel.PG.MullerR1.mr_class_two	2159	2178	26
+U	MO27861Skel.PG.RankLift.ComplexPair.augD	6205	6205	6
+N	MO27861Skel.PG.StrictLift.ComplexPair.rec	9439	9442	35
+U	MO27861Skel.PG.Unique30.ScalarClass	7960	7962	54
+U	MO27861Skel.PG.gz_norm	1409	1487	39
+U	MO27861Skel.Direct.oddLevels	18335	18350	12
+U	MO27861Skel.PG.BG.Coeff	3726	3726	71
+U	MO27861Skel.PG.StrictLift.Coordinates.action	9178	9178	8
+U	MO27861Skel.PG.BG.derivative	3923	3932	47
+U	MO27861Skel.Direct.centerComm	16780	16781	71
+U	MO27861Skel.PG.SC31.card_range_mul_ker	12649	12652	55
+U	MO27861Skel.PG.SC31.BG.derivative_bound	11354	11437	30
+U	MO27861Skel.NdA.separate	18636	18667	37
+U	MO27861Skel.NilReduction.sylAutPrimary	16515	16523	55
+U	MO27861Skel.PG.BigOrder31.translate_inj	13724	13725	28
+U	MO27861Skel.PG.Above30.Cyc.bound	6971	6996	31
+U	MO27861Skel.PG.SC31.BG.Shifts	10738	10742	34
+U	MO27861Skel.Direct.innerBit	17945	17964	23
+U	MO27861Skel.PG.Jordan.FixHom	15256	15257	75
+U	MO27861Skel.NdA.noTwo	18915	18942	102
+U	MO27861Skel.PG.Line31.big_line	13383	13399	49
+U	MO27861Skel.PG.Above30.Cyc.norm_functions	6997	7022	47
+U	MO27861Skel.PG.StrictLift.regular_resolution	9623	9630	38
+U	MO27861Skel.PG.Unique30.Col	7971	7971	38
+U	MO27861Skel.PG.Jordan.Cyc.retractEA	14699	14712	46
+U	MO27861Skel.PG.Unique30.orbit_detection	7998	8013	91
+U	MO27861Skel.PG.Jordan.Line	15480	15480	46
+U	MO27861Skel.PG.Jordan.onCenter	15576	15581	53
+U	MO27861Skel.PG.RankLift.Layer.lM	5823	5823	4
+N	MO27861Skel.PG.BG.Layers.recOn	3370	3377	67
+U	MO27861Skel.PG.Unique30.additive_resolution	8083	8113	7
+U	MO27861Skel.PG.MullerR1.gz_complement	3100	3118	49
+U	MO27861Skel.PG.Jordan.central_of_conj_one	15253	15255	61
+U	MO27861Skel.Direct.shearNontrivial	17965	17980	15
+U	MO27861Skel.PG.SC31.BG.ea_join	11011	11023	87
+N	MO27861Skel.PG.Unique30.Shifts.casesOn	7751	7755	34
+U	MO27861Skel.PG.BG.shiftGroup	3387	3407	43
+U	MO27861Skel.PG.Above30.top_line	7385	7417	46
+U	MO27861Skel.PG.BG.injective_realizers	5430	5454	55
+U	MO27861Skel.Direct.extra_of_shift	17890	17903	80
+U	MO27861Skel.PG.BigOrder31.quotientNoncyclic	13664	13685	50
+U	MO27861Skel.PG.RankLift.rankSet_bddAbove	5589	5593	66
+U	MO27861Skel.PG.GzStep.mem	1271	1271	5
+U	MO27861Skel.NdA.core_iso_le	18530	18533	76
+U	MO27861Skel.Direct.PrimeReduction.pCop	17583	17589	50
+U	MO27861Skel.PG.BigOrder31.balancedTwo	14258	14323	32
+U	MO27861Skel.PG.MullerR1.Pair	3156	3157	80
+U	MO27861Skel.PG.BG.Shifts	3378	3382	34
+N	MO27861Skel.PG.Unique30.Resolution.casesOn	7988	7994	50
+U	MO27861Skel.NdA.innerOnQuot	19173	19190	69
+U	MO27861Skel.NdA.hyperNil	18686	18695	37
+U	MO27861Skel.twist_to_odd	18370	18384	47
+N	MO27861Skel.PG.SC31.BG.Resolution.recOn	11102	11109	50
+U	MO27861Skel.PG.gaschutz_core	1900	1907	51
+U	MO27861Skel.PG.StrictLift.shearSpace	9948	9961	56
+U	MO27861Skel.NdA.Core	18514	18514	26
+U	MO27861Skel.PG.BigOrder31.disjointProduct	13942	13951	91
+U	MO27861Skel.PG.Unique30.Shifts.central	7754	7754	9
+U	MO27861Skel.PG.BG.derivative_bound	3994	4077	30
+U	MO27861Skel.PG.NilReduction.pCommute	147	159	49
+U	MO27861Skel.PG.StrictLift.Col	9426	9426	38
+U	MO27861Skel.PG.Unique30.regular_resolution	8115	8136	49
+U	MO27861Skel.PG.Above30.norm_mul	7167	7188	25
+U	MO27861Skel.PG.gz_collect	1043	1060	9
+U	MO27861Skel.PG.StrictLift.Coordinates.unit	9177	9177	6
+U	MO27861Skel.PG.Line31.Cyc.coord	13010	13047	41
+U	MO27861Skel.PG.SC31.BG.shiftGroup	10747	10767	43
+U	MO27861Skel.Direct.levelGroup'	17686	17686	93
+U	MO27861Skel.PG.SC31.BG.Coeff	11086	11086	71
+U	MO27861Skel.PG.MullerR1.mr_dihedral	2401	2413	27
+U	MO27861Skel.PG.const_of_anti	15915	15925	34
+U	MO27861Skel.NdA.directQuot	19069	19092	22
+U	MO27861Skel.PG.BG.line_bound	5243	5253	86
+U	MO27861Skel.PG.BigOrder31.conjKernel	13404	13413	68
+U	MO27861Skel.PG.StrictLift.con	9487	9491	67
+U	MO27861Skel.L_two	19220	19221	52
+U	MO27861Skel.PG.BG.Layers.knle	3376	3376	6
+U	MO27861Skel.PG.SC31.BG.socle_char	10810	10816	60
+U	MO27861Skel.PG.Jordan.Cyc.lift_fixed	14852	14885	52
+U	MO27861Skel.PG.BigContra.quotient_line	10250	10259	87
+U	MO27861Skel.PG.RankLift.ComplexPair.augB	6206	6206	6
+U	MO27861Skel.PG.sle_frat	15873	15890	7
+N	MO27861Skel.PG.StrictLift.Coordinates.casesOn	9172	9179	67
+U	MO27861Skel.PG.Line31.comap_card	13359	13363	83
+U	MO27861Skel.PG.StrictLift.ScalarClass	9161	9163	54
+U	MO27861Skel.PG.BG.Coordinates.zero	4224	4224	6
+U	MO27861Skel.Direct.small_back	16727	16729	68
+U	MO27861Skel.PG.SC31.BG.derivative	11283	11292	47
+U	MO27861Skel.PG.BigContra.power_lift	10577	10623	86
+U	MO27861Skel.PG.BG.ea_join	3651	3663	87
+U	MO27861Skel.Direct.blocks	16748	16779	54
+U	MO27861Skel.PG.BG.Resolution.inj	3747	3747	5
+U	MO27861Skel.Direct.action	16824	16827	29
+U	MO27861Skel.PG.Jordan.Cyc.fixed	14713	14717	51
+U	MO27861Skel.PG.Above30.norm_conjugacy	7189	7242	34
+N	MO27861Skel.PG.BG.Coordinates.recOn	4222	4226	67
+U	MO27861Skel.NdA.Sh	18737	18737	68
+U	MO27861Skel.PG.MullerR1.gzSecond	2454	2454	79
+U	MO27861Skel.NdA.coreProjection	18565	18579	73
+U	MO27861Skel.PG.SC31.BG.obstruction	11092	11094	36
+U	MO27861Skel.PG.StrictLift.layer_exists	9098	9159	76
+U	MO27861Skel.PG.BG.Resolution.constantsB	3744	3744	12
+U	MO27861Skel.PG.MullerR1.gz_displace	2699	2703	42
+U	MO27861Skel.PG.Line31.cocycle_count	13209	13247	33
+U	MO27861Skel.PG.SC31.BG.Fibre	11077	11080	56
+U	MO27861Skel.PG.BigOrder31.translate_central	13767	13781	55
+U	MO27861Skel.PG.SC31.BG.defect_const	11293	11297	25
+U	MO27861Skel.PG.Above30.central_line	7316	7334	77
+U	MO27861Skel.PG.gz_central_hit	1157	1166	35
+U	MO27861Skel.PG.StrictLift.embed_regular	9532	9561	71
+U	MO27861Skel.PG.StrictLift.conv	9431	9432	22
+U	_private.0.MO27861Skel.PG.Unique30.rankSet_bddAbove	7744	7748	66
+U	MO27861Skel.PG.gzTurn_pres	1629	1635	7
+U	MO27861Skel.PG.RankLift.solution_of_lift	6602	6641	43
+U	MO27861Skel.Direct.pull_conj	16710	16726	58
+U	MO27861Skel.PG.StrictLift.shifts_elem	8866	8888	65
+U	MO27861Skel.PG.RankLift.Coordinates.mk	5907	5907	21
+U	MO27861Skel.PG.StrictLift.Resolution.vanish	9675	9676	44
+U	MO27861Skel.PG.split_central	472	489	78
+U	MO27861Skel.PG.OppositeShears.cyclic_pi	370	389	50
+U	MO27861Skel.PG.BigOrder31.commOfElementary	13887	13888	94
+U	MO27861Skel.PG.Jordan.shifts_normal	15290	15299	55
+U	MO27861Skel.PG.BG.normal_generation	3570	3581	59
+U	MO27861Skel.PG.BigOrder31.upstairsLe	13559	13562	73
+U	MO27861Skel.PG.uniq_above	7716	7738	49
+U	MO27861Skel.PG.BigOrder31.primeCoatom	13686	13697	51
+U	MO27861Skel.PG.SC31.BG.shift_count	12522	12542	51
+U	MO27861Skel.PG.SC31.BG.fibre_bound	11695	11773	60
+U	MO27861Skel.PG.SC31.BG.layer_comm	12107	12109	38
+U	MO27861Skel.PG.SC31.BG.obsRank	11095	11097	63
+U	MO27861Skel.PG.BigOrder31.innerImageCount	14002	14014	9
+U	MO27861Skel.NdA.core_bound	18525	18529	77
+U	MO27861Skel.PG.StrictLift.maximum_exists	8801	8804	45
+U	MO27861Skel.PG.Unique30.hyperplane	8682	8693	35
+U	MO27861Skel.PG.SC31.BG.translate	11161	11165	22
+U	MO27861Skel.PG.RankLift.additive_resolution	6305	6339	7
+U	MO27861Skel.PG.gz_swap_count	1376	1385	57
+U	MO27861Skel.PG.RankLift.orbit_detection	6219	6234	91
+U	MO27861Skel.PG.Above30.central_vector	7624	7639	49
+U	MO27861Skel.PG.Unique30.idx_pos	7945	7949	19
+U	MO27861Skel.PG.Above30.Cyc.action_kill	6856	6862	41
+U	MO27861Skel.PG.RankLift.Col	6191	6191	38
+U	MO27861Skel.PG.BG.many_lines	5540	5555	62
+U	MO27861Skel.PG.BigOrder31.translationCount	13726	13739	64
+U	MO27861Skel.PG.gz_cpow	1017	1021	30
+U	MO27861Skel.PG.BG.layers_exist	3582	3625	21
+U	MO27861Skel.Direct.growth	17821	17873	58
+U	MO27861Skel.PG.Unique30.Resolution.mul	7993	7993	5
+U	MO27861Skel.PG.StrictLift.fixed_kernel	9513	9530	86
+U	MO27861Skel.Direct.PrimeReduction.oddNoncyclic	17394	17398	34
+U	MO27861Skel.PG.Unique30.defect_injective	8193	8234	53
+N	MO27861Skel.PG.SC31.BG.Realizes.casesOn	12543	12548	57
+U	MO27861Skel.PG.RankLift.ScalarClass	5896	5898	54
+U	MO27861Skel.PG.SC31.BG.choose_character	12260	12270	93
+U	MO27861Skel.NilReduction.levelCycle	16168	16171	34
+U	MO27861Skel.PG.BG.Layers.kn	3374	3374	4
+U	MO27861Skel.PG.SC31.BG.ComplexPair.augB	11100	11100	6
+U	MO27861Skel.PG.SC31.BG.layer_le	11038	11042	56
+U	MO27861Skel.PG.SC31.BG.Shifts.fixK	10742	10742	6
+U	MO27861Skel.PG.BigOrder31.shiftsElem	13525	13541	61
+U	MO27861Skel.PG.SC31.char_of_unique	12614	12630	42
+U	MO27861Skel.PG.SC31.BG.separating_plane	12067	12106	69
+U	MO27861Skel.PG.Unique30.Shifts.elem	7752	7752	6
+U	MO27861Skel.Direct.oddOrdinary	18306	18324	68
+U	MO27861Skel.PG.Jordan.Cyc.embed	14718	14755	61
+U	MO27861Skel.PG.le_centralizer	15860	15861	66
+U	MO27861Skel.PG.RankLift.conv_translate	6424	6428	29
+U	MO27861Skel.PG.SC31.BG.shift_normal	10789	10806	80
+U	MO27861Skel.Direct.PrimeReduction.bound_step	17467	17522	9
+U	MO27861Skel.NilReduction.primeQuotient	16277	16293	55
+U	MO27861Skel.PG.StrictLift.enhanced_of_module	9184	9229	54
+U	MO27861Skel.PG.StrictLift.combine_injective	10030	10037	47
+U	MO27861Skel.PG.RankLift.Layer.index	5828	5828	7
+U	MO27861Skel.PG.ZExpStep.shear	572	586	62
+N	MO27861Skel.PG.StrictLift.Resolution.casesOn	9443	9450	50
+U	MO27861Skel.PG.CenterElem.displacement	752	763	37
+U	MO27861Skel.PG.Line31.central_line	13364	13382	77
+U	MO27861Skel.PG.StrictLift.rank_mono_strong	9887	9902	46
+U	MO27861Skel.PG.Above30.cocycle_count	7063	7101	33
+U	MO27861Skel.PG.SC31.BG.Coordinates.zero	11584	11584	6
+U	MO27861Skel.PG.MullerR1.mr_autPow	2052	2057	89
+U	MO27861Skel.PG.ZElem	356	356	74
+U	MO27861Skel.PG.StrictLift.lift_potential	9775	9793	24
+U	MO27861Skel.PG.Jordan.index_count	15304	15318	6
+N	MO27861Skel.PG.SC31.BG.Coordinates.recOn	11582	11586	67
+U	MO27861Skel.PG.SC31.BG.Resolution.inj	11107	11107	5
+U	MO27861Skel.PG.BG.pow_index	3683	3688	32
+U	MO27861Skel.PG.RankLift.invariant_hyperplane	5725	5770	83
+U	MO27861Skel.PG.BG.displacement_mul	3383	3386	61
+U	MO27861Skel.PG.Unique30.inn	7750	7750	66
+N	MO27861Skel.PG.BG.Resolution.recOn	3742	3749	50
+U	MO27861Skel.NilReduction.autPow	16308	16313	89
+U	MO27861Skel.PG.BG.single_obstruction	4752	4777	23
+U	MO27861Skel.PG.BG.Layers.ln	3373	3373	4
+U	MO27861Skel.PG.RankLift.obstruction_bound	6560	6573	28
+U	MO27861Skel.PG.StrictLift.solutions_bound	9386	9425	27
+U	MO27861Skel.PG.BigOrder31.separateLinear	13953	13966	32
+U	MO27861Skel.PG.StrictLift.character_onto	8957	8965	37
+U	MO27861Skel.PG.NilReduction.levelAdd	72	78	26
+U	MO27861Skel.PG.StrictLift.strict_transport	10086	10113	22
+U	MO27861Skel.PG.Unique30.potential_const	8179	8185	9
+U	MO27861Skel.PG.SC31.BG.Shifts.central	10741	10741	9
+N	MO27861Skel.PG.Unique30.Coordinates.casesOn	8441	8445	67
+U	MO27861Skel.PG.SC31.BG.auto_max	10993	10997	24
+U	MO27861Skel.Direct.PrimeReduction.fixedShift	17267	17300	25
+N	MO27861Skel.NdA.levelCongr	18392	18397	26
+N	MO27861Skel.PG.SC31.BG.Realizes.move	12546	12546	6
+U	MO27861Skel.PG.MullerR1.gz_enlarge	2481	2503	38
+U	MO27861Skel.PG.Unique30.ComplexPair	7984	7987	35
+U	MO27861Skel.Direct.ea_rigid	17715	17740	43
+U	MO27861Skel.PG.Unique30.Coordinates.unit	8444	8444	6
+U	MO27861Skel.PG.sCard_eq	15871	15872	88
+U	MO27861Skel.PG.RankLift.card_bound	5598	5607	57
+U	MO27861Skel.Direct.joint	18191	18196	51
+U	MO27861Skel.PG.Jordan.big_line	15209	15225	49
+U	MO27861Skel.PG.Above30.fixedPart	6741	6742	42
+U	MO27861Skel.PG.SC31.BG.inn	10729	10729	66
+U	MO27861Skel.PG.BG.restriction_bound	5146	5161	81
+U	MO27861Skel.PG.GzStep.back	1366	1375	11
+U	MO27861Skel.PG.CenterElem.fixedLine	799	813	49
+U	MO27861Skel.PG.Above30.shift_elem	7289	7310	57
+U	MO27861Skel.PG.BG.evaluation_bound	5076	5107	35
+U	MO27861Skel.PG.BG.Resolution.power	3899	3908	31
+U	MO27861Skel.PG.StrictLift.rank_congr	8828	8830	57
+N	MO27861Skel.PG.SC31.BG.Layers.recOn	10730	10737	67
+U	MO27861Skel.PG.BigContra.max_contains	10158	10192	76
+U	MO27861Skel.Direct.binary_prod	17713	17714	37
+U	MO27861Skel.PG.gz_fix	1022	1023	67
+U	MO27861Skel.PG.BigOrder31.basisQuotient	13848	13868	86
+U	MO27861Skel.PG.Unique30.Resolution.exactD	7991	7991	8
+U	MO27861Skel.PG.Unique30.Coordinates.mk	8441	8441	21
+U	MO27861Skel.PG.cyclic_aut_card	15821	15824	44
+U	MO27861Skel.PG.SC31.BG.ComplexPair	11098	11101	35
+U	MO27861Skel.PG.MullerR1.gz_lift	2801	2875	59
+N	MO27861Skel.PG.GzStep.recOn	1269	1274	35
+N	MO27861Skel.PG.StrictLift.Coordinates.rec	9172	9179	67
+U	MO27861Skel.PG.BG.Coordinates.factor	4226	4226	8
+U	MO27861Skel.PG.BigOrder31.centerElementary	13906	13908	45
+U	MO27861Skel.PG.MullerR1.gz_compare	3052	3099	21
+U	MO27861Skel.PG.StrictLift.FixesCharacters	8889	8891	31
+U	MO27861Skel.PG.BG.not_central	4979	5030	61
+U	MO27861Skel.PG.gz_autPow	971	976	89
+U	MO27861Skel.PG.BG.orbit_embedding	3770	3800	27
+U	MO27861Skel.PG.gzSecond.central	1036	1042	79
+N	MO27861Skel.PG.Unique30.Resolution.rec	7988	7994	50
+U	MO27861Skel.PG.StrictLift.Resolution.mk	9443	9443	20
+N	MO27861Skel.PG.StrictLift.Layer.recOn	9084	9094	60
+U	MO27861Skel.PG.BG.shift_of_cocycle	4303	4334	63
+U	MO27861Skel.NilReduction.autPrimary	16463	16477	36
+U	MO27861Skel.PG.SC31.BG.potential_const	11298	11304	9
+U	MO27861Skel.PG.BG.replace_cost	5397	5429	44
+N	MO27861Skel.PG.MullerR1.GzStep.recOn	2582	2587	35
+U	MO27861Skel.Direct.splitNil	18135	18157	50
+U	MO27861Skel.PG.BigOrder31.shiftAct	13518	13524	7
+U	MO27861Skel.PG.BigContra.generator_acts	10485	10498	56
+U	MO27861Skel.PG.BG.potential_diff	3911	3917	52
+U	MO27861Skel.Direct.triangular	16851	16869	32
+U	MO27861Skel.PG.BG.instFiniteFibre	3721	3724	16
+U	MO27861Skel.PG.BigOrder31.rangeCount	13421	13424	60
+U	MO27861Skel.PG.q_mono	5559	5584	23
+U	MO27861Skel.NdA.complete	19191	19207	32
+U	MO27861Skel.PG.StrictLift.enhanced_witness	9692	9721	22
+U	MO27861Skel.PG.BG.shift_saturation	4431	4460	80
+U	MO27861Skel.PG.Line31.Cyc.bound	13117	13142	31
+U	MO27861Skel.NdA.conj_inj	18679	18685	29
+U	MO27861Skel.PG.Jordan.shift_elem	15163	15184	57
+U	MO27861Skel.PG.BigOrder31.translate_base	13740	13766	43
+U	MO27861Skel.PG.BigContra.comap_card	10215	10219	83
+U	MO27861Skel.NdA.Pr	18448	18448	50
+U	MO27861Skel.PG.BigOrder31.full	13516	13516	49
+U	MO27861Skel.PG.Above30.big_line	7335	7351	49
+U	MO27861Skel.PG.Line31.Cyc.norm_functions	13143	13168	47
+U	MO27861Skel.PG.CenterElem.preserveLine	764	798	12
+U	MO27861Skel.NdA.Good	18743	18745	59
+U	MO27861Skel.PG.Unique30.card_index	7862	7863	75
+U	MO27861Skel.PG.StrictLift.Layer.nNorm	9089	9089	7
+U	MO27861Skel.NilReduction.pCommute	16294	16306	49
+U	MO27861Skel.PG.SC31.BG.s_gt_one	12290	12301	44
+U	MO27861Skel.PG.BigOrder31.Balance.columns	14143	14173	65
+N	MO27861Skel.PG.RankLift.ComplexPair.casesOn	6204	6207	35
+U	MO27861Skel.PG.MullerR1.mr_top_of_index	2020	2031	45
+U	_private.0.MO27861Skel.PG.qInv_attained	498	505	29
+U	MO27861Skel.PG.Unique30.plane_compare	8706	8740	72
+U	MO27861Skel.PG.Unique30.card_inf_index	7864	7866	54
+U	MO27861Skel.PG.StrictLift.span_of_prime_index	9036	9047	67
+U	MO27861Skel.PG.Above30.inner_shift	7590	7594	78
+U	MO27861Skel.Direct.tiny	18034	18058	6
+N	MO27861Skel.PG.RankLift.Layer.rec	5819	5829	60
+U	MO27861Skel.PG.MullerR1.GzStep.back	2679	2688	11
+U	MO27861Skel.PG.Unique30.Resolution.equivariant	7994	7994	13
+U	MO27861Skel.PG.RankLift.Resolution.inj	6213	6213	5
+N	MO27861Skel.PG.BG.Realizes.casesOn	5183	5188	57
+U	MO27861Skel.Direct.CTwo	17741	17741	38
+U	MO27861Skel.PG.BigOrder31.trivialCocycles	14324	14325	71
+U	MO27861Skel.NdA.Cp	18517	18517	44
+U	MO27861Skel.PG.StrictLift.rank_sub	8822	8827	62
+U	MO27861Skel.Direct.Next	16828	16828	80
+U	MO27861Skel.PG.Jordan.Cyc.norm_functions	14947	14972	47
+U	MO27861Skel.NilReduction.levelGroup	16132	16133	15
+U	MO27861Skel.PG.BG.inn_ea	5046	5051	38
+U	MO27861Skel.PG.BG.conj_comm	4918	4925	70
+U	MO27861Skel.PG.BG.Shifts.move	3380	3380	6
+U	MO27861Skel.PG.Jordan.Cyc.bound	14921	14946	31
+U	MO27861Skel.PG.Unique30.ComplexPair.augD	7985	7985	6
+U	MO27861Skel.PG.BG.affine_lift	4079	4091	24
+U	MO27861Skel.PG.Unique30.Resolution.exactB	7990	7990	8
+U	MO27861Skel.PG.StrictLift.potential_diff	9768	9774	52
+U	MO27861Skel.PG.SC31.BG.card_index	10998	10999	75
+U	MO27861Skel.PG.RankLift.ComplexPair.mk	6204	6204	21
+U	MO27861Skel.PG.Jordan.mr_center_map	15526	15530	37
+U	MO27861Skel.PG.Jordan.cocycle_count	15013	15051	33
+U	MO27861Skel.PG.SC31.BG.card_inf_index	11000	11002	54
+U	MO27861Skel.PG.BG.retractEA	4416	4429	46
+U	MO27861Skel.PG.BigOrder31.elementaryKernel	13967	13984	77
+U	MO27861Skel.PG.BigOrder31.normalMeets	13563	13574	61
+U	MO27861Skel.PG.BigContra.rank_bound	10147	10157	42
+U	MO27861Skel.OnCycle	51	55	35
+U	MO27861Skel.PG.StrictLift.Boundary	9656	9657	56
+U	MO27861Skel.PG.Above30.Cyc.retractEA	6749	6762	46
+U	MO27861Skel.PG.RankLift.first_order_bound	6455	6491	48
+U	MO27861Skel.PG.RankLift.as_coeff	6295	6304	53
+U	MO27861Skel.PG.RankLift.cocycle_shift	6111	6150	60
+U	MO27861Skel.PG.BG.Realizes.mk	5183	5183	18
+U	MO27861Skel.R_nil	16682	16696	93
+U	MO27861Skel.PG.Unique30.s_gt_one	7921	7932	44
+U	MO27861Skel.NdA.directAut	19132	19172	42
+U	MO27861Skel.PG.BigContra.torsion_centralizes	10372	10393	52
+U	MO27861Skel.PG.RankLift.Resolution	6208	6215	50
+U	MO27861Skel.PG.Jordan.tensor_bound	15644	15708	75
+U	MO27861Skel.PG.StrictLift.Coordinates.trivial	9175	9175	9
+U	MO27861Skel.PG.RankLift.linear_cost	6365	6397	32
+U	MO27861Skel.PG.SC31.BG.Realizes.le	12544	12544	4
+U	MO27861Skel.PG.RankLift.Enhanced	5899	5903	80
+U	MO27861Skel.Direct.largest	17689	17696	103
+U	MO27861Skel.PG.RankLift.Layer.lK	5822	5822	4
+U	MO27861Skel.PG.SC31.BG.solution_of_lift	11452	11491	8
+U	MO27861Skel.PG.gz_finish	1129	1133	27
+U	MO27861Skel.PG.Unique30.max_contains	7897	7901	66
+N	MO27861Skel.PG.SC31.BG.ComplexPair.rec	11098	11101	35
+N	MO27861Skel.PG.SC31.BG.Shifts.recOn	10738	10742	34
+U	MO27861Skel.PG.BigOrder31.boundary	14407	14426	53
+U	MO27861Skel.PG.BigContra.inner_kernel	10404	10453	59
+N	MO27861Skel.PG.BG.Shifts.casesOn	3378	3382	34
+U	MO27861Skel.PG.ZExpStep.fixesLine	587	610	54
+U	MO27861Skel.PG.BG.ComplexPair.mk	3738	3738	21
+U	MO27861Skel.PG.OppositeShears.noncomm	402	417	11
+U	MO27861Skel.PG.RankLift.obsRank	6201	6203	63
+U	MO27861Skel.NdA.center_quo	18740	18741	88
+U	MO27861Skel.Direct.dualBit	18027	18033	51
+U	MO27861Skel.PG.SC31.eq5	12746	12799	62
+U	MO27861Skel.PG.BigContra.fixes	10125	10134	39
+U	MO27861Skel.PG.BG.lift_count	4132	4171	94
+U	MO27861Skel.Direct.cardCTwo	17742	17744	23
+U	MO27861Skel.PG.Above30.inner_comm	7377	7384	61
+U	OMA.S_mo_27861.tower	17	22	41
+U	MO27861Skel.PG.BG.Layers	3370	3377	67
+U	MO27861Skel.PG.RankLift.obstruction	6198	6200	36
+U	MO27861Skel.NilReduction.noBad	16628	16649	7
+U	MO27861Skel.PG.RankLift.Resolution.vanish	6513	6514	44
+U	MO27861Skel.NdA.residualNil	19001	19007	9
+U	MO27861Skel.PG.gz_step	1326	1365	27
+U	MO27861Skel.PG.Unique30.scalar_add	8437	8440	52
+U	MO27861Skel.PG.BigOrder31.centralSectionBound	13614	13635	36
+U	MO27861Skel.PG.SC31.BG.conj_kernel	12271	12277	77
+U	MO27861Skel.PG.Unique30.twist	8159	8160	71
+U	MO27861Skel.PG.BigContra.nested_powers	10260	10293	71
+U	MO27861Skel.PG.Line31.Cyc.act_mul	12974	12979	31
+U	MO27861Skel.PG.RankLift.Resolution.constB	6210	6210	8
+U	MO27861Skel.PG.Jordan.Cyc.norm_surj	14973	15011	51
+U	MO27861Skel.PG.Unique30.shifts_comm	7917	7920	46
+U	MO27861Skel.Direct.step_nil	17033	17038	35
+U	MO27861Skel.Direct.abel_tiny	18059	18085	62
+U	MO27861Skel.PG.StrictLift.Coordinates.onto	9174	9174	6
+U	MO27861Skel.Direct.PrimeReduction.coordEq	17133	17152	91
+U	MO27861Skel.PG.BigContra.second_center	10308	10341	58
+U	MO27861Skel.PG.StrictLift.centralizer_bound	9048	9053	72
+U	MO27861Skel.PG.StrictLift.elem_range	8892	8902	66
+U	MO27861Skel.PG.Unique30.Shifts	7751	7755	34
+U	MO27861Skel.PG.OppositeShears.maps	390	401	14
+U	MO27861Skel.PG.Unique30.ea_join	7875	7887	87
+U	MO27861Skel.NdA.quo_one	18520	18520	81
+U	MO27861Skel.PG.zExp_congr	15858	15859	57
+U	MO27861Skel.PG.gzB_normal	1605	1610	79
+U	MO27861Skel.PG.gz_good	1235	1268	90
+U	MO27861Skel.Direct.cancel	16820	16823	11
+U	MO27861Skel.PG.gz_maximal	1167	1230	56
+U	MO27861Skel.Direct.reduce	17066	17079	98
+U	MO27861Skel.PG.BG.regular_resolution	3874	3895	49
+U	MO27861Skel.PG.Jordan.central_line	15190	15208	77
+U	MO27861Skel.PG.MullerR1.gz_cross	2704	2721	65
+U	MO27861Skel.PG.SC31.BG.Layers.ln	10733	10733	4
+U	MO27861Skel.PG.normal_max_of_q_zero	528	541	16
+U	MO27861Skel.Direct.untwist	16998	17018	68
+U	MO27861Skel.PG.SC31.BG.ScalarClass	11074	11076	54
+U	MO27861Skel.Direct.small_level	17023	17026	40
+U	MO27861Skel.PG.MullerR1.mr_key	2058	2155	27
+U	MO27861Skel.NilReduction.Syl	16250	16250	91
+U	MO27861Skel.PG.Jordan.vanishing	15481	15485	76
+U	MO27861Skel.PG.SC31.BG.ComplexPair.zero	11101	11101	6
+U	MO27861Skel.PG.gzSecond.pow	1032	1035	47
+U	MO27861Skel.PG.SC31.BG.Resolution.toComplexPair	11102	11109	50
+U	MO27861Skel.PG.MullerR1.gz_cyclic	3119	3153	43
+U	MO27861Skel.PG.SC31.BG.orbit_detection	11113	11128	91
+N	MO27861Skel.PG.SC31.BG.Shifts.rec	10738	10742	34
+U	MO27861Skel.PG.MullerR1.mr_elem_coatom	2193	2225	27
+U	MO27861Skel.NdA.centralPrime	18696	18733	62
+U	MO27861Skel.PG.Jordan.equiv_of_mem_sup	15319	15350	14
+U	MO27861Skel.PG.SC31.BG.additive_resolution	11199	11232	7
+U	MO27861Skel.PG.RankLift.translate	6267	6271	22
+N	MO27861Skel.PG.SC31.BG.ComplexPair.recOn	11098	11101	35
+U	MO27861Skel.PG.SC31.elementary_quotient	12680	12700	38
+U	MO27861Skel.PG.SC31.BG.Col	11085	11085	38
+U	MO27861Skel.PG.Jordan.char_of_unique	15273	15289	42
+U	MO27861Skel.PG.Unique30.Shifts.mk	7751	7751	16
+U	MO27861Skel.PG.Unique30.realizer_bound	8694	8705	78
+U	MO27861Skel.NdA.sylPi	18449	18459	24
+U	MO27861Skel.PG.BG.q_le_derived	5270	5275	75
+U	MO27861Skel.PG.StrictLift.Coeff	9427	9427	71
+U	MO27861Skel.PG.BigOrder31.imageCount	13429	13437	9
+U	MO27861Skel.PG.Line31.Cyc.retractEA	12895	12908	46
+U	MO27861Skel.PG.Unique30.derivative_bound	8235	8296	30
+N	MO27861Skel.PG.Unique30.ComplexPair.casesOn	7984	7987	35
+U	MO27861Skel.PG.MullerR1.mr_coatom_hom	1931	1970	34
+U	MO27861Skel.PG.BG.saturated_obstruction	4778	4870	71
+N	MO27861Skel.PG.RankLift.Layer.casesOn	5819	5829	60
+U	MO27861Skel.PG.BigContra.cyclic_from_lines	10342	10356	79
+U	MO27861Skel.PG.sCard	354	355	46
+U	MO27861Skel.PG.SC31.BG.restrictions	12468	12505	97
+U	MO27861Skel.PG.noDrop_selfCentralizing	12836	12864	11
+U	MO27861Skel.PG.Above30.Cyc.act_one	6834	6838	26
+U	MO27861Skel.PG.Line31.Cyc.ev	13082	13085	28
+U	MO27861Skel.PG.SC31.BG.shift_compare	12423	12430	29
+U	MO27861Skel.PG.jordan_center	15764	15817	30
+U	MO27861Skel.PG.SC31.BG.conv	11090	11091	22
+U	MO27861Skel.PG.RankLift.Resolution.power	6515	6524	31
+U	MO27861Skel.NdA.autCycle	18409	18425	59
+U	MO27861Skel.PG.NilReduction.autPrimary	316	330	36
+U	MO27861Skel.NilReduction.coordEq	16197	16216	91
+U	MO27861Skel.PG.RankLift.Coordinates.action	5913	5913	8
+U	MO27861Skel.PG.gz_compare	1739	1786	21
+U	MO27861Skel.PG.SC31.BG.contracted	11821	11862	6
+U	MO27861Skel.PG.BigContra.central_of_conj_one	10401	10403	61
+U	MO27861Skel.PG.StrictLift.Resolution.exactB	9446	9446	8
+U	_private.0.MO27861Skel.PG.BG.qInv_attained	3360	3367	29
+U	MO27861Skel.PG.gz_split	1806	1832	13
+N	MO27861Skel.PG.MullerR1.gzSecond.pow	2470	2473	47
+N	MO27861Skel.PG.BG.Realizes.rec	5183	5188	57
+U	MO27861Skel.PG.StrictLift.ComplexPair.augD	9440	9440	6
+U	MO27861Skel.PG.center_elem_step	815	835	42
+U	MO27861Skel.PG.BigContra.central_power	10477	10484	64
+U	MO27861Skel.PG.SC31.BG.twoChars	12302	12338	45
+U	MO27861Skel.PG.SC31.BG.coordinates	11587	11662	17
+U	MO27861Skel.PG.Above30.impossible_lift	7697	7709	71
+U	MO27861Skel.PG.gz_lift	1488	1562	59
+U	MO27861Skel.PG.Line31.max_contains	13324	13358	76
+U	MO27861Skel.PG.StrictLift.obsRank	9436	9438	63
+U	MO27861Skel.PG.RankLift.extra_coordinates	5951	6043	54
+U	MO27861Skel.NdA.res	18513	18513	86
+U	MO27861Skel.PG.big_contra	10676	10708	71
+U	MO27861Skel.PG.StrictLift.next_regular	9562	9596	29
+U	MO27861Skel.PG.Edge	366	367	96
+N	MO27861Skel.PG.RankLift.ComplexPair.rec	6204	6207	35
+U	MO27861Skel.PG.Line31.Cyc.action	12985	12997	57
+U	MO27861Skel.PG.CenterElem.primeQuotient	734	751	55
+U	MO27861Skel.L_nondirect	19229	19231	31
+U	MO27861Skel.PG.BG.restricted_scalar	4543	4578	36
+U	MO27861Skel.Direct.PrimeReduction.Syl	17186	17186	91
+U	MO27861Skel.PG.BigOrder31.manyHom	13889	13897	22
+U	MO27861Skel.PG.MullerR1.gz_fix	2460	2461	67
+U	MO27861Skel.PG.SC31.BG.Realizes.large	12548	12548	7
+U	MO27861Skel.PG.SC31.BG.affine_count	11548	11577	56
+U	MO27861Skel.PG.StrictLift.obstruction	9433	9435	36
+U	MO27861Skel.PG.lvFix	16016	16017	36
+U	MO27861Skel.PG.SC31.BG.lifted_obstruction	12231	12259	102
+U	MO27861Skel.PG.BigOrder31.dropIndex	14626	14643	83
+U	MO27861Skel.NilReduction.levelNil	16185	16194	56
+U	MO27861Skel.PG.BG.twoChars	4942	4978	45
+U	MO27861Skel.Direct.splitEquiv	18179	18190	6
+U	MO27861Skel.PG.BG.coordinates	4227	4302	17
+U	MO27861Skel.PG.BG.restrictions	5108	5145	97
+U	MO27861Skel.Direct.PrimeReduction.sylBig	17462	17466	90
+U	MO27861Skel.Direct.oddStep	18325	18334	36
+U	MO27861Skel.PG.Jordan.index_p_gen	15375	15400	53
+U	MO27861Skel.Direct.Loop	17027	17027	70
+U	MO27861Skel.PG.Jordan.jordan_count	15710	15760	53
+U	MO27861Skel.PG.gz_fixed	1636	1680	89
+U	MO27861Skel.PG.Unique30.defect_const	8174	8178	25
+U	MO27861Skel.PG.RankLift.scalar_add	5915	5918	52
+U	MO27861Skel.PG.gz_descent	1727	1738	68
+U	MO27861Skel.PG.Unique30.fibre_bound	8554	8629	60
+U	MO27861Skel.PG.RankLift.Layer.mN	5820	5820	4
+U	MO27861Skel.R_direct	17671	17680	44
+U	MO27861Skel.NilReduction.sylAutPi	16263	16273	34
+U	MO27861Skel.PG.RankLift.Layer.central	5827	5827	9
+U	MO27861Skel.PG.Jordan.maps_large	15631	15643	22
+U	MO27861Skel.PG.RankLift.Resolution.toComplexPair	6208	6215	50
+U	MO27861Skel.NilReduction.levelShift	16147	16150	22
+U	MO27861Skel.PG.Unique30.obstruction	7978	7980	36
+N	MO27861Skel.PG.RankLift.Coordinates.casesOn	5907	5914	67
+U	MO27861Skel.Direct.kerCopy	17788	17820	68
+U	MO27861Skel.PG.RankLift.quotient_layer_size	5717	5724	91
+U	MO27861Skel.PG.elemAb_map	15828	15834	37
+N	MO27861Skel.PG.BG.MinCover.recOn	5348	5351	76
+U	MO27861Skel.PG.StrictLift.solutions_lower	9869	9885	73
+U	MO27861Skel.PG.ZExpStep.primeQuotient	547	563	55
+U	MO27861Skel.PG.RankLift.Layer	5819	5829	60
+U	MO27861Skel.PG.SC31.BG.saturated_obstruction	12138	12230	71
+U	MO27861Skel.PG.Unique30.Fibre	7963	7966	56
+U	MO27861Skel.PG.MullerR1.GzStep.mem	2584	2584	5
+U	MO27861Skel.PG.gz_two	1082	1128	66
+U	MO27861Skel.PG.BG.affine_count	4188	4217	56
+U	MO27861Skel.PG.Unique30.obsRank	7981	7983	63
+U	MO27861Skel.PG.RankLift.Layer.kNorm	5825	5825	7
+U	MO27861Skel.PG.BG.lifted_obstruction	4871	4899	102
+U	MO27861Skel.PG.BigOrder31.bigData	13636	13663	84
+U	MO27861Skel.PG.StrictLift.two_characters	9903	9945	45
+U	MO27861Skel.Direct.inner_trivial	17784	17787	70
+U	MO27861Skel.PG.BG.contracted	4461	4502	6
+U	MO27861Skel.PG.BG.Shifts.elem	3379	3379	6
+U	MO27861Skel.PG.qInv	351	352	66
+U	MO27861Skel.NdA.maxGood	18746	18760	103
+U	MO27861Skel.PG.SC31.BG.restricted_scalar	11903	11938	36
+U	MO27861Skel.PG.RankLift.Coordinates.unit	5912	5912	6
+U	MO27861Skel.PG.RankLift.Solutions	5904	5906	65
+U	MO27861Skel.PG.qInv_sub	15849	15854	71
+U	MO27861Skel.PG.StrictLift.ComplexPair.augB	9441	9441	6
+U	MO27861Skel.PG.BG.conv	3730	3731	22
+U	MO27861Skel.PG.BG.shift_compare	5063	5070	29
+U	MO27861Skel.PG.BG.Resolution.mul	3748	3748	5
+U	MO27861Skel.Direct.PrimeReduction.piTower	17590	17625	36
+U	MO27861Skel.PG.Above30.quotient_card	7710	7713	72
+U	MO27861Skel.NilReduction.shear	16315	16329	62
+U	MO27861Skel.PG.zExp	353	353	77
+U	MO27861Skel.PG.SC31.BG.layer_cent	12110	12111	33
+U	MO27861Skel.PG.Above30.Cyc.embed	6768	6805	61
+U	MO27861Skel.NilReduction.badDrop	16588	16605	81
+N	MO27861Skel.PG.SC31.BG.Layers.rec	10730	10737	67
+U	MO27861Skel.PG.BG.inn_normal	5281	5287	62
+U	MO27861Skel.PG.BigContra.inner_fixes	10239	10242	25
+N	MO27861Skel.PG.Unique30.Resolution.recOn	7988	7994	50
+U	MO27861Skel.PG.StrictLift.Coordinates.zero	9176	9176	6
+U	MO27861Skel.PG.Unique30.Resolution	7988	7994	50
+U	MO27861Skel.PG.BG.invariant_section	3476	3569	85
+U	MO27861Skel.PG.Unique30.as_coeff	8073	8082	53
+U	MO27861Skel.PG.gzB	1585	1604	9
+U	MO27861Skel.Direct.PrimeReduction.autPi	17153	17184	60
+U	MO27861Skel.PG.Jordan.Cyc.action_kill	14806	14812	41
+U	MO27861Skel.PG.BigContra.nontrivial_power	10624	10653	49
+U	MO27861Skel.PG.RankLift.vary_translate	6413	6423	69
+U	MO27861Skel.PG.RankLift.Layer.nNorm	5824	5824	7
+N	MO27861Skel.PG.BG.Coordinates.casesOn	4222	4226	67
+U	MO27861Skel.PG.main	16019	16124	64
+N	MO27861Skel.PG.StrictLift.Layer.rec	9084	9094	60
+U	MO27861Skel.Direct.PrimeReduction.cyclic_embed	17433	17442	88
+U	MO27861Skel.PG.comm_of_cyclic	15897	15902	17
+U	MO27861Skel.PG.MullerR1.mr_norm_contra	3260	3308	73
+N	MO27861Skel.PG.SC31.BG.Layers.generate	10737	10737	10
+U	MO27861Skel.PG.RankLift.extension_coordinates	6044	6110	77
+U	MO27861Skel.PG.gz_odd	1061	1081	66
+U	MO27861Skel.PG.StrictLift.Coordinates	9172	9179	67
+U	MO27861Skel.PG.BG.Coordinates.unit	4225	4225	6
+U	MO27861Skel.Direct.separate	18163	18178	57
+N	MO27861Skel.PG.SC31.BG.Resolution.casesOn	11102	11109	50
+N	MO27861Skel.PG.StrictLift.Coordinates.recOn	9172	9179	67
+N	MO27861Skel.PG.GzStep.rec	1269	1274	35
+U	MO27861Skel.PG.SC31.BG.clinear	11305	11311	80
+U	MO27861Skel.PG.MullerR1.mr_pair	3184	3210	84
+U	MO27861Skel.PG.BG.potential	3909	3910	43
+U	MO27861Skel.PG.ZExpStep.autPow	565	570	89
+U	MO27861Skel.NdA.centerComm	18734	18735	71
+U	MO27861Skel.PG.StrictLift.Resolution.inj	9448	9448	5
+U	MO27861Skel.PG.BG.inner_elem	5455	5516	43
+U	MO27861Skel.PG.StrictLift.potential	9766	9767	43
+U	MO27861Skel.PG.MullerR1.mr_realized	3158	3183	80
+U	MO27861Skel.PG.BG.Resolution.exactD	3746	3746	8
+U	MO27861Skel.Direct.binary_card	18024	18026	53
+U	MO27861Skel.PG.BigContra.killed_mem	10394	10399	29
+U	MO27861Skel.PG.BG.Coordinates	4222	4226	67
+U	MO27861Skel.PG.Line31.Cyc.action_kill	13002	13008	41
+U	MO27861Skel.PG.UniqAbove	363	365	58
+U	MO27861Skel.Direct.inverted_central	16968	16985	15
+U	MO27861Skel.Direct.PrimeReduction.oddCommutative	17348	17393	45
+U	MO27861Skel.PG.Unique30.clinear	8186	8192	80
+U	MO27861Skel.PG.SC31.BG.induced_cocycle	11863	11902	23
+U	MO27861Skel.PG.SC31.BG.as_coeff	11189	11198	53
+U	MO27861Skel.PG.BG.inner_size	5517	5539	85
+U	MO27861Skel.PG.MullerR1.mr_split	2226	2297	77
+U	MO27861Skel.PG.BigOrder31.translateSub	13700	13715	92
+U	MO27861Skel.PG.BG.Coordinates.mk	4222	4222	21
+U	MO27861Skel.NdA.conjugates	18560	18564	44
+U	MO27861Skel.PG.Unique30.Resolution.power	8140	8149	31
+U	MO27861Skel.PG.MullerR1.GzStep.period	2587	2587	8
+U	MO27861Skel.PG.SC31.BG.Resolution.mk	11102	11102	20
+N	OMA.S_mo_27861.main	24	31	7
+U	MO27861Skel.PG.NilReduction.nilBack	104	111	43
+U	MO27861Skel.PG.StrictLift.elem_map	8815	8821	37
+N	MO27861Skel.PG.BG.Resolution.rec	3742	3749	50
+N	MO27861Skel.PG.NilReduction.autNoncyclic	331	339	59
+U	MO27861Skel.PG.MullerR1.mr_inn_index	2043	2051	42
+U	MO27861Skel.PG.BG.invariant_closure	5365	5369	66
+U	MO27861Skel.PG.BG.strict_shift	4580	4654	52
+U	MO27861Skel.PG.rank_mono	6712	6715	86
+N	MO27861Skel.PG.SC31.BG.Coordinates.rec	11582	11586	67
+U	MO27861Skel.PG.gz_probe	1868	1899	29
+U	MO27861Skel.PG.StrictLift.elem_prod	8831	8834	83
+U	MO27861Skel.NilReduction.autBinary	16499	16505	54
+U	MO27861Skel.PG.Unique30.Coordinates.factor	8445	8445	8
+U	MO27861Skel.PG.SC31.BG.Resolution	11102	11109	50
+U	MO27861Skel.PG.StrictLift.Layer.lK	9087	9087	4
+U	MO27861Skel.Direct.formula	16870	16894	61
+U	MO27861Skel.PG.BigContra.inner_cosets	10357	10371	60
+U	MO27861Skel.NdA.Level	18389	18389	58
+N	MO27861Skel.PG.SC31.BG.Realizes.recOn	12543	12548	57
+U	MO27861Skel.PG.BG.Shifts.fixK	3382	3382	6
+U	MO27861Skel.L_odd	19222	19224	41
+U	MO27861Skel.PG.Line31.Cyc.cochains	12953	12963	58
+U	MO27861Skel.PG.Unique30.instFiniteFibre	7967	7970	16
+U	MO27861Skel.PG.BigOrder31.shifts	13499	13515	40
+U	MO27861Skel.PG.SC31.BG.Resolution.mul	11108	11108	5
+U	MO27861Skel.PG.SC31.BG.inn_ea	12406	12411	38
+U	MO27861Skel.PG.MullerR1.mr_affine	2337	2399	38
+U	MO27861Skel.PG.SC31.BG.conj_comm	12278	12285	70
+U	MO27861Skel.PG.gz_cross	1391	1408	65
+U	MO27861Skel.Direct.PrimeReduction.autPrimary	17399	17413	36
+U	MO27861Skel.PG.Unique30.ComplexPair.augB	7986	7986	6
+U	MO27861Skel.PG.MullerR1.gz_maximal	2514	2577	56
+U	MO27861Skel.NdA.grow	18815	18898	48
+U	MO27861Skel.PG.RankLift.Coordinates	5907	5914	67
+U	MO27861Skel.PG.BG.Realizes.fix	5185	5185	5
+U	MO27861Skel.PG.BigOrder31.two	14132	14135	58
+U	MO27861Skel.PG.StrictLift.extension_coordinates	9231	9345	17
+U	MO27861Skel.PG.BG.card_index	3638	3639	75
+U	MO27861Skel.PG.MullerR1.gzSecond.central	2474	2480	79
+U	MO27861Skel.PG.Above30.Cyc.lift_fixed	6902	6935	52
+U	MO27861Skel.Direct.pairStep	18288	18305	66
+U	MO27861Skel.PG.Above30.rank_bound	7243	7253	42
+U	MO27861Skel.PG.MullerR1.GzStep.norm	2586	2586	6
+U	MO27861Skel.PG.Above30.shift_normal	7554	7574	27
+U	MO27861Skel.PG.Above30.Cyc.fixed	6763	6767	51
+U	MO27861Skel.PG.maxCost_map	15844	15848	47
+U	MO27861Skel.Direct.level_finite	17060	17065	18
+U	MO27861Skel.PG.gz_cyclic	1833	1867	43
+U	MO27861Skel.PG.conj_range_normal	840	845	44
+U	MO27861Skel.PG.Unique30.potential_diff	8152	8158	52
+U	MO27861Skel.NdA.sectionAut	19093	19131	79
+U	MO27861Skel.PG.SC31.BG.retractEA	11776	11789	46
+U	MO27861Skel.PG.BG.card_inf_index	3640	3642	54
+U	MO27861Skel.NdA.resStep	18590	18625	88
+U	MO27861Skel.PG.SC31.BG.affine_lift	11439	11451	24
+U	MO27861Skel.PG.MullerR1.gzB_normal	2918	2923	79
+U	MO27861Skel.PG.Unique30.inn_ea	7933	7938	38
+U	MO27861Skel.PG.MullerR1.gz_norm	2722	2800	39
+U	MO27861Skel.PG.Unique30.conj_comm	7909	7916	70
+N	MO27861Skel.PG.RankLift.Coordinates.rec	5907	5914	67
+U	MO27861Skel.PG.Above30.Cyc.coord	6864	6901	41
+U	MO27861Skel.PG.BG.s_gt_one	4930	4941	44
+U	MO27861Skel.Direct.PrimeReduction.autPow	17244	17249	89
+U	MO27861Skel.PG.StrictLift.invariant_character	8966	9017	21
+U	MO27861Skel.PG.BigOrder31.elemBound	13462	13471	59
+U	MO27861Skel.PG.gz_complement	1787	1805	49
+U	MO27861Skel.PG.SC31.BG.shift_saturation	11791	11820	80
+U	MO27861Skel.PG.Above30.comap_card	7311	7315	83
+U	MO27861Skel.PG.BigContra.inner_shift	10243	10247	78
+U	MO27861Skel.Direct.pieces	16783	16819	7
+U	MO27861Skel.PG.BigOrder31.upstairs	13517	13517	62
+U	MO27861Skel.PG.SC31.BG.instFiniteFibre	11081	11084	16
+U	MO27861Skel.PG.MullerR1.extraspecial_aut_pgroup	2414	2452	81
+U	MO27861Skel.PG.MullerR1.GzStep.gen	2585	2585	5
+U	MO27861Skel.PG.Unique30.Resolution.vanish	8138	8139	44
+U	MO27861Skel.PG.SC31.BG.potential_diff	11271	11277	52
+U	MO27861Skel.NdA.levelCycle	18426	18429	34
+U	_private.0.MO27861Skel.PG.SC31.BG.rankSet_bddAbove	10715	10719	66
+N	MO27861Skel.PG.RankLift.elem_map	5608	5614	37
+U	MO27861Skel.PG.BigOrder31.fullLower	13607	13613	72
+U	MO27861Skel.PG.Unique30.affine_lift	8298	8310	24
+U	MO27861Skel.PG.RankLift.potential	6574	6575	43
+U	MO27861Skel.PG.SC31.BG.Resolution.constantsB	11104	11104	12
+U	MO27861Skel.PG.BG.MinCover	5348	5351	76
+U	MO27861Skel.PG.Jordan.Cyc.cochains	14757	14767	58
+U	MO27861Skel.NilReduction.fixedShift	16331	16364	25
+U	MO27861Skel.NdA.primeQuotient	18462	18478	55
+U	MO27861Skel.PG.Jordan.max_contains	15128	15162	76
+U	MO27861Skel.Direct.levelGroup	16702	16702	91
+U	MO27861Skel.PG.MullerR1.GzStep.le	2583	2583	4
+U	MO27861Skel.Direct.finiteNext'	17684	17685	12
+U	MO27861Skel.PG.MullerR1.gzGood	2578	2581	35
+U	MO27861Skel.PG.Unique30.lift_count	8351	8390	94
+N	MO27861Skel.PG.StrictLift.Layer.casesOn	9084	9094	60
+U	MO27861Skel.PG.StrictLift.Coordinates.factor	9179	9179	8
+U	MO27861Skel.PG.normal_max_unique	8744	8791	39
+N	MO27861Skel.PG.BG.Coordinates.rec	4222	4226	67
+U	MO27861Skel.Direct.PrimeReduction.levelCycle	17104	17107	34
+U	MO27861Skel.PG.Above30.shifts	6740	6740	51
+U	MO27861Skel.Direct.ea_le	17699	17707	84
+U	MO27861Skel.Direct.Binary	17688	17688	53
+N	MO27861Skel.NilReduction.levelCongr	16134	16139	26
+U	MO27861Skel.PG.BigOrder31.manyHomComm	13874	13886	44
+U	MO27861Skel.PG.RankLift.layer_exists	5833	5894	76
+U	MO27861Skel.PG.BG.socle_elem	3447	3449	38
+U	MO27861Skel.PG.SC31.BG.Resolution.exactD	11106	11106	8
+U	MO27861Skel.PG.BigOrder31.translate	13723	13723	62
+U	MO27861Skel.PG.RankLift.maximum_exists	5594	5597	45
+U	MO27861Skel.PG.BG.scalar_add	4218	4221	52
+N	MO27861Skel.PG.GzStep.casesOn	1269	1274	35
+U	MO27861Skel.PG.Jordan.Cyc.act	14769	14777	83
+U	MO27861Skel.PG.BG.Layers.soc	3371	3371	5
+N	MO27861Skel.PG.SC31.BG.Resolution.rec	11102	11109	50
+U	MO27861Skel.PG.BG.twist	3918	3919	71
+U	MO27861Skel.PG.BigOrder31.torsionAdd	13870	13873	5
+U	MO27861Skel.PG.RankLift.Resolution.exactB	6211	6211	8
+U	MO27861Skel.PG.StrictLift.Resolution.power	9677	9686	31
+U	MO27861Skel.PG.gz_shear	977	991	65
+U	MO27861Skel.Direct.Small	16708	16709	76
+U	MO27861Skel.PG.SC31.BG.Coordinates.mk	11582	11582	21
+U	MO27861Skel.NilReduction.oddNoncyclic	16458	16462	34
+U	MO27861Skel.PG.StrictLift.split_disjoint	10053	10065	25
+U	MO27861Skel.PG.Jordan.Cyc.action_eval	14802	14805	88
+U	MO27861Skel.PG.BG.max_contains	3673	3677	66
+U	MO27861Skel.PG.SC31.BG.prime_step	11049	11055	53
+U	MO27861Skel.Direct.PrimeReduction.primeQuotient	17213	17229	55
+U	MO27861Skel.Direct.lift_shear	16917	16955	12
+U	MO27861Skel.PG.BG.Resolution.mk	3742	3742	20
+U	MO27861Skel.PG.BigOrder31.translateSub_inj	13716	13722	71
+U	MO27861Skel.PG.BG.shifts_comm	4926	4929	46
+U	MO27861Skel.PG.RankLift.shifts_elem	5630	5652	65
+U	MO27861Skel.PG.StrictLift.solution_of_lift	9794	9833	43
+U	MO27861Skel.PG.RankLift.variation	6403	6410	59
+U	MO27861Skel.PG.SC31.BG.size_le	10986	10992	47
+U	MO27861Skel.Direct.PrimeReduction.nil_case	17626	17646	85
+U	_private.0.MO27861Skel.PG.elemAb_normalClosure_of_cost_zero	506	527	43
+U	MO27861Skel.PG.StrictLift.firstOrder_inj	9631	9655	72
+U	MO27861Skel.PG.RankLift.convolution	6398	6402	58
+U	MO27861Skel.PG.p_mul_inn_le	868	893	60
+U	MO27861Skel.Direct.PrimeReduction.extract	17551	17581	27
+U	MO27861Skel.NilReduction.sylCongr	16490	16493	59
+N	MO27861Skel.PG.SC31.BG.Layers.casesOn	10730	10737	67
+U	MO27861Skel.PG.RankLift.conv	6196	6197	22
+U	MO27861Skel.PG.Jordan.Cyc.act_mul	14778	14783	31
+U	MO27861Skel.PG.StrictLift.Layer.mN	9085	9085	4
+N	MO27861Skel.PG.BG.Layers.rec	3370	3377	67
+U	MO27861Skel.PG.StrictLift.ComplexPair.zero	9442	9442	6
+U	MO27861Skel.PG.StrictLift.firstOrder_eq	9503	9511	57
+U	MO27861Skel.Direct.off	18158	18162	82
+U	MO27861Skel.PG.BG.size_le	3626	3632	47
+U	MO27861Skel.PG.SC31.BG.twist	11278	11279	71
+U	MO27861Skel.PG.Unique30.conj_kernel	7902	7908	77
+U	MO27861Skel.PG.NilReduction.oddCommutative	265	310	45
+U	MO27861Skel.Direct.small_aut	18086	18093	83
+U	MO27861Skel.PG.StrictLift.Resolution.toComplexPair	9443	9450	50
+U	MO27861Skel.PG.StrictLift.Layer.kNorm	9090	9090	7
+U	MO27861Skel.Direct.bitHom	17765	17780	30
+U	MO27861Skel.PG.MullerR1.flipLeft	2299	2309	9
+N	MO27861Skel.PG.BG.ComplexPair.casesOn	3738	3741	35
+U	MO27861Skel.PG.Jordan.onDual	15582	15589	21
+U	MO27861Skel.PG.BigContra.shifts	10145	10145	51
+U	MO27861Skel.PG.BG.Shifts.mk	3378	3378	16
+U	MO27861Skel.Direct.PrimeReduction.autNoncyclic	17414	17422	59
+U	MO27861Skel.PG.BigOrder31.productCount	13438	13449	41
+U	MO27861Skel.PG.SC31.BG.shifts_comm	12286	12289	46
+U	MO27861Skel.PG.StrictLift.regular_resolution_linear	9597	9622	49
+U	MO27861Skel.Direct.extra_inner	17904	17944	95
+U	MO27861Skel.Direct.PrimeReduction.nilBack	17108	17115	43
+U	MO27861Skel.PG.RankLift.variation_boundary	6495	6511	93
+U	MO27861Skel.PG.gzTurn	1611	1628	44
+U	MO27861Skel.PG.SC31.BG.max_contains	11033	11037	66
+U	MO27861Skel.Direct.ea_congr	17711	17712	95
+U	MO27861Skel.PG.BG.Layers.generate	3377	3377	10
+U	MO27861Skel.Direct.pair_ea	18230	18238	59
+U	MO27861Skel.PG.Unique30.solution_of_lift	8311	8350	8
+U	MO27861Skel.Direct.PrimeReduction.Pr	17187	17187	50
+U	MO27861Skel.PG.BigOrder31.primeQuotientMax	13787	13809	58
+U	MO27861Skel.PG.BG.Realizes.move	5186	5186	6
+U	MO27861Skel.PG.StrictLift.lift_count	9834	9868	94
+U	MO27861Skel.PG.Above30.no_second_norm	7663	7696	67
+U	MO27861Skel.NilReduction.noMove	16380	16411	45
+U	MO27861Skel.PG.SC31.BG.scalar_add	11578	11581	52
+U	MO27861Skel.PG.StrictLift.Layer.central	9092	9092	9
+U	MO27861Skel.PG.StrictLift.boundary_twist	9658	9673	87
+U	MO27861Skel.PG.Above30.NormOnto	6743	6744	49
+N	MO27861Skel.PG.StrictLift.ComplexPair.recOn	9439	9442	35
+U	MO27861Skel.PG.const_of_mono	15904	15914	34
+U	MO27861Skel.PG.BG.prime_step	3689	3695	53
+U	MO27861Skel.PG.SC31.BG.socle_elem	10807	10809	38
+U	MO27861Skel.PG.Line31.Cyc.norm_surj	13169	13207	51
+U	MO27861Skel.PG.BigOrder31.elemJoin	13472	13490	18
+U	MO27861Skel.PG.SC31.BG.Resolution.exactB	11105	11105	8
+U	MO27861Skel.PG.BG.layer_le	3678	3682	56
+U	MO27861Skel.PG.SC31.BG.Layers.lk	10735	10735	4
+U	MO27861Skel.PG.StrictLift.rankSet_bddAbove	8796	8800	66
+U	MO27861Skel.PG.Above30.shift_max	7360	7363	71
+U	MO27861Skel.PG.BG.separating_plane	4707	4746	69
+U	MO27861Skel.NdA.around	18480	18494	66
+U	MO27861Skel.NilReduction.nilBack	16172	16179	43
+U	MO27861Skel.PG.BG.translate	3801	3805	22
+U	MO27861Skel.Direct.inverted	16895	16910	59
+U	MO27861Skel.Direct.PrimeReduction.noMove	17316	17347	45
+U	MO27861Skel.PG.BG.shift_normal	3429	3446	80
+U	MO27861Skel.PG.IsElemAb	343	344	56
+U	MO27861Skel.PG.SC31.BG.layers_exist	10942	10985	21
+U	MO27861Skel.Direct.triangle_bij	16843	16850	40
+U	MO27861Skel.PG.MullerR1.GzStep.mk	2582	2582	16
+U	MO27861Skel.PG.BigContra.shift_of_relation	10499	10556	10
+U	MO27861Skel.PG.RankLift.Layer.kN	5821	5821	4
+U	MO27861Skel.PG.RankLift.Resolution.exactD	6212	6212	8
+U	MO27861Skel.PG.Unique30.adjoin_elem	7888	7896	76
+U	MO27861Skel.PG.pgrp	16004	16015	53
+U	MO27861Skel.PG.SC31.no_middle	12672	12679	71
+U	MO27861Skel.IsCompleteGroup	56	57	75
+U	MO27861Skel.PG.SC31.BG.Shifts.move	10740	10740	6
+N	MO27861Skel.PG.RankLift.Resolution.rec	6208	6215	50
+U	MO27861Skel.PG.BG.inner_loss	5288	5320	14
+U	MO27861Skel.PG.conj_ker_eq_center	846	857	21
+U	MO27861Skel.PG.SC31.BG.ComplexPair.augD	11099	11099	6
+U	MO27861Skel.PG.BG.choose_character	4900	4910	93
+U	MO27861Skel.Direct.Level	16701	16701	58
+U	MO27861Skel.NilReduction.autNoncyclic	16478	16486	59
+U	MO27861Skel.PG.StrictLift.Layer.extra	9094	9094	7
+U	MO27861Skel.PG.SLeFrat	357	358	44
+U	MO27861Skel.PG.Jordan.elemAb_map'	15266	15272	37
+U	MO27861Skel.PG.RankLift.regular_resolution	6341	6362	49
+U	MO27861Skel.NilReduction.Pr	16251	16251	50
+U	MO27861Skel.PG.Unique30.plane_obstruction	8631	8681	13
+U	MO27861Skel.PG.Jordan.fixes	14672	14681	39
+U	MO27861Skel.PG.BigOrder31.trivialTwo	14382	14397	69
+U	MO27861Skel.PG.Unique30.shift_compare	7950	7957	29
+U	MO27861Skel.PG.Jordan.Cyc.ev	14886	14889	28
+U	MO27861Skel.PG.SC31.conj_ker	12637	12648	20
+U	MO27861Skel.PG.RankLift.Layer.mk	5819	5819	15
+U	MO27861Skel.PG.Jordan.scalar_inj	15614	15624	49
+U	MO27861Skel.PG.BigOrder31.boundaryCount	14427	14455	18
+U	MO27861Skel.PG.NilReduction.autPow	161	166	89
+U	MO27861Skel.PG.BG.MinCover.char	5349	5349	6
+U	MO27861Skel.PG.Unique30.coordinates	8446	8521	17
+U	MO27861Skel.NilReduction.sylFull	16495	16498	61
+U	MO27861Skel.PG.StrictLift.split_smaller	10066	10085	80
+U	MO27861Skel.PG.BG.MinCover.min	5350	5350	5
+U	MO27861Skel.PG.BG.layer_comm	4747	4749	38
+U	MO27861Skel.PG.BG.obsRank	3735	3737	63
+U	MO27861Skel.PG.StrictLift.Layer.lNorm	9091	9091	7
+U	MO27861Skel.PG.BG.defect_const	3933	3937	25
+U	MO27861Skel.PG.MullerR1.Realized	3154	3155	74
+U	MO27861Skel.PG.BG.Fibre	3717	3720	56
+U	MO27861Skel.PG.StrictLift.Resolution.equivariant	9450	9450	13
+U	MO27861Skel.PG.BigOrder31.innerMax	13553	13558	53
+N	MO27861Skel.PG.SC31.conj_range_normal	12631	12636	44
+U	MO27861Skel.PG.SC31.BG.normal_generation	10930	10941	59
+U	MO27861Skel.PG.Above30.central_extension	7102	7166	35
+U	MO27861Skel.PG.RankLift.Coordinates.onto	5909	5909	6
+U	MO27861Skel.PG.BG.obstruction	3732	3734	36
+U	MO27861Skel.Direct.PrimeReduction.large_coord	17443	17459	68
+U	MO27861Skel.PG.BigContra.commute_of_image_power	10300	10307	84
+U	MO27861Skel.PG.gz_enlarge	1134	1156	38
+U	MO27861Skel.PG.Above30.Cyc.card_lower	6940	6970	78
+U	MO27861Skel.NilReduction.levelAdd	16140	16146	26
+U	MO27861Skel.PG.period	15931	15949	21
+U	MO27861Skel.PG.RankLift.lift_count	6642	6676	94
+U	MO27861Skel.Direct.eaBound	18252	18264	57
+U	MO27861Skel.PG.Jordan.Cyc.action	14789	14801	57
+N	MO27861Skel.PG.RankLift.Resolution.recOn	6208	6215	50
+U	MO27861Skel.PG.BigContra.central_line	10220	10238	77
+U	MO27861Skel.PG.Unique30.conv	7976	7977	22
+U	MO27861Skel.PG.BigOrder31.primeCentralCount	13926	13941	45
+U	MO27861Skel.PG.BG.shift_count	5162	5182	51
+U	MO27861Skel.PG.BigOrder31.basisElementary	13810	13847	50
+U	MO27861Skel.PG.SC31.shift_max	12800	12832	21
+U	MO27861Skel.PG.BG.fibre_bound	4335	4413	60
+U	MO27861Skel.PG.BigOrder31.finiteHom	13785	13786	76
+U	MO27861Skel.PG.Unique30.affine_count	8407	8436	56
+U	MO27861Skel.PG.MullerR1.gz_cpow	2455	2459	30
+U	MO27861Skel.PG.BG.Resolution	3742	3749	50
+U	MO27861Skel.PG.RankLift.carry	6411	6412	19
+U	MO27861Skel.PG.NilReduction.levelCycle	100	103	34
+U	MO27861Skel.Direct.PrimeReduction.CyclicBound	17460	17461	69
+U	MO27861Skel.PG.Unique30.potential	8150	8151	43
+U	MO27861Skel.Direct.level_congr	17019	17022	45
+N	MO27861Skel.PG.Unique30.ComplexPair.recOn	7984	7987	35
+N	MO27861Skel.PG.SC31.BG.ComplexPair.casesOn	11098	11101	35
+U	MO27861Skel.Direct.oddCycle	18351	18368	61
+U	MO27861Skel.PG.BG.Layers.mk	3370	3370	16
+U	MO27861Skel.PG.RankLift.enhanced_witness	6530	6559	22
+U	MO27861Skel.Direct.Shear	16782	16782	62
+U	MO27861Skel.NdA.quo	18515	18515	55
+U	MO27861Skel.PG.SC31.BG.strict_shift	11940	12014	52
+U	MO27861Skel.PG.MullerR1.gz_swap_count	2689	2698	57
+U	MO27861Skel.PG.RankLift.span_of_prime_index	5771	5782	67
+U	MO27861Skel.PG.NilReduction.primeQuotient	130	146	55
+U	MO27861Skel.Direct.nextTwo	18271	18287	79
+U	MO27861Skel.PG.SC31.BG.Coordinates	11582	11586	67
+U	MO27861Skel.PG.IsMaximum	347	348	44
+U	MO27861Skel.PG.BigOrder31.maximumSupplement	14015	14078	84
+U	MO27861Skel.PG.Unique30.Resolution.toComplexPair	7988	7994	50
+U	MO27861Skel.PG.Unique30.ComplexPair.zero	7987	7987	6
+U	MO27861Skel.PG.Jordan.onCosets	14682	14691	89
+U	MO27861Skel.PG.BigOrder31.centerInMax	13491	13498	32
+U	MO27861Skel.PG.BG.induced_cocycle	4503	4542	23
+U	MO27861Skel.NilReduction.isolate	16542	16587	24
+U	MO27861Skel.PG.BigContra.shift_at_generator	10557	10576	79
+U	MO27861Skel.PG.BG.as_coeff	3829	3838	53
+U	MO27861Skel.PG.Jordan.shift_card	15226	15233	48
+N	MO27861Skel.PG.BG.Shifts.rec	3378	3382	34
+N	MO27861Skel.PG.BG.Layers.casesOn	3370	3377	67
+U	MO27861Skel.PG.StrictLift.cocycle_shift	9346	9385	60
+U	MO27861Skel.PG.BG.layer_cent	4750	4751	33
+U	MO27861Skel.PG.gz_central_outer	992	1011	26
+U	MO27861Skel.PG.BigOrder31.cancelCochains	14575	14589	40
+U	MO27861Skel.PG.Above30.central_power_lift	7418	7446	76
+U	MO27861Skel.PG.RankLift.Boundary	6493	6494	56
+U	MO27861Skel.PG.SC31.BG.invariant_section	10836	10929	85
+U	MO27861Skel.PG.StrictLift.Enhanced	9164	9168	80
+N	MO27861Skel.PG.SC31.BG.Realizes.cent	12547	12547	6
+U	MO27861Skel.PG.gaschutz_order	1916	1924	33
+U	MO27861Skel.Direct.PrimeReduction.autCycle	17087	17103	59
+U	MO27861Skel.PG.gzSecond.one	1030	1031	43
+U	MO27861Skel.PG.NilReduction.nilBackMany	112	116	54
+U	MO27861Skel.PG.Unique30.Coordinates	8441	8445	67
+U	MO27861Skel.NdA.hyper_image	18522	18524	62
+U	MO27861Skel.PG.muller_r1	3310	3348	60
+U	MO27861Skel.PG.StrictLift.Resolution	9443	9450	50
+U	MO27861Skel.PG.MullerR1.mr_fixZ	1988	2019	51
+U	MO27861Skel.PG.gz_central_sq	909	970	47
+U	MO27861Skel.PG.BigOrder31.trivialCount	14326	14381	47
+U	MO27861Skel.Direct.character	17745	17764	86
+N	MO27861Skel.PG.Unique30.Shifts.recOn	7751	7755	34
+U	MO27861Skel.PG.ZExpStep.bound	688	698	78
+U	MO27861Skel.NilReduction.sylPi	16252	16262	24
+U	MO27861Skel.PG.SC31.BG.Layers.soc	10731	10731	5
+U	MO27861Skel.PG.gzDer	1565	1584	9
+U	MO27861Skel.Direct.eaSize	17697	17698	29
+U	MO27861Skel.Direct.shear_power	16911	16916	5
+U	MO27861Skel.PG.Jordan.plane	15431	15479	88
+U	MO27861Skel.PG.BG.clinear	3945	3951	80
+U	MO27861Skel.NdA.Syl	18447	18447	91
+U	MO27861Skel.PG.MullerR1.gzSecond.mul	2462	2467	71
+N	MO27861Skel.PG.BG.ComplexPair.rec	3738	3741	35
+U	MO27861Skel.PG.SC31.BG.potential	11269	11270	43
+U	MO27861Skel.PG.Above30.inner_fixes	7373	7376	25
+U	MO27861Skel.PG.NilReduction.Level	63	63	58
+U	MO27861Skel.PG.MullerR1.gz_down	2995	3039	86
+U	MO27861Skel.PG.BG.min_span	5370	5396	44
+U	MO27861Skel.PG.GzStep.extend	1275	1325	7
+U	MO27861Skel.Direct.PrimeReduction.primaryTwo	17424	17432	23
+U	MO27861Skel.PG.RankLift.potential_diff	6576	6582	52
+U	MO27861Skel.PG.NilReduction.displacementCentral	218	232	37
+U	MO27861Skel.NdA.resMap	18580	18589	39
+U	MO27861Skel.PG.SC31.BG.ComplexPair.mk	11098	11098	21
+U	MO27861Skel.NdA.coreFree	18668	18678	37
+U	MO27861Skel.PG.BigOrder31.cocycleLower	14598	14624	51
+U	MO27861Skel.PG.RankLift.orbit_embedding	6236	6266	27
+U	MO27861Skel.PG.BG.log_index_add	5071	5075	74
+U	MO27861Skel.PG.MullerR1.gzTurn	2924	2941	44
+U	MO27861Skel.NdA.quo_onto	18521	18521	80
+U	MO27861Skel.PG.Unique30.central_line	7802	7817	75
+U	MO27861Skel.PG.Unique30.Shifts.fixK	7755	7755	6
+U	MO27861Skel.PG.RankLift.Coordinates.zero	5911	5911	6
+U	MO27861Skel.PG.noncyclic	15966	16003	80
+U	MO27861Skel.PG.BigOrder31.inner	13402	13403	37
+U	MO27861Skel.PG.StrictLift.combine	10006	10029	62
+U	MO27861Skel.PG.SC31.central_section	12724	12745	28
+U	MO27861Skel.PG.BigOrder31.allShifts	13909	13923	50
+U	MO27861Skel.PG.Above30.commute_on_line	7484	7511	67
+U	MO27861Skel.PG.RankLift.rank_mono_strong	6694	6709	46
+U	MO27861Skel.PG.BigOrder31.elementarySupplement	13985	14001	36
+U	MO27861Skel.PG.SC31.BG.shift_product	12412	12417	79
+U	MO27861Skel.PG.SC31.BG.fibre_lower	11532	11546	11
+U	MO27861Skel.PG.BG.ComplexPair.augB	3740	3740	6
+U	MO27861Skel.PG.Above30.eval_kernel_card	7597	7623	60
+U	MO27861Skel.PG.SC31.card_conj_range	12653	12656	28
+U	MO27861Skel.PG.SC31.BG.defect	11280	11282	45
+U	MO27861Skel.NilReduction.componentReturn	16668	16679	47
+U	MO27861Skel.PG.SC31.BG.Shifts.elem	10739	10739	6
+N	MO27861Skel.PG.BG.MinCover.casesOn	5348	5351	76
+U	MO27861Skel.NilReduction.noOther	16524	16541	67
+N	MO27861Skel.PG.RankLift.Coordinates.recOn	5907	5914	67
+U	MO27861Skel.PG.StrictLift.invariant_hyperplane	9018	9035	50
+U	MO27861Skel.PG.Jordan.inner_fixes	15234	15237	25
+U	MO27861Skel.PG.BG.primeQuotient	3458	3475	55
+U	MO27861Skel.Direct.centralBit	17875	17889	85
+U	MO27861Skel.NilReduction.oddCommutative	16412	16457	45
+U	MO27861Skel.PG.StrictLift.Resolution.mul	9449	9449	5
+U	MO27861Skel.PG.RankLift.lift_potential	6583	6601	24
+U	MO27861Skel.PG.SC31.BG.card_join	11003	11010	36
+U	MO27861Skel.PG.SC31.BG.shift_properties	10768	10788	60
+U	MO27861Skel.PG.NilReduction.noMove	233	264	45
+U	MO27861Skel.PG.SC31.BG.Realizes	12543	12548	57
+U	MO27861Skel.PG.RankLift.solutions_bound	6151	6190	27
+U	MO27861Skel.PG.BG.min_cover	5352	5364	64
+U	MO27861Skel.PG.MullerR1.GzStep.extend	2588	2638	7
+U	_private.0.MO27861Skel.PG.rankSet_bddAbove	493	497	66
+U	MO27861Skel.PG.StrictLift.obstruction_bound	9722	9765	44
+U	OMA.disproof	19261	19262	22
+U	MO27861Skel.PG.Unique30.orbit_cokernel	8050	8072	17
+N	MO27861Skel.PG.SC31.BG.Realizes.rec	12543	12548	57
+U	MO27861Skel.PG.Unique30.card_join	7867	7874	36
+U	MO27861Skel.PG.Unique30.shift_properties	7781	7801	60
+U	MO27861Skel.PG.SC31.BG.central_line	11056	11071	75
+U	MO27861Skel.PG.BG.invariant_hyperplane	5031	5045	9
+U	MO27861Skel.PG.Unique30.shift_product	7939	7944	79
+U	MO27861Skel.PG.Jordan.maps	15590	15600	75
+U	MO27861Skel.PG.Above30.shift_card	7352	7359	48
+U	MO27861Skel.PG.StrictLift.rank_prod	8835	8850	90
+U	MO27861Skel.PG.Unique30.defect	8161	8163	45
+U	MO27861Skel.PG.RankLift.FixesCharacters	5653	5655	31
+U	MO27861Skel.PG.eaRank_congr	15841	15843	61
+U	MO27861Skel.PG.BG.MinCover.mk	5348	5348	18
+U	MO27861Skel.PG.StrictLift.shear_elem	9962	9964	53
+U	MO27861Skel.PG.Above30.onCosets	6730	6739	89
+U	MO27861Skel.NdA.lowerExists	18504	18511	50
+U	MO27861Skel.PG.Lv	15926	15926	55
+U	MO27861Skel.PG.Jordan.inner_cosets	15238	15252	60
+U	MO27861Skel.NilReduction.autPi	16217	16248	60
+U	MO27861Skel.PG.StrictLift.card_bound	8805	8814	57
+U	MO27861Skel.PG.Above30.Cyc.act	6819	6827	83
+U	MO27861Skel.PG.Jordan.W_noncyclic	15401	15430	29
+U	MO27861Skel.Direct.strict	17981	18023	56
+U	MO27861Skel.PG.MullerR1.gz_step	2639	2678	27
+U	MO27861Skel.PG.MullerR1.mr_center_map	1983	1987	37
+U	MO27861Skel.PG.BigContra.cyclic_quotient	10454	10470	60
+U	MO27861Skel.PG.Unique30.fibre_lower	8391	8405	11
+U	MO27861Skel.Direct.PrimeReduction.cycle_bound	17523	17548	67
+U	MO27861Skel.PG.BG.Resolution.vanish	3897	3898	44
+U	MO27861Skel.PG.BG.Realizes.large	5188	5188	7
+U	MO27861Skel.PG.BG.Layers.lk	3375	3375	4
+U	MO27861Skel.PG.SC31.BG.orbit_cokernel	11166	11188	17
+U	MO27861Skel.PG.Line31.fixes	12869	12878	39
+U	MO27861Skel.PG.StrictLift.primeQuotient	8939	8956	55
+U	MO27861Skel.disproof	19238	19259	94
+U	MO27861Skel.PG.noDrop_bigCentralizer	14646	14667	84
+U	MO27861Skel.PG.SC31.BG.Cp	10817	10817	44
+U	MO27861Skel.Direct.PrimeReduction.shear	17251	17265	62
+U	MO27861Skel.PG.Above30.Cyc.action_eval	6852	6855	88
+U	MO27861Skel.PG.gaschutz_outer	1908	1915	68
+U	MO27861Skel.NdA.levelShift	18405	18408	22
+U	MO27861Skel.PG.BigOrder31.innerCount	13425	13428	20
+U	MO27861Skel.PG.Jordan.central_extension	15052	15116	35
+U	MO27861Skel.NdA.shear	18761	18786	43
+U	MO27861Skel.PG.MullerR1.mr_shift	1971	1982	25
+N	MO27861Skel.PG.StrictLift.Resolution.rec	9443	9450	50
+U	MO27861Skel.Direct.PrimeReduction.sylAutPi	17199	17209	34
+U	MO27861Skel.PG.Unique30.Resolution.mk	7988	7988	20
+U	MO27861Skel.PG.NilReduction.levelGroup	64	65	15
+U	MO27861Skel.Direct.loop_step	17028	17032	68
+U	MO27861Skel.PG.BG.orbit_detection	3753	3768	91
+U	MO27861Skel.PG.back_many	15955	15965	55
+U	MO27861Skel.PG.SC31.BG.Resolution.power	11259	11268	31
+U	MO27861Skel.PG.Above30.Cyc.cochains	6807	6817	58
+U	MO27861Skel.PG.BG.ScalarClass	3714	3716	54
+U	MO27861Skel.PG.StrictLift.Layer.kN	9086	9086	4
+U	MO27861Skel.PG.Unique30.shiftGroup	7760	7780	43
+N	MO27861Skel.PG.Unique30.Coordinates.rec	8441	8445	67
+U	MO27861Skel.PG.BG.additive_resolution	3839	3872	7
+U	MO27861Skel.PG.Jordan.J_card	15351	15374	25
+U	MO27861Skel.PG.Unique30.Coeff	7972	7972	71
+U	MO27861Skel.PG.SC31.elemAb_map'	12607	12613	37
+U	MO27861Skel.PG.RankLift.Useful	5830	5832	64
+U	MO27861Skel.PG.SC31.BG.Coordinates.factor	11586	11586	8
+U	MO27861Skel.PG.Line31.Cyc.fixed	12909	12913	51
+U	MO27861Skel.PG.aut_noncomm	419	455	51
+U	MO27861Skel.PG.BigOrder31.fullEq	13595	13606	29
+U	MO27861Skel.NdA.shearComm	18787	18795	14
+U	MO27861Skel.NdA.V	18736	18736	84
+U	MO27861Skel.PG.StrictLift.Coordinates.mk	9172	9172	21
+U	MO27861Skel.PG.Unique30.derivative	8164	8173	47
+U	MO27861Skel.PG.BigOrder31.characteristicMax	13450	13461	42
+U	MO27861Skel.PG.BG.Realizes.cent	5187	5187	6
+U	MO27861Skel.PG.SC31.BG.regular_resolution	11234	11255	49
+U	MO27861Skel.PG.BigOrder31.quotientHomInj	13899	13905	30
+U	MO27861Skel.PG.BG.Col	3725	3725	38
+U	MO27861Skel.PG.RankLift.Layer.extra	5829	5829	7
+U	MO27861Skel.PG.Line31.rank_bound	13313	13323	42
+U	MO27861Skel.NdA.upperExists	18497	18503	74
+U	MO27861Skel.PG.BG.Layers.base	3372	3372	6
+U	MO27861Skel.NilReduction.badBound	16607	16627	11
+U	MO27861Skel.Direct.PrimeReduction.levelNil	17121	17130	56
+U	MO27861Skel.PG.Jordan.Cyc.coord	14814	14851	41
+U	MO27861Skel.PG.Line31.Cyc.lift_fixed	13048	13081	52
+U	MO27861Skel.PG.StrictLift.Resolution.exactD	9447	9447	8
+U	MO27861Skel.Direct.PrimeReduction.levelShift	17084	17086	42
+U	MO27861Skel.Direct.binary_fixed	18094	18134	27
+U	MO27861Skel.Direct.PrimeReduction.displacementCentral	17301	17315	37
+U	MO27861Skel.PG.BigOrder31.shiftBudget	14080	14128	48
+U	MO27861Skel.PG.SC31.BG.Coordinates.unit	11585	11585	6
+U	MO27861Skel.PG.StrictLift.Layer.mk	9084	9084	15
+U	MO27861Skel.PG.Unique30.Resolution.inj	7992	7992	5
+U	MO27861Skel.PG.RankLift.Resolution.equivariant	6215	6215	13
+U	MO27861Skel.PG.Above30.evaluation	7583	7589	85
+U	MO27861Skel.PG.StrictLift.Layer	9084	9094	60
+U	MO27861Skel.PG.RankLift.solutions_lower	6677	6692	73
+U	MO27861Skel.PG.Line31.Cyc.action_eval	12998	13001	88
+U	MO27861Skel.PG.Unique30.Coordinates.zero	8443	8443	6
+U	MO27861Skel.PG.Above30.fixes	6720	6729	39
+U	MO27861Skel.PG.BG.conj_kernel	4911	4917	77
+U	MO27861Skel.PG.RankLift.Layer.lNorm	5826	5826	7
+U	MO27861Skel.Direct.ordinary_step	17039	17047	58
+U	MO27861Skel.PG.Line31.onCosets	12879	12888	89
+U	MO27861Skel.PG.GzStep.mk	1269	1269	16
+U	MO27861Skel.NdA.conjKer	18534	18536	69
+U	MO27861Skel.PG.StrictLift.Solutions	9169	9171	65
+N	MO27861Skel.PG.StrictLift.Resolution.recOn	9443	9450	50
+U	MO27861Skel.NdA.abelianImage	18974	19000	45
+U	MO27861Skel.Direct.Abel	17874	17874	57
+U	MO27861Skel.PG.back_cyclic	15950	15954	66
+U	MO27861Skel.PG.BG.solution_of_lift	4092	4131	8
+U	MO27861Skel.PG.Above30.free_off_line	7364	7372	89
+U	MO27861Skel.PG.Unique30.central_step	7818	7854	79
+U	MO27861Skel.PG.SC31.BG.lift_count	11492	11531	94
+U	MO27861Skel.pgroup_cycle_false	16126	16128	21
+U	MO27861Skel.Direct.PrimeReduction.nilBackMany	17116	17120	54
+U	MO27861Skel.PG.NilReduction.autCycle	83	99	59
+N	MO27861Skel.PG.SC31.BG.Coordinates.casesOn	11582	11586	67
+U	MO27861Skel.PG.ZExpStep.fixesTorsion	611	648	93
+U	MO27861Skel.PG.RankLift.tangent_translate	6431	6438	6
+N	MO27861Skel.PG.Unique30.Coordinates.recOn	8441	8445	67
+U	MO27861Skel.PG.StrictLift.strict_reduced	10038	10051	31
+N	MO27861Skel.PG.BG.Resolution.casesOn	3742	3749	50
+U	MO27861Skel.PG.Jordan.mr_coatom_hom	15486	15525	34
+U	MO27861Skel.PG.Above30.norm_inner	7640	7662	19
+U	MO27861Skel.PG.GzStep	1269	1274	35
+U	MO27861Skel.PG.Line31.Cyc.act	12965	12973	83
+U	MO27861Skel.PG.SC31.BG.Layers.mk	10730	10730	16
+U	MO27861Skel.PG.StrictLift.scalar_add	9180	9183	52
+U	MO27861Skel.PG.Above30.compare_shifts	7447	7483	49
+U	MO27861Skel.PG.SC31.BG.Layers	10730	10737	67
+U	MO27861Skel.PG.BG.Shifts.central	3381	3381	9
+U	MO27861Skel.PG.Unique30.size_le	7855	7861	47
+U	MO27861Skel.PG.StrictLift.twist	9492	9493	59
+U	MO27861Skel.PG.Jordan.centerComm	15573	15575	77
+U	MO27861Skel.PG.Jordan.card_range_mul_ker	15300	15303	55
+U	MO27861Skel.NilReduction.nilBackMany	16180	16184	54
+U	MO27861Skel.NdA.twoChars	18943	18973	45
+U	MO27861Skel.PG.BG.Realizes.le	5184	5184	4
+U	MO27861Skel.PG.comm_of_aut_cyclic	15891	15896	59
+U	MO27861Skel.PG.lvGroup	15927	15927	79
+U	MO27861Skel.PG.BG.plane_obstruction	4656	4706	13
+U	MO27861Skel.NilReduction.displacementCentral	16365	16379	37
+U	MO27861Skel.PG.Unique30.translate	8045	8049	22
+N	MO27861Skel.PG.BG.MinCover.rec	5348	5351	76
+U	MO27861Skel.PG.BG.adjoin_elem	3664	3672	76
+U	MO27861Skel.PG.SC31.BG.idx_pos	12418	12422	19
+U	MO27861Skel.NdA.nilProjection	19008	19068	30
+U	MO27861Skel.Direct.Extra	17781	17783	36
+U	MO27861Skel.PG.StrictLift.Layer.lM	9088	9088	4
+U	MO27861Skel.NdA.hyper	18512	18512	82
+U	MO27861Skel.NilReduction.Level	16131	16131	58
+U	MO27861Skel.PG.Jordan.NormOnto	14693	14694	49
+U	MO27861Skel.PG.gz_down	1682	1726	86
+U	MO27861Skel.PG.SC31.BG.defect_injective	11312	11353	53
+U	MO27861Skel.PG.SC31.BG.Realizes.mk	12543	12543	18
+U	MO27861Skel.PG.Jordan.character_onto	15531	15539	37
+U	_private.0.MO27861Skel.PG.split_central_disjoint	459	471	25
+U	MO27861Skel.L_twist	19225	19228	30
+U	MO27861Skel.PG.MullerR1.gzDer	2878	2897	9
+U	_private.0.MO27861Skel.PG.BG.rankSet_bddAbove	3355	3359	66
+U	MO27861Skel.NdA.goodIso	18899	18914	26
+U	MO27861Skel.PG.StrictLift.shear_count	9965	10005	69
+U	MO27861Skel.PG.gz_center_card	894	908	77
+U	MO27861Skel.PG.BigOrder31.innerNormal	13414	13420	90
+U	MO27861Skel.PG.StrictLift.Useful	9095	9097	64
+U	MO27861Skel.PG.Line31.Cyc.embed	12914	12951	61
+U	MO27861Skel.PG.rank_strict_of_abelian_factor	10116	10120	49
+U	MO27861Skel.PG.RankLift.Coordinates.factor	5914	5914	8
+U	MO27861Skel.PG.SC31.BG.Resolution.vanish	11257	11258	44
+U	MO27861Skel.PG.MullerR1.mr_binary	2311	2336	36
+U	MO27861Skel.Direct.triangle	16833	16842	27
+U	MO27861Skel.PG.BG.q_zero	5276	5280	20
+U	MO27861Skel.PG.BG.realize	5189	5242	38
+U	MO27861Skel.NdA.resOnto	18626	18635	32
+U	MO27861Skel.PG.MullerR1.mr_ker_conj	2032	2042	73
+U	MO27861Skel.PG.gzProbe	1013	1016	49
+U	MO27861Skel.PG.Jordan.shifts	14692	14692	51
+U	MO27861Skel.PG.SC31.BG.Resolution.equivariant	11109	11109	13
+U	MO27861Skel.PG.Above30.next_max	7575	7582	66
+U	MO27861Skel.PG.MullerR1.gzB	2898	2917	9
+U	MO27861Skel.NilReduction.Bad	16506	16507	60
+U	MO27861Skel.NilReduction.sylAutNil	16509	16514	61
+U	MO27861Skel.PG.RankLift.ComplexPair.zero	6207	6207	6
+U	MO27861Skel.PG.RankLift.centralizer_bound	5783	5788	72
+U	MO27861Skel.PG.RankLift.elem_range	5656	5666	66
+N	MO27861Skel.PG.MullerR1.GzStep.casesOn	2582	2587	35
+U	MO27861Skel.PG.SC31.BG.plane_obstruction	12016	12066	13
+N	MO27861Skel.PG.SC31.BG.Realizes.fix	12545	12545	5
+U	MO27861Skel.PG.RankLift.Coeff	6192	6192	71
+U	MO27861Skel.PG.card_inn_mul_center	858	867	17
+U	MO27861Skel.nondirect_false	19210	19219	66
+U	MO27861Skel.PG.SC31.BG.adjoin_elem	11024	11032	76
+U	MO27861Skel.NdA.levelGroup	18390	18391	15
+U	MO27861Skel.PG.NilReduction.shear	168	182	62
+U	MO27861Skel.NilReduction.componentTower	16650	16667	51
+U	MO27861Skel.PG.SC31.BG.realize	12549	12602	38
+U	MO27861Skel.PG.center_nonelem_big	15862	15870	66
+U	MO27861Skel.PG.BG.defect_injective	3952	3993	53
+N	MO27861Skel.PG.BG.Realizes.recOn	5183	5188	57
+N	MO27861Skel.PG.RankLift.ComplexPair.recOn	6204	6207	35
+U	MO27861Skel.PG.zexp_step	701	729	10
+U	MO27861Skel.PG.BG.idx_pos	5058	5062	19
+R	MO27861Skel.PG.SC31.BG.Shifts
+R	MO27861Skel.PG.StrictLift.obstruction_bound
+R	MO27861Skel.PG.BG.not_central
+R	MO27861Skel.PG.Jordan.NormOnto
+R	MO27861Skel.PG.Unique30.Resolution.mk
+R	MO27861Skel.PG.StrictLift.Resolution.exactB
+R	MO27861Skel.PG.noncyclic._proof_3
+R	MO27861Skel.PG.Jordan.centerComm
+R	MO27861Skel.PG.Above30.shift_max
+R	MO27861Skel.PG.conj_ker_eq_center._simp_7
+R	MO27861Skel.PG.BG.obstruction
+R	MO27861Skel.PG.RankLift.lift_count
+R	MO27861Skel.PG.RankLift.Layer.index
+R	MO27861Skel.PG.BG.Coordinates.unit
+R	MO27861Skel.PG.gzSecond
+R	MO27861Skel.PG.StrictLift.combine._proof_11
+R	MO27861Skel.PG.GzStep.period
+R	MO27861Skel.PG.StrictLift.invariant_hyperplane
+R	MO27861Skel.PG.SC31.BG.adjoin_elem
+R	MO27861Skel.PG.Above30.eval_kernel_card
+R	MO27861Skel.PG.sCard_eq
+R	MO27861Skel.PG.conj_range_normal
+R	MO27861Skel.PG.RankLift.tangent_const
+R	MO27861Skel.PG.lvGroup
+R	MO27861Skel.NilReduction.levelCycle
+R	MO27861Skel.PG.BG.Resolution.vanish
+R	MO27861Skel.PG.conj_ker_eq_center._simp_3
+R	MO27861Skel.NdA.shearComm
+R	MO27861Skel.Direct.small_level
+R	MO27861Skel.PG.Above30.Cyc.ev
+R	MO27861Skel.PG.NilReduction.nilBackMany
+R	MO27861Skel.PG.BigContra.shift_elem
+R	MO27861Skel.PG.Jordan.shearAut
+R	MO27861Skel.NdA.shear._proof_8
+R	MO27861Skel.PG.SC31.BG.shift_compare
+R	MO27861Skel.OnCycle
+R	MO27861Skel.Direct.blocks
+R	MO27861Skel.Direct.reduce._proof_1
+R	MO27861Skel.PG.MullerR1.Pair
+R	MO27861Skel.PG.noncyclic._proof_4
+R	MO27861Skel.Direct.PrimeReduction.levelCycle
+R	MO27861Skel.PG.Unique30.orbit_cokernel
+R	MO27861Skel.PG.BG.realize._proof_2
+R	MO27861Skel.PG.SC31.elementary_quotient
+R	MO27861Skel.PG.BG.inner_elem
+R	MO27861Skel.Direct.centerComm._proof_1
+R	MO27861Skel.PG.gzTurn
+R	MO27861Skel.PG.SC31.elemAb_map'
+R	MO27861Skel.Direct.splitNext
+R	MO27861Skel.PG.SC31.BG.Layers.base
+R	MO27861Skel.PG.Jordan.scalar
+R	MO27861Skel.PG.Above30.Cyc.action_eval
+R	MO27861Skel.PG.Jordan.scalar._proof_2
+R	MO27861Skel.PG.gz_cyclic
+R	MO27861Skel.PG.center_elem_step
+R	MO27861Skel.PG.MullerR1.GzStep.extend
+R	MO27861Skel.NdA.hyper_image
+R	MO27861Skel.Direct.joint._proof_3
+R	MO27861Skel.PG.SC31.BG.shift_of_cocycle
+R	MO27861Skel.PG.StrictLift.Layer.index
+R	MO27861Skel.PG.BG.obsRank._proof_2
+R	MO27861Skel.PG.Jordan.inner_fixes
+R	MO27861Skel.PG.Above30.inner_comm
+R	_private.0.MO27861Skel.PG.BG.qInv_attained
+R	MO27861Skel.PG.SC31.BG.s_gt_one
+R	MO27861Skel.PG.StrictLift.rank_congr
+R	MO27861Skel.PG.Above30.Cyc.action._proof_8
+R	MO27861Skel.PG.BG.Realizes.fix
+R	MO27861Skel.NdA.shear._proof_3
+R	MO27861Skel.PG.Unique30.clinear._proof_1
+R	MO27861Skel.PG.MullerR1.gzB._proof_2
+R	MO27861Skel.PG.StrictLift.Resolution
+R	MO27861Skel.PG.SC31.BG.prime_step
+R	MO27861Skel.PG.SC31.conj_ker._simp_3
+R	MO27861Skel.PG.SC31.BG.clinear
+R	MO27861Skel.PG.MullerR1.gz_cross
+R	MO27861Skel.PG.BigContra.shift_at_generator
+R	MO27861Skel.PG.Line31.Cyc.act_one
+R	MO27861Skel.NilReduction.levelGroup
+R	MO27861Skel.NilReduction.displacementCentral
+R	MO27861Skel.PG.BigOrder31.cancelCochains
+R	MO27861Skel.PG.RankLift.Resolution.toComplexPair
+R	MO27861Skel.PG.MullerR1.gzSecond.mul
+R	MO27861Skel.NdA.maxGood
+R	MO27861Skel.PG.BigOrder31.shifts._proof_1
+R	MO27861Skel.PG.Line31.Cyc.cochains
+R	MO27861Skel.PG.BG.Resolution.exactD
+R	MO27861Skel.PG.BigOrder31.trivialCount._abel_1
+R	MO27861Skel.PG.ZExpStep.displacementPow
+R	MO27861Skel.PG.SC31.BG.solution_of_lift._abel_2
+R	MO27861Skel.PG.NilReduction.levelCycle
+R	MO27861Skel.NilReduction.sylPi
+R	MO27861Skel.PG.MullerR1.extraspecial_aut_pgroup
+R	MO27861Skel.PG.Jordan.mr_center_map
+R	MO27861Skel.PG.RankLift.layer_exists
+R	MO27861Skel.PG.gzB._proof_1
+R	MO27861Skel.PG.SC31.BG.choose_character
+R	MO27861Skel.PG.BG.auto_max
+R	MO27861Skel.PG.Unique30.ComplexPair.augD
+R	MO27861Skel.PG.Jordan.maps._proof_3
+R	MO27861Skel.PG.BigOrder31.translate_central
+R	MO27861Skel.PG.BG.Layers
+R	MO27861Skel.PG.Jordan.Cyc.norm_functions
+R	MO27861Skel.PG.ZExpStep.displacement
+R	MO27861Skel.PG.BigOrder31.quotientNoncyclic
+R	MO27861Skel.PG.SC31.conj_ker._simp_2
+R	MO27861Skel.PG.RankLift.obstruction_bound
+R	MO27861Skel.PG.const_of_mono._proof_1
+R	MO27861Skel.PG.SC31.BG.Resolution.mul
+R	MO27861Skel.PG.RankLift.cocycle_shift
+R	MO27861Skel.PG.BG.max_contains
+R	MO27861Skel.PG.MullerR1.gz_central_hit
+R	MO27861Skel.PG.SC31.char_of_unique
+R	MO27861Skel.PG.SC31.BG.socle_elem
+R	MO27861Skel.PG.BG.idx_pos
+R	MO27861Skel.PG.Unique30.inn_ea
+R	MO27861Skel.NdA.directAut
+R	MO27861Skel.PG.StrictLift.Resolution.mk
+R	MO27861Skel.PG.Unique30.defect
+R	MO27861Skel.PG.StrictLift.firstOrder_eq
+R	MO27861Skel.NilReduction.componentTower
+R	MO27861Skel.PG.gzB_normal
+R	MO27861Skel.PG.BigOrder31.commOfElementary
+R	MO27861Skel.PG.StrictLift.centralizer_bound
+R	MO27861Skel.PG.StrictLift.elem_map
+R	MO27861Skel.PG.Jordan.central_of_conj_one
+R	MO27861Skel.PG.BigOrder31.elemJoin
+R	MO27861Skel.PG.Unique30.realizer_bound
+R	MO27861Skel.Direct.PrimeReduction.odd_case
+R	MO27861Skel.PG.BigOrder31.quotientHomInj
+R	MO27861Skel.PG.IsElemAb
+R	MO27861Skel.PG.BG.log_index_add
+R	MO27861Skel.PG.RankLift.Layer.nNorm
+R	MO27861Skel.PG.Jordan.rank_bound
+R	MO27861Skel.PG.StrictLift.Coordinates.onto
+R	MO27861Skel.PG.Above30.norm_inner
+R	MO27861Skel.PG.BG.contracted._simp_2
+R	MO27861Skel.PG.Unique30.as_coeff
+R	MO27861Skel.PG.StrictLift.shearSpace._proof_1
+R	MO27861Skel.PG.Unique30.Resolution.power
+R	MO27861Skel.PG.StrictLift.combine._proof_7
+R	MO27861Skel.PG.StrictLift.Line
+R	MO27861Skel.PG.sCard
+R	MO27861Skel.PG.BigOrder31.elemBound
+R	MO27861Skel.PG.StrictLift.shifts
+R	MO27861Skel.PG.RankLift.linear_cost._proof_3
+R	MO27861Skel.PG.BigOrder31.Balance.columns
+R	MO27861Skel.NdA.hyper
+R	MO27861Skel.PG.gzTurn_pres
+R	MO27861Skel.PG.StrictLift.Coeff
+R	MO27861Skel.PG.SC31.BG.separating_plane
+R	MO27861Skel.NilReduction.nilBackMany
+R	MO27861Skel.Direct.binary_prod
+R	MO27861Skel.PG.SC31.BG.Coordinates.mk
+R	MO27861Skel.PG.BG.coordinates
+R	MO27861Skel.PG.StrictLift.Coordinates.unit
+R	MO27861Skel.PG.BG.restrictions._proof_1
+R	MO27861Skel.NdA.conjugates
+R	OMA.disproof
+R	MO27861Skel.PG.BigOrder31.manyHom
+R	MO27861Skel.PG.StrictLift.Resolution.mul
+R	MO27861Skel.PG.Line31.max_contains
+R	MO27861Skel.NdA.centralPrime
+R	MO27861Skel.NdA.core_iso_le
+R	MO27861Skel.PG.Jordan.plane
+R	MO27861Skel.PG.MullerR1.gz_fix
+R	MO27861Skel.PG.MullerR1.mr_pair
+R	MO27861Skel.Direct.Abel
+R	MO27861Skel.PG.SC31.BG.Coordinates.factor
+R	MO27861Skel.Direct.oddOrdinary
+R	MO27861Skel.NdA.nilProjection
+R	MO27861Skel.PG.gz_split
+R	MO27861Skel.PG.Line31.Cyc.lift_fixed
+R	MO27861Skel.PG.Jordan.cocycle_count
+R	MO27861Skel.NilReduction.shear
+R	MO27861Skel.PG.RankLift.Layer.mk
+R	MO27861Skel.PG.Unique30.obstruction
+R	MO27861Skel.PG.SC31.BG.coordinates
+R	MO27861Skel.PG.SC31.BG.solution_of_lift._abel_1
+R	MO27861Skel.PG.SC31.BG.Realizes.mk
+R	MO27861Skel.PG.BG.layer_le
+R	MO27861Skel.PG.StrictLift.con
+R	MO27861Skel.PG.MullerR1.mr_ker_conj
+R	MO27861Skel.PG.BigContra.shifts
+R	MO27861Skel.PG.RankLift.rank_mono_strong
+R	MO27861Skel.Direct.centerComm
+R	MO27861Skel.PG.Unique30.displacement_mul
+R	MO27861Skel.NilReduction.oddCommutative
+R	MO27861Skel.PG.MullerR1.gz_maximal
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_5
+R	MO27861Skel.PG.Unique30.card_inf_index
+R	MO27861Skel.PG.StrictLift.strict_reduced
+R	MO27861Skel.PG.SC31.BG.realize
+R	MO27861Skel.PG.Unique30.translate
+R	MO27861Skel.PG.Line31.Cyc.act_mul
+R	MO27861Skel.PG.BG.conv.eq_1
+R	MO27861Skel.PG.Unique30.orbit_detection
+R	MO27861Skel.PG.BG.invariant_closure
+R	MO27861Skel.PG.MullerR1.mr_binary
+R	MO27861Skel.PG.MullerR1.mr_affine
+R	MO27861Skel.PG.Line31.Cyc.action._proof_8
+R	MO27861Skel.PG.BigOrder31.fullEq
+R	MO27861Skel.Direct.triangular._proof_4
+R	MO27861Skel.PG.SC31.BG.translate._proof_2
+R	MO27861Skel.PG.Jordan.maps_large
+R	MO27861Skel.Direct.joint._proof_1
+R	MO27861Skel.PG.StrictLift.central_part_normal
+R	MO27861Skel.PG.qInv_sub
+R	MO27861Skel.NdA.shear._proof_4
+R	MO27861Skel.PG.Above30.compare_shifts
+R	MO27861Skel.Direct.PrimeReduction.nilBackMany
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_7
+R	MO27861Skel.PG.BG.potential
+R	MO27861Skel.Direct.action._proof_1
+R	MO27861Skel.PG.StrictLift.solution_of_lift._abel_1
+R	MO27861Skel.PG.BG.Resolution
+R	MO27861Skel.Direct.finiteNext'
+R	_private.0.MO27861Skel.PG.qInv_attained
+R	MO27861Skel.PG.BigContra.onCosets
+R	MO27861Skel.PG.StrictLift.shearSpace._proof_2
+R	MO27861Skel.PG.SC31.BG.fibre_bound
+R	MO27861Skel.PG.SC31.BG.card_join
+R	MO27861Skel.PG.BigOrder31.innerImageCount.match_1
+R	MO27861Skel.Direct.kerCopy
+R	MO27861Skel.Direct.PrimeReduction.Syl
+R	MO27861Skel.Direct.levelGroup
+R	MO27861Skel.PG.MullerR1.gzDer
+R	MO27861Skel.PG.Line31.central_extension
+R	MO27861Skel.PG.BG.shift_of_cocycle
+R	MO27861Skel.Direct.PrimeReduction.autPi
+R	MO27861Skel.PG.Jordan.onDual
+R	MO27861Skel.Direct.binary_fixed
+R	MO27861Skel.PG.main._proof_9
+R	MO27861Skel.Direct.PrimeReduction.bound_step
+R	MO27861Skel.PG.NilReduction.noMove
+R	MO27861Skel.PG.BG.inn
+R	MO27861Skel.PG.gz_step
+R	MO27861Skel.Direct.PrimeReduction.autPrimary
+R	MO27861Skel.PG.Unique30.fibre_lower
+R	MO27861Skel.PG.MullerR1.gzTurn._proof_2
+R	MO27861Skel.PG.SC31.BG.scalar_add
+R	MO27861Skel.PG.SC31.BG.potential_const
+R	MO27861Skel.PG.BG.ComplexPair.augD
+R	MO27861Skel.PG.MullerR1.mr_rigid
+R	MO27861Skel.PG.ZExpStep.bound
+R	MO27861Skel.PG.NilReduction.levelNil
+R	MO27861Skel.PG.StrictLift.primeQuotient
+R	MO27861Skel.PG.MullerR1.mr_norm_contra
+R	MO27861Skel.PG.Unique30.obsRank
+R	MO27861Skel.PG.SC31.BG.shift_product
+R	MO27861Skel.PG.Line31.Cyc.card_lower
+R	MO27861Skel.PG.Above30.inner_fixes
+R	MO27861Skel.PG.comm_of_aut_cyclic
+R	MO27861Skel.Direct.splitNil
+R	MO27861Skel.PG.StrictLift.split_smaller
+R	MO27861Skel.PG.BG.realize._proof_1
+R	MO27861Skel.Direct.eaBound
+R	MO27861Skel.PG.Unique30.Col
+R	MO27861Skel.PG.Unique30.ComplexPair.mk
+R	MO27861Skel.PG.BG.orbit_detection
+R	MO27861Skel.Direct.PrimeReduction.large_coord._proof_1
+R	MO27861Skel.PG.RankLift.Resolution.constB
+R	MO27861Skel.PG.BigOrder31.centerInMax
+R	MO27861Skel.PG.MullerR1.mr_elem_coatom
+R	MO27861Skel.PG.Line31.Cyc.action
+R	MO27861Skel.PG.StrictLift.con._proof_2
+R	MO27861Skel.PG.RankLift.extension_coordinates._proof_1
+R	MO27861Skel.PG.BigOrder31.shiftsElem
+R	MO27861Skel.PG.RankLift.solutions_lower._proof_1
+R	MO27861Skel.PG.RankLift.conv_equation
+R	MO27861Skel.PG.Line31.Cyc.fixed
+R	MO27861Skel.NilReduction.Bad
+R	MO27861Skel.PG.RankLift.potential
+R	MO27861Skel.PG.SC31.BG.socle_char
+R	MO27861Skel.PG.SC31.BG.Layers.ln
+R	MO27861Skel.PG.SC31.BG.saturated_obstruction._proof_1
+R	MO27861Skel.PG.Line31.Cyc.coord
+R	MO27861Skel.PG.BG.contracted._abel_3
+R	MO27861Skel.PG.SC31.BG.clinear._proof_2
+R	MO27861Skel.PG.gz_good
+R	MO27861Skel.PG.BigContra.shift_of_relation
+R	MO27861Skel.PG.Jordan.centerComm._proof_1
+R	MO27861Skel.PG.BG.Shifts.fixK
+R	MO27861Skel.PG.BigOrder31.centerElementary
+R	MO27861Skel.PG.RankLift.shifts_elem
+R	MO27861Skel.PG.noncyclic._proof_1
+R	MO27861Skel.NdA.Sh
+R	MO27861Skel.PG.MullerR1.gz_cyclic
+R	MO27861Skel.PG.Above30.Cyc.norm_surj
+R	_private.0.MO27861Skel.PG.rankSet_bddAbove
+R	MO27861Skel.PG.Unique30.Coordinates.unit
+R	MO27861Skel.PG.BigOrder31.conjKernel
+R	MO27861Skel.PG.RankLift.shifts
+R	MO27861Skel.Direct.PrimeReduction.primaryTwo
+R	MO27861Skel.NilReduction.fixedShift
+R	MO27861Skel.Direct.Next
+R	MO27861Skel.PG.BG.affine_count
+R	MO27861Skel.PG.Unique30.defect_const
+R	MO27861Skel.NilReduction.badDrop
+R	MO27861Skel.NdA.around._proof_1
+R	MO27861Skel.Direct.character
+R	MO27861Skel.PG.gzSecond.one
+R	MO27861Skel.Direct.ea_mono
+R	MO27861Skel.PG.Unique30.Resolution.toComplexPair
+R	MO27861Skel.PG.StrictLift.combine._proof_3
+R	MO27861Skel.PG.BigContra.max_contains
+R	MO27861Skel.PG.gz_finish
+R	MO27861Skel.PG.SC31.BG.inn
+R	MO27861Skel.PG.RankLift.central_part_normal
+R	MO27861Skel.PG.noDrop_bigCentralizer
+R	MO27861Skel.PG.Above30.onCosets._proof_2
+R	MO27861Skel.PG.gz_norm
+R	MO27861Skel.PG.StrictLift.layer_exists
+R	MO27861Skel.PG.Above30.inner_fixes._simp_2
+R	MO27861Skel.PG.RankLift.ScalarClass
+R	MO27861Skel.PG.Line31.Cyc.action._proof_11
+R	MO27861Skel.PG.SC31.conj_ker
+R	MO27861Skel.PG.StrictLift.elem_range
+R	MO27861Skel.PG.RankLift.vary_translate
+R	MO27861Skel.Direct.triangle._proof_2
+R	MO27861Skel.PG.BG.one_line
+R	MO27861Skel.PG.SC31.BG.ComplexPair
+R	MO27861Skel.PG.BG.Shifts.central
+R	MO27861Skel.PG.RankLift.maximum_exists
+R	MO27861Skel.PG.Above30.Cyc.bound
+R	MO27861Skel.PG.Jordan.onDual._proof_4
+R	MO27861Skel.PG.Lv
+R	MO27861Skel.PG.BigOrder31.translateSub_inj
+R	MO27861Skel.PG.SC31.BG.regular_resolution
+R	MO27861Skel.PG.BigContra.OneLine
+R	MO27861Skel.PG.BG.saturated_obstruction
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_2
+R	MO27861Skel.PG.SC31.BG.translate._proof_1
+R	MO27861Skel.PG.gz_shear
+R	MO27861Skel.PG.BigOrder31.boundary
+R	MO27861Skel.PG.MullerR1.gz_down
+R	MO27861Skel.PG.StrictLift.enhanced_of_module
+R	MO27861Skel.PG.BG.central_line
+R	MO27861Skel.Direct.dualBit
+R	MO27861Skel.PG.Unique30.ComplexPair.augB
+R	MO27861Skel.NdA.directQuot
+R	MO27861Skel.PG.SC31.BG.layer_cent
+R	MO27861Skel.PG.RankLift.conv_equation._simp_1
+R	MO27861Skel.PG.Above30.norm_conjugacy
+R	MO27861Skel.NdA.pull_conj
+R	MO27861Skel.PG.RankLift.variation
+R	MO27861Skel.PG.BigOrder31.full
+R	MO27861Skel.PG.BG.twoChars
+R	MO27861Skel.PG.StrictLift.Layer.kN
+R	_private.0.MO27861Skel.PG.Unique30.rankSet_bddAbove
+R	MO27861Skel.PG.BigContra.inner_shift
+R	MO27861Skel.PG.RankLift.central_hit
+R	MO27861Skel.PG.RankLift.ComplexPair.augB
+R	MO27861Skel.PG.StrictLift.potential
+R	MO27861Skel.PG.gaschutz_order
+R	MO27861Skel.PG.BG.shift_count
+R	MO27861Skel.PG.Above30.central_vector
+R	MO27861Skel.PG.RankLift.Boundary
+R	MO27861Skel.PG.Unique30.inn
+R	_private.0.MO27861Skel.PG.split_central_disjoint
+R	MO27861Skel.PG.SC31.BG.potential
+R	MO27861Skel.PG.Unique30.solution_of_lift._abel_1
+R	MO27861Skel.PG.Jordan.shift_elem
+R	MO27861Skel.PG.StrictLift.obsRank
+R	MO27861Skel.PG.qInv
+R	MO27861Skel.PG.StrictLift.Enhanced
+R	MO27861Skel.PG.BG.Realizes.move
+R	MO27861Skel.PG.BigContra.nontrivial_power
+R	MO27861Skel.PG.GzStep.back
+R	MO27861Skel.PG.SC31.BG.contracted._abel_2
+R	MO27861Skel.NdA.Cp
+R	MO27861Skel.PG.Jordan.maps._proof_2
+R	MO27861Skel.Direct.CTwo
+R	MO27861Skel.PG.BG.evaluation_bound
+R	MO27861Skel.NilReduction.noOther
+R	MO27861Skel.PG.SC31.BG.derivative
+R	MO27861Skel.PG.BG.separating_plane
+R	MO27861Skel.PG.Above30.Cyc.action._proof_7
+R	MO27861Skel.PG.StrictLift.Resolution.toComplexPair
+R	MO27861Skel.NilReduction.noOther._proof_1
+R	MO27861Skel.PG.Line31.Cyc.action._proof_10
+R	MO27861Skel.PG.SC31.BG.twoChars
+R	MO27861Skel.PG.OppositeShears.cyclic_pi
+R	MO27861Skel.PG.gz_cpow
+R	MO27861Skel.PG.RankLift.rankSet_bddAbove
+R	MO27861Skel.PG.BG.orbit_cokernel
+R	MO27861Skel.PG.StrictLift.Resolution.inj
+R	MO27861Skel.PG.gz_lift
+R	MO27861Skel.PG.SC31.BG.card_index
+R	MO27861Skel.PG.Unique30.affine_count
+R	MO27861Skel.PG.BigContra.shift_of_relation._proof_2
+R	MO27861Skel.PG.Jordan.onDual._proof_1
+R	MO27861Skel.PG.SC31.BG.Layers.soc
+R	MO27861Skel.PG.StrictLift.card_bound
+R	MO27861Skel.PG.Unique30.twist
+R	MO27861Skel.PG.BG.derivative_bound
+R	MO27861Skel.PG.SC31.BG.defect_const
+R	MO27861Skel.PG.BG.Fibre
+R	MO27861Skel.PG.center_nonelem_big
+R	MO27861Skel.PG.SC31.BG.Layers.lk
+R	MO27861Skel.PG.BG.Coordinates.mk
+R	MO27861Skel.NdA.shear
+R	MO27861Skel.PG.MullerR1.flipLeft._proof_1
+R	MO27861Skel.PG.RankLift.first_order_bound
+R	MO27861Skel.NdA.quo_one
+R	MO27861Skel.PG.SC31.BG.layers_exist
+R	MO27861Skel.PG.RankLift.shifts._proof_3
+R	MO27861Skel.PG.Above30.central_extension
+R	MO27861Skel.PG.BG.Coordinates.zero
+R	MO27861Skel.PG.SC31.BG.instFiniteFibre
+R	MO27861Skel.Direct.PrimeReduction.pCop
+R	MO27861Skel.PG.gaschutz_outer
+R	MO27861Skel.PG.gzB
+R	MO27861Skel.PG.Unique30.clinear._proof_2
+R	MO27861Skel.NilReduction.sylCongr
+R	MO27861Skel.Direct.growth
+R	MO27861Skel.PG.Above30.fixes._proof_2
+R	MO27861Skel.L_twist
+R	MO27861Skel.PG.StrictLift.character_onto
+R	MO27861Skel.PG.BG.Realizes.mk
+R	MO27861Skel.PG.MullerR1.gzB
+R	MO27861Skel.PG.BG.Realizes
+R	MO27861Skel.PG.BG.Resolution.power
+R	MO27861Skel.PG.Above30.onCosets
+R	MO27861Skel.NdA.sylPi
+R	MO27861Skel.PG.le_centralizer
+R	MO27861Skel.PG.BigOrder31.imageCount
+R	MO27861Skel.PG.StrictLift.invariant_character
+R	MO27861Skel.PG.Above30.Cyc.coord
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_10
+R	MO27861Skel.Direct.shearNontrivial
+R	MO27861Skel.PG.Jordan.Line
+R	MO27861Skel.PG.BG.restricted_scalar
+R	MO27861Skel.PG.maxCost.eq_1
+R	MO27861Skel.PG.StrictLift.regular_resolution
+R	MO27861Skel.PG.RankLift.centralizer_bound
+R	MO27861Skel.PG.Unique30.s_gt_one
+R	MO27861Skel.PG.RankLift.obsRank._proof_1
+R	MO27861Skel.PG.noncyclic._proof_5
+R	MO27861Skel.NilReduction.isolate
+R	MO27861Skel.PG.Above30.evaluation._proof_1
+R	MO27861Skel.PG.Unique30.conv
+R	MO27861Skel.PG.BG.Resolution.mk
+R	MO27861Skel.PG.Above30.inner_fixes._simp_1
+R	MO27861Skel.Direct.triangle
+R	MO27861Skel.PG.conj_ker_eq_center._simp_4
+R	MO27861Skel.PG.StrictLift.two_characters
+R	MO27861Skel.PG.StrictLift.regular_resolution_linear
+R	MO27861Skel.PG.BigCent
+R	MO27861Skel.PG.gz_collect
+R	MO27861Skel.PG.StrictLift.strict_transport._unary
+R	MO27861Skel.PG.BG.clinear._proof_2
+R	MO27861Skel.PG.gz_descent
+R	MO27861Skel.Direct.inverted_shear
+R	MO27861Skel.PG.StrictLift.potential_diff
+R	MO27861Skel.pgroup_cycle_false
+R	MO27861Skel.PG.Above30.central_line
+R	MO27861Skel.PG.RankLift.shifts._proof_2
+R	MO27861Skel.PG.BG.saturated_obstruction._proof_1
+R	MO27861Skel.PG.Above30.shift_elem
+R	MO27861Skel.PG.RankLift.solution_of_lift
+R	MO27861Skel.PG.Above30.max_contains
+R	MO27861Skel.Direct.PrimeReduction.cyclic_embed
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_4
+R	MO27861Skel.PG.SC31.BG.Resolution.inj
+R	MO27861Skel.PG.StrictLift.extension_coordinates
+R	MO27861Skel.NilReduction.sylAutNil
+R	MO27861Skel.PG.zexp_step
+R	MO27861Skel.NdA.sectionAut
+R	MO27861Skel.PG.BG.Resolution.mul
+R	MO27861Skel.PG.Above30.onCosets._proof_1
+R	MO27861Skel.PG.SC31.BG.Layers
+R	MO27861Skel.PG.StrictLift.twist
+R	MO27861Skel.PG.Unique30.conj_comm
+R	MO27861Skel.PG.SC31.BG.twist
+R	MO27861Skel.NdA.residualNil
+R	MO27861Skel.NdA.separate
+R	MO27861Skel.PG.Line31.Cyc.norm_surj
+R	MO27861Skel.PG.BigOrder31.shifts
+R	MO27861Skel.PG.p_mul_inn_le
+R	MO27861Skel.PG.StrictLift.ComplexPair.mk
+R	MO27861Skel.PG.StrictLift.solutions_lower._proof_1
+R	MO27861Skel.PG.SC31.BG.shift_count
+R	MO27861Skel.Direct.flipShear._proof_1
+R	MO27861Skel.PG.gzB._proof_2
+R	MO27861Skel.PG.BigOrder31.separateLinear
+R	MO27861Skel.PG.RankLift.translate._proof_1
+R	MO27861Skel.PG.SC31.BG.Resolution.exactD
+R	MO27861Skel.PG.BigContra.two_factors
+R	MO27861Skel.PG.main._proof_6
+R	MO27861Skel.NdA.autCycle
+R	MO27861Skel.Direct.PrimeReduction.autNoncyclic
+R	MO27861Skel.PG.SC31.BG.conv.eq_1
+R	MO27861Skel.NilReduction.Pr
+R	MO27861Skel.PG.StrictLift.shear_count
+R	MO27861Skel.PG.RankLift.translate
+R	MO27861Skel.NdA.quo_onto
+R	MO27861Skel.NdA.levelShift
+R	MO27861Skel.Direct.innerBit
+R	MO27861Skel.Direct.nextTwo
+R	MO27861Skel.Direct.action
+R	MO27861Skel.PG.StrictLift.combine
+R	MO27861Skel.PG.SC31.BG.shiftGroup
+R	MO27861Skel.PG.BG.as_coeff
+R	MO27861Skel.Direct.blocks._simp_1
+R	MO27861Skel.PG.Unique30.shift_of_cocycle
+R	MO27861Skel.PG.SC31.BG.translate
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_6
+R	MO27861Skel.Direct.triangular
+R	MO27861Skel.PG.BG.restriction_bound._proof_1
+R	MO27861Skel.PG.Line31.Cyc.action._proof_3
+R	MO27861Skel.PG.Above30.Cyc.lift_fixed
+R	MO27861Skel.PG.BG.potential_diff._simp_3
+R	MO27861Skel.PG.Above30.Cyc.fixed._proof_3
+R	MO27861Skel.PG.CenterElem.primeQuotient
+R	MO27861Skel.Direct.paired
+R	MO27861Skel.PG.gzDer._proof_3
+R	MO27861Skel.PG.ZExpStep.shear
+R	MO27861Skel.PG.MullerR1.gz_complement
+R	MO27861Skel.PG.Unique30.idx_pos
+R	MO27861Skel.PG.BigOrder31.translateSub._proof_2
+R	MO27861Skel.PG.BG.shift_saturation
+R	MO27861Skel.PG.SC31.BG.obstruction
+R	MO27861Skel.PG.BG.defect
+R	MO27861Skel.PG.RankLift.Coordinates.action
+R	MO27861Skel.PG.Unique30.Shifts.mk
+R	MO27861Skel.PG.StrictLift.ComplexPair.zero
+R	MO27861Skel.PG.ZExpStep.fixesPow
+R	MO27861Skel.PG.Jordan.Cyc.fixed
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_11
+R	MO27861Skel.PG.Above30.inner_fixes._simp_3
+R	MO27861Skel.PG.gz_maximal
+R	MO27861Skel.PG.Edge
+R	MO27861Skel.PG.normal_max_unique
+R	MO27861Skel.PG.NilReduction.displacementCentral
+R	MO27861Skel.PG.Jordan.shifts_normal
+R	MO27861Skel.Direct.triangular._proof_1
+R	MO27861Skel.PG.StrictLift.firstOrder._proof_1
+R	MO27861Skel.PG.MullerR1.GzStep.period
+R	MO27861Skel.PG.gzDer._proof_2
+R	MO27861Skel.PG.Jordan.vanishing._proof_3
+R	MO27861Skel.PG.BG.Layers.mk
+R	MO27861Skel.PG.RankLift.regular_resolution
+R	MO27861Skel.nondirect_false
+R	MO27861Skel.PG.StrictLift.rank_test._proof_2
+R	MO27861Skel.PG.RankLift.Coordinates.zero
+R	MO27861Skel.PG.Jordan.onDual._proof_3
+R	MO27861Skel.PG.RankLift.inner_product
+R	MO27861Skel.NdA.around
+R	MO27861Skel.PG.Above30.fixes._proof_3
+R	MO27861Skel.PG.BigContra.nested_powers
+R	MO27861Skel.PG.RankLift.Resolution.mul
+R	MO27861Skel.PG.StrictLift.conv_equation
+R	MO27861Skel.PG.comm_of_cyclic
+R	MO27861Skel.PG.Line31.cocycle_count
+R	MO27861Skel.Direct.PrimeReduction.piTower
+R	MO27861Skel.PG.Above30.big_line
+R	MO27861Skel.PG.RankLift.Col
+R	MO27861Skel.PG.BG.clinear
+R	MO27861Skel.NdA.grow
+R	MO27861Skel.PG.BG.pow_index
+R	MO27861Skel.PG.MullerR1.mr_top_of_index
+R	MO27861Skel.PG.Jordan.onCenter._proof_5
+R	MO27861Skel.PG.MullerR1.gzTurn._proof_1
+R	MO27861Skel.Direct.oddCycle
+R	MO27861Skel.PG.StrictLift.con._proof_1
+R	MO27861Skel.PG.BigOrder31.bigKernel
+R	MO27861Skel.PG.main._proof_8
+R	MO27861Skel.NdA.levelAdd
+R	MO27861Skel.PG.SC31.BG.solution_of_lift
+R	MO27861Skel.Direct.ea_rigid
+R	MO27861Skel.Direct.pull_conj
+R	OMA.S_mo_27861.tower._f
+R	MO27861Skel.PG.StrictLift.Col
+R	MO27861Skel.PG.BigOrder31.torsionAdd
+R	MO27861Skel.PG.Above30.norm_mul
+R	MO27861Skel.PG.StrictLift.Layer.lM
+R	MO27861Skel.PG.gz_displace
+R	MO27861Skel.PG.Jordan.fixes
+R	MO27861Skel.PG.SC31.BG.auto_max
+R	MO27861Skel.PG.BigOrder31.basisElementary
+R	MO27861Skel.PG.Above30.shift_normal
+R	MO27861Skel.Direct.PrimeReduction.nilBack
+R	MO27861Skel.PG.zExp_congr
+R	MO27861Skel.PG.Above30.Cyc.action._proof_6
+R	OMA.S_mo_27861.tower
+R	MO27861Skel.PG.Above30.Cyc.card_lower
+R	MO27861Skel.PG.SC31.card_conj_range
+R	MO27861Skel.PG.SC31.BG.Fibre
+R	MO27861Skel.PG.SC31.BG.conj_kernel
+R	MO27861Skel.PG.SLeFrat
+R	MO27861Skel.PG.BigOrder31.innerImageCount.match_2
+R	MO27861Skel.PG.Unique30.Coordinates.zero
+R	MO27861Skel.PG.SC31.BG.Resolution.mk
+R	MO27861Skel.PG.MullerR1.flipLeft._proof_2
+R	MO27861Skel.PG.MullerR1.gz_step
+R	MO27861Skel.PG.RankLift.enhanced_witness._abel_1
+R	MO27861Skel.PG.SC31.BG.ComplexPair.mk
+R	MO27861Skel.Direct.PrimeReduction.extract
+R	MO27861Skel.PG.BG.Resolution.exactB
+R	MO27861Skel.PG.StrictLift.Layer.central
+R	MO27861Skel.PG.MullerR1.mr_fixZ
+R	MO27861Skel.PG.Unique30.central_step
+R	MO27861Skel.PG.BigOrder31.translateSub._proof_1
+R	MO27861Skel.PG.Unique30.Resolution.exactD
+R	MO27861Skel.PG.Unique30.shift_compare
+R	MO27861Skel.PG.Jordan.scalar._proof_1
+R	MO27861Skel.PG.Above30.Cyc.action._proof_2
+R	MO27861Skel.PG.SC31.BG.Shifts.move
+R	MO27861Skel.PG.BigOrder31.inner
+R	MO27861Skel.PG.StrictLift.rank_mono_strong
+R	MO27861Skel.PG.BG.instFiniteFibre
+R	MO27861Skel.PG.NilReduction.autPrimary
+R	MO27861Skel.NdA.Pr
+R	MO27861Skel.PG.MullerR1.gz_cpow
+R	MO27861Skel.PG.StrictLift.rank_test._proof_1
+R	MO27861Skel.PG.BigContra.power_lift
+R	MO27861Skel.NdA.abelianImage
+R	MO27861Skel.PG.Jordan.card_range_mul_ker
+R	MO27861Skel.PG.StrictLift.shearSpace
+R	MO27861Skel.PG.GzStep.extend
+R	MO27861Skel.PG.Above30.central_power_lift
+R	MO27861Skel.PG.gz_down
+R	MO27861Skel.PG.BigContra.inner_cosets
+R	MO27861Skel.PG.Jordan.onDual._proof_6
+R	MO27861Skel.PG.Unique30.clinear
+R	MO27861Skel.PG.SC31.BG.obsRank._proof_1
+R	MO27861Skel.Direct.cancel
+R	MO27861Skel.PG.noncyclic._proof_6
+R	MO27861Skel.PG.BigOrder31.elementarySupplement
+R	MO27861Skel.PG.main
+R	MO27861Skel.PG.UniqAbove
+R	MO27861Skel.PG.RankLift.solution_of_lift._abel_1
+R	MO27861Skel.PG.const_of_anti
+R	MO27861Skel.PG.MullerR1.GzStep.back
+R	MO27861Skel.PG.BG.derived_join
+R	MO27861Skel.PG.Above30.inners._proof_2
+R	MO27861Skel.PG.StrictLift.enhanced_witness
+R	MO27861Skel.PG.BG.potential_diff
+R	MO27861Skel.PG.gz_autPow
+R	MO27861Skel.PG.BigOrder31.translateSub._proof_3
+R	MO27861Skel.NdA.finiteSh
+R	MO27861Skel.Direct.flipShear._proof_2
+R	MO27861Skel.Direct.untwist
+R	MO27861Skel.PG.Unique30.orbit_embedding
+R	MO27861Skel.PG.RankLift.convolution._proof_2
+R	MO27861Skel.PG.StrictLift.next_regular
+R	MO27861Skel.PG.Unique30.central_line
+R	MO27861Skel.PG.Unique30.Fibre
+R	MO27861Skel.PG.StrictLift.solution_of_lift
+R	MO27861Skel.PG.RankLift.quotient_layer_size
+R	MO27861Skel.PG.NilReduction.nilBack
+R	MO27861Skel.Direct.evenOddCop
+R	MO27861Skel.PG.SC31.BG.Layers.knle
+R	MO27861Skel.PG.Jordan.Cyc.action_kill
+R	MO27861Skel.PG.Line31.Cyc.retractEA
+R	MO27861Skel.PG.Above30.Cyc.fixed._proof_2
+R	MO27861Skel.PG.Above30.Cyc.fixed
+R	MO27861Skel.PG.BG.solution_of_lift._abel_2
+R	MO27861Skel.PG.BigContra.nontrivial_power._proof_1
+R	MO27861Skel.PG.BigOrder31.manyHomComm
+R	MO27861Skel.PG.Above30.next_max
+R	MO27861Skel.PG.StrictLift.combine._proof_8
+R	MO27861Skel.PG.Jordan.onCosets
+R	MO27861Skel.PG.StrictLift.Layer.mN
+R	MO27861Skel.PG.MullerR1.GzStep.mem
+R	MO27861Skel.PG.BigOrder31.liftedBoundary
+R	MO27861Skel.PG.Above30.top_line
+R	MO27861Skel.PG.Jordan.central_line
+R	MO27861Skel.PG.RankLift.tangent_translate
+R	MO27861Skel.PG.RankLift.Coordinates.trivial
+R	MO27861Skel.PG.gzSecond.central
+R	MO27861Skel.PG.conj_ker_eq_center._simp_5
+R	MO27861Skel.PG.SC31.BG.Resolution.toComplexPair
+R	MO27861Skel.PG.Above30.free_off_line
+R	MO27861Skel.NdA.resOnto
+R	MO27861Skel.PG.MullerR1.gzTurn._proof_3
+R	MO27861Skel.PG.rank_mono
+R	MO27861Skel.PG.SC31.BG.Resolution.equivariant
+R	MO27861Skel.PG.BG.invariant_hyperplane
+R	MO27861Skel.PG.Unique30.conj_kernel
+R	MO27861Skel.PG.BG.potential_const
+R	MO27861Skel.PG.RankLift.tangent_translate._abel_2
+R	MO27861Skel.PG.RankLift.Layer.extra
+R	MO27861Skel.PG.Unique30.adjoin_elem
+R	MO27861Skel.PG.Above30.Cyc.action._proof_4
+R	MO27861Skel.PG.Jordan.scalar.congr_simp
+R	MO27861Skel.PG.BG.line_bound
+R	MO27861Skel.PG.Unique30.derivative
+R	MO27861Skel.PG.BigOrder31.innerImageCount
+R	MO27861Skel.PG.SC31.BG.layer_comm
+R	MO27861Skel.PG.SC31.BG.Shifts.central
+R	MO27861Skel.PG.BG.shift_product
+R	MO27861Skel.PG.Above30.evaluation
+R	MO27861Skel.PG.BG.shifts_comm
+R	MO27861Skel.PG.Unique30.Resolution.mul
+R	MO27861Skel.PG.Unique30.affine_lift
+R	MO27861Skel.PG.gz_two._proof_1
+R	MO27861Skel.PG.BigContra.quotient_line
+R	MO27861Skel.PG.BG.card_join
+R	MO27861Skel.PG.MullerR1.mr_autPow
+R	MO27861Skel.PG.StrictLift.Resolution.equivariant
+R	MO27861Skel.PG.MullerR1.mr_coatom_hom
+R	MO27861Skel.NilReduction.levelAdd
+R	MO27861Skel.PG.conj_ker_eq_center
+R	MO27861Skel.PG.BG.Col
+R	MO27861Skel.Direct.cardCTwo
+R	MO27861Skel.PG.BG.Coordinates
+R	MO27861Skel.NilReduction.nilBack
+R	MO27861Skel.PG.BG.primeQuotient
+R	MO27861Skel.Direct.separate
+R	MO27861Skel.PG.SC31.central_section
+R	MO27861Skel.NdA.resStep
+R	MO27861Skel.PG.BigContra.rank_bound
+R	MO27861Skel.PG.NilReduction.oddCommutative
+R	MO27861Skel.PG.jordan_center
+R	MO27861Skel.PG.BG.invariant_section
+R	MO27861Skel.PG.SC31.BG.conv
+R	MO27861Skel.Direct.small_aut
+R	MO27861Skel.PG.Jordan.shearAut._proof_3
+R	MO27861Skel.Direct.odd_of_ea
+R	MO27861Skel.PG.MullerR1.mr_dihedral
+R	MO27861Skel.PG.StrictLift.Coordinates.factor
+R	MO27861Skel.NdA.Core
+R	MO27861Skel.NdA.shear._proof_7
+R	MO27861Skel.PG.StrictLift.Solutions
+R	MO27861Skel.PG.Jordan.char_of_unique
+R	MO27861Skel.PG.StrictLift.ComplexPair
+R	MO27861Skel.PG.SC31.BG.Resolution.vanish
+R	MO27861Skel.PG.Unique30.shifts_comm
+R	MO27861Skel.PG.Above30.impossible_lift
+R	MO27861Skel.PG.Unique30.solution_of_lift
+R	MO27861Skel.PG.SC31.BG.Realizes
+R	MO27861Skel.PG.BG.shift_normal
+R	MO27861Skel.PG.SC31.BG.primeQuotient
+R	MO27861Skel.PG.BigContra.fixes
+R	MO27861Skel.Direct.centerComm'
+R	MO27861Skel.PG.Above30.Cyc.action._proof_10
+R	MO27861Skel.PG.noDrop_selfCentralizing._proof_1
+R	MO27861Skel.PG.ZElem
+R	MO27861Skel.PG.StrictLift.Resolution.power
+R	MO27861Skel.PG.BG.many_lines
+R	MO27861Skel.PG.CenterElem.displacement
+R	MO27861Skel.PG.BG.socle_char
+R	MO27861Skel.PG.Line31.Cyc.action._proof_9
+R	MO27861Skel.PG.SC31.BG.central_line
+R	MO27861Skel.PG.SC31.BG.defect
+R	MO27861Skel.Direct.triangle_bij
+R	MO27861Skel.PG.Unique30.defect_injective
+R	MO27861Skel.PG.Jordan.shearAut._proof_1
+R	MO27861Skel.NilReduction.sylAutPrimary
+R	MO27861Skel.PG.NilReduction.autCycle
+R	MO27861Skel.PG.SC31.BG.pow_index
+R	MO27861Skel.PG.BG.inner_loss
+R	MO27861Skel.Direct.inverted
+R	MO27861Skel.PG.gz_enlarge
+R	MO27861Skel.PG.StrictLift.Layer
+R	MO27861Skel.PG.BG.adjoin_elem
+R	MO27861Skel.PG.SC31.BG.Coordinates
+R	MO27861Skel.PG.Jordan.Cyc.card_lower
+R	MO27861Skel.PG.SC31.BG.potential_diff
+R	MO27861Skel.NdA.coreProjection
+R	MO27861Skel.PG.Line31.Cyc.norm_functions
+R	MO27861Skel.PG.StrictLift.rank_prod
+R	MO27861Skel.Direct.odd_square
+R	MO27861Skel.PG.SC31.BG.Coeff
+R	MO27861Skel.NilReduction.levelShift
+R	MO27861Skel.PG.SC31.conj_ker._simp_1
+R	MO27861Skel.PG.GzStep.gen
+R	MO27861Skel.NdA.shear._proof_5
+R	MO27861Skel.PG.SC31.BG.invariant_section
+R	MO27861Skel.PG.Jordan.W_noncyclic
+R	MO27861Skel.PG.SC31.BG.saturated_obstruction
+R	MO27861Skel.PG.main._proof_5
+R	MO27861Skel.PG.RankLift.Layer.lNorm
+R	MO27861Skel.PG.Unique30.derivative_bound
+R	MO27861Skel.Direct.pair_ea
+R	MO27861Skel.Direct.off
+R	MO27861Skel.PG.BG.translate
+R	MO27861Skel.PG.Unique30.ComplexPair.zero
+R	MO27861Skel.PG.noDrop_selfCentralizing
+R	MO27861Skel.Direct.oddLevels
+R	MO27861Skel.PG.SC31.BG.contracted._abel_3
+R	MO27861Skel.PG.SC31.BG.affine_lift
+R	MO27861Skel.PG.RankLift.FixesCharacters
+R	MO27861Skel.PG.Above30.Cyc.cochains
+R	MO27861Skel.PG.SC31.BG.orbit_embedding
+R	MO27861Skel.PG.StrictLift.Coordinates.mk
+R	MO27861Skel.PG.Unique30.Resolution.equivariant
+R	MO27861Skel.PG.gz_swap_count
+R	MO27861Skel.PG.gzProbe
+R	MO27861Skel.PG.Jordan.index_p_gen
+R	MO27861Skel.PG.BigOrder31.shiftAct
+R	MO27861Skel.PG.StrictLift.combine._proof_10
+R	MO27861Skel.Direct.triangular._proof_6
+R	MO27861Skel.PG.BG.induced_cocycle
+R	MO27861Skel.PG.Unique30.scalar_add
+R	MO27861Skel.Direct.oddStep
+R	MO27861Skel.PG.BG.Layers.knle
+R	MO27861Skel.PG.MullerR1.mr_key
+R	MO27861Skel.PG.BigOrder31.Balance.primitive
+R	MO27861Skel.PG.RankLift.Resolution.mk
+R	MO27861Skel.Direct.PrimeReduction.primeQuotient
+R	MO27861Skel.PG.RankLift.Coordinates
+R	MO27861Skel.PG.BG.conj_comm
+R	MO27861Skel.PG.BigContra.normal_form
+R	MO27861Skel.PG.RankLift.potential.eq_1
+R	MO27861Skel.PG.BG.derivative._simp_3
+R	MO27861Skel.PG.SC31.BG.shift_saturation
+R	MO27861Skel.NdA.quo
+R	MO27861Skel.NilReduction.noMove
+R	MO27861Skel.PG.SC31.BG.log_index_add
+R	MO27861Skel.PG.BG.inn_ea
+R	MO27861Skel.Direct.joint._proof_4
+R	MO27861Skel.PG.BG.translate._proof_2
+R	MO27861Skel.Direct.PrimeReduction.shear
+R	MO27861Skel.PG.StrictLift.rank_test
+R	MO27861Skel.PG.BigOrder31.trivialTwo
+R	MO27861Skel.PG.BG.inner_size
+R	MO27861Skel.PG.RankLift.ComplexPair.augD
+R	MO27861Skel.PG.SC31.BG.restricted_scalar
+R	MO27861Skel.NilReduction.Level
+R	MO27861Skel.PG.Above30.inner_shift
+R	MO27861Skel.PG.Jordan.Cyc.retractEA
+R	MO27861Skel.PG.Line31.Cyc.action._proof_5
+R	MO27861Skel.PG.BigOrder31.shiftInjection
+R	MO27861Skel.PG.SC31.BG.size_le
+R	MO27861Skel.PG.MullerR1.gz_descent
+R	_private.0.MO27861Skel.PG.elemAb_normalClosure_of_cost_zero
+R	MO27861Skel.PG.Jordan.mr_coatom_hom
+R	MO27861Skel.PG.Jordan.Cyc.ev
+R	MO27861Skel.PG.BigOrder31.actionEq
+R	MO27861Skel.PG.BG.retractEA
+R	MO27861Skel.PG.main._proof_4
+R	MO27861Skel.PG.RankLift.potential_diff
+R	MO27861Skel.PG.StrictLift.Useful
+R	MO27861Skel.PG.BG.conj_kernel
+R	MO27861Skel.PG.gzTurn._proof_2
+R	MO27861Skel.PG.SC31.rank2_bound
+R	MO27861Skel.PG.BG.realize._proof_3
+R	MO27861Skel.PG.StrictLift.Layer.lK
+R	MO27861Skel.PG.NilReduction.pCommute
+R	MO27861Skel.PG.BG.Resolution.inj
+R	MO27861Skel.PG.MullerR1.mr_realized
+R	MO27861Skel.NilReduction.autPi
+R	MO27861Skel.NdA.coreFree
+R	MO27861Skel.PG.BigOrder31.elementaryKernel
+R	MO27861Skel.PG.MullerR1.gzGood
+R	MO27861Skel.PG.BG.q_zero
+R	MO27861Skel.PG.MullerR1.mr_key._proof_1
+R	MO27861Skel.PG.BigOrder31.primeQuotientMax
+R	MO27861Skel.Direct.ordinary_step
+R	MO27861Skel.PG.BigContra.shift_of_relation._proof_1
+R	MO27861Skel.PG.Above30.fixes
+R	MO27861Skel.NdA.conjKer
+R	MO27861Skel.PG.RankLift.variation._proof_1
+R	MO27861Skel.PG.BG.restrictions
+R	MO27861Skel.PG.BigContra.cyclic_quotient
+R	MO27861Skel.PG.SC31.BG.Shifts.elem
+R	MO27861Skel.PG.SC31.BG.Shifts.mk
+R	MO27861Skel.PG.GzStep.norm
+R	MO27861Skel.PG.Above30.NormOnto
+R	MO27861Skel.PG.Jordan.onCenter._proof_7
+R	MO27861Skel.PG.ZExpStep.fixesLine
+R	MO27861Skel.PG.BigOrder31.fullLower
+R	MO27861Skel.NdA.goodIso
+R	MO27861Skel.PG.gz_cross
+R	MO27861Skel.PG.gzTurn._proof_3
+R	MO27861Skel.PG.RankLift.linear_cost._proof_1
+R	MO27861Skel.PG.RankLift.Coordinates.unit
+R	MO27861Skel.Direct.PrimeReduction.levelNil
+R	MO27861Skel.PG.RankLift.Coordinates.mk
+R	MO27861Skel.PG.gz_odd._proof_1
+R	MO27861Skel.PG.RankLift.extra_coordinates
+R	MO27861Skel.PG.RankLift.Coordinates.factor
+R	MO27861Skel.PG.BigContra.central_line
+R	MO27861Skel.PG.StrictLift.maximum_exists
+R	MO27861Skel.PG.Above30.shift_card
+R	MO27861Skel.PG.BigOrder31.full._proof_1
+R	MO27861Skel.PG.MullerR1.flipLeft
+R	MO27861Skel.PG.SC31.BG.Layers.kn
+R	MO27861Skel.PG.Jordan.onCenter._proof_8
+R	MO27861Skel.PG.BG.card_index
+R	MO27861Skel.PG.Jordan.Cyc.ev._proof_1
+R	MO27861Skel.PG.SC31.BG.Realizes.large
+R	MO27861Skel.Direct.PrimeReduction.autCycle
+R	MO27861Skel.Direct.PrimeReduction.noMove
+R	MO27861Skel.PG.Above30.Cyc.act
+R	MO27861Skel.PG.StrictLift.combine._proof_9
+R	MO27861Skel.PG.StrictLift.Coordinates.zero
+R	MO27861Skel.PG.BigOrder31.cocycleLower
+R	MO27861Skel.PG.BG.Resolution.equivariant
+R	MO27861Skel.PG.NilReduction.shear
+R	MO27861Skel.Direct.lift_shear
+R	MO27861Skel.PG.Above30.Cyc.retractEA
+R	MO27861Skel.PG.Unique30.fibre_bound
+R	MO27861Skel.PG.BG.derivative._simp_2
+R	MO27861Skel.PG.StrictLift.shifts_elem
+R	MO27861Skel.PG.conj_ker_eq_center._simp_1
+R	MO27861Skel.PG.NilReduction.levelShift
+R	MO27861Skel.PG.Jordan.scalar_mul
+R	MO27861Skel.PG.BG.obsRank
+R	MO27861Skel.PG.BG.socle_elem
+R	MO27861Skel.PG.BG.Layers.kn
+R	MO27861Skel.Direct.PrimeReduction.bound_step._proof_2
+R	MO27861Skel.PG.MullerR1.gzB._proof_3
+R	MO27861Skel.PG.BG.Resolution.toComplexPair
+R	MO27861Skel.NdA.resMap
+R	MO27861Skel.PG.StrictLift.rank_sub
+R	MO27861Skel.PG.SC31.BG.card_inf_index
+R	MO27861Skel.PG.BG.solution_of_lift._abel_1
+R	MO27861Skel.PG.Jordan.onCenter
+R	MO27861Skel.NdA.V
+R	MO27861Skel.PG.Unique30.instFiniteFibre
+R	MO27861Skel.PG.MullerR1.gzSecond.central
+R	MO27861Skel.PG.StrictLift.combine._proof_2
+R	MO27861Skel.PG.GzStep.mem
+R	MO27861Skel.Direct.blocks._simp_3
+R	MO27861Skel.PG.Jordan.scalar_act
+R	MO27861Skel.PG.Above30.onCosets._proof_3
+R	MO27861Skel.Direct.PrimeReduction.sylAutPi
+R	MO27861Skel.PG.StrictLift.Layer.kNorm
+R	MO27861Skel.PG.BG.MinCover.min
+R	MO27861Skel.PG.BigOrder31.shiftBudget
+R	MO27861Skel.PG.Unique30.Coordinates.factor
+R	MO27861Skel.PG.BigOrder31.innerMax
+R	MO27861Skel.Direct.PrimeReduction.levelShift
+R	MO27861Skel.NilReduction.noOther._proof_2
+R	MO27861Skel.Direct.PrimeReduction.coordEq
+R	MO27861Skel.PG.StrictLift.combine._proof_1
+R	MO27861Skel.Direct.PrimeReduction.Pr
+R	MO27861Skel.PG.Line31.Cyc.action._proof_7
+R	MO27861Skel.PG.Jordan.max_contains
+R	MO27861Skel.PG.BG.ea_join
+R	MO27861Skel.PG.SC31.BG.Resolution.exactB
+R	MO27861Skel.PG.RankLift.tangent
+R	MO27861Skel.PG.StrictLift.Boundary
+R	MO27861Skel.PG.BigOrder31.Balance.upper.match_1
+R	MO27861Skel.PG.BG.scalar_add
+R	MO27861Skel.PG.RankLift.Resolution.vanish
+R	MO27861Skel.PG.BG.conv
+R	MO27861Skel.PG.StrictLift.solutions_bound
+R	MO27861Skel.PG.SC31.BG.conj_comm
+R	MO27861Skel.PG.BigOrder31.dropIndex
+R	MO27861Skel.PG.Line31.rank_bound
+R	MO27861Skel.Direct.joint
+R	MO27861Skel.PG.Unique30.translate._proof_1
+R	MO27861Skel.PG.Above30.large_unique
+R	MO27861Skel.PG.Unique30.potential_const
+R	MO27861Skel.PG.NilReduction.autPow
+R	MO27861Skel.PG.RankLift.Layer
+R	MO27861Skel.Direct.Binary
+R	MO27861Skel.PG.NilReduction.levelCongr
+R	MO27861Skel.PG.StrictLift.ComplexPair.augB
+R	MO27861Skel.NilReduction.autBinary
+R	MO27861Skel.PG.ZExpStep.autPow
+R	MO27861Skel.PG.Above30.fixedPart
+R	MO27861Skel.PG.SC31.BG.Shifts.fixK
+R	MO27861Skel.NdA.twoChars
+R	MO27861Skel.PG.Jordan.Cyc.act_one
+R	MO27861Skel.PG.SC31.BG.shifts_comm
+R	MO27861Skel.PG.MullerR1.Realized
+R	MO27861Skel.PG.MullerR1.gzSecond
+R	MO27861Skel.PG.BigOrder31.fullNormal
+R	MO27861Skel.PG.Jordan.onDual._proof_8
+R	MO27861Skel.PG.Above30.Cyc.action_kill
+R	MO27861Skel.PG.BG.displacement_mul
+R	MO27861Skel.PG.RankLift.as_coeff
+R	MO27861Skel.PG.gz_central_outer
+R	MO27861Skel.PG.RankLift.card_bound
+R	MO27861Skel.PG.Above30.Cyc.act._proof_1
+R	MO27861Skel.NdA.upperExists
+R	MO27861Skel.PG.StrictLift.lift_count
+R	MO27861Skel.PG.conj_ker_eq_center._simp_2
+R	MO27861Skel.L_nondirect
+R	MO27861Skel.PG.Jordan.Cyc.action_eval
+R	MO27861Skel.PG.Line31.Cyc.action_kill
+R	MO27861Skel.PG.StrictLift.inner_product
+R	MO27861Skel.PG.BG.contracted._abel_1
+R	MO27861Skel.PG.SC31.BG.Coordinates.unit
+R	MO27861Skel.PG.BG.Layers.generate
+R	MO27861Skel.PG.Unique30.translate._proof_2
+R	MO27861Skel.PG.StrictLift.FixesCharacters
+R	MO27861Skel.PG.const_of_mono._proof_2
+R	MO27861Skel.PG.StrictLift.firstOrder._proof_2
+R	MO27861Skel.PG.SC31.BG.obsRank
+R	MO27861Skel.Direct.PrimeReduction.sylBig
+R	MO27861Skel.NilReduction.primeQuotient
+R	MO27861Skel.PG.SC31.BG.ComplexPair.augD
+R	MO27861Skel.Direct.PrimeReduction.cycle_bound
+R	MO27861Skel.PG.Jordan.shearAut._proof_2
+R	MO27861Skel.PG.RankLift.obsRank
+R	MO27861Skel.NdA.coreStep
+R	MO27861Skel.PG.SC31.BG.ScalarClass
+R	OMA.S_mo_27861.tower.match_1
+R	MO27861Skel.PG.Jordan.onDual._proof_2
+R	MO27861Skel.PG.Line31.Cyc.act._proof_1
+R	MO27861Skel.PG.SC31.eq5
+R	MO27861Skel.PG.BigOrder31.bigData
+R	MO27861Skel.PG.RankLift.Resolution.power
+R	MO27861Skel.PG.BG.shift_properties
+R	MO27861Skel.PG.StrictLift.cocycle_shift
+R	MO27861Skel.Direct.triangular._proof_2
+R	MO27861Skel.PG.RankLift.invariant_hyperplane
+R	MO27861Skel.PG.ZExpStep.fixesTorsion
+R	MO27861Skel.PG.BigContra.second_center
+R	MO27861Skel.PG.RankLift.additive_resolution
+R	MO27861Skel.Direct.extra_of_shift
+R	MO27861Skel.PG.SC31.BG.induced_cocycle
+R	MO27861Skel.PG.SC31.BG.orbit_detection
+R	MO27861Skel.PG.MullerR1.gz_norm
+R	MO27861Skel.PG.BG.lifted_obstruction
+R	MO27861Skel.PG.BG.min_cover
+R	MO27861Skel.PG.BG.affine_lift
+R	MO27861Skel.PG.RankLift.obstruction
+R	MO27861Skel.PG.Unique30.coordinates
+R	MO27861Skel.PG.zExp
+R	MO27861Skel.NilReduction.levelNil
+R	MO27861Skel.PG.Above30.Cyc.ev._proof_2
+R	MO27861Skel.NdA.complete
+R	MO27861Skel.PG.Jordan.onCenter._proof_1
+R	MO27861Skel.PG.aut_noncomm
+R	MO27861Skel.PG.BigContra.inner_kernel
+R	MO27861Skel.PG.back_many._proof_1
+R	MO27861Skel.PG.BigOrder31.maximumSupplement
+R	MO27861Skel.PG.SC31.BG.ComplexPair.augB
+R	MO27861Skel.PG.BigOrder31.translateSub
+R	MO27861Skel.PG.noncyclic._proof_9
+R	MO27861Skel.disproof
+R	MO27861Skel.NdA.levelCycle
+R	MO27861Skel.PG.BG.inn_normal
+R	MO27861Skel.PG.Unique30.shiftGroup
+R	MO27861Skel.PG.Jordan.scalar_inj
+R	MO27861Skel.NilReduction.pCommute
+R	MO27861Skel.PG.BG.additive_resolution
+R	MO27861Skel.PG.BG.layer_comm
+R	MO27861Skel.PG.normal_max_of_q_zero
+R	MO27861Skel.Direct.binary_card
+R	MO27861Skel.PG.RankLift.Solutions
+R	MO27861Skel.PG.RankLift.convolution._proof_1
+R	MO27861Skel.PG.Line31.central_line
+R	MO27861Skel.Direct.PrimeReduction.pCommute
+R	MO27861Skel.PG.BG.restriction_bound
+R	MO27861Skel.PG.BigOrder31.ontoQuotient
+R	MO27861Skel.R_direct
+R	MO27861Skel.PG.BG.contracted
+R	MO27861Skel.PG.main._proof_10
+R	MO27861Skel.Direct.PrimeReduction.oddCommutative
+R	MO27861Skel.PG.BigOrder31.characteristicMax
+R	MO27861Skel.Direct.bitHom._simp_1
+R	MO27861Skel.PG.NilReduction.Level
+R	MO27861Skel.PG.MullerR1.gz_fixed
+R	MO27861Skel.PG.Jordan.onCenter._proof_6
+R	MO27861Skel.PG.StrictLift.shearSpace._proof_3
+R	MO27861Skel.NdA.shSize
+R	MO27861Skel.PG.RankLift.Enhanced
+R	MO27861Skel.PG.MullerR1.gzTurn_pres
+R	MO27861Skel.NdA.shear._proof_1
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_9
+R	MO27861Skel.PG.eaRank_congr
+R	MO27861Skel.PG.Unique30.Coordinates
+R	MO27861Skel.PG.BG.Coordinates.factor
+R	MO27861Skel.PG.Jordan.shift_card
+R	MO27861Skel.PG.RankLift.extension_coordinates
+R	MO27861Skel.PG.Unique30.plane_obstruction
+R	MO27861Skel.Direct.level_congr
+R	MO27861Skel.PG.RankLift.solutions_lower
+R	MO27861Skel.PG.Jordan.J_card
+R	MO27861Skel.PG.StrictLift.elem_prod
+R	MO27861Skel.PG.BigOrder31.balancedTwo
+R	MO27861Skel.PG.MullerR1.gz_enlarge
+R	MO27861Skel.Direct.largest
+R	MO27861Skel.PG.BG.clinear._proof_1
+R	MO27861Skel.NilReduction.autCycle
+R	MO27861Skel.PG.Jordan.Cyc.lift_fixed
+R	MO27861Skel.PG.RankLift.carry
+R	MO27861Skel.PG.BG.Shifts.elem
+R	MO27861Skel.Direct.shear_power
+R	MO27861Skel.PG.Above30.comap_card
+R	MO27861Skel.PG.BigOrder31.translateSub._proof_4
+R	MO27861Skel.PG.gz_fix
+R	MO27861Skel.PG.BigOrder31.innerCount
+R	MO27861Skel.Direct.PrimeReduction.bound_step._proof_1
+R	MO27861Skel.PG.StrictLift.Layer.mk
+R	MO27861Skel.NdA.shear._proof_6
+R	MO27861Skel.PG.StrictLift.combine._proof_4
+R	MO27861Skel.IsCompleteGroup
+R	MO27861Skel.PG.Line31.big_line
+R	MO27861Skel.PG.back_cyclic
+R	MO27861Skel.PG.Unique30.ea_join
+R	MO27861Skel.PG.BigOrder31.upstairsLe
+R	MO27861Skel.PG.BigOrder31.shifts._proof_3
+R	MO27861Skel.PG.RankLift.conv_translate
+R	MO27861Skel.PG.gz_central_hit
+R	MO27861Skel.PG.BigContra.torsion_centralizes
+R	MO27861Skel.PG.BigContra.nontrivial_power._proof_3
+R	MO27861Skel.PG.BG.Layers.lk
+R	MO27861Skel.Direct.PrimeReduction.nil_case
+R	MO27861Skel.PG.BG.MinCover.mk
+R	MO27861Skel.PG.gz_center_card
+R	MO27861Skel.PG.Unique30.Shifts.fixK
+R	MO27861Skel.PG.Unique30.potential
+R	MO27861Skel.PG.SC31.BG.max_contains
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_1
+R	MO27861Skel.L_two
+R	_private.0.MO27861Skel.PG.MullerR1.mr_bdd
+R	MO27861Skel.PG.Unique30.Shifts
+R	MO27861Skel.PG.noncyclic._proof_7
+R	MO27861Skel.PG.gz_two
+R	MO27861Skel.PG.BG.fibre_lower
+R	MO27861Skel.PG.SC31.BG.retractEA
+R	MO27861Skel.PG.RankLift.Layer.kNorm
+R	MO27861Skel.PG.Unique30.lift_count
+R	MO27861Skel.PG.MullerR1.gzB._proof_1
+R	MO27861Skel.NilReduction.autPrimary
+R	MO27861Skel.PG.BigOrder31.rangeCount
+R	MO27861Skel.PG.SC31.BG.lifted_obstruction
+R	MO27861Skel.PG.BG.injective_realizers
+R	MO27861Skel.PG.Line31.Cyc.embed
+R	MO27861Skel.PG.Line31.Cyc.act
+R	MO27861Skel.PG.Above30.Cyc.norm_functions
+R	MO27861Skel.PG.gzGood
+R	MO27861Skel.PG.BG.shiftGroup._proof_1
+R	MO27861Skel.PG.BG.translate._proof_1
+R	MO27861Skel.PG.BG.Layers.ln
+R	MO27861Skel.NdA.shear._proof_11
+R	MO27861Skel.NilReduction.badBound
+R	MO27861Skel.PG.Above30.Cyc.fixed._proof_1
+R	MO27861Skel.PG.muller_r1._proof_1
+R	MO27861Skel.PG.BG.defect_injective
+R	MO27861Skel.PG.Unique30.Resolution.inj
+R	MO27861Skel.PG.Unique30.solution_of_lift._abel_2
+R	MO27861Skel.PG.SC31.BG.clinear._proof_1
+R	MO27861Skel.PG.Above30.Cyc.cochains._proof_1
+R	MO27861Skel.PG.StrictLift.conv
+R	MO27861Skel.PG.BG.replace_cost
+R	MO27861Skel.PG.StrictLift.Resolution.exactD
+R	MO27861Skel.pgroup_case
+R	MO27861Skel.PG.pgrp
+R	MO27861Skel.Direct.flipShear
+R	MO27861Skel.PG.BG.Coeff
+R	MO27861Skel.PG.BigContra.nontrivial_power._proof_2
+R	MO27861Skel.PG.Unique30.ScalarClass
+R	MO27861Skel.PG.Unique30.hyperplane
+R	MO27861Skel.Direct.eaSize
+R	MO27861Skel.PG.BG.obsRank._proof_1
+R	MO27861Skel.PG.gz_odd
+R	MO27861Skel.PG.BG.Shifts
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_8
+R	MO27861Skel.PG.Unique30.Shifts.elem
+R	MO27861Skel.PG.card_inn_mul_center
+R	MO27861Skel.PG.Line31.Cyc.action._proof_4
+R	MO27861Skel.PG.Unique30.Resolution.exactB
+R	MO27861Skel.PG.BigOrder31.allShifts
+R	MO27861Skel.PG.Jordan.Cyc.ev._proof_2
+R	MO27861Skel.PG.RankLift.enhanced_witness
+R	MO27861Skel.PG.RankLift.linear_cost._proof_2
+R	MO27861Skel.PG.gzSecond.mul
+R	MO27861Skel.NilReduction.badBound._proof_1
+R	MO27861Skel.PG.NilReduction.levelNil._proof_1
+R	MO27861Skel.PG.big_contra
+R	MO27861Skel.PG.StrictLift.firstOrder_inj
+R	MO27861Skel.PG.BigOrder31.innerNormal
+R	MO27861Skel.PG.SC31.BG.invariant_hyperplane
+R	MO27861Skel.PG.BigOrder31.two
+R	MO27861Skel.PG.StrictLift.Layer.lNorm
+R	MO27861Skel.Direct.PrimeReduction.autPow
+R	MO27861Skel.PG.SC31.BG.idx_pos
+R	MO27861Skel.PG.gz_fixed
+R	MO27861Skel.PG.MullerR1.mr_coatom_index
+R	MO27861Skel.PG.SC31.BG.evaluation_bound
+R	MO27861Skel.PG.BG.shiftGroup._proof_3
+R	MO27861Skel.Direct.centralBit
+R	MO27861Skel.PG.SC31.BG.not_central
+R	MO27861Skel.PG.Jordan.vanishing
+R	MO27861Skel.PG.Above30.cocycle_count
+R	MO27861Skel.PG.Above30.Cyc.embed
+R	MO27861Skel.NdA.Level
+R	MO27861Skel.PG.SC31.BG.realize._proof_3
+R	MO27861Skel.PG.BG.ComplexPair.augB
+R	MO27861Skel.PG.Above30.Cyc.act_mul
+R	MO27861Skel.PG.RankLift.ComplexPair.zero
+R	MO27861Skel.PG.Jordan.big_line
+R	MO27861Skel.PG.SC31.BG.lift_count
+R	MO27861Skel.PG.RankLift.ComplexPair.mk
+R	MO27861Skel.Direct.step_nil
+R	MO27861Skel.PG.RankLift.orbit_detection
+R	MO27861Skel.PG.Line31.Cyc.action._proof_2
+R	MO27861Skel.PG.SC31.BG.displacement_mul
+R	MO27861Skel.PG.Unique30.shift_properties
+R	MO27861Skel.PG.Above30.Cyc.action._proof_1
+R	MO27861Skel.PG.StrictLift.potential.eq_1
+R	MO27861Skel.PG.CenterElem.fixedLine
+R	MO27861Skel.NdA.shear._proof_2
+R	MO27861Skel.PG.Jordan.Cyc.norm_surj
+R	MO27861Skel.PG.sle_frat
+R	MO27861Skel.PG.NilReduction.fixedShift._simp_1
+R	MO27861Skel.PG.StrictLift.split_disjoint
+R	MO27861Skel.PG.SC31.BG.Realizes.le
+R	MO27861Skel.Direct.blocks._simp_2
+R	MO27861Skel.PG.BigOrder31.imageCount.match_2
+R	MO27861Skel.PG.Jordan.onCenter._proof_2
+R	MO27861Skel.PG.BigOrder31.primeCoatom
+R	MO27861Skel.PG.rank_strict_of_abelian_factor
+R	MO27861Skel.PG.main._proof_2
+R	MO27861Skel.PG.Above30.Cyc.action
+R	MO27861Skel.PG.back_many
+R	MO27861Skel.NdA.res
+R	MO27861Skel.PG.Jordan.Cyc.action._proof_3
+R	MO27861Skel.PG.MullerR1.gzTurn
+R	MO27861Skel.PG.Line31.Cyc.ev._proof_1
+R	MO27861Skel.PG.RankLift.Coeff
+R	MO27861Skel.PG.RankLift.linear_cost
+R	MO27861Skel.PG.StrictLift.combine_injective
+R	MO27861Skel.Direct.pieces
+R	_private.0.MO27861Skel.PG.BG.rankSet_bddAbove
+R	MO27861Skel.PG.Line31.Cyc.action._proof_1
+R	MO27861Skel.PG.BigOrder31.boundaryCount
+R	MO27861Skel.PG.Jordan.inner_cosets
+R	MO27861Skel.Direct.pairStep
+R	MO27861Skel.NilReduction.oddNoncyclic
+R	MO27861Skel.Direct.loop_step
+R	MO27861Skel.PG.Above30.fixes._proof_1
+R	MO27861Skel.PG.StrictLift.obstruction
+R	MO27861Skel.PG.gz_central_sq
+R	MO27861Skel.PG.RankLift.convolution
+R	MO27861Skel.PG.StrictLift.Coordinates.trivial
+R	MO27861Skel.PG.Jordan.Cyc.act
+R	MO27861Skel.PG.Unique30.card_join
+R	MO27861Skel.PG.SC31.BG.Layers.mk
+R	MO27861Skel.PG.BigContra.killed_mem
+R	MO27861Skel.Direct.Extra
+R	MO27861Skel.NilReduction.noBad._proof_1
+R	MO27861Skel.PG.Line31.fixes
+R	MO27861Skel.PG.Unique30.regular_resolution
+R	MO27861Skel.PG.BG.ScalarClass
+R	MO27861Skel.PG.RankLift.Layer.mN
+R	MO27861Skel.PG.BG.plane_obstruction
+R	MO27861Skel.PG.Line31.NormOnto
+R	MO27861Skel.Direct.shift
+R	MO27861Skel.PG.Above30.Cyc.action._proof_5
+R	MO27861Skel.PG.SC31.BG.Coordinates.zero
+R	MO27861Skel.Direct.formula
+R	MO27861Skel.PG.BG.Realizes.large
+R	MO27861Skel.NdA.conj_inj
+R	MO27861Skel.PG.RankLift.Useful
+R	MO27861Skel.PG.Unique30.additive_resolution
+R	MO27861Skel.PG.OppositeShears.maps
+R	MO27861Skel.L_odd
+R	MO27861Skel.PG.SC31.BG.layer_le
+R	MO27861Skel.PG.BigOrder31.one
+R	MO27861Skel.Direct.small_back
+R	MO27861Skel.PG.StrictLift.Coordinates.action
+R	MO27861Skel.PG.GzStep
+R	MO27861Skel.PG.RankLift.lift_potential
+R	MO27861Skel.PG.BG.choose_character
+R	MO27861Skel.PG.RankLift.prime_layer
+R	MO27861Skel.PG.StrictLift.scalar_add
+R	MO27861Skel.Direct.joint._proof_2
+R	MO27861Skel.PG.Above30.Cyc.action._proof_3
+R	MO27861Skel.PG.MullerR1.mr_center_map
+R	MO27861Skel.PG.sle_frat._proof_1
+R	MO27861Skel.PG.Jordan.tensor_bound
+R	MO27861Skel.PG.gz_compare
+R	MO27861Skel.Direct.inverted_central
+R	MO27861Skel.PG.BigOrder31.translate_inj
+R	MO27861Skel.PG.SC31.BG.additive_resolution
+R	MO27861Skel.PG.StrictLift.ComplexPair.augD
+R	MO27861Skel.PG.Jordan.central_extension
+R	MO27861Skel.PG.BigOrder31.primeCentralCount
+R	MO27861Skel.PG.ZExpStep.primeQuotient
+R	MO27861Skel.PG.Jordan.Cyc.act_mul
+R	MO27861Skel.PG.SC31.BG.contracted._abel_1
+R	MO27861Skel.PG.Line31.onCosets
+R	MO27861Skel.PG.BG.Realizes.le
+R	MO27861Skel.NdA.hyperNil
+R	MO27861Skel.PG.BG.obstruction._proof_2
+R	MO27861Skel.PG.MullerR1.GzStep.gen
+R	MO27861Skel.PG.MullerR1.GzStep.mk
+R	MO27861Skel.PG.RankLift.Resolution.inj
+R	MO27861Skel.PG.BigOrder31.basisQuotient
+R	MO27861Skel.NdA.Good
+R	MO27861Skel.PG.SC31.BG.restriction_bound
+R	MO27861Skel.NilReduction.noBad
+R	MO27861Skel.PG.RankLift.scalar_add
+R	MO27861Skel.PG.main._proof_3
+R	MO27861Skel.PG.SC31.BG.ComplexPair.zero
+R	MO27861Skel.PG.BG.Layers.soc
+R	MO27861Skel.PG.gz_probe
+R	MO27861Skel.PG.Jordan.Cyc.bound
+R	MO27861Skel.Direct.PrimeReduction.fixedShift
+R	MO27861Skel.Direct.triangular._proof_3
+R	MO27861Skel.PG.StrictLift.Layer.nNorm
+R	MO27861Skel.Direct.Shear
+R	MO27861Skel.PG.StrictLift.span_of_prime_index
+R	MO27861Skel.Direct.finiteNext
+R	MO27861Skel.PG.BigOrder31.productCount
+R	MO27861Skel.Direct.ea_le
+R	MO27861Skel.PG.NilReduction.levelAdd
+R	MO27861Skel.PG.StrictLift.ScalarClass
+R	MO27861Skel.PG.StrictLift.regular_resolution_linear.match_2
+R	MO27861Skel.PG.MullerR1.mr_class_two
+R	MO27861Skel.PG.BG.Shifts.mk
+R	MO27861Skel.PG.RankLift.Resolution.exactD
+R	MO27861Skel.PG.BG.defect_const
+R	MO27861Skel.PG.MullerR1.gz_compare
+R	MO27861Skel.Direct.extra_inner
+R	MO27861Skel.PG.muller_r1
+R	MO27861Skel.PG.SC31.BG.restrictions
+R	MO27861Skel.PG.RankLift.Layer.lM
+R	MO27861Skel.Direct.joint._proof_5
+R	MO27861Skel.PG.BigOrder31.upstairs
+R	MO27861Skel.PG.BG.card_inf_index
+R	MO27861Skel.PG.SC31.BG.fibre_lower
+R	MO27861Skel.PG.Jordan.comap_card
+R	MO27861Skel.PG.BG.shiftGroup
+R	MO27861Skel.Direct.PrimeReduction.sylPi
+R	MO27861Skel.PG.RankLift.orbit_embedding
+R	MO27861Skel.PG.eaRank_sub
+R	MO27861Skel.PG.BigContra.central_power
+R	MO27861Skel.PG.Unique30.card_index
+R	MO27861Skel.PG.BG.min_span
+R	MO27861Skel.PG.Jordan.scalar_unit
+R	MO27861Skel.PG.MullerR1.mr_inn_index
+R	MO27861Skel.PG.NilReduction.fixedShift
+R	MO27861Skel.Direct.tiny
+R	MO27861Skel.PG.BG.s_gt_one
+R	MO27861Skel.PG.Jordan.vanishing._proof_1
+R	MO27861Skel.Direct.Small
+R	MO27861Skel.Direct.bitHom
+R	MO27861Skel.PG.SC31.BG.ea_join
+R	MO27861Skel.PG.MullerR1.mr_class_two._simp_1
+R	MO27861Skel.PG.BigContra.line_cyclic
+R	MO27861Skel.PG.Above30.no_second_norm
+R	MO27861Skel.PG.Unique30.obsRank._proof_1
+R	MO27861Skel.PG.RankLift.Layer.lK
+R	MO27861Skel.PG.SC31.BG.inn_ea
+R	MO27861Skel.PG.BigContra.cyclic_from_lines
+R	MO27861Skel.PG.SC31.BG.normal_generation
+R	MO27861Skel.Direct.PrimeReduction.displacementCentral
+R	MO27861Skel.PG.BG.Layers.base
+R	MO27861Skel.PG.StrictLift.Resolution.constants
+R	MO27861Skel.NdA.core_bound
+R	MO27861Skel.PG.BigOrder31.cochainProjection
+R	MO27861Skel.NdA.center_quo
+R	MO27861Skel.PG.gaschutz_core
+R	MO27861Skel.PG.BG.layer_cent
+R	MO27861Skel.PG.SC31.BG.plane_obstruction
+R	MO27861Skel.PG.Line31.comap_card
+R	MO27861Skel.PG.SC31.BG.realize._proof_2
+R	MO27861Skel.PG.BG.fibre_bound
+R	MO27861Skel.PG.MullerR1.GzStep.le
+R	MO27861Skel.PG.period
+R	MO27861Skel.PG.MullerR1.gz_lift
+R	MO27861Skel.PG.Jordan.jordan_count
+R	MO27861Skel.PG.BG.layers_exist
+R	MO27861Skel.PG.CenterElem.preserveLine
+R	MO27861Skel.Direct.triangle._proof_1
+R	MO27861Skel.Direct.binary_fixed._proof_1
+R	MO27861Skel.PG.RankLift.Layer.central
+R	MO27861Skel.PG.BigOrder31.commOfElementary._proof_1
+R	MO27861Skel.PG.BigOrder31.Balance.upper
+R	MO27861Skel.PG.BG.Resolution.constantsB
+R	MO27861Skel.PG.Line31.Cyc.action_eval
+R	MO27861Skel.NilReduction.coordEq
+R	MO27861Skel.PG.Jordan.maps
+R	MO27861Skel.PG.Unique30.ComplexPair
+R	MO27861Skel.PG.BG.MinCover
+R	MO27861Skel.PG.BG.strict_shift
+R	MO27861Skel.PG.gzTurn._proof_1
+R	MO27861Skel.PG.BG.q_le_derived
+R	MO27861Skel.PG.BigOrder31.centralSectionBound
+R	MO27861Skel.NdA.Syl
+R	MO27861Skel.PG.Above30.quotient_card
+R	MO27861Skel.Direct.product_bound
+R	MO27861Skel.PG.RankLift.obstruction_section
+R	MO27861Skel.PG.Above30.Cyc.ev._proof_1
+R	MO27861Skel.Direct.levelGroup'
+R	MO27861Skel.NilReduction.componentReturn
+R	MO27861Skel.PG.RankLift.span_of_prime_index
+R	MO27861Skel.PG.Above30.Cyc.cochains._proof_2
+R	MO27861Skel.PG.gzB._proof_3
+R	MO27861Skel.PG.MullerR1.GzStep
+R	MO27861Skel.R_nil
+R	MO27861Skel.PG.BG.derivative
+R	MO27861Skel.NilReduction.autNoncyclic
+R	MO27861Skel.PG.BG.regular_resolution
+R	MO27861Skel.Direct.small_product
+R	MO27861Skel.PG.Line31.Cyc.action._proof_6
+R	MO27861Skel.PG.Above30.inners
+R	MO27861Skel.PG.GzStep.le
+R	MO27861Skel.PG.StrictLift.rankSet_bddAbove
+R	MO27861Skel.PG.BigOrder31.finiteHom
+R	MO27861Skel.PG.IsNormalMax
+R	MO27861Skel.NilReduction.autPow
+R	MO27861Skel.PG.BigContra.inner_fixes
+R	MO27861Skel.PG.main._proof_1
+R	MO27861Skel.PG.SC31.shift_max
+R	MO27861Skel.PG.BigOrder31.translationCount
+R	MO27861Skel.PG.elemAb_map
+R	MO27861Skel.PG.StrictLift.regular_resolution_linear.match_3
+R	MO27861Skel.PG.StrictLift.enhanced_witness._abel_1
+R	MO27861Skel.PG.Jordan.onCenter._proof_4
+R	MO27861Skel.PG.MullerR1.GzStep.norm
+R	MO27861Skel.PG.BG.shiftGroup._proof_2
+R	MO27861Skel.PG.NilReduction.oddNoncyclic
+R	MO27861Skel.PG.RankLift.solutions_bound
+R	MO27861Skel.PG.BG.shift_compare
+R	MO27861Skel.PG.BG.fibre_bound._simp_1
+R	MO27861Skel.PG.BG.ComplexPair.mk
+R	MO27861Skel.Direct.splitEquiv
+R	MO27861Skel.PG.BigContra.central_of_conj_one
+R	MO27861Skel.PG.Unique30.Coeff
+R	MO27861Skel.PG.SC31.BG.Resolution.power
+R	MO27861Skel.PG.Above30.Cyc.act_one
+R	MO27861Skel.Direct.Loop
+R	MO27861Skel.NilReduction.sylAutPi
+R	MO27861Skel.PG.BG.twist
+R	MO27861Skel.PG.StrictLift.combine._proof_6
+R	MO27861Skel.NdA.centerComm
+R	MO27861Skel.Direct.PrimeReduction.oddNoncyclic
+R	MO27861Skel.PG.Jordan.Cyc.act._proof_1
+R	MO27861Skel.PG.MullerR1.mr_split
+R	MO27861Skel.PG.Jordan.shifts
+R	MO27861Skel.NdA.innerOnQuot
+R	MO27861Skel.PG.Jordan.character_onto
+R	MO27861Skel.PG.BigOrder31.disjointProduct
+R	MO27861Skel.PG.MullerR1.gz_displace
+R	MO27861Skel.PG.BG.lift_count
+R	MO27861Skel.Direct.PrimeReduction.levelGroupPR
+R	MO27861Skel.PG.RankLift.translate._proof_2
+R	MO27861Skel.PG.BigOrder31.shifts._proof_2
+R	MO27861Skel.PG.gzSecond.pow
+R	MO27861Skel.twist_to_odd
+R	MO27861Skel.PG.BigOrder31.imageCount.match_1
+R	MO27861Skel.NilReduction.sylFull
+R	MO27861Skel.PG.BG.obstruction._proof_1
+R	MO27861Skel.PG.Jordan.Cyc.action
+R	MO27861Skel.PG.SC31.BG.defect_injective
+R	MO27861Skel.PG.Unique30.Shifts.central
+R	MO27861Skel.PG.SC31.BG.as_coeff
+R	MO27861Skel.DirectShape
+R	MO27861Skel.PG.Jordan.equiv_of_mem_sup
+R	MO27861Skel.PG.StrictLift.solutions_lower
+R	MO27861Skel.PG.BG.ComplexPair
+R	MO27861Skel.PG.lvFinite
+R	MO27861Skel.PG.BG.MinCover.char
+R	MO27861Skel.PG.qInv_congr
+R	MO27861Skel.PG.StrictLift.Layer.extra
+R	MO27861Skel.PG.SC31.card_range_mul_ker
+R	MO27861Skel.PG.BG.realize
+R	MO27861Skel.PG.RankLift.Layer.kN
+R	MO27861Skel.PG.BigOrder31.translate._proof_1
+R	MO27861Skel.Direct.reduce
+R	MO27861Skel.PG.Unique30.plane_compare
+R	MO27861Skel.PG.NilReduction.levelGroup
+R	MO27861Skel.PG.BG.inn.eq_1
+R	MO27861Skel.PG.SC31.BG.Col
+R	MO27861Skel.PG.BigOrder31.trivialCocycles
+R	MO27861Skel.PG.uniq_above
+R	MO27861Skel.PG.Jordan.onDual._proof_7
+R	MO27861Skel.PG.RankLift.Resolution
+R	MO27861Skel.Direct.Level
+R	MO27861Skel.PG.SC31.BG.single_obstruction
+R	MO27861Skel.PG.noncyclic
+R	MO27861Skel.PG.GzStep.mk
+R	MO27861Skel.PG.Line31.Cyc.bound
+R	MO27861Skel.PG.BG.contracted._abel_2
+R	MO27861Skel.PG.SC31.BG.contracted
+R	MO27861Skel.PG.RankLift.Resolution.exactB
+R	MO27861Skel.PG.Jordan.elemAb_map'
+R	MO27861Skel.PG.RankLift.ComplexPair
+R	MO27861Skel.PG.Above30.rank_bound
+R	MO27861Skel.Direct.strict
+R	MO27861Skel.PG.Above30.shifts
+R	MO27861Skel.PG.cyclic_aut_card
+R	MO27861Skel.PG.Above30.commute_on_line
+R	MO27861Skel.PG.Above30.Cyc.cochains._proof_3
+R	MO27861Skel.PG.const_of_mono
+R	MO27861Skel.PG.Jordan.onDual._proof_5
+R	MO27861Skel.PG.RankLift.Coordinates.onto
+R	MO27861Skel.PG.StrictLift.lift_potential
+R	MO27861Skel.PG.BigOrder31.multiplyTwo
+R	MO27861Skel.PG.MullerR1.mr_shift
+R	MO27861Skel.PG.Jordan.onCenter._proof_3
+R	MO27861Skel.NilReduction.Syl
+R	MO27861Skel.PG.noncyclic._proof_2
+R	MO27861Skel.PG.noncyclic._proof_8
+R	MO27861Skel.NdA.primeQuotient
+R	MO27861Skel.PG.BigOrder31.trivialCount
+R	MO27861Skel.PG.SC31.BG.orbit_cokernel
+R	MO27861Skel.PG.BG.Realizes.cent
+R	MO27861Skel.PG.RankLift.shifts._proof_1
+R	MO27861Skel.PG.Above30.Cyc.action._proof_9
+R	MO27861Skel.NdA.noTwo
+R	MO27861Skel.PG.MullerR1.mr_coatom_hom._simp_1
+R	MO27861Skel.PG.StrictLift.boundary_twist
+R	MO27861Skel.NdA.lowerExists
+R	MO27861Skel.NdA.levelGroup
+R	MO27861Skel.PG.BG.Shifts.move
+R	MO27861Skel.PG.Jordan.index_count
+R	MO27861Skel.Direct.PrimeReduction.large_coord
+R	MO27861Skel.NdA.quo._proof_1
+R	MO27861Skel.PG.IsMaximum
+R	_private.0.MO27861Skel.PG.SC31.BG.rankSet_bddAbove
+R	MO27861Skel.PG.StrictLift.strict_transport
+R	MO27861Skel.PG.Unique30.size_le
+R	MO27861Skel.Direct.inner_trivial
+R	MO27861Skel.NdA.shear._proof_10
+R	MO27861Skel.PG.StrictLift.rank_test._proof_3
+R	MO27861Skel.Direct.abel_tiny
+R	MO27861Skel.PG.q_mono
+R	MO27861Skel.PG.RankLift.elem_range
+R	MO27861Skel.PG.BG.Cp
+R	MO27861Skel.PG.StrictLift.obsRank._proof_1
+R	MO27861Skel.PG.StrictLift.firstOrder_eq._simp_3
+R	MO27861Skel.Direct.PrimeReduction.CyclicBound
+R	MO27861Skel.PG.Line31.Cyc.ev
+R	MO27861Skel.PG.StrictLift.embed_regular
+R	MO27861Skel.PG.BG.single_obstruction
+R	MO27861Skel.PG.Jordan.Cyc.coord
+R	MO27861Skel.PG.RankLift.vary_translate._simp_5
+R	MO27861Skel.PG.BG.orbit_embedding
+R	MO27861Skel.PG.Jordan.Cyc.embed
+R	MO27861Skel.PG.SC31.BG.shift_normal
+R	MO27861Skel.PG.SC31.BG.strict_shift
+R	MO27861Skel.PG.RankLift.conv_equation._simp_2
+R	MO27861Skel.PG.conj_ker_eq_center._simp_6
+R	MO27861Skel.PG.Jordan.dual_noncyclic
+R	MO27861Skel.PG.SC31.BG.shift_properties
+R	MO27861Skel.PG.StrictLift.combine._proof_5
+R	MO27861Skel.PG.StrictLift.fixed_kernel
+R	MO27861Skel.PG.gz_complement
+R	MO27861Skel.PG.lvFix
+R	MO27861Skel.PG.split_central
+R	MO27861Skel.PG.SC31.BG.derivative_bound
+R	MO27861Skel.PG.maxCost
+R	MO27861Skel.PG.StrictLift.Coordinates
+R	MO27861Skel.PG.NilReduction.primeQuotient
+R	MO27861Skel.PG.Unique30.Coordinates.mk
+R	MO27861Skel.PG.Unique30.Resolution.vanish
+R	MO27861Skel.Direct.action._proof_2
+R	MO27861Skel.PG.Above30.Cyc.action._proof_11
+R	MO27861Skel.PG.Jordan.maps._proof_1
+R	MO27861Skel.PG.main._proof_7
+R	MO27861Skel.Direct.triangular._proof_5
+R	MO27861Skel.PG.BG.size_le
+R	MO27861Skel.PG.OppositeShears.noncomm
+R	MO27861Skel.PG.BigOrder31.translate_base
+R	MO27861Skel.PG.Above30.inners._proof_1
+R	MO27861Skel.PG.RankLift.orbit_cokernel
+R	MO27861Skel.PG.StrictLift.Resolution.vanish
+R	MO27861Skel.PG.BigContra.commute_of_image_power
+R	MO27861Skel.PG.StrictLift.shear_elem
+R	MO27861Skel.PG.Line31.Cyc.ev._proof_2
+R	MO27861Skel.PG.gzDer._proof_1
+R	MO27861Skel.PG.RankLift.variation._proof_2
+R	MO27861Skel.PG.maxCost_map
+R	MO27861Skel.PG.Unique30.potential_diff
+R	MO27861Skel.PG.BigOrder31.translate
+R	MO27861Skel.PG.SC31.no_middle
+R	MO27861Skel.PG.Above30.fixedPart.eq_1
+R	MO27861Skel.Direct.level_finite
+R	MO27861Skel.PG.Jordan.Cyc.cochains
+R	MO27861Skel.PG.MullerR1.gzB_normal
+R	MO27861Skel.PG.RankLift.Resolution.equivariant
+R	MO27861Skel.PG.SC31.BG.Cp
+R	MO27861Skel.PG.SC31.index_count
+R	MO27861Skel.PG.Unique30.Resolution
+R	MO27861Skel.PG.Unique30.shift_product
+R	MO27861Skel.NdA.shear._proof_9
+R	MO27861Skel.PG.BigContra.comap_card
+R	MO27861Skel.PG.SC31.BG.Resolution.constantsB
+R	MO27861Skel.PG.SC31.BG.Resolution
+R	MO27861Skel.PG.MullerR1.gz_swap_count
+R	MO27861Skel.PG.Jordan.vanishing._proof_2
+R	MO27861Skel.PG.BigOrder31.normalMeets
+R	MO27861Skel.PG.gzDer
+R	MO27861Skel.PG.BG.prime_step
+R	MO27861Skel.PG.BG.ComplexPair.zero
+R	MO27861Skel.PG.BigContra.generator_acts
+R	MO27861Skel.PG.RankLift.variation_boundary
+R	MO27861Skel.PG.NilReduction.autCycle._proof_1
+R	MO27861Skel.PG.BG.normal_generation
+R	MO27861Skel.PG.SC31.BG.affine_count
+R	MO27861Skel.PG.SC31.BG.realize._proof_1
+R	MO27861Skel.PG.RankLift.conv
+R	MO27861Skel.PG.Unique30.max_contains
+R	MO27861Skel.PG.eaRank
+R	MO27861Skel.Direct.ea_congr
+R	MO27861Skel.PG.StrictLift.firstOrder
+R	MO27861Skel.PG.Jordan.FixHom
+R	MO27861Skel.PG.BG.solution_of_lift

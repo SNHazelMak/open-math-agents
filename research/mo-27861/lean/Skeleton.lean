@@ -1128,7 +1128,7 @@ from the parallel nilpotent case. Cyclic odd factors are excluded by descending
 on their order, not on their prime. -/
 namespace Direct.PrimeReduction
 
-attribute [local instance] Direct.levelGroup
+local instance levelGroupPR (G : Type) [Group G] (n : ℕ) : Group (Direct.Level G n) := Direct.levelGroup G n
 variable {G H : Type} [Group G] [Group H]
 
 theorem levelShift (G : Type) [Group G] (i : ℕ) :
@@ -1775,7 +1775,10 @@ theorem R_direct (G K N : Type) [Group G] [Group K] [Group N] (hG : OnCycle G) (
 not the number of generators. -/
 namespace Direct
 open Subgroup SemidirectProduct PrimeReduction
-attribute [local instance] centerComm finiteNext levelGroup
+local instance centerComm' (N : Type) [Group N] : CommGroup (center N) := centerComm N
+local instance finiteNext' {K N : Type} [Group K] [Group N] [Finite K] [Finite N] : Finite (Next K N) :=
+  finiteNext
+local instance levelGroup' (G : Type) [Group G] (n : ℕ) : Group (Level G n) := levelGroup G n
 variable {K G N X Y P T : Type} [Group K] [Group G] [Group N] [Group X] [Group Y] [Group P] [Group T]
 
 def Binary (X : Type) [Group X] := ∀ x : X, x ^ 2 = 1
