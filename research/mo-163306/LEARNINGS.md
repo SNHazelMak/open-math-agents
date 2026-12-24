@@ -291,3 +291,5 @@ Lessons (evidence: the rows above):
 - Pattern: every leaf's residual core is re-split at each round (O2 residuals grow, fullLarge forms a 4-row table). The one-shot generator+verifier loop makes measurable sub-cell progress, but its whole-leaf yield is zero after 2 rounds.
 - **Change for L7:** REVISER cycles. Each attack continues from its own L6 draft and review, applies the corrections, and must produce ONE consolidated whole-leaf document. The 4 leaves nearest to closure get paired generators: partialLarge (1 residual cell), equalMixed (the kernel cells only), partialOne and s1_strict.
 - L7a 90029bfd (8 targets) and L7b 0c0adff4 (7 targets) launched after a clean upstream check (404/200; API null; only PR #335719). Generators are mostly gpt and opus; verifiers are opus, gpt, grok and mai.
+
+- Watchdog 2026-12-23 17:06: upstream clean (proof 404, control 200; API solution null, steps 0, liveAgents 0; only open PR #335719 unchanged since 02:06). L7a 90029bfd / L7b 0c0adff4 running (~11.4k cr so far); 4/15 results in: equalEven, partialLarge (nc-Ω-β closed, leaf open), partialOne (no_proof), s1_eq — no whole leaf yet.
