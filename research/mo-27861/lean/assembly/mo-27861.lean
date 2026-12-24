@@ -13238,3 +13238,6 @@ theorem QjL :
       exact PG.Qjr p H hp hH hP
   · exact QdJ G hc hnil fun K N _ _ hd => hds ⟨K, N, inferInstance, inferInstance, hd⟩
 end MO27861Skel
+
+theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_27861.main) :=
+  MO27861Skel.QjL

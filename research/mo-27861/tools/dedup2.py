@@ -227,7 +227,7 @@ def main():
     dels = {}
     for dn, kn in mapping.items():
         d, k = blocks.get(dn), blocks.get(kn)
-        if d is None or k is None or kn not in consts:
+        if d is None or k is None or kn not in consts or dn.startswith("OMA."):
             continue
         if d[4] and "\n".join(d[3]) != "\n".join(k[3]):
             continue
