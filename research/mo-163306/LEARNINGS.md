@@ -315,3 +315,5 @@ Lessons (evidence: the rows above):
   - Two orphan gap.exe processes (31608 and 37972, started 03:35 and 03:40, parents gone) are idle at 0 CPU. Their owner can't be proved, so I left them.
   - Watchdog 7e47135a now runs the light check only. The full prompt is saved in session files\watchdog_prompt_full.md, for restoring on resume.
 - **Resume point:** restore the watchdog prompt, restart the daemons, run the upstream check, then launch L9, the 5th-flat test. Candidate L9 design: a focused deep revise loop on the 2–3 leaves nearest closure (partialOne: 5 residuals; O2: 4; O7: 4), plus a YES repair cycle around cand_10.
+
+- 2026-12-23 23:10 watchdog (PAUSED, light check): proof 404 / control 200; open PRs only #335719 (unchanged, upd 02:06); API solution/pending/claimed null, liveAgents 0. Still paused, awaiting resume.
