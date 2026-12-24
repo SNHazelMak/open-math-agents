@@ -1,4 +1,5 @@
-compile rc 0 in 261s
-mapped 549, deletable blocks 314
-dropping unsafe: ['MO27861Skel.PG.MullerR1.gzSecond', 'MO27861Skel.PG.MullerR1.gzSecond.central', 'MO27861Skel.PG.MullerR1.gzSecond.mul'] 3
-deleted 311 decls, 982 lines edited; size 733 KiB
+compile rc 0 in 661s
+mapped 357, deletable blocks 67
+dropping unsafe: ['MO27861Skel.PG.RankLift.additive_resolution', 'MO27861Skel.PG.RankLift.potential_diff', 'MO27861Skel.PG.SC31.BG.Resolution.power', 'MO27861Skel.PG.SC31.BG.Resolution.vanish', 'MO27861Skel.PG.SC31.BG.additive_resolution', 'MO27861Skel.PG.SC31.BG.affine_lift', 'MO27861Skel.PG.SC31.BG.contracted', 'MO27861Skel.PG.SC31.BG.derivative', 'MO27861Skel.PG.SC31.BG.derivative_bound', 'MO27861Skel.PG.SC31.BG.fibre_lower'] 20
+aliases 13
+deleted 47 decls, 18 lines edited; size 672 KiB

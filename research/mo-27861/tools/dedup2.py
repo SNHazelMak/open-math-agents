@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "lean", "assembly")
 FC = r"C:\Users\hazelmak\.oma-shared\formal-conjectures"
 HDR = "import OMAStatements.S_mo_27861\nimport Mathlib\n\n"
-DECL = re.compile(r"^((?:private |protected |noncomputable |@\[simp\] )*)(theorem|lemma|def|abbrev)\s+([^\s:({\[]+)")
+DECL = re.compile(r"^((?:private |protected |noncomputable |@\[simp\] )*)(theorem|lemma|def|abbrev|structure)\s+([^\s:({\[]+)")
 
 PREFIX = re.compile(r"^(omit|include|set_option)\b.*\bin\s*$")
 
@@ -48,7 +48,7 @@ def parse(lines):
                             s = t
                         else:
                             break
-                    cur = [s, ns_of(stack), d.group(3), lines[s:i + 1], "@[simp]" in d.group(1)]
+                    cur = [s, ns_of(stack), d.group(3), lines[s:i + 1], "@[simp]" in d.group(1) or d.group(2) == "structure"]
                     decls.append(cur)
         elif cur is not None:
             cur[3].append(l)
@@ -74,6 +74,12 @@ partial def dedupSameBI : Lean.Expr → Lean.Expr → Bool
   | .proj _ _ e, .proj _ _ e' => dedupSameBI e e'
   | _, _ => true
 
+partial def dedupMap (mp : Lean.NameMap Lean.Name) (e : Lean.Expr) : Lean.Expr :=
+  e.replace fun x => match x with
+    | .const c us => (mp.find? c).map fun k => .const k us
+    | .proj s i b => (mp.find? s).map fun k => .proj k i (dedupMap mp b)
+    | _ => none
+
 open Lean Meta in
 #eval show MetaM Unit from do
   let env ← getEnv
@@ -93,29 +99,53 @@ open Lean Meta in
     arr := arr.push (line, 100 - depth, n, ci)
   let sorted := arr.qsort fun a b => a.1 < b.1 || (a.1 == b.1 && a.2.1 < b.2.1)
   let mut mp : NameMap Name := {}
+  let mut deps : Array (Name × Name) := #[]
   let mut changed := true
   let mut iters := 0
   while changed && iters < 30 do
     changed := false
     iters := iters + 1
-    let f : Expr → Expr := fun e => e.replace fun x => match x with
-      | .const c us => (mp.find? c).map fun k => .const k us
-      | _ => none
-    let mut seen : Std.HashMap Expr (Array (Name × Expr)) := {}
+    let mut seen : Std.HashMap Expr (Array (Name × Expr × Array Name)) := {}
     for (_, _, n, ci) in sorted do
       if mp.contains n then continue
-      let key? : Option Expr := match ci with
-        | .thmInfo t => some (mkApp2 (.const `T (t.levelParams.map Level.param)) (f t.type) (.bvar 0))
-        | .defnInfo d => some (mkApp2 (.const `D (d.levelParams.map Level.param)) (f d.type) (f d.value))
-        | _ => none
+      let lv := ci.levelParams.map Level.param
+      let mut fields : Array Name := #[]
+      let key? : Option Expr ← match ci with
+        | .thmInfo t => pure (some (mkApp2 (.const `T lv) (dedupMap mp t.type) (.bvar 0)))
+        | .defnInfo d => pure (some (mkApp2 (.const `D lv) (dedupMap mp d.type) (dedupMap mp d.value)))
+        | .inductInfo i =>
+          if isStructure env n && i.ctors.length == 1 && !i.isRec then
+            let ctor := i.ctors.head!
+            let some cc := env.find? ctor | pure none
+            let mp' := (mp.insert n `SELF).insert ctor `SELFC
+            fields := getStructureFields env n
+            pure (some (mkApp3 (.const `I lv) (mkRawNatLit i.numParams) (dedupMap mp' i.type) (dedupMap mp' cc.type)))
+          else pure none
+        | _ => pure none
       if let some key := key? then
         let cands := seen.getD key #[]
         -- `==` ignores binder annotations; usages depend on them (explicit vs implicit args)
-        match cands.find? (fun c => dedupSameBI key c.2) with
+        match cands.find? (fun c => dedupSameBI key c.2.1 && fields == c.2.2) with
         | some (k0, _) =>
           mp := mp.insert n k0
           changed := true
-        | none => seen := seen.insert key (cands.push (n, key))
+          let used := match ci with
+            | .thmInfo t => t.type.getUsedConstants
+            | .defnInfo d => d.type.getUsedConstants ++ d.value.getUsedConstants
+            | .inductInfo i => i.type.getUsedConstants
+            | _ => #[]
+          for c in used do
+            if mp.contains c && c != n then deps := deps.push (n, c)
+          if let .inductInfo i := ci then
+            if let some (.inductInfo i0) := env.find? k0 then
+              for (c, c0) in i.ctors.zip i0.ctors do
+                mp := mp.insert c c0
+              mp := (mp.insert (n ++ `rec) (k0 ++ `rec))
+              for c in i.ctors do
+                if let some cc := env.find? c then
+                  for u in cc.type.getUsedConstants do
+                    if mp.contains u && u != n then deps := deps.push (n, u)
+        | none => seen := seen.insert key (cands.push (n, key, fields))
   let mut out : Array String := #[]
   for (d, _) in mp.toList do
     let mut r := d
@@ -124,6 +154,8 @@ open Lean Meta in
       | some k => r := k
       | none => break
     out := out.push s!"P\t{d}\t{r}"
+  for (n, c) in deps do
+    out := out.push s!"D\t{n}\t{c}"
   for (n, _) in env.constants.map₂.toList do
     out := out.push s!"C\t{n}"
   IO.FS.writeFile DUMPPATH (String.intercalate "\n" out.toList)
@@ -158,13 +190,15 @@ def main():
         if not os.path.exists(dump) or not os.path.exists(ilean):
             print((p.stdout + p.stderr)[-3000:])
             sys.exit(1)
-    mapping, consts = {}, set()
+    mapping, consts, deps = {}, set(), collections.defaultdict(set)
     for l in open(dump, encoding="utf-8").read().split("\n"):
         f = l.split("\t")
         if f[0] == "P":
             mapping[f[1]] = f[2]
         elif f[0] == "C":
             consts.add(f[1])
+        elif f[0] == "D":
+            deps[f[1]].add(f[2])
     refs = {}
     for k, v in json.load(open(ilean, encoding="utf-8"))["references"].items():
         try:
@@ -173,6 +207,22 @@ def main():
             continue
         if isinstance(kk, dict) and "c" in kk:
             refs[kk["c"]["n"]] = v.get("usages", [])
+    children = collections.defaultdict(list)
+    for cn in refs:
+        if "." in cn:
+            children[cn.rsplit(".", 1)[0]].append(cn)
+
+    def descendants(n):
+        out, st = [], [n]
+        while st:
+            for c in children.get(st.pop(), []):
+                out.append(c)
+                st.append(c)
+        return out
+
+    def parent(n):
+        return n.rsplit(".", 1)[0] if "." in n else ""
+
     # candidate deletions
     dels = {}
     for dn, kn in mapping.items():
@@ -185,25 +235,48 @@ def main():
             continue
         dels[dn] = kn
     print(f"mapped {len(mapping)}, deletable blocks {len(dels)}")
+
+    def outside(u):
+        return u[0] < len(lines) and u[0] not in deleted_lines
+
     while True:
         deleted_lines = set()
         for dn in dels:
             d = blocks[dn]
             deleted_lines.update(range(d[0], d[0] + len(d[3])))
-        bad = set()
+        bad, alias, owner = set(), {}, {}
+        for dn, kn in dels.items():
+            for cn in descendants(dn):
+                if any(outside(u) for u in refs.get(cn, [])):
+                    exp = kn + cn[len(dn):]
+                    if mapping.get(cn) == exp and exp in consts:
+                        alias[cn], owner[cn] = exp, dn
+                    else:
+                        bad.add(dn)
+        eff = set(dels) | set(alias)
+
+        def effective(c):
+            return c in eff or any(c.startswith(x + ".") for x in dels)
+
         for dn in dels:
-            for cn, us in refs.items():
-                if cn.startswith(dn + ".") and any(u[0] < len(lines) and u[0] not in deleted_lines for u in us):
-                    bad.add(dn)
-            for u in refs.get(dn, []):
-                if u[0] < len(lines) and u[0] not in deleted_lines and u[1] > 0 and lines[u[0]][u[1] - 1] == ".":
-                    bad.add(dn)  # generalized field notation: resolution depends on the receiver's type
+            if not all(effective(c) for c in deps.get(dn, ())):
+                if "-v" in sys.argv:
+                    print("  dep-blocked", dn, [c for c in deps[dn] if not effective(c)][:4])
+                bad.add(dn)  # its equivalence relies on a mapping that is not carried out
+        for nm in eff:
+            kn = dels.get(nm) or alias[nm]
+            for u in refs.get(nm, []):
+                if outside(u) and u[1] > 0 and lines[u[0]][u[1] - 1] == ".":
+                    # generalized field notation resolves via the receiver's type: safe only if that type merges
+                    if not (nm.split(".")[-1] == kn.split(".")[-1] and parent(nm) in eff
+                            and (dels.get(parent(nm)) or alias.get(parent(nm))) == parent(kn)):
+                        bad.add(owner.get(nm, nm))
         if not bad:
             break
         print("dropping unsafe:", sorted(bad)[:10], len(bad))
         for b in bad:
-            dels.pop(b)
-    remaining = consts - set(dels)
+            dels.pop(b, None)
+    remaining = consts - eff
 
     def resolve(s, U):
         comps = U.split(".") if U else []
@@ -217,23 +290,27 @@ def main():
         return out
 
     edits = collections.defaultdict(list)
-    for dn, kn in dels.items():
+    for dn, kn in list(dels.items()) + list(alias.items()):
         kc, dc = kn.split("."), dn.split(".")
         for u in refs.get(dn, []):
             l0, c0, l1, c1 = u[:4]
-            if l0 >= len(lines) or l0 in deleted_lines:
+            if not outside(u):
                 continue
+            if c0 > 0 and lines[l0][c0 - 1] == ".":
+                continue  # safe field notation (checked above)
+            if dn in alias and (l0 != l1 or "." not in lines[l0][c0:c1]):
+                continue  # anonymous constructor / structure-instance field / pattern: type-directed
             assert l0 == l1, (dn, u)
             w = lines[l0][c0:c1]
             wc = w.split(".")
             k = next((k for k in range(len(dc), 0, -1) if wc[:k] == dc[-k:]), 0)
             if k == 0:
-
                 raise SystemExit(f"cannot match usage {w!r} of {dn} at {l0}:{c0}")
             U = nsline[l0]
             new = next((".".join(kc[j:]) for j in range(len(kc) - 1, -1, -1) if resolve(".".join(kc[j:]), U) == {kn}),
                        "_root_." + kn)
             edits[l0].append((c0, c1, ".".join([new] + wc[k:])))
+    print(f"aliases {len(alias)}")
     for l0, es in edits.items():
         s = lines[l0]
         for c0, c1, new in sorted(set(es), reverse=True):

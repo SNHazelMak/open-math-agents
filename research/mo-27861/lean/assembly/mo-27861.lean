@@ -2357,329 +2357,9 @@ theorem extraspecial_aut_pgroup (hP : IsPGroup p P)
   change MulAut.conj k.val m.val = m.val⁻¹
   rw [hm,map_mul,map_zpow,hi,hzfix,mul_inv_rev,hz',inv_zpow,mem_center_iff.mp hz]
 end Extra
-def gzSecond (x : P) : Prop := ∀ y : P, ∃ z ∈ center P, MulAut.conj x y = y * z
-theorem gzSecond.mul {x t : P} (hx : gzSecond x) (ht : gzSecond t) : gzSecond (x*t) := by
-  intro a
-  obtain ⟨u, hu, eu⟩ := hx a
-  obtain ⟨v, hv, ev⟩ := ht a
-  refine ⟨u*v, (center P).mul_mem hu hv, ?_⟩
-  rw [map_mul, MulAut.mul_apply, ev, map_mul, gz_fix hv, eu, mul_assoc]
-theorem gzSecond.central [Finite P] {x : P} (hx : gzSecond x) (hz : Nat.card (center P) = p) :
-    x ^ p ∈ center P := by
-  rw [← conj_ker_eq_center, MonoidHom.mem_ker, map_pow]
-  apply MulEquiv.ext
-  intro a
-  obtain ⟨z, hz', ez⟩ := hx a
-  rw [NilReduction.autPow _ ez (gz_fix hz' x), gz_cpow hz hz', mul_one, MulAut.one_apply]
-structure GzStep (M N : Subgroup P) (x : P) (p : ℕ) : Prop where
-  le : M ≤ N
-  mem : x ∈ N
-  gen : ∀ n ∈ N, ∃ a ∈ M, ∃ k : ℕ, a * x^k = n
-  norm : ∀ m ∈ M, x*m*x⁻¹ ∈ M
-  period : ∀ k : ℕ, x^k ∈ M ↔ p ∣ k
-theorem GzStep.extend {M N : Subgroup P} {x : P} (s : GzStep M N x p)
-    (f : P → P) (y : P) (hm : ∀ a ∈ M, ∀ b ∈ M, f (a*b) = f a * f b)
-    (hc : ∀ a ∈ M, f (x*a*x⁻¹) = y * f a * y⁻¹) (hp : f (x^p) = y^p) :
-    ∃ F : P → P, (∀ a ∈ N, ∀ b ∈ N, F (a*b) = F a * F b) ∧
-      (∀ a ∈ M, ∀ k : ℕ, F (a*x^k) = f a * y^k) ∧ (∀ a ∈ M, F a = f a) ∧ F x = y := by
-  classical
-  have hone : f 1 = 1 := by
-    have he := hm _ M.one_mem _ M.one_mem
-    simpa using he
-  have hpow : ∀ k : ℕ, x^k ∈ M → f (x^k) = y^k := by
-    intro k hk
-    obtain ⟨n,rfl⟩ := (s.period k).mp hk
-    rw [pow_mul, pow_mul, ← hp]
-    clear hk
-    have hxp := (s.period p).mpr dvd_rfl
-    induction n with
-    | zero => simp [hone]
-    | succ n ih => rw [pow_succ, hm _ (M.pow_mem hxp n) _ hxp, ih, pow_succ]
-  have hle : ∀ a ∈ M, ∀ b ∈ M, ∀ k l : ℕ, l ≤ k → a*x^k = b*x^l →
-      f a*y^k = f b*y^l := by
-    intro a ha b hb k l hl he
-    obtain ⟨d, rfl⟩ := Nat.exists_eq_add_of_le hl
-    rw [Nat.add_comm, pow_add, ← mul_assoc] at he
-    have hd := mul_right_cancel he
-    have hm' : x^d ∈ M := (M.mul_mem_cancel_left ha).mp (hd.symm ▸ hb)
-    rw [Nat.add_comm, pow_add, ← mul_assoc, ← hpow _ hm', ← hm _ ha _ hm', hd]
-  choose a ha k hk using s.gen
-  let F : P → P := fun u => if h : u ∈ N then f (a u h) * y ^ (k u h) else 1
-  have hF : ∀ b ∈ M, ∀ l : ℕ, F (b*x^l) = f b*y^l := by
-    intro b hb l
-    have hu := N.mul_mem (s.le hb) (N.pow_mem s.mem l)
-    simp only [F, dif_pos hu]
-    rcases le_total l (k _ hu) with h|h
-    · exact hle _ (ha _ hu) _ hb _ _ h (hk _ hu)
-    · exact (hle _ hb _ (ha _ hu) _ _ h (hk _ hu).symm).symm
-  refine ⟨F, ?_, hF, fun b hb => by simpa using hF _ hb 0,
-    by simpa [hone] using hF _ M.one_mem 1⟩
-  intro u hu v hv
-  obtain ⟨b,hb,l,rfl⟩ := s.gen _ hu
-  obtain ⟨c,hc',j,rfl⟩ := s.gen _ hv
-  have hcon : x^l*c*(x^l)⁻¹ ∈ M ∧
-      f (x^l*c*(x^l)⁻¹) = y^l*f c*(y^l)⁻¹ := by
-    clear hu
-    induction l with
-    | zero => simpa using hc'
-    | succ l ih =>
-      rw [pow_succ', pow_succ', show x*x^l*c*(x*x^l)⁻¹ = x*(x^l*c*(x^l)⁻¹)*x⁻¹ by group]
-      exact ⟨s.norm _ ih.1, by rw [hc _ ih.1, ih.2]; group⟩
-  rw [show b*x^l*(c*x^j) = b*(x^l*c*(x^l)⁻¹)*x^(l+j) by rw [pow_add]; group,
-    hF _ (M.mul_mem hb hcon.1), hm _ hb _ hcon.1, hcon.2, hF _ hb, hF _ hc', pow_add]
-  group
-theorem gz_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    {M : Subgroup P} (hm : M ≠ ⊤) :
-    ∃ (N : Subgroup P) (x : P), GzStep M N x p ∧ M < N := by
-  have : Fact p.Prime := ⟨hp⟩
-  have : Group.IsNilpotent P := hP.isNilpotent
-  let W := normalizer (M : Set P)
-  have hl : M ≤ W := le_normalizer
-  let D := M.subgroupOf W
-  let q := QuotientGroup.mk' D
-  have hq : ∀ x : W, q x = 1 ↔ (x : P) ∈ M := fun x => QuotientGroup.eq_one_iff _
-  have hnt : Nontrivial (W ⧸ D) := by
-    rw [← not_subsingleton_iff_nontrivial]
-    intro h
-    have hw : W ≤ M := fun x hx => (hq ⟨x,hx⟩).mp (Subsingleton.elim _ _)
-    exact hm ((normalizerCondition_iff_only_full_group_self_normalizing.mp
-      Group.normalizerCondition_of_isNilpotent) M (le_antisymm hw hl))
-  obtain ⟨k,hk,he⟩ := ((hP.to_subgroup W).to_quotient D).nontrivial_iff_card.mp hnt
-  obtain ⟨g,hg⟩ := exists_prime_orderOf_dvd_card' (G := W ⧸ D) p
-    (by rw [he]; exact dvd_pow_self _ hk.ne')
-  obtain ⟨x,rfl⟩ := (QuotientGroup.mk'_surjective D) g
-  let N := ((zpowers (q x)).comap q).map W.subtype
-  have hmN : M ≤ N := fun a ha => ⟨⟨a,hl ha⟩, show q ⟨a,hl ha⟩ ∈ zpowers (q x) by
-    rw [(hq ⟨a,hl ha⟩).mpr ha]; exact one_mem _, rfl⟩
-  have hxN : (x : P) ∈ N := ⟨x, mem_zpowers _, rfl⟩
-  change orderOf (q x) = p at hg
-  refine ⟨N,x,⟨hmN,hxN,?_,fun m h => (mem_normalizer_iff.mp x.2 m).mp h, ?_⟩,
-    lt_of_le_not_ge hmN ?_⟩
-  · rintro _ ⟨a,(ha : q a ∈ zpowers (q x)),rfl⟩
-    obtain ⟨n,hn⟩ := mem_powers_iff_mem_zpowers.mpr ha
-    change q x ^ n = q a at hn
-    refine ⟨(↑(a*(x^n)⁻¹) : P), (hq _).mp ?_, n, ?_⟩
-    · rw [map_mul, map_inv, map_pow, hn, mul_inv_cancel]
-    · change (a : P) * ((x : P)^n)⁻¹ * (x : P)^n = a
-      group
-  · intro n
-    change (↑(x^n) : P) ∈ M ↔ p ∣ n
-    rw [← hq, map_pow, ← orderOf_dvd_iff_pow_eq_one, hg]
-  · intro h
-    rw [(hq x).mpr (h hxN), orderOf_one] at hg
-    exact hp.ne_one hg.symm
-theorem GzStep.back [Finite P] {M N : Subgroup P} {x : P} (s : GzStep M N x p)
-    (m : P) (hm : m ∈ M) : x⁻¹*m*x ∈ M := by
-  let c : M → M := fun a => ⟨x*a*x⁻¹,s.norm _ a.2⟩
-  have hi : Function.Injective c := fun a b h => Subtype.ext
-    (mul_left_cancel (mul_right_cancel (show x*(a:P)*x⁻¹ = x*(b:P)*x⁻¹ from
-      congrArg Subtype.val h)))
-  obtain ⟨a,ha⟩ := Finite.injective_iff_surjective.mp hi ⟨m,hm⟩
-  have he : x*(a:P)*x⁻¹ = m := congrArg Subtype.val ha
-  rw [← he, show x⁻¹*(x*(a:P)*x⁻¹)*x = (a:P) by group]
-  exact a.2
-theorem gz_norm [Finite P] {A M N : Subgroup P} [na : A.Normal] [IsMulCommutative A]
-    (ham : A ≤ M) (hg : gzGood A N) {x : P} (s : GzStep M N x p)
-    (z : P) (hz : z ∈ A ⊓ centralizer (M : Set P)) (hzx : z*x = x*z) :
-    ∃ a ∈ A ⊓ centralizer (M : Set P), (a*x)^p * (x^p)⁻¹ = z := by
-  let D := A ⊓ centralizer (M : Set P)
-  have hxp := (s.period p).mpr dvd_rfl
-  have conj : ∀ u ∈ D, x*u*x⁻¹ ∈ D := by
-    intro u hu
-    refine ⟨na.conj_mem _ hu.1 _, mem_centralizer_iff.mpr fun m hm => ?_⟩
-    have h := mem_centralizer_iff.mp hu.2 _ (s.back _ hm)
-    calc m * (x*u*x⁻¹) = x * (x⁻¹*m*x * u) * x⁻¹ := by group
-      _ = _ := by rw [h]; group
-  have norm : ∀ u ∈ D, ∀ k : ℕ, (u*x)^k * (x^k)⁻¹ ∈ D := by
-    intro u hu k
-    induction k with
-    | zero => simp
-    | succ k ih =>
-      rw [show (u*x)^(k+1)*(x^(k+1))⁻¹ =
-        u * (x * ((u*x)^k * (x^k)⁻¹) * x⁻¹) by rw [pow_succ', pow_succ' x]; group]
-      exact D.mul_mem hu (conj _ ih)
-  let f : D →* D := MonoidHom.mk' (fun u => ⟨_,norm _ u.2 p⟩) (by
-    intro u v
-    apply Subtype.ext
-    change ((u:P)*v*x)^p*(x^p)⁻¹ = ((u:P)*x)^p*(x^p)⁻¹ * (((v:P)*x)^p*(x^p)⁻¹)
-    have he := gz_cross (A := A) x ((v:P)*x) u (by simpa using v.2.1) u.2.1 p
-    rw [mul_assoc (u:P), ← he]; group)
-  let g : D →* D := MonoidHom.mk' (fun u =>
-    ⟨(u:P)*(x*(u:P)⁻¹*x⁻¹), D.mul_mem u.2 (conj _ (D.inv_mem u.2))⟩) (by
-    intro u v
-    apply Subtype.ext
-    change (u:P)*v*(x*((u:P)*v)⁻¹*x⁻¹) = ((u:P)*(x*(u:P)⁻¹*x⁻¹))*((v:P)*(x*(v:P)⁻¹*x⁻¹))
-    have hc := setLike_mul_comm (conj _ (D.inv_mem u.2)).1 (D.mul_mem v.2
-      (conj _ (D.inv_mem v.2))).1
-    rw [mul_assoc (u:P) (x*(u:P)⁻¹*x⁻¹), hc]
-    group)
-  have ker : ∀ a : D, a ∈ g.ker ↔ (a:P)*x = x*a := by
-    intro a
-    rw [MonoidHom.mem_ker, Subtype.ext_iff]
-    change (a:P)*(x*(a:P)⁻¹*x⁻¹) = 1 ↔ _
-    rw [← mul_assoc, ← mul_assoc, mul_inv_eq_one, mul_inv_eq_iff_eq_mul]
-  have h1 : f.ker ≤ g.range := by
-    intro u hu
-    have he : ((u:P)*x)^p = x^p := mul_inv_eq_one.mp
-      (congrArg Subtype.val (MonoidHom.mem_ker.mp hu))
-    have hc : ∀ a ∈ M, id (x*a*x⁻¹) = ((u:P)*x)*id a*((u:P)*x)⁻¹ := by
-      intro a ha
-      change x*a*x⁻¹ = ((u:P)*x)*a*((u:P)*x)⁻¹
-      have h := mem_centralizer_iff.mp u.2.2 _ (s.norm _ ha)
-      calc
-        _ = (u:P)*(x*a*x⁻¹)*(u:P)⁻¹ := by rw [← h, mul_inv_cancel_right]
-        _ = _ := by group
-    obtain ⟨F,hF,form,fix,hx⟩ := s.extend id _ (fun _ _ _ _ => rfl) hc he.symm
-    have hd : ∀ a ∈ N, F a * a⁻¹ ∈ A := by
-      intro a ha
-      obtain ⟨m,hm,k,rfl⟩ := s.gen _ ha
-      rw [form _ hm, id_eq, show m*((u:P)*x)^k*(m*x^k)⁻¹ =
-        m*(((u:P)*x)^k*(x^k)⁻¹)*m⁻¹ by group]
-      exact na.conj_mem _ (norm _ u.2 k).1 _
-    obtain ⟨a,ha,e⟩ := hg F hF hd (fun _ h => fix _ (ham h))
-    have hda : a ∈ D := ⟨ha,mem_centralizer_iff.mpr fun m hm =>
-      (mul_inv_eq_iff_eq_mul.mp ((e m (s.le hm)).symm.trans (fix _ hm))).symm⟩
-    refine ⟨⟨a,hda⟩, Subtype.ext ?_⟩
-    change a * (x*a⁻¹*x⁻¹) = (u:P)
-    rw [← mul_assoc, ← mul_assoc, ← e x s.mem, hx, mul_inv_cancel_right]
-  have h2 : f.range ≤ g.ker := by
-    rintro _ ⟨u,rfl⟩
-    rw [ker]
-    let v := ((u:P)*x)^p*(x^p)⁻¹
-    have hv := norm _ u.2 p
-    have e : Commute ((u:P)*x) (x^p) :=
-      (show Commute (u:P) (x^p) from (mem_centralizer_iff.mp u.2.2 _ hxp).symm).mul_left
-        ((Commute.refl x).pow_right _)
-    have hvc : Commute ((u:P)*x) v := ((Commute.refl _).pow_right _).mul_right e.inv_right
-    have he : Commute (u:P) v := setLike_mul_comm u.2.1 hv.1
-    change v*x = x*v
-    exact mul_left_cancel (show (u:P)*(v*x) = (u:P)*(x*v) by
-      rw [← mul_assoc, he.eq, mul_assoc, ← hvc.eq, mul_assoc])
-  obtain ⟨a,ea⟩ := gz_swap_count f g h1 h2 ((ker ⟨z,hz⟩).mpr hzx)
-  exact ⟨a,a.2,congrArg Subtype.val ea⟩
-theorem gz_lift [Finite P] (_hp : p.Prime) (_hP : IsPGroup p P)
-    {A M N : Subgroup P} [A.Normal] [IsMulCommutative A]
-    (ham : A ≤ M) (hg : gzGood A N) {x : P} (s : GzStep M N x p)
-    (f : P → P) (hm : ∀ a ∈ M, ∀ b ∈ M, f (a*b) = f a * f b)
-    (hd : ∀ a ∈ M, f a * a⁻¹ ∈ A)
-    (hi : ∃ y : P, y*x⁻¹ ∈ A ∧ ∀ a ∈ M, f (x*a*x⁻¹) = y*f a*y⁻¹) :
-    ∃ F : P → P, (∀ a ∈ N, ∀ b ∈ N, F (a*b) = F a * F b) ∧
-      (∀ a ∈ N, F a * a⁻¹ ∈ A) ∧ (∀ a ∈ M, F a = f a) := by
-  obtain ⟨y,hy,hc⟩ := hi
-  let q := QuotientGroup.mk' A
-  have eq : ∀ a : P, q a = 1 ↔ a ∈ A := fun a => QuotientGroup.eq_one_iff a
-  have ey : q y = q x := gz_displace hy
-  have ef : ∀ a ∈ M, q (f a) = q a := fun a ha => gz_displace (hd a ha)
-  have hf : ∀ a ∈ M, f a ∈ M := fun a ha => by
-    simpa using M.mul_mem (ham (hd a ha)) ha
-  have hxp := (s.period p).mpr dvd_rfl
-  let z := f (x^p) * (y^p)⁻¹
-  have hza : z ∈ A := by
-    rw [← eq]
-    unfold z
-    rw [map_mul, map_inv, ef _ hxp, map_pow, map_pow, ey, mul_inv_cancel]
-  have hcx := hc _ hxp
-  rw [show x * x^p * x⁻¹ = x^p by group] at hcx
-  have ec : Commute y (f (x^p)) := mul_inv_eq_iff_eq_mul.mp hcx.symm
-  have eyz : Commute y z := ec.mul_right ((Commute.refl y).pow_right p).inv_right
-  have hzx : z*x = x*z := by
-    have e : Commute (y*x⁻¹) z := setLike_mul_comm hy hza
-    simpa using (e.inv_left.mul_left eyz).symm.eq
-  have hc' : ∀ m ∈ M, ∀ n : ℕ, x^n*m*(x^n)⁻¹ ∈ M ∧
-      f (x^n*m*(x^n)⁻¹) = y^n*f m*(y^n)⁻¹ := by
-    intro m h n
-    induction n with
-    | zero => simpa using h
-    | succ n ih =>
-      rw [pow_succ', pow_succ', show x*x^n*m*(x*x^n)⁻¹ = x*(x^n*m*(x^n)⁻¹)*x⁻¹ by group]
-      exact ⟨s.norm _ ih.1, by rw [hc _ ih.1, ih.2]; group⟩
-  have hzc : z ∈ centralizer (M : Set P) := by
-    rw [mem_centralizer_iff]
-    intro m hm'
-    have hh := (hc' m hm' p).2
-    have eh : f ((x^p)⁻¹) = (f (x^p))⁻¹ := by
-      have hone : f 1 = 1 := by simpa using hm _ M.one_mem _ M.one_mem
-      apply eq_inv_of_mul_eq_one_left
-      rw [← hm _ (M.inv_mem hxp) _ hxp, inv_mul_cancel, hone]
-    rw [hm _ (M.mul_mem hxp hm') _ (M.inv_mem hxp), hm _ hxp _ hm', eh] at hh
-    have hcom : Commute (f m) z := by
-      have hcon : Commute ((f (x^p))⁻¹ * y^p) (f m) := by
-        change (f (x^p))⁻¹*y^p*f m = f m*((f (x^p))⁻¹*y^p)
-        calc
-          _ = (f (x^p))⁻¹*(y^p*f m*(y^p)⁻¹)*y^p := by group
-          _ = _ := by rw [← hh]; group
-      have ez : (f (x^p))⁻¹ * y^p = z⁻¹ := by
-        unfold z
-        rw [(ec.pow_left p).inv_right.eq.symm, mul_inv_rev, inv_inv]
-      rw [ez] at hcon
-      simpa using hcon.inv_left.symm
-    have hv : Commute (f m*m⁻¹) z := setLike_mul_comm (hd m hm') hza
-    have h' := hv.inv_left.mul_left hcom
-    simpa using h'.eq
-  obtain ⟨a,ha,ea⟩ := gz_norm ham hg s z ⟨hza,hzc⟩ hzx
-  have eap : f (x^p) = (a*y)^p := by
-    have h := (gz_cross x y a hy ha.1 p).trans ea
-    exact (mul_right_cancel h).symm
-  have ea' : ∀ m ∈ M, f (x*m*x⁻¹) = a*y*f m*(a*y)⁻¹ := by
-    intro m h
-    have hcomm := mem_centralizer_iff.mp ha.2 _ (hf _ (s.norm _ h))
-    calc
-      _ = a * f (x*m*x⁻¹) * a⁻¹ := by rw [← hcomm, mul_inv_cancel_right]
-      _ = _ := by rw [hc _ h]; group
-  obtain ⟨F,hF,form,fix,_⟩ := s.extend f (a*y) hm ea' eap
-  refine ⟨F,hF,?_,fix⟩
-  intro m h
-  obtain ⟨b,hb,k,rfl⟩ := s.gen _ h
-  rw [form _ hb, ← eq, map_mul, map_inv, map_mul, map_pow, map_mul, (eq _).mpr ha.1,
-    one_mul, map_mul, map_pow, ef _ hb, ey, mul_inv_cancel]
 section Descent
 variable (A M : Subgroup P) [na : A.Normal] [IsMulCommutative A]
 end Descent
-theorem gz_down [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    {A M N : Subgroup P} [na : A.Normal] [IsMulCommutative A]
-    (ham : A ≤ M) (hg : gzGood A N) {x : P} (s : GzStep M N x p) :
-    gzGood A M := by
-  have hb : gzB A M = ⊤ := by
-    by_contra h
-    have hxi : x⁻¹ ∈ normalizer (M : Set P) := by
-      apply (normalizer (M : Set P)).inv_mem
-      rw [mem_normalizer_iff]
-      intro m
-      exact ⟨s.norm m,fun hm => by simpa [mul_assoc] using s.back _ hm⟩
-    obtain ⟨d,hnd,a,ha,e⟩ := gz_fixed A M hp hP h ⟨x⁻¹,hxi⟩
-    let f := fun m => (d : P → P) m * m
-    have hm : ∀ m ∈ M, ∀ n ∈ M, f (m*n) = f m*f n := by
-      intro m hm n hn
-      unfold f
-      rw [d.2.2.2 _ hm _ hn]; group
-    have hd : ∀ m ∈ M, f m*m⁻¹ ∈ A := fun m hm => by simpa [f] using d.2.1 _ hm
-    have hi : ∀ m ∈ M, f (x*m*x⁻¹) = x*a*f m*(x*a)⁻¹ := by
-      intro m hmem
-      have he := e m hmem
-      change (x⁻¹*(d : P → P) (x⁻¹⁻¹*m*x⁻¹⁻¹⁻¹)*x⁻¹⁻¹) / (d : P → P) m = _ at he
-      simp only [inv_inv,div_eq_mul_inv] at he
-      have hh := mul_inv_eq_iff_eq_mul.mp he
-      have hc := setLike_mul_comm (A.mul_mem ha (na.conj_mem _ (A.inv_mem ha) m))
-        (d.2.1 _ hmem)
-      unfold f
-      calc
-        _ = x * (x⁻¹*(d : P → P) (x*m*x⁻¹)*x) * m*x⁻¹ := by group
-        _ = x * ((a*(m*a⁻¹*m⁻¹)) * (d : P → P) m) * m*x⁻¹ := by rw [hh]; group
-        _ = _ := by rw [hc, ← mul_assoc ((d : P → P) m) a,
-          setLike_mul_comm (d.2.1 _ hmem) ha]; group
-    obtain ⟨F,hF,dF,eF⟩ := gz_lift hp hP ham hg s f hm hd ⟨x*a,na.conj_mem _ ha _,hi⟩
-    obtain ⟨b,hb,hbe⟩ := hg F hF dF (fun c hc => by rw [eF _ (ham hc)]; simp [f,d.2.2.1 c hc])
-    apply hnd
-    refine ⟨b,hb,fun m hm' => ?_⟩
-    have hh := (eF m hm').symm.trans (hbe m (s.le hm'))
-    change (d : P → P) m * m = b*m*b⁻¹ at hh
-    rw [← hh, mul_inv_cancel_right]
-  intro f hm hd he
-  let d : gzDer A M := ⟨fun m => f m*m⁻¹,hd,fun a ha => by simp [he _ ha],
-    fun m hm' n hn => by dsimp only; rw [hm _ hm' _ hn]; group⟩
-  have h : d ∈ gzB A M := by rw [hb]; trivial
-  obtain ⟨a,ha,e⟩ := h
-  exact ⟨a,ha,fun m hm' => mul_right_cancel (show f m*m⁻¹ = a*m*a⁻¹*m⁻¹ from e _ hm')⟩
 def Realized (P : Type) [Group P] : Prop :=
   ∀ M : Subgroup P, IsCoatom M → ∃ x : P, gzSecond x ∧ centralizer {x} = M
 def Pair (x y : P) : Prop :=
@@ -7091,32 +6771,6 @@ private lemma rankSet_bddAbove [Finite P] (hp : p.Prime) :
   rintro k ⟨H, _, hk⟩
   exact Nat.le_log_of_pow_le hp.one_lt (hk ▸ H.card_le_card_group)
 variable {N L K M B R J : Subgroup P}
-structure Shifts (p : ℕ) (N L K : Subgroup P) (D : Subgroup (MulAut P)) : Prop where
-  elem : IsElemAb p D
-  move : ∀ a ∈ D, ∀ g : P, a g * g⁻¹ ∈ L
-  central : ∀ a ∈ D, ∀ n ∈ N, a n * n⁻¹ ∈ center P
-  fixK : ∀ a ∈ D, ∀ k ∈ K, a k = k
-lemma shift_properties (hl : IsElemAb p L) (lk : L ≤ K) (N : Subgroup P) :
-    Shifts p N L K (BG.shiftGroup N L K lk) := by
-  have he (a : MulAut P) (ha : a ∈ BG.shiftGroup N L K lk)
-      (b : MulAut P) (hb : b ∈ BG.shiftGroup N L K lk) (x : P) :
-      (a * b) x * x⁻¹ = b x * x⁻¹ * (a x * x⁻¹) :=
-    BG.displacement_mul a b x (ha.2.2 _ (lk (hb.1 x)))
-  refine ⟨⟨?_, ?_⟩, fun _ ha => ha.1, fun _ ha => ha.2.1, fun _ ha => ha.2.2⟩
-  · intro a ha b hb
-    apply MulEquiv.ext
-    intro x
-    apply mul_right_cancel (b := x⁻¹)
-    rw [he a ha b hb, he b hb a ha, hl.1 _ (hb.1 x) _ (ha.1 x)]
-  · intro a ha
-    apply MulEquiv.ext
-    intro x
-    have hh (i : ℕ) : (a ^ i) x * x⁻¹ = (a x * x⁻¹) ^ i := by
-      induction i with
-      | zero => simp
-      | succ i ih =>
-        rw [pow_succ, he _ ((BG.shiftGroup N L K lk).pow_mem ha i) _ ha, ih, ← pow_succ']
-    exact mul_inv_eq_one.mp ((hh p).trans (hl.2 _ (ha.1 x)))
 lemma central_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
     (hm : M.Normal) (hn : N.Normal) (hlt : M < N) :
     ∃ x : P, let J := zpowers x ⊔ M
@@ -7154,24 +6808,6 @@ lemma central_step [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
     rw [← hk, MonoidHom.mem_ker, map_pow]
     exact orderOf_dvd_iff_pow_eq_one.mp
       ((orderOf_dvd_of_mem_zpowers (hc.le (mem_map_of_mem f hy))).trans ho.dvd)
-lemma shifts_comm {D : Subgroup (MulAut P)} (d : Shifts p N L K D) :
-    BG.inn N ≤ centralizer (D : Set (MulAut P)) := by
-  rintro _ ⟨n, hn, rfl⟩ a ha
-  exact (BG.conj_comm (d.central a ha n hn)).symm
-lemma shift_product {D : Subgroup (MulAut P)} (d : Shifts p N L K D)
-    (hm : IsMaximum p M) (hmn : M ≤ N) :
-    IsElemAb p (BG.inn M ⊔ D) ∧ Nat.card ↥(BG.inn M ⊔ D) =
-      Nat.card D * (D.comap MulAut.conj).relIndex M := by
-  have hc := (map_mono hmn).trans (shifts_comm d)
-  exact ⟨BG.ea_join (BG.inn_ea hm.1) d.elem hc, by rw [BG.card_join hc, relIndex_comap]⟩
-lemma shift_compare [Finite P] (hp : p.Prime) (hE : Edge p P)
-    (hm : IsMaximum p M) (hmn : M ≤ N)
-    {D : Subgroup (MulAut P)} (d : Shifts p N L K D) :
-    Nat.card D ≤ Nat.card ↥(M ⊓ D.comap MulAut.conj) := by
-  obtain ⟨hea, hcard⟩ := shift_product d hm hmn
-  apply Nat.le_of_mul_le_mul_right _ (BG.idx_pos (D.comap MulAut.conj) M)
-  rw [BG.card_inf_index, ← hcard, hm.2, ← hE.2.2.2]
-  exact BG.size_le hp hE.2.1 hea
 section Plane
 variable {W V : Type} [Group W] [Group V]
 instance [Finite W] [Finite V] (ρ : W →* MulAut V)
@@ -7488,93 +7124,12 @@ lemma fibre_lower [Finite V] (hp : p.Prime) (R : Resolution ρ D B ι)
   rw [mul_assoc (Nat.card (BG.Fibre ρ β γ v)), mul_comm _ (p ^ k), mul_comm (Nat.card V)]
   exact hle
 end Regular
-structure Coordinates (J K : Subgroup P) (q : P →* W)
-    (β : W → W → ZMod p) (coord : P → ZMod p) : Prop where
-  zero : ∀ x ∈ J, coord x = 0
-  unit : ∃ x ∈ K, coord x = 1
-  factor : ∀ x y, coord (x * y) = coord x + coord y + β (q x) (q y)
-lemma coordinates [Finite P] [N.Normal] [J.Normal] (hp : p.Prime) (hP : IsPGroup p P)
-    (hjk : J ⊔ K = N) (hi : J.relIndex N = p) :
-    ∃ β coord, Coordinates J K (QuotientGroup.mk' N) β coord ∧ BG.ScalarClass (p := p) β := by
-  classical
-  have : Fact p.Prime := ⟨hp⟩
-  let r := QuotientGroup.mk' J
-  let A := N.map r
-  have ha : Nat.card A = p := by
-    have hr := relIndex_ker N r
-    rw [show r.ker = J from QuotientGroup.ker_mk' _, hi] at hr
-    exact hr.symm
-  have an : A.Normal := Normal.map inferInstance r (QuotientGroup.mk'_surjective J)
-  obtain ⟨z, hz, hzc, hzo⟩ := BG.central_line hp (hP.to_quotient J) an
-    (A.one_lt_card_iff_ne_bot.mp (ha.symm ▸ hp.one_lt))
-  have hle : A ≤ center (P ⧸ J) := by
-    have hza : zpowers z = A := eq_of_le_of_card_ge (zpowers_le.mpr hz)
-      (by rw [Nat.card_zpowers, hzo, ha])
-    exact hza ▸ zpowers_le.mpr hzc
-  let E := mulEquivOfPrimeCardEq (G := A) (G' := Multiplicative (ZMod p)) ha
-    (by rw [Nat.card_eq_fintype_card, Fintype.card_multiplicative, ZMod.card])
-  let f := (r.comp N.subtype).codRestrict A (fun x => ⟨x, x.property, rfl⟩)
-  let u := E.toMonoidHom.comp f
-  have hinv (g : P) (x : N) : u (MulAut.conjNormal g x) = u x := by
-    apply congrArg E
-    apply Subtype.ext
-    change r (g * x.val * g⁻¹) = r x.val
-    have hx : r x.val ∈ A := ⟨x, x.property, rfl⟩
-    rw [map_mul, map_mul, map_inv, mem_center_iff.mp (hle hx), mul_inv_cancel_right]
-  let q := QuotientGroup.mk' N
-  have hmem (x : P) : q x = 1 ↔ x ∈ N := QuotientGroup.eq_one_iff _
-  have sur : Function.Surjective q := QuotientGroup.mk'_surjective N
-  choose s hs using sur
-  let t : P ⧸ N → P := fun x => if x = 1 then 1 else s x
-  have ht (x) : q (t x) = x := by
-    unfold t
-    split
-    · rename_i h; rw [map_one, h]
-    · exact hs x
-  have ht1 : t 1 = 1 := if_pos rfl
-  let n (x : P) : N := ⟨x * (t (q x))⁻¹, (hmem _).mp (by rw [map_mul, map_inv, ht, mul_inv_cancel])⟩
-  let coord (x : P) := (u (n x)).toAdd
-  let β (x y : P ⧸ N) := coord (t x * t y)
-  have hcoord (x : N) : coord x = (u x).toAdd := by
-    have h : n x = x := Subtype.ext (by
-      change x.val * (t (q x.val))⁻¹ = x.val
-      rw [(hmem _).mpr x.property, ht1, inv_one, mul_one])
-    simp only [coord, h]
-  have ht0 (x) : coord (t x) = 0 := by
-    have h : n (t x) = 1 := Subtype.ext (by
-      change t x * (t (q (t x)))⁻¹ = 1
-      rw [ht, mul_inv_cancel])
-    simp [coord, h]
-  have fac (x y : P) : coord (x * y) = coord x + coord y + β (q x) (q y) := by
-    have h : n (x * y) = n x * MulAut.conjNormal (t (q x)) (n y) * n (t (q x) * t (q y)) := by
-      apply Subtype.ext
-      simp only [Subgroup.coe_mul, MulAut.conjNormal_apply, n, map_mul, ht]
-      group
-    simp only [β, coord, h, map_mul, hinv, toAdd_mul]
-  have sc : BG.ScalarClass β := by
-    refine ⟨fun x => by simp [β, ht1, ht0], fun x y z => ?_⟩
-    have hh := congrArg coord (mul_assoc (t x) (t y) (t z))
-    simp only [fac, map_mul, ht, ht0, zero_add, add_zero] at hh
-    exact hh
-  have zero (x) (hx : x ∈ J) : coord x = 0 := by
-    have hxN := hjk.le (mem_sup_left hx)
-    rw [hcoord ⟨x, hxN⟩, toAdd_eq_zero]
-    change E _ = 1
-    rw [← map_one E, E.injective.eq_iff, Subtype.ext_iff]
-    exact (QuotientGroup.eq_one_iff _).mpr hx
-  refine ⟨β, coord, ⟨zero, ?_, fac⟩, sc⟩
-  obtain ⟨⟨_,x,hx,rfl⟩, hx'⟩ := E.surjective (Multiplicative.ofAdd 1)
-  have h1 : coord x = 1 := (hcoord ⟨x,hx⟩).trans (congrArg Multiplicative.toAdd hx')
-  obtain ⟨j,hj,k,hk,rfl⟩ := mem_sup_of_normal_left.mp (hjk.ge hx)
-  rw [fac, zero _ hj, (hmem _).mpr (hjk.le (mem_sup_left hj)), (sc.1 _).1,
-    zero_add, add_zero] at h1
-  exact ⟨k,hk,h1⟩
 lemma fibre_bound [Finite P] [L.Normal] {H : Subgroup P} (hp : p.Prime)
     (he : IsElemAb p L) (lh : L ≤ H) (hj : H ≤ J) (hjk : J ⊔ K = N)
     (q : P →* W) (sur : Function.Surjective q) (hker : ∀ x ∈ N, q x = 1)
     (ρ : W →* MulAut L) (hρ : ∀ x, ρ (q x) = MulAut.conjNormal x)
     {β γ : W → W → ZMod p} {b g : P → ZMod p}
-    (hb : Coordinates J K q β b) (hg : Coordinates K J q γ g)
+    (hb : BG.Coordinates J K q β b) (hg : BG.Coordinates K J q γ g)
     {T : Type} (t : T → L) (hi : Function.Injective t)
     (ht : ∀ u x, ρ x (t u) = t u) (hz : ∀ u x, x ∈ H → t u ^ (g x).val = 1) :
     Nat.card (Σ u, BG.Fibre ρ β γ (t u)) ≤ Nat.card (BG.shiftGroup N L H lh) := by
@@ -7688,7 +7243,7 @@ lemma plane_compare [Finite P] (hp : p.Prime) (hE : Edge p P)
   have hlj : L ≤ J := inf_le_left.trans hmj
   have hlk : L ≤ K := inf_le_right.trans hbk
   have hu : Nat.card (BG.shiftGroup N L J hlj) ≤ Nat.card L := by
-    refine (shift_compare hp hE hb.1 hbN (shift_properties he hlj N)).trans
+    refine (BG.shift_compare hp hE hb.1 hbN (BG.shift_properties he hlj N)).trans
       (card_le_of_le ?_)
     intro x hx
     refine ⟨BG.max_contains hp hE.1 hm.1 (hb.1.1.2 x hx.1) ?_, hx.1⟩
@@ -7696,14 +7251,14 @@ lemma plane_compare [Finite P] (hp : p.Prime) (hE : Edge p P)
     exact (mul_inv_eq_iff_eq_mul.mp (show x * m * x⁻¹ = m from
       hx.2.2.2 _ (hmj hmem))).symm
   let D := BG.shiftGroup N L (J ⊓ K) (le_inf hlj hlk)
-  have hd : Shifts p N L (J ⊓ K) D := shift_properties he _ _
+  have hd : BG.Shifts p N L (J ⊓ K) D := BG.shift_properties he _ _
   have hlow := BG.plane_obstruction hp hE.1 hn hj hk inferInstance he hc hs hjk hij hik hlj hlk hu
   have hfix : B ⊓ D.comap MulAut.conj ≤ centralizer (↑(M ⊓ K) : Set P) := by
     intro x hx m hmem
     exact (mul_inv_eq_iff_eq_mul.mp (show x * m * x⁻¹ = m from
       hd.fixK _ hx.2 m ⟨hmj hmem.1, hmem.2⟩)).symm
   exact Nat.le_of_mul_le_mul_left
-    (hlow.trans ((shift_compare hp hE hb.1 hbN hd).trans
+    (hlow.trans ((BG.shift_compare hp hE hb.1 hbN hd).trans
       (realizer_bound hp hE.1 hm.1 hb.1 inf_le_left hfix))) Nat.card_pos
 end Unique30
 open Unique30
@@ -7856,91 +7411,7 @@ lemma invariant_character [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
   have eq : f.val (MulAut.conjNormal (g⁻¹)⁻¹ x) = f.val x :=
     congrArg (fun u : A => u.val x) (hf g⁻¹)
   rwa [inv_inv] at eq
-structure Layer (p e : ℕ) (M N K L : Subgroup P) : Prop where
-  mN : M ≤ N
-  kN : K ≤ N
-  lK : L ≤ K
-  lM : L ≤ M
-  nNorm : N.Normal
-  kNorm : K.Normal
-  lNorm : L.Normal
-  central : L ≤ centralizer (N : Set P)
-  index : Nat.card N = p * Nat.card K
-  extra : e = 0 ∨ (e = 1 ∧ N = M ∧ K = L ∧ M ⊓ center P ≤ L)
-def Useful (p e : ℕ) (M N K L : Subgroup P) : Prop :=
-  Layer p e M N K L ∧ (SLeFrat p P → L ≤ frattini P) ∧
-    Nat.card ↥(M ⊓ centralizer (K : Set P)) ≤ Nat.card L * p ^ e
-lemma layer_exists [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    (hn : ¬ IsMulCommutative P) (hM : IsMaximum p M) :
-    ∃ (N K L : Subgroup P) (e : ℕ), Useful p e M N K L := by
-  have : Fact p.Prime := ⟨hp⟩
-  have ht : M < ⊤ := lt_top_iff_ne_top.mpr fun h => hn
-    ⟨⟨fun x y => hM.1.1 x (h.symm ▸ mem_top _) y (h.symm ▸ mem_top _)⟩⟩
-  have hz : (M ⊓ center P).Normal := by
-    simpa only [coe_top, centralizer_univ] using
-      RankLift.central_part_normal hp hM (N := ⊤) le_top
-  have hs : SLeFrat p P → M ⊓ center P ≤ frattini P :=
-    fun h x hx => h x hx.2 (hM.1.2 x hx.1)
-  by_cases hc : M ≤ center P
-  · have : M.Normal := inf_eq_left.mpr hc ▸ hz
-    obtain ⟨K, hmk, hk, hkN, hindex⟩ := RankLift.invariant_hyperplane hp hP ht
-    refine ⟨⊤, K, M, 0, ⟨le_top, hk.le, hmk, le_rfl, inferInstance, hkN, inferInstance,
-      hc.trans (center_le_centralizer _), hindex, Or.inl rfl⟩, ?_, ?_⟩
-    · exact fun h x hx => hs h ⟨hx, hc hx⟩
-    · rw [pow_zero, mul_one]
-      exact card_le_of_le inf_le_left
-  by_cases hφ : SLeFrat p P → M ≤ frattini P
-  · let N := normalClosure (M : Set P)
-    have hmn : M ≤ N := le_normalClosure
-    by_cases he : M = N
-    · have : M.Normal := he.symm ▸ (inferInstance : N.Normal)
-      have hlt : M ⊓ center P < M :=
-        lt_of_le_of_ne inf_le_left (fun h => hc (inf_eq_left.mp h))
-      obtain ⟨K, hsk, hk, hkN, hindex⟩ := RankLift.invariant_hyperplane hp hP hlt
-      refine ⟨M, K, K, 1, ⟨le_rfl, hk.le, le_rfl, hk.le, inferInstance, hkN, hkN,
-        ?_, hindex, Or.inr ⟨rfl, rfl, rfl, hsk⟩⟩, fun h => hk.le.trans (hφ h), ?_⟩
-      · exact fun x hx => mem_centralizer_iff.mpr fun y hy => hM.1.1 y hy x (hk.le hx)
-      · rw [pow_one, Nat.mul_comm, ← hindex]
-        exact card_le_of_le inf_le_left
-    · let T := M ⊓ centralizer (N : Set P)
-      have : T.Normal := RankLift.central_part_normal hp hM hmn
-      obtain ⟨K, htk, hk, hkN, hindex⟩ :=
-        RankLift.invariant_hyperplane hp hP (show T < N from lt_of_le_of_lt inf_le_left (lt_of_le_of_ne hmn he))
-      have hmk : ¬ M ≤ K := fun h => hk.not_ge (normalClosure_le_normal h)
-      refine ⟨N, K, T, 0, ⟨hmn, hk.le, htk, inf_le_left, inferInstance, hkN,
-        inferInstance, inf_le_right, hindex, Or.inl rfl⟩, fun h => inf_le_left.trans (hφ h), ?_⟩
-      rw [pow_zero, mul_one]
-      exact card_le_of_le (RankLift.centralizer_bound hM.1 (RankLift.span_of_prime_index hp hmn hk.le hindex hmk))
-  · obtain ⟨hS, hm⟩ := Classical.not_imp.mp hφ
-    obtain ⟨x, hx, hxφ⟩ := Set.not_subset.mp (show ¬ (M : Set P) ⊆ frattini P from hm)
-    have hex : ∃ K : Subgroup P, IsCoatom K ∧ x ∉ K := by
-      by_contra h
-      apply hxφ
-      refine mem_iInf.mpr fun K => mem_iInf.mpr fun hK => ?_
-      by_contra hxK
-      exact h ⟨K, hK, hxK⟩
-    obtain ⟨K, hk, hxk⟩ := hex
-    have : K.Normal := ((Group.isNilpotent_of_finite_tfae (G := P)).out 0 2 rfl rfl).mp
-      hP.isNilpotent K hk
-    obtain ⟨J, hkj, hj, _, hindex⟩ := RankLift.invariant_hyperplane hp hP (lt_top_iff_ne_top.mpr hk.1)
-    have h : K = J := hkj.eq_or_lt.resolve_right fun h => hj.ne (hk.2 J h)
-    subst J
-    have hgen : M ⊔ K = ⊤ := hk.2 _ ⟨le_sup_right, fun h => hxk (h (mem_sup_left hx))⟩
-    refine ⟨⊤, K, M ⊓ center P, 0, ⟨le_top, le_top, (hs hS).trans (frattini_le_coatom hk),
-      inf_le_left, inferInstance, inferInstance, hz, inf_le_right.trans (center_le_centralizer _),
-      hindex, Or.inl rfl⟩, hs, ?_⟩
-    rw [pow_zero, mul_one]
-    apply card_le_of_le
-    simpa only [coe_top, centralizer_univ] using RankLift.centralizer_bound hM.1 hgen
 variable {W V : Type} [Group W] [Group V] {e : ℕ}
-structure Coordinates (M K : Subgroup P) (q : P →* W) (ρ : W →* MulAut L)
-    (β : W → W → ZMod p) (coord : P → ZMod p) : Prop where
-  onto : Function.Surjective q
-  trivial : M ≤ q.ker
-  zero : ∀ x ∈ K, q x = 1 ∧ coord x = 0
-  unit : ∃ x, q x = 1 ∧ coord x = 1
-  action : ∀ x (l : L), (ρ (q x) l : P) = x * l * x⁻¹
-  factor : ∀ x y, coord (x * y) = coord x + coord y + β (q x) (q y)
 lemma enhanced_of_module [Fact p.Prime] {A : Type} [CommGroup A]
     (i : V →* A) (hi : Function.Injective i) (f : A →* BG.Cp p)
     (hk : ∀ a, f a = 1 ↔ ∃ u, i u = a) (v : A) (hv : (f v).toAdd = 1) (hpv : v^p = 1)
@@ -7987,162 +7458,6 @@ lemma enhanced_of_module [Fact p.Prime] {A : Type} [CommGroup A]
     exact (show _ = i (a x y) * v ^ (β x y).val *
       (i (a (x*y) z) * v ^ (β (x*y) z).val) by ac_rfl).trans
       (h.trans (by rw [hsc]; exact shuffle _ _ _ _ _))
-set_option maxHeartbeats 600000 in
-lemma extension_coordinates [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    (hM : IsElemAb p M) (d : Layer p e M N K L) :
-    letI := d.nNorm
-    ∃ (ρ : (P ⧸ N) →* MulAut L) (β : (P ⧸ N) → (P ⧸ N) → ZMod p) (coord : P → ZMod p),
-      Coordinates M K (QuotientGroup.mk' N) ρ β coord ∧ BG.ScalarClass β ∧
-        (e = 1 → RankLift.Enhanced ρ β) := by
-  classical
-  have : Fact p.Prime := ⟨hp⟩
-  have hn := d.nNorm
-  have hk := d.kNorm
-  have hl := d.lNorm
-  let q := QuotientGroup.mk' N
-  have hq : Function.Surjective q := QuotientGroup.mk'_surjective N
-  have qone (x : P) : q x = 1 ↔ x ∈ N := QuotientGroup.eq_one_iff _
-  have hlt : K < N := lt_of_le_of_ne d.kN fun h =>
-    (lt_mul_of_one_lt_left (Nat.card_pos (α := K)) hp.one_lt).ne
-      ((congrArg (fun T : Subgroup P => Nat.card T) h).trans d.index)
-  obtain ⟨f,honto,hf,hconj⟩ := invariant_character hp hP hlt
-  have hker : K.subgroupOf N = f.ker := by
-    apply eq_of_le_of_card_ge (fun x hx => hf x hx)
-    rw [Nat.card_congr (subgroupOfEquivOfLe d.kN).toEquiv]
-    have h := f.ker.index_mul_card
-    rw [index_ker, MonoidHom.range_eq_top.mpr honto, card_top,
-      show Nat.card (BG.Cp p) = p from Nat.card_zmod _, d.index] at h
-    exact (Nat.eq_of_mul_eq_mul_left hp.pos h).le
-  obtain ⟨v,hv⟩ := honto (Multiplicative.ofAdd 1)
-  have hex (w : P ⧸ N) : ∃ g, q g = w ∧ (w = 1 → g = 1) := by
-    by_cases hw : w = 1
-    · exact ⟨1,(map_one q).trans hw.symm, fun _ => rfl⟩
-    obtain ⟨g,hg⟩ := hq w
-    exact ⟨g,hg,fun h => (hw h).elim⟩
-  choose t ht h1 using hex
-  have ht1 := h1 1 rfl
-  let α (x y : P ⧸ N) : N := ⟨t x * t y * (t (x*y))⁻¹, (qone _).mp (by
-    rw [map_mul, map_mul, map_inv, ht, ht, ht, mul_inv_cancel])⟩
-  have hα (x y z) : α x y * α (x*y) z =
-      MulAut.conjNormal (t x) (α y z) * α x (y*z) := by
-    apply Subtype.ext
-    simp only [Subgroup.coe_mul, α, MulAut.conjNormal_apply, mul_assoc]
-    group
-  let β (x y) := (f (α x y)).toAdd
-  have hb : BG.ScalarClass β := by
-    constructor
-    · intro x
-      have hleft : α 1 x = 1 := Subtype.ext (by simp [α,ht1])
-      have hright : α x 1 = 1 := Subtype.ext (by simp [α,ht1])
-      simp [β, hleft, hright]
-    · intro x y z
-      have h := congrArg f (hα x y z)
-      rw [map_mul, map_mul, hconj] at h
-      exact congrArg Multiplicative.toAdd h
-  have hact : N ≤ (MulAut.conjNormal (H := L) : P →* MulAut L).ker := by
-    intro x hx
-    apply MonoidHom.mem_ker.mpr
-    apply MulEquiv.ext
-    intro u
-    exact Subtype.ext (mul_inv_eq_iff_eq_mul.mpr
-      (mem_centralizer_iff.mp (d.central u.property) x hx))
-  let ρ := QuotientGroup.lift N (MulAut.conjNormal (H := L)) hact
-  have hr (x) : ρ x = MulAut.conjNormal (H := L) (t x) :=
-    congrArg ρ (ht x).symm
-  let n (x : P) : N := ⟨x * (t (q x))⁻¹, (qone _).mp (by
-    rw [map_mul, map_inv, ht, mul_inv_cancel])⟩
-  let coord (x) := (f (n x)).toAdd
-  have nc (x : N) : n x = x := Subtype.ext (by simp [n,(qone _).mpr x.property,ht1])
-  refine ⟨ρ, β, coord, ⟨hq, fun x hx => (qone _).mpr (d.mN hx), ?_,
-    ⟨v, (qone _).mpr v.property, by simp [coord, nc, hv]⟩, fun _ _ => rfl, ?_⟩, hb, ?_⟩
-  · intro x hx
-    have hx' := (qone _).mpr (d.kN hx)
-    refine ⟨hx', toAdd_eq_zero.mpr (hf _ ?_)⟩
-    simpa [n,hx',ht1] using hx
-  · intro x y
-    have he : n (x*y) = n x * MulAut.conjNormal (t (q x)) (n y) * α (q x) (q y) := by
-      apply Subtype.ext
-      simp only [Subgroup.coe_mul, n, MulAut.conjNormal_apply, α, map_mul]
-      group
-    simp only [coord, β, he, map_mul, hconj, toAdd_mul]
-    rfl
-  · intro h
-    obtain ⟨_,hne,hke,hs⟩ := d.extra.resolve_left (by omega)
-    have hcomm (x y : N) : x*y = y*x := Subtype.ext (hM.1 _ (hne ▸ x.property) _ (hne ▸ y.property))
-    let _ : CommGroup N := { (inferInstance : Group N) with mul_comm := hcomm }
-    let i := inclusion (d.lK.trans d.kN)
-    have hker' (a : N) : f a = 1 ↔ ∃ u, i u = a := by
-      rw [← MonoidHom.mem_ker, ← hker]
-      constructor
-      · intro ha
-        exact ⟨⟨a,hke ▸ (show a.val ∈ K from ha)⟩,rfl⟩
-      · rintro ⟨u,rfl⟩
-        exact d.lK u.property
-    have ha : N ≤ (MulAut.conjNormal (H := N) : P →* MulAut N).ker := by
-      intro x hx
-      apply MonoidHom.mem_ker.mpr
-      apply MulEquiv.ext
-      intro a
-      exact Subtype.ext (mul_inv_eq_iff_eq_mul.mpr
-        (congrArg Subtype.val (hcomm ⟨x,hx⟩ a)))
-    let π := QuotientGroup.lift N (MulAut.conjNormal (H := N)) ha
-    have hπ (x) : π x = MulAut.conjNormal (H := N) (t x) :=
-      congrArg π (ht x).symm
-    have hfix (a : N) (hfa : ∀ x, π x a = a) : f a = 1 := by
-      apply hf
-      apply (hs.trans d.lK)
-      refine ⟨hne ▸ a.property, mem_center_iff.mpr fun g => mul_inv_eq_iff_eq_mul.mp ?_⟩
-      exact congrArg Subtype.val (hfa (q g))
-    refine enhanced_of_module i (inclusion_injective _) f hker' v
-      (congrArg Multiplicative.toAdd hv) (Subtype.ext (by simpa using hM.2 _ (hne ▸ v.property)))
-      ρ π ?_ ?_ hfix α β ?_ hb (fun _ _ => rfl)
-    · intro x u
-      rw [hr, hπ]
-      rfl
-    · intro x a
-      rw [hπ, hconj]
-    · intro x y z
-      rw [hπ, hα]
-lemma solutions_bound [Finite P] [Finite W] (hp : p.Prime) (hM : IsElemAb p M)
-    (hlm : L ≤ M) (hlk : L ≤ K) {q : P →* W} {ρ : W →* MulAut L}
-    {β : W → W → ZMod p} {coord : P → ZMod p} (hc : Coordinates M K q ρ β coord) :
-    Nat.card (RankLift.Solutions ρ β) ≤ Nat.card (RankLift.shifts M K L) := by
-  have : NeZero p := ⟨hp.ne_zero⟩
-  let c (z : RankLift.Solutions ρ β) (x : P) := z.val.1 ^ (coord x).val * z.val.2 (q x)
-  have build (z : RankLift.Solutions ρ β) : ∃ a : RankLift.shifts M K L, ∀ x, a.val x = (c z x : P) * x := by
-    apply RankLift.cocycle_shift hlk
-    · intro x hx
-      obtain ⟨hq, hcoord⟩ := hc.zero x hx
-      simp [c, hq, hcoord, z.property.2.1]
-    · intro m hm
-      have hs : (z.val.1 : P) ∈ center P := by
-        refine mem_center_iff.mpr fun x => mul_inv_eq_iff_eq_mul.mp ?_
-        rw [← hc.action, z.property.1]
-      simp only [c, MonoidHom.mem_ker.mp (hc.trivial hm), z.property.2.1, mul_one,
-        Subgroup.coe_pow]
-      exact (center P).pow_mem hs _
-    · intro x y
-      rw [← hc.action, ← Subgroup.coe_mul]
-      apply congrArg Subtype.val
-      have hs : z.val.1 ^ p = 1 := Subtype.ext (by simpa using hM.2 _ (hlm z.val.1.property))
-      have comm (u v : L) : u * v = v * u :=
-        Subtype.ext (hM.1 _ (hlm u.property) _ (hlm v.property))
-      dsimp only [c]
-      rw [hc.factor, BG.scalar_add hs, BG.scalar_add hs, map_mul q, map_mul (ρ (q x)),
-        map_pow, z.property.1, mul_assoc, ← z.property.2.2]
-      exact (show Commute (z.val.1 ^ (coord y).val) (z.val.2 (q x)) from
-        comm _ _).mul_mul_mul_comm _ _
-  choose a ha using build
-  apply Nat.card_le_card_of_injective a
-  intro z z' he
-  have heq (x : P) : c z x = c z' x := by
-    exact Subtype.ext (mul_right_cancel ((ha z x).symm.trans (by rw [he, ha])))
-  obtain ⟨x, hx, hcoord⟩ := hc.unit
-  have hs : z.val.1 = z'.val.1 := by
-    simpa [c, hcoord, hx, z.property.2.1, z'.property.2.1, ZMod.val_one'' hp.ne_one] using heq x
-  refine Subtype.ext (Prod.ext hs (funext fun w => ?_))
-  obtain ⟨y, rfl⟩ := hc.onto w
-  simpa [c, hs] using heq y
 section Regular
 variable [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff W p h j}
   {ρ : W →* MulAut V} {β : W → W → ZMod p}
@@ -9265,99 +8580,6 @@ private lemma qInv_attained [Finite P] (hp : p.Prime) :
   exact Nat.sInf_mem (s := {c : ℕ | ∃ M : Subgroup P, IsMaximum p M ∧ maxCost p M = c})
     ⟨maxCost p H, H, hH, rfl⟩
 variable {N L K M B R J : Subgroup P}
-structure Layers (p : ℕ) (N L K : Subgroup P) : Prop where
-  soc : ∀ z, z ∈ L ↔ z ∈ N ∧ z ∈ centralizer (N : Set P) ∧ z ^ p = 1
-  base : K = L ⊔ ⁅(⊤ : Subgroup P), N⁆ ⊔ closure {z | ∃ x ∈ N, x ^ p = z}
-  ln : L.Normal
-  kn : K.Normal
-  lk : L ≤ K
-  knle : K ≤ N
-  generate : ∀ H : Subgroup P, H.Normal → L ≤ H → H ⊔ K = N → H = N
-structure Shifts (p : ℕ) (N L K : Subgroup P) (D : Subgroup (MulAut P)) : Prop where
-  elem : IsElemAb p D
-  move : ∀ a ∈ D, ∀ g : P, a g * g⁻¹ ∈ L
-  central : ∀ a ∈ D, ∀ n ∈ N, a n * n⁻¹ ∈ center P
-  fixK : ∀ a ∈ D, ∀ k ∈ K, a k = k
-lemma shift_properties (hl : IsElemAb p L) (lk : L ≤ K) (N : Subgroup P) :
-    Shifts p N L K (BG.shiftGroup N L K lk) := by
-  have he (a : MulAut P) (ha : a ∈ BG.shiftGroup N L K lk)
-      (b : MulAut P) (hb : b ∈ BG.shiftGroup N L K lk) (x : P) :
-      (a * b) x * x⁻¹ = b x * x⁻¹ * (a x * x⁻¹) :=
-    BG.displacement_mul a b x (ha.2.2 _ (lk (hb.1 x)))
-  refine ⟨⟨?_, ?_⟩, fun _ ha => ha.1, fun _ ha => ha.2.1, fun _ ha => ha.2.2⟩
-  · intro a ha b hb
-    apply MulEquiv.ext
-    intro x
-    apply mul_right_cancel (b := x⁻¹)
-    rw [he a ha b hb, he b hb a ha, hl.1 _ (hb.1 x) _ (ha.1 x)]
-  · intro a ha
-    apply MulEquiv.ext
-    intro x
-    have hh (i : ℕ) : (a ^ i) x * x⁻¹ = (a x * x⁻¹) ^ i := by
-      induction i with
-      | zero => simp
-      | succ i ih =>
-        rw [pow_succ, he _ ((BG.shiftGroup N L K lk).pow_mem ha i) _ ha, ih, ← pow_succ']
-    exact mul_inv_eq_one.mp ((hh p).trans (hl.2 _ (ha.1 x)))
-lemma socle_elem (b : Layers p N L K) : IsElemAb p L :=
-  ⟨fun _ hx _ hy => ((b.soc _).mp hy).2.1 _ ((b.soc _).mp hx).1,
-    fun _ hx => ((b.soc _).mp hx).2.2⟩
-lemma socle_char (b : Layers p N L K) (hn : N.Characteristic) : L.Characteristic := by
-  apply characteristic_iff_le_comap.mpr
-  intro a x hx
-  obtain ⟨hxN, hxC, hxp⟩ := (b.soc x).mp hx
-  exact (b.soc _).mpr ⟨characteristic_iff_le_comap.mp hn a hxN,
-    characteristic_iff_le_comap.mp (show (centralizer (N : Set P)).Characteristic from
-      inferInstance) a hxC, by rw [← map_pow, hxp, map_one]⟩
-lemma layers_exist [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hn : N.Normal) :
-    ∃ L K, Layers p N L K ∧ (N.Characteristic → K.Characteristic) := by
-  let C := centralizer (N : Set P)
-  let L : Subgroup P :=
-    { carrier := {z | z ∈ N ∧ z ∈ C ∧ z ^ p = 1}
-      one_mem' := by simp
-      mul_mem' := by
-        rintro x y ⟨hx, cx, px⟩ ⟨hy, cy, py⟩
-        refine ⟨N.mul_mem hx hy, C.mul_mem cx cy, ?_⟩
-        rw [(show Commute x y from cy x hx).mul_pow, px, py, one_mul]
-      inv_mem' := by
-        rintro x ⟨hx, cx, px⟩
-        exact ⟨N.inv_mem hx, C.inv_mem cx, by rw [inv_pow, px, inv_one]⟩ }
-  let W := closure {z | ∃ x ∈ N, x ^ p = z}
-  let K := L ⊔ ⁅(⊤ : Subgroup P), N⁆ ⊔ W
-  have hl : L.Normal := by
-    constructor
-    intro x hx g
-    refine ⟨hn.conj_mem _ hx.1 g, (show C.Normal from inferInstance).conj_mem _ hx.2.1 g, ?_⟩
-    change (MulAut.conj g x) ^ p = 1
-    rw [← map_pow, hx.2.2, map_one]
-  have hw (a : MulAut P) (ha : ∀ x ∈ N, a x ∈ N) : W ≤ W.comap a.toMonoidHom := by
-    apply (closure_le _).mpr
-    rintro _ ⟨x, hx, rfl⟩
-    exact subset_closure ⟨a x, ha x hx, (map_pow a x p).symm⟩
-  have hW : W.Normal := by
-    constructor
-    exact fun _ hx g => hw (MulAut.conj g) (fun x h => hn.conj_mem x h g) hx
-  have hkn : K ≤ N := by
-    refine sup_le (sup_le (fun _ hx => hx.1) (commutator_le_right _ _)) ((closure_le _).mpr ?_)
-    rintro _ ⟨x, hx, rfl⟩
-    exact N.pow_mem hx p
-  have b : Layers p N L K := by
-    refine ⟨fun _ => Iff.rfl, rfl, hl, inferInstance, le_sup_left.trans le_sup_left, hkn, ?_⟩
-    intro H hh hlh he
-    apply BG.normal_generation hp hP hn hh (le_sup_left.trans he.le)
-    exact he.ge.trans (sup_le (le_sup_left.trans le_sup_left)
-      (sup_le_sup_right (sup_le_sup_right hlh _) _))
-  refine ⟨L, K, b, ?_⟩
-  intro hc
-  have := socle_char b hc
-  have : W.Characteristic := characteristic_iff_le_comap.mpr
-    (fun a => hw a (fun _ hx => characteristic_iff_le_comap.mp hc a hx))
-  exact inferInstance
-lemma layer_le [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (b : Layers p N L K)
-    (hm : IsMaximum p M) (hmn : M ≤ N) : L ≤ M := by
-  intro z hz
-  obtain ⟨_, hc, he⟩ := (b.soc z).mp hz
-  exact BG.max_contains hp hP hm he (centralizer_le hmn hc)
 section Plane
 variable {W V : Type} [Group W] [Group V]
 instance [Finite W] [Finite V] (ρ : W →* MulAut V)
@@ -9669,166 +8891,6 @@ lemma fibre_lower [Finite V] (hp : p.Prime) (R : Resolution ρ D B ι)
   rw [mul_assoc (Nat.card (BG.Fibre ρ β γ v)), mul_comm _ (p ^ k), mul_comm (Nat.card V)]
   exact hle
 end Regular
-structure Coordinates (J K : Subgroup P) (q : P →* W)
-    (β : W → W → ZMod p) (coord : P → ZMod p) : Prop where
-  zero : ∀ x ∈ J, coord x = 0
-  unit : ∃ x ∈ K, coord x = 1
-  factor : ∀ x y, coord (x * y) = coord x + coord y + β (q x) (q y)
-lemma coordinates [Finite P] [N.Normal] [J.Normal] (hp : p.Prime) (hP : IsPGroup p P)
-    (hjk : J ⊔ K = N) (hi : J.relIndex N = p) :
-    ∃ β coord, Coordinates J K (QuotientGroup.mk' N) β coord ∧ BG.ScalarClass (p := p) β := by
-  classical
-  have : Fact p.Prime := ⟨hp⟩
-  let r := QuotientGroup.mk' J
-  let A := N.map r
-  have ha : Nat.card A = p := by
-    have hr := relIndex_ker N r
-    rw [show r.ker = J from QuotientGroup.ker_mk' _, hi] at hr
-    exact hr.symm
-  have an : A.Normal := Normal.map inferInstance r (QuotientGroup.mk'_surjective J)
-  obtain ⟨z, hz, hzc, hzo⟩ := BG.central_line hp (hP.to_quotient J) an
-    (A.one_lt_card_iff_ne_bot.mp (ha.symm ▸ hp.one_lt))
-  have hle : A ≤ center (P ⧸ J) := by
-    have hza : zpowers z = A := eq_of_le_of_card_ge (zpowers_le.mpr hz)
-      (by rw [Nat.card_zpowers, hzo, ha])
-    exact hza ▸ zpowers_le.mpr hzc
-  let E := mulEquivOfPrimeCardEq (G := A) (G' := Multiplicative (ZMod p)) ha
-    (by rw [Nat.card_eq_fintype_card, Fintype.card_multiplicative, ZMod.card])
-  let f := (r.comp N.subtype).codRestrict A (fun x => ⟨x, x.property, rfl⟩)
-  let u := E.toMonoidHom.comp f
-  have hinv (g : P) (x : N) : u (MulAut.conjNormal g x) = u x := by
-    apply congrArg E
-    apply Subtype.ext
-    change r (g * x.val * g⁻¹) = r x.val
-    have hx : r x.val ∈ A := ⟨x, x.property, rfl⟩
-    rw [map_mul, map_mul, map_inv, mem_center_iff.mp (hle hx), mul_inv_cancel_right]
-  let q := QuotientGroup.mk' N
-  have hmem (x : P) : q x = 1 ↔ x ∈ N := QuotientGroup.eq_one_iff _
-  have sur : Function.Surjective q := QuotientGroup.mk'_surjective N
-  choose s hs using sur
-  let t : P ⧸ N → P := fun x => if x = 1 then 1 else s x
-  have ht (x) : q (t x) = x := by
-    unfold t
-    split
-    · rename_i h; rw [map_one, h]
-    · exact hs x
-  have ht1 : t 1 = 1 := if_pos rfl
-  let n (x : P) : N := ⟨x * (t (q x))⁻¹, (hmem _).mp (by rw [map_mul, map_inv, ht, mul_inv_cancel])⟩
-  let coord (x : P) := (u (n x)).toAdd
-  let β (x y : P ⧸ N) := coord (t x * t y)
-  have hcoord (x : N) : coord x = (u x).toAdd := by
-    have h : n x = x := Subtype.ext (by
-      change x.val * (t (q x.val))⁻¹ = x.val
-      rw [(hmem _).mpr x.property, ht1, inv_one, mul_one])
-    simp only [coord, h]
-  have ht0 (x) : coord (t x) = 0 := by
-    have h : n (t x) = 1 := Subtype.ext (by
-      change t x * (t (q (t x)))⁻¹ = 1
-      rw [ht, mul_inv_cancel])
-    simp [coord, h]
-  have fac (x y : P) : coord (x * y) = coord x + coord y + β (q x) (q y) := by
-    have h : n (x * y) = n x * MulAut.conjNormal (t (q x)) (n y) * n (t (q x) * t (q y)) := by
-      apply Subtype.ext
-      simp only [Subgroup.coe_mul, MulAut.conjNormal_apply, n, map_mul, ht]
-      group
-    simp only [β, coord, h, map_mul, hinv, toAdd_mul]
-  have sc : BG.ScalarClass β := by
-    refine ⟨fun x => by simp [β, ht1, ht0], fun x y z => ?_⟩
-    have hh := congrArg coord (mul_assoc (t x) (t y) (t z))
-    simp only [fac, map_mul, ht, ht0, zero_add, add_zero] at hh
-    exact hh
-  have zero (x) (hx : x ∈ J) : coord x = 0 := by
-    have hxN := hjk.le (mem_sup_left hx)
-    rw [hcoord ⟨x, hxN⟩, toAdd_eq_zero]
-    change E _ = 1
-    rw [← map_one E, E.injective.eq_iff, Subtype.ext_iff]
-    exact (QuotientGroup.eq_one_iff _).mpr hx
-  refine ⟨β, coord, ⟨zero, ?_, fac⟩, sc⟩
-  obtain ⟨⟨_,x,hx,rfl⟩, hx'⟩ := E.surjective (Multiplicative.ofAdd 1)
-  have h1 : coord x = 1 := (hcoord ⟨x,hx⟩).trans (congrArg Multiplicative.toAdd hx')
-  obtain ⟨j,hj,k,hk,rfl⟩ := mem_sup_of_normal_left.mp (hjk.ge hx)
-  rw [fac, zero _ hj, (hmem _).mpr (hjk.le (mem_sup_left hj)), (sc.1 _).1,
-    zero_add, add_zero] at h1
-  exact ⟨k,hk,h1⟩
-lemma fibre_bound [Finite P] [L.Normal] {H : Subgroup P} (hp : p.Prime)
-    (he : IsElemAb p L) (lh : L ≤ H) (hj : H ≤ J) (hjk : J ⊔ K = N)
-    (q : P →* W) (sur : Function.Surjective q) (hker : ∀ x ∈ N, q x = 1)
-    (ρ : W →* MulAut L) (hρ : ∀ x, ρ (q x) = MulAut.conjNormal x)
-    {β γ : W → W → ZMod p} {b g : P → ZMod p}
-    (hb : Coordinates J K q β b) (hg : ∀ x y, g (x*y) = g x + g y + γ (q x) (q y))
-    {T : Type} (t : T → L) (hi : Function.Injective t)
-    (sep : Coordinates K J q γ g ∨ ∀ u, t u = 1)
-    (ht : ∀ u x, ρ x (t u) = t u) (hz : ∀ u x, x ∈ H → t u ^ (g x).val = 1) :
-    Nat.card (Σ u, BG.Fibre ρ β γ (t u)) ≤ Nat.card (BG.shiftGroup N L H lh) := by
-  classical
-  have : Fact p.Prime := ⟨hp⟩
-  have : Fact (1 < p) := ⟨hp.one_lt⟩
-  let : CommGroup L := { (inferInstance : Group L) with
-    mul_comm := fun a d => Subtype.ext (he.1 _ a.property _ d.property) }
-  have exp (a : L) : a ^ p = 1 := Subtype.ext (by rw [Subgroup.coe_pow]; exact he.2 _ a.property)
-  have cent (a : L) (ha : ∀ x, ρ x a = a) : a.val ∈ center P := by
-    apply mem_center_iff.mpr
-    intro x
-    have e := ha (q x)
-    rw [hρ] at e
-    exact mul_inv_eq_iff_eq_mul.mp (congrArg Subtype.val e)
-  let D := Σ u, BG.Fibre ρ β γ (t u)
-  let c (w : D) (x : P) := w.2.val.1 ^ (b x).val * t w.1 ^ (g x).val * w.2.val.2 (q x)
-  have cn (w : D) (x) (hx : x ∈ N) :
-      c w x = w.2.val.1 ^ (b x).val * t w.1 ^ (g x).val := by
-    simp only [c, hker x hx, w.2.property.2.1, mul_one]
-  have ex (w : D) : ∃ a : BG.shiftGroup N L H lh, ∀ x, a.val x = (c w x).val * x := by
-    apply BG.shift_of_cocycle lh (c w)
-    · intro x hx
-      have h := hj hx
-      rw [cn w x (hjk.le (mem_sup_left h)), hb.zero x h, ZMod.val_zero, pow_zero,
-        one_mul, hz _ _ hx]
-    · intro x hx
-      rw [cn w x hx]
-      apply cent
-      intro y
-      rw [map_mul, map_pow, map_pow, w.2.property.1, ht]
-    · intro x y
-      have hw := w.2.property.2.2 (q x) (q y)
-      simp only [c, ← hρ, hb.factor, hg, BG.scalar_add (exp _), map_mul, map_pow,
-        w.2.property.1, ht]
-      calc
-        _ = w.2.val.1 ^ (b x).val * t w.1 ^ (g x).val *
-            (w.2.val.1 ^ (b y).val * t w.1 ^ (g y).val) *
-            (w.2.val.1 ^ (β (q x) (q y)).val * t w.1 ^ (γ (q x) (q y)).val *
-            w.2.val.2 (q x * q y)) := by ac_rfl
-        _ = _ := by rw [← hw, mul_mul_mul_comm]
-  choose a ha using ex
-  apply Nat.card_le_card_of_injective a
-  intro w v e
-  have ec (x) : c w x = c v x := by
-    apply Subtype.ext
-    apply mul_right_cancel (b := x)
-    rw [← ha, ← ha, e]
-  obtain ⟨y,hy,ey⟩ := hb.unit
-  have hyN := hjk.le (mem_sup_right hy)
-  have eu : w.1 = v.1 := by
-    apply hi
-    rcases sep with hs|hs
-    · obtain ⟨x,hx,ex⟩ := hs.unit
-      have hxN := hjk.le (mem_sup_left hx)
-      simpa only [cn w x hxN, cn v x hxN, hb.zero x hx, ex, ZMod.val_zero, ZMod.val_one,
-        pow_zero, pow_one, one_mul] using ec x
-    · rw [hs,hs]
-  have es : w.2.val.1 = v.2.val.1 := by
-    simpa only [cn w y hyN, cn v y hyN, eu, ey, ZMod.val_one, pow_one, mul_left_inj]
-      using ec y
-  have ef : w.2.val.2 = v.2.val.2 := by
-    funext z
-    obtain ⟨r,rfl⟩ := sur z
-    have h := ec r
-    simp only [c, es, eu, mul_right_inj] at h
-    exact h
-  obtain ⟨u,w⟩ := w
-  obtain ⟨u',v⟩ := v
-  change u = u' at eu
-  subst u'
-  exact congrArg (Sigma.mk u) (Subtype.ext (Prod.ext es ef))
 section Modules
 variable {F : Type} [CommGroup F]
 end Modules
@@ -9836,7 +8898,7 @@ lemma shift_saturation [Finite P] [N.Normal] [L.Normal] (hp : p.Prime) (hP : IsP
     (he : IsElemAb p L) (hlj : L ≤ J) (hjn : J ≤ N)
     (ρ : (P ⧸ N) →* MulAut L) (hρ : ∀ x, ρ (QuotientGroup.mk' N x) = MulAut.conjNormal x)
     {β : (P ⧸ N) → (P ⧸ N) → ZMod p} {b : P → ZMod p}
-    (hb : Coordinates J N (QuotientGroup.mk' N) β b) (hβ : BG.ScalarClass β)
+    (hb : BG.Coordinates J N (QuotientGroup.mk' N) β b) (hβ : BG.ScalarClass β)
     [Fintype (P ⧸ N)] {r h j : ℕ} {D : BG.Coeff (P ⧸ N) p r h} {B : BG.Coeff (P ⧸ N) p h j}
     {ι : L → (P ⧸ N) → BG.Col p r} (res : Resolution ρ D B ι)
     (hu : Nat.card (BG.shiftGroup N L J hlj) ≤ Nat.card L) :
@@ -9845,7 +8907,7 @@ lemma shift_saturation [Finite P] [N.Normal] [L.Normal] (hp : p.Prime) (hP : IsP
   let q := QuotientGroup.mk' N
   have hker (x) (hx : x ∈ N) : q x = 1 := (QuotientGroup.eq_one_iff _).mpr hx
   have hbnd : Nat.card (BG.Fibre ρ β β 1) ≤ Nat.card (BG.shiftGroup N L J hlj) := by
-    have h1 := fibre_bound hp he hlj le_rfl (sup_eq_right.mpr hjn) q
+    have h1 := BG.fibre_bound hp he hlj le_rfl (sup_eq_right.mpr hjn) q
       (QuotientGroup.mk'_surjective N) hker ρ hρ hb hb.factor
       (fun _ : Unit => (1 : L)) (fun _ _ _ => Subsingleton.elim _ _)
       (Or.inr (fun _ => rfl)) (fun _ _ => map_one _) (fun _ _ _ => one_pow _)
@@ -9866,7 +8928,7 @@ lemma contracted [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff 
     {ρ : W →* MulAut V} {ι : V → W → BG.Col p r} (res : Resolution ρ D B ι)
     (q : P →* W) (sur : Function.Surjective q)
     {β : W → W → ZMod p} {c : P → ZMod p}
-    (hc : Coordinates J N q β c) (hβ : BG.ScalarClass β)
+    (hc : BG.Coordinates J N q β c) (hβ : BG.ScalarClass β)
     (f : P → W → BG.Col p h) (hf : ∀ x y t, f (x*y) t = f x t + f y (t*q x))
     (hz : ∀ x, BG.conv B (f x) = 0) (b : BG.Col p h)
     (hk : ∀ x, q x = 1 → ∀ t, f x t = c x • b) :
@@ -9904,331 +8966,7 @@ lemma contracted [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff 
   simp only [BG.twist, ← map_smul,step,map_sub,Finset.sum_sub_distrib,e,res.augB,
     BG.conv,mul_one,Pi.sub_apply]
   abel
-lemma restricted_scalar [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    [J.Normal] (hjn : J ≤ N) (hi : J.relIndex N = p)
-    (hz : ⁅(⊤ : Subgroup P),N⁆ ≤ J)
-    {β : W → W → ZMod p} {c : P → ZMod p}
-    (q : P →* W) (sur : Function.Surjective q) (hk : ∀ x, q x = 1 ↔ x ∈ N)
-    (hc : Coordinates J N q β c) (hβ : BG.ScalarClass β)
-    {h : ℕ} (f : P → W → BG.Col p h) (hf : ∀ x y t, f (x*y) t = f x t + f y (t*q x))
-    (hj : ∀ x ∈ J, ∀ t, f x t = 0) (e : P) (hen : e ∈ N) (heu : c e = 1) :
-    ∀ x, q x = 1 → ∀ t, f x t = c x • f e 1 := by
-  have : Fact p.Prime := ⟨hp⟩
-  have qe := (hk e).mpr hen
-  have con (t : W) : f e t = f e 1 := by
-    obtain ⟨g,rfl⟩ := sur t
-    have h := commutator_le.mp hz g (mem_top _) e hen
-    have eq := hf ⁅g,e⁆ (e*g) 1
-    rw [show ⁅g,e⁆ * (e*g) = g*e by rw [commutatorElement_def]; group,
-      hj _ h, (hk _).mpr (hjn h), mul_one, zero_add, hf, hf, qe, one_mul, one_mul,
-      add_comm (f e 1)] at eq
-    exact add_left_cancel eq
-  have hej : e ∉ J := fun h => one_ne_zero (heu.symm.trans (hc.zero e h))
-  have join : zpowers e ⊔ J = N := by
-    apply eq_of_le_of_card_ge (sup_le (zpowers_le.mpr hen) hjn)
-    rw [← BG.card_index hjn,hi,← BG.card_index (show J ≤ zpowers e ⊔ J from le_sup_right)]
-    exact Nat.mul_le_mul_left _ (BG.prime_step hp hP
-      (fun h => hej (h (mem_sup_left (mem_zpowers e)))))
-  intro x hx t
-  obtain ⟨w,hw,y,hy,rfl⟩ := mem_sup_of_normal_right.mp (join.ge ((hk x).mp hx))
-  obtain ⟨n,rfl⟩ := mem_powers_iff_mem_zpowers.mpr hw
-  have en (n : ℕ) : f (e^n) t = c (e^n) • f e 1 := by
-    induction n with
-    | zero => rw [pow_zero,hj _ J.one_mem,hc.zero _ J.one_mem,zero_smul]
-    | succ n ih =>
-      rw [pow_succ,hf,ih,con (t*q (e^n)),hc.factor,qe,(hβ.1 _).2,add_zero,heu,
-        add_smul,one_smul]
-  rw [hf,hj _ hy,add_zero,hc.factor,hc.zero _ hy,(hk _).mpr (hjn hy),
-    (hβ.1 _).2,add_zero,add_zero,en]
 end Plane
-lemma layer_comm (b : Layers p N L K) : ⁅(⊤ : Subgroup P),N⁆ ≤ K := by
-  rw [b.base]
-  exact le_sup_right.trans le_sup_left
-lemma layer_cent (b : Layers p N L K) : L ≤ centralizer (N : Set P) :=
-  fun _ h => ((b.soc _).mp h).2.1
-lemma single_obstruction [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    (hn : N.Normal) (b : Layers p N L K)
-    (hkj : K ≤ J) (hjn : J ≤ N) (hi : J.relIndex N = p) :
-    Nat.card L ≤ Nat.card (BG.shiftGroup N L J (b.lk.trans hkj)) := by
-  classical
-  have hl := b.ln
-  have hj : J.Normal := commutator_top_left_le_iff.mp
-    ((commutator_mono le_rfl hjn).trans ((layer_comm b).trans hkj))
-  by_cases hu : Nat.card (BG.shiftGroup N L J (b.lk.trans hkj)) ≤ Nat.card L
-  · have le : N ≤ (MulAut.conjNormal (H := L)).ker := by
-      intro x hx
-      apply MonoidHom.mem_ker.mpr
-      apply MulEquiv.ext
-      intro a
-      apply Subtype.ext
-      rw [MulAut.conjNormal_apply, layer_cent b a.property x hx, mul_inv_cancel_right]
-      rfl
-    let ρ := QuotientGroup.lift N (MulAut.conjNormal (H := L)) le
-    let : Fintype (P ⧸ N) := Fintype.ofFinite _
-    have he := socle_elem b
-    obtain ⟨β,c,hc,hβ⟩ := coordinates hp hP (sup_eq_right.mpr hjn) hi
-    obtain ⟨r,h,j,D,B,ι,res⟩ := regular_resolution hp (hP.to_quotient N)
-      (fun x y : L => Subtype.ext (he.1 _ x.property _ y.property))
-      (fun x : L => Subtype.ext (by rw [Subgroup.coe_pow]; exact he.2 _ x.property)) ρ
-    exact (shift_saturation hp hP he (b.lk.trans hkj) hjn ρ (fun _ => rfl) hc hβ res hu).1.ge
-  exact le_of_not_ge hu
-lemma saturated_obstruction [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    (hn : N.Normal) (b : Layers p N L K) (hm : IsMaximum p M) (hmn : M ≤ N)
-    (hkj : K ≤ J) (hjn : J ≤ N) (hi : J.relIndex N = p)
-    (he : Nat.card (BG.shiftGroup N L J (b.lk.trans hkj)) = Nat.card L) :
-    Nat.card L * sCard p P ^ (Nat.log p (K.relIndex N) - 1) ≤
-      Nat.card (BG.shiftGroup N L K b.lk) := by
-  have hz := layer_comm b
-  suffices ∀ R : Subgroup P, ∀ hkr : K ≤ R, R ≤ J →
-      Nat.card L * sCard p P ^ (Nat.log p (R.relIndex N) - 1) ≤
-        Nat.card (BG.shiftGroup N L R (b.lk.trans hkr)) from this K le_rfl hkj
-  intro R
-  induction R using WellFoundedGT.induction with
-  | ind R ih =>
-    intro hkr hrj
-    by_cases hjr : J ≤ R
-    · have er := le_antisymm hrj hjr
-      subst R
-      have elog : Nat.log p p = 1 := by simpa using Nat.log_pow hp.one_lt 1
-      rw [hi, elog, Nat.sub_self, pow_zero, mul_one]
-      exact he.ge
-    obtain ⟨x,hx,hxr⟩ := Set.not_subset.mp (show ¬ (J : Set P) ⊆ R from hjr)
-    have hr : R.Normal := commutator_top_left_le_iff.mp
-      ((commutator_mono le_rfl (hrj.trans hjn)).trans (hz.trans hkr))
-    have pw (n : P) (hn : n ∈ N) : n ^ p ∈ R := by
-      apply hkr
-      rw [b.base]
-      exact mem_sup_right (subset_closure ⟨n,hn,rfl⟩)
-    let T := zpowers x ⊔ R
-    have hrt : R < T := lt_of_le_not_ge le_sup_right
-      (fun h => hxr (h (mem_sup_left (mem_zpowers x))))
-    have htj : T ≤ J := sup_le (zpowers_le.mpr hx) hrj
-    have hti : R.relIndex T = p := by
-      have hpow : (QuotientGroup.mk' R x) ^ p = 1 := by
-        rw [← map_pow]
-        exact (QuotientGroup.eq_one_iff _).mpr (pw x (hjn hx))
-      have hne : QuotientGroup.mk' R x ≠ 1 :=
-        fun h => hxr ((QuotientGroup.eq_one_iff _).mp h)
-      have h := relIndex_ker (zpowers x) (QuotientGroup.mk' R)
-      rw [QuotientGroup.ker_mk', MonoidHom.map_zpowers, Nat.card_zpowers] at h
-      have : Fact p.Prime := ⟨hp⟩
-      unfold T
-      rw [relIndex_sup_right]
-      exact h.trans (orderOf_eq_prime hpow hne)
-    have e := relIndex_mul_relIndex R T N hrt.le (htj.trans hjn)
-    have e' := relIndex_mul_relIndex T J N htj hjn
-    rw [hti] at e
-    rw [hi] at e'
-    have epos : 0 < T.relIndex J := by
-      have : Fact p.Prime := ⟨hp⟩
-      rw [← BG.pow_index hp hP]
-      exact pow_pos hp.pos _
-    have lt : 1 ≤ Nat.log p (T.relIndex N) := Nat.le_log_of_pow_le hp.one_lt (by
-      rw [pow_one,← e']; exact Nat.le_mul_of_pos_left _ epos)
-    have el : Nat.log p (R.relIndex N) = 1 + Nat.log p (T.relIndex N) := by
-      apply Nat.pow_right_injective hp.one_lt
-      dsimp only
-      rw [BG.pow_index hp hP, pow_add, pow_one, BG.pow_index hp hP,e]
-    have rem := ih T hrt (hkr.trans hrt.le) htj
-    rw [show Nat.log p (R.relIndex N) - 1 = Nat.log p (T.relIndex N) - 1 + 1 by omega,
-      pow_succ, ← Nat.mul_assoc]
-    refine (Nat.mul_le_mul_right _ rem).trans ?_
-    obtain ⟨B,hrb,hbn,hbi,hxb,hjoin⟩ := BG.separating_plane hp (hrj.trans hjn)
-      (hz.trans hkr) pw (hjn hx) hxr
-    have hb : B.Normal := commutator_top_left_le_iff.mp
-      ((commutator_mono le_rfl hbn).trans ((hz.trans hkr).trans hrb))
-    have hj : J.Normal := commutator_top_left_le_iff.mp
-      ((commutator_mono le_rfl hjn).trans (hz.trans hkj))
-    have hjb : J ⊔ B = N := le_antisymm (sup_le hjn hbn)
-      (hjoin.ge.trans (sup_le_sup_right (zpowers_le.mpr hx) _))
-    have hs (s : P) (hs : s ∈ center P) (hs' : s ^ p = 1) : s ∈ L :=
-      (b.soc _).mpr ⟨hmn (BG.max_contains hp hP hm hs'
-        (fun y _ => mem_center_iff.mp hs y)), fun y _ => mem_center_iff.mp hs y, hs'⟩
-    have hplane := BG.plane_obstruction hp hP hn hj hb b.ln (socle_elem b) (layer_cent b)
-      hs hjb hi hbi (b.lk.trans hkj) (b.lk.trans (hkr.trans hrb)) he.le
-    let E := BG.shiftGroup N L (J ⊓ B) (le_inf (b.lk.trans hkj) (b.lk.trans (hkr.trans hrb)))
-    let F := BG.shiftGroup N L T (b.lk.trans (hkr.trans hrt.le))
-    let A := BG.shiftGroup N L R (b.lk.trans hkr)
-    have subE : E ≤ A := fun _ h => ⟨h.1,h.2.1,fun y hy => h.2.2 y ⟨hrj hy,hrb hy⟩⟩
-    have subF : F ≤ A := fun _ h => ⟨h.1,h.2.1,fun y hy => h.2.2 y (hrt.le hy)⟩
-    have hinter : E ⊓ F ≤ BG.shiftGroup N L J (b.lk.trans hkj) := by
-      intro a ha
-      refine ⟨ha.1.1, ha.1.2.1, fun y hy => ?_⟩
-      obtain ⟨l,hl,k,hk,rfl⟩ := mem_sup_of_normal_right.mp (hjoin.ge (hjn hy))
-      have hk' : k ∈ J := (J.mul_mem_cancel_left (zpowers_le.mpr hx hl)).mp hy
-      rw [map_mul, ha.2.2.2 l (mem_sup_left hl), ha.1.2.2 k ⟨hk',hk⟩]
-    have hind : sCard p P ≤ F.relIndex E := by
-      have hbound := (card_le_of_le hinter).trans he.le
-      apply Nat.le_of_mul_le_mul_left _ (Nat.card_pos (α := L))
-      exact hplane.trans ((BG.card_inf_index E F).ge.trans (Nat.mul_le_mul_right _ hbound))
-    have commute : E ≤ centralizer (F : Set (MulAut P)) := fun _ he _ hf =>
-      (shift_properties (socle_elem b) (b.lk.trans hkr) N).elem.1 _ (subF hf) _ (subE he)
-    exact (Nat.mul_le_mul_left (Nat.card F) hind).trans
-      ((BG.card_join commute).ge.trans (card_le_of_le (sup_le subE subF)))
-lemma choose_character [Finite P] (hp : p.Prime)
-    (b : Layers p N L K) (hmn : M ≤ N) (hne : ¬ M ≤ K) :
-    ∃ J : Subgroup P, K ≤ J ∧ J ≤ N ∧ J.relIndex N = p ∧ M ⊔ J = N := by
-  obtain ⟨x, hx, hxk⟩ := Set.not_subset.mp (show ¬ (M : Set P) ⊆ K from hne)
-  have pw (n : P) (hn : n ∈ N) : n ^ p ∈ K := by
-    rw [b.base]
-    exact mem_sup_right (subset_closure ⟨n,hn,rfl⟩)
-  obtain ⟨J,hkj,hjn,hi,_,hall⟩ :=
-    BG.separating_plane hp b.knle (layer_comm b) pw (hmn hx) hxk
-  refine ⟨J, hkj, hjn, hi, ?_⟩
-  exact le_antisymm (sup_le hmn hjn) (hall.ge.trans (sup_le_sup_right (zpowers_le.mpr hx) _))
-lemma shifts_comm {D : Subgroup (MulAut P)} (d : Shifts p N L K D) :
-    BG.inn N ≤ centralizer (D : Set (MulAut P)) := by
-  rintro _ ⟨n, hn, rfl⟩ a ha
-  exact (BG.conj_comm (d.central a ha n hn)).symm
-lemma shift_product {D : Subgroup (MulAut P)} (d : Shifts p N L K D)
-    (hm : IsMaximum p M) (hmn : M ≤ N) :
-    IsElemAb p (BG.inn M ⊔ D) ∧ Nat.card ↥(BG.inn M ⊔ D) =
-      Nat.card D * (D.comap MulAut.conj).relIndex M := by
-  have hc := (map_mono hmn).trans (shifts_comm d)
-  exact ⟨BG.ea_join (BG.inn_ea hm.1) d.elem hc, by rw [BG.card_join hc, relIndex_comap]⟩
-lemma shift_compare [Finite P] (hp : p.Prime) (hE : Edge p P)
-    (hm : IsMaximum p M) (hmn : M ≤ N)
-    {D : Subgroup (MulAut P)} (d : Shifts p N L K D) :
-    Nat.card D ≤ Nat.card ↥(M ⊓ D.comap MulAut.conj) := by
-  obtain ⟨hea, hcard⟩ := shift_product d hm hmn
-  apply Nat.le_of_mul_le_mul_right _ (BG.idx_pos (D.comap MulAut.conj) M)
-  rw [BG.card_inf_index, ← hcard, hm.2, ← hE.2.2.2]
-  exact BG.size_le hp hE.2.1 hea
-lemma restrictions [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (b : Layers p N L K)
-    (i : ℕ) {T : Subgroup P} (ht : T ≤ N) (hi : Nat.log p (T.relIndex N) ≤ i)
-    (hr : R ≤ N) (hpw : ∀ y ∈ R, y ^ p = 1) (hc : ∀ y ∈ R, ∀ x ∈ N, ⁅y,x⁆ ∈ center P)
-    (hf : R ≤ centralizer (T : Set P)) :
-    Nat.card R ≤ Nat.card L * sCard p P ^ i := by
-  have hs : 1 ≤ sCard p P := Nat.card_pos_iff.mpr
-    ⟨⟨⟨1, one_mem _, one_pow _⟩⟩, inferInstance⟩
-  induction i generalizing R T with
-  | zero =>
-    have he : T = N := by
-      apply le_antisymm ht
-      apply relIndex_eq_one.mp
-      rw [← BG.pow_index hp hP, Nat.eq_zero_of_le_zero hi, pow_zero]
-    subst T
-    rw [pow_zero, mul_one]
-    exact card_le_of_le (fun _ hy => (b.soc _).mpr ⟨hr hy, hf hy, hpw _ hy⟩)
-  | succ i ih =>
-    by_cases hnt : N ≤ T
-    · have hrl : R ≤ L := fun _ hy => (b.soc _).mpr
-        ⟨hr hy, centralizer_le hnt (hf hy), hpw _ hy⟩
-      exact (card_le_of_le hrl).trans (Nat.le_mul_of_pos_right _ (pow_pos hs _))
-    obtain ⟨x, hx, hxT⟩ := Set.not_subset.mp (show ¬ (N : Set P) ⊆ T from hnt)
-    let U := T ⊔ zpowers x
-    have htu : T ≤ U := le_sup_left
-    have hun : U ≤ N := sup_le ht (zpowers_le.mpr hx)
-    have hu : 1 ≤ Nat.log p (T.relIndex U) := Nat.le_log_of_pow_le hp.one_lt (by
-      rw [pow_one]
-      exact BG.prime_step hp hP (fun h => hxT (h (mem_sup_right (mem_zpowers x)))))
-    have hu' := BG.log_index_add hp hP htu hun
-    let R' := R ⊓ centralizer ({x} : Set P)
-    have hfix : R' ≤ centralizer (U : Set P) := by
-      apply le_centralizer_iff.mpr
-      exact sup_le (le_centralizer_iff.mp (inf_le_left.trans hf))
-        (zpowers_le.mpr fun _ hy => mem_centralizer_singleton_iff.mp hy.2)
-    have hrec := ih hun (by omega) (show R' ≤ N from inf_le_left.trans hr)
-      (fun _ hy => hpw _ hy.1) (fun _ hy => hc _ hy.1) hfix
-    rw [pow_succ, ← Nat.mul_assoc]
-    exact (BG.evaluation_bound hpw x (fun _ hy => hc _ hy _ hx)).trans (Nat.mul_le_mul_right _ hrec)
-lemma restriction_bound [Finite P] (hp : p.Prime) (hP : IsPGroup p P)
-    (b : Layers p N L K) (hm : IsMaximum p M) (hmn : M ≤ N)
-    {D : Subgroup (MulAut P)} (d : Shifts p N L K D) :
-    Nat.card ↥(M ⊓ D.comap MulAut.conj) ≤
-      Nat.card L * sCard p P ^ (Nat.log p (K.relIndex N) - Nat.log p (K.relIndex M)) := by
-  have := b.kn
-  have ht := sup_le hmn b.knle
-  have hi := BG.log_index_add hp hP (show K ≤ M ⊔ K from le_sup_right) ht
-  rw [relIndex_sup_right] at hi
-  refine restrictions hp hP b _ ht (by omega) (inf_le_left.trans hmn)
-    (fun y hy => hm.1.2 y hy.1) (fun y hy n hn => d.central (MulAut.conj y) hy.2 n hn) ?_
-  apply le_centralizer_iff.mpr
-  apply sup_le
-  · exact fun x hx y hy => hm.1.1 y hy.1 x hx
-  · intro k hk y hy
-    exact mul_inv_eq_iff_eq_mul.mp (show y * k * y⁻¹ = k from d.fixK _ hy.2 k hk)
-lemma shift_count [Finite P] (hp : p.Prime) (hE : Edge p P)
-    (hn : N.Normal) (b : Layers p N L K) (hm : IsMaximum p M) (hmn : M ≤ N)
-    (hne : ¬ M ≤ K) :
-    Nat.card L * sCard p P ^ (Nat.log p (K.relIndex N) - 1) ≤
-      Nat.card (BG.shiftGroup N L K b.lk) := by
-  obtain ⟨J, hkj, hjn, hi, hMJ⟩ := choose_character hp b hmn hne
-  let D := BG.shiftGroup N L J (b.lk.trans hkj)
-  have d : Shifts p N L J D := shift_properties (socle_elem b) _ _
-  have hr : M ⊓ D.comap MulAut.conj ≤ L := by
-    intro x hx
-    refine (b.soc x).mpr ⟨hmn hx.1, ?_, hm.1.2 x hx.1⟩
-    have hc : N ≤ centralizer ({x} : Set P) := by
-      rw [← hMJ]
-      refine sup_le (fun _ hy => mem_centralizer_singleton_iff.mpr (hm.1.1 _ hy _ hx.1)) ?_
-      intro z hz
-      exact mem_centralizer_singleton_iff.mpr (mul_inv_eq_iff_eq_mul.mp
-        (show x * z * x⁻¹ = z from d.fixK _ hx.2 z hz)).symm
-    exact fun _ hz => mem_centralizer_singleton_iff.mp (hc hz)
-  exact saturated_obstruction hp hE.1 hn b hm hmn hkj hjn hi
-    (le_antisymm ((shift_compare hp hE hm hmn d).trans (card_le_of_le hr))
-      (single_obstruction hp hE.1 hn b hkj hjn hi))
-structure Realizes (p : ℕ) (N L K M R : Subgroup P) : Prop where
-  le : R ≤ M
-  fix : R ≤ centralizer (K : Set P)
-  move : ∀ y ∈ R, ∀ g : P, ⁅y,g⁆ ∈ L
-  cent : ∀ y ∈ R, ∀ n ∈ N, ⁅y,n⁆ ∈ center P
-  large : M ⊔ K ≠ N → Nat.card L * sCard p P ≤ Nat.card R
-lemma realize [Finite P] (hp : p.Prime) (hE : Edge p P)
-    (hn : N.Normal) (b : Layers p N L K) (hm : IsMaximum p M) (hmn : M ≤ N)
-    (hne : ¬ M ≤ K) :
-    K.relIndex M = p ∧ ∃ R, Realizes p N L K M R ∧
-      IsMaximum p (BG.inn M ⊔ BG.shiftGroup N L K b.lk) := by
-  have := b.kn
-  let D := BG.shiftGroup N L K b.lk
-  have d : Shifts p N L K D := shift_properties (socle_elem b) _ _
-  have hd := shift_count hp hE hn b hm hmn hne
-  let R := M ⊓ D.comap MulAut.conj
-  let i := (D.comap MulAut.conj).relIndex M
-  let m := Nat.log p (K.relIndex N)
-  let t := Nat.log p (K.relIndex M)
-  have hs := BG.s_gt_one hp hE
-  obtain ⟨hea, hcard⟩ := shift_product d hm hmn
-  have hr : Nat.card R * i = Nat.card M := BG.card_inf_index _ _
-  have hrD : Nat.card D ≤ Nat.card R := shift_compare hp hE hm hmn d
-  have hupper : Nat.card R ≤ Nat.card L * sCard p P ^ (m - t) :=
-    restriction_bound hp hE.1 b hm hmn d
-  have hlow : Nat.card L * sCard p P ^ (m - 1) ≤ Nat.card R := hd.trans hrD
-  have he : m - 1 ≤ m - t := by
-    exact (pow_le_pow_iff_right₀ hs).mp
-      (Nat.le_of_mul_le_mul_left (hlow.trans hupper) Nat.card_pos)
-  have ht : 1 ≤ t := Nat.le_log_of_pow_le hp.one_lt (by
-    rw [pow_one]; exact BG.prime_step hp hE.1 hne)
-  have htm : t ≤ m := Nat.log_mono_right (relIndex_le_of_le_right hmn (BG.idx_pos K N).ne')
-  have ht1 : t = 1 := by omega
-  have ht' : K.relIndex M = p := by
-    have h : p ^ t = K.relIndex M := BG.pow_index hp hE.1 K M
-    rwa [ht1, pow_one, eq_comm] at h
-  have hrmax : Nat.card R ≤ Nat.card D := by
-    rw [ht1] at hupper
-    exact hupper.trans hd
-  refine ⟨ht', R, ⟨inf_le_left, ?_, ?_, ?_, ?_⟩, BG.auto_max hp hE hea hm ?_⟩
-  · intro y hy k hk'
-    exact (mul_inv_eq_iff_eq_mul.mp (show y * k * y⁻¹ = k from
-      d.fixK (MulAut.conj y) hy.2 k hk')).symm
-  · exact fun y hy g => d.move (MulAut.conj y) hy.2 g
-  · exact fun y hy n hn' => d.central (MulAut.conj y) hy.2 n hn'
-  · intro hne'
-    have h2 : 2 ≤ m := by
-      by_contra! h
-      have he' : m = t := by omega
-      apply hne'
-      apply eq_of_le_of_card_ge (sup_le hmn b.knle)
-      rw [← BG.card_index b.knle, ← BG.card_index (show K ≤ M ⊔ K from le_sup_right),
-        relIndex_sup_right]
-      exact Nat.mul_le_mul_left _ (show K.relIndex N = K.relIndex M from
-        (BG.pow_index hp hE.1 K N).symm.trans ((congrArg (p ^ ·) he').trans
-          (BG.pow_index hp hE.1 K M))).le
-    exact (Nat.mul_le_mul_left _ (show sCard p P ≤ sCard p P ^ (m - 1) from
-      (pow_one _).ge.trans (pow_le_pow_right₀ hs.le (by omega)))).trans hlow
-  · rw [hcard, ← hr]
-    exact Nat.mul_le_mul_right _ hrmax
 end BG
 open BG
 open scoped commutatorElement
@@ -10313,7 +9051,7 @@ lemma rank2_bound [Finite P] (hp : p.Prime) (hE : Edge p P)
     (hS : SLeFrat p P) {D N : Subgroup P} (hD : IsMaximum p D) (hN : N.Normal)
     (hDN : D ⊔ N = ⊤) : Nat.card P ≤ p * Nat.card N := by
   obtain ⟨hc, hw, hf⟩ := elementary_quotient hp hD.1 hN hDN
-  obtain ⟨L, K, b, _⟩ := layers_exist hp hE.1
+  obtain ⟨L, K, b, _⟩ := BG.layers_exist hp hE.1
     (show (⊤ : Subgroup P).Normal from inferInstance)
   have hkn : K ≤ N := by
     rw [b.base]
@@ -10328,14 +9066,14 @@ lemma rank2_bound [Finite P] (hp : p.Prime) (hE : Edge p P)
     by_cases hdk : D ≤ K
     · rw [relIndex_eq_one.mpr (hdk.trans hkn)]
       exact hp.one_lt.le
-    have he := (realize hp hE inferInstance b hD le_top hdk).1
+    have he := (BG.realize hp hE inferInstance b hD le_top hdk).1
     exact (relIndex_le_of_le_left hkn (he.symm ▸ hp.ne_zero)).trans he.le
   rw [← N.index_mul_card]
   exact Nat.mul_le_mul_right _ hi
 lemma central_section [Finite P] (hp : p.Prime) (hP : IsPGroup p P) (hj : J.Normal) :
     ∃ N : Subgroup P, N.Normal ∧ ∀ y : P,
       y ∈ N ↔ (∀ g : P, ⁅g,y⁆ ∈ J) ∧ y ^ p ∈ J := by
-  obtain ⟨S, _, b, _⟩ := layers_exist hp (hP.to_quotient J)
+  obtain ⟨S, _, b, _⟩ := BG.layers_exist hp (hP.to_quotient J)
     (show (⊤ : Subgroup (P ⧸ J)).Normal from inferInstance)
   let q := QuotientGroup.mk' J
   have := b.ln
@@ -10365,7 +9103,7 @@ lemma eq5 [Finite P] (hp : p.Prime) (hE : Edge p P) (hz : ZElem p P)
   have hxp : x ^ p ∈ J := by
     apply hzj
     rw [← conj_ker_eq_center, MonoidHom.mem_ker, map_pow]
-    exact (shift_properties ha le_rfl M).elem.2 _ hx
+    exact (BG.shift_properties ha le_rfl M).elem.2 _ hx
   obtain ⟨T, ht, ht'⟩ := central_section hp hE.1 hj
   let N := T ⊓ centralizer (J : Set P)
   have hmn : M ≤ N := by
@@ -10382,13 +9120,13 @@ lemma eq5 [Finite P] (hp : p.Prime) (hE : Edge p P) (hz : ZElem p P)
     · intro j hj'
       exact (mul_inv_eq_iff_eq_mul.mp (show x * j * x⁻¹ = j from hx.2.2 j hj')).symm
   have hn : N.Normal := inferInstance
-  obtain ⟨L, K, b, _⟩ := layers_exist hp hE.1 hn
+  obtain ⟨L, K, b, _⟩ := BG.layers_exist hp hE.1 hn
   have hjl : J ≤ L := by
     intro j hj'
     exact (b.soc j).mpr ⟨hmn (hjm hj'), fun n hn' => (hn'.2 j hj').symm, ha.2 j hj'⟩
   have hl : L = J := by
     by_contra h
-    have hlm := no_middle hp hi (lt_of_le_of_ne hjl (Ne.symm h)) (layer_le hp hE.1 b hM hmn)
+    have hlm := no_middle hp hi (lt_of_le_of_ne hjl (Ne.symm h)) (BG.layer_le hp hE.1 b hM hmn)
     apply hxm
     rw [← hc]
     intro m hm
@@ -10401,7 +9139,7 @@ lemma eq5 [Finite P] (hp : p.Prime) (hE : Edge p P) (hz : ZElem p P)
       exact ((ht' n).mp hn'.1).2
   have hmk : ¬ M ≤ K := fun h => hp.ne_one
     (hi.symm.trans (relIndex_eq_one.mpr (h.trans hkj)))
-  obtain ⟨_, R, r, _⟩ := realize hp hE hn b hM hmn hmk
+  obtain ⟨_, R, r, _⟩ := BG.realize hp hE hn b hM hmn hmk
   have hne : M ⊔ K ≠ N := fun h => hxm ((sup_le le_rfl (hkj.trans hjm)) (h.ge hxn))
   have hbd := (r.large hne).trans (card_le_of_le r.le)
   have hs : sCard p P = Nat.card (center P) :=
@@ -10427,7 +9165,7 @@ lemma shift_max [Finite P] (hp : p.Prime) (hE : Edge p P) (hS : SLeFrat p P)
   have ha : IsElemAb p J :=
     ⟨fun u hu v hv => hM.1.1.1 u (hjm hu) v (hjm hv), fun u hu => hM.1.1.2 u (hjm hu)⟩
   have hsize := BG.lifted_obstruction hp hE.1 hM hjn hjm hi hs
-  refine ⟨BG.shiftGroup M J J le_rfl, BG.auto_max hp hE (shift_properties ha le_rfl M).elem
+  refine ⟨BG.shiftGroup M J J le_rfl, BG.auto_max hp hE (BG.shift_properties ha le_rfl M).elem
     hM.1 hsize, BG.shift_normal hch hj hj le_rfl, le_antisymm ?_ ?_⟩
   · exact fun x hx => eq5 hp hE hz hr hM.1 hc hjn hjm hi (fun z h => hs z h (hz z h)) hmj hx
   · intro x hx
