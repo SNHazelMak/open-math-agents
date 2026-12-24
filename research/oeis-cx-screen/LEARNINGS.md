@@ -36,5 +36,6 @@ Agent reports: agent_reports/*.md (fsw* = finite-exceptional-set wave, atw* = al
 - Constant-expected-count families are the only reliably-false class, and their witnesses are huge.
 - Check PR competition early: a123365 (provable-looking), a233386, a304523 all already have PRs (6/3/1 open).
 
-Daily literature check: 2026-12-23 (no change; mo-278218 still open upstream).
+Daily literature check: 2026-12-24 (no change; mo-278218 still open upstream).
+
 

@@ -1,6 +1,6 @@
 # mo-278218 learnings
 
-Last updated 2026-12-22 (daily literature check: 2026-12-23, MO thread has no answers; no upstream proof; 0 open PRs).
+Last updated 2026-12-22 (daily literature check: 2026-12-24, MO thread has no answers; no upstream proof; 0 open PRs).
 
 ## Status: NO-GO (paused after triage)
 H1 (same prime) is already proved upstream (proofs/mo-278218.R1.H1.lean). The open content is H2
@@ -65,3 +65,4 @@ For our problem this still doesn't give a usable route:
    the classification statement itself.
 So mo-278218 stays NO-GO for LTS. A CFSG-based proof could now exist in principle *outside* LTS.
 Repos watched daily: AxiomMath/CFSG, AxiomMath/CFSG-applications, Qiuzhen-CFSG/CFSG.
+
