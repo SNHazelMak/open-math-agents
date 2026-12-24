@@ -1,0 +1,76 @@
+{
+  "work": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\hazelmak-urban-umbrella\\research\\mo-163306",
+  "leanModel": "gpt-6.3-astra",
+  "mathModel": "claude-opus-5.5",
+  "verModel": "gpt-6.3-astra",
+  "reviewModel": "claude-opus-5.5",
+  "round": "L9",
+  "prior": "Phase 2 round L9 (CLOSER round, the DECIDER: flat counter 4/5; if no WHOLE leaf closes, the phase stops). Skeleton.lean = 11 sorries = 11 open maths leaves (Lean debt 0). L5-L8 closed ~140 sub-cells but no whole leaf. Read lean/L9_hints.md (top section) first. Only closing every residual cell of your leaf counts.",
+  "integrate": false,
+  "integrateOnly": false,
+  "targets": [
+    {
+      "leaf": "leaf_O4_equalEven",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O4_equalEven_draft.md/_review.md (and leaf_O4_equalEven_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "claude-opus-5.5",
+      "verModel": "gpt-6.3-astra"
+    },
+    {
+      "leaf": "leaf_O4_equalMixed",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O4_equalMixed_draft.md/_review.md (and leaf_O4_equalMixed_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "gpt-6.3-astra",
+      "verModel": "claude-opus-5.5"
+    },
+    {
+      "leaf": "leaf_O4_strictEven_fullLarge",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O4_strictEven_fullLarge_draft.md/_review.md (and leaf_O4_strictEven_fullLarge_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "gpt-6.3-astra",
+      "verModel": "claude-opus-5.5"
+    },
+    {
+      "leaf": "leaf_O4_strictMixed",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O4_strictMixed_draft.md/_review.md (and leaf_O4_strictMixed_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "claude-opus-5.5",
+      "verModel": "gpt-6.3-astra"
+    },
+    {
+      "leaf": "leaf_O6_plane_s1_eq",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O6_plane_s1_eq_draft.md/_review.md (and leaf_O6_plane_s1_eq_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "gpt-6.3-astra",
+      "verModel": "grok-4.7"
+    },
+    {
+      "leaf": "leaf_O6_plane_s1_strict",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O6_plane_s1_strict_draft.md/_review.md (and leaf_O6_plane_s1_strict_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "claude-opus-5.5",
+      "verModel": "gpt-6.3-astra"
+    },
+    {
+      "leaf": "leaf_O6_line_evenEven_s1_big",
+      "kind": "math",
+      "hint": "Read lean/L9_hints.md (under work) first. CLOSER: start from lean/L7/leaf_O6_line_evenEven_s1_big_draft.md/_review.md (and leaf_O6_line_evenEven_s1_big_b_* if present) and the residual list for your leaf under '### L7 residual cells per attack' in lean/CASETREE.md; also use the accepted side lemmas in cosci/c5L8/test*/report.md. Seek one uniform argument that closes ALL residual cells; finish with a table mapping each L7 residual cell to its closure. Another generator may work on the same leaf in parallel; write your own document.",
+      "model": "gpt-6.3-astra",
+      "verModel": "claude-opus-5.5"
+    },
+    {
+      "leaf": "leaf_O6_plane_s1_strict",
+      "kind": "yes",
+      "hint": "Read the '## YES repair (cand_10)' section of lean/L9_hints.md. Seed: lean/L3/yes_leaf_O6/cand_10.g (O6Mark11, |P|=8192, score 91.43, fails only on kernel/intermediate involution counts). Do a neighbourhood search around it (tail/twist/central-extension variations) aiming to equalise the involution counts; or prove the mismatch is forced for the family and state which O6 leaf that closes.",
+      "model": "gpt-6.3-astra",
+      "suffix": "_c10a"
+    },
+    {
+      "leaf": "leaf_O6_plane_s1_strict",
+      "kind": "yes",
+      "hint": "Read the '## YES repair (cand_10)' section of lean/L9_hints.md. Seed: lean/L3/yes_leaf_O6/cand_10.g (O6Mark11, |P|=8192, score 91.43, fails only on kernel/intermediate involution counts). Do a neighbourhood search around it (tail/twist/central-extension variations) aiming to equalise the involution counts; or prove the mismatch is forced for the family and state which O6 leaf that closes.",
+      "model": "grok-4.7",
+      "suffix": "_c10b"
+    }
+  ]
+}
