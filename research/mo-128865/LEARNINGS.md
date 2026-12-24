@@ -39,3 +39,14 @@ Status: **paused after triage (no-go)**. Last literature check: 2026-12-23.
 ## Next
 - Paid runs are paused. A daily automation re-checks upstream and the literature for "amenable Tarski monster".
   Resume only if that problem moves.
+
+## GitHub Lean repo check (2026-12-24)
+- Ran `lean_repo_check.ps1` with code terms: "cyclic centralizer", "IsCyclic (Subgroup.centralizer", "Tarski monster",
+  Folner+centralizer+IsCyclic, and amenable+IsSolvable+centralizer. Repo terms: Tarski monster, amenable group, cyclic
+  centralizer. 0 errors. Also checked the PerAlexandersson/lean-math-repos index.
+- No prior proof found. The MO link appears only in our own repo.
+- Leads I read:
+  - leanprover/lean-eval OlshanskiiTarskiMonster.lean: a `sorry` statement of existence for p > 10^75 (non-amenable monsters).
+  - google-deepmind/formal-papers-2026 MinAPExamples.lean: Tarski monsters are MinAP; unrelated to amenability.
+  - SauersML/group-approximation: audit files only.
+- Watch list: leanprover/lean-eval, matthias567/lean-amenable-release.
