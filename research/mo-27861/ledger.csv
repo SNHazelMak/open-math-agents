@@ -72,3 +72,5 @@ date,run_id,problem,stage,architecture,models,credits,verified_outputs,output_ty
 2026-12-24,local-dedupe,mo-27861,assembly dedupe+shorten+pre-PR checklist,local tooling (Lean meta probe),none,0,626 KiB 0-sorry file; cold compile 113 s ~4 GB; std axioms; lint ok,lean proof,938 KiB,626 KiB
 2026-12-24,PR348659,mo-27861,submission,Nexus/DSP Lean skeleton,claude-opus-5.5+gpt-6.3-astra,0,PR #348659 opened (proofs/mo-27861.lean + large_proofs line),PR,sorries 0 (unsubmitted),submitted
 2026-12-24,PR348700,mo-27861,submission fix (infra split),Nexus/DSP Lean skeleton,claude-opus-5.5,0,#348659 rejected (two files); [infra] #348700 opened; one-file proof branch ready,PR,submitted (rejected),infra pending
+2026-12-24,local-shrink,mo-27861,size shrink (minify+open renaming+alias) + gate,local tooling (compile-revert),none,0,499741-byte file; lint ok w/o large_proofs; compile 498 s 4.0 GB; std axioms,lean proof,640552 B,499741 B
+2026-12-24,PR349699-push,mo-27861,submission (small version),Nexus/DSP Lean skeleton,claude-opus-5.5,0,e0d59b5 pushed to #349699; #349677 and #348700 closed,PR,626 KiB (size-blocked),488 KiB (CI pending)
