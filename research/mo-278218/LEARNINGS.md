@@ -99,3 +99,11 @@ Repos watched daily: AxiomMath/CFSG, AxiomMath/CFSG-applications, Qiuzhen-CFSG/C
 - Wiki note posted as known_barrier c4a6afa885e3eac36d75b049 (target R1.H2). It credits BBGT and says the result
   is conditional, not a Left to Solve solve.
 - Watch list: upstream issue #49259 (allow CFSG import), state at this check: open, 2 comments.
+
+## 2026-12-24 User-approved flag to Left to Solve
+- With the user's approval, posted a comment on upstream issue #49259:
+  https://github.com/lefttosolve2/open-math-agents/issues/49259#issuecomment-8042538497
+  It says mo-278218 is answered conditional on CFSG via BBGT 2024, that importing CFSG alone would not close it in
+  Lean, and that no CFSG-free proof is known.
+- The user declined a CFSG-free exploration; no route is known.
+- Watchdog baseline for #49259 is now 3 comments (ours is the third).
