@@ -1,0 +1,7 @@
+
+CD groups, normal atoms, intervals, projections, lifts, multi-atoms, paired lifts, exterior meets: [ 403, 54, 54, 254, 44, 28, 38, 31 ]
+Label collapse, disjointness, forbidden small incidences: [ 1008, 2492, 8540 ]
+First exit times for all GL(4,2) identifications: [ 10752, 5376, 2688, 1344 ]
+Paired path length 1, good involutions (incl. 1): 16
+Paired path length 2, good involutions (incl. 1): 64
+Paired path length 3, good involutions (incl. 1): 256

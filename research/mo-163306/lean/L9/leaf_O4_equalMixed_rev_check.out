@@ -1,0 +1,5 @@
+
+through 8: chains 6 chainMismatch 0 dualFail 0 covers 12
+through 16: chains 24 chainMismatch 0 dualFail 0 covers 48
+through 32: chains 144 chainMismatch 0 dualFail 0 covers 258
+through 64: chains 1953 chainMismatch 0 dualFail 0 covers 2946

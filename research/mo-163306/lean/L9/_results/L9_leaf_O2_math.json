@@ -1,5 +1,22 @@
 {
  "leaf": "leaf_O2",
  "kind": "math",
- "error": "This operation was aborted"
+ "gen": "Partial proof saved in `lean\\L9\\leaf_O2_draft.md`, with residual-cell table.  \nR1.3: proposed closure through two-sided CD flags and reverse arrays; needs review.  \nR3.2b: all alternatives excluded by the proposed arguments.  \nR3.3: alternatives 1–2 remain for \\(l>2k\\); alternative 3 for \\(2\\le k<l\\).  \nGAP controls passed. **Whole leaf remains open.**",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "leaf_O2 is NOT closed; the draft says so itself (§10). Both GAP scripts ran with exit code 0, no failures, and counts matching the draft, but they test only local identities. They certify no transport or intrinsicity claim. No cited fact is on a do-not-cite list. The claimed sub-branch closures hold once six minor written repairs are made (R1-R6 in the review). R1: cite the perfect pairing and the L7 §1 retraction facts in §4. R2: say the §3.1 flag stage comes from the unmodified intrinsic flag. R3: state m_A(c_h)=2 for the plane colours c_h, from the L6 path cancellation (used in §§5-6). R4: expand the §8.1 jump-rule span and stable-part step. R5: rewrite the §8.4 'no such h' recurrence as w=alpha^{i-1}(d_*) in J, alpha(w)=z_0+... in alpha(J). R6: relabel the §8 row in the §10 table, which says 'Proposed exclusion', as a proof. Three plane cells remain open, so this is not a whole-leaf closure under the L9 decider rule.",
+  "closed_subbranches": [
+   "R1.3 (q=2 commuting, n>=l>=3, E=<z,p>), k=l (§§2,4)",
+   "R1.3, 2<=k<l/2 (§§2-4,7-8); with the k=l row this closes all of R1.3",
+   "R3.2b/R3.3, all three plane alternatives, k=l (§5)",
+   "R3.2b/R3.3 alt 1 and alt 2, k<l<=2k (§3)",
+   "R3.2b/R3.3 alt 3 (b not in E), k>l (§6.1 exterior, §6.2 interior)",
+   "R3.2b (n=l=2) entirely, as a consequence of the rows above"
+  ],
+  "new_open_subbranches": [
+   "R3.3 alt 1 (no maximum projects onto the plane, E=<c,b>): l>2k, including k=1; first mixed entry at row l-k, column l",
+   "R3.3 alt 2 (whole-plane support, b in E): l>=3, k>=2, l>2k",
+   "R3.3 alt 3 (whole-plane support, b not in E, one tight line): 2<=k<l, l>=3; the draft's §9/(23) restrictions are not certified"
+  ]
+ }
 }

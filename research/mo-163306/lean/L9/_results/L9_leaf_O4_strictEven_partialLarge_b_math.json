@@ -1,5 +1,22 @@
 {
  "leaf": "leaf_O4_strictEven_partialLarge",
  "kind": "math",
- "error": "This operation was aborted"
+ "gen": "**Partial proof:** closed nc-Ω-α1, the weak-lift part of nc-Ω-α2, and exp8.  \n**Further reduction:** branch B requires class exactly four and the restrictions (5)–(9).  \n**Still open:** α2 ∩ A, big ∩ A, big ∩ B, big ∩ C.  \n**Validation:** GAP 4.16.1 local screens passed; draft and script saved in `lean\\L9`.  \n**Whole leaf:** not closed; no Lean replacement.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The exclusions check: all of nc-Ω-α1, nc-Ω-α2 outside A, and the exp8 column, including nc-big ∩ exp8. The whole leaf stays open. Do not cite class exactly four or (7)–(9); only (5) and (6) are proved on the open class-at-least-4 weak-lift cell.",
+  "closed_subbranches": [
+   "nc-Ω-α1",
+   "nc-Ω-α2 ∩ B",
+   "nc-Ω-α2 ∩ C",
+   "nc-Ω-α2 ∩ exp8",
+   "nc-big ∩ exp8"
+  ],
+  "new_open_subbranches": [
+   "nc-Ω-α2 ∩ A",
+   "nc-big ∩ A",
+   "nc-big ∩ B",
+   "nc-big ∩ C"
+  ]
+ }
 }

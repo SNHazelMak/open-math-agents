@@ -1,5 +1,18 @@
 {
  "leaf": "leaf_O4_strictEven_partialOne",
  "kind": "math",
- "error": "This operation was aborted"
+ "gen": "Partial: the whole `leaf_O4_strictEven_partialOne` remains open.  \nProved in draft: moving elementary alpha and the remaining \\(n=2\\) case.  \nReduced stationary alpha to \\(2\\le j\\le s-2\\), with additional equality constraints.  \nLarge-\\(a\\) tight and slack remain; new saturation, normal-jump and two-quotient restrictions apply.  \nSaved the L9 draft and GAP controls; checks passed. Lean unchanged.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "The draft is a partial result and says so itself: it does not close the whole leaf. Both sub-branches it claims to close are fully proved. aOne_alpha_eps1_elem (§§2–4): repeated targets descend through a common intrinsic J ≥ Π ≠ 0, except in the exterior-packet case (3), which the η = ε + εφ^m iteration rules out. aLarge_n2_derived2 (§6): case (β) reduces to (γ); (γ) contradicts N/D ≅ C4 through Φ(N) ≤ D; in (α), p ∉ Π is impossible, and p ∈ Π gives V_M = V_N = Π and descent applies. The citation audit passes: the closures use no do-not-cite items. All six GAP scripts ran with no Error, each in under 10 minutes. Untimed counts match the draft exactly; time-capped counts vary between runs, as the draft warns. Only minor presentational gaps remain: the χ/χ+τ collapse in J_I ≤ J_M, and an implicit use of W ≤ Z(N). The leaf's sorry must stay.",
+  "closed_subbranches": [
+   "aOne_alpha_eps1_elem",
+   "aLarge_n2_derived2"
+  ],
+  "new_open_subbranches": [
+   "aOne_alpha_eps0_elem",
+   "aLarge_nMore_tight",
+   "aLarge_nMore_slack"
+  ]
+ }
 }

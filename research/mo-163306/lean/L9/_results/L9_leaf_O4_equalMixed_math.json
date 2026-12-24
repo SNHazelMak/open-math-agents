@@ -1,5 +1,15 @@
 {
  "leaf": "leaf_O4_equalMixed",
  "kind": "math",
- "error": "This operation was aborted"
+ "gen": "**Failed to close** `leaf_O4_equalMixed`; all six L7 cells remain open.  \n**Proved:** CD-label parity and elementary paired exits, uniformly across all rows.  \n**Reduced:** C/M-plane require strict interior transfer; C/M-double and C/M-line gain additional restrictions.  \n**Verified:** Four local GAP screens passed; no full witness or Lean closure established.  \n**Saved:** `lean\\L9\\leaf_O4_equalMixed_draft.md` with proofs and residual table.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "The draft does not close leaf_O4_equalMixed, and it says so itself (\"Partial, not a closure\"). Its §6 table leaves all six L7 cells open: C/M × line, plane, double (R1–R10). Mechanical screen: I reran all four GAP scripts (labels, quadratic, rows, transfer). All counters matched the draft and there were no assertion failures. An independent GAP check of CD label chain-independence and dual-cover labels (1,953 chains, 2,946 covers, orders 8–64) found 0 failures. Step check: the §2 label calculus, the §3 transfer and identities (2)–(4), and the §4 results (elementary paired exits, the rank-two rows lemma, the binary quotient, confined f^2(Z) ≤ R) are correct. They cite only accepted sources and use nothing on a do-not-cite list. Minor gaps: §4's descent at |R| = 8 and |R| = 4 uses one kernel map, which is valid because R = Z(G_v), but §1 only states the all-maps version, so this needs a sentence. The notation β(d′) should also be spelled out. These are necessary conditions, not exclusions. No whole cell or leaf closes. Review: lean/L9/leaf_O4_equalMixed_review.md.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "C-line/M-line (R1,R6): fixed only if C_N(K0) <= D, or interior, or exterior with (2), plus (3)-(4) if n exists",
+   "C-plane/M-plane (R2,R3,R7,R8): strict interior only, K0 != f(K0) commuting inside T(D) ∩ f(T(D))",
+   "C-double/M-double (R4,R5,R9,R10): strict interior, or exterior with (2)-(4) and a common exterior involution in all M-maxima"
+  ]
+ }
 }

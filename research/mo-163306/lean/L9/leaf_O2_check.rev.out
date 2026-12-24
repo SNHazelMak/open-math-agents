@@ -1,0 +1,5 @@
+
+small: scalar actor tests, swaps, fixed pairs, third terms, nonabelian bases [ 119040, 4832, 22600, 9156, 9084 ]
+array: marker, early row, interior column, last column [ 1400, 600, 625, 175 ]
+paired towers: scalar pairs, triangular actors, edges, shifts [ 40, 208, 216, 80 ]
+short remainders: systems, forbidden coordinates, diagonal checks [ 40, 3261, 81 ]

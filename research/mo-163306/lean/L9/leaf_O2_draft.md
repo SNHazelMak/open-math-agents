@@ -1,10 +1,12 @@
-# L9 — O2: two-sided CD flags and the last mixed column
+# L9 — O2: two-sided CD flags, the last mixed column and its reverse
 
 **Partial, not a whole-leaf proof.** This is `Skeleton.lean`'s
 `Branch 2 1`, not the order-8192 problem with the same abbreviation.
 The reductions below are for a least witness. All commutators use
 $[u,v]=u^{-1}u^v$; a scalar and its order-two subgroup share a name.
 All mathematical arguments are independent of the computational checks.
+The proposed closure of R1.3 is in §§2–4 and §§7–8. The short-distance
+plane cases remain open; §10 lists them explicitly.
 
 ## 1. Entry point and conventions
 
@@ -862,3 +864,441 @@ Also $a=z_0\in[C,Q]$. In fact shift the last display preceding
 image, and equals $z_0$ modulo $z_1,\ldots,z_{k+l}$, all of
 which occur in the planes $\Pi_h$. This derivation uses the
 full original $C,Q$, not a quotient of the induced configuration.
+
+## 8. Closing the remaining commuting line
+
+Here $q=2$, $i=l-k>k\ge2$. Continue to use $z_0=z$, $z_k=p$,
+$D_a$ for the action of $g_a$, and $t=g_l$. We will use (9):
+everything in §4 up to and including (9) works for $k<l$ too.
+Indeed $g_a\in V_{\min(a-1,k-1)}$ still holds by the recursion,
+$t$ is still odd, and in the bit elimination $d=k-h$ is strictly
+less than $l$. No mixed-product assumption was used there.
+We write elementary normal groups additively when calculating
+commutators. Denote by $S_*$ the common colour subgroup of the
+line tops, as in L7 §7.
+
+### 8.1. An intrinsic extended tail
+
+We need a slight refinement of the flag in §3.1, now in the case
+where the first mixed row $i$ hits the **last** column. Use the
+same adapted coordinates $k_h^*$ obtained by taking $k_i^*=d_l$,
+moving down by $\alpha^{-1}$ and up by $\alpha$ and projection.
+Write $P_s$ for their initial entries, so for $h\ge1$, $0\le s\le k$,
+$h+s\le l$,
+$$
+ D_{h+s}k_h^*=\alpha^h(P_s),\qquad
+ P_0=z_k,\qquad P_s=A_s z_k+B_s z_{2k}\quad(0<s<k),\qquad
+ \alpha^i P_k=z_k .
+ \tag{16}
+$$
+As in §3.1, the middle assertion follows from
+$D_{i+s}d_l=D_l d_{i+s}\in\Pi_l$, since **all** columns before
+$l$ are zero against one another. The last equality is the odd
+diagonal. Let $r$ be the least $s\in(0,k)$ with $B_s=1$, taking
+$r=k$ if none, and put $b_*=l+2k-r$. Then
+
+* all $z_h$ through $b_*$ exist in $R$, and $z_0,\ldots,z_{b_*}$
+  are independent;
+* there is an $\alpha$-stable subgroup $Y'\le C$ such that
+  $S_*+\langle z_1,\ldots,z_{b_*}\rangle+Y'$ is common intrinsic
+  in all three overgroups;
+* $D_l C_{i-1}\le\langle z_k,z_l,z_{l+1},\ldots,z_{b_*}\rangle$.
+
+The last assertion follows directly by expansion in (16), using
+also the $r_h$ coordinates of §3. When $r=k$, the first two are
+L7 §7: independence of the early colours follows by shifting any
+relation to its first occurrence of the new colour $z_k$. Otherwise
+the longer tail exists by the $P_r$ test in §3.1. The issue is to
+access the stage $L_i$ even when the flag jumps over it.
+
+Here are details. Use the rank-at-most-two flag on $K_v$ as in
+L7 §7 and §3.1. Its nil steps have width $w\le r$, truncated at
+the end, where $w$ is the least $s>0$ with $P_s\ne0$. The proof
+in §3.1 uses only (16) for $s\le w$ and applies unchanged. At a
+step starting at $L_d$, every qualifying vector with nonzero
+residual nil part has just one nil coordinate above $d$, at its
+height $h$, by testing on $r_b$ for $d<b<h$. Its recorded image
+is exactly $\Pi_h$. Let $Y$ be the stable record accumulated by
+the end of the flag (run $l$ steps). The independence of the tail
+$z_{k+1},\ldots,z_{l+k}$ modulo $S_*$ in L7 §7 holds also modulo
+$S_*+Y$: the same first-dependence proof works since $\alpha Y=Y$.
+In particular $Y$ meets the span of $z_0,\ldots,z_{l+k}$ trivially:
+shift a proposed relation in $Y$ up to last index $l+k$.
+
+If a step from $d$ to $d+w$ jumps strictly over $i$, retain at that
+step only qualifying vectors whose recorded image has nontrivial
+intersection with the sum of the records of **strictly later**
+steps, and adjoin their span to the preceding flag subgroup.
+For the nil part this keeps precisely $h\le i$, since
+$h+k>d+w$ and $h+k\le l$ exactly for those $h$. The stable part
+does not interfere: a mixed qualifying image of nil rank two
+must have zero stable contribution by disjointness, and a pure
+stable image meets the later sum only through the later stable
+records. The latter incidence condition is preserved by $f|_S$,
+since $\alpha$ carries the stable images for $f(q)$ to those for
+$q$ at every step (§1). Thus the subgroup obtained has the form
+$L_i\oplus S'$ with $f(S')=S'$. If the flag lands at $i$, use
+that stage directly.
+
+Add to the old common record the entire image under $Q$ of the
+fixed space of this subgroup. As in §3.1 the new stable part
+is $\alpha$-stable. The nil part $[C_i,L_l]$ contains every extra
+tail term modulo the old record (use $P_r$ at $i<h\le l-r$)
+and no other terms by (16). This proves intrinsicity with the
+enlarged stable record $Y'$. A first dependence modulo $S_*+Y'$
+would again make the record invariant under $\alpha$, hence give
+descent. This proves all three assertions.
+
+### 8.2. Reverse differences of the actors
+
+Set $V_j'=v_{k-j}$ for $1\le j\le k$ (so $V_k'=m$); these are
+elements, not the groups $V_j$ of the contact filtration. Write
+$$
+ \lambda_j=[m,u_j]\quad(0\le j\le k),\qquad
+ R_j=[V_j',s]=\alpha^{k-j}\lambda_j\quad(1\le j\le k).
+$$
+In particular $\lambda_0=z$. All these brackets and their
+intermediate shifts lie in $C$ by (9). We claim
+$$
+ [V_j',g_a]\in K_N\quad(1\le a\le l),\qquad
+ [V_j',g_a]\in C_{l-j-1}\quad(1\le a<i).
+ \tag{17}
+$$
+
+First, for $a\le i$,
+$$
+ [V_j',g_a]\in\alpha^{-j}(d_{a+j})+
+       \langle\alpha^{k-j}\lambda_h:0\le h<j\rangle\subseteq C .
+ \tag{18}
+$$
+Indeed $d_{a+j}\in C_{i-1}$ and $j\le k<i$, so its $j$-fold
+preimage is in $C$ by $\alpha(C_{b-1})=C_bW$. In reversing the
+recursion for $g$ one step, the $s$ correction is a bracket
+$[v_{k-j+1},s]$, the last such bracket being $[y,s]=z_k$.
+Its preimages are the displayed shifts. At each step conjugation
+by $s$ does nothing on the calculated elements of $C$. This proves
+(18) by reversing all $j$ steps. In particular every
+$[V_j',u_h]$ is fixed by $g_i$, since $g_i$ fixes the internal
+$u_h$ and moves $s$ by at most $p$.
+
+For $a\ge k$ we know from (6) that $[V_j',g_a]$ is in $T$ times
+the span of the $V_b'$ with $b<j$. We eliminate the latter
+coefficients by increasing gap. Suppose the coefficients of gaps
+less than $h$ have been eliminated for all $a\ge k$. In particular
+$E_h'=[V_h',t]$ lies in $T$. Then
+$$
+ [V_h',t^2]=D_l E_h'
+$$
+is fixed by $g_i$: $t^2$ is a product of $s$, internal $u$'s
+and an element of $X$ by $t^2\in sU_{k-1}$, and the possible
+bracket with $X$ is in $z$. The $y$ coefficient of $E_h'$ must
+be zero modulo $K_N$, since $D_i d_l=z_l$ while $D_iD_l C=0$
+by (14). Thus $[V_h',t^2]\in[C,Q]\le R$.
+
+It follows inductively that $R_h$ is fixed by every nil lift:
+the other terms in $[V_h',t^2]$ are the shifts
+$\alpha^{k-h}\lambda_d$ for $d<h$ and possibly $z$. We justify
+the simultaneous induction on these shifts. Once $R_h$ is nil-fixed,
+each $\alpha^{k-j}\lambda_h$ for $j>h$ is fixed through height
+$l-(j-h)$ by transporting forward $j-h$ times. For a first
+subsequent nonzero difference, of height $a$, its value belongs
+to $\Pi_a$. But this is the difference on
+$[V_j',u_{k-j+h}]$; $g_a$ fixes that $u$ and changes $V_j'$ by
+the triangular expression above. Shorter gaps are absent and
+longer gaps pair trivially. Thus the only possible value is
+$z_{k-j+h}$, from the coefficient of gap $h$. This is outside
+$\Pi_a$ since $a>l-(j-h)>k$. Consequently the shift is nil-fixed
+and that coefficient vanishes for **every** $a\ge k$ (use the same
+bracket test also at the earlier heights). This handles all gaps,
+starting at $h=1$; the $h=k$ step has no further gaps.
+
+Now $[V_j',g_a]\in T$ for $a\ge k$, and it centralizes $s$
+because $R_j$ is nil-fixed and $[s,g_a]\le p$. Thus it is in
+$K_N$. For $a<i$, $d_{a+j}\in C_{l-1}$ and all the correction
+terms in (18) are nil-fixed. This proves (17).
+
+### 8.3. The reverse array has no early second coordinate
+
+Normalize the last square by putting
+$$
+ u_h'=u_h\prod_{r=1}^h u_{h-r}^{\delta_r}\quad(0\le h\le k).
+$$
+Choose the bits so that $t^2/u_k'$ belongs to $X$ and commutes
+with $m$; the last bit is available since $[m,u_0]=z$. Here
+division means multiplication by the inverse. Use primes on
+$\lambda_j,R_j$ for the corresponding brackets. The triangular
+change gives, also for $r=j$ with $R_0'=z_k$,
+$$
+ [V_j',u_{k-r}']=\alpha^{-r} R_{j-r}' \quad(0\le r\le j),
+ \qquad R_j'=D_l E_j',\qquad E_j'=[V_j',t]\in K_N .
+ \tag{19}
+$$
+These follow by expansion of the brackets, with
+$[V_j',u_{k-r}']=1$ for $r>j$. In the second identity use
+$[V_j',X]=1$ for $j<k$. Remove a $W$ factor from each $E_j'$
+when considering it in $C$; this changes no $N$-differences.
+
+We prove by increasing $j$ that
+$$
+ R_j'\in\mathcal D:=\langle z_k,z_l,\ldots,z_{b_*}\rangle .
+ \tag{20}
+$$
+For $1\le a<i$, comparing conjugation by $g_at$ and $tg_a$ gives
+$$
+ D_a E_j'= D_l[V_j',g_a]+
+       \sum_{r=1}^j\mu_{a,r}\alpha^{-r}R_{j-r}' .
+ \tag{21}
+$$
+Indeed $[g_a,t]\in A$; write its internal $u$ coordinates in the
+primed basis, with $\mu_{a,r}$ at $u_{k-r}'$. The $X$ term
+contributes only to the $m$ row and is absorbed by $\mu_{a,k}$.
+The internal $v$'s have no effect. All first differences involved
+are in $T$ and centralize $A$, so there are no omitted conjugation
+corrections. The first term is in $\mathcal D$ by (17) and §8.1.
+
+Here are the simultaneous induction details. For every fixed
+$a<i$, the earlier bits $\mu_{a,r}$ can be nonzero only at
+$r=k-a$ with $1\le r<k$. For each earlier row the $k_h^*$
+coefficients of $E_r'$ below $i$ vanish. To prove these assertions
+for row $j$, go up in $a$ starting at one. Then $D_a E_j'\in\Pi_a$
+because any earlier coordinates are $r_h$ and have zero difference
+at $a$. The earlier-bit contribution in (21), if present, lies in
+$$
+ \langle z_a,\ z_{l-r},\ldots,z_{b_*-r}\rangle,\quad r=k-a,
+$$
+by (20) at $j-r$. Here $l-r>k+a$ since $l>2k$.
+The new bit contributes $z_{k-j}$. As $a+k<l$, independence
+from §8.1 excludes the $z_{a+k}$ coordinate of the entire right
+side. Hence the $k_a^*$ coefficient is zero. Also $z_{k-j}$ is
+unavailable unless $a=k-j$: the only other low index on the
+right is $k$ or $a$. This proves the bit assertion and the
+coordinate assertion. Thus $D_l E_j'\in D_l C_{i-1}$, proving
+(20) and completing the induction.
+
+Pulling back $k-j$ times and undoing the triangular changes proves
+that **all** $\alpha^h\lambda_j$, $0\le j\le k$, $0\le h\le k-j$,
+belong to $\langle z_0,\ldots,z_{b_*}\rangle$. In fact each primed
+bracket requires at most $k-j$ backward shifts from (20), and all
+its indices are at least $k$ before those shifts.
+
+### 8.4. A recurrence forced by the three overgroups
+
+Let
+$$
+ J=S_*+Y'+\Phi(X)+\langle z_0,\ldots,z_{b_*}\rangle .
+$$
+These sums lie in $C$: in particular the colours of $A$ lie in
+$A'\le\Phi(H)$, and (9) applies here.
+Here $\alpha(\Phi(X))=\Phi(X)$: $\alpha(X)\le X\langle u_1\rangle$
+by the test against $v_{k-1}$ and transport against the internal
+$u$'s and $v_2,\ldots,v_{k-1}$ as in §5.3; $u_1$ is an
+involution centralizing $X$, so containment and orders suffice.
+By §8.3, $\Phi(B_m)\le J$: use the generators $X,m,s$ and the
+internal pairs, (1), and the scalar actions on $X$. Conversely
+$\Phi(X)\le\Phi(B_v)$ on every line. Adding the common intrinsic
+record of §8.1 to $\Phi(B_v)$ therefore gives exactly $J$ on
+each line by equal orders. In particular $x^2,(mx)^2,[u_h,x]$
+belong to $J$, and hence $[m,x]\in J$ by (9).
+
+Reversing the $k$ steps from $d_k$ as in (18), now starting at
+$g_0=x$, gives
+$$
+ d_*:=\alpha^{-k}d_k\in [m,x]+\langle\lambda_0,\ldots,\lambda_{k-1}\rangle
+ \subseteq J .
+$$
+By §3, $\alpha^i d_*=\alpha^{i-k}d_k$ is $z_0$ plus terms at
+indices $1,\ldots,i+2k-1\le l+k-1$. The iterates exist in $C$:
+for positive shifts of $d_k$ this follows from the coordinate
+formula in §3 ($k+(i-k)\le l$). We spell out the recurrence
+argument since it does not assume that an arbitrary subgroup
+of $D=M\cap N$ can be iterated.
+
+Put $J_0=S_*+Y'+\Phi(X)$. Then $\alpha(J_0)\subseteq
+J_0+\langle z_{k+1}\rangle$, and $\alpha(J_0)$ already contains
+$Y',\Phi(X),S_F$ and $z_{k+1}$. Express the displayed vector in
+$J_0$ plus tail terms of indices $k+1,\ldots,b_*$. If the largest
+index $h$ occurring satisfies $h+i>b_*$, successively solve for
+$z_{h+1},\ldots,z_{h+i}$ using the known iterates of the vector;
+the lower terms never require the new term at that step. These
+elements lie in $C$, hence also in $R$ since the preceding one is
+central in $M$. The last lies in the span of $J_0$ and the
+preceding terms by the formula for $\alpha^i d_*$. Thus the enlargement
+through $h+i-1$ is $\alpha$-stable. If no such $h$ occurs (including
+no tail terms), the same iteration shows $z_0\in\alpha(J)$ since
+all the positive indices through $b_*$ are already there. Then
+$J\le\alpha(J)$ and equality follows by orders.
+
+In either case there is an $\alpha$-stable subgroup of $C$ containing
+$J$. Now iterate $g_0=x$ forward. The $s$ adjustments to the
+squares cost at most $p$ for $a\ge k$; for $1\le a<k$ their
+commutator is $\alpha^a([u_{k-a},x])$, since the intervening $u$'s
+commute with $s$ and the calculated shifts lie in $C$. All these
+costs and $x^2$ lie in the stable subgroup. Hence $t^2\in C$,
+contrary to oddness. This closes **all of R1.3**.
+
+## 9. The plane with one tight direction: a necessary short relation
+
+Return to the **original** plane notation. Here $k<l$, $b\notin E$;
+the cases $k\ge l$ were treated in §§5–6. Write $c_h=\alpha^h c$,
+$c_0=c$, so $c_k=b$. Take $y_0,y\in K_M$ as in L7 §7.4, with
+$[y_0,x]=c$, $[y,s]=b$, $[y_0,s]=1$, $e=[y,x]$, $E=\langle c,e\rangle$.
+One can change $e$ by $c$ by changing $y$ by $y_0$. Take the
+$g_a$ from §3 in $V_j$ for $a\ge1$; $s$ is available by L7 §7.1
+since the numerical bound on $k$ is now imposed. Each such $g_a$
+fixes $y_0$. Put
+$$
+ [y,g_a]=d_a+\epsilon_a y_0,\qquad d_a\in C .
+$$
+These $\epsilon_a$ are local coefficients, **not** the adjustment
+bits of §3. The inclusion follows from the fixed direction in the
+binary plane $K_M/C$ (L7 §7.4). Since $P'\le A$ all differences on
+$T$ commute; hence
+$$
+ D_a e=\epsilon_a c,\qquad D_a d_b=D_b d_a,\qquad
+ D_a d_a=0\ (a<l),\quad D_l d_l=c_k .
+ \tag{22}
+$$
+Here $b$ in the mixed entry is an index. Write
+$\Pi_h=\alpha^h E=D_h C_{h-1}$, $1\le h\le l$. There are
+$r_h\in C_{h-1}$ having only the difference $D_h r_h=c_h$
+on the nil basis: start at $y_0$ and use transport and projection
+as in §3. The commutator images in (22) are not assumed central.
+
+There must be an $r$ with $1\le r<l$ and a nonzero $u\in E$ such
+that
+$$
+                         \alpha^r u=v\in E .                 \tag{23}
+$$
+In fact a first mixed row and its first mixed column give
+$\Pi_a\cap\Pi_b\ne0$ as in §3, which pulls back to (23). Without
+mixed entries $c_k\in\Pi_l$, which pulls back to (23) with
+$r=l-k$ and $v=c$.
+
+### 9.1. Periodic relations
+
+Suppose $u=v$ and take $r$ its least period. Put
+$U=\langle\alpha^h u:1\le h\le r\rangle$. This is an elementary
+$\alpha$-stable group in $C$. Complete $u$ to a basis $u,w$ of $E$,
+write $w_h=\alpha^h w$, and use $Y$ for the stable record of
+L7 §7. The $w_1,\ldots,w_l$ are independent modulo $U+Y$:
+otherwise a first dependence makes $U+Y+\langle w_1,\ldots,w_l\rangle$
+$\alpha$-stable by shifting from the first dependent term. This is
+the common intrinsic rank record, contrary to descent. In this
+argument and the ones below a dependence starting with $w_1$ may
+also be pulled back once since $\alpha(U+Y)=U+Y$.
+
+In fact $2r>l$. Otherwise take the **set of distinct nonzero
+images** recorded in all $l$ rank steps of L7 §7, and form the
+subgroup generated by intersections of *distinct* members of this
+set. The set consists of the planes $\Pi_a$ and the stable images:
+indeed a qualifying nil vector of residual height $a$ already gives
+the full plane, so adding a stable contribution cannot enlarge it;
+each height in each jump occurs by the lowering argument of L7 §7.
+Two different planes intersect only in $U$, and a plane meets
+any stable image only in $U$ by independence. Each generator of
+$U$ occurs in two distinct planes by $2r\le l$. The sum of
+intersections of pairs of stable images is $\alpha$-stable by
+the stable transport in §1. Thus the constructed common intrinsic
+subgroup is $U$ plus an $\alpha$-stable summand, giving descent.
+
+If $u\ne c$, choose $e=u$ and $w=c$. Then $D_a e=0$ for all
+nil indices: $e=\alpha^r e\in C_r$ and differences above height
+$r$ pull back $r$ steps on $C$; iterate. Thus all $\epsilon_a$
+vanish. The $e$ shifts are nil-fixed too, and the second coordinates
+of §3 exist with $D_h k_h=\alpha^h e$ and
+$D_{h+s}k_h=\alpha^h d_s$ for $s>0$ in range. A mixed entry is
+necessary by independence of the $c_a$ modulo $U+Y$. Its first
+row $i$ and first column $v$ have $v=i+r$ and $i<r$ by the
+intersection test and $2r>l$. Indeed over the binary field two
+lines in $U$ agree only when their nonzero elements agree.
+There are no earlier mixed columns, as in §3. Thus
+$d_v\in k_i+C_i$ and for $1\le s\le i$ the expansion there gives
+$$
+ d_s\in\Pi_s+\Pi_r+
+       \sum_{h=1}^{s-1}\langle\alpha^h d_{s-h}\rangle .
+$$
+Here all positive shifts of the first two planes needed in the
+induction have indices at most $r+i\le l$. So $d_i$ is nil-fixed,
+a contradiction.
+
+It remains in this periodic case that $u=c$. For each least
+nonzero off-diagonal position $(a,b)$ above the diagonal, ordered
+lexicographically by row then column, the symmetric value belongs
+to $\Pi_a\cap\Pi_b$, hence is $c_a=c_b$. Remove these two entries
+by adding $r_b$ to $d_a$ and $r_a$ to $d_b$; no other entry
+changes. Continue to obtain the same diagonal with no mixed terms.
+Thus $c_k\in\Pi_l$ and independence forces $c_k=c_l$, i.e.
+$r=l-k$ since $2r>l$. Also $r>j+k+1$: otherwise the predecessor
+path from the original first colour $z$ through $c$ and on to $b$
+would include $c_{k+1}$ (pull back the relation
+$\alpha^r c=c$ through $j$ steps when necessary).
+Then $\alpha(S_*)=S_F\langle c_{k+1}\rangle=S_*$ by orders,
+giving descent.
+
+### 9.2. Independent endpoints
+
+If $u\ne v$, put $w_h=\alpha^h u$; then $w_r=v$ and the shifts
+through $l+r$ exist. The $w_1,\ldots,w_{l+r}$ are independent
+modulo $Y$, by exactly the first-dependence proof above using the
+common rank record $\mathcal P+Y$ with
+$\mathcal P=\langle w_1,\ldots,w_{l+r}\rangle$. Pulling back also
+gives independence with $w_0$ included. In particular the gap
+$r$ in (23) is unique, and the intersections at that gap are the
+lines $w_{a+r}$. There are three cases.
+
+* If $c=u$ or $c=u+v$, choose $e=v$. Then all $\epsilon_a=0$:
+  $e=\alpha^r u$ with $u=c$ or $c+e$, and the same downward shift
+  as in §9.1 kills the differences. Both coordinate strings are
+  nil-fixed. A mixed term is necessary because $c_k\notin\Pi_l$.
+  Its first row $i$ has first mixed column $i+r$. Necessarily
+  $l>2r$, or $l=2r$ with $k<r$. Indeed if $i\le r$, the expansion
+  through $s=i$ in §9.1 again applies, with $\Pi_s,\Pi_r$ as
+  written: the common mixed entry at $(i,i+r)$ is $w_{i+r}$,
+  precisely $D_i k_i$. The only possible extra term is
+  $\alpha^{-i} c_k$ when $i=r$ and $i+r=l$; if $k\ge r$ it too
+  is nil-fixed. Otherwise the induction would again give a nil-fixed
+  $d_i$. If $i>r$, then $l\ge i+r>2r$.
+* If $c=v$, choose $e=u$. Then any first nonzero $\epsilon_a$
+  requires $c\in\Pi_a$ and hence $a=r$. This requires $2r>l$.
+  Indeed if $2r\le l$, then $e\in C_{r-1}$ and $D_r e=c=w_r$.
+  Take $k_r$ by shifting $y$ and projecting to $C$ for $r$ steps.
+  It has $D_r k_r=w_r$, and
+  $D_{2r}k_r=\alpha^r(d_r+y_0)$. This last formula transports the
+  **whole** commutator; its intermediate shifts are defined by the
+  successive coordinate tests. Its $D_r$-difference is
+  $\alpha^r([d_r+y_0,x])=\alpha^r c=c_r\ne0$. On the other hand
+  $e-k_r\in C_r$ gives $D_r D_{2r}(e-k_r)=0$, while
+  $D_rD_{2r}e=0$ by (22), a contradiction. If there are no mixed
+  entries at all, $c_k=w_{k+r}\in\Pi_l$ forces $r=l-k$.
+
+## 10. Residual-cell table and checks
+
+The cells below refer to `CASETREE.md`, “L7 residual cells per attack”.
+All rows keep the least-witness assumptions of §1. These are informal
+arguments, not Lean declarations or independently reviewed closures.
+
+| L7 cell | Result of this attack |
+| --- | --- |
+| R1.3, commuting line, $n\ge l\ge3$, $k=l$ | Excluded by the two CD flags, (9) and the last square, §§2,4. |
+| R1.3, same, $2\le k<l/2$ | Proposed exclusion by the last-column and reverse-array arguments, §§2–4,7–8. |
+| R3.2b/R3.3, alt 1, no maximum projects onto the plane, $1\le k\le l$ | Equality excluded by §5, $k<l\le2k$ by §3. **Open:** $l>2k$, including $k=1$, subject to §§3,7. |
+| R3.2b/R3.3, alt 2, whole plane, $b\in E$, $l\ge3$, $2\le k\le l$ | Same exclusions. **Open:** $l>2k$, $k\ge2$, subject to §§3,7. |
+| R3.2b/R3.3, alt 3, whole plane, $b\notin E$, $k\ge2$, with L7 (17) at $l=2$ | $k=l$ excluded by §5, $k>l$ by §6. **Open:** $2\le k<l$, with (23): periodic $u=c$, $r=l-k>j+k+1$, $2r>l$ (§9.1), or independent endpoints with the restrictions of §9.2. |
+
+Thus all three alternatives at $n=l=2$ are excluded here, but
+**R3.3, hence `leaf_O2`, is not closed**. The obstruction to reusing
+§8 on the plane is that the local configuration of §5.1 does not
+come with three isomorphic local overgroups. In particular the
+equal-order step for $\Phi(B_v)$ in §8.4 cannot be imported.
+
+`leaf_O2_check.g` checks scalar actors in small groups, paired towers
+and the binary array and short-remainder calculations.
+`leaf_O2_reverse.g` checks the diagonal and interchange identities
+in nonabelian groups of orders 8, 16 and 32 (189,168 diagonal and
+5,812,864 interchange tests; the latter have zero nontrivial
+corrections in this sample), 84 incidence cuts and 38,280 reverse
+vectors. The periodic models give 120 complete records, 66
+intersection-sum tests and 98 erased pairs. The additional CD
+interval controls cover 55 groups and 147 joins. These are local
+checks only; in particular neither the transport hypotheses nor
+the intrinsicity arguments are certified by a model census.

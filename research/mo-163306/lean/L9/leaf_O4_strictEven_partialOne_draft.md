@@ -1,8 +1,14 @@
-# L9 — `leaf_O4_strictEven_partialOne`: repeated commutator characters
+# L9 — `leaf_O4_strictEven_partialOne`: repeated characters and maximal half subgroups
 
 **Partial.** The elementary moving row `aOne_alpha_eps1_elem` is impossible,
 including both alternatives of the L9b second-difference test. At $n=2$
 all three alternatives of the L9b quotient test are impossible.
+The maximal-half argument in §7d also excludes the matched slack
+boundary, with no uniqueness assumption on maximal half subgroups.
+Section 7e gives a uniform bound on the fixed spaces of **every**
+subgroup of either action quotient in the remaining cases.
+Section 7f constructs a two-quotient replacement for the flag of §7c
+even when $X\not\le Y$, and obtains a necessary rank-one pairing.
 This does not close the Lean leaf. I retain the L7b closures, not assertions
 rejected in the other L7 review.
 
@@ -356,6 +362,60 @@ One of the $z_i$ is in $T_*$, so equal line orders force all three
 answers to equal $T_*+D_L$. This nonzero subgroup of $I$ descends.
 Hence $C^\xi\not\le IW$ is necessary in the stationary row.
 
+### 5b. The first loss of an exterior fixed vector
+
+In the remaining stationary case let $j$ be least with
+$C^{K_j}\le IW$. It exists by the lifting obstruction and $j\ge2$
+by §5a. In fact
+$$
+   2\le j\le s-2,\qquad
+   \log_2[I:I^{K_i}]=i+\min(i,j-1)\qquad (0\le i\le s).
+$$
+Indeed $C^{K_i}=f(I^{K_{i-1}})$ for $1\le i\le s$.
+The index of $I^{K_i}$ in this fixed group is four before $j$
+and two thereafter, proving the formula. Start the involution lift
+of §3 at $f(w)$; through height $j-1$ one can always adjust the
+lift into $D$ using an exterior element fixed by $K_{j-1}$.
+This gives involutive images at each height through $j$. They
+generate $K_j$ by the index-two steps and are all even. Since
+$K_s L=Q$ and $L\le Q_0$, this first gives $j<s$.
+
+There is a marked line in $\Pi$ whose first $s$ images by $f$
+are all in $R$. In fact set $A_i=I^{K_i}$ and
+$E_i=[A_{i-1},K_i]$ for $1\le i\le s$. This is the image of
+any single difference at height $i$ on $A_{i-1}$, so it has
+dimension two before $j$ and one thereafter. It starts at
+$E_1=f(\Pi)$ since $C^\xi$ contains an exterior vector.
+For $i\ge2$, commuting $f(A_{i-2})=C^{K_{i-1}}$ with $K_i$
+gives $E_i\le f(E_{i-1})$, with equality when dimensions agree.
+By induction all $E_i$ lie in $R$: the first lies in $I\cap W$,
+and subsequent ones lie in $I\cap f(R)$. Pull the line $E_j$
+back through these inclusions to obtain the marked line. This
+gives a finite orbit segment, not necessarily a periodic orbit.
+
+For one more even step let $x\in N$ be the involution over height
+$j$ just constructed. If needed, multiply it by an exterior
+$c\in C^{K_{j-1}}-IW$ to get $d\in D$. Though $d$ need not be an
+involution, its square lies in $R$: the correction contributes
+$[c,x]\in f(E_{j-1})\le W\cap I=R$, the last containment using
+stationarity $[C,N]\le I$. Thus $f(d)^2\in W\le D$, so $f(d)$ is
+even and supplies a height-$(j+1)$ generator. This gives
+$K_{j+1}\le Q_0$, as claimed; in particular $|K_s|\ge16$.
+
+If $s=j+2$, then necessarily $f(w)\notin D$ and
+$f^{j+1}(\Pi)\not\le R$. Indeed put $y=f(d)$, adjusting $y$ into
+$D$ by the same $c$ if needed. Its adjusted square belongs to
+$y^2 A_{j-1}$: $K_{j-1}$ is normal, so $[c,y]$ is fixed by it
+and lies in $I$. Now $f(A_{j-1})=A_j W\le D$. Therefore $f(y^2)$
+must be outside $D$, or the adjusted element maps to a further
+even generator at height $s$. But $y^2\in W\cap f^{j+1}(\Pi)$
+and $f(R)\le W\le D$, proving both conditions.
+In this equality case the last generator in $Q$ has square $\xi$
+and an order-four lift $t$ in $N$: take $t$ to be the $f$-image
+of the adjusted $y$. Its square is in $f(w)A_jW$ since
+$y^2\in W-R$ and $f(R)\le W$; $f(w)$ centralizes $A_jW$.
+Thus $N=D\rtimes\langle t\rangle$ since $t$ is odd.
+
 ## 6. The $n=2$ quotient with derived group of order two
 
 Use the notation of L7b §§10–10d. Thus $I$ and the two quotients
@@ -485,7 +545,7 @@ line and has constant order, so it is $V_N$ on every line. Now
 (9) gives $\Pi\le V_N$ by varying $b$. Equality by orders gives
 descent of $\Pi$. This excludes (α).
 
-## 7. Two common tests for the large-$a$, $n>2$ cells
+## 7. Tests for the large-$a$, $n>2$ cells
 
 ### 7a. A Frattini obstruction not requiring line recognition
 
@@ -630,9 +690,406 @@ These identities do not identify $I$ or $IW$ by a rule on the
 lines. In particular, $\Phi(G_i/C)$ need not be $\Phi(Q)$ in
 this setting. The truncated procedure of §5a is not applied here.
 
+### 7d. Maximal half families: matched slack requires strict inequality in (11)
+
+In the matched slack case put $p=a\lambda=2a\lambda_0$, $V=I^\Lambda$
+and $J=[V,N]$. By §7b, $\Lambda$ contains an odd element,
+$I^{\Lambda_0}=VU$, and $V>R$. The centres of $P_M,P_N,P_i$
+are $VU,VW,V$, respectively. Thus
+$$
+ 1\ne [VU,M]=[V,M]\le J=[VW,N]=f([VU,M]),
+ \qquad J=[V,G_i].
+$$
+The inclusion is equality by orders. In particular $f(J)=J$ and
+$J\le V\le D$. The difficulty is recognizing $J$ on the lines.
+We will prove that
+$$
+          \Pi\le J,\qquad n>4a\lambda_0^2. \tag{13}
+$$
+
+Work in the action quotients $S=N/C\le L_i=G_i/C$, using $C^H$
+and $[C,H]$ for fixed and difference groups. Write
+$D_0=P_N/C$ and $D_i=P_i/C$ (local notation). These are normal
+maximal half subgroups of orders $p,2p$ with $D_0=S\cap D_i$.
+Here half means that the fixed index is twice the order, and
+maximal always means maximal under inclusion among half subgroups.
+
+**Family comparison.** In any one of these quotients two distinct
+maximal halves $H,K$ intersect trivially and $C=C^H C^K$.
+Indeed the nontrivial-intersection argument of L7b §9 does not
+require normality. Their join has order at least $|H||K|$ and
+fixed index at least four times its order (strict bound, and the
+join is not half). This index is also at most $4|H||K|$ since
+the fixed group is the intersection. Equality gives the product
+of fixed groups. In particular on line $i$, for every maximal half
+$K\ne D_i$,
+$$
+        [C,K]=[V,K]\le J. \tag{14}
+$$
+
+Each maximal half $H$ of $S$ lies in exactly one maximal half $K$
+of $L_i$, with $K\cap S=H$. Existence is by finiteness, uniqueness
+by trivial intersections. To check the intersection, if $K$ is
+exterior, $C^{K\cap S}$ contains $C^K\langle w\rangle$ and $w$
+is not fixed by $K$ (the L8 transvection, `test2/report.md` §3).
+If $K\cap S\ne1$, the strict bound gives equality and makes
+$K\cap S$ half. This also proves the converse: every maximal half
+$K$ of $L_i$ meeting $S$ nontrivially arises this way, by enlarging
+$K\cap S$ to a maximal half in $S$ and using uniqueness. The
+exceptions have order two.
+
+For $h\ge2$ a power of two let $m(h)$ count maximal halves of $S$
+of order $h$, and $e_i(h)$ count those extended to order $2h$ on
+line $i$. For $k\ge4$ the intrinsic count of maximal halves of
+order $k$ in $L_i$ is
+$$
+                m(k)-e_i(k)+e_i(k/2).
+$$
+Downward induction from orders beyond $|L_i|$ proves that every
+$e_i(h)$ is independent of $i$. No line isomorphism was assumed
+to preserve $S$.
+
+**Competition is compulsory.** Every line has an exterior maximal
+half $K\ne D_i$ of order at least $2p$. Otherwise the counts give
+$e_i(p)=1$ and $e_i(h)=0$ for $h>p$ on all three lines. Then
+the maximal halves of order $2p$ in each line are precisely $D_i$
+and the *same actual* maximal halves of order $2p$ of $S$.
+Take the multiset of abstract isomorphism types of their full
+preimages in $G_i$. It is intrinsic; cancel the common terms
+from $N$ to obtain $P_1\simeq P_2\simeq P_3$. But then
+$\pi^{-1}\Lambda$ with kernels $P_M,P_N$ is a smaller witness:
+it contains $B$, has an odd element, and intersects the three
+lines in $P_i$. The original quotient maps therefore remain onto,
+and the matched hypothesis gives the kernel isomorphism. It is
+proper since $\Lambda=Q$ would imply tightness of $Q_0$.
+This contradicts minimality. Applying (14) to an exterior competitor
+gives $z_i\in J$ for every $i$, proving the first assertion of (13).
+
+**The boundary.** Suppose $n=4a\lambda_0^2$. Then
+$|L_i/D_i|=2n/\lambda=2p$. Thus every competitor just found has
+order $2p$, projects onto $L_i/D_i$, and generates $L_i$ together
+with $D_i$. In fact this is true of *every* maximal half of order
+$2p$ other than $D_i$, exterior or not. Each has $[C,K]=J$ by
+(14), since $D_i$ fixes $V$. If there are at least three maximal
+halves of order $2p$, the strict majority value of $[C,K]$ recognizes
+$J$ intrinsically on all lines and gives descent. Consequently
+there are exactly two, $D_i$ and an exterior $K_i$. Put
+$H_i=K_i\cap S$, a maximal half of $S$ of order $p$.
+
+We identify all $L_i/D_i$ with $Q/\Lambda$ by the ambient projection.
+The map $S\to Q/\Lambda$ has kernel $D_0$, so the image of $H_i$
+is a hyperplane (subgroup of index two). These three hyperplanes
+are distinct. Indeed $C=V C^{K_i}$ and $V\cap C^{K_i}=R$, so
+$[V:R]=4p$. Also $C=V C^{H_i}$, so $[V:V^{H_i}]=2p$. Write
+$w=v_i u_i$ with $v_i\in V$, $u_i\in C^{K_i}$. Then $v_i$ is fixed
+by $H_i$ and an exterior element of $K_i$ moves it by $z_i$.
+Since $[V^{H_i}:R]=2$ and $K_i$ maps onto $Q/\Lambda$,
+$$
+                     [V^{H_i},Q/\Lambda]=\langle z_i\rangle.
+$$
+Here $V^{H_i}$ is invariant since the projected subgroup is normal.
+The three distinct right sides prove the claim.
+
+Fix line $i$ and take the other two indices $j,k$. Both $H_j,H_k$
+are maximal halves of $L_i$: neither can extend there, since the
+only exterior maximal halves of order $2p$ intersect $S$ in
+$D_0,H_i$. Write $F_i=[C,D_i]$. Then
+$$
+             [V,H_j]=[C,H_j]=[C^{K_i},H_j]\le F_i,
+$$
+and similarly for $k$. The equalities follow from the two products
+of fixed groups. The inclusion uses $L_i=K_iD_i$: on a vector
+fixed by $K_i$ the action of an element written in that order is
+the action of its $D_i$ factor. As the two distinct hyperplanes
+generate $Q/\Lambda$, this gives $J\le F_i$ (the sum of the
+individual difference groups contains all differences by telescoping,
+or use the normality of $F_i$). Thus the **intersection** of the
+two images from the maximal halves of order $2p$ is $J$ on every
+line. This yields the missing intrinsic rule and contradicts descent.
+Together with (11) this proves (13).
+
+### 7e. A common saturation obstruction, including stationary elementary bottoms
+
+For a finite 2-group $L$ acting on a finite abelian 2-group $A$ put
+$$
+        d(H)=\log_2 [A:A^H]-\log_2 |H| \qquad(H\le L).
+$$
+This is submodular: $d(H\vee K)+d(H\cap K)\le d(H)+d(K)$,
+by the product arguments for the orders and fixed spaces. Fix a
+power of two $h\ge2$. Call $H$ saturated in $L$ if for all $H<K\le L$
+$$
+ d(K)-d(H)\ge c([K:H]),\qquad
+ c(m)=\begin{cases}1&1<m<h,\\2&m\ge h,\\0&m=1.\end{cases}
+$$
+Here $c$ is nondecreasing and $c(mn)\le c(m)+c(n)$.
+
+* If $H$ is saturated in $L$, then $H\cap L'$ is saturated in each
+  $L'\le L$. For $H\cap L'<K\le L'$, compare $K$ with $K\vee H$:
+  $d(K)-d(H\cap L')\ge d(K\vee H)-d(H)$ and
+  $[K\vee H:H]\ge[K:H\cap L']$.
+* Saturation is transitive. If $H$ is saturated in $L'$ and $L'$
+  in $L$, for $H<K\le L$ split the gain at $K\cap L'$ and use the
+  previous comparison on the upper step. The two lower bounds add
+  to at least $c([K:H])$.
+
+Thus intersections of saturated subgroups are saturated. Write
+$T_h(A,L)$ for the least saturated subgroup. It is intrinsic to
+the action. The restriction to $L'$ has least saturated subgroup
+contained in $T_h(A,L)$, with equality if $T_h(A,L)\le L'$.
+In a strict action ($d(H)\ge1$ for $H\ne1$) every half subgroup
+$E$ of order at least $h$ belongs to $T_h$ in the sense $E\le T_h$:
+adjoining it to any saturated subgroup not containing it costs at
+most $1-d(E\cap T)$ for that subgroup $T$. For a nontrivial
+intersection the cost is nonpositive; otherwise the index is at
+least $h$ and the cost at most one. Both are impossible.
+
+**Claim.** The following actions have $T_h$ equal to the whole acting
+group: $(I,Q_0)$, $(I,Q)$, $(B,M/B)$, $(C,N/C)$ and $(C,G_i/C)$.
+Use $h=2$ at $a=1$ in the stationary elementary case and
+$h=a\lambda$ for $a>1$, whether or not the maxima are matched.
+
+First suppose $a>1$. By absorption in the three strict actions,
+the least saturated groups contain the projection kernels to
+$Q_0,Q,Q$ respectively. Indeed §7b's maximal halves contain those
+kernels and have orders $2a\lambda_0,a\lambda,2a\lambda$, all at
+least $a\lambda$ by $\lambda\le2\lambda_0$. Above the kernels, the
+fixed groups for a projected subgroup $H$ are, respectively,
+$I^H,I^H W,I^H$. Thus all **increments** of $d$ are just those
+on $I$ for the projected subgroups. The three least saturated
+groups are therefore full preimages of
+$$
+   T_0=T_h(I,Q_0),\qquad T=T_h(I,Q),\qquad T=T_h(I,Q).
+$$
+The correspondence here uses only comparisons with overgroups of
+the given subgroup, not an assumption about smaller subgroups.
+
+At $a=1$ the same proof works for $M$ and the lines using the
+order-two kernels. For $N$, where the projection kernel is trivial,
+we must instead prove $T_2(C,Q)=T_2(I,Q)$. Use §3's $K_i$, stopping
+at the first stabilization $s$. Every step $K_i<K_{i+1}$ has
+index two, with
+$$
+ [C^{K_i}:C^{K_{i+1}}]\le4 .
+$$
+For $i=0$ this is (4); for $i>0$ use
+$C^{K_i}=f(I^{K_{i-1}})$ by pulling back the action through
+$\phi$, as $K_i$ contains $\xi$ and $\phi K_i=K_{i-1}$.
+Thus the index is $[I^{K_{i-1}}:I^{K_i}]$, at most the previous
+index on $C$ by intersection with $I$. The bound also holds on
+$I$. Every saturated subgroup on either module must contain every
+$K_i$: once it contains $K_i$, saturation restricts to $K_{i+1}$,
+where $K_i$ is not saturated. Above $K_s$ the fixed groups on
+$C$ are $I^H W$ by §3's lifting obstruction. The two tests on
+these overgroups therefore coincide, as claimed.
+
+Now in both cases the preimage orders in the two kernels agree by
+$f$, giving $|T|=2|T_0|$. By restriction $T_0\le T$, and $T$
+cannot lie in $Q_0$, since then restriction gives equality.
+The fixed groups $I^{T_0}$ and $I^T W$ correspond by $f$, so
+$I^{T_0}=I^T U$: the index is two and an odd element moves $U$.
+Consequently
+$$
+ [I^{T_0},M]=[I^T,M]\le[I^T,N]=[I^T W,N].
+$$
+Equal orders give equality, and the common line rule
+$[I^T,G_i]$ is the same subgroup. Descent forces $I^{T_0}=U$.
+Saturation then forces $T_0=Q_0$ (a proper overgroup with unchanged
+fixed group would lower $d$). This proves the claim.
+
+**Quantitative consequences.** For each of the displayed actions
+and every subgroup $F\le L$,
+$$
+     h^{d(L)-d(F)}\le [L:F]. \tag{14a}
+$$
+Indeed from a proper $F$ there is always a strict enlargement failing
+the saturation threshold. Every positive gain is exactly one and
+costs index at least $h$. Multiply along this finite increasing chain.
+In particular for $a>1$, with $\delta=\log_2([I:U]/n)$,
+$$
+ \lambda_0 h^\delta\le n,\qquad
+ \lambda h^\delta\le 2n.
+$$
+Take $F=\Lambda_0,\Lambda$, respectively. At $a=1$ the line
+fixed-index bound gives $[I:I^F]\ge|F|$ by taking the preimage
+of $F$ in $G_i/C$, so the same inequalities apply with the same
+definitions of the largest tight subgroups. In particular every
+maximal subgroup of either $Q$ or $Q_0$ has fixed space on $I$
+of index over the full fixed space at most four. The assertion
+for *all* subgroups in (14a) is stronger than a bound at $F=1$.
+When $\delta=0$ the numerical test at $1$ alone excludes nothing.
+
+**Stronger threshold for matched maxima.** In matched slack use the
+notation of §7d, and write $A=Q/\Lambda=Q_0/\Lambda_0$ via the
+ambient identification. The matched isomorphism induces an
+automorphism $\psi$ of $A$ and identifies the $A$-actions on $VU$
+and $VW$ via $\psi$. In both actions the fixed indices for *every*
+subgroup of $A$ are the same as on $V$, since $U,W$ are fixed
+summands modulo $R$. Thus $T=T_h(V,A)$ is $\psi$-invariant for
+**every** threshold $h$. If $h=2p$, the line action on $C$ absorbs
+$D_i$ and has least saturated group the full preimage of $T$.
+Its fixed group $V^T$ is therefore intrinsic on all lines.
+The two kernel fixed groups $V^T U$ and $V^T W$ match under $f$.
+As in §7d, $[V^T,N]=[V^T,M]$ then descends unless $V^T=R$,
+which forces $T=A$ by saturation. Consequently
+$$
+      (2p)^\delta\le |A|=n/\lambda_0.
+$$
+Indeed $d(A)=\delta$ on $V$ by tightness of $\Lambda$, so this
+is (14a) for $F=1$. In particular if $\delta\ge2$ the lower bound
+on $n$ is already $16a^2\lambda_0^3$. The distinction between
+$h=p$ and $h=2p$ matters: the latter absorption was only used in
+the **lines**, not in the two smaller kernel actions.
+
+**Necessary normal jumps in the same quotient.** In §7d we can
+require each exterior competitor of size at least $2p$ to be
+normal in its line quotient. In fact for a maximal half $H$ in
+$S$ of order at least $p$, its unique maximal extension $K$ in
+$L_i$ is normal there exactly when $H$ is normal in $S$.
+If $K$ is exterior this follows by uniqueness and $L_i=KS$;
+if $K=H$, conjugation by $b_i$ also preserves $H$. To see the
+last point, the commutators with $b_i$ in the quotient lie in
+$X$ of order $a$. Since $|H|\ge p>a$, two elements of $H$ have
+the same commutator with $b_i$, giving a nonidentity element of
+$H$ fixed by $b_i$. Thus $H$ and its conjugate as maximal halves
+of $L_i$ intersect nontrivially and coincide. Now repeat the
+family counts at $k\ge2p$ and the cancellation argument of §7d
+with **normal** maximal halves alone, noting $D_i$ is normal.
+
+For each such competitor $K$ put $H=K\cap S$. Its projections
+$T<T'$ to $A$ (of $H,K$ respectively) are normal, of index
+$[T':T]=2$, with $|T|\ge p$. By the fixed-group products in §7d,
+$$
+ [V:V^T]=2|T|,\qquad [V:V^{T'}]=2|T'|,\qquad
+                 [V^T,T']=\langle z_i\rangle .
+$$
+For the last equality decompose $w=v u$ with $v\in V$ and
+$u\in C^K$; $v$ is $H$-fixed and moves by $z_i$ under an exterior
+element of $K$. The fixed index two makes this the entire image.
+Hence the sum of the target lines for **all** normal jumps of
+these orders and fixed indices in $(V,A)$ must contain $\Pi$.
+This sum is $f$-stable by the matched actions on $VU,VW$; it
+cannot simply be assumed intrinsic on the lines.
+
+**Transfer to §5b when $\lambda>1$.** The comparison in §§7b,
+7d and the strengthened thresholds in this section still work
+for $a=1$ in the stationary elementary row if $\lambda>1$.
+Indeed for every nontrivial tight subgroup $F$ of $Q$ the
+strict bound in $N$ forces $C^F=I^F W$: an exterior fixed vector
+would give $[C:C^F]=[I:I^F]=|F|$. This also holds for every
+overgroup of $F$, so the preimage of $\Lambda$ is maximal half
+in $N$. The other two maximal halves use the order-two kernels
+as before. For $h=\lambda$, absorption in $N$ now forces the
+least saturated subgroup to contain $\Lambda$, and on that
+interval the $C$ and $I$ increments coincide. The least saturated
+subgroup on $I$ also contains $\Lambda$: adjoining any tight
+group costs at most zero by submodularity and $d\ge0$.
+Thus the projection proof works for this $h$, too.
+
+In particular matching is equivalent here to $\xi\in\Lambda$:
+$f(P_M)/C$ contains $\xi$, so a nontrivial intersection forces
+equality. When matched, $\phi\Lambda=\Lambda_0=\Lambda\cap Q_0$,
+and $K_s\le\Lambda$. For the latter, $\Lambda$ has an odd
+element; $\Lambda\cap K_s$ contains one too, by subtracting the
+stable projection to $L$ (a sufficiently high iterate of $\phi$).
+Such an element has height $s$ and its iterates generate $K_s$.
+Hence in the matched case $[I^{K_s}:R]=|L|2^{\delta-j+1}$ by
+§5b. In particular the tight case requires $|L|\ge 2^{j-1}$;
+the active quotient alone cannot be tight.
+
+### 7f. Two quotient maps, without a containment assumption
+
+Take $a>1$. There are epimorphisms
+$$
+     \alpha:S=N/C\longrightarrow Q,\qquad
+     \beta:S\xrightarrow{\bar f^{-1}}M/B\longrightarrow Q_0,
+$$
+with kernels $X,Y$ of orders $a,2a$. In particular $Y$ is abelian.
+For $H\le Q_0$ set $p(H)=\beta(\alpha^{-1}H)$, and start at $1$,
+iterating $p$ until the increasing chain stabilizes at $A$. This
+is the least fixed point by monotonicity. Set $E=\alpha^{-1}A$.
+Then $E\le\beta^{-1}A$ has index two there, $\beta(E)=A$ and
+$[Y:Y\cap E]=2$. We have $A=1$ exactly if $X\le Y$.
+
+**Reverse flag.** Starting at $A_0=A$, as long as $A_i\le Q_0$
+put $A_{i+1}=\alpha(\beta^{-1}A_i)$. Since $X\le\beta^{-1}A$,
+$$
+    \alpha^{-1}A_{i+1}=\beta^{-1}A_i,\qquad
+    [A_{i+1}:A_i]=2.
+$$
+Indeed the first step is increasing by $E\le\beta^{-1}A$ and
+subsequent steps by monotonicity; the index is by orders. Stop at
+the first $s$ with $A_s\not\le Q_0$. Necessarily $A_{s-1}=A_s\cap Q_0$.
+No normality of $A$ in $Q$ is asserted.
+
+Write $V_i=I^{A_i}$. The fixed groups on $C$ for $\alpha^{-1}H$
+are $I^H W$, and those on $B$ for $\bar f^{-1}(\beta^{-1}H)$
+are $I^H$ when $H\le Q_0$, by the centralizer rules of L7b §1.
+Consequently
+$$
+ f(V_i)=V_{i+1}W,\quad [V_i:V_{i+1}]=2\quad(0\le i<s),
+ \qquad V_{s-1}=V_s U .
+$$
+In particular $d(A_i)$ for the $I$-action is constant along this
+entire flag. Also $[V_s,N]=[V_{s-1},M]$ is $f$-stable, by the
+same order squeeze as in §7e. If $V_s>R$, intrinsic recognition
+of this subgroup on the lines would suffice for descent.
+
+For $i<s$ the action of $A_{i+1}$ on $V_i$ factors through its
+order-two quotient by $A_i$, and the fixed index is two. Thus
+$\ell_i=[V_i,A_{i+1}]$ has order two and lies in $V_{i+1}$.
+Commuting $f(V_i)=V_{i+1}W$ with $\alpha^{-1}A_{i+2}$ gives
+$f(\ell_i)=\ell_{i+1}$ for $i+1<s$. The use of quotient actions
+here is only on $C$ and $B$, respectively.
+
+**A necessary initial pairing.** Put $F=f^{-1}(V_0 W)\le B$.
+This is the fixed subgroup for $\bar f^{-1}(E)$, so $F\cap I=V_0$
+by $\beta(E)=A$ and $[F:V_0]=2$. Take $b\in F-V_0$. Then
+$$
+ b\notin I,\qquad b^2\in I,\qquad
+ [b,C_0]=f^{-1}(\ell_0),\qquad |[b,C]|=4. \tag{15}
+$$
+Indeed $YE=\beta^{-1}A=\alpha^{-1}A_1$. Commuting $V_0W=C^E$
+with $Y$ therefore gives $\ell_0$ (write elements in order $EY$).
+Pull back to get $[F,C_0]=[b,C_0]$ since $V_0$ centralizes $C_0$.
+The map on $C$ is a homomorphism, so its image has order at most
+four. The strict bound gives at least four, using $bC$ in $N/C$
+if $b\in T$ and in its line otherwise. The image is elementary
+since $b^2\in I$ and all commutators lie in $I$.
+
+In fact we can prescribe any $w\in W-R$ and choose $b$ to be an
+**involution**, with
+$$
+  f^k(b)\in V_{k-1}-V_k\quad(1\le k\le s),\qquad
+  f^s(b)\in U-R,\qquad f^{s+1}(b)=w .
+$$
+Start at $f^{-1}(w)\in U-R\subset V_{s-1}-V_s$ and pull back
+through $f(V_i)=V_{i+1}W$. At each step membership in the next
+smaller term would put the previous vector in $V_{i+2}W\cap I
+=V_{i+2}$, a contradiction. The last pullback lies in $F-V_0$.
+All pullbacks preserve order. For $C_1=C_C(b)$ the pattern (15)
+gives $C_1\le C_0$ and $[C_0:C_1]=2$, since $C_1\cap C_0$ and
+$C_1$ have the same order. Furthermore
+$$
+      C_B(C_1)=I\langle b\rangle .
+$$
+Indeed $[C_1:I]=a>1$, so the strict bound in $M$ gives fixed
+index at least $2a$ on $B$, and the displayed subgroup attains it.
+
+This gives two exhaustive alternatives. If $f(w)C\notin E$,
+then $b\notin T$ since $[b,w]\ne1$, so the initial line
+$f^{-1}\ell_0$ lies in $\Pi$. Moreover $s\ge2$: $A_1$ is generated
+by the even $A$ and the image of the involution $f(w)$. Otherwise
+$b\in T-I$ since $[b,w]=1$, so **an interior vector** must have
+the rank pattern $(1,2)$ on $(C_0,C)$. In particular if $s=1$
+only this latter alternative is possible. Here also every
+$c\in C_0$ with $[b,c]\ne1$ has $f(c)$ odd, since $f(c)C\in Y-E$
+and $A_1\cap Q_0=A$. Hence $f(c^2)\notin D$. This last assertion
+is only for $s=1$. These tests use no hypothesis that $I$ is
+elementary or that $\alpha^{-1}A$ is characteristic.
+
 ## 8. Local GAP controls and residual map
 
-All four scripts in this directory use the prefix
+The scripts in this directory use the prefix
 `leaf_O4_strictEven_partialOne`. Each finished in under ten minutes.
 These are screens of ingredients, **not** group witnesses, exhaustive
 searches for witnesses, or substitutes for the transport proofs.
@@ -653,14 +1110,37 @@ searches for witnesses, or substitutes for the transport proofs.
   subgroups; a separate small-group sample found no such pairs.
   The latter run included 326 tight comparisons, 616 restrictions
   and 4,472 Frattini containment tests. Time-capped counts can vary.
+* `_family.g`: six strict matrix actions, 100 ordered pairs of
+  distinct maximal halves, 34 restrictions, 55 interior and 45
+  extended members, 49 order-two exceptions, 107 exterior competitor
+  checks (22 of at least the distinguished size, all 22 normal;
+  the projected fixed indices and target lines were verified). Boundary controls:
+  six diagonal halves, 12 generating pairs and six unique directions.
+  A separate time-bounded small-group loop checked 4,398 saturation
+  families, 12,648 restrictions, 50 absorptions and 116 positive
+  growth tests in one run. Counts depend on machine load.
+* `_shift.g`: 29,794 two-quotient flags (7,080 disjoint and
+  13,964 partially overlapping kernels; 56 nonnormal forward
+  endpoints, 16,300 proper reverse endpoints). The fixed-index-two
+  screen found 6,177 jumps, including 4,365 with nonelementary
+  domain; 50,384 of 185,272 products of involutive lifts with
+  involutive fixed-space elements had nontrivial square. The latter
+  is a caution against assuming such adjustments preserve order.
 
 All rows retain the original leaf and L7b §14 hypotheses. **No Lean
 change is warranted.**
 
 | L7 residual cell | L9 disposition |
 |---|---|
-| `aOne_alpha_eps0_elem` | **Open.** §5a excludes $C^\xi\le IW$. In the other case either no exterior rank-one source and $J_I=0$, or an exterior source with character active on $K_*$ (§5). |
+| `aOne_alpha_eps0_elem` | **Open.** §5a excludes $C^\xi\le IW$. In the other case either no exterior rank-one source and $J_I=0$, or an exterior source with character active on $K_*$ (§5); §§5b, 7e apply to both. |
 | `aOne_alpha_eps1_elem` | **Closed**, §§2–4: repeated targets descend unless there is an exterior packet, which contradicts the active-character iteration. |
 | `aLarge_n2_derived2` | **Closed**, §6: odd contained case by squares, even contained case by Frattini comparison, non-contained case by (8)–(9) and the line derived-action rule. |
-| `aLarge_nMore_tight` | **Open.** §7a applies; either $X\not\le Y$, or the flag and restrictions of §7c hold. |
-| `aLarge_nMore_slack` | **Open.** §7a applies; matched maxima require (11), distinct maxima require (12) and $X\cap Y=1$. |
+| `aLarge_nMore_tight` | **Open.** §§7a, 7e, 7f apply; the initial pairing (15) must be exterior with $s\ge2$ or interior. If $X\le Y$ also use §7c. |
+| `aLarge_nMore_slack` | **Open.** §§7a, 7e, 7f apply; matched maxima require (13) and exterior competitors on all lines; distinct maxima require (12) and $X\cap Y=1$. |
+
+For the original L7 labels, `aOne_alpha_eps0_Qnoncyclic` reduces
+to the first row by L7b, `aOne_alpha_eps1_Qnoncyclic` closes by
+L7b and the second row, `aOne_beta_Qnoncyclic` closes by L7b, and
+`aLarge_Q_noncyclic` reduces by L7b and the third row to the last
+two rows. The estimates above do not identify all flag subgroups
+intrinsically, so they are not a uniform closure.

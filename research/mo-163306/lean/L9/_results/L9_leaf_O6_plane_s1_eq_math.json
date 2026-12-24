@@ -1,5 +1,21 @@
 {
  "leaf": "leaf_O6_plane_s1_eq",
  "kind": "math",
- "error": "This operation was aborted"
+ "gen": "Proved E2b-II-small by fixed-subgroup transport and an odd-square argument.  \nProved E4b-2 for elementary \\(E\\); non-elementary survivors require order at least \\(2^{23}\\).  \nReduced E4c-nc, E2b-II-large, E2d-I and E2d-II via restriction ranks and additional exclusions.  \nGAP local checks passed; draft and six-cell table saved in `lean\\L9\\leaf_O6_plane_s1_eq_draft.md`.  \nWhole leaf remains open; no Lean changes.",
+ "verdict": {
+  "verdict": "major",
+  "summary": "E2b-II-small is proved. Elementary E4b-2 is not: [q0,t]=1 does not put q0 in B, since C_E(t) properly contains B. The 2^23 bound is unproved. Five L7 cells stay open.",
+  "closed_subbranches": [
+   "E2b-II-small",
+   "E2d-II pure triangle at q=ell=8"
+  ],
+  "new_open_subbranches": [
+   "E4b-2 elementary",
+   "E4b-2 non-elementary ell>=8, c-class moves under A, order bound not 2^23",
+   "E4c-nc",
+   "E2b-II-large",
+   "E2d-I",
+   "E2d-II mixed only at q=ell=8"
+  ]
+ }
 }

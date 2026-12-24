@@ -1,5 +1,21 @@
 {
  "leaf": "leaf_O6_line_evenEven_s1_big",
  "kind": "math",
- "error": "This operation was aborted"
+ "gen": "Partial: six of eight L7 residual cells excluded; whole leaf remains open.  \nClosed mixed M-b, N0.1, N0.2 and all three \\(|Y|=4\\) cells.  \nRemaining: Sat* \\(|Y|\\ge16\\) and nonSat N1 \\(|Y|\\ge8\\).  \nDerived paired CD flags, an involution obstruction and Sat* flag rigidity.  \nDraft and GAP checker saved in `lean\\L9`; local GAP checks passed.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted for the six sub-branch closures only; the leaf leaf_O6_line_evenEven_s1_big stays open, so its sorry stays. Re-running o6line_colour.g (68 s) reproduced every count quoted in the draft, but these are local sanity checks, not a proof, and the 'exterior meets' block only tests the last loop member. All six closures check out by hand from Lemma 1 (J_N∩Z=1, J_M∩Z=<z_0>), Props 2-6 and Cor 7, citing only accepted results and nothing on a do-not-cite list. Mixed M-b: f(z_j)=a would put z_j in J_M. N0.2: it would force a=z_0. The three #Y=4 cells: f(z_j)=b lies in J_N although z_j is not in J_M. N0.1: Cor 7 gives o_0>0. One gap does not affect these closures: section 6 'every elementary class is conjugation-invariant' omits the h_1 direction. The repair uses G_1's exterior elementary member and the elementary action lemma. That paragraph feeds only Cor 8 and the stated residual constraints. Minor wording issues are noted in the review file.",
+  "closed_subbranches": [
+   "imgMixed.extraMember M-b",
+   "imgEven.nonSat /Y/>=8 N0.1",
+   "imgEven.nonSat /Y/>=8 N0.2",
+   "/Y/=4 one-full(i) dim4",
+   "/Y/=4 two-full dim4",
+   "/Y/=4 two-full dim3"
+  ],
+  "new_open_subbranches": [
+   "imgEven.Sat* /Y/>=16 with j_M(z_0)=j_N(a)=j_{G_l}(z_l)=2, the section 5 opposite endpoint, the Cor 8 intrinsic flag (needs the conjugation-invariance repair) and no full projection of an elementary CD member onto H_l/A",
+   "imgEven.nonSat /Y/>=8 N1 (o_0>0) with the section 5 opposite endpoint and the Prop 5 fixed-index and adjacent-colour tests"
+  ]
+ }
 }
