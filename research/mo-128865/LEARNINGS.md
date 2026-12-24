@@ -1,6 +1,6 @@
 # mo-128865: amenable groups with cyclic centralizers. Learnings
 
-Status: **paused after triage (no-go)**. Last literature check: 2026-12-23.
+Status: **paused after triage (no-go)**. Last literature check: 2026-12-24.
 
 ## Phase 0 (2026-12-22)
 - Freshness: `proofs/mo-128865.lean` returned 404 (open) and the control returned 200. The detail API shows `solution: null`.
@@ -50,3 +50,4 @@ Status: **paused after triage (no-go)**. Last literature check: 2026-12-23.
   - google-deepmind/formal-papers-2026 MinAPExamples.lean: Tarski monsters are MinAP; unrelated to amenability.
   - SauersML/group-approximation: audit files only.
 - Watch list: leanprover/lean-eval, matthias567/lean-amenable-release.
+- 2026-12-24 daily: Lean repo check found 0 errors and no prior proof. New hits (agalatan Burnside, FrontierX-Lab WP geometry) are unrelated, and the lean-eval commits are unrelated problems.
