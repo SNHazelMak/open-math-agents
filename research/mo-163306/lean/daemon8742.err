@@ -1,0 +1,75 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53205)
+Traceback (most recent call last):
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-urban-umbrella\research\mo-163306\lean\lean_daemon.py", line 145, in do_POST
+    self._reply(res)
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-urban-umbrella\research\mo-163306\lean\lean_daemon.py", line 128, in _reply
+    self.end_headers()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53203)
+Traceback (most recent call last):
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-urban-umbrella\research\mo-163306\lean\lean_daemon.py", line 145, in do_POST
+    self._reply(res)
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-urban-umbrella\research\mo-163306\lean\lean_daemon.py", line 128, in _reply
+    self.end_headers()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60179)
+Traceback (most recent call last):
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-urban-umbrella\research\mo-163306\lean\lean_daemon.py", line 145, in do_POST
+    self._reply(res)
+  File "C:\Users\hazelmak\.copilot\repos\copilot-worktrees\open-math-agents\hazelmak-urban-umbrella\research\mo-163306\lean\lean_daemon.py", line 128, in _reply
+    self.end_headers()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\hazelmak\AppData\Local\Programs\PythonNuget312\tools\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------

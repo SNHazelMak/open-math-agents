@@ -1,3 +1,6 @@
 listening on 127.0.0.1:8741
 worker 0 ready=True in 816s
 worker 1 ready=True in 817s
+worker 0 ready=True in 390s
+worker 0 ready=True in 866s
+worker 1 ready=True in 149s

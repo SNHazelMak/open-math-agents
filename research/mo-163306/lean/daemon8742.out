@@ -2,3 +2,9 @@ listening on 127.0.0.1:8742
 worker 0 ready=True in 816s
 worker 1 ready=True in 816s
 worker 2 ready=True in 816s
+worker 2 ready=True in 1124s
+worker 1 ready=True in 1125s
+worker 0 ready=True in 455s
+worker 2 ready=True in 1308s
+worker 2 ready=True in 47s
+worker 0 ready=True in 866s
