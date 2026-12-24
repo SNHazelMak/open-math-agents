@@ -1,0 +1,212 @@
+3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+=== check_proof_tables.py [exit 0] ===
+(15,3) positivity rows: 12 ordinary + 4 transposed, 34 free coefficients cancel
+scaled constants: [-162437100831360, 162421843199616] exact sum: -775168/729
+(8,4) orbits 57, fixed 54, free 3
+  (0, 0, 0, 2, 3, 3): d^n L = 2822917476241547/762939453125000
+  (0, 1, 1, 2, 2, 2): d^n L = 376712317267753/152587890625000
+  (1, 1, 1, 1, 2, 2): d^n L = 823984012041813/6103515625000000
+  ordinary 51 blocks; 54 total dimension; 54 total rank
+  transposed 83 blocks; 149 total dimension; 82 total rank
+12 printed graphs: all characters, all size 1-4 cuts and all 8192 orbit subsets pass.
+
+=== check_proof_tables.py --emit-graphs [exit 0] ===
+0123 2b646f2689e0d54e218ba414313d00 5656 1 2 1 0 2
+0124 1b3ce3ed5103aa089754064ae2a072 3095 1 1 1 0 0
+0126 589d92e65912cac895946652a2a372 1792 1 1 2 1 0
+0127 0210408a63b5499c1ab2ce13467610 13076 1 1 0 3 0
+0135 69f53fa0c5701dab3029d4861d2e84 8729 1 1 0 3 2
+0147 180c826ab95756caae9d6755d3ab7a 1802 1 1 2 1 0
+0235 30588cc1321622910c544a898ac254 1567 1 1 3 2 0
+0236 3b6cef62c9005a48b094265602a172 3644 1 2 1 0 2
+0134,0145 0320610d4bc1a85e13732e0a667910 16142 1 2 1 1 2
+0145,0367 0320610352f2699614f3ca1a865e10 10521 1 2 1 1 0
+0134,0136 0320610c58f389c61733e202e61f10 794 1 2 1 1 2
+0136,0367 0320610173e6291e1c738e0b867c10 15665 1 2 1 1 0
+
+=== check_baseline.py [exit 0] ===
+(8,4) Pauli weight vector: [1, 0, 0, 0, 0, 840, 4620, 21000, 39075]
+(15,3) positivity rows: 12 ordinary + 4 transposed, 34 free coefficients cancel
+scaled constants: [-162437100831360, 162421843199616] exact sum: -775168/729
+(6,4) orbits 26, fixed 24, free 2
+  (0, 0, 0, 2, 2, 2): d^n L = 8093792459243273/1525878906250000
+  (1, 1, 1, 1, 1, 1): d^n L = -2454674762223699/1525878906250000
+  ordinary 24 blocks; 25 total dimension; 25 total rank
+  transposed 42 blocks; 66 total dimension; 34 total rank
+(8,4) orbits 57, fixed 54, free 3
+  (0, 0, 0, 2, 3, 3): d^n L = 2822917476241547/762939453125000
+  (0, 1, 1, 2, 2, 2): d^n L = 376712317267753/152587890625000
+  (1, 1, 1, 1, 2, 2): d^n L = 823984012041813/6103515625000000
+  ordinary 51 blocks; 54 total dimension; 54 total rank
+  transposed 83 blocks; 149 total dimension; 82 total rank
+
+=== check_negative_controls.py [exit 0] ===
+AME(4,3): checked 6 full-rank projections of [I|B]; B = [[1, 1], [1, 2]]
+AME(6,4): checked 20 full-rank projections of [I|B]; B = [[1, 1, 1], [1, 2, 3], [1, 3, 2]]
+AME(8,5): checked 35 full-rank graph cut matrices at trial 3665; A = [[0, 4, 0, 0, 4, 1, 4, 4], [4, 0, 1, 4, 1, 3, 3, 0], [0, 1, 0, 1, 2, 4, 1, 4], [0, 4, 1, 0, 2, 2, 1, 0], [4, 1, 2, 2, 0, 1, 3, 2], [1, 3, 4, 2, 1, 0, 2, 2], [4, 3, 1, 1, 3, 2, 0, 0], [4, 0, 4, 0, 2, 2, 0, 0]]
+
+=== L1/c55r1_certificate15.py [exit 0] ===
+n=15: relabelling group order 72; orbits 448; Lemma-1 fixed 377; free 71
+App. B symmetric-function identities (a, p, L and b, q, H) verified
+App. B: every auxiliary polynomial equals (contraction of M^m with stated real vector)/(1,2,6,5,1,1,1,8)
+App. B: T = 243 A'^10[...] is a positive combination of 4 transposed contractions
+O: 3^15 * constant part C_O = -162437100831360; nonzero free coefficients: 34
+T: 3^15 * constant part C_T = 162421843199616; nonzero free coefficients: 34
+free coefficients of O and T are exact negatives (34 orbits, all with min k = [8])
+L(O+T) = (C_O + C_T)/3^15 = -775168/729
+free orbit -> coefficient in 3^15 L(O):
+   (0, 0, 0, 1, 7, 7) 157241170944
+   (0, 0, 0, 2, 6, 7) 116803342656
+   (0, 0, 0, 3, 5, 7) 102372221952
+   (0, 0, 1, 2, 6, 6) -257284931904
+   (0, 0, 2, 3, 5, 5) -2149816660992
+   (0, 1, 1, 1, 6, 6) 5830266169728
+   (0, 1, 1, 2, 5, 6) 3830832061056
+   (0, 1, 1, 3, 4, 6) 3583027768320
+   (0, 1, 2, 2, 5, 5) 5043046200192
+   (0, 1, 3, 3, 4, 4) -17915138841600
+   (0, 2, 2, 1, 5, 5) 19889727137280
+   (0, 2, 2, 2, 4, 5) 20669427979200
+   (0, 2, 2, 3, 3, 5) 21498166609920
+   (0, 2, 3, 2, 4, 4) 7576338369600
+   (0, 2, 4, 3, 3, 3) -35830277683200
+   (0, 3, 3, 1, 4, 4) 13436354131200
+   (0, 3, 3, 2, 3, 4) 63847201017600
+   (0, 3, 4, 2, 3, 3) 28016923334400
+   (0, 4, 4, 1, 3, 3) -28376533785600
+   (0, 4, 4, 2, 2, 3) 7576338369600
+   (0, 4, 5, 2, 2, 2) 20669427979200
+   (0, 5, 5, 1, 2, 2) -39573495561600
+   (0, 6, 6, 1, 1, 1) -6629909045760
+   (1, 1, 1, 1, 5, 6) -7661664122112
+   (1, 1, 1, 2, 4, 6) -10749083304960
+   (1, 1, 2, 1, 5, 5) 2812807565568
+   (1, 1, 3, 2, 4, 4) 53745416524800
+   (1, 2, 2, 1, 4, 5) -41338855958400
+   (1, 2, 2, 2, 3, 5) -64494499829760
+   (1, 2, 3, 1, 4, 4) -68898093264000
+   (1, 2, 4, 2, 3, 3) 107490833049600
+   (1, 3, 3, 1, 3, 4) -56033846668800
+   (1, 3, 3, 2, 2, 4) -107490833049600
+   (1, 3, 5, 2, 2, 2) 64494499829760
+AME(15,3) CERTIFICATE REPRODUCED EXACTLY: L(O+T) = -775168/729 < 0
+
+=== L1/c55r1_operators.py [exit 0] ===
+letters as permutations (images of copies 0,1,2): {'e': (0, 1, 2), 'r': (1, 2, 0), 'r2': (2, 0, 1), 's': (1, 0, 2), 'rs': (2, 1, 0), 'r2s': (0, 2, 1)}
+M entries (letter: a+b w):
+   A {'e': (1, 0), 'r': (0, 1), 'r2': (-1, -1)}
+   B {'s': (1, 0), 'rs': (0, 1), 'r2s': (-1, -1)}
+   C {'s': (1, 0), 'rs': (-1, -1), 'r2s': (0, 1)}
+   D {'e': (1, 0), 'r': (-1, -1), 'r2': (0, 1)}
+d=2: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=4, Y^G=0, M'^G=2
+d=3: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=15, Y^G=6, M'^G=3
+d=4: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=36, Y^G=20, M'^G=4
+d=5: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=70, Y^G=45, M'^G=5
+NUMERICAL d=2: Delta herm err 1.4e-15, min eig -1.708e-15; Delta'^Gamma sym err 0.0e+00, min eig -2.905e-15
+NUMERICAL d=3: Delta herm err 1.4e-15, min eig -7.124e-15; Delta'^Gamma sym err 0.0e+00, min eig -1.277e-14
+ALL EXACT OPERATOR CHECKS PASSED
+
+=== L1/c55r1_controls.py [exit 0] ===
+Part 1+2: AME(4,3)
+AME(4,3) code [I|B], B=[[1, 1], [1, 2]]: 9 codewords, minimum distance 3 = n/2+1 (MDS) -> AME
+  exact moments of all 6^4 = 1296 assignments; 10 orbits; L constant on every orbit of the order-72 group; Lemma 1 verified on all fixed orbits
+  free orbits (0): 
+  ordinary: all 22 matrices (a,b,c,m), full real auxiliary space, total dim 69, total rank 10: PSD (exact)
+  transposed: all 22 matrices (a,b,c,m), full real auxiliary space, total dim 69, total rank 9: PSD (exact)
+Part 1+2: AME(6,4)
+AME(6,4) code [I|B], B=[[1, 1, 1], [1, 2, 3], [1, 3, 2]]: 64 codewords, minimum distance 4 = n/2+1 (MDS) -> AME
+  exact moments of all 6^6 = 46656 assignments; 26 orbits; L constant on every orbit of the order-72 group; Lemma 1 verified on all fixed orbits
+  free orbits (2): (0, 0, 0, 2, 2, 2): q^n L = 16, (1, 1, 1, 1, 1, 1): q^n L = 1
+  ordinary: all 50 matrices (a,b,c,m), full real auxiliary space, total dim 316, total rank 56: PSD (exact)
+  transposed: all 50 matrices (a,b,c,m), full real auxiliary space, total dim 316, total rank 49: PSD (exact)
+Part 1: AME(8,5)
+AME(8,5) graph state: A symmetric, zero diagonal; all 35 balanced-cut blocks A[S,S^c] invertible mod 5 (Leibniz determinants [1, 2, 3, 4]) -> AME
+  NUMERICAL: max |rho_S - I/625| over 35 cuts = 5.42e-18; norm = 0.999999999999767
+ALL CONTROL CHECKS PASSED
+
+=== L1/c55r1_controls85.py [exit 0] ===
+NUMERICAL cross-check of the Gauss-sum/congruence formula on 20 random 4-variable forms: OK
+diagonalised 47449 conjugation classes of assignments with g_1 = e
+AME(8,5): exact moments of all 6^8 assignments; 57 orbits; L constant on orbits of the order-72 group; Lemma 1 verified on all fixed orbits
+  free orbit (0, 0, 0, 2, 3, 3): 5^8 L = 233/35
+  free orbit (0, 1, 1, 2, 2, 2): 5^8 L = 51/35
+  free orbit (1, 1, 1, 1, 2, 2): 5^8 L = -9/35
+  ordinary: all 95 matrices, full real auxiliary space, total dim 1329, total rank 227: PSD (exact)
+  transposed: all 95 matrices, full real auxiliary space, total dim 1329, total rank 208: PSD (exact)
+AME(8,5) MOMENT-LEVEL CONTROL PASSED
+
+=== L2/check_dimension_gpt63astra_r1.py [exit 0] ===
+Orbits: 57 free: [((0, 0, 0), (2, 3, 3)), ((0, 1, 1), (2, 2, 2)), ((1, 1, 1), (1, 2, 2))]
+Point (scaled F): 2822917476241547/762939453125000 376712317267753/152587890625000 823984012041813/6103515625000000
+Point (scaled F): 74001087889186409677/20000000000000000000 376712317267753/152587890625000 823984012041813/6103515625000000
+Point (scaled F): 2822917476241547/762939453125000 246882184244594606081/100000000000000000000 823984012041813/6103515625000000
+Point (scaled F): 2822917476241547/762939453125000 376712317267753/152587890625000 13500154053293064193/100000000000000000000
+Ordinary blocks: 51 sum of orders: 54 sum of ranks: [54, 54, 54, 54]
+Transposed blocks: 83 sum of orders: 149 sum of ranks: [82, 82, 82, 82]
+All principal minors nonnegative at four affinely independent points.
+
+=== L4/witness_barrier_claudeopus55_r1.py [exit 0] ===
+literal T: T^4 = D^(x)8, T^8 = I (exact on an integer vector); signed permutation
+witness 0123: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 3); all |A|<=3 flat; failing cuts ['0123', '0125', '0237', '0257']; cycle cut 0246 flat
+witness 0124: twist (Pauli A idx, sign, Pauli B idx) = (1, 1, 0); all |A|<=3 flat; failing cuts ['0124', '0157', '0267', '0456']; cycle cut 0246 flat
+witness 0126: twist (Pauli A idx, sign, Pauli B idx) = (12, 1, 1); all |A|<=3 flat; failing cuts ['0126', '0137', '0247', '0346']; cycle cut 0246 flat
+witness 0127: twist (Pauli A idx, sign, Pauli B idx) = (0, 1, 13); all |A|<=3 flat; failing cuts ['0127']; cycle cut 0246 flat
+witness 0135: twist (Pauli A idx, sign, Pauli B idx) = (0, -1, 13); all |A|<=3 flat; failing cuts ['0135', '0146', '0234', '0256']; cycle cut 0246 flat
+witness 0147: twist (Pauli A idx, sign, Pauli B idx) = (12, 1, 1); all |A|<=3 flat; failing cuts ['0147', '0167', '0345', '0356']; cycle cut 0246 flat
+witness 0235: twist (Pauli A idx, sign, Pauli B idx) = (13, 1, 12); all |A|<=3 flat; failing cuts ['0235']; cycle cut 0246 flat
+witness 0236: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 3); all |A|<=3 flat; failing cuts ['0236', '0245', '0357', '0467']; cycle cut 0246 flat
+witness 0134+0145: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 6); all |A|<=3 flat; failing cuts ['0134', '0145', '0156', '0567']; cycle cut 0246 flat
+witness 0145+0367: twist (Pauli A idx, sign, Pauli B idx) = (1, 1, 6); all |A|<=3 flat; failing cuts ['0145', '0367', '0457', '0567']; cycle cut 0246 flat
+witness 0134+0136: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 6); all |A|<=3 flat; failing cuts ['0134', '0136', '0156', '0347']; cycle cut 0246 flat
+witness 0136+0367: twist (Pauli A idx, sign, Pauli B idx) = (1, 1, 6); all |A|<=3 flat; failing cuts ['0136', '0347', '0367', '0457']; cycle cut 0246 flat
+normalizer order 64; distinct image failure sets 12: [['0123'], ['0124'], ['0126'], ['0127'], ['0134', '0136'], ['0134', '0145'], ['0135'], ['0136', '0367'], ['0145', '0367'], ['0147'], ['0235'], ['0236']]
+inclusion-minimal orbit sets meeting every (image) failure set:
+  10 0123,0124,0126,0127,0134,0135,0147,0235,0236,0367  omitted: 0136,0145
+  10 0123,0124,0126,0127,0135,0136,0145,0147,0235,0236  omitted: 0134,0367
+orbits in every hitting set (forced): 0123,0124,0126,0127,0135,0147,0235,0236
+
+=== L4/two_replica_mixed_claudeopus55_r1.py [exit 0] ===
+explicit point satisfies (a)-(e) exactly; row values (depend only on the number m of minus signs):
+  m=0: 843/128
+  m=1: 51/16
+  m=2: 299/128
+  m=3: 5/4
+  m=4: 91/128
+  m=5: 9/16
+  m=6: 27/128
+  m=7: 1/8
+  m=8: 43/128
+real-type values with g([8]) = 0, rows by m: {0: '1347/128', 1: '1', 2: '427/128', 3: '1', 4: '67/128', 5: '1', 6: '-53/128', 7: '1', 8: '-125/128'}
+
+=== L4/review_claudeopus55_r1_checks.py [exit 0] ===
+All 65,536 destinations: literal T is a signed permutation and T^4 = D^tensor8.
+All twelve twists checked in literal destination order; rank-derived flatness agrees.
+Normalizer image family verified; all 8,192 orbit subsets give exactly the stated barrier.
+Proposition 4 exact rows: 843/128, 51/16, 299/128, 5/4, 91/128, 9/16, 27/128, 1/8, 43/128
+Ordinary Bell-projector row 4*g(S)-g(S+t), |S|=5: -1/64
+
+=== L3 exact ledger, kernels and full spans [exit 0] ===
+(8,4): 57 orbits of multiplicity vectors, 54 fixed by Lemma 1, 3 free
+  free orbit (canonical, letters e r r2 s rs r2s): (0, 0, 0, 2, 3, 3)
+  free orbit (canonical, letters e r r2 s rs r2s): (0, 1, 1, 2, 2, 2)
+  free orbit (canonical, letters e r r2 s rs r2s): (1, 1, 1, 1, 2, 2)
+  witness values agree exactly with Pandya's archive scan/c8_4.trial
+  ordinary: 51 blocks, total dimension 54, total rank 54; ALL principal minors >= 0 (exact)
+    free orbits occurring in ordinary entries: {(0, 0, 0, 2, 3, 3): 54, (0, 1, 1, 2, 2, 2): 50, (1, 1, 1, 1, 2, 2): 46}
+  transposed: 83 blocks, total dimension 149, total rank 82; ALL principal minors >= 0 (exact)
+    free orbits occurring in transposed entries: {(0, 0, 0, 2, 3, 3): 220, (0, 1, 1, 2, 2, 2): 220, (1, 1, 1, 1, 2, 2): 202}
+  N: in every block ker G(F*) is annihilated by all three free-coordinate coefficient matrices (exact) => an open neighbourhood of F* in R^3 is feasible
+Independent block reconstruction exactly matches the archived ledger.
+S (supplementary): 190 full u-span Hermitian blocks (both families, total dimension 590), all principal minors real and >= 0 (exact, Q(omega))
+C1 (d=4): X^2=6X, Y^2=6Y, M^2=6M; (X')^G^2=2(d+1)(X')^G, (Y')^G^2=2(d-1)(Y')^G, (M')^G^2=4d (M')^G; all Hermitian -> all PSD (exact)
+C2/C3 (n=4,d=3) AME(4,3) code state: Lemma-1 values reproduced; orbit-invariance of Re-moments checked; min eigenvalue over 10+18 blocks = -1.003e-11 (numerical)
+C2/C3 (n=4,d=3) random complex state: orbit-invariance of Re-moments checked; min eigenvalue over 10+18 blocks = 5.345e+00 (numerical)
+
+Offline checks: 13/13 passed.
+=== Pandya abstract, HTML, PDF and ancillary ZIP [exit 0] ===
+source pandya-2612.37243v1-abs.html: 39703 bytes, sha256=40819f09418defdb3634dbbd6a63475b2df9d97b91190e67ab75cad77258c594, archived-identical=True
+source pandya-2612.37243v1.html: 298797 bytes, sha256=e4fda22a935891d62f01a92198a5321745bb702d9963a1cdde460005e61283f3, archived-identical=True
+source pandya-2612.37243v1.pdf: 380431 bytes, sha256=08a0eb465dbb3e0210c4ec51309c5d0ddb2fcda224096feb6740dc93ae71131c, archived-identical=True
+source ame15-3-v2-verification.zip: 114787 bytes, sha256=1b610ee5de54a09a2b156b57691058d745ca1e5bb35c2d121f4ab5f4f93ac38c, archived-identical=True
+archived c8_4 integers: 100000000000000000000 370005439445932048384 246882184244594606080 13500154053293064192
+

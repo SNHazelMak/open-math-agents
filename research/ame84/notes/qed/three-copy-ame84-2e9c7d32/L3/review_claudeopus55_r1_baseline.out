@@ -1,0 +1,14 @@
+(8,4) Pauli weight vector: [1, 0, 0, 0, 0, 840, 4620, 21000, 39075]
+(15,3) positivity rows: 12 ordinary + 4 transposed, 34 free coefficients cancel
+scaled constants: [-162437100831360, 162421843199616] exact sum: -775168/729
+(6,4) orbits 26, fixed 24, free 2
+  (0, 0, 0, 2, 2, 2): d^n L = 8093792459243273/1525878906250000
+  (1, 1, 1, 1, 1, 1): d^n L = -2454674762223699/1525878906250000
+  ordinary 24 blocks; 25 total dimension; 25 total rank
+  transposed 42 blocks; 66 total dimension; 34 total rank
+(8,4) orbits 57, fixed 54, free 3
+  (0, 0, 0, 2, 3, 3): d^n L = 2822917476241547/762939453125000
+  (0, 1, 1, 2, 2, 2): d^n L = 376712317267753/152587890625000
+  (1, 1, 1, 1, 2, 2): d^n L = 823984012041813/6103515625000000
+  ordinary 51 blocks; 54 total dimension; 54 total rank
+  transposed 83 blocks; 149 total dimension; 82 total rank

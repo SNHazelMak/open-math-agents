@@ -1,0 +1,5 @@
+All 65,536 destinations: literal T is a signed permutation and T^4 = D^tensor8.
+All twelve twists checked in literal destination order; rank-derived flatness agrees.
+Normalizer image family verified; all 8,192 orbit subsets give exactly the stated barrier.
+Proposition 4 exact rows: 843/128, 51/16, 299/128, 5/4, 91/128, 9/16, 27/128, 1/8, 43/128
+Ordinary Bell-projector row 4*g(S)-g(S+t), |S|=5: -1/64

@@ -1,0 +1,120 @@
+{
+ "lemmas": [
+  {
+   "id": "L1",
+   "statement": "Prove both three-copy positivity families. Reproduce Pandya’s exact AME(15,3) contradiction of −775168/729 and verify explicit AME(4,3), AME(6,4), and AME(8,5) controls.",
+   "hint": "Completed. Independent scripts, exact outputs, and source references are saved beside plan.md."
+  },
+  {
+   "id": "L2",
+   "depends": [
+    "L1"
+   ],
+   "statement": "The unrestricted AME(8,4) three-copy relaxation with replica symmetry, degree-six lifts of flatness, and ordinary and third-replica-transposed positivity reduces to 57 averaged permutation moments, of which 54 are fixed.",
+   "hint": "The ququart local Clifford commutant is spanned by the six replica permutations. Averaged cubic Pauli contractions introduce no additional variables."
+  },
+  {
+   "id": "L3",
+   "depends": [
+    "L2"
+   ],
+   "statement": "One rational assignment to the three free moments satisfies all 51 ordinary and 83 transposed blocks, ruling out a positive-combination contradiction in this relaxation.",
+   "hint": "Verified independently by exact Schur complements. The assignment is not an AME state."
+  },
+  {
+   "id": "L4",
+   "depends": [
+    "L2",
+    "L3"
+   ],
+   "statement": "Test the sector-supported lift with eigencharacters (−i,−i,+i) in the mixed family. A verified rational separator proves C3; without one, report only the exact scope tested.",
+   "hint": "Open and riskiest. Average only over symmetries preserving the literal sector, and retain twist labels in the shared moments."
+  }
+ ],
+ "status": {
+  "L1": {
+   "state": "proved",
+   "accepted": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L1\\proof_claudeopus55_r1.md",
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "accept",
+     "summary": "Both three-copy positivity proofs are sound. All four cited scripts passed, and an independent exact checker reproduced Pandya’s −775168/729 contradiction and verified all balanced cuts of the three AME controls. The saved L1 review notes a minor numerical diagnostic error that does not affect the proof.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L1\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "accept",
+     "summary": "No errors found: the proof establishes L1 as stated. I re-ran replay_gpt63astra_r1.py and its output is byte-identical to the saved file (PASS). The 16 certificate rows match witness15.json. Two separate expansions agree: 448 orbits (377 fixed, 71 free), the 34 nonzero free coefficients cancel exactly, and the sum is -775168/729, matching Pandya's §3.3. New checks (saved in L1 with outputs, all PASS): (a) the letter convention is a homomorphism and pi is an exact S_3 representation; (b) X, Y, Gamma X', Gamma Y' and Gamma M' are PSD by exact LDL for d=2..5, Gamma Delta' is PSD for d<=3, and the untransposed M' is not PSD; (c) brute force on AME(4,3) matches Lemma 1 on all 10 orbits; (d) for 126 entries per family at n=4, d=3, direct operator contraction (transposed family evaluated on rho rho rhobar) equals the check_baseline machinery; (e) graph_moment matches brute force for four 5-level graph states. The symmetry argument, formula (1), the positivity argument and the controls (AME(4,3), AME(6,4), AME(8,5)) all check out. Minor: the controls test only Pandya's Appendix A spans, as the proof says. This does not decide AME(8,4). Review written to L1/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L1\\proof_gpt63astra_r1.md"
+    }
+   ]
+  },
+  "L2": {
+   "state": "proved",
+   "accepted": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L2\\proof_gpt63astra_r1.md",
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "wrong",
+     "summary": "Lemma 5.4 falsely assumes site-permutation invariance of raw Reed–Solomon moments. An exact counterexample and a direct repair are recorded in L2/review_claudeopus55_r1.md. All cited scripts passed. The L2 statement itself is correct: 54 of 57 averaged moments are fixed, and the remaining three retain full affine dimension under both positivity constraints.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L2\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "accept",
+     "summary": "The L2 lemma is correct as stated: after averaging, the relaxation reduces to 57 permutation moments, of which 54 are fixed and 3 are free. The proof shows exactly this and adds no hidden hypotheses. Its §1 states the relaxation explicitly (replica symmetry, degree-six flatness lifts with |A|<=4, normalization, and ordinary and third-replica-transposed positivity). All constraints are convex and unchanged by site permutations, local unitaries and complex conjugation, so averaging loses no feasibility. I re-ran check_dimension_gpt63astra_r1.py and its output matches the saved .out line for line. My independent script (L2/review_check_gpt63astra_r1.py, output saved next to it) found the following. (A) Computer-assisted exact: left/right multiplication plus inversion act on the six letters as a group of order 72, which has exactly 57 orbits on the 1287 histograms. (B) Computer-assisted exact: I derived the deletion equations myself and solved them over Q. The system is consistent with rank 54, matches formula (2) with 0 mismatches, and leaves free exactly (0,0,0;2,3,3), (0,1,1;2,2,2) and (1,1,1;1,2,2). (C) Numerical: an independent block decomposition using S_3 irreps and explicit 64x64 partial transposes confirms that Pandya's c8_4.trial point passes both positivity tests; minimum relative eigenvalues are about -2.6e-14 and -1.4e-16, i.e. zero. (D) Numerical: at 48 sampled points the prover's exact Appendix-A minor tests agree with my eigenvalue tests in every case (8 pass both, 7 pass only the transposed test, 33 fail both). A second script (review_check2_gpt63astra_r1.py) confirms that all moments are real even before the real average, and recomputes the weight distribution (1,0,0,0,0,840,4620,21000,39075). The §4 equivalence and the §5 affine-dimension-three claim go beyond the lemma; my confirmation of them is numerical, and the prover's exact check of them depends on §4. Minor point: the §2 Clifford transitivity argument is terse but can be replaced by a local-unitary twirl or Witt's theorem. Review written to L2/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L2\\proof_gpt63astra_r1.md"
+    }
+   ]
+  },
+  "L3": {
+   "state": "proved",
+   "accepted": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L3\\proof_claudeopus55_r1.md",
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "accept",
+     "summary": "Both cited scripts replayed successfully. Independent exact checks reproduced all 134 matrices and confirmed that one rational assignment makes them all positive semidefinite, ruling out a positive-combination contradiction in this relaxation. The review is saved in L3/review_claudeopus55_r1.md. AME(8,4) and C3 remain open.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L3\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "accept",
+     "summary": "Lemma L3 holds as stated, for the L2 relaxation, which the proof explicitly assumes. Free moments (19/5, 13/5, 1/5) make all 51 ordinary blocks and all 83 transposed blocks positive semidefinite. I re-ran check_gpt63astra_r1.py and schur_gpt63astra_r1.py, and their outputs match the saved files byte for byte. Pandya's scan/c8_4.trial point also passes. I then wrote an independent exact checker, verify_review_gpt63astra_r1.py, with its output saved next to it. It uses explicit permutations of the three copies, applies Lemma 1's copy-deletion rule directly under all 72 relabellings (57 orbits, 3 free), and expands the blocks a different way. All 134 matrices match the prover's integers exactly. Ranks are 54/54 (ordinary) and 82/149 (transposed). Exact LDL^T, run over the rationals, confirms every block is positive semidefinite. As a falsification check, four other points (including the all-zero assignment) are correctly rejected. The positivity arguments and the conclusion that no positive combination can give a negative constant are correct and need no duality theorem. Caveat: L2 itself was not re-audited, and the result does not cover the twisted-sector test of L4. Review written to L3/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L3\\proof_gpt63astra_r1.md"
+    }
+   ]
+  },
+  "L4": {
+   "state": "proved",
+   "accepted": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L4\\proof_claudeopus55_r1.md",
+   "reviews": [
+    {
+     "round": 1,
+     "prover": "claude-opus-5.5",
+     "verdict": "accept",
+     "summary": "Saved the independent review and replay outputs. The partial-flatness barrier and the explicit mixed swap inequalities check out exactly. The rational point fails an additional ordinary positivity row, so it does not extend to the joint lift. No separator was found; C3 remains open.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L4\\proof_claudeopus55_r1.md"
+    },
+    {
+     "round": 1,
+     "prover": "gpt-6.3-astra",
+     "verdict": "gap",
+     "summary": "L4 is still open, and the proof correctly says so: it finds no rational separator, so C3 and the disproof of AME(8,4) remain unproved. I re-ran both cited scripts and they reproduce the saved outputs byte for byte. I also checked that all 256 seeds are distinct and that the 20 cyclic orbit representatives are correct. The steps hold up: the three-copy tests are necessary consequences of positivity, with characters (-i,-i,+i) as required. The diagram conventions agree with direct contraction on a genuine T=-i vector. The sewing and one-vertex rank-two (S2) arguments are correct. The exact positive-definiteness proofs for the two 16,385-order Gram matrices (Schur complement plus weighted row dominance) are valid. However, the proof itself shows that its rational point violates a valid two-ket S2 equality (residual 376712317267753/1.6e20). So the point is not feasible for the L4 dictionary, which must include S1/S2. The relaxation it does satisfy is only informally specified, so it gives no clean 'no separator in this scope' result. Still missing: a joint search over the free values with the cross-vertex S2 rows included, joint uncoloured+twisted Gram blocks, and the full hard sector SDP. Review written to L4/review_gpt63astra_r1.md.",
+     "file": "C:\\Users\\hazelmak\\.copilot\\repos\\copilot-worktrees\\open-math-agents\\snhazelmak-ideal-waffle\\research\\ame84\\notes\\qed\\three-copy-ame84-2e9c7d32\\L4\\proof_gpt63astra_r1.md"
+    }
+   ]
+  }
+ },
+ "final": {
+  "verdict": "accept",
+  "summary": "Saved final_review.md. Exact replays verified Pandya’s qutrit certificate, all three controls, and a common rational feasible point for the unrestricted ququart lift. The sector results are limited to the stated subtests; AME(8,4) and C3 remain open."
+ }
+}

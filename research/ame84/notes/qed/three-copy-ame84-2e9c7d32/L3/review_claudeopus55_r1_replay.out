@@ -1,0 +1,15 @@
+(8,4): 57 orbits of multiplicity vectors, 54 fixed by Lemma 1, 3 free
+  free orbit (canonical, letters e r r2 s rs r2s): (0, 0, 0, 2, 3, 3)
+  free orbit (canonical, letters e r r2 s rs r2s): (0, 1, 1, 2, 2, 2)
+  free orbit (canonical, letters e r r2 s rs r2s): (1, 1, 1, 1, 2, 2)
+  witness values agree exactly with Pandya's archive scan/c8_4.trial
+  ordinary: 51 blocks, total dimension 54, total rank 54; ALL principal minors >= 0 (exact)
+    free orbits occurring in ordinary entries: {(0, 0, 0, 2, 3, 3): 54, (0, 1, 1, 2, 2, 2): 50, (1, 1, 1, 1, 2, 2): 46}
+  transposed: 83 blocks, total dimension 149, total rank 82; ALL principal minors >= 0 (exact)
+    free orbits occurring in transposed entries: {(0, 0, 0, 2, 3, 3): 220, (0, 1, 1, 2, 2, 2): 220, (1, 1, 1, 1, 2, 2): 202}
+  N: in every block ker G(F*) is annihilated by all three free-coordinate coefficient matrices (exact) => an open neighbourhood of F* in R^3 is feasible
+S (supplementary): 190 full u-span Hermitian blocks (both families, total dimension 590), all principal minors real and >= 0 (exact, Q(omega))
+C1 (d=4): X^2=6X, Y^2=6Y, M^2=6M; (X')^G^2=2(d+1)(X')^G, (Y')^G^2=2(d-1)(Y')^G, (M')^G^2=4d (M')^G; all Hermitian -> all PSD (exact)
+C2/C3 (n=4,d=3) AME(4,3) code state: Lemma-1 values reproduced; orbit-invariance of Re-moments checked; min eigenvalue over 10+18 blocks = -1.003e-11 (numerical)
+C2/C3 (n=4,d=3) random complex state: orbit-invariance of Re-moments checked; min eigenvalue over 10+18 blocks = 5.345e+00 (numerical)
+ALL CHECKS PASSED

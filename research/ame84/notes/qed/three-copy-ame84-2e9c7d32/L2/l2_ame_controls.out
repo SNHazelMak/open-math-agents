@@ -1,0 +1,5 @@
+AME(4,3): AME verified exactly; 1296 words tested, 1296 fixed words match d^-e exactly, 0 words in free orbits
+AME(5,2) ring graph: AME verified exactly; 7776 words tested, 6876 fixed words match d^-e exactly, 900 words in free orbits
+AME(6,2) graph found: [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 4), (1, 5), (2, 3), (2, 5), (3, 4)]
+AME(6,2) graph: AME verified exactly; 462 words tested, 459 fixed words match d^-e exactly, 3 words in free orbits
+ALL AME CONTROLS PASSED

@@ -1,0 +1,17 @@
+Trace zero for all 266 distinct nonidentity weight<=4 commuting Pauli labels.
+Other such labels anticommute with a generator.
+Verified: normalized rank-four projector in T=-i has flat four-site marginals.
+supplemental seed (0, 1, 4) (0, 2, 3)
+seeds 256
+mixed False
+anchor overlaps Counter({400000000000000000000: 60, 1600000000000000000000: 4})
+max row 7843937514368489189212160 den 6553600000000000000000000
+entries by nonzero shifts and nonzero value [((False, False, True), 16320), ((False, True, False), 51396), ((False, True, True), 63292), ((True, False, False), 91620), ((True, False, True), 23068), ((True, True, False), 780135), ((True, True, True), 22681)]
+Counter({('unassigned', 24): 526469, ('sewn', 24): 525111, ('unassigned', 16): 200771, ('sewn', 16): 137428, ('sewn', 8): 5255, ('chart', False): 2812, ('chart', True): 1902, ('free', (0, 1, 1, 2, 2, 2)): 156, ('free', (1, 1, 1, 1, 2, 2)): 52, ('free', (0, 0, 0, 2, 3, 3)): 46})
+scaled dominance at iteration 1 min slack 80417313994477797522564382720 weights [590469, 1000001, 828796, 352320, 233138, 229540, 308644, 219642, 227006, 220110, 251253, 235200, 263786, 381798, 300433, 197719, 304650, 129668, 319813, 314331, 348251, 486170, 193840, 202193, 224849, 244536, 112041, 243019, 359758, 241241, 129328, 238774, 121808, 405158, 165505, 197951, 437916, 380194, 360748, 228725, 282320, 183577, 451919, 299022, 382216, 272146, 309163, 156871, 366930, 242183, 144255, 342462, 270891, 203276, 239587, 212347, 135182, 497143, 494989, 500040, 982435, 411153, 398195, 191306]
+mixed True
+anchor overlaps Counter({400000000000000000000: 60, 1600000000000000000000: 4})
+max row 9269425014368489189212160 den 6553600000000000000000000
+entries by nonzero shifts and nonzero value [((False, False, True), 16320), ((False, True, False), 51396), ((False, True, True), 63292), ((True, False, False), 73216), ((True, False, True), 41472), ((True, True, False), 762719), ((True, True, True), 40097)]
+Counter({('sewn', 24): 518449, ('unassigned', 24): 455884, ('unassigned', 16): 204309, ('sewn', 16): 153068, ('sewn', 8): 5572, ('chart', False): 2959, ('chart', True): 1950, ('free', (0, 1, 1, 2, 2, 2)): 164, ('free', (0, 0, 0, 2, 3, 3)): 46})
+scaled dominance at iteration 3 min slack 1743207614944464209405870080 weights [787663, 1000001, 966360, 181357, 145545, 146112, 171195, 143408, 142163, 151704, 139855, 140061, 176798, 217990, 203986, 86509, 115389, 80550, 124402, 114976, 121264, 136806, 79510, 79100, 79783, 88508, 70212, 101064, 115262, 98319, 71888, 97077, 72880, 136423, 92749, 89122, 172671, 164955, 162079, 96857, 126249, 87604, 191919, 163180, 183495, 115722, 135708, 106102, 138946, 117521, 111689, 167376, 122324, 118569, 111209, 101695, 100758, 516250, 531364, 517612, 883809, 114219, 113896, 85010]

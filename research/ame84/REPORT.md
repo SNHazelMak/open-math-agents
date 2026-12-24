@@ -40,6 +40,11 @@ tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code c
 **Refereed exact results:** (i) no AME state supported on subgroup cosets of size 256/512/1024; (ii) ψ* is a strict local minimum mod LU; (iii) the twisted (4,4) no-go has L1, L2, L4, C1, C2, S1 and S2 proved
 and C3 open (S3 ⇔ a Nullstellensatz statement; certificates excluded up to degree 5); (iv) **R2.H1 has no witness with k ≤ 2**, and any witness has k ∈ {3..254, 256} with an exact dyadic histogram test (L1, L2).
 **Paid runs paused** except cheap monitoring; the next run needs a genuinely new idea (a literature trick, a structural lemma for k = 3 / full support, or a new construction).
+**Three-copy test (2026-12-24, QED [2e9c7d32](notes/qed/three-copy-ame84-2e9c7d32/final_review.md), final verdict accept for its scope):** Pandya's method (arXiv:2612.37243, no AME(15,3) via
+ordinary and conjugate three-copy inequalities) is reproduced exactly (qutrit sum −775168/729), and the controls AME(4,3), AME(6,4), AME(8,5) pass. **For AME(8,4) the complete unrestricted three-copy lift is
+exactly FEASIBLE** (common rational relative-interior point; 57 parity coordinates; 51 ordinary and 83 transposed blocks verified), so no combination of these rows gives a contradiction: **this method cannot
+disprove AME(8,4).** Sector (C3): only a partial-cut obstruction to certificates and one feasible mixed-swap subtest; C3 remains open. Stronger constraints (symmetric separability or more of the pure-state ideal,
+i.e. four copies or more) would be needed.
 **Search lane summary (2026-12-22, lane idle after 10 approaches; overall flat streak 24).** The best maximum cut error is **2√3 − 3 = 0.46410**, unchanged since
 2026-12-12. It is an exact [[16,3]]-code state in the twisted eigenspace V and a strict local minimum mod LU. Approaches tried after it:
 1. Cold AlphaEvolve islands. 2. Quantum Agents-style teams (reached the record). 3. Twisted-sector census. 4–5. Two Co-Scientist tournaments (15 constructions).

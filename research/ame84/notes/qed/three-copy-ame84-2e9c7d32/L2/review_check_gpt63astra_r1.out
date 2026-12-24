@@ -1,0 +1,15 @@
+(A) orbits under <left,right,inversion>: 57
+    order of generated permutation group on letters: 72
+(B) rank: 54  determined orbits: 54  free: 3
+    mismatches with formula (2): 0
+    free orbits: [((0, 0, 0), (2, 3, 3)), ((0, 1, 1), (2, 2, 2)), ((1, 1, 1), (1, 2, 2))]
+(C) multiplicities of triv/sign/std in (C^4)^3: [np.float64(20.0), np.float64(4.0), np.float64(20.0)]
+    point [3.700054394459, 2.468821842446, 0.135001540533] min rel eig ordinary -2.575e-14 transposed -1.418e-16
+    point [3.700054394459, 2.468821842446, 0.135001540533] min rel eig ordinary -2.575e-14 transposed -1.418e-16
+    point [3.700054394459, 2.468821842446, 0.135001540533] min rel eig ordinary -2.575e-14 transposed -1.418e-16
+    point [3.700054394459, 2.468821842446, 0.135001540533] min rel eig ordinary -2.575e-14 transposed -1.418e-16
+    control product |0>^8 min rel eig -6.92e-17 -4.47e-16
+    control max. mixed min rel eig 1.00e+00 1.00e+00
+(D) verdict comparison (ordinary, transposed): agree 33 disagree 0 ambiguous 15
+    tally {(prover, independent): count}: {((False, True), (np.False_, np.True_)): 7, ((True, True), (np.True_, np.True_)): 8, ((False, False), (np.False_, np.False_)): 33}
+ALL CHECKS PASSED

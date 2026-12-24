@@ -1,0 +1,9 @@
+NUMERICAL cross-check of the Gauss-sum/congruence formula on 20 random 4-variable forms: OK
+diagonalised 47449 conjugation classes of assignments with g_1 = e
+AME(8,5): exact moments of all 6^8 assignments; 57 orbits; L constant on orbits of the order-72 group; Lemma 1 verified on all fixed orbits
+  free orbit (0, 0, 0, 2, 3, 3): 5^8 L = 233/35
+  free orbit (0, 1, 1, 2, 2, 2): 5^8 L = 51/35
+  free orbit (1, 1, 1, 1, 2, 2): 5^8 L = -9/35
+  ordinary: all 95 matrices, full real auxiliary space, total dim 1329, total rank 227: PSD (exact)
+  transposed: all 95 matrices, full real auxiliary space, total dim 1329, total rank 208: PSD (exact)
+AME(8,5) MOMENT-LEVEL CONTROL PASSED

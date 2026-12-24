@@ -1,0 +1,9 @@
+orbits under order-36 group: 60  orbits not closed under inversion: 6
+weight distribution: [1, 0, 0, 0, 0, 840, 4620, 21000, 39075] sum 65536 = 4^8: True
+  non-self-inverse 36-orbit rep (0, 0, 1, 1, 2, 4) even counts [0, 1, 2] odd counts [0, 1, 4] deletable (z+w>=4): True
+  non-self-inverse 36-orbit rep (0, 0, 1, 1, 3, 3) even counts [0, 1, 3] odd counts [0, 1, 3] deletable (z+w>=4): True
+  non-self-inverse 36-orbit rep (0, 0, 1, 2, 1, 4) even counts [0, 1, 2] odd counts [0, 1, 4] deletable (z+w>=4): True
+  non-self-inverse 36-orbit rep (0, 0, 1, 2, 3, 2) even counts [0, 2, 3] odd counts [0, 1, 2] deletable (z+w>=4): True
+  non-self-inverse 36-orbit rep (0, 0, 1, 3, 1, 3) even counts [0, 1, 3] odd counts [0, 1, 3] deletable (z+w>=4): True
+  non-self-inverse 36-orbit rep (0, 0, 1, 3, 2, 2) even counts [0, 2, 3] odd counts [0, 1, 2] deletable (z+w>=4): True
+All non-self-inverse orbits are deletable, hence have fixed real values; the 3 free orbits are self-inverse, so their moments are real.

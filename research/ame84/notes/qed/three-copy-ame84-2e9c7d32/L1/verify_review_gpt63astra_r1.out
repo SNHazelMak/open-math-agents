@@ -1,0 +1,8 @@
+letter convention: homomorphism and replay PERM table agree
+d=2: X,Y,M (pi rep exact), Gamma X', Gamma Y', Gamma M' PSD exactly, Gamma Delta PSD; untransposed M' psd? False
+d=3: X,Y,M (pi rep exact), Gamma X', Gamma Y', Gamma M' PSD exactly, Gamma Delta PSD; untransposed M' psd? False
+d=4: X,Y,M (pi rep exact), Gamma X', Gamma Y', Gamma M' PSD exactly; untransposed M' psd? False
+d=5: X,Y,M (pi rep exact), Gamma X', Gamma Y', Gamma M' PSD exactly; untransposed M' psd? False
+AME(4,3) brute force: 10 orbits, all match Lemma 1 (site-averaged real part)
+n=4,d=3: 126 (a,b,c,m,u_i,u_j) entries; machinery == direct contraction for both families (transposed evaluated as Gamma(Q') on rho rho rhobar)
+REVIEW CHECKS PASS

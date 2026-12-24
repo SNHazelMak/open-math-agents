@@ -1,0 +1,66 @@
+Factored Appendix B, direct polynomial expansion:
+3^15 constants -162437100831360 162421843199616 sum / 3^15 = -775168/729
+Active free coordinates: sorted triples (lex order), ordinary, transposed
+(0, 0, 0, 1, 7, 7) 157241170944 -157241170944
+(0, 0, 0, 2, 6, 7) 116803342656 -116803342656
+(0, 0, 0, 3, 5, 7) 102372221952 -102372221952
+(0, 0, 1, 2, 6, 6) -257284931904 257284931904
+(0, 0, 2, 3, 5, 5) -2149816660992 2149816660992
+(0, 1, 1, 1, 6, 6) 5830266169728 -5830266169728
+(0, 1, 1, 2, 5, 6) 3830832061056 -3830832061056
+(0, 1, 1, 3, 4, 6) 3583027768320 -3583027768320
+(0, 1, 2, 2, 5, 5) 5043046200192 -5043046200192
+(0, 1, 3, 3, 4, 4) -17915138841600 17915138841600
+(0, 2, 2, 1, 5, 5) 19889727137280 -19889727137280
+(0, 2, 2, 2, 4, 5) 20669427979200 -20669427979200
+(0, 2, 2, 3, 3, 5) 21498166609920 -21498166609920
+(0, 2, 3, 2, 4, 4) 7576338369600 -7576338369600
+(0, 2, 4, 3, 3, 3) -35830277683200 35830277683200
+(0, 3, 3, 1, 4, 4) 13436354131200 -13436354131200
+(0, 3, 3, 2, 3, 4) 63847201017600 -63847201017600
+(0, 3, 4, 2, 3, 3) 28016923334400 -28016923334400
+(0, 4, 4, 1, 3, 3) -28376533785600 28376533785600
+(0, 4, 4, 2, 2, 3) 7576338369600 -7576338369600
+(0, 4, 5, 2, 2, 2) 20669427979200 -20669427979200
+(0, 5, 5, 1, 2, 2) -39573495561600 39573495561600
+(0, 6, 6, 1, 1, 1) -6629909045760 6629909045760
+(1, 1, 1, 1, 5, 6) -7661664122112 7661664122112
+(1, 1, 1, 2, 4, 6) -10749083304960 10749083304960
+(1, 1, 2, 1, 5, 5) 2812807565568 -2812807565568
+(1, 1, 3, 2, 4, 4) 53745416524800 -53745416524800
+(1, 2, 2, 1, 4, 5) -41338855958400 41338855958400
+(1, 2, 2, 2, 3, 5) -64494499829760 64494499829760
+(1, 2, 3, 1, 4, 4) -68898093264000 68898093264000
+(1, 2, 4, 2, 3, 3) 107490833049600 -107490833049600
+(1, 3, 3, 1, 3, 4) -56033846668800 56033846668800
+(1, 3, 3, 2, 2, 4) -107490833049600 107490833049600
+(1, 3, 5, 2, 2, 2) 64494499829760 -64494499829760
+Archive contraction replay via ../check_baseline.py:
+(15,3) positivity rows: 12 ordinary + 4 transposed, 34 free coefficients cancel
+scaled constants: [-162437100831360, 162421843199616] exact sum: -775168/729
+AME(4,3): 6 ordered-side balanced projections checked
+  state/deletion matches on one representative of each fixed orbit: 10
+(4,3) orbits 10, fixed 10, free 0
+  ordinary 10 blocks; 10 total dimension; 6 total rank
+  transposed 18 blocks; 24 total dimension; 8 total rank
+AME(6,4): 20 ordered-side balanced projections checked
+  (0, 0, 0, 2, 2, 2): 90 assignments; (rational, sqrt(5)) histogram {(16, 0): 90}
+  (1, 1, 1, 1, 1, 1): 720 assignments; (rational, sqrt(5)) histogram {(1, 0): 720}
+  state/deletion matches on one representative of each fixed orbit: 24
+(6,4) orbits 26, fixed 24, free 2
+  (0, 0, 0, 2, 2, 2): d^n L = 16
+  (1, 1, 1, 1, 1, 1): d^n L = 1
+  ordinary 24 blocks; 25 total dimension; 25 total rank
+  transposed 42 blocks; 66 total dimension; 33 total rank
+AME(8,5): 70 ordered-side balanced projections checked
+  (0, 0, 0, 2, 3, 3): 560 assignments; (rational, sqrt(5)) histogram {(1, 0): 428, (25, 0): 132}
+  (0, 1, 1, 2, 2, 2): 5040 assignments; (rational, sqrt(5)) histogram {(1, 0): 4944, (25, 0): 96}
+  (1, 1, 1, 1, 2, 2): 10080 assignments; (rational, sqrt(5)) histogram {(-1, 0): 8832, (5, 0): 1248}
+  state/deletion matches on one representative of each fixed orbit: 54
+(8,5) orbits 57, fixed 54, free 3
+  (0, 0, 0, 2, 3, 3): d^n L = 233/35
+  (0, 1, 1, 2, 2, 2): d^n L = 51/35
+  (1, 1, 1, 1, 2, 2): d^n L = -9/35
+  ordinary 51 blocks; 54 total dimension; 54 total rank
+  transposed 83 blocks; 149 total dimension; 82 total rank
+PASS: exact L1 certificate and all three state controls

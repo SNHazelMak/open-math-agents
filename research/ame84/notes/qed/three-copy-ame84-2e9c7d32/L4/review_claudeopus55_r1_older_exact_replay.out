@@ -1,0 +1,16 @@
+All 65,536 signed destinations satisfy the T^2 formula.
+16 oriented cuts, 8 after complement, 4 orbits with the claimed deltas.
+Exact graph cut errors, nonzero: {'0123': 3}
+Exact graph cut errors, nonzero: {'0124': 3}
+Exact graph cut errors, nonzero: {'0126': 3}
+Exact graph cut errors, nonzero: {'0127': 15}
+Exact graph cut errors, nonzero: {'0135': 3}
+Exact graph cut errors, nonzero: {'0147': 3}
+Exact graph cut errors, nonzero: {'0235': 15}
+Exact graph cut errors, nonzero: {'0236': 3}
+Exact graph cut errors, nonzero: {'0134': 3, '0145': 3}
+Exact graph cut errors, nonzero: {'0145': 3, '0367': 3}
+Exact graph cut errors, nonzero: {'0134': 3, '0136': 3}
+Exact graph cut errors, nonzero: {'0136': 3, '0367': 3}
+The only minimal hitting sets omit the two respective opposite pairs.
+Archived numerics: 4/26 tested distinct singleton/control pairs below 1e-17, 5 with seeds distinguished; 0/14 singleton/candidate pairs.

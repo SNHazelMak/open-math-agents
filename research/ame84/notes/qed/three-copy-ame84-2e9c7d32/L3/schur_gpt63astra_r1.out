@@ -1,0 +1,6 @@
+(8,4) orbits 57, fixed 54, free 3
+  (0, 0, 0, 2, 3, 3): d^n L = 19/5
+  (0, 1, 1, 2, 2, 2): d^n L = 13/5
+  (1, 1, 1, 1, 2, 2): d^n L = 1/5
+  ordinary 51 blocks; 54 total dimension; 54 total rank
+  transposed 83 blocks; 149 total dimension; 82 total rank

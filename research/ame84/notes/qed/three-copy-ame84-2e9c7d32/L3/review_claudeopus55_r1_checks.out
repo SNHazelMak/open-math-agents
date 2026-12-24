@@ -1,0 +1,8 @@
+54 fixed, 3 free; trial values agree with the archive in canonical enumeration order
+ordinary: restricted 51/54/54 (count/dimension/rank); full 95/295, all PSD
+  0 singular matrices, 0 zero matrices; free coefficients occur in [54, 50, 46] entries
+  rejected [zero, F1=10, F2=-5, F3=-1]: [True, True, True, True]
+transposed: restricted 83/149/82 (count/dimension/rank); full 95/295, all PSD
+  35 singular matrices, 16 zero matrices; free coefficients occur in [220, 220, 202] entries
+  rejected [zero, F1=10, F2=-5, F3=-1]: [True, True, True, True]
+All 134 submitted matrices agree entrywise; all six exact axial perturbations feasible.

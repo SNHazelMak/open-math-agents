@@ -1,0 +1,7 @@
+57 orbits, 54 fixed, 3 free; 3654 admissible even/odd choices across 1287 histograms
+free: [(0, 0, 0, 2, 3, 3), (0, 1, 1, 2, 2, 2), (1, 1, 1, 1, 2, 2)]
+Pauli weights from recursive subset inversion: [1, 0, 0, 0, 0, 840, 4620, 21000, 39075]
+AME(8,7) extended RS: all 70 four-column projections have rank four
+unsymmetrized RS counterexample: (1, 2, 3, 3, 4, 4, 5, 5) -> rank 20, moment 1/5764801; (1, 2, 3, 3, 4, 5, 4, 5) -> rank 18, moment 1/117649
+ordinary: baseline and +/- coordinate probes at 1/1000000: failures [0, 0, 0, 0, 0, 0, 0], ranks [54, 54, 54, 54, 54, 54, 54]
+transposed: baseline and +/- coordinate probes at 1/1000000: failures [0, 0, 0, 0, 0, 0, 0], ranks [82, 82, 82, 82, 82, 82, 82]

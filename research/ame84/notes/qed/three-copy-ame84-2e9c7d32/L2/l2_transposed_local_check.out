@@ -1,0 +1,5 @@
+Gamma(e,r,r2,s,rs,r2s) = (I, WV^T, VW^T, s, WW^T, VV^T): verified
+Gamma of Pandya's X',Y',A',B',C',D' rows equal the stated Gram/projector forms: verified
+V+^T V+ = 10 I, V-^T V- = 6 I, sV+ = V+, sV- = -V-, rank Gamma(X') = 36, rank Gamma(Y') = 20
+Gram det of the six transposed permutations: 37324800000 (nonzero)
+ALL TRANSPOSED LOCAL CHECKS PASSED

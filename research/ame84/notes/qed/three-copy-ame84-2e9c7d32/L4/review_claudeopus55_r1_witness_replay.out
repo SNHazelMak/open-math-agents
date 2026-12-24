@@ -1,0 +1,18 @@
+literal T: T^4 = D^(x)8, T^8 = I (exact on an integer vector); signed permutation
+witness 0123: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 3); all |A|<=3 flat; failing cuts ['0123', '0125', '0237', '0257']; cycle cut 0246 flat
+witness 0124: twist (Pauli A idx, sign, Pauli B idx) = (1, 1, 0); all |A|<=3 flat; failing cuts ['0124', '0157', '0267', '0456']; cycle cut 0246 flat
+witness 0126: twist (Pauli A idx, sign, Pauli B idx) = (12, 1, 1); all |A|<=3 flat; failing cuts ['0126', '0137', '0247', '0346']; cycle cut 0246 flat
+witness 0127: twist (Pauli A idx, sign, Pauli B idx) = (0, 1, 13); all |A|<=3 flat; failing cuts ['0127']; cycle cut 0246 flat
+witness 0135: twist (Pauli A idx, sign, Pauli B idx) = (0, -1, 13); all |A|<=3 flat; failing cuts ['0135', '0146', '0234', '0256']; cycle cut 0246 flat
+witness 0147: twist (Pauli A idx, sign, Pauli B idx) = (12, 1, 1); all |A|<=3 flat; failing cuts ['0147', '0167', '0345', '0356']; cycle cut 0246 flat
+witness 0235: twist (Pauli A idx, sign, Pauli B idx) = (13, 1, 12); all |A|<=3 flat; failing cuts ['0235']; cycle cut 0246 flat
+witness 0236: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 3); all |A|<=3 flat; failing cuts ['0236', '0245', '0357', '0467']; cycle cut 0246 flat
+witness 0134+0145: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 6); all |A|<=3 flat; failing cuts ['0134', '0145', '0156', '0567']; cycle cut 0246 flat
+witness 0145+0367: twist (Pauli A idx, sign, Pauli B idx) = (1, 1, 6); all |A|<=3 flat; failing cuts ['0145', '0367', '0457', '0567']; cycle cut 0246 flat
+witness 0134+0136: twist (Pauli A idx, sign, Pauli B idx) = (1, -1, 6); all |A|<=3 flat; failing cuts ['0134', '0136', '0156', '0347']; cycle cut 0246 flat
+witness 0136+0367: twist (Pauli A idx, sign, Pauli B idx) = (1, 1, 6); all |A|<=3 flat; failing cuts ['0136', '0347', '0367', '0457']; cycle cut 0246 flat
+normalizer order 64; distinct image failure sets 12: [['0123'], ['0124'], ['0126'], ['0127'], ['0134', '0136'], ['0134', '0145'], ['0135'], ['0136', '0367'], ['0145', '0367'], ['0147'], ['0235'], ['0236']]
+inclusion-minimal orbit sets meeting every (image) failure set:
+  10 0123,0124,0126,0127,0134,0135,0147,0235,0236,0367  omitted: 0136,0145
+  10 0123,0124,0126,0127,0135,0136,0145,0147,0235,0236  omitted: 0134,0367
+orbits in every hitting set (forced): 0123,0124,0126,0127,0135,0147,0235,0236

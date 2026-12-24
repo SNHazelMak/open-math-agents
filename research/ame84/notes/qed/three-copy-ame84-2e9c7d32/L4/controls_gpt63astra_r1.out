@@ -1,0 +1,9 @@
+Trace zero for all 266 distinct nonidentity weight<=4 commuting Pauli labels.
+Other such labels anticommute with a generator.
+Verified: normalized rank-four projector in T=-i has flat four-site marginals.
+supplemental seed (0, 1, 4) (0, 2, 3)
+cycle order (0, 4, 2, 6, 1, 3, 7, 5) T=-i control coefficients (powers of -i): {(2, 0, 0, 0, 0, 2, 0, 0): 0, (0, 2, 0, 0, 0, 0, 2, 0): 3, (0, 0, 2, 0, 0, 0, 0, 2): 2, (0, 0, 0, 2, 2, 0, 0, 0): 3}
+sparse direct test mixed = False Counter({'total': 700, 'nonzero': 392, 'imaginary': 150, 'loop > 1': 0, 'D loop': 0})
+sparse direct test mixed = True Counter({'total': 700, 'nonzero': 358, 'imaginary': 149, 'loop > 1': 126, 'D loop': 41})
+S2 finite screen mixed = False Counter({'one-ket passes': 4064, 'two-ket passes': 189, 'two-ket fails': 65}) {'two-ket fails': (0, 208, (0, 1, 10), -1, Fraction(376712317267753, 160000000000000000000), Fraction(0, 1), 3), 'one-ket passes': (0, 208, (0, 1, 2), -1, Fraction(0, 1), Fraction(0, 1), 15), 'two-ket passes': (4, 210, (0, 1, 10), -1, Fraction(0, 1), Fraction(0, 1), 15)}
+S2 finite screen mixed = True Counter({'one-ket passes': 3232, 'two-ket passes': 142, 'two-ket fails': 60}) {'two-ket fails': (0, 208, (0, 1, 10), -1, Fraction(376712317267753, 160000000000000000000), Fraction(0, 1), 3), 'one-ket passes': (0, 208, (0, 1, 2), -1, Fraction(0, 1), Fraction(0, 1), 15), 'two-ket passes': (4, 210, (0, 1, 10), -1, Fraction(0, 1), Fraction(0, 1), 15)}

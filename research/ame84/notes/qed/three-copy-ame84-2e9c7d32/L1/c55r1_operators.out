@@ -1,0 +1,13 @@
+letters as permutations (images of copies 0,1,2): {'e': (0, 1, 2), 'r': (1, 2, 0), 'r2': (2, 0, 1), 's': (1, 0, 2), 'rs': (2, 1, 0), 'r2s': (0, 2, 1)}
+M entries (letter: a+b w):
+   A {'e': (1, 0), 'r': (0, 1), 'r2': (-1, -1)}
+   B {'s': (1, 0), 'rs': (0, 1), 'r2s': (-1, -1)}
+   C {'s': (1, 0), 'rs': (-1, -1), 'r2s': (0, 1)}
+   D {'e': (1, 0), 'r': (-1, -1), 'r2': (0, 1)}
+d=2: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=4, Y^G=0, M'^G=2
+d=3: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=15, Y^G=6, M'^G=3
+d=4: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=36, Y^G=20, M'^G=4
+d=5: P_g homomorphism; X,Y,M Hermitian with square 6x; Lemma-1 partial traces; Gamma images {'r': ['WV*'], 'r2': ['VW*'], 'rs': ['WW*'], 'r2s': ['VV*']}; X'^G,Y'^G,M'^G identities hold; ranks X^G=70, Y^G=45, M'^G=5
+NUMERICAL d=2: Delta herm err 1.4e-15, min eig -1.708e-15; Delta'^Gamma sym err 0.0e+00, min eig -2.905e-15
+NUMERICAL d=3: Delta herm err 1.4e-15, min eig -7.131e-15; Delta'^Gamma sym err 0.0e+00, min eig -1.061e-14
+ALL EXACT OPERATOR CHECKS PASSED

@@ -393,3 +393,4 @@
 - **H12 layered PTM family, deep** (2c1dc724): best 0.6605, about 0.2 above 2√3−3, even when mixed with psi*. **H33 four-wise homotopy**: zero-diagonal projection of psi* gives 1.76–1.92; W-starts return to the non-MK minima at 0.479–0.487.
 - **H31 five-protected-cut charts** (e143d89b): 0.83–0.90. **H23 antiunitary twisted-Z7 sector**: 0.727.
 - **Full-support uniform-modulus dyadic-phase states** (efa1985e): exact cubic/quartic families over Z/8 and Z/16 reach max_err ≥ 1.29; continuous uniform-modulus descent reaches 0.6397. Not a route below 2√3−3.
+- **Pandya three-copy inequalities for AME(8,4)** (2e9c7d32): the complete unrestricted lift is exactly feasible, so no contradiction is possible from these rows.

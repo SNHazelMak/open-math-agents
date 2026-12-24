@@ -1,0 +1,16 @@
+Part 1+2: AME(4,3)
+AME(4,3) code [I|B], B=[[1, 1], [1, 2]]: 9 codewords, minimum distance 3 = n/2+1 (MDS) -> AME
+  exact moments of all 6^4 = 1296 assignments; 10 orbits; L constant on every orbit of the order-72 group; Lemma 1 verified on all fixed orbits
+  free orbits (0): 
+  ordinary: all 22 matrices (a,b,c,m), full real auxiliary space, total dim 69, total rank 10: PSD (exact)
+  transposed: all 22 matrices (a,b,c,m), full real auxiliary space, total dim 69, total rank 9: PSD (exact)
+Part 1+2: AME(6,4)
+AME(6,4) code [I|B], B=[[1, 1, 1], [1, 2, 3], [1, 3, 2]]: 64 codewords, minimum distance 4 = n/2+1 (MDS) -> AME
+  exact moments of all 6^6 = 46656 assignments; 26 orbits; L constant on every orbit of the order-72 group; Lemma 1 verified on all fixed orbits
+  free orbits (2): (0, 0, 0, 2, 2, 2): q^n L = 16, (1, 1, 1, 1, 1, 1): q^n L = 1
+  ordinary: all 50 matrices (a,b,c,m), full real auxiliary space, total dim 316, total rank 56: PSD (exact)
+  transposed: all 50 matrices (a,b,c,m), full real auxiliary space, total dim 316, total rank 49: PSD (exact)
+Part 1: AME(8,5)
+AME(8,5) graph state: A symmetric, zero diagonal; all 35 balanced-cut blocks A[S,S^c] invertible mod 5 (Leibniz determinants [1, 2, 3, 4]) -> AME
+  NUMERICAL: max |rho_S - I/625| over 35 cuts = 5.42e-18; norm = 0.999999999999996
+ALL CONTROL CHECKS PASSED

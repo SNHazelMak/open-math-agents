@@ -1,0 +1,11 @@
+explicit point satisfies (a)-(e) exactly; row values (depend only on the number m of minus signs):
+  m=0: 843/128
+  m=1: 51/16
+  m=2: 299/128
+  m=3: 5/4
+  m=4: 91/128
+  m=5: 9/16
+  m=6: 27/128
+  m=7: 1/8
+  m=8: 43/128
+real-type values with g([8]) = 0, rows by m: {0: '1347/128', 1: '1', 2: '427/128', 3: '1', 4: '67/128', 5: '1', 6: '-53/128', 7: '1', 8: '-125/128'}
