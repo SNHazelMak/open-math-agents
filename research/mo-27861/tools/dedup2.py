@@ -48,7 +48,7 @@ def parse(lines):
                             s = t
                         else:
                             break
-                    cur = [s, ns_of(stack), d.group(3), lines[s:i + 1], "@[simp]" in d.group(1) or d.group(2) == "structure"]
+                    cur = [s, ns_of(stack), d.group(3), lines[s:i + 1], "@[simp]" in d.group(1)]
                     decls.append(cur)
         elif cur is not None:
             cur[3].append(l)

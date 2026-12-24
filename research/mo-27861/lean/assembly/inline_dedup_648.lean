@@ -5400,12 +5400,8 @@ lemma solutions_bound [Finite P] [Finite W] (hp : p.Prime) (hM : IsElemAb p M)
 section Regular
 variable [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff W p h j}
   {ρ : W →* MulAut V} {β : W → W → ZMod p}
-structure ComplexPair (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) : Prop where
-  augD : ∀ s : BG.Col p r, ∑ a, D a s = 0
-  augB : ∀ b : BG.Col p h, ∑ a, B a b = 0
-  zero : ∀ u, BG.conv B (BG.conv D u) = 0
 structure Resolution (ρ : W →* MulAut V) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j)
-    (ι : V → W → BG.Col p r) : Prop extends ComplexPair D B where
+    (ι : V → W → BG.Col p r) : Prop extends BG.ComplexPair D B where
   constB : ∀ c, ∃ v, BG.conv B v = fun _ => c
   exactB : ∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v
   exactD : ∀ u, BG.conv D u = 0 ↔ ∃ l, ι l = u
@@ -5414,41 +5410,6 @@ structure Resolution (ρ : W →* MulAut V) (D : BG.Coeff W p r h) (B : BG.Coeff
   equivariant : ∀ x u t, ι (ρ x u) t = ι u (t * x)
 section Orbit
 variable [Fact p.Prime] {U : Type} [AddCommGroup U] [Module (ZMod p) U] [Finite U]
-lemma additive_resolution (hW : IsPGroup p W) (T : W → U →+ U)
-    (unit : ∀ u, T 1 u = u) (prod : ∀ x y u, T (x * y) u = T x (T y u)) :
-    ∃ (r h j : ℕ) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) (I : U →+ (W → BG.Col p r)),
-      ComplexPair D B ∧ (∀ c, ∃ v, BG.conv B v = fun _ => c) ∧
-      (∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v) ∧
-      (∀ u, BG.conv D u = 0 ↔ ∃ l, I l = u) ∧ Function.Injective I ∧
-      ∀ x u t, I (T x u) t = I u (t * x) := by
-  obtain ⟨r, I, hi, heq, hconst⟩ := BG.orbit_embedding hW
-    (fun x => (T x).toZModLinearMap p) unit prod
-  obtain ⟨h, F, hf, hfe, hfc⟩ := BG.orbit_cokernel hW (LinearMap.range I) (by
-    rintro x _ ⟨u, rfl⟩
-    exact ⟨T x u, funext (heq x u)⟩)
-  obtain ⟨j, G, hg, hge, hgc⟩ := BG.orbit_cokernel hW (LinearMap.range F) (by
-    rintro x _ ⟨u, rfl⟩
-    exact ⟨BG.translate p r x u, funext (hfe x u)⟩)
-  obtain ⟨D, hd⟩ := BG.as_coeff F hfe
-  obtain ⟨B, hb⟩ := BG.as_coeff G hge
-  refine ⟨r, h, j, D, B, I.toAddMonoidHom, ⟨?_, ?_, ?_⟩, ?_, ?_, ?_, hi, heq⟩
-  · intro s
-    exact congrFun ((hd _).trans ((hf _).mpr (hconst s))) 1
-  · intro s
-    exact congrFun ((hb _).trans ((hg _).mpr (hfc s))) 1
-  · intro u
-    rw [hd, hb, hg]
-    exact ⟨u, rfl⟩
-  · intro c
-    obtain ⟨v, hv⟩ := hgc c
-    exact ⟨v, (hb v).trans hv⟩
-  · intro v hv
-    rw [hb, hg] at hv
-    obtain ⟨u, rfl⟩ := hv
-    exact ⟨u, hd u⟩
-  · intro u
-    rw [hd, hf]
-    rfl
 end Orbit
 lemma regular_resolution [Finite V] (hp : p.Prime) (hW : IsPGroup p W)
     (hc : ∀ u v : V, u * v = v * u) (he : ∀ u : V, u ^ p = 1) (ρ : W →* MulAut V) :
@@ -5466,7 +5427,7 @@ lemma regular_resolution [Finite V] (hp : p.Prime) (hW : IsPGroup p W)
   have prod (x y : W) (u : Additive V) : T (x * y) u = T x (T y u) := by
     change Additive.ofMul (ρ (x * y) u.toMul) = _
     rw [map_mul]; rfl
-  obtain ⟨r, h, j, D, B, I, pair, cb, eb, ed, hi, heq⟩ := additive_resolution hW T unit prod
+  obtain ⟨r, h, j, D, B, I, pair, cb, eb, ed, hi, heq⟩ := BG.additive_resolution hW T unit prod
   refine ⟨r, h, j, D, B, fun v => I (Additive.ofMul v), ⟨pair, cb, eb, ?_,
     hi.comp Additive.ofMul.injective, ?_, ?_⟩⟩
   · exact ed
@@ -5535,7 +5496,7 @@ lemma conv_translate (D : BG.Coeff W p r h) (x : W) (u : W → BG.Col p r) :
   simp only [BG.conv, mul_assoc]
 noncomputable def tangent (β : W → W → ZMod p) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) :=
   (variation β B).comp (BG.clinear D) + (BG.clinear B).comp (variation β D)
-lemma tangent_translate (hβ : BG.ScalarClass β) (hc : ComplexPair D B) (x : W)
+lemma tangent_translate (hβ : BG.ScalarClass β) (hc : BG.ComplexPair D B) (x : W)
     (u : W → BG.Col p r) :
     tangent β D B (BG.translate p r x u) = BG.translate p j x (tangent β D B u) := by
   have hz (v) : BG.clinear B (BG.clinear D v) = 0 := hc.zero v
@@ -5560,7 +5521,7 @@ lemma obstruction_section [Fact p.Prime] (O : BG.Col p r →ₗ[ZMod p] BG.Col p
   rw [← eq, ← eq (e y)]
   exact h
 lemma first_order_bound (hp : p.Prime) (hW : IsPGroup p W) (hβ : BG.ScalarClass β)
-    (hc : ComplexPair D B) :
+    (hc : BG.ComplexPair D B) :
     BG.obsRank β D B ≤ h ∧ (BG.obsRank β D B = h → ∀ b, BG.conv B b = 0 →
       variation β B b ∈ LinearMap.range (BG.clinear B) → b = 0) := by
   have : Fact p.Prime := ⟨hp⟩
@@ -5678,13 +5639,6 @@ lemma obstruction_bound (hp : p.Prime) (hW : IsPGroup p W)
     have hz := hrev heq (fun _ => b) (funext fun _ => R.augB b)
       (variation_boundary R.constB hf (fun x => R.zero (f x)))
     exact hb (congrFun hz 1)
-lemma potential_diff (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (s : BG.Col p r) (x t : W) :
-    BG.conv D (fun z => β z x • s) t = BG.potential β D s (t * x) - BG.potential β D s t := by
-  have step (a : W) : D a (β (a * t) x • s) =
-      β t x • D a s + β a (t * x) • D a s - β a t • D a s := by
-    rw [map_smul, ← add_smul, ← sub_smul, ← hβ.2 a t x, add_sub_cancel_left]
-  simp only [BG.conv, BG.potential, step, Finset.sum_sub_distrib, Finset.sum_add_distrib,
-    ← Finset.smul_sum, hc.augD, smul_zero, zero_add]
 lemma lift_potential (R : Resolution ρ D B ι) (hβ : BG.ScalarClass β)
     (s : LinearMap.ker (BG.obstruction β D B)) (b : BG.Col p h) :
     ∃ u, ∀ t, BG.conv D u t = BG.potential β D s.val t + b := by
@@ -5696,7 +5650,7 @@ lemma lift_potential (R : Resolution ρ D B ι) (hβ : BG.ScalarClass β)
   have hv (x : W) : BG.conv B v x = 0 := by
     have hz := congrFun (R.zero (fun z => β z x • s.val)) 1
     change (∑ a, B a (BG.conv D (fun z => β z x • s.val) (a * 1))) = 0 at hz
-    simp only [mul_one, potential_diff R.toComplexPair hβ, map_sub, Finset.sum_sub_distrib] at hz
+    simp only [mul_one, BG.potential_diff R.toComplexPair hβ, map_sub, Finset.sum_sub_distrib] at hz
     simp only [BG.conv, mul_one] at h1
     exact (sub_eq_zero.mp hz).trans h1
   have h : BG.conv B (fun t => v t + b) = 0 := by
@@ -5718,7 +5672,7 @@ lemma solution_of_lift [NeZero p] (R : Resolution ρ D B ι) (hβ : BG.ScalarCla
     calc
       _ = BG.conv D (fun z => β z x • s) t - (BG.conv D u (t * x) - BG.conv D u t) := by
         simp only [BG.conv, f, map_sub, Finset.sum_sub_distrib, mul_assoc]
-      _ = 0 := by rw [potential_diff R.toComplexPair hβ, hu, hu, add_sub_add_right_eq_sub,
+      _ = 0 := by rw [BG.potential_diff R.toComplexPair hβ, hu, hu, add_sub_add_right_eq_sub,
         sub_self]
   choose g hg using fun x => (R.exactD _).mp (hker x)
   have hsol : Boundary β s f := by
@@ -6849,12 +6803,8 @@ instance [Finite W] [Finite V] (ρ : W →* MulAut V)
 section Regular
 variable [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff W p h j}
   {ρ : W →* MulAut V} {β : W → W → ZMod p}
-structure ComplexPair (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) : Prop where
-  augD : ∀ s : BG.Col p r, ∑ a, D a s = 0
-  augB : ∀ b : BG.Col p h, ∑ a, B a b = 0
-  zero : ∀ u, BG.conv B (BG.conv D u) = 0
 structure Resolution (ρ : W →* MulAut V) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j)
-    (ι : V → W → BG.Col p r) : Prop extends ComplexPair D B where
+    (ι : V → W → BG.Col p r) : Prop extends BG.ComplexPair D B where
   exactB : ∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v
   exactD : ∀ u, BG.conv D u = 0 ↔ ∃ l, ι l = u
   inj : Function.Injective ι
@@ -6896,7 +6846,7 @@ lemma orbit_embedding (hW : IsPGroup p W) (T : W → U →ₗ[ZMod p] U)
 lemma additive_resolution (hW : IsPGroup p W) (T : W → U →+ U)
     (unit : ∀ u, T 1 u = u) (prod : ∀ x y u, T (x * y) u = T x (T y u)) :
     ∃ (r h j : ℕ) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) (I : U →+ (W → BG.Col p r)),
-      ComplexPair D B ∧ (∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v) ∧
+      BG.ComplexPair D B ∧ (∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v) ∧
       (∀ u, BG.conv D u = 0 ↔ ∃ l, I l = u) ∧ Function.Injective I ∧
       ∀ x u t, I (T x u) t = I u (t * x) := by
   obtain ⟨r, I, hi, heq, hconst⟩ := orbit_embedding hW
@@ -6960,32 +6910,8 @@ lemma Resolution.power [NeZero p] (R : Resolution ρ D B ι)
       simp [show ι 1 t = 0 from (add_eq_left.mp h.symm)]
     | succ n ih => rw [pow_succ, R.mul, ih, Nat.cast_succ, add_smul, one_smul]
   rw [h, ZMod.natCast_zmod_val]
-lemma potential_diff (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (s : BG.Col p r) (x t : W) :
-    BG.conv D (fun z => β z x • s) t = BG.potential β D s (t * x) - BG.potential β D s t := by
-  have step (a : W) : D a (β (a * t) x • s) =
-      β t x • D a s + β a (t * x) • D a s - β a t • D a s := by
-    rw [map_smul, ← add_smul, ← sub_smul, ← hβ.2 a t x, add_sub_cancel_left]
-  simp only [BG.conv, BG.potential, step, Finset.sum_sub_distrib, Finset.sum_add_distrib,
-    ← Finset.smul_sum, hc.augD, smul_zero, zero_add]
-lemma derivative (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (u : W → BG.Col p r) :
-    BG.twist β B (BG.conv D u) + BG.conv B (BG.twist β D u) = BG.defect β D B u := by
-  funext t
-  have hz := congrFun (hc.zero (fun z => β (z * t⁻¹) t • u z)) t
-  simp only [BG.conv, map_sum, map_smul, ← mul_assoc, mul_inv_cancel_right, Pi.zero_apply] at hz
-  change BG.twist β B (BG.conv D u) t + BG.conv B (BG.twist β D u) t = BG.defect β D B u t
-  unfold BG.defect
-  rw [← add_zero (∑ b, ∑ a, β a b • B b (D a (u (a * b * t)))), ← hz]
-  simp only [BG.twist, BG.conv, map_sum, map_smul, Finset.smul_sum, ← mul_assoc,
-    ← Finset.sum_add_distrib, ← add_smul, hβ.2]
-lemma potential_const (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (s : BG.Col p r) :
-    BG.conv B (BG.potential β D s) = fun _ => BG.obstruction β D B s := by
-  have h := derivative hc hβ (fun _ => s)
-  have hz : BG.conv D (fun _ => s) = 0 := funext fun _ => hc.augD _
-  have hz' : BG.twist β B 0 = 0 := by ext; simp [BG.twist]
-  rw [hz, hz', zero_add, BG.defect_const] at h
-  exact h
 lemma derivative_bound (hp : p.Prime) (hW : IsPGroup p W)
-    (hc : ComplexPair D B) (hβ : BG.ScalarClass β) :
+    (hc : BG.ComplexPair D B) (hβ : BG.ScalarClass β) :
     BG.obsRank β D B ≤ h ∧ (BG.obsRank β D B = h →
       ∀ s, (fun _ : W => s) ∈ LinearMap.range (BG.clinear B) →
         ∃ c, BG.obstruction β D B c = s) := by
@@ -7002,7 +6928,7 @@ lemma derivative_bound (hp : p.Prime) (hW : IsPGroup p W)
     (⟨BG.conv D (lift u), hc.zero _⟩, ⟨BG.conv B (BG.twist β D (lift u)), _, rfl⟩)
   have de (u : W → U) :
       BG.twist β B (pair u).1.val + (pair u).2.val = BG.defect β D B (lift u) :=
-    derivative hc hβ _
+    BG.derivative hc hβ _
   have inj : Function.Injective pair := by
     intro u v e
     apply BG.defect_injective hW σ hs
@@ -7053,8 +6979,8 @@ lemma affine_lift (R : Resolution ρ D B ι) (hβ : BG.ScalarClass β) (hγ : BG
     ∃ u, ∀ t, BG.conv D u t = BG.potential β D s t + BG.potential γ D d t + b := by
   have he : BG.conv B (fun t => BG.potential β D s t + BG.potential γ D d t + b) = 0 := by
     funext t
-    have e1 := congrFun (potential_const R.toComplexPair hβ s) t
-    have e2 := congrFun (potential_const R.toComplexPair hγ d) t
+    have e1 := congrFun (BG.potential_const R.toComplexPair hβ s) t
+    have e2 := congrFun (BG.potential_const R.toComplexPair hγ d) t
     simp only [BG.conv] at e1 e2
     simp only [BG.conv, map_add, Finset.sum_add_distrib, R.augB, add_zero, e1, e2,
       hz, Pi.zero_apply]
@@ -7078,7 +7004,7 @@ lemma solution_of_lift [NeZero p] (R : Resolution ρ D B ι)
         simp only [BG.conv, f, map_add, map_sub, Finset.sum_add_distrib, Finset.sum_sub_distrib,
           mul_assoc]
       _ = 0 := by
-        rw [potential_diff R.toComplexPair hβ, potential_diff R.toComplexPair hγ, hu, hu]
+        rw [BG.potential_diff R.toComplexPair hβ, BG.potential_diff R.toComplexPair hγ, hu, hu]
         abel
   choose g hg using fun x => (R.exactD _).mp (hker x)
   refine ⟨⟨(l, g), ?_, ?_, ?_⟩, congrFun hl, fun x => congrFun (hg x)⟩
@@ -7493,12 +7419,8 @@ lemma enhanced_of_module [Fact p.Prime] {A : Type} [CommGroup A]
 section Regular
 variable [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff W p h j}
   {ρ : W →* MulAut V} {β : W → W → ZMod p}
-structure ComplexPair (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) : Prop where
-  augD : ∀ s : BG.Col p r, ∑ a, D a s = 0
-  augB : ∀ b : BG.Col p h, ∑ a, B a b = 0
-  zero : ∀ u, BG.conv B (BG.conv D u) = 0
 structure Resolution (ρ : W →* MulAut V) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j)
-    (ι : V → W → BG.Col p r) : Prop extends ComplexPair D B where
+    (ι : V → W → BG.Col p r) : Prop extends BG.ComplexPair D B where
   constants : ∀ z, ∃ v, BG.conv B v = fun _ => z
   exactB : ∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v
   exactD : ∀ u, BG.conv D u = 0 ↔ ∃ l, ι l = u
@@ -7550,7 +7472,7 @@ noncomputable def firstOrder (β : W → W → ZMod p) (D : BG.Coeff W p r h)
     funext t
     simp only [Pi.smul_apply, map_smul, RingHom.id_apply, Finset.smul_sum]
     exact Finset.sum_congr rfl fun b _ => Finset.sum_congr rfl fun a _ => smul_comm _ _ _
-lemma firstOrder_eq (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (u : W → BG.Col p r) :
+lemma firstOrder_eq (hc : BG.ComplexPair D B) (hβ : BG.ScalarClass β) (u : W → BG.Col p r) :
     firstOrder β D B u = BG.twist β B (BG.conv D u) + BG.conv B (BG.twist β D u) := by
   funext t
   have hz := congrFun (hc.zero (fun a => β a t • u (a * t))) 1
@@ -7806,13 +7728,6 @@ lemma obstruction_bound (hp : p.Prime) (hW : IsPGroup p W)
       exact (LinearMap.range (BG.clinear B)).add_mem (boundary_twist R.constants hf (fun x => R.zero _))
         (LinearMap.mem_range_self _ _))
     exact hb (congrFun (hu.symm.trans hz) 1)
-lemma potential_diff (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (s : BG.Col p r) (x t : W) :
-    BG.conv D (fun z => β z x • s) t = BG.potential β D s (t * x) - BG.potential β D s t := by
-  have step (a : W) : D a (β (a * t) x • s) =
-      β t x • D a s + β a (t * x) • D a s - β a t • D a s := by
-    rw [map_smul, ← add_smul, ← sub_smul, ← hβ.2 a t x, add_sub_cancel_left]
-  simp only [BG.conv, BG.potential, step, Finset.sum_sub_distrib, Finset.sum_add_distrib,
-    ← Finset.smul_sum, hc.augD, smul_zero, zero_add]
 lemma lift_potential (R : Resolution ρ D B ι) (hβ : BG.ScalarClass β)
     (s : LinearMap.ker (BG.obstruction β D B)) (b : BG.Col p h) :
     ∃ u, ∀ t, BG.conv D u t = BG.potential β D s.val t + b := by
@@ -7824,7 +7739,7 @@ lemma lift_potential (R : Resolution ρ D B ι) (hβ : BG.ScalarClass β)
   have hv (x : W) : BG.conv B v x = 0 := by
     have hz := congrFun (R.zero (fun z => β z x • s.val)) 1
     change (∑ a, B a (BG.conv D (fun z => β z x • s.val) (a * 1))) = 0 at hz
-    simp only [mul_one, potential_diff R.toComplexPair hβ, map_sub, Finset.sum_sub_distrib] at hz
+    simp only [mul_one, BG.potential_diff R.toComplexPair hβ, map_sub, Finset.sum_sub_distrib] at hz
     simp only [BG.conv, mul_one] at h1
     exact (sub_eq_zero.mp hz).trans h1
   have h : BG.conv B (fun t => v t + b) = 0 := by
@@ -7846,7 +7761,7 @@ lemma solution_of_lift [NeZero p] (R : Resolution ρ D B ι) (hβ : BG.ScalarCla
     calc
       _ = BG.conv D (fun z => β z x • s) t - (BG.conv D u (t * x) - BG.conv D u t) := by
         simp only [BG.conv, f, map_sub, Finset.sum_sub_distrib, mul_assoc]
-      _ = 0 := by rw [potential_diff R.toComplexPair hβ, hu, hu, add_sub_add_right_eq_sub,
+      _ = 0 := by rw [BG.potential_diff R.toComplexPair hβ, hu, hu, add_sub_add_right_eq_sub,
         sub_self]
   choose g hg using fun x => (R.exactD _).mp (hker x)
   have hsol : RankLift.Boundary β s f := by
@@ -8621,383 +8536,15 @@ instance [Finite W] [Finite V] (ρ : W →* MulAut V)
 section Regular
 variable [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff W p h j}
   {ρ : W →* MulAut V} {β : W → W → ZMod p}
-structure ComplexPair (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) : Prop where
-  augD : ∀ s : BG.Col p r, ∑ a, D a s = 0
-  augB : ∀ b : BG.Col p h, ∑ a, B a b = 0
-  zero : ∀ u, BG.conv B (BG.conv D u) = 0
-structure Resolution (ρ : W →* MulAut V) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j)
-    (ι : V → W → BG.Col p r) : Prop extends ComplexPair D B where
-  constantsB : ∀ c, ∃ v, BG.conv B v = fun _ => c
-  exactB : ∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v
-  exactD : ∀ u, BG.conv D u = 0 ↔ ∃ l, ι l = u
-  inj : Function.Injective ι
-  mul : ∀ u v t, ι (u * v) t = ι u t + ι v t
-  equivariant : ∀ x u t, ι (ρ x u) t = ι u (t * x)
 section Orbit
 variable [Fact p.Prime] {U : Type} [AddCommGroup U] [Module (ZMod p) U] [Finite U]
-lemma additive_resolution (hW : IsPGroup p W) (T : W → U →+ U)
-    (unit : ∀ u, T 1 u = u) (prod : ∀ x y u, T (x * y) u = T x (T y u)) :
-    ∃ (r h j : ℕ) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) (I : U →+ (W → BG.Col p r)),
-      ComplexPair D B ∧ (∀ c, ∃ v, BG.conv B v = fun _ => c) ∧ (∀ v, BG.conv B v = 0 → ∃ u, BG.conv D u = v) ∧
-      (∀ u, BG.conv D u = 0 ↔ ∃ l, I l = u) ∧ Function.Injective I ∧
-      ∀ x u t, I (T x u) t = I u (t * x) := by
-  obtain ⟨r, I, hi, heq, hconst⟩ := BG.orbit_embedding hW
-    (fun x => (T x).toZModLinearMap p) unit prod
-  obtain ⟨h, F, hf, hfe, hfc⟩ := BG.orbit_cokernel hW (LinearMap.range I) (by
-    rintro x _ ⟨u, rfl⟩
-    exact ⟨T x u, funext (heq x u)⟩)
-  obtain ⟨j, G, hg, hge, hgc⟩ := BG.orbit_cokernel hW (LinearMap.range F) (by
-    rintro x _ ⟨u, rfl⟩
-    exact ⟨BG.translate p r x u, funext (hfe x u)⟩)
-  obtain ⟨D, hd⟩ := BG.as_coeff F hfe
-  obtain ⟨B, hb⟩ := BG.as_coeff G hge
-  refine ⟨r, h, j, D, B, I.toAddMonoidHom, ⟨?_, ?_, ?_⟩, ?_, ?_, ?_, hi, heq⟩
-  · intro s
-    exact congrFun ((hd _).trans ((hf _).mpr (hconst s))) 1
-  · intro s
-    exact congrFun ((hb _).trans ((hg _).mpr (hfc s))) 1
-  · intro u
-    rw [hd, hb, hg]
-    exact ⟨u, rfl⟩
-  · intro c
-    obtain ⟨v,hv⟩ := hgc c
-    exact ⟨v,(hb v).trans hv⟩
-  · intro v hv
-    rw [hb, hg] at hv
-    obtain ⟨u, rfl⟩ := hv
-    exact ⟨u, hd u⟩
-  · intro u
-    rw [hd, hf]
-    rfl
 end Orbit
-lemma regular_resolution [Finite V] (hp : p.Prime) (hW : IsPGroup p W)
-    (hc : ∀ u v : V, u * v = v * u) (he : ∀ u : V, u ^ p = 1) (ρ : W →* MulAut V) :
-    ∃ (r h j : ℕ) (D : BG.Coeff W p r h) (B : BG.Coeff W p h j) (ι : V → W → BG.Col p r),
-      Resolution ρ D B ι := by
-  have : Fact p.Prime := ⟨hp⟩
-  let _ : CommGroup V := { (inferInstance : Group V) with mul_comm := hc }
-  let _ : Module (ZMod p) (Additive V) := AddCommGroup.zmodModule (n := p) (fun v => by
-    apply Additive.toMul.injective
-    rw [toMul_nsmul, he]; rfl)
-  let T (x : W) := MonoidHom.toAdditive (ρ x).toMonoidHom
-  have unit (u : Additive V) : T 1 u = u := by
-    change Additive.ofMul (ρ 1 u.toMul) = u
-    rw [map_one]; rfl
-  have prod (x y : W) (u : Additive V) : T (x * y) u = T x (T y u) := by
-    change Additive.ofMul (ρ (x * y) u.toMul) = _
-    rw [map_mul]; rfl
-  obtain ⟨r, h, j, D, B, I, pair, cb, eb, ed, hi, heq⟩ := additive_resolution hW T unit prod
-  refine ⟨r, h, j, D, B, fun v => I (Additive.ofMul v), ⟨pair, cb, eb, ?_,
-    hi.comp Additive.ofMul.injective, ?_, ?_⟩⟩
-  · exact ed
-  · exact fun u v t => congrFun (map_add I (Additive.ofMul u) (Additive.ofMul v)) t
-  · exact fun x u t => heq x (Additive.ofMul u) t
 variable {ι : V → W → BG.Col p r}
-lemma Resolution.vanish (R : Resolution ρ D B ι) (l : V) (t : W) : BG.conv D (ι l) t = 0 :=
-  congrFun ((R.exactD (ι l)).mpr ⟨l, rfl⟩) t
-lemma Resolution.power [NeZero p] (R : Resolution ρ D B ι)
-    (v : V) (a : ZMod p) (t : W) : ι (v ^ a.val) t = a • ι v t := by
-  have h (n : ℕ) : ι (v ^ n) t = (n : ZMod p) • ι v t := by
-    induction n with
-    | zero =>
-      have h := R.mul (1 : V) 1 t
-      simp only [one_mul] at h
-      simp [show ι 1 t = 0 from (add_eq_left.mp h.symm)]
-    | succ n ih => rw [pow_succ, R.mul, ih, Nat.cast_succ, add_smul, one_smul]
-  rw [h, ZMod.natCast_zmod_val]
-lemma potential_diff (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (s : BG.Col p r) (x t : W) :
-    BG.conv D (fun z => β z x • s) t = BG.potential β D s (t * x) - BG.potential β D s t := by
-  have step (a : W) : D a (β (a * t) x • s) =
-      β t x • D a s + β a (t * x) • D a s - β a t • D a s := by
-    rw [map_smul, ← add_smul, ← sub_smul, ← hβ.2 a t x, add_sub_cancel_left]
-  simp only [BG.conv, BG.potential, step, Finset.sum_sub_distrib, Finset.sum_add_distrib,
-    ← Finset.smul_sum, hc.augD, smul_zero, zero_add]
-lemma derivative (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (u : W → BG.Col p r) :
-    BG.twist β B (BG.conv D u) + BG.conv B (BG.twist β D u) = BG.defect β D B u := by
-  funext t
-  have hz := congrFun (hc.zero (fun z => β (z * t⁻¹) t • u z)) t
-  simp only [BG.conv, map_sum, map_smul, ← mul_assoc, mul_inv_cancel_right, Pi.zero_apply] at hz
-  change BG.twist β B (BG.conv D u) t + BG.conv B (BG.twist β D u) t = BG.defect β D B u t
-  unfold BG.defect
-  rw [← add_zero (∑ b, ∑ a, β a b • B b (D a (u (a * b * t)))), ← hz]
-  simp only [BG.twist, BG.conv, map_sum, map_smul, Finset.smul_sum, ← mul_assoc,
-    ← Finset.sum_add_distrib, ← add_smul, hβ.2]
-lemma potential_const (hc : ComplexPair D B) (hβ : BG.ScalarClass β) (s : BG.Col p r) :
-    BG.conv B (BG.potential β D s) = fun _ => BG.obstruction β D B s := by
-  have h := derivative hc hβ (fun _ => s)
-  have hz : BG.conv D (fun _ => s) = 0 := funext fun _ => hc.augD _
-  have hz' : BG.twist β B 0 = 0 := by ext; simp [BG.twist]
-  rw [hz, hz', zero_add, BG.defect_const] at h
-  exact h
-lemma derivative_bound (hp : p.Prime) (hW : IsPGroup p W)
-    (hc : ComplexPair D B) (hβ : BG.ScalarClass β) :
-    BG.obsRank β D B ≤ h ∧ (BG.obsRank β D B = h →
-      ∀ s, (fun _ : W => s) ∈ LinearMap.range (BG.clinear B) →
-        ∃ c, BG.obstruction β D B c = s) ∧
-      (BG.obsRank β D B = h → ∀ b, BG.conv B b = 0 →
-        BG.twist β B b ∈ LinearMap.range (BG.clinear B) → b = 0) := by
-  have : Fact p.Prime := ⟨hp⟩
-  let U := LinearMap.range (BG.obstruction β D B)
-  let F := BG.clinear B
-  let f := (BG.obstruction β D B).rangeRestrict
-  obtain ⟨σ, hσ⟩ := f.exists_rightInverse_of_surjective
-    (BG.obstruction β D B).range_rangeRestrict
-  have hs (c) : BG.obstruction β D B (σ c) = c.val :=
-    congrArg Subtype.val (DFunLike.congr_fun hσ c)
-  let lift (u : W → U) := fun x => σ (u x)
-  let pair (u : W → U) : LinearMap.ker F × LinearMap.range F :=
-    (⟨BG.conv D (lift u), hc.zero _⟩, ⟨BG.conv B (BG.twist β D (lift u)), _, rfl⟩)
-  have de (u : W → U) :
-      BG.twist β B (pair u).1.val + (pair u).2.val = BG.defect β D B (lift u) :=
-    derivative hc hβ _
-  have inj : Function.Injective pair := by
-    intro u v e
-    apply BG.defect_injective hW σ hs
-    change BG.defect β D B (lift u) = BG.defect β D B (lift v)
-    rw [← de, ← de, e]
-  have card1 : Nat.card (W → U) = (p ^ BG.obsRank β D B) ^ Nat.card W := by
-    rw [Nat.card_fun, Module.natCard_eq_pow_finrank (K := ZMod p), Nat.card_zmod]
-    rfl
-  have card2 : Nat.card (LinearMap.ker F × LinearMap.range F) =
-      (p ^ h) ^ Nat.card W := by
-    rw [Nat.card_prod, mul_comm]
-    conv_lhs => rhs; rw [Module.natCard_eq_pow_finrank (K := ZMod p)]
-    rw [Module.natCard_eq_pow_finrank (K := ZMod p), ← pow_add, F.finrank_range_add_finrank_ker,
-      ← Module.natCard_eq_pow_finrank (K := ZMod p)]
-    simp only [BG.Col, Nat.card_fun, Nat.card_fin, Nat.card_zmod]
-  constructor
-  · have bound := Nat.card_le_card_of_injective pair inj
-    rw [card1, card2, Nat.pow_le_pow_iff_left Nat.card_pos.ne',
-      Nat.pow_le_pow_iff_right hp.one_lt] at bound
-    exact bound
-  constructor
-  rotate_left
-  · intro eq b hb hm
-    have sur := ((Nat.bijective_iff_injective_and_card pair).mpr
-      ⟨inj, by rw [card1, card2, eq]⟩).2
-    obtain ⟨u,hu⟩ := sur (⟨b,hb⟩,⟨_,(LinearMap.range F).neg_mem hm⟩)
-    have h := de u
-    rw [hu] at h
-    change BG.twist β B b + -BG.twist β B b = BG.defect β D B (lift u) at h
-    rw [add_neg_cancel] at h
-    have eu : u = 0 := by
-      apply BG.defect_injective hW σ hs
-      change BG.defect β D B (lift u) = _
-      rw [← h]
-      funext t
-      simp [BG.defect]
-    have e := congrArg (fun z : LinearMap.ker F × LinearMap.range F => z.1.val) hu
-    change BG.conv D (lift u) = b at e
-    rw [← e,eu]
-    ext; simp [BG.conv,lift]
-  intro eq s hmem
-  have sur := ((Nat.bijective_iff_injective_and_card pair).mpr
-    ⟨inj, by rw [card1, card2, eq]⟩).2
-  obtain ⟨u,hu⟩ := sur (0, ⟨_, hmem⟩)
-  have h := de u
-  rw [hu] at h
-  change BG.twist β B 0 + (fun _ => s) = BG.defect β D B (lift u) at h
-  have hz : BG.twist β B 0 = 0 := by ext; simp [BG.twist]
-  rw [hz, zero_add] at h
-  have eu : (fun _ : W => u 1) = u := by
-    have fix (x : W) : (fun y => u (y * x)) = u := by
-      apply BG.defect_injective hW σ hs
-      funext t
-      change BG.defect β D B (fun z => σ (u (z * x))) t = BG.defect β D B (lift u) t
-      rw [← h]
-      simpa only [lift, BG.defect, mul_assoc] using congrFun h.symm (t * x)
-    funext x
-    have e : u (1 * x) = u 1 := congrFun (fix x) 1
-    simpa using e.symm
-  rw [← eu] at h
-  change (fun _ : W => s) = BG.defect β D B (fun _ => σ (u 1)) at h
-  rw [BG.defect_const] at h
-  exact ⟨_, congrFun h.symm 1⟩
 variable {γ : W → W → ZMod p}
-lemma affine_lift (R : Resolution ρ D B ι) (hβ : BG.ScalarClass β) (hγ : BG.ScalarClass γ)
-    (s d : BG.Col p r) (hz : BG.obstruction β D B s + BG.obstruction γ D B d = 0)
-    (b : BG.Col p h) :
-    ∃ u, ∀ t, BG.conv D u t = BG.potential β D s t + BG.potential γ D d t + b := by
-  have he : BG.conv B (fun t => BG.potential β D s t + BG.potential γ D d t + b) = 0 := by
-    funext t
-    have e1 := congrFun (potential_const R.toComplexPair hβ s) t
-    have e2 := congrFun (potential_const R.toComplexPair hγ d) t
-    simp only [BG.conv] at e1 e2
-    simp only [BG.conv, map_add, Finset.sum_add_distrib, R.augB, add_zero, e1, e2,
-      hz, Pi.zero_apply]
-  obtain ⟨u,hu⟩ := R.exactB _ he
-  exact ⟨u, congrFun hu⟩
-lemma solution_of_lift [NeZero p] (R : Resolution ρ D B ι)
-    (hβ : BG.ScalarClass β) (hγ : BG.ScalarClass γ) (v : V) (d : BG.Col p r)
-    (hd : ∀ t, ι v t = d) (s : BG.Col p r) (b : BG.Col p h) (u : W → BG.Col p r)
-    (hu : ∀ t, BG.conv D u t = BG.potential β D s t + BG.potential γ D d t + b) :
-    ∃ z : BG.Fibre ρ β γ v, (∀ t, ι z.val.1 t = s) ∧
-      ∀ x t, ι (z.val.2 x) t = β t x • s + γ t x • d - (u (t * x) - u t) := by
-  let f (x t : W) := β t x • s + γ t x • d - (u (t * x) - u t)
-  have hs : BG.conv D (fun _ => s) = 0 := funext fun _ => R.augD s
-  obtain ⟨l, hl⟩ := (R.exactD _).mp hs
-  have hker (x : W) : BG.conv D (f x) = 0 := by
-    funext t
-    change BG.conv D (f x) t = 0
-    calc
-      _ = BG.conv D (fun z => β z x • s) t + BG.conv D (fun z => γ z x • d) t -
-          (BG.conv D u (t * x) - BG.conv D u t) := by
-        simp only [BG.conv, f, map_add, map_sub, Finset.sum_add_distrib, Finset.sum_sub_distrib,
-          mul_assoc]
-      _ = 0 := by
-        rw [potential_diff R.toComplexPair hβ, potential_diff R.toComplexPair hγ, hu, hu]
-        abel
-  choose g hg using fun x => (R.exactD _).mp (hker x)
-  refine ⟨⟨(l, g), ?_, ?_, ?_⟩, congrFun hl, fun x => congrFun (hg x)⟩
-  · intro x
-    exact R.inj (funext fun t => by rw [R.equivariant, hl])
-  · apply R.inj
-    funext t
-    have h := R.mul (1 : V) 1 t
-    simp only [one_mul] at h
-    simpa [hg, f, (hβ.1 t).2, (hγ.1 t).2] using (add_eq_left.mp h.symm).symm
-  · intro x y
-    apply R.inj
-    funext t
-    rw [R.mul, R.mul, R.mul, R.equivariant, R.power, R.power, hl, hd, hg, hg, hg]
-    have e1 : β t x • s + β (t * x) y • s = β x y • s + β t (x * y) • s := by
-      rw [← add_smul, ← add_smul, hβ.2]
-    have e2 : γ t x • d + γ (t * x) y • d = γ x y • d + γ t (x * y) • d := by
-      rw [← add_smul, ← add_smul, hγ.2]
-    dsimp only [f]
-    rw [mul_assoc, eq_sub_iff_add_eq.mpr e1, eq_sub_iff_add_eq.mpr e2]
-    abel
-lemma lift_count [Finite V] [NeZero p] (R : Resolution ρ D B ι)
-    (hβ : BG.ScalarClass β) (hγ : BG.ScalarClass γ) (v : V) (d : BG.Col p r)
-    (hd : ∀ t, ι v t = d) (a : BG.Col p r) (ha : BG.obstruction β D B a + BG.obstruction γ D B d = 0) :
-    Nat.card (LinearMap.ker (BG.obstruction β D B)) * (p ^ h * Nat.card V) ≤
-      Nat.card (BG.Fibre ρ β γ v) * p ^ r := by
-  let S := LinearMap.ker (BG.obstruction β D B)
-  let X := S × BG.Col p h × V
-  have hzero (s : S) : BG.obstruction β D B (a + s.val) + BG.obstruction γ D B d = 0 := by
-    rw [map_add, LinearMap.mem_ker.mp s.property, add_zero, ha]
-  choose w hw using fun s : S => affine_lift R hβ hγ _ _ (hzero s)
-  let u (x : X) (t : W) := w x.1 x.2.1 t + ι x.2.2 t
-  have hu (x : X) (t : W) : BG.conv D (u x) t =
-      BG.potential β D (a + x.1.val) t + BG.potential γ D d t + x.2.1 := by
-    have hz := R.vanish x.2.2 t
-    simp only [BG.conv] at hz
-    simpa only [BG.conv, u, map_add, Finset.sum_add_distrib, hz, add_zero] using hw x.1 x.2.1 t
-  choose z hs hf using fun x : X =>
-    solution_of_lift R hβ hγ v d hd (a + x.1.val) x.2.1 (u x) (hu x)
-  let F (x : X) : BG.Fibre ρ β γ v × BG.Col p r := (z x, u x 1)
-  have inj : Function.Injective F := by
-    rintro ⟨s, b, l⟩ ⟨s', b', l'⟩ he
-    obtain ⟨hz, h1⟩ := Prod.mk.inj he
-    have hss : s = s' := Subtype.ext (by
-      have hh := hs (s, b, l) 1
-      rw [hz, hs] at hh
-      exact add_left_cancel hh.symm)
-    subst s'
-    have heq (t : W) : u (s, b, l) t = u (s, b', l') t := by
-      have hh := hf (s, b, l) t 1
-      rw [hz, hf, h1, one_mul] at hh
-      exact (sub_left_inj.mp (sub_right_inj.mp hh)).symm
-    have hb : b = b' := by
-      have hh := hu (s, b, l) 1
-      rw [funext heq, hu] at hh
-      exact (add_left_cancel hh).symm
-    subst b'
-    have hl : l = l' := R.inj (funext fun t => add_left_cancel (heq t))
-    rw [hl]
-  have hcard := Nat.card_le_card_of_injective F inj
-  simpa only [X, S, BG.Col, Nat.card_prod, Nat.card_fun, Nat.card_fin, Nat.card_zmod] using hcard
-lemma fibre_lower [Finite V] (hp : p.Prime) (R : Resolution ρ D B ι)
-    (hβ : BG.ScalarClass β) (hγ : BG.ScalarClass γ) (v : V) (d : BG.Col p r)
-    (hd : ∀ t, ι v t = d) (a : BG.Col p r) (ha : BG.obstruction β D B a + BG.obstruction γ D B d = 0) :
-    Nat.card V * p ^ h ≤ Nat.card (BG.Fibre ρ β γ v) * p ^ BG.obsRank β D B := by
-  have : Fact p.Prime := ⟨hp⟩
-  have hn := (BG.obstruction β D B).finrank_range_add_finrank_ker
-  rw [show Module.finrank (ZMod p) (BG.Col p r) = r by simp [BG.Col]] at hn
-  change BG.obsRank β D B + _ = r at hn
-  let k := Module.finrank (ZMod p) (LinearMap.ker (BG.obstruction β D B))
-  have hle := lift_count R hβ hγ v d hd a ha
-  rw [Module.natCard_eq_pow_finrank (K := ZMod p), Nat.card_zmod,
-    show p ^ r = p ^ BG.obsRank β D B * p ^ k by rw [← pow_add, hn]] at hle
-  apply Nat.le_of_mul_le_mul_right _ (pow_pos hp.pos k)
-  rw [mul_assoc (Nat.card (BG.Fibre ρ β γ v)), mul_comm _ (p ^ k), mul_comm (Nat.card V)]
-  exact hle
 end Regular
 section Modules
 variable {F : Type} [CommGroup F]
 end Modules
-lemma shift_saturation [Finite P] [N.Normal] [L.Normal] (hp : p.Prime) (hP : IsPGroup p P)
-    (he : IsElemAb p L) (hlj : L ≤ J) (hjn : J ≤ N)
-    (ρ : (P ⧸ N) →* MulAut L) (hρ : ∀ x, ρ (QuotientGroup.mk' N x) = MulAut.conjNormal x)
-    {β : (P ⧸ N) → (P ⧸ N) → ZMod p} {b : P → ZMod p}
-    (hb : BG.Coordinates J N (QuotientGroup.mk' N) β b) (hβ : BG.ScalarClass β)
-    [Fintype (P ⧸ N)] {r h j : ℕ} {D : BG.Coeff (P ⧸ N) p r h} {B : BG.Coeff (P ⧸ N) p h j}
-    {ι : L → (P ⧸ N) → BG.Col p r} (res : Resolution ρ D B ι)
-    (hu : Nat.card (BG.shiftGroup N L J hlj) ≤ Nat.card L) :
-    Nat.card (BG.shiftGroup N L J hlj) = Nat.card L ∧ BG.obsRank β D B = h := by
-  have : Fact p.Prime := ⟨hp⟩
-  let q := QuotientGroup.mk' N
-  have hker (x) (hx : x ∈ N) : q x = 1 := (QuotientGroup.eq_one_iff _).mpr hx
-  have hbnd : Nat.card (BG.Fibre ρ β β 1) ≤ Nat.card (BG.shiftGroup N L J hlj) := by
-    have h1 := BG.fibre_bound hp he hlj le_rfl (sup_eq_right.mpr hjn) q
-      (QuotientGroup.mk'_surjective N) hker ρ hρ hb hb.factor
-      (fun _ : Unit => (1 : L)) (fun _ _ _ => Subsingleton.elim _ _)
-      (Or.inr (fun _ => rfl)) (fun _ _ => map_one _) (fun _ _ _ => one_pow _)
-    simpa only [Nat.card_sigma, Finset.sum_const, Finset.card_univ, Fintype.card_unit,
-      one_smul] using h1
-  have h1 (x) : ι 1 x = 0 := by
-    have e := res.mul (1 : L) 1 x
-    rw [one_mul] at e
-    exact add_eq_left.mp e.symm
-  have hlow := (fibre_lower hp res hβ hβ 1 0 h1 0 (by simp)).trans
-    (Nat.mul_le_mul_right _ hbnd)
-  have ub := (derivative_bound hp (hP.to_quotient N) res.toComplexPair hβ).1
-  have eq : BG.obsRank β D B = h := le_antisymm ub ((Nat.pow_le_pow_iff_right hp.one_lt).mp
-    (Nat.le_of_mul_le_mul_left (hlow.trans (Nat.mul_le_mul_right _ hu)) Nat.card_pos))
-  rw [eq] at hlow
-  exact ⟨le_antisymm hu (Nat.le_of_mul_le_mul_right hlow (pow_pos hp.pos _)),eq⟩
-lemma contracted [Fintype W] {r h j : ℕ} {D : BG.Coeff W p r h} {B : BG.Coeff W p h j}
-    {ρ : W →* MulAut V} {ι : V → W → BG.Col p r} (res : Resolution ρ D B ι)
-    (q : P →* W) (sur : Function.Surjective q)
-    {β : W → W → ZMod p} {c : P → ZMod p}
-    (hc : BG.Coordinates J N q β c) (hβ : BG.ScalarClass β)
-    (f : P → W → BG.Col p h) (hf : ∀ x y t, f (x*y) t = f x t + f y (t*q x))
-    (hz : ∀ x, BG.conv B (f x) = 0) (b : BG.Col p h)
-    (hk : ∀ x, q x = 1 → ∀ t, f x t = c x • b) :
-    BG.twist β B (fun _ => b) ∈ LinearMap.range (BG.clinear B) := by
-  have sur' := sur
-  choose s hs using sur
-  let v (t : W) := f (s t) 1 - c (s t) • b
-  have hv (x : P) : v (q x) = f x 1 - c x • b := by
-    let n := x * (s (q x))⁻¹
-    have hn : q n = 1 := by simp [n,hs]
-    have e : x = n * s (q x) := by simp [n]
-    have e1 := hf n (s (q x)) 1
-    have e2 := hc.factor n (s (q x))
-    rw [← e,hk n hn,hn,mul_one] at e1
-    rw [← e,hn,(hβ.1 _).1,add_zero] at e2
-    unfold v
-    rw [e1,e2,add_smul]
-    abel
-  have step (x : P) (a : W) :
-      β a (q x) • b = f x a - c x • b - (v (a * q x) - v a) := by
-    have e := hv (s a * x)
-    rw [map_mul,hs,hf,hs,one_mul,hc.factor,hs,add_smul,add_smul] at e
-    rw [e]
-    unfold v
-    abel
-  obtain ⟨w,hw⟩ := res.constantsB (BG.conv B v 1)
-  refine ⟨w-v,?_⟩
-  rw [map_sub]
-  change BG.conv B w - BG.conv B v = _
-  rw [hw]
-  funext t
-  obtain ⟨x,rfl⟩ := sur' t
-  have e := congrFun (hz x) 1
-  simp only [BG.conv,mul_one,Pi.zero_apply] at e
-  simp only [BG.twist, ← map_smul,step,map_sub,Finset.sum_sub_distrib,e,res.augB,
-    BG.conv,mul_one,Pi.sub_apply]
-  abel
 end Plane
 end BG
 open BG

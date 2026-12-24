@@ -1,5 +1,25 @@
-compile rc 0 in 661s
-mapped 357, deletable blocks 67
+compile rc 0 in 360s
+mapped 209, deletable blocks 20
+  dep-blocked MO27861Skel.PG.SC31.BG.potential_const ['MO27861Skel.PG.SC31.BG.ComplexPair']
+  dep-blocked MO27861Skel.PG.SC31.BG.regular_resolution ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.derivative ['MO27861Skel.PG.SC31.BG.ComplexPair']
+  dep-blocked MO27861Skel.PG.StrictLift.potential_diff ['MO27861Skel.PG.StrictLift.ComplexPair']
+  dep-blocked MO27861Skel.PG.SC31.BG.solution_of_lift ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.Unique30.derivative ['MO27861Skel.PG.Unique30.ComplexPair']
+  dep-blocked MO27861Skel.PG.SC31.BG.Resolution.vanish ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.potential_diff ['MO27861Skel.PG.SC31.BG.ComplexPair']
+  dep-blocked MO27861Skel.PG.SC31.BG.affine_lift ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.shift_saturation ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.RankLift.potential_diff ['MO27861Skel.PG.RankLift.ComplexPair']
+  dep-blocked MO27861Skel.PG.Unique30.potential_const ['MO27861Skel.PG.Unique30.ComplexPair']
+  dep-blocked MO27861Skel.PG.RankLift.additive_resolution ['MO27861Skel.PG.RankLift.ComplexPair']
+  dep-blocked MO27861Skel.PG.SC31.BG.lift_count ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.additive_resolution ['MO27861Skel.PG.SC31.BG.ComplexPair']
+  dep-blocked MO27861Skel.PG.SC31.BG.fibre_lower ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.Resolution.power ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.contracted ['MO27861Skel.PG.SC31.BG.Resolution']
+  dep-blocked MO27861Skel.PG.SC31.BG.derivative_bound ['MO27861Skel.PG.SC31.BG.ComplexPair']
+  dep-blocked MO27861Skel.PG.Unique30.potential_diff ['MO27861Skel.PG.Unique30.ComplexPair']
 dropping unsafe: ['MO27861Skel.PG.RankLift.additive_resolution', 'MO27861Skel.PG.RankLift.potential_diff', 'MO27861Skel.PG.SC31.BG.Resolution.power', 'MO27861Skel.PG.SC31.BG.Resolution.vanish', 'MO27861Skel.PG.SC31.BG.additive_resolution', 'MO27861Skel.PG.SC31.BG.affine_lift', 'MO27861Skel.PG.SC31.BG.contracted', 'MO27861Skel.PG.SC31.BG.derivative', 'MO27861Skel.PG.SC31.BG.derivative_bound', 'MO27861Skel.PG.SC31.BG.fibre_lower'] 20
-aliases 13
-deleted 47 decls, 18 lines edited; size 672 KiB
+aliases 0
+deleted 0 decls, 0 lines edited; size 672 KiB
