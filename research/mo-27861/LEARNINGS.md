@@ -10,7 +10,7 @@ Deliverable: `proofs/mo-27861.lean` proving `OMA.solution` (witness) or `OMA.dis
   - The paper also classifies all fixed points (U, U×C2, U×D8, U complete). Its formalization.yaml says that classification is a separate claim, not proved in the Lean files.
 - https://github.com/isaacochoa7920/Periodic-Automorphism-Towers proves the same result plus the full fixed-point classification in Lean. Its first upload, a2845d16, is dated 2026-12-23 01:00 UTC (verified via REST).
 - The crossed-homomorphism count at the core of our rank argument is Kizmaz, arXiv 2611.29482 (22 Nov 2026), Lemma 2.1.
-- No trace of NoPeriods, FinitePeriods or 2611.29482 was found in our session logs, so our proof appears independent.
+- Correction (2026-12-24): an earlier version of this line said our logs had no trace of these sources. That was false. notes/lit/dossier_2026-12-21.md line 10 links kr1staps237/Automorphism-Towers, for the divergent-tower result. Accurate version: we linked that repo on 12-21 for a different result and did not re-check it. We first recorded its periodicity proof (and Ochoa's) on 12-24, after our proof was found on 12-23. The 12-24 reply on #352718 repeated the false claim; the coordinator corrected that comment (8042635937) with the user's approval. LESSON: check every statement about our own logs against the files before posting it.
 - Our 2026-12-21 dossier linked the Balodis repo when it held only the divergence paper. The 12-23 and 12-24 literature checks missed the update.
 - LESSONS:
   - Literature checks must re-poll repos already in the dossier (commits API) and search GitHub for the problem's name, not just arXiv/MO.
