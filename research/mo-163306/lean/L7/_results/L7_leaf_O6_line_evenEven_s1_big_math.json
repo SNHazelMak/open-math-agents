@@ -1,0 +1,27 @@
+{
+ "leaf": "leaf_O6_line_evenEven_s1_big",
+ "kind": "math",
+ "gen": "Partial proof saved in `lean\\L7\\leaf_O6_line_evenEven_s1_big_draft.md`; whole leaf remains open.  \nClosed mixed M-a, Sat* at \\(|Y|=8\\), and all rigid cases at \\(|Y|=4\\).  \nClosed one single-full orientation and further two-full subcases at \\(|Y|=4\\).  \nRemaining: mixed M-b; Sat* \\(|Y|\\ge16\\); large nonSat; three small N1 branches.  \nAll new and inherited GAP checks passed; exact residual constraints appear in §6.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "This is a partial draft, so the leaf is not closed. The GAP screen o6line_reviser.g ran clean, and its counts match the ones the draft reports. Every sub-branch the draft claims to close is proved once one gap in §5b is repaired. The draft states 'a∉F ⇒ a=z', but L6 Cor 7 only gives 'z∉F ⇒ a=z', so the case a∉F with z∈F was not covered. Repair, valid throughout dimension four: u_0∈U+⟨v⟩ and [u_0,d]∈⟨b⟩∩⟨z⟩. If u_0∉U then b=z, so f(b)=b. Since f(z_j)=b, injectivity gives z_j=b, which contradicts b∉Z. So u_0∈U, and therefore a=z. Everything else checks out: the §2 rigid frame, including the subtraction argument that replaces L6b's unproved Cor S2; the §3 mixed M-a exclusion; §4 Sat* |Y|=8; and the §5c rigid exclusions and rank-one column descents. I recomputed the dimension-three output set by hand. No do-not-cite item is used. Review written to lean/L7/leaf_O6_line_evenEven_s1_big_review.md.",
+  "closed_subbranches": [
+   "imgMixed.extraMember M-a (o_0=0)",
+   "imgEven.Sat* |Y|=8",
+   "imgEven.nonSat |Y|=4 all o_0=0 rigid cells (dim 3 and dim 4)",
+   "imgEven.nonSat |Y|=4 one-full dim4 h_r=h_j (with a=z repair)",
+   "imgEven.nonSat |Y|=4 dim4 q=z_i (one-full h_r=h_i and two-full)",
+   "imgEven.nonSat |Y|=4 two-full dim3 (q,s')=(z_i,z_0)"
+  ],
+  "new_open_subbranches": [
+   "imgMixed.extraMember M-b: o_0=o_j>=1, o_i=o_0+1",
+   "imgEven.Sat* |Y|>=16 with escaping row in Y_0 and absorbed row",
+   "imgEven.nonSat |Y|>=8 N0.1 (o_0=0, inside count two with a one-inside line)",
+   "imgEven.nonSat |Y|>=8 N0.2 (o_0=0, counts (3,1,1))",
+   "imgEven.nonSat |Y|>=8 N1 (o_0>0)",
+   "imgEven.nonSat |Y|=4 one-full(i) dim4, a=z∉F, y in D, d+y terminal, q in {z_j,z_0}",
+   "imgEven.nonSat |Y|=4 two-full dim4, q in {z_j,z_0}",
+   "imgEven.nonSat |Y|=4 two-full dim3, (q,s') distinct in Z-0, not (z_i,z_0)"
+  ]
+ }
+}

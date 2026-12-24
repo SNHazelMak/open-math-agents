@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "math",
+ "gen": "I wrote the draft, but I did not prove the whole leaf. The GAP check of the identities behind Lemma B has not finished, so that lemma is still checked only by hand.\n\n1. **Proved:** In both full rows (S2-full and S4b-full) I proved [C,P]≤T₀ (Lemma A) and [C,B]≤R (Lemma B), then [B,P]≤B₀. Lemma B is new for S2-full and is the step that lets L6_b's argument apply there.\n2. **What follows from this:** V_M=T₀ is now impossible in both full rows for every k. This gives one proof for the earlier k=4 and k=8 kills, and forces [T₀:U]≥8. Other new facts: Z_N⁰≤R, e_N=2e_M≥4, and [M:E_M]≥[Λ:U]≥4.\n3. **Reduced to these sub-branches:**\n   - S2-full: k≥8, now with V_M<T₀\n   - S4b-full: k≥16, now with V_M<T₀\n   - S2-partial: unchanged\n   - S4b-partial: unchanged\n4. **Failed:**\n   - The first full-row step, [T₀:U]=8, is open. I narrowed it to one transvection case but found no contradiction.\n   - The partial rows are untouched.\n   - The R-valued pairing count does not work and should not be reused.\n5. **Not verified:** The GAP screen for the commutator identities (groups of order 32 and every 5th group of order 64) was still running when I stopped, so its result is pending.\n\nFiles are in `lean\\L7`:\n- leaf_O6_plane_s1_strict_b_draft.md\n- l7_strict_b_id.g",
+ "verdict": {
+  "verdict": "major",
+  "summary": "No new cell closes. N=HF is false for j=2, so Lemma A does not give [C,P]<=T_0 in S2-full, Lemma B does not give [C,B]<=R, and the claimed uniform kill of V_M=T_0 (and the re-proof of k=4) fails. L6 closures stay in force from the L6_b review. Proved sharpenings only: both full rows have [M:E_M]>=[Lambda:U]>=4, B^2<=B_0 and [B,H_M]<=B_0; S4b-full additionally has [C,P]<=T_0, [B,P]<=B_0, Z_N^0<=R and e_N=2e_M>=4. Do not copy those S4b bullets onto S2-full. GAP identity script had not printed a result (parse warning only).",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "S2-full: j=2, n=1, I=U, 8<=k<=a; proved extras [M:E_M]>=[Lambda:U]>=4, B^2<=B_0, [B,H_M]<=B_0; NOT proved: N=HF, [C,B]<=R, [C,P]<=T_0, [B,P]<=B_0, V_M<T_0, Z_N^0<=R, e_N=2e_M, Q_N~F/X",
+   "S2-partial: j=2, n>=2, U<=I, 1<=k<=a (unchanged from L6_b)",
+   "S4b-full: j=4, n=1, I=R, 16<=k<=a, V_M<T_0; proved extras [C,P]<=T_0, [B,P]<=B_0, Z_N^0<=R, T<=E_N, e_N=2e_M>=4, Q_N~F/X, [M:E_M]>=[Lambda:U]>=4; first open sub-cell [T_0:U]=8",
+   "S4b-partial: j=4, n>=2, U intersect I=R, 2<=k<=a (unchanged from L6_b)"
+  ]
+ }
+}

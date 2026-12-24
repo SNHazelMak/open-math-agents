@@ -1,0 +1,28 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:18
+        if not ForAll(GeneratorsOfGroup(N), x -> Comm(y, x) in C) then continue; fi;
+                                                      ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:22
+        img := Set(List(AsList(C), c -> Comm(c, y)));
+                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:23
+        ok := ForAll(img, u -> ForAll(GeneratorsOfGroup(N), x -> u^x = u));
+                                                        ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:25
+        ok := ok and ForAll(GeneratorsOfGroup(C), c -> ForAll(GeneratorsOfGroup(N),
+                                                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:26
+                q -> Comm(Comm(c, q), y) = One(N) and Comm(Comm(c, y), q) = One(N)));
+                                      ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:26
+                q -> Comm(Comm(c, q), y) = One(N) and Comm(Comm(c, y), q) = One(N)));
+                                               ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:26
+                q -> Comm(Comm(c, q), y) = One(N) and Comm(Comm(c, y), q) = One(N)));
+                                                                   ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_strictEven_partialOne_T.g:26
+                q -> Comm(Comm(c, q), y) = One(N) and Comm(Comm(c, y), q) = One(N)));
+                                                                                ^
+order 16 tests 355 fails 0
+order 32 tests 7407 fails 0
+order 64 tests 138131 fails 0

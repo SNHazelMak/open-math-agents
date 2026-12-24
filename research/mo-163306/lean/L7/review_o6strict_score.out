@@ -1,0 +1,32 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:14
+      fx:=List(subs,s->Size(Centralizer(b,PreImage(hom,s))));
+                                                   ^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:15
+      tightok:=ForAll([1..Length(subs)],i->Size(subs[i])=1 or Size(b)/fx[i]>=2*Size(subs[i]));
+                                                ^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:15
+      tightok:=ForAll([1..Length(subs)],i->Size(subs[i])=1 or Size(b)/fx[i]>=2*Size(subs[i]));
+                                                                      ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:15
+      tightok:=ForAll([1..Length(subs)],i->Size(subs[i])=1 or Size(b)/fx[i]>=2*Size(subs[i]));
+                                                                                    ^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:17
+        sc:=List([1..Length(subs)],i->Size(subs[i])^(r+1)*fx[i]^r);  # proportional to sigma^r
+                                           ^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:17
+        sc:=List([1..Length(subs)],i->Size(subs[i])^(r+1)*fx[i]^r);  # proportional to sigma^r
+                                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:19
+        mx:=Filtered([1..Length(subs)],i->sc[i]=m);
+                                          ^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:19
+        mx:=Filtered([1..Length(subs)],i->sc[i]=m);
+                                                ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:28
+        for s0 in Filtered(subs,x->Index(q,x)=2) do
+                                         ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/review_o6strict_score.g:29
+          ii:=Filtered([1..Length(subs)],i->IsSubgroup(s0,subs[i]));
+                                                          ^^^^
+review screen [maximizer checks, restricted, tight absorptions, tight joins, proper nontrivial tops] [ 540, 1548, 0, 0, 2 ]

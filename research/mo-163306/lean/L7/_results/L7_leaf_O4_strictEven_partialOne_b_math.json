@@ -1,0 +1,31 @@
+{
+ "leaf": "leaf_O4_strictEven_partialOne",
+ "kind": "math",
+ "gen": "Partial proof saved in `lean\\L7\\leaf_O4_strictEven_partialOne_b_draft.md`.\nProved: all non-elementary \\(a=1\\) branches, including beta, via the uniform rank filtration.\nProved: cyclic-maximal and half-weight cuts, plus the \\(a=n=2\\) exclusion.\nResidual: `alpha_eps0_elem`, `alpha_eps1_elem`, `n2_derived2`, `nMore_tight`, `nMore_slack`.\nFive GAP scripts passed local checks. Whole leaf remains open; Lean unchanged.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Claimed sub-branch closures are proved; the unsplit leaf sorry stays. Beta and both non-elementary alpha rows are closed, and the a>1 split matches the draft residual.",
+  "closed_subbranches": [
+   "aOne_alpha_eps0_Qcyclic",
+   "aOne_alpha_eps1_Qcyclic",
+   "aOne_beta_Qcyclic",
+   "aLarge_Q_cyclic",
+   "aOne_beta_Qnoncyclic",
+   "aOne_alpha_eps0_Qnoncyclic_nonelem",
+   "aOne_alpha_eps1_Qnoncyclic_nonelem",
+   "aLarge_Q0_cyclic_n_gt_2",
+   "aLarge_n2_abelian",
+   "aLarge_n2_a_eq_2",
+   "aLarge_n2_l_ge_3",
+   "aLarge_n2_X_le_Y",
+   "aLarge_n2_disjoint"
+  ],
+  "new_open_subbranches": [
+   "aOne_alpha_eps0_elem",
+   "aOne_alpha_eps1_elem",
+   "aLarge_n2_derived2",
+   "aLarge_nMore_tight",
+   "aLarge_nMore_slack"
+  ]
+ }
+}

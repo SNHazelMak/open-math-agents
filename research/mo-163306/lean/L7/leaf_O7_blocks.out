@@ -1,0 +1,7 @@
+
+profiles [block pairs, uniform blocks, uniform masks, marked masks] [ 16, 1, 5, 1 ]
+endpoint [planes, nonpoints, matched values, equal ranks] [ 4, 8, 0, 0 ]
+fixed 16 [sections, moving centre, moving classes, fixed elements] [ 19, 5, 3, 124 ]
+fixed 32 [sections, moving centre, moving classes, fixed elements] [ 143, 33, 12, 1812 ]
+fixed 64 [sections, moving centre, moving classes, fixed elements] [ 1240, 139, 88, 27756 ]
+fixed 128 [sections, moving centre, moving classes, fixed elements] [ 2027, 147, 191, 38468 ]

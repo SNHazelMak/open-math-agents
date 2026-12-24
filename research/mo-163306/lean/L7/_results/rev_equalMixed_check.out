@@ -1,0 +1,7 @@
+
+graph: plane-only, cyclic, detached incl double, detached equal, moving, M-replacements, preserved, lost: [ 0, 171, 202, 0, 7, 64, 23, 193 ]
+bottom square identities, extra mixed roots, moving elements, displacements, overlap, saturated: [ 12256, 694, 3384, 3812, 218, 128 ]
+sharp controls: M64 plane-only, N512 equal detached, trace size 16
+parity-invariant pairs, inverted odd vectors, order-four actions: [ 384, 384, 384 ]
+plane complements, uniform lines: [ 39, 35 ]
+CD/exponent settings, replacements, maxima, exterior maxima, parity repairs: [ 346, 13835, 1935, 1308, 1464 ]

@@ -1,0 +1,12 @@
+
+cross 16 [shifts, nonzero square, comparisons, nonzero secondary, nontrivial mixed] [ 0, 0, 0, 0, 0 ]
+cross 32 [shifts, nonzero square, comparisons, nonzero secondary, nontrivial mixed] [ 288, 192, 2304, 768, 1728 ]
+cross 64 [shifts, nonzero square, comparisons, nonzero secondary, nontrivial mixed] [ 6432, 3264, 75008, 26112, 58048 ]
+cross 128 [shifts, nonzero square, comparisons, nonzero secondary, nontrivial mixed] [ 149664, 76224, 2630912, 859136, 2073280 ]
+regular [ 2, 2 ] [size, degree, top rank, radical order] [ 4, 2, 1, 1 ]
+regular [ 2, 2, 2 ] [size, degree, top rank, radical order] [ 8, 3, 1, 1 ]
+regular [ 4, 2 ] [size, degree, top rank, radical order] [ 8, 4, 1, 1 ]
+regular [ 8, 2 ] [size, degree, top rank, radical order] [ 16, 8, 1, 1 ]
+regular [ 4, 4, 2 ] [size, degree, top rank, radical order] [ 32, 7, 1, 1 ]
+regular [ 4, 2, 2, 2 ] [size, degree, top rank, radical order] [ 32, 6, 1, 1 ]
+regular [ 2, 2, 2, 2, 2 ] [size, degree, top rank, radical order] [ 32, 5, 1, 1 ]

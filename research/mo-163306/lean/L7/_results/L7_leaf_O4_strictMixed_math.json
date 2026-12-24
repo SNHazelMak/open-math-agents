@@ -1,0 +1,26 @@
+{
+ "leaf": "leaf_O4_strictMixed",
+ "kind": "math",
+ "gen": "**Partial:** `leaf_O4_strictMixed` remains open.  \nDraft closes all hinted split-pencil cells and all nonzero-doubling `fullEight` cases.  \nZero doubling remains at \\(a>8\\), non-elementary \\(M/H\\), in three refined subcases.  \n`fullLarge` and `partial` remain open with stronger binary restrictions.  \nSaved L7 draft and GAP controls; all checks passed.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "This is a split, not a whole-leaf closure; the draft itself says the leaf is not proved. The GAP rerun exits 0 and every count matches the draft. Two Python brute-force checks pass with zero failures: 144 solutions of the §12 normal forms (18)⇒(19), where the irreducible case never occurs, and 16 configurations of the §10 local calculation. No do-not-cite item is used. Every claimed closure holds, with one minor gap. R1 (§10): the claim [T,L] ≤ R (D_gT, D_hT ≤ R) is asserted without justification when T ≠ T0. The review supplies a full repair: g² and [g,h] force the E-components of D_g and D_h on T to be c·p and c·q, and (S) excludes c ≠ 0. R2 (end of §11, partial row only, a restriction not a closure): the CD contradiction with |IΣ| = 8|I| does not follow, because strict CD only bounds the centralizer by 16|I|. So e1|_L = c|_L, ε = 1 and δ = 0 are uncertified. Also, in §10, (S) holds with commutators covering E in place of doubles.",
+  "closed_subbranches": [
+   "fullEight split a=8, axis and outside (§§3-4)",
+   "fullEight split a>8 (§5)",
+   "fullEight (2,1), both cells (§6)",
+   "fullEight field pencil, all Frobenius parts and all indices (§§8,14)",
+   "fullEight (1,1) with dρ=0, a>8, both §9 alternatives (§15)",
+   "fullEight (0,0) with M/H elementary (§10, with repair R1)",
+   "fullEight (0,0), a=8, M/H not elementary (§12)",
+   "fullLarge binary case [U[B,M]:U]=2 (§11, (16))"
+  ],
+  "new_open_subbranches": [
+   "fullEight (0,0), a>8, M/H not elementary, V=U/R (a>=32 if J' moves T)",
+   "fullEight (0,0), a>8, M/H not elementary, V an oblique line (§16 restrictions, (21))",
+   "fullEight (0,0), a>8, M/H not elementary, V a plane containing U/R that projects to a line in E",
+   "fullLarge with [U[B,M]:U]>=4 (L5 tests)",
+   "partial 4<=a<e: [U[B,M]:U]>=4, or the binary case with certified restrictions (16) a=k<e and [I:R]>=2e/a, (17), K(M)=K(N)=K(D), z and z_* independent mod K(D), c|_L != 0; the draft's e1|_L=c|_L, ε=1, δ=0 are unproved"
+  ]
+ }
+}

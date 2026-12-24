@@ -1,0 +1,10 @@
+
+Split controls: 8 small-index, 8 large-index actions passed
+Field [fixed, killed, surviving] scalar counts: [ 0, 0, 1 ]
+Map ranks in (11): [ 0, 84, 84, 336 ]
+SmallGroups [lift checks, nonzero, recoveries, Phi growth, fourth checks, C4 markings, even only] = [ 552, 52, 152, 6, 20672, 62, 8 ]
+Rank set [elements, rank one, involution outside K, recoveries] = [ 17656, 1228, 44, 141 ]
+Zero-doubling (18) [nil, split, field] = [ 8, 16, 0 ]
+Binary (17) rank-one restrictions = 4
+Elementary zero-doubling normalized input rows = 48
+Oblique cross-dimension checks = 256

@@ -1,0 +1,27 @@
+{
+ "leaf": "leaf_O4_equalMixed",
+ "kind": "math",
+ "gen": "1. **Proved:** I did not close the leaf, and no new whole cell is closed. The new draft `lean\\L7\\leaf_O4_equalMixed_b_draft.md` brings together all the accepted closures. It applies the repairs the L6b review asked for: the |Γ_N|=|Γ_M| step in the common-module lemma, and an explicit statement that U ≤ V_M.\n2. **New necessary conditions:**\n   - **§5, global faithfulness on C:** every element of P outside J has fixed index at least 4 on C, C_P(C)=J, and P=MJ=NH. Lemma X then bounds exp(L/X), exp(F/X) ≤ 2√a and exp(H/X) ≤ 2√(2a).\n   - **§6, structure of the Double row:** this gives everything Lemma 2.1 needs except stability under the kernel isomorphism f, which is the remaining gap.\n3. **Reduced to sub-branches:** EM-ker-conf and EM-ker-mov, each crossed with Equal-line (ε>0), Equal-plane (ε=0 / ε>0) and Double (ε=0 / ε>0). That is 10 open rows (R1–R10 in §7). Here ε is the number of maximum elementary subgroups of a line not contained in N; it is the same on every line.\n4. **GAP screen:** the N-side check of the Double lemma passed all 159 cases (orders 16, 32 and part of 64). The M-side hypotheses occurred only once at these orders, so that support is weak. The script and output are `leaf_O4_equalMixed_b_double.g` and `.out` in `lean\\L7`.\n5. **Failed:** I could not find a version of the Double-row subgroup that f preserves. My suggestion for L8 is to intersect it with its images under f and check whether that still meets W−R; if it does, the Double rows close by Lemma 2.1.",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "Review saved. The leaf remains open: no new closure is proved, and the six kernel rows remain as ten epsilon-refined necessary-condition rows. The GAP script's saved run is consistent but weak/local; the fresh rerun did not finish in the verification window. Two proof repairs are required: f need not preserve D in §2 or Lemma 6.1(iv), although both conclusions are repairable using action-image/cardinality and characteristic Q_M/Q_N arguments.",
+  "closed_subbranches": [
+   "EM-ext-res",
+   "kernel miss-rows on N-D and M-D",
+   "K_0=UW",
+   "V_N=UW"
+  ],
+  "new_open_subbranches": [
+   "EM-ker-conf Equal-line epsilon>0",
+   "EM-ker-conf Equal-plane epsilon=0",
+   "EM-ker-conf Equal-plane epsilon>0",
+   "EM-ker-conf Double epsilon=0",
+   "EM-ker-conf Double epsilon>0",
+   "EM-ker-mov Equal-line epsilon>0",
+   "EM-ker-mov Equal-plane epsilon=0",
+   "EM-ker-mov Equal-plane epsilon>0",
+   "EM-ker-mov Double epsilon=0",
+   "EM-ker-mov Double epsilon>0"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "leaf": "leaf_O2",
+ "kind": "math",
+ "gen": "Partial proof saved in `lean\\L7\\leaf_O2_draft.md`; the leaf remains open.  \nProved: R1.2b, all R2.3, and nil-length-two R1.3 exclusions.  \nProved: exterior first contacts and non-elementary plane cases excluded.  \nRemaining: R1.3 with \\(k=l\\) or \\(2k<l\\), and three plane alternatives in R3.2b/R3.3.  \nAll three GAP controls passed; independent mathematical review remains necessary.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "Not a whole-leaf proof, and the draft says so itself. Every sub-branch closure it claims checks out. §2 (plane transport, exterior obstruction, the interior case forcing an old colour and elementary Q), §3 and §4 (n=2 forces l=2, and R1.3 at nil length 2) are correct. So are §§5–6 (R2.3 for all l≥3 via the Fitting split, XL descent, intrinsic flag and array induction) and §7 ((16) k≤l, whole-plane support at k=1, and at l=2 with b∈E). Every cited fact is proved in L2, L3, L4b, the accepted L6 sections or the F13 descent, and none is on a do-not-cite list. Five presentation repairs are needed: (1) justify e_l∈K_N in §6.2 before using it, via [s,e_l]=1 and C_T(s)=K_N; (2) cite the L2 §2 codimension identities in §5; (3) spell out why Y is α-stable in §6.1; (4) explain the involution-direction argument in §7.2 (U_j^* is central, so (βuw)^2=r); (5) give a citation for k≥2 in §7.3. GAP check incomplete: the three scripts (screen.g, rank.g, nil.g) were started about 30 minutes ago and are still running. None has printed anything or failed yet, but the draft's expected counts are unconfirmed. Results will go to lean/L7/rev_O2_*.out. Review written to lean/L7/leaf_O2_review.md.",
+  "closed_subbranches": [
+   "R1.2b: n=2 forces l=2 (§4)",
+   "R1.3 at nil length l=2 (§4)",
+   "R2.3 for all l>=3 (§§5-6); with L6 this closes all of R2.3",
+   "R3.2b/R3.3 plane: exterior first contact is impossible (§2)",
+   "R3.3 non-elementary Q (§2)",
+   "R3.2b/R3.3 plane: repeated-colour list b,b (§2)",
+   "R3.2b/R3.3 plane: whole-plane support at k=1 (§7.2)",
+   "R3.2b/R3.3 plane: whole-plane support with b in E at l=2 (§7.2 + (16))"
+  ],
+  "new_open_subbranches": [
+   "R1.3: q=2, commuting, n>=l>=3, E=<z,p>, with k=l or 2<=k<l/2 (least witness, elementary Q, xi in Q0)",
+   "R3.2b/R3.3 (q=4), interior first contact with old colour c, odd-square line coloured b,c, alt 1: no maximum projects onto the plane, E=<c,b>, 1<=k<=l",
+   "R3.2b/R3.3 (q=4), interior first contact with old colour c, alt 2: whole-plane support with b in E, l>=3, 2<=k<=l",
+   "R3.2b/R3.3 (q=4), interior first contact with old colour c, alt 3: whole-plane support with b not in E, one tight line, k>=2, plus (17) when l=2"
+  ]
+ }
+}

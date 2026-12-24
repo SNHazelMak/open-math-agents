@@ -1,0 +1,9 @@
+
+shift 16 [breadth1, fixed value, shift, matching y, index4, derived] [ 0, 0, 0, 0, 0, 0 ]
+detect 16 [with points, C4, cyclic points, unique value, two points] [ 7, 4, 4, 3, 0 ]
+shift 32 [breadth1, fixed value, shift, matching y, index4, derived] [ 45, 45, 6, 24, 0, 0 ]
+detect 32 [with points, C4, cyclic points, unique value, two points] [ 31, 28, 24, 8, 0 ]
+shift 64 [breadth1, fixed value, shift, matching y, index4, derived] [ 801, 681, 54, 280, 80, 24 ]
+detect 64 [with points, C4, cyclic points, unique value, two points] [ 169, 224, 154, 47, 6 ]
+shift 128 [breadth1, fixed value, shift, matching y, index4, derived] [ 1679, 1353, 174, 1228, 384, 172 ]
+detect 128 [with points, C4, cyclic points, unique value, two points] [ 140, 518, 394, 62, 0 ]

@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O4_strictEven_partialOne",
+ "kind": "math",
+ "gen": "1. **Proved:** not the whole leaf. The new result is Lemma T for all `a = 1` rows: `C_C(ξ) = I*`, `[C,ξ] = f(Z) ≅ C2²` lies in `Z(N)`, `(ξ−1)(q−1) = (q−1)(ξ−1) = 0` on `C`, `Z(N) ≤ I*`, and `[I,ξ] ≤ R` has order 2 or 4. Beta corollaries: `C = I·I*`, `[I : I∩I*] = 4`, `[I,ξ] = f(Z)`, and `C_Q(I∩I*)` is elementary abelian. A GAP screen of Lemma T's core passed on 145,893 instances (orders 16, 32 and 64), 0 failures.\n2. **Closed cells (carried forward, not new this round):** the three `aOne_*_Qcyclic` cells (L6 Corollary Z) and `aLarge_Q_cyclic` (L5 §2).\n3. **Still open, list unchanged but more constrained:** `aOne_alpha_eps0_Qnoncyclic`, `aOne_alpha_eps1_Qnoncyclic`, `aOne_beta_Qnoncyclic`, `aLarge_Q_noncyclic`. Lemma T needs `C_B(w) = I`, which is not established for `a > 1`, so it does not apply to `aLarge`.\n4. **Weak points for the reviewer:** §4 (beta line-count invariant) is a necessary condition only. The proof that the formula holds across all of `C` is incomplete. The §5 exponent constraints are only sketched. Suggested L8 split: in beta, Q elementary abelian vs `ξ ∈ Φ(Q)`.\n5. **Failed:** no residual cell was closed.\n\nFiles are in `lean\\L7`:\n- `leaf_O4_strictEven_partialOne_draft.md`\n- `leaf_O4_strictEven_partialOne_T.g`\n- `leaf_O4_strictEven_partialOne_T.out`",
+ "verdict": {
+  "verdict": "no_proof",
+  "summary": "No new draft closure. GAP reproduced 138131 tests with zero failures. The transvection and beta results stand, but exact depths are proved only on the elementary torsion layer, not all of I. The subquotient claim and large-a power cut are unsupported. The review supplies a narrow additional characteristic-square exclusion.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "aOne_alpha_eps0_Qnoncyclic",
+   "aOne_alpha_eps1_Qnoncyclic",
+   "aOne_beta_Qnoncyclic",
+   "aLarge_Q_noncyclic"
+  ]
+ }
+}

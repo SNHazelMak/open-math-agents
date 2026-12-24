@@ -1,0 +1,3 @@
+
+distinct [maps, matching, masks, uniform] [ 1024, 96, 35, 4 ]
+pair [rank tests, planes, swapped, full orbit] [ 672, 155, 24, 96 ]

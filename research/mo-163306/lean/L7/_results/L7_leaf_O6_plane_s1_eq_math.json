@@ -1,0 +1,18 @@
+{
+ "leaf": "leaf_O6_plane_s1_eq",
+ "kind": "math",
+ "gen": "I did not prove the leaf and closed no residual cell. I wrote `lean\\L7\\leaf_O6_plane_s1_eq_draft.md`: the L4b–L6 closures plus the L6-review §4 repair sentence.\n\n1. **Proved:** With the repair inserted, T_N > Z holds on the whole leaf, so |P| ≥ 65536 on every residual cell. New Lemma 2.1: a colour of an index-2 cover is central when both members are normal in P. It gives c ∈ R on E4b-2, which answers the L6 review §6.3 objection. Hence |R| ≥ 16 and |P| ≥ 262144 on E4b-2.\n2. **E2b-II-small:** I derived new structure (D/A ≅ C2², [C,x] ⊴ P inside U, [I,D] = ⟨z_3⟩). The gap is whether J_M T_M = J_N T_N, which would give descent. One step behind that criterion, J_{G_i} = J_N⟨z_i⟩, is not checked line by line.\n3. **Residual cells, unchanged:** E4b-2, E4c-nc, E2b-II-small, E2b-II-large, E2d-I, E2d-II.\n4. **GAP:** `lean\\L7\\o6eq_labelcentral.g` checks Lemma 2.1. Order 32 gave 0 failures in 978 pairs. I stopped my own order-64 run at the 10-minute limit, so it gave no result.\n5. **Failed:** I closed no cell; whole-cell closures of E4b-2 and E2b-II-small were not achieved.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "Both L6 repairs and the E4b-2 bound are valid. GAP found zero failures across 19,694 pairs. The review corrects E2b-II-small assertions and supplies a separate proof of the E2b-II-large bound, whose draft arithmetic is incorrect. No new whole cell closes.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "E4b-2",
+   "E4c-nc",
+   "E2b-II-small",
+   "E2b-II-large",
+   "E2d-I",
+   "E2d-II"
+  ]
+ }
+}

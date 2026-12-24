@@ -1,0 +1,16 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "math",
+ "gen": "Proved the odd fourth-root repair and the class-at-most-three, exponent-eight branch with \\(E\\not\\le T\\), uniformly in rank.  \nResidual A: \\(E\\le T\\).  \nResidual B: \\(E\\not\\le T\\), class four through six.  \nResidual C: \\(E\\not\\le T\\), class at most three, exponent dividing four.  \nSaved the L7 `_b_draft.md` and GAP controls; local checks passed. Whole leaf remains open.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The exponent-eight class-at-most-three exterior-E comparison is the right closure and its GAP screen matches, but it is not fully proved: Alignment never shows Q_b is outside K Y_2, b_0 is shown to centralize A rather than Phi(M), and D_q' is not shown to lie in the square subgroup. Residuals A-C remain open, and that exponent-eight cell stays open until those three sentences are inserted.",
+  "closed_subbranches": [],
+  "new_open_subbranches": [
+   "A: E<=T",
+   "B: E not<=T, cl(P)>=4",
+   "C: E not<=T, cl(P)<=3, exp|4",
+   "exp8: E not<=T, cl(P)<=3, exp=8 (three unwritten class-3 sentences)"
+  ]
+ }
+}

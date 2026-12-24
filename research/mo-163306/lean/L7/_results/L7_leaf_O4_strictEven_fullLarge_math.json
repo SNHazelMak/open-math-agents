@@ -1,0 +1,23 @@
+{
+ "leaf": "leaf_O4_strictEven_fullLarge",
+ "kind": "math",
+ "gen": "Reduced, not proved: `lean\\L7\\leaf_O4_strictEven_fullLarge_draft.md`.\nProved uniform verbal-subgroup growth and mandatory kernel replacements.\nRows I–III require at least three independent rank-one characters.\nOpen: I, II, III, IVa (common last term), IVb (distinct last terms).\nFour GAP scripts passed; additional class-three and augmentation-length cuts recorded.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Accepted as a split; the leaf itself is not closed. Rows I, II, III, IVa and IVb remain open, as the draft says. All four GAP scripts were rerun: none failed, and the outputs match draft §8 apart from cutoff-dependent counts in the words script. Every claimed sub-cell closure checks out: (15)-(18), (20), (20a), the extension of (20) to row IV, and the power cut (21)-(23). No do-not-cite item is used. Two non-blocking repairs: (a) the e=d lemma cites [C:W]=2[N:J], which I could not find in accepted files; only d>=e is needed, so weaken the lemma or give a citation; (b) the proof of (20a) should cite [T_0:U]=k from L6b explicitly. Review written to lean\\L7\\leaf_O4_strictEven_fullLarge_review.md.",
+  "closed_subbranches": [
+   "Rows I-III (incl. S_I^=, S_I^!=, S_II' where they coincide) with r_R<=2",
+   "Row IV, K_M=K_N, r_R=2, cell z=d",
+   "Row IV, K_M=K_N, a=k, r_R=2, cell y_0 not in C_0",
+   "c=3, K_D=1, P of class 4",
+   "c=3, K_D=1, D_0'=D', d=4"
+  ],
+  "new_open_subbranches": [
+   "I: c=l+1, p=l, K_M=K_N=K_D!=1, class c, common bad mates, r_R>=3, V_v*<K_D on all lines, parity, (20a), orbit-two character tests",
+   "II: c=l, K_M=K_N=K_D, p in {c-1,c}, common, r_R>=3, V_v*<K_D, parity, (20a)",
+   "III: c=l, p=c, K_M>K_D!=1, A_l<=Y, K_M=K_N, common, r_R>=3, K_D not<= V_v*Y, parity, (20a)",
+   "IVa: c=l, p=c, K_M>K_D, A_l not<= Y, no silent lift, K_M=K_N, r_R>=2; when r_R=2: z!=d, a_v equal and >1, [K:K_DY]>=4, and y_0 in C_0 if a=k",
+   "IVb: as IVa but K_M!=K_N; when c=3, K_D=1: class 3, power cut (21), (22), and (23) with d=2 whenever D_0'=D'"
+  ]
+ }
+}

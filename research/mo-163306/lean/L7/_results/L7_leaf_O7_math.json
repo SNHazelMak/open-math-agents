@@ -1,0 +1,24 @@
+{
+ "leaf": "leaf_O7",
+ "kind": "math",
+ "gen": "Written `lean\\L7\\leaf_O7_draft.md`; O7 remains open.  \nProved informally: I.low.A/C and \\(e=3\\) in both CD cases.  \nAdditional exclusions: I.in at \\(e=4\\), I.out at \\(e=h=4\\), IIa at \\(q_0=8\\).  \nResiduals: I.in.large, I.out.large, IIa.larger, IIb-3.  \nEight bounded GAP screens passed; new arguments await independent review.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The draft's claimed partial closures for leaf_O7 hold, with one fixable gap, but the leaf as a whole is not closed; review written to lean/L7/leaf_O7_review.md. The shift and colours GAP scripts give the same results on rerun, apart from count differences caused by their CPU-time cap. The CD script only runs from research/mo-163306 because it reads a file by a relative path; run from there, it reports no failures. The gap is in §4b, i=0 bullet: it assumes p_*∈R without proof. Repair: if p_*∈uR, t-invariance of [a,M] forces c=z and l∉Y, so ⟨l,z⟩ is intrinsic and r2 descent closes the case. Smaller omissions in §4d, §4e and §4f should be written out. Every citation is proved in CONTEXT.md and none is on a do-not-cite list.",
+  "closed_subbranches": [
+   "O7.I.low.A",
+   "O7.I.low.C (all of e=2, via §2)",
+   "O7.I e=3",
+   "O7.II e=3 (§4g)",
+   "O7.I.in e=4",
+   "O7.I.out e=h=4",
+   "O7.IIa q0=8"
+  ],
+  "new_open_subbranches": [
+   "O7.I.in.large (z in Z, e>=5, h>=3, more than one point value in N)",
+   "O7.I.out.large (z not in Z, e>=4; at e=4, h<=3)",
+   "O7.IIa.larger (p=1, j=2, K and C elementary, b0>=8, 16<=q0<=2b0, n=1 or n>=4, plus the §5a constraints)",
+   "O7.IIb-3 (p>=2, b0>=4, 8<=q0<=2b0)"
+  ]
+ }
+}

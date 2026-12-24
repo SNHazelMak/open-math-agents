@@ -1,0 +1,21 @@
+{
+ "leaf": "leaf_O4_equalMixed",
+ "kind": "math",
+ "gen": "Reduced, not solved: `L7\\leaf_O4_equalMixed_draft.md`.  \nExcluded FULL \\(a=e=4\\) with abelian \\(X\\), plus one nonabelian boundary intersection.  \nAt \\(\\mu=1\\), only moving Equal-plane survives, requiring involutions in \\(L-X\\).  \nRemaining: confined/moving × Equal-line/Equal-plane/Double, subject to strengthened filters.  \nBoth GAP scripts passed; local checks only. No Lean changes.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The draft proves only part of the leaf and says so itself ('No open Lean leaf is claimed closed'); leaf_O4_equalMixed stays open with six rows (C/M × line/plane/double). I re-ran both GAP scripts: both exited with code 0, no Assert failures, and every counter matches the draft's §9. No do-not-cite item is used. Every sub-branch closure the draft claims holds up: §5 at μ=1 (Equal-line and Double, and the case T(L)≤X); §7 (at FULL a=4, H/X is elementary, and the confined one-step exit has p≥8); §8.1–8.4 (the whole boundary a=e=4 with X abelian is impossible); §8.5 (formula (14), the gap calculation including the s∈Y_N reuse of §8.2, d≠z, and the V_N=UW exclusion). Minor issues, none affecting validity: the s∈Y_N reuse is too terse, the [C_0,Y_M^*] statement is only sketched and unused, the descent of X' should cite the descent fact explicitly, and the summary says T(D) where §5 proves T(L). Review written to lean/L7/leaf_O4_equalMixed_review.md.",
+  "closed_subbranches": [
+   "EM-ker-conf/mov, mu=1: Equal-line and Double",
+   "EM-ker-conf/mov, mu=1 with T(L)<=X",
+   "FULL a=e=4 with X abelian",
+   "a=e=4, [X:E]=4, V_N=UW, T(X)<=E, confined cell (EM-ker-conf)"
+  ],
+  "new_open_subbranches": [
+   "C-line / M-line (EM-ker-conf/mov Equal-line, mu>1, C not<= K_0)",
+   "C-plane / M-plane (Equal-plane, kernel max m, m>=4|K_0|, at mu=1 T(L) not<= X)",
+   "C-double / M-double (kernel max 2m, mu>1)",
+   "common filters: at a=e=4 X must be nonabelian, and if [X:E]=4 the section 8.5 transfer constraints hold; confined rows need delta>=4, some rho>=8 and the section 7 one-step map"
+  ]
+ }
+}

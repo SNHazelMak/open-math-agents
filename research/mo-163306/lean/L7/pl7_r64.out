@@ -1,0 +1,7 @@
+RESULT rec(
+  Tin := 0,
+  beta := 0,
+  elemImg := 0,
+  inst := 0,
+  omBig := 0,
+  omU := 0 )

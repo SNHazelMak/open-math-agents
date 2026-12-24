@@ -1,0 +1,6 @@
+
+square 16 [controls, moving q, W>R, square exists, squeeze, sharp] [ 16, 16, 0, 0, 16, 16 ]
+square 32 [controls, moving q, W>R, square exists, squeeze, sharp] [ 1132, 1020, 168, 0, 1132, 1132 ]
+square 64 [controls, moving q, W>R, square exists, squeeze, sharp] [ 1180, 1048, 56, 0, 1180, 1180 ]
+square 128 [controls, moving q, W>R, square exists, squeeze, sharp] [ 0, 0, 0, 0, 0, 0 ]
+normalization [pairs, low rank, all visible, w adjustment] [ 3072, 1056, 96, 48 ]

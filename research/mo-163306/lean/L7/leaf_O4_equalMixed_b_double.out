@@ -1,0 +1,9 @@
+
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_equalMixed_b_double.g:45
+        Z1 := Filtered(Elements(Centre(D)), x -> x^2 = One(G));
+                                                           ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/lean/L7/leaf_O4_equalMixed_b_double.g:46
+        ws := Filtered(Z1, x -> Centralizer(G, x) = D);
+                                            ^
+N-side markings, passed: [ 159, 159 ]
+M-side markings, passed, maximizers: [ 1, 1, 1 ]

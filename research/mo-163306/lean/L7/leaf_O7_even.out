@@ -1,0 +1,10 @@
+
+even 16 [planes, uniform escaping, all escaping, moving centre, hyperplanes, sharp] [ 27, 23, 23, 15, 97, 97 ]
+basis 16 [tops, with points, rank>=3, masks, plane, three-colour] [ 4, 4, 0, 12, 0, 0 ]
+even 32 [planes, uniform escaping, all escaping, moving centre, hyperplanes, sharp] [ 346, 282, 282, 165, 2178, 2170 ]
+basis 32 [tops, with points, rank>=3, masks, plane, three-colour] [ 12, 12, 2, 60, 0, 0 ]
+even 64 [planes, uniform escaping, all escaping, moving centre, hyperplanes, sharp] [ 1863, 1140, 1140, 540, 10688, 10612 ]
+basis 64 [tops, with points, rank>=3, masks, plane, three-colour] [ 101, 86, 18, 456, 166, 0 ]
+even 128 [planes, uniform escaping, all escaping, moving centre, hyperplanes, sharp] [ 2693, 193, 193, 10, 1335, 1247 ]
+basis 128 [tops, with points, rank>=3, masks, plane, three-colour] [ 26, 26, 0, 52, 6, 0 ]
+three-colour restriction 7056

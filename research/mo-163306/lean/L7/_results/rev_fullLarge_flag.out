@@ -1,0 +1,3 @@
+Local flag [order, class, |K|, upper index, even upper index] [ 4096, 3, 8, 32, 16 ]
+Index controls [d, gain] [ [ 2, 2 ], [ 4, 1 ] ]
+Length [tested, moving, tight with fixed order 4] [ 3111, 1439, 565 ]

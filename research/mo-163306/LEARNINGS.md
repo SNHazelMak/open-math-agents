@@ -293,3 +293,9 @@ Lessons (evidence: the rows above):
 - L7a 90029bfd (8 targets) and L7b 0c0adff4 (7 targets) launched after a clean upstream check (404/200; API null; only PR #335719). Generators are mostly gpt and opus; verifiers are opus, gpt, grok and mai.
 
 - Watchdog 2026-12-23 17:06: upstream clean (proof 404, control 200; API solution null, steps 0, liveAgents 0; only open PR #335719 unchanged since 02:06). L7a 90029bfd / L7b 0c0adff4 running (~11.4k cr so far); 4/15 results in: equalEven, partialLarge (nc-Ω-β closed, leaf open), partialOne (no_proof), s1_eq — no whole leaf yet.
+
+### 2026-12-23 ~19:20 — L7 results (reviser round) and L8 architecture switch
+- **L7b 0c0adff4 (11,408 cr) + L7a 90029bfd (8,547 cr) = 19,955 cr.** Models: gen gpt-6.3-astra / claude-opus-5.5, ver opus/gpt/grok-4.7/mai-code-2. All 15 targets returned (no halts; chunking worked).
+- 64 sub-cells closed across the 15 attacks (best: partialOne_b accept 13 cells incl. all beta and non-elementary alpha; fullLarge accept as split; s1_strict accept 5 cells; strictMixed 8 cells; O7 7 cells; equalEven W8n killed). Rejected: s1_strict_b (major: N=HF false for j=2), partialOne (no_proof), equalMixed_b (no_proof), partialLarge_b exp8 cell (three missing sentences).
+- **No whole leaf closed: open maths 11→11, sorries 11, Lean debt 0. Flat counter 3/5.** Residual listings: 81 (with duplication between paired attacks), vs ~43 at L5: per-leaf reviser work is NOT converging at leaf level (closures re-split).
+- **Architecture switch for L8 (pipeline: switch after 3 flat):** Co-Scientist tournament (mo163306-cosci, round c5L8, run 67572ba1) seeking UNIFYING invariants/descents that close whole leaves or a witness aimed at residual constraints; judges score by whole leaves closed. Gens gpt/opus/grok; 4 testers (gpt+opus ref, opus+gpt ref, gpt+grok ref, opus+mai ref). Upstream check clean before launch (404/200, API null, only PR #335719 unchanged).

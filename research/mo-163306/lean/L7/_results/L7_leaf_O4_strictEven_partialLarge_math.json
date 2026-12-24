@@ -1,0 +1,17 @@
+{
+ "leaf": "leaf_O4_strictEven_partialLarge",
+ "kind": "math",
+ "gen": "The leaf is **not proved**. One more sub-cell is closed, and three sub-cells of iii-nc remain open.\n\n1. **Proved:** nc-Ω-β is impossible. This is the case S/U noncyclic, Ω₁(S)=U and 2B ⊆ 2S+U. The two L5 claims needed only Ω₁(S)=U, not cyclicity, so they give B_0 ⊆ E+S, which contradicts the E-lemma (Thm 4.3). The same proof also covers L5 Thm 3.2.\n2. **Already closed and cited:** s_B=1, all s_B=2 rows, iii-cyc-β and iii-cyc-α. I withdrew L6 §5a, identity (9) and their uses; none of these closures depends on them.\n3. **Reduced to sub-branches (still open):** iii-nc is now split exhaustively by Ω₁(S):\n   - nc-Ω-α1, where [B:B_0]=2: here T ≤ B_0 = E+T (proved).\n   - nc-Ω-α2, where [B:B_0] ≥ 4.\n   - nc-big, where Ω₁(S) > U: here E∩T > U (proved).\n4. **Failed:** the L6 §2 cyclic argument does not transfer to noncyclic S/U, because M need not act on S/U by scalars. Inequality (1) is not sharp in this case.\n5. **GAP:** a local screen of M up to order 128 found no case contradicting Thm 4.3: 13 instances, 9 in nc-Ω and 4 in nc-big. These are local models, not full witnesses.\n\nFiles are in `research\\mo-163306\\lean\\L7`:\n- leaf_O4_strictEven_partialLarge_draft.md\n- pl7_local.g\n- pl7_r64.g\n- pl7_r128.g\n- pl7_r64.out\n- pl7_r128.out",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "The nc-Ω-β closure is proved. Both GAP screens reproduced the draft’s results; independent tests covered 100 triples and two additional modules. Correct §5.1: the target has rank d and order 2^d. In §6, Lemma 4.1 need not hold, but does not always fail. The whole leaf remains open.",
+  "closed_subbranches": [
+   "nc-Ω-β"
+  ],
+  "new_open_subbranches": [
+   "nc-Ω-α1",
+   "nc-Ω-α2",
+   "nc-big"
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+
+uniform marker [tests, uniform] [ 784, 14 ]
+group marker [order, forms] [ 4096, [ [ 0, 1 ], [ 1, 0 ], [ 1, 1 ] ] ]
+operators 16 [pairs, involutory, nonzero square] [ 52, 52, 0 ]
+operators 32 [pairs, involutory, nonzero square] [ 728, 716, 12 ]
+operators 64 [pairs, involutory, nonzero square] [ 1268, 1218, 50 ]
+operators 128 [pairs, involutory, nonzero square] [ 1172, 1172, 0 ]

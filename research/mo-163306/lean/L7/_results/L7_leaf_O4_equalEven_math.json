@@ -1,0 +1,25 @@
+{
+ "leaf": "leaf_O4_equalEven",
+ "kind": "math",
+ "gen": "The leaf `leaf_O4_equalEven` is **not proved**; this round closed two more EE2 sub-cells and reduced a third to 64 explicit types. The draft is at `lean\\L7\\leaf_O4_equalEven_draft.md`. The three new results are proved informally and the new checks are Python scripts in `lean\\L7`. No GAP runs were done this round and the draft has not been reviewed.\n\n1. **Proved:** when b_0 = 8, the β pairing is the transpose of θ even without the cover hypothesis (Theorem A). So the L6 line test applies to every b_0 = 8 row, after relaxing its rank tests to a weaker list (CD1–CD4). With these, the new enumerator reproduces L6's 268 θ.\n2. **Closed:** the b_0 = 8 cases where t moves only one of Λ and B/U. Each is excluded by a short hand argument, and the enumerator also finds 0 θ in each. The L6 review repairs (the Z∩P_0 sentence and the explicit list of §1 tests) are written into the draft.\n3. **Reduced:** EE2t-moveΛ at b_0 = 8 comes down to cell W8n, 64 tensor types. All are non-cover: the single rank-one row is s or s+l, its image is ⟨α⟩, and f0 ∉ Y.\n4. **Failed:** the case where t is trivial on both Λ and B/U (EE2t-fixΛ at b_0 = 8, cell W8f). The line test leaves 85,869 survivors, so this case needs a new invariant.\n5. **Still open:** EE1r, EE2l, EE3s, EE3l, EE2s-fix and EE2s-move, plus the b_0 = 4 parts of EE2t-fixΛ and EE2t-moveΛ. None of these were worked on this round. The b_0 = 8 open cells are W8n and W8f.",
+ "verdict": {
+  "verdict": "minor",
+  "summary": "Both mixed-action exclusions hold after correcting Theorem A's target commutator and output identification. All certificate counts reproduced. A stronger intrinsic row-image statistic additionally eliminates all 64 W8n marked pairs. The whole leaf remains open. Review saved in lean\\L7\\leaf_O4_equalEven_review.md.",
+  "closed_subbranches": [
+   "EE2t b_0=8, action (1,0)",
+   "EE2t b_0=8, action (0,1)",
+   "EE2t b_0=8, action (1,1), including W8n"
+  ],
+  "new_open_subbranches": [
+   "EE1r",
+   "EE2l",
+   "EE3s",
+   "EE3l",
+   "EE2s-fix",
+   "EE2s-move",
+   "EE2t-fixLambda b_0=4",
+   "EE2t-moveLambda b_0=4",
+   "EE2t-fixLambda b_0=8, action (0,0), W8f with equal row-image signatures"
+  ]
+ }
+}

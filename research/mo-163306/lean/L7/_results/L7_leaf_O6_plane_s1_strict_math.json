@@ -1,0 +1,24 @@
+{
+ "leaf": "leaf_O6_plane_s1_strict",
+ "kind": "math",
+ "gen": "Reduced, not proved: saved `lean\\L7\\leaf_O6_plane_s1_strict_draft.md`.\nClosed both Pstrict rows at \\(n=2\\), and both Ptop rows at \\(n=2,\\ k=j/2\\).\nProved \\((h/n)^{\\log_2 a}\\le n\\) for Pstrict, plus stronger boundary restrictions.\nOpen: S2-full, S4b-full, and both projections’ remaining Ptop and Pstrict rows.\nGAP local checks passed; Lean skeleton unchanged.",
+ "verdict": {
+  "verdict": "accept",
+  "summary": "Verdict: accept for the sub-branches the draft claims to close. The leaf is still open and the skeleton sorry stays. The draft's own GAP screen gave the same output as the draft reports. My independent GAP screen of the weighted fixed-space score found no failures. Its tight-absorption checks never triggered on the sampled groups, so I checked that step by hand. I checked Theorems 1-4 and the Ptop size bound step by step, and all are correct. Every input is an accepted L3, L4b, L5, L6 or L6_b result, and nothing on a do-not-cite list is used. Two justification sentences need repair (in Theorem 2 and in Section 5.2 for j=4); neither changes a conclusion. The review is in lean\\L7\\leaf_O6_plane_s1_strict_review.md.",
+  "closed_subbranches": [
+   "S2-partial and S4b-partial (Ptop and Pstrict) with a>1 and (h/n)^{log2 a} > n (Thm 1)",
+   "S2-partial.Pstrict and S4b-partial.Pstrict with n=2 (Thm 2)",
+   "S2-partial.Ptop n=2 k=1 and S4b-partial.Ptop n=2 k=2 (Thm 3)",
+   "S2/S4b-partial.Pstrict with a=n and k=j/2 (Thm 4)",
+   "Ptop with |Q_M|<16, i.e. an<8 for j=2 and an<16 for j=4 (section 2 remark)"
+  ],
+  "new_open_subbranches": [
+   "S2-full: j=2, n=1, I=U, k>=8, |P|>=2^21",
+   "S4b-full: j=4, n=1, I=R, k>=16, V_M<T_0, |P|>=2^23",
+   "S2-partial.Ptop: j=2, h=n>=2, an>=8, and k>=2 when n=2",
+   "S4b-partial.Ptop: j=4, h=n>=2, an>=16, and k>=4 when n=2",
+   "S2-partial.Pstrict: j=2, n>=4, h>=2n, (h/n)^{log2 a}<=n; if a=n then h=2n, k>1 and the action splits",
+   "S4b-partial.Pstrict: j=4, n>=4, h>=2n, (h/n)^{log2 a}<=n; if a=n then h=2n, k>2 and the action splits"
+  ]
+ }
+}
