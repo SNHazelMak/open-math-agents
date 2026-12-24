@@ -1120,3 +1120,5 @@ reduces the graph's passing cuts from 34 to 13. Continuous uniform-modulus desce
 Last literature check: 2026-12-24
 
 **2026-12-24 ~07:00 Pacific: QED `2e9c7d32` three-copy-ame84 complete (3,664 credits, 19 agents). L1–L4 proved; final verdict accept for scope.** Pandya's AME(15,3) certificate is reproduced and the controls (4,3), (6,4), (8,5) pass. **For AME(8,4) the full unrestricted three-copy lift is exactly feasible** (rational relative-interior point), so the method cannot disprove AME(8,4). The twisted-sector results are partial only. **Lesson:** a contradiction would need four or more copies or symmetric-separability constraints. The proof lane returns to monitoring. Spend about 53,119 of 81,000.
+
+**2026-12-24 ~10:25 Pacific: STOPPED by the user.** The final summary is at the top of PAUSED.md and in REPORT.md (OVERALL STATUS). The session automation is cleared, no runs are active, and the branch is pushed. Total workflow spend is about 53,119 credits.

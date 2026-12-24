@@ -1,3 +1,21 @@
+# STOPPED 2026-12-24 ~10:25 Pacific (user decision: stop; final summary written; automation cleared)
+
+Final state
+- AME(8,4) remains OPEN (upstream too; Left to Solve root, R1.H1, R2.H1, R1.H1.R1.H2 all unsolved).
+- Best numerical state: max cut error 2*sqrt(3) - 3 = 0.46410 (evo/best_state.npy, exact [[16,3]] code state, strict local minimum mod LU); 11 search approaches after it were flat.
+- Refereed exact results (see REPORT.md, OVERALL STATUS and sections below it):
+  * no AME(8,4) state supported on subgroup cosets of size 256/512/1024;
+  * twisted (4,4) no-go: L1, L2, L4, C1, C2, S1, S2 proved; C3 open (S3 = Nullstellensatz statement; no certificate up to degree 5);
+  * R2.H1 has no witness with k <= 2 (DRAT + portable RUP verified); any witness has k in {3..254, 256}; exact dyadic histogram test (L1, L2);
+  * Pandya's three-copy method cannot disprove AME(8,4) (exact feasible lift).
+- Nothing submitted to Left to Solve (no result closes a board step).
+- Workflow credits used: about 53,119 of the 81,000 working cap.
+
+To restart: re-create a session automation from orchestrator/automation_prompt.md; candidate next ideas (low odds):
+four-copy extension of Pandya's inequalities; a structural lemma for k = 3 of R2.H1 (39 transport-orbit cases, all open);
+a C3 certificate beyond degree 5. Re-register workflows only if the source changed (no run active).
+
+---
 # RESUMED 2026-12-21 ~13:10 (user: plenty of budget, do what makes sense; upgrade models). Both lanes active; see LEARNINGS §7.
 
 # PAUSED 2026-12-21 ~09:20 Pacific (user: keep the 41,000 cap, stop after the current runs)

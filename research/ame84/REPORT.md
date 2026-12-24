@@ -36,7 +36,7 @@ encoded in a three-qubit stabilizer code inside an LU-twisted (4,4) eigenspace, 
 tournaments with 15 tested constructions, symmetry-free stabilizer/Z4/CWS code censuses, saddle and path landscape mapping) all stall at or above
 2√3 − 3; the record's passes lead back to it and its conjugate sits at aligned overlap √3 − 1 (numerical). See LEARNINGS.md §7 and notes/dead_ends.md.
 
-**OVERALL STATUS (2026-12-23 ~07:30 Pacific).** AME(8,4) is still open (upstream as well). The best numerical state is 2√3 − 3 (since 2026-12-12; 11 search approaches flat afterwards).
+**OVERALL STATUS (final, project stopped 2026-12-24; see PAUSED.md).** Pandya three-copy test (2026-12-24): AME(8,4) passes exactly. Earlier summary (2026-12-23 ~07:30): AME(8,4) is still open (upstream as well). The best numerical state is 2√3 − 3 (since 2026-12-12; 11 search approaches flat afterwards).
 **Refereed exact results:** (i) no AME state supported on subgroup cosets of size 256/512/1024; (ii) ψ* is a strict local minimum mod LU; (iii) the twisted (4,4) no-go has L1, L2, L4, C1, C2, S1 and S2 proved
 and C3 open (S3 ⇔ a Nullstellensatz statement; certificates excluded up to degree 5); (iv) **R2.H1 has no witness with k ≤ 2**, and any witness has k ∈ {3..254, 256} with an exact dyadic histogram test (L1, L2).
 **Paid runs paused** except cheap monitoring; the next run needs a genuinely new idea (a literature trick, a structural lemma for k = 3 / full support, or a new construction).
