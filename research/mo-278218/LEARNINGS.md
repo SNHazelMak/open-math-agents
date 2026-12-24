@@ -89,3 +89,13 @@ Repos watched daily: AxiomMath/CFSG, AxiomMath/CFSG-applications, Qiuzhen-CFSG/C
 - Lean outlook: Lemma A is Mathlib-feasible (transfer / Burnside). The BBGT input cannot be stated faithfully
   without new defs (Lie-type families are not in Mathlib, and reductions may not add defs), so any expressible
   hypothesis is close to restating H2. Awaiting the coordinator's decision before any formalisation.
+
+## 2026-12-24 Coordinator accepted: "true, conditional on CFSG via BBGT 2024". No Lean, no reduction, no solved-elsewhere
+- Added Lemma B to paper_proof.md. E7(q) and E8(q) admit no configuration, by a Weyl-group argument: N(T)/T = C_W(w)
+  embeds in M/L, which has prime order, and -1 in W forces w = +-1, so |T| = (q-+1)^rank is not prime. So
+  Craven's E7 work (arXiv:2201.07081, an "almost" classification) and his E8 work (in preparation) are not needed.
+- Dietrich-Lee-Popiel's Monster paper is now published (Adv. Math. 469, 2025). BBGT don't need it, and neither do we,
+  since 59:29 < L2(59) < M (Holmes-Wilson 2004).
+- Wiki note posted as known_barrier c4a6afa885e3eac36d75b049 (target R1.H2). It credits BBGT and says the result
+  is conditional, not a Left to Solve solve.
+- Watch list: upstream issue #49259 (allow CFSG import), state at this check: open, 2 comments.

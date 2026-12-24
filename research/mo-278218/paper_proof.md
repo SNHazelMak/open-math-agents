@@ -42,6 +42,31 @@ particular, whenever a Table E row says that N_G(R0) is the normaliser of a cycl
 S = R, so the torus itself has prime order r. Independently, [N_G(R):R] = [N_G(S):S]·[S:R] whenever
 N_G(R) = N_G(S), so the index is a multiple of [N_G(S):S].
 
+## Lemma B (E7(q) and E8(q) have no configuration; independent of Craven's maximal-subgroup work)
+Let S = E7(q) or E8(q) be simple, and suppose Config(p,q′,L,M) holds in S, with q′ the complement prime. By Lemma A,
+L = ⟨x⟩ is a Sylow p-subgroup of prime order with C_S(L) = L and N_S(L) = M of order pq′. The defining-characteristic
+Sylow subgroup has order q^63 or q^120, which is not prime, so x is semisimple.
+
+Let G be the simply connected algebraic group with Frobenius map F. Then G^F is quasisimple and S = G^F/Z with
+|Z| = (2,q−1) for E7 and Z = 1 for E8. Lift x to an element x̂ of order p (possible since p is odd and |Z| ≤ 2).
+The semisimple element x̂ lies in an F-stable maximal torus T of G: take one in C_G(x̂)°, by Lang–Steinberg. Write
+w ∈ W for its type. Since E7 and E8 are untwisted, F acts trivially on W, and
+N_{G^F}(T)/T^F ≅ C_W(w) [Carter, *Finite Groups of Lie Type*, Prop. 3.3.6].
+
+- T^F is abelian and contains x̂, and Z ≤ T^F. So the image of T^F in S is an abelian subgroup containing x, hence
+  contained in C_S(x) = C_S(L) = L and containing x, so equal to L. So T^F/Z ≅ L.
+- The image of N_{G^F}(T) normalises L, so it lies in N_S(L) = M. Hence
+  C_W(w) ≅ N_{G^F}(T)/T^F ↪ M/L ≅ C_{q′}, and |C_W(w)| ∈ {1, q′}.
+- In W(E7) and W(E8) the longest element w₀ = −1 is central and nontrivial, so −1 ∈ C_W(w). Therefore
+  |C_W(w)| = q′ = 2 and C_W(w) = {1, −1}. Since w ∈ C_W(w), w = ±1.
+- For w = ±1 we get |T^F| = (q ∓ 1)^ℓ with ℓ = 7 or 8, and |T^F/Z| = p. If q = 2 and w = 1 then |T^F| = 1, a
+  contradiction. Otherwise (q ∓ 1)^ℓ/|Z| with |Z| ≤ 2 and ℓ ≥ 7 is 1 or composite (a power of q∓1 ≥ 2 with exponent
+  at least ℓ − 1 ≥ 6), never prime. Contradiction.
+
+So E7(q) and E8(q) admit no configuration at all. The same argument works for any untwisted type of rank ≥ 2 whose
+Weyl group contains −1 (B_n, C_n, D_{2n}, G2, F4, E7, E8, after the corresponding centre adjustment); we only need
+E7 and E8.
+
 ## Theorem (conditional on [BBGT], hence on CFSG)
 A finite simple group G has at most one prime p for which some Config(p, ·, ·, ·) holds. Hence the pinned
 statement holds: once p = r, Lemma A makes L and L′ Sylow p-subgroups, so L′ = L^g for some g by Sylow conjugacy.
@@ -70,6 +95,8 @@ q₀^i − 1):
 - **U_n(q₀), r = r_{2n}**: likewise, one prime. (U5(2) at r = 11 appears to satisfy the generic conditions
   literally, but BBGT Prop. 6.4 treats it separately and finds M(R) = {L2(11)}; in any case we only use the
   necessary direction of Corollary 3, so over-inclusion cannot create a second prime.)
+- **E7 and E8 (whatever Table E says)**: impossible by Lemma B, so the E8 row and the absence of E7 rows are
+  not used.
 - **2B2 with r₄, 2G2 with r₆, 3D4 with r₁₂, 2F4 with r₁₂, E8 with r₁₅ or r₃₀**: the torus S has
   [N_G(S):S] = 4, 6, 4, 12, 30 (the Suzuki, small Ree and large Ree values are stated in BBGT's proof of
   Corollary 4, p. 39; for 3D4 and E8 they are the orders of the twisted Coxeter element centraliser in the Weyl
@@ -118,7 +145,21 @@ via R1.main upstream). ∎
 
 ## What is conditional
 Only [BBGT] Corollary 3 / Table E, which depends on CFSG and on maximal-subgroup classifications (Bray–Holt–
-Roney-Dougal, Kleidman–Liebeck, Craven, Dietrich–Lee–Popiel, ...). Lemma A and the case walk are elementary, apart from the standard torus-normaliser indices cited above.
+Roney-Dougal, Kleidman–Liebeck, Craven, ...).
+
+Status of the inputs BBGT list as unpublished (checked 2026-12-24):
+- **Craven, E7(q)** ([BBGT] ref. 16, arXiv:2201.07081): still an arXiv preprint, and by its own abstract it only
+  "almost classifies" (four potential maximal subgroups, socle L2(7), L2(8), A6 or L2(13), are unresolved). BBGT
+  say its restrictions suffice for them. **We do not use it:** E7 is excluded by Lemma B.
+- **Craven, E8(q)** ([BBGT] ref. 17, "in preparation"; BBGT Prop. 7.9 uses it for L2(61)): no publication found.
+  **We do not use it:** E8 is excluded by Lemma B.
+- **Dietrich–Lee–Popiel, the Monster** ([BBGT] ref. 19): now published, Adv. Math. 469 (2025) 110214. BBGT's
+  Monster case does not even need it (§4 uses the 44 known classes plus the list of possible extra socles). For our
+  claim the Monster is settled independently: the census shows 59 is its only candidate prime, and 59:29 < L2(59) < M
+  [Holmes–Wilson 2004] gives a second proper overgroup.
+
+So our conditional result rests on CFSG and published work only (BBGT 2024 minus their E7/E8 rows, and the inputs
+they cite for the other families). Lemma A and the case walk are elementary, apart from the standard torus-normaliser indices cited above.
 
 ## Verification
 Two independent adversarial reviews, by gpt-6.3-astra and grok-4.7 on 2026-12-24, both returned "minor issues"
