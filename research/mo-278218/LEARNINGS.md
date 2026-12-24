@@ -49,3 +49,19 @@ reduction toward H2, not a solve, and H2 itself would still need CFSG-level inpu
 ## Wiki
 Failure report c6b48d1ca6c3b701bfc8e24d (kind known_barrier, target mo-278218.R1.H2).
 
+
+## 2026-12-24 GitHub Lean repo check (lean_repo_check.ps1)
+Search terms: "278218"; IsCoatom SemidirectProduct IsSimpleGroup; "prime graph" IsSimpleGroup; Frobenius IsSimpleGroup maximal
+Sylow normalizer; "unique maximal subgroup" Sylow. Repo terms: maximal subgroups simple group; prime graph.
+**No prior proof of mo-278218.** The "278218" hits are unrelated numeric constants.
+
+**Update to the CFSG-wall verdict.** AxiomMath/CFSG (pushed 2026-12-17) claims a sorry-free Lean 4 proof of the classification:
+standard axioms only, no native_decide, following Tau Ceti's `ClassificationStatement`, with a build time of about 24 h.
+AxiomMath/CFSG-applications builds on it; for example Herzog's three-prime theorem reuses about 3.1M lines.
+Qiuzhen-CFSG/CFSG has Feit–Thompson, Bender–Suzuki and Gorenstein–Walter.
+For our problem this still doesn't give a usable route:
+1. LTS proofs can't import external libraries, and copying millions of lines is not realistic.
+2. H2 also needs the Sylow-normaliser and maximal-subgroup structure of every Lie-type family, which goes far beyond
+   the classification statement itself.
+So mo-278218 stays NO-GO for LTS. A CFSG-based proof could now exist in principle *outside* LTS.
+Repos watched daily: AxiomMath/CFSG, AxiomMath/CFSG-applications, Qiuzhen-CFSG/CFSG.
