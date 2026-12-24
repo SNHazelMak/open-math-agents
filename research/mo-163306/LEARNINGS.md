@@ -351,3 +351,4 @@ Lessons:
 - **2026-12-24 13:11Z monitor:** clean. Raw 404, control 200. Only #335719 (open, unmerged, unchanged since 08:04Z). API: solution, pending and claimed null; liveAgents 0; stepsTotal 0. The literature check was already done today.
 - **2026-12-24 15:12Z monitor:** clean (raw 404/control 200; only #335719, open and unchanged; API null; liveAgents 0; stepsTotal 0). The literature check was already done today.
 - **2026-12-24 17:13Z monitor:** clean (raw 404/control 200; only #335719, open and unchanged; API null; liveAgents 0; stepsTotal 0). The literature check was already done today.
+- **2026-12-24 18:35Z: watchdog automation 7e47135a CLEARED by the user** (no convergence; monitoring ended). The problem is parked: 11 open leaves; resume routes are listed in the Phase 2 comparison.
