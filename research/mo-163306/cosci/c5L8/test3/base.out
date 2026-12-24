@@ -1,0 +1,10 @@
+bottom orders 16 [ 256, 256, 1024, 1024, 1024 ] ranks and centre [ [ [ 2, 2, 4, 4 ], [ 2, 2, 2, 2, 2 ], [ 256, 4, 1 ], 64 ], [ [ 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 2 ], [ 256, 4, 1 ], 128 ], [ [ 2, 2, 4, 4 ], [ 2, 2, 2, 2, 2, 2 ], [ 1024, 16, 1 ], 128 ], [ [ 2, 2, 4, 4 ], [ 2, 2, 2, 2, 2, 2 ], [ 1024, 16, 1 ], 128 ], [ [ 2, 2, 4, 4 ], [ 2, 2, 2, 2, 2, 2 ], [ 1024, 16, 1 ], 256 ] ]
+second quotient [ [ 128, 1019 ], [ 128, 2151 ], [ 256, 6825 ], [ 256, 6748 ], [ 256, 6823 ] ]
+isomorphic kernels mod centers? false
+isomorphic lines mod centers? true
+S presentation [ f7, f8*f9*f10*f13, f12, f13 ]
+c-rank by central lines [ [ [ 0, false, false ], 4 ], [ [ 128, true, true ], 4 ] ]
+c-rank by central lines [ [ [ 64, true, true ], 2 ], [ [ 128, false, true ], 4 ], [ [ 192, true, true ], 2 ] ]
+c-rank by central lines [ [ [ 64, true, true ], 2 ], [ [ 192, true, true ], 2 ] ]
+c-rank by central lines [ [ [ 64, true, true ], 2 ], [ [ 192, true, true ], 2 ] ]
+c-rank by central lines [ [ [ 128, true, true ], 2 ], [ [ 384, true, true ], 2 ] ]

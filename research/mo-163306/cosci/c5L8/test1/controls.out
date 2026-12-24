@@ -1,0 +1,10 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c5L8/test1/controls.g:3
+Read("lean/L3/yes_leaf_O6/cand_10.g");; x:=O6Mark11();; Read("cosci/c1/test1/cand_stem.g");; p:=Candidate();; a:=Pcgs(p);; y:=[p,Subgroup(p,a{[1,2,4,5,6,7,8,10,11,12]}),Subgroup(p,a{[3..12]})];; for w in [x,y] do P:=w[1];M:=w[2];N:=w[3]; q:=FData(P,M,N); Print("control ",Size(P)," inv ",List(Concatenation([M,N],q.C,q.G),FInv)," center ",List(Concatenation([M,N],q.C,q.G),g->Size(FBS(g))),"\n");Print("M iso ",List(Concatenation([N],q.C),g->IsomorphismGroups(M,g)<>fail),"\n");od;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ^
+control 8192 inv [ 128, 192, 192, 192, 192, 192, 192, 384 ] center [ 8, 8, 8, 4, 4, 4, 4, 4 ]
+M iso [ false, false, false, false ]
+control 4096 inv [ 192, 192, 192, 192, 192, 192, 320, 192 ] center [ 16, 16, 16, 16, 16, 8, 16, 8 ]

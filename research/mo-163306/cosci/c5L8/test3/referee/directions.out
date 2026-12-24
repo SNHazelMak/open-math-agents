@@ -1,0 +1,17 @@
+
+Q exterior test: squaring to 1 mod centre representatives = [ <identity> of ..., f3, f1*f2*f3 ]
+Noncentral breadth profile [ [ 4, 9 ], [ 8, 6 ] ]
+dim3 6828 Phi=16 derived=8 deletions to M=0 involution images in hyperplane=1
+dim3 6740 Phi=16 derived=4 deletions to M=0 involution images in hyperplane=1
+dim3 6825 Phi=16 derived=8 deletions to M=2 involution images in hyperplane=2
+dim3 6748 Phi=16 derived=4 deletions to M=3 involution images in hyperplane=2
+dim3 6746 Phi=16 derived=4 deletions to M=1 involution images in hyperplane=1
+dim3 6739 Phi=16 derived=4 deletions to M=4 involution images in hyperplane=2
+dim3 6823 Phi=16 derived=8 deletions to M=4 involution images in hyperplane=3
+dim3 6748 Phi=16 derived=4 deletions to M=3 involution images in hyperplane=2
+dim3 6824 Phi=16 derived=8 deletions to M=1 involution images in hyperplane=2
+dim3 27007 Phi=8 derived=4 deletions to M=0 involution images in hyperplane=3
+dim3 6746 Phi=16 derived=4 deletions to M=1 involution images in hyperplane=1
+dim3 26993 Phi=8 derived=4 deletions to M=0 involution images in hyperplane=2
+dim3 6825 Phi=16 derived=8 deletions to M=2 involution images in hyperplane=2
+dim3 6824 Phi=16 derived=8 deletions to M=1 involution images in hyperplane=2

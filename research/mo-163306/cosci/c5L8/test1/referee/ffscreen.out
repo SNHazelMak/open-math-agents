@@ -1,0 +1,19 @@
+
+ORDER 32 ids 51 ms 3407 rec(
+  case2 := 80,
+  ex := [  ],
+  k := [ 0, 0, 0, 80 ],
+  r1fail := 0,
+  r2fail := 0 )
+ORDER 64 ids 267 ms 31390 rec(
+  case2 := 568,
+  ex := [  ],
+  k := [ 0, 40, 0, 528 ],
+  r1fail := 0,
+  r2fail := 0 )
+ORDER 128 ids 2328 ms 422922 rec(
+  case2 := 5996,
+  ex := [  ],
+  k := [ 0, 1260, 0, 4736 ],
+  r1fail := 0,
+  r2fail := 0 )

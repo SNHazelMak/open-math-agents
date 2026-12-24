@@ -1,0 +1,3 @@
+
+[ 2, 4, 4, 8 ] |Gamma|=192 |T(A)|,|T(B)|=[ 4, 8 ] arrows=[ false, true ] extension orders=[ 512, 512, 512 ]
+[ 2, 4, 8, 8 ] |Gamma|=192 |T(A)|,|T(B)|=[ 8, 4 ] arrows=[ true, false ] extension orders=[ 1024, 1024, 1024 ]

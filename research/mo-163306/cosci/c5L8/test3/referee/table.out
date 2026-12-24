@@ -1,0 +1,17 @@
+
+Syntax warning: Unbound global variable in cosci/c5L8/test3/referee/table.g:12
+  for x in orders do
+      ^
+square map [ 0, 2, 3, 7, 0, 5, 3, 0, 8, 15, 15, 14, 11, 11, 12, 10 ]
+square-zero inputs [ 0, 4, 7 ]
+even hyperplane [ 256, 27002 ] Phi 8 sig [ 1/8, 1/8, 1/8 ]
+you can 'quit;' to quit to outer loop, or
+Error, the group identification for groups of size 512 is not available
+*[1] Error( "the group identification for groups of size ", size, " is not available" );
+   @ /opt/gap-4.16.1/pkg/smallgrp/gap/small.gi:954
+ [2] IdGroup( g )
+   @ cosci/c5L8/test3/referee/table.g:47
+<function "Table">( <arguments> )
+ called from read-eval loop at cosci/c5L8/test3/referee/table.g:62
+you can 'return;' to continue
+[1m[34m[0m[31m

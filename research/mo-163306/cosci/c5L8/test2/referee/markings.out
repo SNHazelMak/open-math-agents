@@ -1,0 +1,5 @@
+
+16 [nonabelian, abelian] columns=total,escape,r0,r1-variable,r1-all1: [ [ 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0 ] ]; equal rank actual R, common B, kernel descent, line-pair descent: [ 0, 0, 0, 0 ]
+32 [nonabelian, abelian] columns=total,escape,r0,r1-variable,r1-all1: [ [ 32, 32, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ] ]; equal rank actual R, common B, kernel descent, line-pair descent: [ 0, 0, 0, 0 ]
+64 [nonabelian, abelian] columns=total,escape,r0,r1-variable,r1-all1: [ [ 264, 248, 16, 0, 0 ], [ 304, 304, 0, 0, 0 ] ]; equal rank actual R, common B, kernel descent, line-pair descent: [ 16, 0, 0, 0 ]
+128 [nonabelian, abelian] columns=total,escape,r0,r1-variable,r1-all1: [ [ 3172, 2972, 160, 40, 0 ], [ 2824, 2800, 24, 0, 0 ] ]; equal rank actual R, common B, kernel descent, line-pair descent: [ 128, 76, 76, 32 ]

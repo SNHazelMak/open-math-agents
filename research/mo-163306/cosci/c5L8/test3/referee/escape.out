@@ -1,0 +1,7 @@
+
+16 sampled 14 [movement, generated, escape, rank-two+, nontrivial intersection] [ 13, 9, 9, 0, 9 ]
+32 sampled 25 [movement, generated, escape, rank-two+, nontrivial intersection] [ 41, 34, 27, 6, 27 ]
+64 sampled 25 [movement, generated, escape, rank-two+, nontrivial intersection] [ 51, 21, 9, 6, 9 ]
+128 sampled 25 [movement, generated, escape, rank-two+, nontrivial intersection] [ 61, 19, 11, 4, 11 ]
+256 sampled 25 [movement, generated, escape, rank-two+, nontrivial intersection] [ 61, 30, 17, 14, 17 ]
+512 sampled 25 [movement, generated, escape, rank-two+, nontrivial intersection] [ 67, 31, 23, 23, 23 ]

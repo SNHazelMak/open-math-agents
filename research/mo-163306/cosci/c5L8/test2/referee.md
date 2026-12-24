@@ -1,0 +1,46 @@
+# H1 referee — directed transvections
+
+**Overall: accept** for the new strict orientation lemma L1, not for a disproof. **Zero whole leaves and zero recorded residual cells closed.** The uniform containments in T2 survive, but one quantifier in §4 does not follow. No witness.
+
+## Mechanical screen
+
+Replayed the generator `gen1/cuts.g` (115 seconds allowed: GL3 15 classes, 10 ordered pairs, 3 dense; word sample 104, 168 iterations, 104 positive), then `lemma1.g` and all three `run*.g` entry points for `orient.g` with separate 560-second limits. Original scripts were unchanged. Logs and independent GAP programs are under `referee/`. None of the submitted `.g` files defines `Candidate`; there was no evaluator input. The controls below are not witness proposals.
+
+* `lemma1.out`: the replay has 15 and 137 subgroup classes, then 269 and 279 retained random samples, with no reported violations. The author's retained sample sizes 272 and 276 are consistent with their log; the script does not fix its random state. The GL4 accumulator **includes** GL3. The author's multi-orbit count is **48 + 186 + 208 = 442**, not 445. My replay gives 48 + 185 + 211 = 444.
+* `linear.g` independently enumerates all nonzero dual vectors, including hyperplanes with no transvections, and tests rank-one matrix membership rather than extracting axes from group elements. For GL3 and GL4 it found 3 and 45 multi-transvection-orbit classes, 82 and 2722 ordered cross-orbit point arrows, with strict inclusion throughout. Eligible ordered orbit pairs (positive first dimension, second dimension at least two) split as X/Y/O = 0/2/0 and 6/34/40. The last example explicitly disproves the asserted pointwise uniformity as a linear inference.
+* `markings.g` checks **all** groups of orders 16, 32, 64, 128. It uses the exponent of the quotient, kernel IDs, intersection size, and fixed centralizers. Columns below follow §5's convention `R = B(P) ∩ W` for controls, not the witness assertion `B(P) ≤ D`.
+
+| order and scope | marked pairs | escaping | nonescaping r=0 | nonescaping r=1, variable d | nonescaping r=d=1 |
+|---|---:|---:|---:|---:|---:|
+| 64 nonabelian | 264 | 248 | 16 | 0 | 0 |
+| 64 abelian | 304 | 304 | 0 | 0 | 0 |
+| 128 nonabelian | 3172 | 2972 | 160 | 40 | 0 |
+| 128 abelian | 2824 | 2800 | 24 | 0 | 0 |
+
+  The author's `if IsAbelian(p) then continue` accounts for the difference. No eligible marking was missed. On 76 order-128 controls with actual `B(P) ≤ D`, `r=d=0` and common elementary centre, kernel quotient agreement held; 32 isomorphic line pairs also agreed after quotient. These are checks of the descent mechanism, not positive-rank witnesses.
+* `models.g` supplies nonvacuous T1 controls: an elementary group of rank five acted on by `C8 × C2²`, with the odd generator shearing `u` and the two involutions shearing `w` in independent directions. Both order-1024 models have the required centralizer and fixed-space identities; kernel exponents 4 and 8 rule out isomorphism. For `z ∈ Z`, rank-one involution counts on `UW` are 48/32/32 and on the lines 80/48/48. For `z ∉ Z` they are 32/32/32 and 48/48/48. These do not prove C1.
+* `actions.g` uses actual images of automorphism groups on elementary centres, not an arbitrary choice of matrices. For abelian kernels of types `(2,4,4,8)` and `(2,4,8,8)` the images have order 192. The respective pairs of T-space dimensions are (2,3) and (3,2), giving Y and X. Each admits three involution lifts of the B-plane directions with explicitly verified isomorphic split extensions (orders 512 and 1024, respectively) and common elementary centre B. Thus orientation plus three abstract isomorphic split extensions by itself is insufficient. Abelian kernels are excluded for witnesses; these tests do not realize the required ambient pair.
+
+## Proof audit and verdicts
+
+**L1 — accept.** §1(0) follows by multiplying with the same functional and using that both directions are killed by it. Conjugation transports the functional by the inverse action. In (1), when both evaluations are one, `V` is the direct sum of `⟨a,b⟩` and `H ∩ K` (the evaluation matrix on the two directions is invertible). The two maps fix the latter summand pointwise and act as opposite elementary shears on the plane. Their product has order three and the **two generators** are conjugate; S3 has three involutions, not two. In (2) the second shear fixes the first functional and adds `b` to its direction. Multiplying by the original shear produces direction `b`, with `b=0` harmless. The chosen `a` outside K certifies strictness. Equivariance then gives strict dimension decrease, forbidding cycles **between distinct orbits**. The orbit graph must omit self-loops; the full hyperplane graph can have cycles. “Graded” here means strictly decreasing, not necessarily decreasing by one.
+
+**L1-comp — minor.** The zero-failure claim is supported. Correct the cumulative count as above. The author's routine only includes hyperplanes supporting nonidentity transvections, which is sufficient: omitted axes have no outward arrows. It tests inclusion, not strictness directly; the independent test included strictness.
+
+**L2 — trivial_or_known.** Correct. F12 and equality of indices give `W^v=R`; F8 identifies all line centres `B(G_v)=R`. Also use F9 for `R ≤ D` and the elementary nontrivial-centre fact. A single adjusted kernel map fixing R and the line maps induce the quotient maps; correspondence gives exactly the three quotient lines. This is direct minimality, not an invocation of F13 with an unproved characteristic kernel rule. The argument is already implicit in earlier nontransport cuts. The statements “for every f, f(R) ≠ R” and “for every f, f(R) is not conjugate to R” are **equivalent**, not strictly ordered as §9 says, by postcomposition.
+
+**T1 — trivial_or_known.** Correct and already used in the L7 rank-one setup (e.g. `leaf_O4_equalMixed_draft.md` and `leaf_O4_strictEven_fullLarge_draft.md`). With F2–F3, F8–F12, the two actions fix R pointwise and act trivially on the one-dimensional quotients. The differences therefore land in R and add under composition. On W no nonzero line in `M/D` acts trivially; on U the odd generator cannot act trivially since `P=M⟨t⟩`. Thus the image ranks are two and one. This also proves §3(c), and conjugating the latter automorphism by f supplies the claimed transvection.
+
+**T2 — minor.** The set of all `f(R)` is exactly one orbit. Define X by the existence of an arrow from some member of this orbit to **fixed** B, Y by an arrow from B to some member, and O by neither. This detects all inter-orbit arrows by simultaneous conjugation. L1 excludes the opposite orientation everywhere, so in X **every** f has `T_N(R) ≤ f(R)` and in Y **every** f has `f(T_M(R)) ≤ R`. With no arrow both inclusions hold. Taking spans and intersections over the orbits gives the advertised uniform containment and the dimension inequalities are valid.
+
+Delete “(hence every)” in §4 X. An arrow to a fixed B need not persist when changing only A. In four coordinates take generators adding coordinate 1 into 2 and coordinate 2 into 3 and 4. For `A=ker x₁`, `B=ker x₂`, the T-spaces have bases `(e₂,e₃,e₄)` and `(e₃,e₄)` respectively. On two copies adjoin the block swap. The resulting group has order 2048; A and B remain in distinct orbits by their dimensions. With B in block one, A in block one gives an arrow and its translate in block two does not. This is a counterexample to the linear inference, not to the minimum-witness statement. No additional witness argument justifies that clause.
+
+**S1 — minor.** Restrict the quoted totals to nonabelian P, or replace them by 568 and 5996 respectively. The absence of eligible controls is correct. In the 40 variable-d controls the issue is lack of constant d, not failure of the pairwise fixed-space intersection identity. No zero counter in the rank-(1,1) path is positive evidence for transport.
+
+**C1 — no_proof.** F4 gives complements, not transport of W or N. In `UW/R` the three nonzero cosets `uR`, `wR`, `uwR` have commutator ranks 1, 1, `dim⟨z,z_v⟩`, respectively. The last rank is not the rank of every element of UW. No bound or matching argument controls the remaining contributions. Neither the proposed transport nor `z ∉ Z` is proved.
+
+**D1 — minor.** The precise weak conclusion, consistency of the stated linear data with every branch, is valid. The flag example in §8 is unspecified. Explicit repairs in `linear.g` use `i→j` for adding coordinate i into j, with A and B as above: X uses `1→2, 2→3, 2→4`; Y uses `1→3, 2→1, 2→4`; O uses `1→3, 2→3, 2→4`. Dimensions are respectively (3,2), (1,3), (1,2), and the two orbits are distinct in each. This is not a realization theorem for arbitrary prescribed automorphism images, nor an impossibility theorem for stronger invariants.
+
+## Skeleton disposition
+
+All L7 residuals remain open in `O4_equalEven`, `O4_equalMixed`, `O4_strictEven_fullLarge`, `O4_strictEven_partialOne`, `O4_strictEven_partialLarge`, `O4_strictMixed`, `O6_plane_s1_eq`, `O6_plane_s1_strict`, `O6_line_evenEven_s1_big`, and `O7`. `O2` is outside the rank hypothesis. Only the corrected orientation constraint is new here; there is no contradiction, no evaluator score and no Lean closure.

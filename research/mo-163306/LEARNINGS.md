@@ -301,3 +301,17 @@ Lessons (evidence: the rows above):
 - **Architecture switch for L8 (pipeline: switch after 3 flat):** Co-Scientist tournament (mo163306-cosci, round c5L8, run 67572ba1) seeking UNIFYING invariants/descents that close whole leaves or a witness aimed at residual constraints; judges score by whole leaves closed. Gens gpt/opus/grok; 4 testers (gpt+opus ref, opus+gpt ref, gpt+grok ref, opus+mai ref). Upstream check clean before launch (404/200, API null, only PR #335719 unchanged).
 
 - Watchdog 2026-12-23 21:08: upstream clean (404/200; API null, liveAgents 0; only PR #335719, unchanged since 02:06). L8 cosci 67572ba1 running, Test phase (4 deep tests active, ~4.7k cr so far).
+
+### 2026-12-23 ~22:25: L8 results (Co-Scientist) and PAUSE
+- **L8 cosci c5L8, run 67572ba1: 5,070 cr, 14 agents.** Generators: gpt-6.3-astra, claude-opus-5.5, grok-4.7. Testers: gpt and opus, with referees opus, gpt, grok and mai. Ranked top 4 tested: H5 (full-frame), H1 (transvection graph), H4 (crossed central siblings), H3 (central-character packets). Every referee verdict was "accept", but each accepted lemma is a side constraint:
+  - H5: Lemma FF is FALSE, with counterexamples at orders 512, 8192 and 2^17. In the 10 rank-one leaves, at most one extra frame vertex is isomorphic to M.
+  - H1: a new transvection orientation lemma (L1), plus an X/Y trichotomy for every (1,1) minimum witness.
+  - H4: the common central sibling is forced to be SmallGroup(256,27002) x elementary. No minimum r=d=1 witness has P/UW isomorphic to the seed quotient times elementary. Constraints on an exterior central involution.
+  - H3: Clifford/Brauer packet identities. These do not involve M; the referees call it a dead end.
+- **0/11 leaves and 0 named residual cells closed. No witness (cand_10 is still the best, at 91.43). Open maths 11→11, sorries 11, Lean debt 0. Flat counter 4/5.** The architecture switch did not break the plateau. L9 is the deciding round: if it is flat (5/5), the phase STOPS.
+- **PAUSED at 22:22 at the coordinator's request, relaying the user** ("pause other work ... let mo-27861 have all the CPU"; resume once mo-27861 has a proof file under 512 KB).
+  - No workflow was running: L8 had completed, so no unfinished targets.
+  - Stopped my Lean daemons on 8741 (pid 32332) and 8742 (pid 36080), plus their 5 repl.exe workers. Neither port had client connections; mo-27861 uses its own daemon on 8738.
+  - Two orphan gap.exe processes (31608 and 37972, started 03:35 and 03:40, parents gone) are idle at 0 CPU. Their owner can't be proved, so I left them.
+  - Watchdog 7e47135a now runs the light check only. The full prompt is saved in session files\watchdog_prompt_full.md, for restoring on resume.
+- **Resume point:** restore the watchdog prompt, restart the daemons, run the upstream check, then launch L9, the 5th-flat test. Candidate L9 design: a focused deep revise loop on the 2–3 leaves nearest closure (partialOne: 5 residuals; O2: 4; O7: 4), plus a YES repair cycle around cand_10.

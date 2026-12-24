@@ -1,0 +1,23 @@
+PK-EQUIV NOT ISO [ 128, 165 ] ids [ [ 64, 56 ], [ 64, 193 ], [ 64, 56 ] ] s11 false rankR 4
+PK-EQUIV NOT ISO [ 128, 165 ] ids [ [ 64, 56 ], [ 64, 193 ], [ 64, 56 ] ] s11 false rankR 4
+PK-EQUIV NOT ISO [ 128, 165 ] ids [ [ 64, 56 ], [ 64, 193 ], [ 64, 56 ] ] s11 false rankR 4
+PK-EQUIV NOT ISO [ 128, 165 ] ids [ [ 64, 56 ], [ 64, 193 ], [ 64, 56 ] ] s11 false rankR 4
+PK-EQUIV NOT ISO [ 128, 165 ] ids [ [ 64, 56 ], [ 64, 193 ], [ 64, 56 ] ] s11 false rankR 4
+PK-EQUIV NOT ISO [ 128, 165 ] ids [ [ 64, 56 ], [ 64, 193 ], [ 64, 56 ] ] s11 false rankR 4
+STATS 128 rec(
+  RnotN := 1764,
+  abEqNotIso := 244,
+  abEqPkSep := 4,
+  cfg := 3172,
+  cliffBad := 0,
+  isoAll := 0,
+  pkAll := 424,
+  pkNotIso := 424,
+  pkRelAll := 688,
+  pkRelNotIso := 688,
+  rz := 0,
+  rzBad := 0,
+  rzNoSwitch := 0,
+  rzSwitchEq := 0,
+  s11 := 0,
+  vanishBad := 0 )

@@ -1,0 +1,19 @@
+
+== frame |P|=8192 |M|=2048 |N|=2048
+ normal true true P/M [ 4 ] P/N [ 2, 2 ] MN=P true |P:D| 16
+ #frame 4 N in frame true
+ derived |M|,|N|,C: 8 8 [ 16, 16, 32 ]
+ G derived [ 16, 16, 32 ] G abinv [ [ 2, 2, 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4, 4 ], [ 2, 2, 2, 4, 4 ] ]
+ explicit M->N iso true rank(P) 6 Omega1Z M,N,C [ 32, 32, 16, 16, 8 ]
+== isolation |P|=131072 |M|=32768 |N|=32768
+ normal true true P/M [ 4 ] P/N [ 2, 2 ] MN=P true |P:D| 16
+ #frame 4 N in frame true
+ derived |M|,|N|,C: 64 64 [ 32, 64, 32 ]
+ G derived [ 64, 128, 128 ] G abinv [ [ 2, 2, 2, 2, 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 2, 4, 4 ], [ 2, 2, 2, 2, 2, 4, 4 ] ]
+ Cx,Cy,Cxy in frame [ true, true, true ]
+ M->N true
+ M->Cx true
+ Gx->Gxy true
+ derived M N Cx Cy Cxy Gx Gy Gxy [ 64, 64, 64, 32, 32, 128, 64, 128 ]
+ Omega1Z orders [ 64, 64, 64, 128, 128, 32, 64, 32 ]
+ rank(P) 8

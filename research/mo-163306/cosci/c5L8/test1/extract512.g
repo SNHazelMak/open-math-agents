@@ -1,0 +1,4 @@
+SizeScreen([4000,24]);;
+Read("cosci/c5L8/test1/ff.g");;
+Read("aletheia/r2_yes/amalgam.g");; FFBuild:=AmBuild;; bad:=fail;; AmBuild:=function(arg) local r,q; r:=CallFuncList(FFBuild,arg); if r<>fail and bad=fail then q:=FData(r.P,r.M,r.N);if ForAll(q.C,x->IdGroup(x)<>[128,184]) then bad:=r;fi;fi;return r;end;; for j in [1..8] do st:=AmSearchY(SmallGroup(128,184),8,8);if bad<>fail then break;fi;od;Assert(0,bad<>fail);p:=bad.P;; m:=bad.M;;n:=bad.N;;d:=Intersection(m,n);;g:=Pcgs(p);; Print("generators ",g," orders ",RelativeOrders(g),"\n");for i in [1..Length(g)] do if not IsOne(g[i]^2) then Print("power ",i," ",ExponentsOfPcElement(g,g[i]^2),"\n");fi; for j in [1..i-1] do if g[i]^g[j]<>g[i] then Print("conj ",i," ",j," ",ExponentsOfPcElement(g,g[i]^g[j]),"\n");fi;od;od; for h in [m,n] do Print("gens ",List(GeneratorsOfGroup(h),x->ExponentsOfPcElement(g,x)),"\n");od;q:=FData(p,m,n);; Print("M,N,C,G ",List(Concatenation([m,n],q.C,q.G),IdGroup),"\n");
+QUIT;

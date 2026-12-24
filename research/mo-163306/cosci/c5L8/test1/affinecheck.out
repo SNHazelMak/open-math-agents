@@ -1,0 +1,40 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+affine order 16 rec(
+  exterior := 16,
+  iso := 0,
+  plane := 0,
+  total := 16,
+  valid := 16 )
+affine order 32 rec(
+  exterior := 240,
+  iso := 0,
+  plane := 0,
+  total := 400,
+  valid := 352 )
+affine order 64 rec(
+  exterior := 2736,
+  iso := 0,
+  plane := 0,
+  total := 7232,
+  valid := 4032 )
+affine order 128 rec(
+  exterior := 0,
+  iso := 0,
+  plane := 0,
+  total := 0,
+  valid := 0 )
+affine order 256 rec(
+  exterior := 0,
+  iso := 0,
+  plane := 0,
+  total := 0,
+  valid := 0 )
+affine order 512 rec(
+  exterior := 0,
+  iso := 0,
+  plane := 0,
+  total := 0,
+  valid := 0 )

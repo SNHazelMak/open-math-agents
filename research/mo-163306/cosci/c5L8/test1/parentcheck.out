@@ -1,0 +1,5 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+3200 [ [ [ 2, true ], 83 ], [ [ 3, true ], 1242 ], [ [ 4, true ], 1466 ], [ [ 5, true ], 6 ], [ [ 5, false ], 381 ], [ [ 6, false ], 21 ], [ [ 7, false ], 1 ] ]

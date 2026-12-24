@@ -1,0 +1,6 @@
+
+== frame |P|=8192 |M|=2048 |N|=2048
+ normal true true P/M [ 4 ] P/N [ 2, 2 ] MN=P true |P:D| 16
+ #frame 4 N in frame true
+ derived |M|,|N|,C: 8 8 [ 16, 16, 32 ]
+ G derived [ 16, 16, 32 ] G abinv [ [ 2, 2, 2, 2, 2, 2, 4 ], [ 2, 2, 2, 2, 4, 4 ], [ 2, 2, 2, 4, 4 ] ]

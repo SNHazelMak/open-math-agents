@@ -1,0 +1,13 @@
+S2 256 rec(
+  isoG := 254,
+  mIsoN := 0,
+  mPkEqN := 0,
+  mcfg := 4,
+  pn := 7693,
+  ranks := [ [ 2, 1 ] ],
+  rz := 1,
+  rzBad := 0,
+  rzNoSw := 1,
+  rzSwEq := 0,
+  s11 := 1,
+  withR_le_N := 110 )

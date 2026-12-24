@@ -1,0 +1,9 @@
+
+confluent true
+perm size 512
+|P| 512 normal true true P/M [ 4 ] P/N [ 2, 2 ] MN=P true
+|P:D| 16 #frame 4 N in true
+M~N true IdGroup M,N [ 128, 184 ][ 128, 184 ]
+C ids [ [ 128, 478 ], [ 128, 182 ], [ 128, 458 ] ] M~C [ false, false, false ]
+G ids [ [ 256, 1130 ], [ 256, 10314 ], [ 256, 1128 ] ]
+rank P 4

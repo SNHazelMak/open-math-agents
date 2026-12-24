@@ -1,0 +1,12 @@
+DONE order 256 range 20001..26000 rec(
+  H7bad := 0,
+  H7cnt := 0,
+  H7unequalZ := 0,
+  R1bad := 0,
+  R2bad := 0,
+  cfg := 0,
+  ff := 0,
+  iso := 0,
+  nsEq := 0,
+  ordEq := 0,
+  ordEqFF := 0 )

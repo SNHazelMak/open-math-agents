@@ -1,0 +1,7 @@
+
+16 groups 14 [split, nonsplit, transport, nontrivial, moved] [ 15, 19, 12, 12, 0 ]
+32 groups 51 [split, nonsplit, transport, nontrivial, moved] [ 42, 97, 99, 99, 6 ]
+64 groups 164 [split, nonsplit, transport, nontrivial, moved] [ 79, 441, 362, 362, 23 ]
+128 groups 196 [split, nonsplit, transport, nontrivial, moved] [ 35, 597, 250, 250, 26 ]
+256 groups 200 [split, nonsplit, transport, nontrivial, moved] [ 10, 802, 268, 268, 4 ]
+512 groups 200 [split, nonsplit, transport, nontrivial, moved] [ 7, 815, 320, 320, 10 ]

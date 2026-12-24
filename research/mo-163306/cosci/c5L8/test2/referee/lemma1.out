@@ -1,0 +1,5 @@
+
+GL(3,2): classes 15 [classes, multi-orbit, twoWayPairs, lemma1'fail, 3cycles] = [ 15, 3, 0, 0, 0 ]
+GL(4,2): classes 137 [classes, multi-orbit, twoWayPairs, lemma1'fail, 3cycles] = [ 152, 48, 0, 0, 0 ]
+random GL(5,2) (order<=40000): [ 269, 185, 0, 0, 0 ]
+random GL(6,2) (order<=40000): [ 279, 211, 0, 0, 0 ]

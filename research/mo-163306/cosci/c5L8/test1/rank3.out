@@ -1,0 +1,17 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+progress 256 1731 500 [ 0, 1126, 0, 552 ] 46781
+progress 256 5542 1000 [ 0, 1394, 0, 788 ] 70359
+RESULT 256 ms 85234 rec(
+  FFeq := 336,
+  badR2 := 0,
+  case2 := 2486,
+  central := 896,
+  considered := 1242,
+  counts := [ 0, 1698, 0, 788 ],
+  distinct := 302,
+  escapes := 0,
+  small := 0,
+  visited := 1242 )

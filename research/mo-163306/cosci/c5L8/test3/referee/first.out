@@ -1,0 +1,4 @@
+
+Lines [H, T(H), abelianization, Phi, derived] [ [ 64, 32, [ 2, 2, 2, 4 ], 16, 8 ], [ 64, 32, [ 2, 2, 4, 4 ], 16, 4 ], [ 64, 64, [ 2, 2, 2, 4 ], 16, 8 ] ]
+Possible kernel counts 16 11
+All generating pairs [elementary D, max abel rank4, min T index] [ [ [ true, 1, 1 ], 48 ], [ [ true, 2, 1 ], 80 ] ]

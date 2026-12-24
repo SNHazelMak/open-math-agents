@@ -1,0 +1,13 @@
+64 rd-profile [ [ [ 0, [ 0, 0, 0 ] ], 16 ], [ "esc", 248 ] ]
+rec(
+  arrowAB := 0,
+  arrowBA := 0,
+  both := 0,
+  conj := 0,
+  descentFail := 0,
+  descentOK := 0,
+  lemmaFail := 0,
+  markings := 264,
+  none := 0,
+  r1d1 := 0,
+  zInZ := 0 )

@@ -1,0 +1,13 @@
+TIMECAP at 15986
+DONE order 256 range 14001..20000 rec(
+  H7bad := 0,
+  H7cnt := 0,
+  H7unequalZ := 0,
+  R1bad := 0,
+  R2bad := 0,
+  cfg := 444640,
+  ff := 40,
+  iso := 1040,
+  nsEq := 0,
+  ordEq := 0,
+  ordEqFF := 0 )

@@ -1,0 +1,3 @@
+cand_512 {"score":20.,"max":100,"valid":false,"summary":"|P| < 8192 is impossible (Aletheia r9 Thm 12 + r11 Thm 18)","size":512}
+cand_frame {"score":10.,"max":100,"valid":false,"summary":"d(P)>5 too many N","size":8192}
+cand_isolation {"score":10.,"max":100,"valid":false,"summary":"d(P)>5 too many N","size":131072}

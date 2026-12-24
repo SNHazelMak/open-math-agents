@@ -1,0 +1,13 @@
+gen2 L8 GAP sanity checks (k4.g, k4_128.g, parity.g, fullframe.g)
+
+Frame: C_0=N, C_v=D<t m_v> (v=1..3) = the four normal C2^2-kernels X>=D with X cap M = D.
+Edges: G_v=<C_0,C_v>, Y = <C_v,C_w> (v,w>=1). Configs: Case 2 (MN=P), M ~ N (IdGroup).
+
+k4.g / k4_128.g (all rank>=3 groups of order 32, 64, 128):
+  number of iso classes among the 3 edges at each vertex is always >= 2 (no harmonious vertex anywhere);
+  vertex-class vector is [2,2,2,2] or [3,3,3,3], except 16 configs of order 128 with [3,3,2,2]/[2,2,3,3].
+parity.g (rank 3; orders 64 and 128 complete, order 256 ids 1..2500), 2290 configs:
+  R1: #{v in 1..3 : C_v ~ M} is always in {1,3} (never 0 or 2).
+  R2': if exactly one C_v ~ M, then G_v is isomorphic to neither of the other two G_w (no exceptions).
+  => harmony would force full frame (all four C_v ~ M).
+fullframe.g (same range): 912 full-frame configs; star edges G_1,G_2,G_3 NEVER share the element-order histogram (0/912).

@@ -1,0 +1,6 @@
+
+Marked quotient: D elementary, [D:D meet Z(Q)]=2, Z(Q)=Z(N), N' <= Phi(M), Frattini sizes 8 and 4.
+Sibling deletion: cyclic elementary kernels, forced noncommuting pairs, odd squares = [ 16, 2048, 1024 ]
+d=0 derived line signatures [centre, Frattini, inv] = [ [ [ 32, 4, 48 ], 2 ], [ [ 32, 4, 64 ], 1 ] ]
+d=1 derived line signatures [centre, Frattini, inv] = [ [ [ 64, 4, 96 ], 2 ], [ [ 64, 4, 128 ], 1 ] ]
+d=2 derived line signatures [centre, Frattini, inv] = [ [ [ 128, 4, 192 ], 2 ], [ [ 128, 4, 256 ], 1 ] ]

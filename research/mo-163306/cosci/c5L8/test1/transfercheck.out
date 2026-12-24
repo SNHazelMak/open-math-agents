@@ -1,0 +1,10 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+transfer 16 [ 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+transfer 32 [ 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+transfer 64 [ 56, 32, 20, 0, 0, 12, 12, 0, 12 ]
+transfer 128 [ 2068, 1652, 844, 0, 0, 680, 544, 32, 152 ]
+transfer 256 [ 412, 484, 212, 0, 0, 192, 64, 0, 48 ]
+transfer 512 [ 112, 88, 72, 0, 0, 16, 16, 0, 0 ]

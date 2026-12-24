@@ -1,0 +1,5 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+M,N,C,G [ [ 128, 184 ], [ 128, 184 ], [ 128, 478 ], [ 128, 182 ], [ 128, 458 ], [ 256, 1130 ], [ 256, 10314 ], [ 256, 1128 ] ] B sizes [ 4, 4, 8, 4, 8, 4, 4, 4 ] inv [ 8, 8, 8, 8, 8, 8, 16, 8 ] derived [ 4, 4, 4, 2, 2, 8, 4, 8 ]

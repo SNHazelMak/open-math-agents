@@ -1,0 +1,7 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+direction [ 1, 0 ] t4 f12 iso true
+direction [ 0, 1 ] t4 f12 iso true
+direction [ 1, 1 ] t4 f12 iso true

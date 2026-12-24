@@ -1,0 +1,65 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+RESULT 16 ms 16 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 0,
+  central := 0,
+  considered := 1,
+  counts := [ 0, 0, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 14 )
+RESULT 32 ms 250 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 80,
+  central := 0,
+  considered := 10,
+  counts := [ 0, 80, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 51 )
+RESULT 64 ms 2484 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 568,
+  central := 0,
+  considered := 81,
+  counts := [ 0, 568, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 267 )
+progress 128 500 500 [ 0, 380, 0, 0 ] 4828
+progress 128 1000 1000 [ 0, 2428, 16, 0 ] 13031
+progress 128 1500 1500 [ 0, 3692, 16, 0 ] 20578
+progress 128 2000 2000 [ 0, 4124, 16, 0 ] 27922
+RESULT 128 ms 34094 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 5996,
+  central := 0,
+  considered := 789,
+  counts := [ 0, 5980, 16, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 2328 )
+progress 256 1731 500 [ 288, 1390, 0, 0 ] 18734
+progress 256 5542 1000 [ 336, 1830, 16, 0 ] 32672
+RESULT 256 ms 42406 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 2486,
+  central := 0,
+  considered := 1242,
+  counts := [ 336, 2134, 16, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 1242 )

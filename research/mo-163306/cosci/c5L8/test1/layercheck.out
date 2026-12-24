@@ -1,0 +1,116 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+RESULT 16 ms 31 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 0,
+  central := 0,
+  considered := 1,
+  counts := [ 0, 0, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 14 )
+layer 16 rec(
+  config := 0,
+  ext := 0,
+  minrank := 0,
+  moving := 0,
+  nonescaping := 0,
+  opt := 0,
+  rank := 0 )
+RESULT 32 ms 312 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 0,
+  central := 0,
+  considered := 10,
+  counts := [ 0, 0, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 51 )
+layer 32 rec(
+  config := 80,
+  ext := 0,
+  minrank := 0,
+  moving := 0,
+  nonescaping := 0,
+  opt := 0,
+  rank := 0 )
+RESULT 64 ms 3063 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 0,
+  central := 0,
+  considered := 81,
+  counts := [ 0, 0, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 267 )
+layer 64 rec(
+  config := 568,
+  ext := 0,
+  minrank := 0,
+  moving := 0,
+  nonescaping := 0,
+  opt := 0,
+  rank := 0 )
+progress 128 500 500 [ 0, 0, 0, 0 ] 6984
+progress 128 1000 1000 [ 0, 0, 0, 0 ] 17640
+progress 128 1500 1500 [ 0, 0, 0, 0 ] 27218
+progress 128 2000 2000 [ 0, 0, 0, 0 ] 37609
+RESULT 128 ms 44828 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 0,
+  central := 0,
+  considered := 789,
+  counts := [ 0, 0, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 2328 )
+layer 128 rec(
+  config := 5996,
+  ext := 0,
+  minrank := 0,
+  moving := 0,
+  nonescaping := 0,
+  opt := 0,
+  rank := 0 )
+progress 256 1731 500 [ 0, 0, 0, 0 ] 28687
+progress 256 5542 1000 [ 0, 0, 0, 0 ] 47937
+RESULT 256 ms 61172 rec(
+  FFeq := 0,
+  badR2 := 0,
+  case2 := 0,
+  central := 0,
+  considered := 1242,
+  counts := [ 0, 0, 0, 0 ],
+  distinct := 0,
+  escapes := 0,
+  small := 0,
+  visited := 1242 )
+layer 256 rec(
+  config := 2486,
+  ext := 0,
+  minrank := 0,
+  moving := 0,
+  nonescaping := 0,
+  opt := 0,
+  rank := 0 )
+Syntax warning: Unbound global variable in aletheia/r2_yes/amalgam.g:134
+        if not IsBound(AmFirst) then AmFirst := r; fi;
+                                     ^^^^^^^
+layer 512 rec(
+  config := 130,
+  ext := 0,
+  minrank := 0,
+  moving := 0,
+  nonescaping := 0,
+  opt := 0,
+  rank := 0 )

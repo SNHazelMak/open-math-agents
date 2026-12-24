@@ -1,0 +1,10 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+inversion 16 [ 28, 4, 0, 0 ]
+inversion 32 [ 36, 4, 0, 0 ]
+inversion 64 [ 68, 4, 0, 16 ]
+inversion 128 [ 132, 4, 0, 32 ]
+inversion 256 [ 260, 4, 0, 64 ]
+inversion 512 [ 516, 4, 0, 128 ]

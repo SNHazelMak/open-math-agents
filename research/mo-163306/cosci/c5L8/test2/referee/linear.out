@@ -1,0 +1,7 @@
+
+3 [classes, multi, point arrows, orbit pairs, eligible pairs]=[ 15, 3, 82, 118, 2 ] X,Y,O=[ 0, 2, 0 ]
+4 [classes, multi, point arrows, orbit pairs, eligible pairs]=[ 137, 45, 2722, 2170, 80 ] X,Y,O=[ 6, 34, 40 ]
+edges [ [ 1, 2 ], [ 2, 3 ], [ 2, 4 ] ] swap=false order=32 orbit sizes [ 1, 2 ] T sizes (incl 0) [ 8, 4 ] X,Y fixed B=[ [ true, false ] ]
+edges [ [ 1, 3 ], [ 2, 1 ], [ 2, 4 ] ] swap=false order=16 orbit sizes [ 2, 1 ] T sizes (incl 0) [ 2, 8 ] X,Y fixed B=[ [ false, true ] ]
+edges [ [ 1, 3 ], [ 2, 3 ], [ 2, 4 ] ] swap=false order=8 orbit sizes [ 1, 1 ] T sizes (incl 0) [ 2, 4 ] X,Y fixed B=[ [ false, false ] ]
+edges [ [ 1, 2 ], [ 2, 3 ], [ 2, 4 ] ] swap=true order=2048 orbit sizes [ 2, 4 ] T sizes (incl 0) [ 8, 4 ] X,Y fixed B=[ [ true, false ], [ false, false ] ]

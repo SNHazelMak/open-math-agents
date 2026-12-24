@@ -1,0 +1,6 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+r=1 valid (D-image,a) 3 positive M square count 0
+r=2 valid (D-image,a) 117 positive M square count 96

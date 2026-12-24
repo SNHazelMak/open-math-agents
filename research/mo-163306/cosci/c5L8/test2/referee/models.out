@@ -1,0 +1,3 @@
+
+model order=1024 M,N exponents=[ 4, 8 ] z in Z=true |R|=16 UW rank1=[ 48, 32, 32 ] all rank1=[ 80, 48, 48 ]
+model order=1024 M,N exponents=[ 4, 8 ] z in Z=false |R|=16 UW rank1=[ 32, 32, 32 ] all rank1=[ 48, 48, 48 ]

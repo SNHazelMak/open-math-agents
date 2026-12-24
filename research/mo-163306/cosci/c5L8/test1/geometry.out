@@ -1,0 +1,13 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c5L8/test1/geometry.g:3
+Read("cosci/c5L8/test1/cand_frame.g");;Read("cosci/c5L8/test1/cand_isolation.g");;Read("cosci/c5L8/test1/cand_512.g");; for a in [FrameControl(),IsolationControl(),Control512()] do p:=a[1];m:=a[2];n:=a[3];q:=FData(p,m,n);d:=q.D;w:=FBS(n);Print("order ",Size(p)," rank ",Length(AbelianInvariants(p))," U,W,R,S ",List([m,n,p,d],x->Size(FBS(x)))," W in D ",IsSubgroup(d,w)," fixed ",List(q.G,g->Size(Intersection(w,Centre(g))))," exterior ",List(q.G,g->FInv(g)-FInv(n)),"\n");od;
+                                                                                                                                                                                                                                                                                                                                                                                                                          ^
+Syntax warning: Unbound global variable in /cygdrive/c/Users/hazelmak/.copilot/repos/copilot-worktrees/open-math-agents/hazelmak-urban-umbrella/research/mo-163306/cosci/c5L8/test1/geometry.g:3
+Read("cosci/c5L8/test1/cand_frame.g");;Read("cosci/c5L8/test1/cand_isolation.g");;Read("cosci/c5L8/test1/cand_512.g");; for a in [FrameControl(),IsolationControl(),Control512()] do p:=a[1];m:=a[2];n:=a[3];q:=FData(p,m,n);d:=q.D;w:=FBS(n);Print("order ",Size(p)," rank ",Length(AbelianInvariants(p))," U,W,R,S ",List([m,n,p,d],x->Size(FBS(x)))," W in D ",IsSubgroup(d,w)," fixed ",List(q.G,g->Size(Intersection(w,Centre(g))))," exterior ",List(q.G,g->FInv(g)-FInv(n)),"\n");od;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                               ^
+order 8192 rank 6 U,W,R,S [ 32, 32, 8, 128 ] W in D true fixed [ 16, 16, 8 ] exterior [ 0, 288, 0 ]
+order 131072 rank 8 U,W,R,S [ 64, 64, 32, 1024 ] W in D true fixed [ 32, 64, 32 ] exterior [ 0, 3328, 0 ]
+order 512 rank 4 U,W,R,S [ 4, 4, 4, 4 ] W in D true fixed [ 4, 4, 4 ] exterior [ 0, 8, 0 ]

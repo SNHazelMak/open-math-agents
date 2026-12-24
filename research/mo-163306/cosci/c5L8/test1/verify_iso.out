@@ -1,0 +1,5 @@
+
+Syntax warning: Unbound global variable in evolve/evaluate.g:236
+  P := Candidate();
+       ^^^^^^^^^
+order 131072 rank 8 checked M->N, M->Cx, Gx->Gxy derived orders [ 64, 64, 64, 32, 32, 128, 64, 128 ] B orders [ 64, 64, 64, 128, 128, 32, 64, 32 ]
