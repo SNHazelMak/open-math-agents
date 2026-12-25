@@ -1,6 +1,6 @@
 # mo-278218 learnings
 
-Last updated 2026-12-22 (daily literature check: 2026-12-24, MO thread has no answers; no upstream proof; 0 open PRs).
+Last updated 2026-12-22 (daily literature check: 2026-12-25, MO thread has no answers; no upstream proof; 0 open PRs).
 
 ## Status: NO-GO (paused after triage)
 H1 (same prime) is already proved upstream (proofs/mo-278218.R1.H1.lean). The open content is H2
@@ -107,3 +107,4 @@ Repos watched daily: AxiomMath/CFSG, AxiomMath/CFSG-applications, Qiuzhen-CFSG/C
   Lean, and that no CFSG-free proof is known.
 - The user declined a CFSG-free exploration; no route is known.
 - Watchdog baseline for #49259 is now 3 comments (ours is the third).
+
