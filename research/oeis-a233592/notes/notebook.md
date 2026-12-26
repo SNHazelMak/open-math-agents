@@ -107,3 +107,12 @@ Key tool: the conjugate sequence y_{n+1} = b_n/(b_n + y_n) with the invariant A 
 - r10 T2 P5: at every length, a distinguished word on a genuine orbit gives a q-tail iff beta and t are integers
   (beta = z q/(2A') - D'/C' for even L). n = 7 (H ≤ 24) and n = 8 survivors all fail R | 4 gcd(k, N^2).
 - r10 T3 P2, P5: an odd-q hit forces v2(P) + v2(j) odd and c' | P. gcd(c, q+r) | r(r-4).
+
+## NB34–NB37 (round 11, referee-accepted)
+- r11 C C1–C4: R3.H2.R1.H2.R1.H1 holds vacuously because the endpoints m and t each occur once and are distinct.
+  R3.H2.R1.H1.R1.H1 holds because the interior matrix is unimodular, giving H h^2 = q and
+  4m^2 k = R^2((R+1)^2 + 4H), then H | 4 and every case fails. Lean PRs #379685 and #379688.
+- r11 A C1, C3–C8: a general rigidity identity r^2 - H^2 = qz(q - pr), r ≡ K0 mod q. A two-step Vieta argument gives
+  R2.H2.R1.H2.R1.H2 at n = 4 (paper proof). Finitely many three-digit extensions per prefix; cutoffs.
+- r11 A C2 / B C4, C5 (dead ends): the one-step squeeze fails, with witnesses (8,8,15,50;52) and (5,7,9,9,10,132;143).
+- r11 B C2/C3: infinite non-unit length-5 families excluded (H does not divide 2U or 2(U+1); monic radicand certificate).

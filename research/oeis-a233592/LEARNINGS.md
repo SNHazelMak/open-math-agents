@@ -264,3 +264,41 @@ This is the third Aletheia round on board steps. If it is flat, switch architect
   - The main problem is still open (proof 404), with no other open PRs.
   - The two reductions create 4 new board steps: R1.H1.R1.H1/H2 and R1.H2.R1.H1/H2.
   - Nothing is pending, so I suggested clearing the watchdog automation.
+
+## 2026-12-26 Round 11 (user-approved single round, Aletheia: astra generator, opus referee). Question: does StarrySky's rigidity r^2-1 = qz(q-pr) with a congruence pinning r generalise to R2.H2.R1.H2.R1.H2 (n ≥ 4) and to R1.H1.R1.H1/H2 and R1.H2.R1.H1/H2 (length ≥ 5)? Freshness 2026-12-26 20:05 UTC: all target files 404, 0 open PRs, solution null.
+- Round 11 context (coordinator, 2026-12-26):
+  - MonMothma1ABY merged route R3 (#363048) plus six sub-reductions (#365030, #365130, #367760, #367787, #367876,
+    #367927), building on our #334496. Files are in upstream/.
+  - R3.H1 (c | q+4, s+2j = c, 4j < c) goes through the near-square branch with an explicit orbit recursion
+    (R3.H1.R1.*). R3.H2 (c divides neither q nor q+4) splits into odd/even preperiod parity of unpaired digits.
+  - The leaves are norm equations on the product V of odd-multiplicity digits.
+  - Track C (run 9e091e4d) aims rigidity at R3.H2.R1.H2.R1.H1 (single unpaired digit) and R3.H2.R1.H1.R1.H1 (two
+    unpaired digits).
+- **Round 11 track C (run 9e091e4d, 472 credits): two R3 leaves closed on paper, opus accepted all claims.**
+  - R3.H2.R1.H2.R1.H1 is vacuous: endpoints m and t each occur once and are distinct, so card T.2 ≥ 2 (C1, C2).
+  - R3.H2.R1.H1.R1.H1 is impossible: the interior matrix is unimodular, which gives H h^2 = q,
+    4m^2 k = R^2((R+1)^2+4H), then H | 4 and each case fails (C3, C4).
+  - C6: scalar hypotheses alone admit witnesses, so orbit input is essential.
+  - Lean agents lean-r3odd (daemon 8743, prefix R3 + R3.H2.R1 + R3.H2.R1.H2.R1) and lean-r3even (daemon 8744, prefix
+    ... + R3.H2.R1.H1.R1) launched.
+- **R3 leaves filed (2026-12-26):**
+  - #379685: proofs/oeis-a233592.R3.H2.R1.H2.R1.H1.lean (252 lines, cold build 306 s).
+  - #379688: proofs/oeis-a233592.R3.H2.R1.H1.R1.H1.lean (595 lines, cold build 129 s).
+  Both were Lean-formalised by astra in about 13–15 min each, pass upstream lint (type step) and use standard axioms
+  only. A fresh upstream check right before filing found both files 404, 0 open PRs, and the parent unchanged.
+- **Round 11 tracks A and B (run 8c8c8365, 1,449 credits). Does StarrySky's rigidity generalise? Only partly.**
+  - The Pell identity generalises at every length (A C1, B C1): r^2 - H^2 = qz(q - pr), with r ≡ XV + YU mod q.
+  - **The one-step size and congruence squeeze fails already at length 4.** The ordered word (8,8,15,50;52) has
+    r = 53 > 1 and passes every Pell, congruence and size test (A C2). On R1 branches the offset-one word
+    (5,7,9,9,10,132;143), r = 144, passes too, and the distinguished modulus is trivial (B C4, C5). So r is not
+    pinned without radicand integrality.
+  - A two-step Vieta argument (A C5, C6) proves R2.H2.R1.H2.R1.H2 at n = 4 only; the step needs all n ≥ 4.
+    A Lean port would need the r01 second-branch classification. Partial results: A C4 (finitely many three-digit
+    extensions per prefix), A C7/C8 (cutoffs and an unbounded n = 5 family), B C2/C3 (infinite non-unit length-5
+    families excluded).
+  - No R1.H1.R1.* or R1.H2.R1.* step closes, and R2.H2.R1.H2.R1.H2 stays open.
+- **Round 11 result:** 2 board steps closed and filed in Lean (R3 leaves #379685 and #379688, by the endpoint-count
+  and unimodular arguments, not rigidity). The rigidity route does not generalise beyond length 3. Total round-11
+  spend: about 1,921 workflow credits plus about 300 for Lean agents.
+- **STOPPED** per the user-approved scope (one round). Possible follow-up if re-approved: bank n = 4 of
+  R2.H2.R1.H2.R1.H2 as a reduction, which needs a Lean port of the r01 second-branch classification.

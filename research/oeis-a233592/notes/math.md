@@ -94,3 +94,16 @@ y_0 = sqrt k, y_1 = a/(a+sqrt k) is in (0, 1/2), and y_i is in (1/2, 1) for i �
 - lania980 escape notes (notes/lania_escape.md): for fixed odd c, q ≡ c^2-4 mod 2c^2, finite-depth escape is decided on
   arithmetic progressions. c = 7 needs depth 5 and 1,391 progressions. The excluded density of terminal digits is about
   0.8177. The escape depth grows with c, so a uniform-escape proof must use structure, not enumeration.
+
+## 5. New upstream (2026-12-26): StarrySky123123
+- #343741 merged reductions/oeis-a233592.R2.H2.R1.H2.R1.lean (copy in upstream/). With t_i = 1 + 1/r_{i+1}, the
+  first digit m gives sqrt k = m t_0. Digit d_i maps t_{i+1} back to t_i by the matrix [[d_i,1],[d_i,0]], and the fixed
+  point satisfies q t^2 = q t + 1. Separating coefficients gives two integer equations. First hits at indices 0–3 are
+  excluded, plus the family d_2 = 2(d_0+1)d_1.
+  - H1 (triples a ≤ e ≤ d, d ≠ 2(a+1)e, with the half-digit h and a radicand divisibility) is open.
+  - H2 (words n ≥ 4: registers A,B,C,D with A' = (A+B)d, B' = A, C' = (C+D)d, D' = C; C+2D < A; there is h with
+    d(n-1) < 2h and h(AD + BC + 2BD) = AC; and for every m ≤ d0, NOT C(C+2D) | m^2 A(A+2B)) is open.
+- #349736 merged proofs/oeis-a233592.R2.H2.R1.H2.R1.H1.lean (rigidity). With N = 2(a+1)e, L = N+2a+1 and
+  d/N = p/q in lowest terms, the terminal equation gives L^2 = 1 + qz(Lp + q). Then r = L - pqz satisfies
+  r^2 - 1 = qz(q - pr). If r > 1, the congruence r ≡ 2a+1 mod q (from L = N + 2a + 1 with q | N) together with size
+  forces r = 2a+1, hence d = 2a, a contradiction. So d = N, which contradicts the hypothesis d ≠ N.

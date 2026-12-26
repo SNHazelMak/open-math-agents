@@ -80,7 +80,10 @@ class H(BaseHTTPRequestHandler):
 if __name__=="__main__":
     ap=argparse.ArgumentParser(); ap.add_argument("--workers",type=int,default=2); ap.add_argument("--port",type=int,default=8741); ap.add_argument("--set",default="r2"); a=ap.parse_args()
     if a.set=="r1": PREFIX_FILES[:]=["oeis-a233592.lean","oeis-a233592.R1.lean"]
+    if a.set=="r3odd": PREFIX_FILES[:]=["oeis-a233592.lean","oeis-a233592.R3.lean","oeis-a233592.R3.H2.R1.lean","oeis-a233592.R3.H2.R1.H2.R1.lean"]
+    if a.set=="r3even": PREFIX_FILES[:]=["oeis-a233592.lean","oeis-a233592.R3.lean","oeis-a233592.R3.H2.R1.lean","oeis-a233592.R3.H2.R1.H1.R1.lean"]
     workers=[W(i) for i in range(a.workers)]
     for w in workers: threading.Thread(target=w.start,daemon=True).start()
     ThreadingHTTPServer(("127.0.0.1",a.port),H).serve_forever()
+
 
